@@ -1,10 +1,10 @@
 {
   "id": "abraham",
   "entity": "person:abraham",
-  "dek": "A man from Mesopotamia who left home on a promise. Three faiths trace themselves back to him, and his story runs from Genesis to the letters of the New Testament.",
+  "dek": "A man from Mesopotamia who left home on a promise. Jews, Christians and Muslims each call him father, each in a different way.",
   "hero": {
     "scene": "scene-abraham",
-    "brief": "Abraham outside his tents at night, one hand raised toward a sky full of stars.",
+    "brief": "Abraham greeting three travelers on the road below his house, in a rocky southern landscape under a wide sky.",
     "image": {
       "src": "/art/ideas/genesis/pynas-three-visitors.webp",
       "alt": "A rocky southern landscape under a wide sky; on the road below a hillside house, Abraham greets three travellers.",
@@ -35,13 +35,13 @@
       "lens": "biblical",
       "title": "A family on the road",
       "body": [
-        "Abram's story opens with a death, not a call. Genesis 11 lists the sons of Terah, Abram, Nahor and Haran, and then says Haran died in Ur while his father was still alive. He left a son, Lot, and two daughters. Then comes a short line that hangs over the next ten chapters: Sarai was barren; she had no children. A family tree that ought to grow has one dead branch and one bare one.",
+        "Abram's story opens with a death. Genesis 11 lists the sons of Terah, Abram, Nahor and Haran, and then says Haran died in Ur while his father was still alive. He left a son, Lot, and two daughters. Then comes a short line that hangs over the next ten chapters: Sarai was barren; she had no children.",
         "Terah sets out with Abram, Sarai and the orphaned Lot for the land of Canaan, but they stop at Haran and settle there, and Terah dies at 205. Genesis never says why the family left Ur, or why it stopped. Joshua, many books later, adds a detail the reader of Genesis never hears: Terah and his family lived beyond the Euphrates and **worshiped other gods**.",
-        "Then the call. God tells Abram to leave his country, his kindred and his father's household and go to a land not yet named. The promises are huge: a great nation, a great name, a blessing for all the families of the earth. The cost is plain. Abram is seventy-five, his wife cannot have children, and the land belongs to other people. Genesis says it flatly: at that time the Canaanites were in the land.",
-        "He goes. At Shechem and again near Bethel he builds an altar, a pile of stones that stakes a claim on a promise, not on property. Then famine comes, and within a few verses the man who trusted God becomes a frightened man. On the way down to Egypt he asks Sarai to say she is his sister, so that he will be treated well and his life spared.",
-        "It works, and it goes wrong. Pharaoh takes Sarai into his palace and gives Abram sheep, oxen, donkeys and servants. Plagues strike Pharaoh's house, and it is the foreign king, not Abram, who asks the moral question: why didn't you tell me she was your wife? Genesis tells this kind of story twice more, with Abraham at Gerar and later with Isaac. Readers have argued for centuries about why.",
+        "God then tells Abram to leave his country, his kindred and his father's household and go to a land not yet named. The promises are huge: a great nation, a great name, a blessing for all the families of the earth. The cost is plain too. Abram is seventy-five, his wife cannot have children, and the land belongs to other people. Genesis says so flatly: at that time the Canaanites were in the land.",
+        "Abram goes. At Shechem and again near Bethel he builds an altar of stones to the LORD. He owns none of the ground around it. Then famine comes, and within a few verses the man who trusted God is a frightened man. On the way down to Egypt he asks Sarai to say she is his sister, so that he will be treated well and his life spared.",
+        "The plan works, and then it goes wrong. Pharaoh takes Sarai into his palace and gives Abram sheep and cattle, donkeys, servants and camels. Plagues strike Pharaoh's house, and the foreign king is the one who asks the moral question: why didn't you tell me she was your wife? Genesis tells this kind of story twice more, of Abraham at Gerar and later of Isaac. Sitting 2 gives two ways readers explain the repeats.",
         "Back in Canaan, Abram and Lot own too many flocks to share one stretch of land. Abram, the elder, lets the younger man choose. Lot looks east at the plain of the Jordan, well watered like the garden of the LORD, and pitches his tent toward Sodom. Genesis adds, with no comment yet, that the men of Sodom were wicked. Abram stays in the hills, and God tells him to walk the land's length and breadth.",
-        "Read slowly, these chapters refuse to make Abram a plaster saint. He obeys at once and lies at the first danger. He is generous to Lot and silent while Sarai is taken. Genesis sets the two sides next to each other and does not explain the gap. That honesty is one reason the story has lasted. Every later reader of Abraham starts with a man who has to learn trust on the road, not one who arrives already finished."
+        "These chapters show both sides of Abram. He obeys at once and lies at the first danger. He is generous to Lot and silent while Sarai is taken. Genesis sets the two next to each other and does not explain the gap."
       ],
       "quotes": [
         {
@@ -77,9 +77,9 @@
           "refs": ["Josh 24:2"]
         },
         {
-          "text": "Abram passed Sarai off as his sister in Egypt; the same kind of episode is told of Abraham at Gerar and of Isaac.",
+          "text": "Abram passed Sarai off as his sister in Egypt, and Pharaoh's gifts to him included camels; the same kind of episode is told of Abraham at Gerar and of Isaac.",
           "certainty": "scripture",
-          "refs": ["Gen 12:10-20", "Gen 20:1-18", "Gen 26:6-11"]
+          "refs": ["Gen 12:10-20", "Gen 12:16", "Gen 20:1-18", "Gen 26:6-11"]
         },
         {
           "text": "Lot chose the plain of the Jordan and pitched his tent toward Sodom, whose men were wicked.",
@@ -98,7 +98,7 @@
         {
           "kind": "tree",
           "after": 2,
-          "title": "The family of Terah",
+          "title": "The household of Terah",
           "people": [
             {
               "id": "terah",
@@ -116,16 +116,16 @@
             {
               "id": "sarai",
               "name": "Sarai (Sarah)",
-              "parent": "terah",
-              "text": "Abram's wife and, by his own account at Gerar, his half-sister: the daughter of his father but not of his mother. Mother of Isaac at about ninety.",
-              "refs": ["Gen 11:29-30", "Gen 20:12", "Gen 17:17"]
+              "spouse": "abram",
+              "text": "Abram's wife. Genesis 11 calls her Terah's daughter-in-law. At Gerar, Abraham says she is also his half-sister, the daughter of his father but not of his mother. Jewish tradition identifies her with Iscah, Haran's daughter. Mother of Isaac at about ninety.",
+              "refs": ["Gen 11:29-31", "Gen 20:12", "Gen 17:17"]
             },
             {
               "id": "nahor",
               "name": "Nahor",
               "parent": "terah",
-              "text": "Abram's brother. He married his niece Milcah and stayed in the north, in the region later called Aram-naharaim.",
-              "refs": ["Gen 11:29", "Gen 24:10"]
+              "text": "Abram's brother. He married his niece Milcah. Genesis does not list him among those who left Ur with Terah, and he is later found living in the north, in the region called Aram-naharaim.",
+              "refs": ["Gen 11:29", "Gen 11:31", "Gen 24:10"]
             },
             {
               "id": "haran-son",
@@ -214,7 +214,7 @@
           "kind": "figure",
           "after": 6,
           "layout": "wide",
-          "caption": "A 19th-century painter imagines the household on the move. Genesis mentions camels only among Pharaoh's gifts in Egypt, and Sitting 2 asks why they matter.",
+          "caption": "A 19th-century painter imagines the household on the move. Genesis first mentions camels among Pharaoh's gifts in Egypt, and Sitting 2 asks why they matter.",
           "art": {
             "brief": "Abraham, white-bearded and pointing ahead, walks beside a camel carrying Sarah, with his household and flocks behind.",
             "image": {
@@ -240,7 +240,7 @@
             "They were driven out of Ur by the Chaldeans"
           ],
           "answer": 0,
-          "explanation": "Genesis says only that Terah set out from Ur and settled in Haran. Joshua 24:2 adds that Terah and the family lived beyond the Euphrates and worshiped other gods. The idol shop is later Jewish tradition, not either book.",
+          "explanation": "Genesis says only that Terah set out from Ur and settled in Haran. Joshua 24:2 adds that Terah and the family lived beyond the Euphrates and worshiped other gods. The idol shop comes from later Jewish tradition.",
           "ref": "Josh 24:2"
         },
         {
@@ -253,7 +253,7 @@
             "He says the king never asked"
           ],
           "answer": 1,
-          "explanation": "In Genesis 20:12 Abraham says she really is his sister, the daughter of his father though not of his mother. It was a half-truth: she was also his wife, and he hid it out of fear.",
+          "explanation": "In Genesis 20:12 Abraham says she really is his sister, the daughter of his father though not of his mother. Genesis 11 calls her only Terah's daughter-in-law. Either way she was his wife, and he hid it out of fear.",
           "ref": "Gen 20:11-12"
         },
         {
@@ -276,13 +276,12 @@
       "lens": "biblical",
       "title": "Stars, a servant and a burning city",
       "body": [
-        "Years pass. Abram grows rich and known. In Genesis 14 he leads 318 trained men of his household to rescue Lot from raiding kings, and on the way home Melchizedek, priest and king of Salem, blesses him with bread and wine. Yet he still has no son. In Genesis 15 he says so to God, bluntly: the heir of my house is Eliezer of Damascus, a servant.",
-        "God's answer is to take him outside at night. Count the stars, if you are able. So shall your offspring be. Abram believes, and the writer adds a line that Paul and James will both take up centuries later: **it was credited to him as righteousness**. The chapter ends in a strange rite. Animals are cut in two, and after dark a smoking firepot and a flaming torch pass between the halves.",
-        "Belief does not make the waiting easier. Sarai, still childless, gives Abram her Egyptian servant Hagar, hoping to build a family by her. Hagar conceives and looks down on her mistress; Sarai treats her harshly, and Hagar runs into the desert. An angel finds her by a spring. There Hagar becomes the only person in the Bible to give God a name: You are the God who sees me.",
-        "Thirteen years later God appears again. Abram becomes Abraham and Sarai becomes Sarah, and every male in the household is circumcised, Ishmael among them. Abraham falls on his face and laughs at the idea of a son at a hundred. Then three travellers come to his tent at Mamre in the heat of the day. When one says Sarah will have a son within the year, she laughs too, behind the tent door.",
-        "The visitors turn toward Sodom, and Abraham does something nobody in Genesis has done before. He argues with God. Suppose there are fifty righteous people in the city? Forty-five? Forty, thirty, twenty? He stops at ten. Each time the answer is yes. The bargaining is polite, almost comic, and deadly serious. Abraham is asking whether justice can tell the innocent from the guilty.",
-        "There are not ten. Two angels reach Sodom at evening, and the men of the city surround Lot's house and demand them. At dawn the angels drag Lot, his wife and two daughters out by the hand. Fire and sulfur fall on the plain. Lot's wife looks back and becomes a pillar of salt. In the morning Abraham returns to the place where he pleaded and sees smoke rising like smoke from a furnace.",
-        "Lot's story has a dark ending. Hiding in a cave in the hills above Zoar, his daughters, sure there is no man left to marry them, make their father drunk and conceive by him. Their sons, Moab and Ben-ammi, become the fathers of the Moabites and the Ammonites, Israel's neighbors east of the Jordan. Genesis tells it without a word of judgment. Centuries later a Moabite woman, Ruth, joins Israel and becomes great-grandmother of King David."
+        "Abram grows rich and known. In Genesis 14 he leads 318 trained men of his household to rescue Lot from raiding kings. Yet he still has no son. In Genesis 15 he says so to God, bluntly: the heir of my house is Eliezer of Damascus, a servant.",
+        "God's answer is to take him outside at night. Count the stars. So shall your offspring be. Abram believes, and the writer adds a line that Paul and James will both take up centuries later: **it was credited to him as righteousness**. Animals are cut in two, and after dark a smoking firepot and a flaming torch pass between the halves. On that day, Genesis says, the LORD made a **covenant** with Abram, a binding promise, to give his descendants the land.",
+        "Belief does not make the waiting easier. Sarai, still childless, gives Abram her Egyptian servant Hagar, hoping to build a family by her. Hagar conceives and looks down on her mistress; Sarai treats her harshly, and Hagar runs into the desert. An angel finds her by a spring. There Hagar becomes the only person in Genesis to give God a name: You are the God who sees me.",
+        "Thirteen years later God appears again and sets out the covenant in full: descendants, the land of Canaan, and a sign, the circumcision of every male. Abram becomes Abraham and Sarai becomes Sarah. Abraham falls on his face and laughs at the idea of a son at a hundred. Then three travelers come to his tent at Mamre in the heat of the day. When one says Sarah will have a son within the year, she laughs too, behind the tent door.",
+        "The visitors turn toward Sodom, and Abraham does something nobody in Genesis has done before. He argues with God. Suppose there are fifty righteous people in the city? Forty-five? Forty, thirty, twenty? He stops at ten. Each time the answer is yes. Abraham is asking whether God's justice will tell the innocent from the guilty.",
+        "Ten are not found. Two angels reach Sodom at evening, and the men of the city surround Lot's house and demand them. At dawn the angels lead Lot, his wife and two daughters out by the hand. Fire and sulfur fall on the plain. Lot's wife looks back and becomes a pillar of salt. In the morning Abraham returns to the place where he pleaded and sees smoke rising like smoke from a furnace."
       ],
       "quotes": [
         {
@@ -303,9 +302,9 @@
       ],
       "claims": [
         {
-          "text": "Abram rescued Lot with 318 trained men, and Melchizedek king of Salem blessed him.",
+          "text": "Abram rescued Lot with 318 trained men of his household.",
           "certainty": "scripture",
-          "refs": ["Gen 14:14-20"]
+          "refs": ["Gen 14:14-16"]
         },
         {
           "text": "Abram complained that Eliezer of Damascus, a servant, would be his heir; God promised offspring like the stars, and Abram's belief was credited as righteousness.",
@@ -313,9 +312,9 @@
           "refs": ["Gen 15:2-6"]
         },
         {
-          "text": "A smoking firepot and a flaming torch passed between the halves of the animals.",
+          "text": "A smoking firepot and a flaming torch passed between the halves of the animals, and on that day the LORD made a covenant with Abram to give his descendants the land.",
           "certainty": "scripture",
-          "refs": ["Gen 15:9-17"]
+          "refs": ["Gen 15:9-18"]
         },
         {
           "text": "Hagar fled from Sarai, met the angel of the LORD at a spring and named God the God who sees me.",
@@ -323,19 +322,20 @@
           "refs": ["Gen 16:1-13"]
         },
         {
-          "text": "God renamed Abram and Sarai and gave circumcision as the sign of the covenant; both Abraham and Sarah laughed at the promise of a son.",
+          "text": "God renamed Abram and Sarai, promised the land of Canaan as an everlasting possession and gave circumcision as the sign of the covenant; both Abraham and Sarah laughed at the promise of a son.",
           "certainty": "scripture",
-          "refs": ["Gen 17:5", "Gen 17:15-17", "Gen 17:23-25", "Gen 18:10-12"]
+          "refs": [
+            "Gen 17:5",
+            "Gen 17:7-11",
+            "Gen 17:15-17",
+            "Gen 17:23-25",
+            "Gen 18:10-12"
+          ]
         },
         {
           "text": "Abraham pleaded for Sodom down to ten righteous people; the city was destroyed and Lot's wife became a pillar of salt.",
           "certainty": "scripture",
           "refs": ["Gen 18:22-33", "Gen 19:24-28"]
-        },
-        {
-          "text": "Lot's daughters bore Moab and Ben-ammi, fathers of the Moabites and Ammonites; Ruth the Moabite became great-grandmother of David.",
-          "certainty": "scripture",
-          "refs": ["Gen 19:30-38", "Ruth 4:13-17"]
         }
       ],
       "place": "sodom",
@@ -396,10 +396,10 @@
             "Abraham: The LORD Will Provide",
             "Sarah: God has made me laugh",
             "Hagar: You are the God who sees me",
-            "Melchizedek: God Most High"
+            "Lot: God Most High"
           ],
           "answer": 2,
-          "explanation": "Hagar, fleeing into the desert, names the LORD who spoke to her: You are the God who sees me. Abraham names a place, The LORD Will Provide, not God.",
+          "explanation": "Hagar, fleeing into the desert, names the LORD who spoke to her: You are the God who sees me. The name Abraham gives, The LORD Will Provide, is the name of a place.",
           "ref": "Gen 16:13; 22:14"
         },
         {
@@ -409,7 +409,7 @@
             "His nephew Lot",
             "His brother Nahor",
             "Eliezer of Damascus, a servant of his household",
-            "Melchizedek, king of Salem"
+            "One of Nahor's sons"
           ],
           "answer": 2,
           "explanation": "Abram tells God that a servant in his household, Eliezer of Damascus, will be his heir. Sitting 2 looks at tablets from Nuzi that show a servant made heir in just this way.",
@@ -423,12 +423,12 @@
       "title": "Two sons and a mountain",
       "body": [
         "Isaac is born when Abraham is a hundred. His name means he laughs, and Sarah, who once laughed in disbelief, now says everyone who hears will laugh with her. Then the joy sours. At the feast for Isaac's weaning, Sarah sees Ishmael mocking her son (some translations say playing), and she tells Abraham to drive out the slave woman and her son.",
-        "Genesis says the matter distressed Abraham greatly, because it concerned his son. God tells him to listen to Sarah, and promises that Ishmael too will become a nation. Early the next morning Abraham puts bread and a skin of water on Hagar's shoulders and sends her away with the boy. That is all he gives them. The water runs out in the Wilderness of Beersheba.",
+        "Genesis says the matter distressed Abraham greatly, because it concerned his son. God tells him to listen to Sarah, and promises that Ishmael too will become a nation. Early the next morning Abraham puts bread and a skin of water on Hagar's shoulders and sends her away with the boy. The water runs out in the Wilderness of Beersheba.",
         "Hagar leaves the boy under a bush and sits a bowshot away, because she cannot watch him die. She weeps. And God hears, Genesis says, the voice of the boy, whose name Ishmael was given because the LORD had heard. She sees a well and fills the skin. The boy grows up in the wilderness of Paran, an archer, and his mother finds him a wife from Egypt.",
-        "The next chapter is harder still. God tests Abraham: take your son, your only son Isaac, whom you love, to the land of Moriah and offer him as a burnt offering. Abraham says nothing back. He gets up early, as he did when he sent Hagar away, saddles the donkey, splits the wood and walks for three days. The text gives no thoughts, only actions.",
-        "Isaac carries the wood; his father carries the fire and the knife. Only once does the boy speak: where is the lamb? Abraham's answer has been read as evasion, as faith, or as both. At the top he binds Isaac and lifts the knife, and the angel of the LORD calls his name twice. A ram is caught by its horns in a thicket. Jewish tradition calls the chapter **the Akedah**, the binding.",
+        "The next chapter is harder still. God tests Abraham: take your son, your only son Isaac, whom you love, to the land of Moriah and offer him as a burnt offering. Abraham says nothing back. He gets up early, as he did when he sent Hagar away, saddles the donkey, splits the wood and walks for three days. The text gives his actions and none of his thoughts.",
+        "Isaac carries the wood; his father carries the fire and the knife. The boy speaks once: where is the lamb? Abraham says God will provide it, and readers have never agreed whether that is faith or a father avoiding the question. At the top he binds Isaac and lifts the knife, and the angel of the LORD calls his name twice. A ram is caught by its horns in a thicket. Jewish tradition calls the chapter **the Akedah**, the binding.",
         "Abraham's last years are quieter. Sarah dies at Hebron, and the man promised all the land has to buy one cave to bury her, weighing out four hundred shekels of silver to Ephron the Hittite. He marries Keturah and has six more sons. He dies at 175, and Isaac and Ishmael, apart since that morning of bread and water, bury him together in the cave.",
-        "Genesis lets the family's split end at a shared grave, and it goes further. Ishmael's twelve sons are listed, twelve princes of their tribes, as God had promised Hagar. Isaac settles near Beer-lahai-roi, the very well where Hagar once met the God who sees. The two lines go separate ways, but the writer keeps them in one book. That is where three faiths will later find their father."
+        "Genesis follows both sons after the burial. Ishmael's twelve sons are listed, twelve princes of their tribes, as God had promised Abraham. Isaac settles near Beer-lahai-roi, the well where Hagar once met the God who sees. The two lines go separate ways, and Genesis keeps both in view."
       ],
       "quotes": [
         {
@@ -465,7 +465,7 @@
         },
         {
           "text": "In Jewish tradition Genesis 22 is called the Akedah, the binding of Isaac.",
-          "certainty": "consensus",
+          "certainty": "tradition",
           "sources": ["wikipedia-binding-of-isaac"]
         },
         {
@@ -474,7 +474,7 @@
           "refs": ["Gen 23:16-19", "Gen 25:7-9"]
         },
         {
-          "text": "Ishmael's twelve sons were princes of twelve tribes; Isaac lived near Beer-lahai-roi, the well named after Hagar's meeting with God.",
+          "text": "Ishmael's twelve sons were princes of twelve tribes, as God had promised Abraham; Isaac lived near Beer-lahai-roi, the well named after Hagar's meeting with God.",
           "certainty": "scripture",
           "refs": ["Gen 16:14", "Gen 17:20", "Gen 25:11-16"]
         }
@@ -510,9 +510,9 @@
           "kind": "figure",
           "after": 6,
           "layout": "wide",
-          "caption": "Rembrandt paints the moment the angel stops the knife, in 1635. Artists through the centuries chose this instant, not the long walk before it.",
+          "caption": "Rembrandt paints the moment the angel stops the knife, in 1635. It is the instant painters have chosen most often.",
           "art": {
-            "brief": "Abraham and Isaac seen from behind, climbing a rocky hillside: the boy carries the wood, the father the fire. Quiet, not violent.",
+            "brief": "An angel seizes Abraham's wrist from above; the knife falls from his hand as Isaac lies bound beneath him.",
             "image": {
               "src": "/art/chapters/gen-22.webp",
               "alt": "An angel seizes Abraham's wrist from above; the knife falls from his hand as Isaac lies bound beneath him.",
@@ -573,12 +573,12 @@
       "title": "Ur, Haran and the road west",
       "body": [
         "Stand on the plain of southern Iraq today and one building still rises above the flat land: the ziggurat of Ur, a stepped brick mountain built for the moon god Nanna. King Ur-Nammu began it in the 21st century BC, and Shulgi finished it. When Leonard Woolley dug at Ur from 1922 to 1934, for the British Museum and the University of Pennsylvania, he was sure he had found Abraham's home.",
-        "Woolley found more than a temple tower. In the Royal Cemetery, most of it from about 2600 BC, he uncovered some 1,850 burials, among them the unlooted tomb of a queen thought to be Puabi, and gold and lapis work that made headlines around the world. Ur in its prime lay near the head of the Persian Gulf. The coast has since moved, and the ruins now sit well inland.",
-        "Ur was old long before any date proposed for Abraham. Its ruins tell us about Sumerian kings, temples and trade, but they never mention him. Genesis also gives the city a label, Ur of the Chaldeans, that belongs to a later age, as the last section of this sitting shows. And the Septuagint, the ancient Greek translation, reads not a city at all but the land of the Chaldeans.",
-        "So not everyone puts Abraham's Ur in the south. In Şanlıurfa, in southeastern Turkey, a local tradition shows visitors a cave near the center of town as his birthplace, beside the Halil-Ur Rahman Mosque. A few scholars have looked north as well, nearer to Haran. Woolley's southern Ur is still the mainstream view, but it is a judgment, not a find.",
+        "In the Royal Cemetery Woolley uncovered some 1,850 graves, sixteen of them royal tombs, most from about 2600 to 2450 BC. Among them was the unlooted tomb of a queen thought to be Puabi, with gold and lapis work that made headlines around the world. Ur in its prime lay near the head of the Persian Gulf. The coast has since moved, and the ruins now sit well inland.",
+        "Ur was old long before any date proposed for Abraham. Its ruins tell us about Sumerian kings, temples and trade, and they never mention him. Genesis also gives the city a label, Ur of the Chaldeans, that belongs to a later age; the section on dating comes back to it. And the Septuagint, the ancient Greek translation, names no city at all, only the land of the Chaldeans.",
+        "So not everyone puts Abraham's Ur in the south. For centuries before Woolley, a common Jewish and Muslim view placed it in the north, nearer to Haran. In Şanlıurfa, in southeastern Turkey, visitors are still shown a cave as his birthplace, beside the Mevlid-i Halil Mosque. A few scholars look north as well. Woolley's southern Ur is the mainstream view today. It rests on a judgment about the name, since nothing found there mentions Abraham.",
         "Haran is on firmer ground. The city appears in tablets from Ebla as early as the 24th century BC, and by about 2000 BC it had a great temple of the moon god, the Eḫulḫul, the Temple of Rejoicing. The name itself means journey, caravan or crossroad. It sat where roads from Mesopotamia turned west, a natural place for a family on the move to stop.",
         "That gives the route its shape. From Ur up the Euphrates to Haran is a long arc around the Syrian desert, keeping close to water. From Haran the road runs south past Damascus into Canaan, to Shechem and Bethel. Both ends of the first stage, Ur and Haran, were famous for the moon god. Joshua says only that Terah served other gods; it never names them.",
-        "Haran stays in the story after Abram leaves it. When Isaac needs a wife, the servant goes back north to Nahor's town. A generation later Jacob runs to his uncle Laban in Haran and comes home with Leah and Rachel. In Genesis the north is where the family's wives come from. Canaan is the promise; Haran is still kin. On the map that makes the road a line Genesis walks in both directions."
+        "Haran stays in the story after Abram leaves it. When Isaac needs a wife, the servant goes back north to Nahor's town. A generation later Jacob runs to his uncle Laban in Haran and comes home with Leah and Rachel. In Genesis the north is where the family's wives come from, long after Canaan has become home."
       ],
       "quotes": [
         {
@@ -599,14 +599,26 @@
           "sources": ["wikipedia-ziggurat-of-ur"]
         },
         {
-          "text": "Woolley excavated Ur from 1922 to 1934 for the British Museum and the University of Pennsylvania; the Royal Cemetery held about 1,850 burials, most royal tombs from about 2600 BC.",
+          "text": "Woolley excavated Ur from 1922 to 1934 for the British Museum and the University of Pennsylvania; the Royal Cemetery held about 1,850 burials, 16 of them royal tombs, mostly from about 2600 to 2450 BC.",
           "certainty": "consensus",
           "sources": ["wikipedia-ur"]
         },
         {
-          "text": "Woolley identified Ur Kasdim with the southern city of Ur, now the mainstream view; the Septuagint reads the land of the Chaldees, and a local tradition places Abraham's birth in a cave at Şanlıurfa.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-ur-kasdim"]
+          "text": "Where Ur of the Chaldeans lay is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-ur-kasdim"],
+          "positions": [
+            {
+              "label": "Southern Ur",
+              "text": "Woolley identified Ur Kasdim with the Sumerian city of Ur in southern Iraq, and this is the mainstream view today.",
+              "sources": ["wikipedia-ur-kasdim"]
+            },
+            {
+              "label": "A northern Ur",
+              "text": "Older Jewish and Muslim tradition placed Abraham's birthplace in the north, and a cave at Şanlıurfa is still shown as the site; a few scholars also look north. The Septuagint reads the land of the Chaldees, with no city.",
+              "sources": ["wikipedia-ur-kasdim"]
+            }
+          ]
         },
         {
           "text": "Harran appears in Ebla tablets of the 24th century BC; its moon temple, the Eḫulḫul, stood by about 2000 BC; the name means journey, caravan or crossroad.",
@@ -640,7 +652,7 @@
           "kind": "fact",
           "after": 4,
           "title": "A treaty in the moon temple",
-          "text": "Haran's moon temple was used for more than worship. Early in the second millennium BC, a peace treaty was sealed in the Eḫulḫul between the kingdom of Mari and an Amorite tribe called the Yaminites. More than a thousand years later, Nabonidus, the last king of Babylon, a man from Haran, restored the same temple.",
+          "text": "Haran's moon temple was used for more than worship. A letter found at Mari, from early in the second millennium BC, reports that local kings and the Yaminite tribes sealed a treaty in the moon temple at Haran. More than a thousand years later Nabonidus, the last king of Babylon, whose mother served the moon god at Haran, restored the same temple.",
           "sources": ["wikipedia-harran"]
         },
         {
@@ -664,7 +676,7 @@
             "The tablets at Ur name a different father for Abram"
           ],
           "answer": 1,
-          "explanation": "Ur's ruins show a great city but say nothing of Abraham. The Septuagint reads a land, not a city, and a tradition at Şanlıurfa in Turkey claims his birthplace. Southern Ur is the mainstream view, but it is a judgment.",
+          "explanation": "Ur's ruins show a great city and say nothing of Abraham. The Septuagint reads a land where the Hebrew has a city, and an old tradition places his birth in the north, at Şanlıurfa in Turkey. Southern Ur is the mainstream view, and it rests on the name.",
           "ref": "Gen 11:28-31"
         },
         {
@@ -700,13 +712,12 @@
       "lens": "historical",
       "title": "What the tablets seemed to say",
       "body": [
-        "In the 1920s and 1930s two finds in clay seemed to bring Abraham's world into focus. At Nuzi, in northern Iraq, excavators dug from 1925 to 1931, and about 5,000 tablets are known today. Most are family and business records of a Hurrian town in the second millennium BC: adoptions, sales, marriages and lawsuits. Nobody wrote them for history. That was their appeal.",
-        "Then in 1933, on the Euphrates in eastern Syria, Mari was found. André Parrot led its first 21 seasons. In the burnt palace of its last great king, Zimri-Lim, lay over 20,000 tablets: letters, reports and treaties of an Amorite kingdom. Hammurabi of Babylon razed the city in about 1759 BC, and the archive stayed sealed under the ruins.",
-        "Scholars in the mid-20th century, led by William F. Albright, read these finds beside Genesis and saw a match. Nuzi records show a slave made heir, and a wife who cannot have children giving her husband a servant to bear one for her. That is Abram's complaint about Eliezer of Damascus, and Sarai's plan with Hagar. **The patriarchs**, it seemed, fit the second millennium.",
-        "The parallels are real, but they turned out to show less than hoped. The customs were not peculiar to one century. Laws on a servant who bears a child for a childless wife appear in Hammurabi's code in the 18th century BC, and similar customs went on into the first millennium BC. A custom that lasts a thousand years cannot pin a story to one of them.",
-        "That was the case Thomas Thompson made in The Historicity of the Patriarchal Narratives in 1974, and John Van Seters in Abraham in History and Tradition a year later. They checked the parallels one by one, found many weaker than claimed, and noted details that fit the first millennium better. Wayne Pitard later wrote that the parallels cannot be used as evidence that such stories preserve ancient traditions.",
-        "Defenders of an early setting did not give up. The Egyptologist Kenneth Kitchen, in several books, among them On the Reliability of the Old Testament (2006), argued that the details of Genesis fit the second millennium best. Most scholars now side with the doubters on this point. Kenton Sparks notes that Nuzi was once thought to confirm the age of Genesis, and that today this is widely doubted.",
-        "What the tablets do give, without settling a date, is texture. They show a world where a childless couple's heir was a legal problem, where a servant's child could be counted as the wife's, and where tribes and kings sealed treaties in temples. Genesis tells its story inside that kind of world. Whether it remembers one particular century of it is the question the next section takes up, with camels and names."
+        "In the 1920s and 1930s two finds in clay seemed to bring Abraham's world into focus. At Nuzi, in northern Iraq, excavators dug from 1925 to 1931, and about 5,000 tablets are known today. Most are family and business records of a Hurrian town from about 1450 to 1350 BC: adoptions, sales, marriages and lawsuits. Nobody wrote them with later historians in mind, which is why historians prize them.",
+        "Then in 1933, on the Euphrates in eastern Syria, Mari was found. André Parrot led its first 21 seasons. In the burnt palace of its last king, Zimri-Lim, lay over 20,000 tablets, many of them letters. Mari's kings were Amorites, speakers of a West Semitic language related to Hebrew. Hammurabi of Babylon razed the city in about 1759 BC, and the archive stayed sealed under the ruins.",
+        "William F. Albright and other scholars of the mid-20th century read these finds beside Genesis and saw a match. Nuzi records show a slave made heir, and a wife who cannot have children giving her husband a servant to bear one for her. That looked like Abram's complaint about Eliezer, and Sarai's plan with Hagar. Albright pictured Abraham as part of a movement of Amorite clans early in the second millennium BC. **The patriarchs**, the founding fathers of Genesis, seemed to have found their century.",
+        "Mari supplied the strongest part of that case. Its letters are full of herding tribes who move with their flocks between town and open steppe and make treaties with kings. One tribal group is the Yaminites, a name that means sons of the south and is built like the Hebrew name Benjamin. Personal names shaped like Jacob and Ishmael turn up in Amorite records of these centuries. Kenneth Kitchen has argued that names of this shape are far more common in the early second millennium than later.",
+        "The parallels are real, and they turned out to show less than hoped. Nuzi's tablets were written four or five centuries after the date Albright gave Abraham. The customs were long-lived: Hammurabi's laws, in the 18th century BC, deal with a servant who bears a child for a childless wife, and similar arrangements went on into the first millennium BC. Names of the Amorite type also stayed in use later, though less often. Customs and names in use for so long cannot fix a date.",
+        "Thomas Thompson made that case in The Historicity of the Patriarchal Narratives in 1974, and John Van Seters in Abraham in History and Tradition a year later. They went through the parallels one by one, judged many weaker than claimed, and pointed to details that fit the first millennium better. Kitchen replied at length, most fully in On the Reliability of the Old Testament (2003). Most scholars today doubt that Nuzi or Mari can date the stories. Many still use the tablets to picture the kind of world Genesis describes."
       ],
       "quotes": [
         {
@@ -722,12 +733,17 @@
       ],
       "claims": [
         {
-          "text": "About 5,000 Nuzi tablets are known, mostly from the Hurrian period of the second millennium BC; serious excavation ran from 1925 to 1931.",
+          "text": "About 5,000 Nuzi tablets are known, mostly from the Hurrian period of about 1450 to 1350 BC; serious excavation ran from 1925 to 1931.",
           "certainty": "consensus",
           "sources": ["wikipedia-nuzi-texts"]
         },
         {
           "text": "Mari was discovered in 1933; André Parrot led the first 21 seasons; over 20,000 tablets were found in Zimri-Lim's burnt palace; Hammurabi razed the city in about 1759 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mari-syria"]
+        },
+        {
+          "text": "The Mari letters describe herding tribes of the middle Euphrates, among them the Yaminites, and record many Amorite (West Semitic) personal names.",
           "certainty": "consensus",
           "sources": ["wikipedia-mari-syria"]
         },
@@ -743,12 +759,16 @@
           "positions": [
             {
               "label": "The parallels fit an early setting",
-              "text": "Albright's school, and later John Bright and Kenneth Kitchen, read the customs and names in Genesis as fitting the second millennium BC.",
-              "sources": ["wikipedia-patriarchal-age"]
+              "text": "Albright saw Abraham as part of an Amorite movement early in the second millennium BC. John Bright and Kenneth Kitchen also read the customs, the herding tribes and the personal names as fitting that period best.",
+              "sources": [
+                "wikipedia-patriarchal-age",
+                "wikipedia-william-f-albright",
+                "kitchen-patriarchal-age-cojs"
+              ]
             },
             {
               "label": "The parallels cannot date the stories",
-              "text": "Thompson (1974) and Van Seters (1975) argued the parallels are weak or long-lived; Pitard and Sparks note the customs continued into the first millennium, and most scholars now doubt the Nuzi case.",
+              "text": "Thompson (1974) and Van Seters (1975) argued the parallels are weak or long-lived. The Nuzi tablets are centuries later than the proposed date, the customs continued into the first millennium, and most scholars now doubt the case.",
               "sources": ["wikipedia-patriarchal-age", "wikipedia-nuzi-texts"]
             }
           ]
@@ -766,11 +786,11 @@
         },
         {
           "kind": "primary",
-          "after": 3,
+          "after": 4,
           "cite": "Code of Hammurabi, law 146",
           "edition": "tr. L. W. King (1910), The Avalon Project, Yale Law School",
           "text": "If a man take a wife and she give this man a maid-servant as wife and she bear him children, and then this maid assume equality with the wife: because she has borne him children her master shall not sell her for money, but he may keep her as a slave, reckoning her among the maid-servants.",
-          "note": "Set it beside Genesis 16: a wife gives her servant, the servant bears a child, and then looks down on her mistress. The law and the story share a world of custom, but a law from Babylon cannot tell us when Genesis was written.",
+          "note": "Set it beside Genesis 16: a wife gives her servant, the servant bears a child, then looks down on her mistress. The likeness has limits. King's word wife translates a class of priestess barred from bearing children, a narrower case than Sarai's. And a Babylonian law cannot date Genesis.",
           "sources": ["avalon-code-of-hammurabi"]
         }
       ],
@@ -785,7 +805,7 @@
             "Nuzi was destroyed before Abraham's time"
           ],
           "answer": 1,
-          "explanation": "A custom that lasts centuries cannot pin a story to one of them. Pitard and Sparks note the customs went on into the first millennium BC, which is why the parallels are now widely doubted as dating evidence.",
+          "explanation": "The Nuzi tablets date from about 1450 to 1350 BC, centuries after the date once given to Abraham, and the customs in them went on into the first millennium BC. Customs in use for that long cannot fix a date.",
           "ref": "Gen 16:2"
         },
         {
@@ -803,16 +823,16 @@
         },
         {
           "id": "world-tablets-heir",
-          "prompt": "Which Nuzi custom has been compared with Abram's words about Eliezer of Damascus?",
+          "prompt": "What do the Mari letters add to the case for an early setting?",
           "choices": [
-            "Making a slave an heir",
-            "Selling a birthright for food",
-            "Swearing an oath under the thigh",
-            "Paying a bride price in silver"
+            "Herding tribes on the move and personal names shaped like those in Genesis",
+            "A letter that names Abram of Ur",
+            "A law code that mentions Sarai and Hagar",
+            "The oldest camel bones in Syria"
           ],
           "answer": 0,
-          "explanation": "Nuzi records show a slave made heir in a childless house. Abram says a servant in his household, Eliezer of Damascus, will be his heir.",
-          "ref": "Gen 15:2-3"
+          "explanation": "Mari's letters show herding tribes moving between town and steppe, and Amorite names built like Jacob and Ishmael. No letter names Abram. Critics reply that such names and ways of life lasted for many centuries.",
+          "ref": "Gen 13:2-7"
         }
       ]
     },
@@ -821,13 +841,13 @@
       "lens": "historical",
       "title": "Camels, Chaldeans and a date",
       "body": [
-        "Some clues in Genesis point the other way, to the age when the stories were told and written. Take the camels. Abraham's servant sets off to find a wife for Isaac with ten of his master's camels, and Rebekah first appears drawing water for them. Camels are part of the scenery of Genesis. The bones in the ground tell a later story.",
+        "Some clues in Genesis point to a later age, when the stories were told and written. Take the camels. Abraham's servant sets off to find a wife for Isaac with ten of his master's camels, and Rebekah first appears drawing water for them. Camels are part of the scenery of Genesis. The bones in the ground tell a later story.",
         "In 2013 Lidar Sapir-Hen and Erez Ben-Yosef published camel bones from the copper mines of the Timna Valley, in the far south of Israel. They found that domestic camels arrived in the southern Levant no earlier than the last third of the 10th century BC, about 930 BC. If so, a writer who put camels in Abraham's household was picturing his own world.",
-        "The other side has answers. Camels were tamed earlier elsewhere: the dromedary perhaps in southern Arabia in the third millennium BC, the two-humped Bactrian camel in Central Asia by about 2500 BC. Richard Bulliet argued that a few camels in the Bible need not mean camels were common. Martin Heide notes that Genesis never ties its camels to Canaan, and some may be Bactrian camels from the east.",
-        "The names are harder to explain away. Ur of the Chaldeans uses a people who settled around Ur only in about the 9th century BC. Abraham stays a long time in the land of the Philistines, and Isaac deals with Abimelech, king of the Philistines at Gerar. But the Philistines reached Canaan's coast in the 12th century BC. For an Abraham of the early second millennium, both labels are centuries early.",
-        "Each label can be read two ways. An editor may have updated old names for new readers, the way a guidebook says a Roman fort stood in England. Or the labels may show when the stories took the shape we have. Most scholars now favor the second reading, and a majority place the main writing in the Persian period, roughly 520 to 320 BC, drawing on older stories told aloud.",
-        "Where does that leave Abraham? Not disproved: most scholars say his existence can be neither proved nor disproved. But not placed either. William Dever wrote in 2001 that archaeologists had given up hope of recovering a context that would make the patriarchs historical. Conservative scholars still read the evidence as fitting the second millennium.",
-        "None of this decides what Abraham means. A historian asks when a text was written and what it remembers. A reader of faith also asks what it says, and to whom. Jews, Christians and Muslims each answer from their own sources, and those sources were written down many centuries before anyone dug at Ur. Hold the evidence of this sitting in one hand; the next sitting puts the readings in the other."
+        "The other side has answers. Camels were tamed earlier elsewhere: the two-humped Bactrian camel in Central Asia by about 2500 BC, and the dromedary in Arabia, on older estimates in the third millennium BC and on more recent ones late in the second. Richard Bulliet argued that a few camels in the Bible need not mean camels were common. Martin Heide notes that Genesis never ties its camels to Canaan, and some may be Bactrian camels from the east.",
+        "The names of peoples are harder to answer. Ur of the Chaldeans uses a people who settled around Ur only in about the 9th century BC. Abraham stays a long time in the land of the Philistines, and Isaac deals with Abimelech, king of the Philistines at Gerar. But the Philistines reached Canaan's coast in the 12th century BC. For an Abraham of the early second millennium, both labels are centuries early.",
+        "Each label can be read two ways. An editor may have updated old names for new readers, the way a guidebook says a Roman fort stood in England. Or the labels may show when the stories took the shape we have. Silence is a further clue: the prophets before the exile almost never name Abraham, and Isaiah 51 and Ezekiel 33 are among the first to do so. Many scholars place the writing between the late monarchy and the Persian period, roughly 700 to 400 BC, drawing on older stories.",
+        "The repeats in Genesis belong to this argument. A wife is passed off as a sister three times, a covenant is made in chapter 15 and again in chapter 17, and Hagar leaves twice. Since the 18th century many scholars have explained this by sources: on this view Genesis weaves together several older tellings, or layers added over time. Traditional Jewish and Christian readers, and some literary critics, read the repeats as a deliberate pattern in which each scene answers an earlier one.",
+        "Where does that leave Abraham? No inscription names him, and most scholars say his existence can be neither proved nor disproved. William Dever reported in 2001 that most archaeologists had given up hope of finding a setting that would make the patriarchs historical figures. Conservative scholars such as Kitchen still read the evidence as fitting the second millennium."
       ],
       "quotes": [
         {
@@ -870,9 +890,49 @@
           "sources": ["wikipedia-philistines", "wikipedia-abraham"]
         },
         {
-          "text": "A majority of scholars place the main written stage of the patriarch stories in the Persian period, roughly 520 to 320 BC.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-abraham"]
+          "text": "When the Abraham stories were written down is debated. Many scholars place the writing between the late monarchy and the Persian period, roughly 700 to 400 BC, drawing on older stories.",
+          "certainty": "debated",
+          "sources": ["wikipedia-abraham", "wikipedia-the-bible-unearthed"],
+          "positions": [
+            {
+              "label": "Under Judah's kings",
+              "text": "Israel Finkelstein and Neil Asher Silberman place the shaping of the patriarch stories in the 8th and 7th centuries BC.",
+              "sources": ["wikipedia-the-bible-unearthed"]
+            },
+            {
+              "label": "Exile and Persian period",
+              "text": "Van Seters and others date the Abraham stories to the exile of the 6th century BC or the Persian period after it.",
+              "sources": ["wikipedia-abraham", "wikipedia-patriarchal-age"]
+            }
+          ]
+        },
+        {
+          "text": "Why Genesis tells some stories more than once is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-documentary-hypothesis",
+            "wikipedia-composition-of-the-torah"
+          ],
+          "positions": [
+            {
+              "label": "Several sources or layers",
+              "text": "Many scholars since the 18th century have read the doubled stories as signs that Genesis combines older written sources or was added to in layers.",
+              "sources": [
+                "wikipedia-documentary-hypothesis",
+                "wikipedia-composition-of-the-torah"
+              ]
+            },
+            {
+              "label": "A deliberate pattern",
+              "text": "Traditional Jewish and Christian readers, and some literary critics, read the repeats as intended, each scene answering an earlier one.",
+              "sources": ["wikipedia-composition-of-the-torah"]
+            }
+          ]
+        },
+        {
+          "text": "Isaiah 51:2 and Ezekiel 33:24 name Abraham.",
+          "certainty": "scripture",
+          "refs": ["Isa 51:2", "Ezek 33:24"]
         },
         {
           "text": "Whether Abraham was a historical person, and when he lived, is debated.",
@@ -886,11 +946,14 @@
             {
               "label": "Second-millennium setting",
               "text": "John Bright and Kenneth Kitchen defended the patriarchs as historical people of the second millennium BC.",
-              "sources": ["wikipedia-patriarchal-age"]
+              "sources": [
+                "wikipedia-patriarchal-age",
+                "kitchen-patriarchal-age-cojs"
+              ]
             },
             {
               "label": "No recoverable setting",
-              "text": "Thompson and Van Seters argued the stories reflect the first millennium; Dever wrote in 2001 that archaeologists had given up hope of recovering a context that would make the patriarchs historical figures.",
+              "text": "Thompson and Van Seters argued the stories reflect the first millennium; Dever reported in 2001 that most archaeologists had given up hope of recovering a context that would make the patriarchs historical figures.",
               "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
             }
           ]
@@ -914,31 +977,39 @@
             {
               "label": "Counting the Bible's years",
               "from": -2166,
-              "to": -1991,
-              "text": "Add up the ages in the Bible and tie them to Assyrian king lists, and his birth falls about 2166 BC. He lives to 175. The rabbinic chronicle Seder Olam Rabbah counts in its own way and puts his birth about 1813 BC.",
+              "to": -1638,
+              "text": "Add up the ages in Genesis with the 430 years of Exodus 12:40 and the 480 years of 1 Kings 6:1, and Abraham's birth falls about 2166 BC. He lives to 175. The rabbinic chronicle Seder Olam Rabbah counts in its own way and puts his birth about 1813 BC. The bar covers both counts.",
               "sources": ["wikipedia-patriarchal-age"]
             },
             {
               "label": "Early second millennium",
               "from": -2000,
               "to": -1700,
-              "text": "In the mid-20th century, Albright and Bright set the patriarchs early in the second millennium BC. Kitchen later did the same. They read the Nuzi and Mari customs, and the names in Genesis, as a good fit.",
-              "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+              "text": "In the mid-20th century, Albright and Bright set the patriarchs early in the second millennium BC, and Kitchen later did the same. They read the tribes and names of Mari, and the customs of Nuzi, as a good fit.",
+              "sources": [
+                "wikipedia-patriarchal-age",
+                "wikipedia-abraham",
+                "kitchen-patriarchal-age-cojs"
+              ]
             },
             {
               "label": "Stories shaped later",
-              "from": -1000,
-              "to": -320,
-              "text": "This reading dates the stories, not a life. Thompson and Van Seters saw details of the first millennium. Camels, Chaldeans and Philistines point the same way. Many scholars place the main writing in the Persian period, about 520 to 320 BC.",
-              "sources": ["wikipedia-patriarchal-age", "wikipedia-abraham"]
+              "from": -700,
+              "to": -400,
+              "text": "This reading dates the writing and leaves the man undated. Thompson and Van Seters saw details of the first millennium, and camels, Chaldeans and Philistines point the same way. Many scholars place the writing between the late monarchy and the Persian period, about 700 to 400 BC, drawing on older stories.",
+              "sources": [
+                "wikipedia-patriarchal-age",
+                "wikipedia-abraham",
+                "wikipedia-the-bible-unearthed"
+              ]
             }
           ]
         },
         {
           "kind": "pull",
           "after": 6,
-          "text": "I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead.",
-          "by": "Abraham to the Hittites of Hebron, Genesis 23:4"
+          "text": "Look to Abraham your father, and to Sarah who gave you birth. When I called him, he was but one.",
+          "by": "Isaiah 51:2, among the first mentions of Abraham in the prophets"
         }
       ],
       "questions": [
@@ -965,7 +1036,7 @@
             "Both lived in Egypt, not Canaan"
           ],
           "answer": 1,
-          "explanation": "The Chaldeans settled around Ur in about the 9th century BC, and the Philistines reached Canaan's coast in the 12th. The names may be updates by later editors, or signs of when the stories took their present form.",
+          "explanation": "The Chaldeans settled around Ur in about the 9th century BC, and the Philistines reached Canaan's coast in the 12th. The names may be updates by later editors, or signs of when the stories took their present form. Scholars who take the second view date the writing anywhere from about 700 to 400 BC.",
           "ref": "Gen 11:31; 21:34"
         },
         {
@@ -978,7 +1049,7 @@
             "The Mari tablets record Abraham's journey from Ur"
           ],
           "answer": 2,
-          "explanation": "No inscription names him. Customs fit a long span; camels, Chaldeans and Philistines point later. Most scholars say his existence can be neither proved nor disproved, while conservative scholars still favor an early setting.",
+          "explanation": "No inscription names him. The customs and names fit a long span of time; camels, Chaldeans and Philistines point later. Most scholars say his existence can be neither proved nor disproved, while conservative scholars still favor an early setting.",
           "ref": "Gen 11:31"
         }
       ]
@@ -988,21 +1059,37 @@
       "lens": "historical",
       "title": "Our father Abraham",
       "body": [
-        "Genesis never says why God chose Abram. It gives a family list, a journey that stops halfway, and then a voice. For Jewish readers in the centuries after, that silence was an open door. Who was this man before the call? What did he see in Ur that his neighbours missed? The answers they wrote down became part of how Jews have known **Avraham Avinu**, Abraham our father, ever since.",
-        "One of the oldest answers is the Book of Jubilees, a retelling of Genesis from the second century BC. In Jubilees the young Abram argues with his father Terah about the family's idols: they have no spirit in them, and the people carry them on their shoulders. Terah agrees in private and tells him to keep quiet, or the people will kill them both. Abram does not keep quiet.",
-        "The rabbis told it with a grin. In Genesis Rabbah, a collection of teaching on Genesis gathered in the land of Israel some centuries later, Terah sells idols and leaves young Abraham to mind the shop. A man of sixty comes in to buy. Abraham asks his age, then asks why a man of sixty would bow down to a thing made yesterday. The customer leaves, ashamed.",
-        "Then a woman brings an offering of flour. Abraham takes a club, smashes every idol but the biggest, and puts the club in its hand. When Terah comes home, Abraham says the big one did it. Are they alive, then? his father snaps. Abraham asks whether his ears hear what his mouth is saying. None of this is in Genesis. It hangs on one short verse, that Haran died before his father in Ur, and fills it with a whole story.",
-        "Later teaching gave Abraham's life a shape. The Mishnah, the first great code of Jewish law, counts ten tests that he faced and passed. The lists of the ten differ, but the binding of Isaac stands at or near the end of every one. In Jewish tradition that scene is called the Akedah, the binding, from the word Genesis uses for tying Isaac on the wood.",
-        "The rabbis also looked hard at Isaac. Genesis calls him a boy, but Josephus, a Jewish historian writing for Roman readers, says he was twenty-five, and some Talmudic sages made him thirty-seven. A grown son who could have run, and did not, changes the story. The test is no longer only the father's. Genesis 22 is read in synagogue on the second day of Rosh Hashanah, the Jewish new year."
+        "Genesis never says why God chose Abram. It gives a family list, a journey that stops halfway, and then a voice. Jewish readers in the centuries after asked who this man was before the call. The name they gave him points first to something else. He is **Avraham Avinu**, Abraham our father, and what he fathers is a people bound to God by covenant.",
+        "In Genesis that covenant has three parts: a people descended from Abraham through Isaac and Jacob, a land promised to them, and a sign. The sign is circumcision. A Jewish boy is circumcised on the eighth day in a rite called brit milah, the covenant of circumcision, and Jewish tradition calls it the covenant of Abraham our father. A convert to Judaism is named a son or daughter of Abraham.",
+        "Abraham stands at the head of Jewish prayer as well. The Amidah, the prayer said standing three times a day, opens by calling on the God of Abraham, Isaac and Jacob, and its first blessing ends with the words Shield of Abraham. The rabbis taught that the good deeds of the ancestors still count in their children's favor, an idea called the merit of the fathers. They held up Abraham's welcome of three strangers at Mamre as the model of hospitality and kindness.",
+        "On the question of the call, one of the oldest answers is the Book of Jubilees, a retelling of Genesis from the second century BC. In Jubilees the young Abram tells his father Terah that the family's idols have no spirit in them. Terah agrees in private and tells him to keep quiet, or the people will kill them both. Abram holds his tongue, for a time. Years later, at sixty, he burns the house of the idols by night.",
+        "The rabbis told it with more humor. In Genesis Rabbah, a collection of teaching on Genesis gathered in the land of Israel some centuries later, Terah sells idols and leaves Abraham to mind the shop. Abraham shames a customer of sixty for bowing to a thing made yesterday, then smashes every idol but the biggest and puts the club in its hand. Terah hands him over to King Nimrod, who has him thrown into a furnace. Abraham comes out unharmed. None of this is in Genesis.",
+        "Later teaching gave Abraham's life a shape. The Mishnah, the first great code of Jewish law, counts ten tests that he faced and passed. The lists differ, but the binding of Isaac stands at or near the end of every one. Genesis 22 is read in synagogue on the second day of Rosh Hashanah, the Jewish new year. The ram's horn blown that day, the shofar, recalls the ram offered in Isaac's place, and the prayers ask God to remember the binding in his children's favor.",
+        "The rabbis also looked hard at Isaac. Genesis calls him a boy, but Josephus, a Jewish historian writing for Roman readers, says he was twenty-five, and the midrash makes him thirty-seven. A grown son could have run. On this reading the test is the son's as well as the father's."
       ],
       "quotes": [
         {
-          "ref": "Josh 24:2",
+          "ref": "Gen 17:7",
           "translation": "BSB",
-          "text": "And Joshua said to all the people, “This is what the LORD, the God of Israel, says: ‘Long ago your fathers, including Terah the father of Abraham and Nahor, lived beyond the Euphrates and worshiped other gods."
+          "text": "I will establish My covenant as an everlasting covenant between Me and you and your descendants after you, to be your God and the God of your descendants after you."
         }
       ],
       "claims": [
+        {
+          "text": "God's covenant with Abraham promises descendants and the land of Canaan, with circumcision on the eighth day as its sign; the covenant line runs through Isaac.",
+          "certainty": "scripture",
+          "refs": ["Gen 17:7-12", "Gen 17:19"]
+        },
+        {
+          "text": "Jewish boys are circumcised on the eighth day in the rite of brit milah, which Jewish tradition calls the covenant of Abraham our father; a convert is named a son or daughter of Abraham.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-brit-milah", "wikipedia-conversion-to-judaism"]
+        },
+        {
+          "text": "The Amidah's first blessing calls on the God of Abraham, Isaac and Jacob and ends with the words Shield of Abraham; rabbinic teaching speaks of the merit of the fathers and holds up Abraham's hospitality as a model.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-amidah"]
+        },
         {
           "text": "Terah and his family worshiped other gods beyond the Euphrates.",
           "certainty": "scripture",
@@ -1014,13 +1101,13 @@
           "sources": ["wikipedia-book-of-jubilees"]
         },
         {
-          "text": "In Jubilees 12, Abram urges Terah to give up idols, then burns the house of the idols at night; his brother Haran dies trying to save them.",
-          "certainty": "consensus",
+          "text": "In Jubilees 12, Abram urges Terah to give up idols and keeps silent when his brothers grow angry; at sixty he burns the house of the idols at night, and his brother Haran dies trying to save them.",
+          "certainty": "tradition",
           "sources": ["jubilees-charles-1913"]
         },
         {
-          "text": "Genesis Rabbah is a rabbinic midrash on Genesis compiled in the land of Israel in late antiquity; at 38:13 it tells of Abraham in Terah's idol shop.",
-          "certainty": "consensus",
+          "text": "Genesis Rabbah is a rabbinic midrash on Genesis compiled in the land of Israel in late antiquity; at 38:13 it tells of Abraham in Terah's idol shop and in Nimrod's furnace.",
+          "certainty": "tradition",
           "sources": [
             "wikipedia-genesis-rabbah",
             "sefaria-genesis-rabbah-38-13"
@@ -1028,18 +1115,22 @@
         },
         {
           "text": "The Mishnah (Pirkei Avot 5:3) says Abraham was tested with ten tests and withstood them all.",
-          "certainty": "consensus",
+          "certainty": "tradition",
           "sources": ["sefaria-pirkei-avot-5-3"]
         },
         {
-          "text": "Josephus says Isaac was twenty-five at the binding; some Talmudic sages taught he was thirty-seven.",
-          "certainty": "consensus",
+          "text": "Josephus says Isaac was twenty-five at the binding; the midrash (Genesis Rabbah 56:8, Seder Olam) makes him thirty-seven.",
+          "certainty": "tradition",
           "sources": ["josephus-antiquities-1", "wikipedia-binding-of-isaac"]
         },
         {
-          "text": "Genesis 22 is traditionally read in synagogue on the second day of Rosh Hashanah.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-binding-of-isaac", "mjl-binding-of-isaac"]
+          "text": "Genesis 22 is traditionally read in synagogue on the second day of Rosh Hashanah, and the shofar blown that day is linked with the ram of the binding.",
+          "certainty": "tradition",
+          "sources": [
+            "wikipedia-binding-of-isaac",
+            "mjl-binding-of-isaac",
+            "wikipedia-shofar"
+          ]
         }
       ],
       "ideas": ["genesis/binding-of-isaac"],
@@ -1048,8 +1139,14 @@
       },
       "inserts": [
         {
-          "kind": "figure",
+          "kind": "pull",
           "after": 1,
+          "text": "I will establish My covenant as an everlasting covenant between Me and you and your descendants after you.",
+          "by": "God to Abraham, Genesis 17:7"
+        },
+        {
+          "kind": "figure",
+          "after": 3,
           "layout": "side",
           "art": {
             "brief": "Myrtle sketch: young Abram and old Terah facing each other across a table of small household idols in a mud-brick room, Terah with a finger to his lips."
@@ -1058,37 +1155,50 @@
         },
         {
           "kind": "primary",
-          "after": 2,
+          "after": 4,
           "cite": "Jubilees 12:12-14",
           "edition": "R. H. Charles, The Book of Jubilees (1913)",
-          "text": "Abram arose by night, and burned the house of the idols, and he burned all that was in the house and no man knew it. And they arose in the night and sought to save their gods from the midst of the fire. And Haran hasted to save them, but the fire flamed over him, and he was burnt in the fire, and he died in Ur of the Chaldees before Terah his father, and they buried him in Ur of the Chaldees.",
+          "text": "And in the sixtieth year of the life of Abram ... Abram arose by night, and burned the house of the idols, and he burned all that was in the house and no man knew it. And they arose in the night and sought to save their gods from the midst of the fire. And Haran hasted to save them, but the fire flamed over him, and he was burnt in the fire, and he died in Ur of the Chaldees before Terah his father, and they buried him in Ur of the Chaldees.",
           "note": "Genesis 11:28 says only that Haran died before his father in Ur. Jubilees gives the reason: he died in the fire Abram set.",
           "sources": ["jubilees-charles-1913"]
         },
         {
           "kind": "pull",
-          "after": 3,
+          "after": 5,
           "text": "Woe to this man who is sixty years old and seeks to prostrate himself before something that is one day old.",
           "by": "Genesis Rabbah 38:13 (The Sefaria Midrash Rabbah)"
         },
         {
           "kind": "fact",
-          "after": 4,
+          "after": 6,
           "title": "Ten tests",
-          "text": "Pirkei Avot, the Mishnah's book of sayings, says: with ten tests Abraham, our father, was tested, and he withstood them all, to show how great his love was. Later teachers drew up the list in different ways, starting from the fiery furnace of the midrash or from the call to leave home.",
+          "text": "Pirkei Avot, the Mishnah's book of sayings, says that Abraham our father was tested with ten tests and withstood them all, to show how great his love was. Later teachers drew up the list in different ways, starting from Nimrod's furnace or from the call to leave home.",
           "sources": ["sefaria-pirkei-avot-5-3"]
         },
         {
           "kind": "primary",
-          "after": 6,
+          "after": 7,
           "cite": "Josephus, Antiquities of the Jews 1.13.4",
           "edition": "tr. William Whiston (1737)",
           "text": "Now Isaac was of such a generous disposition as became the son of such a father, and was pleased with this discourse; and said, “That he was not worthy to be born at first, if he should reject the determination of God and of his father, and should not resign himself up readily to both their pleasures; since it would have been unjust if he had not obeyed, even if his father alone had so resolved.”",
-          "note": "Josephus gives Isaac a speech Genesis does not have. The son agrees to the sacrifice; the moment is his choice too.",
+          "note": "Josephus gives Isaac a speech Genesis does not have. The son agrees to the sacrifice, and the moment becomes his choice too.",
           "sources": ["josephus-antiquities-1"]
         }
       ],
       "questions": [
+        {
+          "id": "readings-jewish-covenant",
+          "prompt": "What does Genesis 17 give as the sign of God's covenant with Abraham and his descendants?",
+          "choices": [
+            "The altar at Bethel",
+            "The ram's horn",
+            "The cave at Machpelah",
+            "Circumcision"
+          ],
+          "answer": 3,
+          "explanation": "Genesis 17 promises Abraham descendants and the land of Canaan and makes circumcision the sign. Jewish tradition calls the rite the covenant of Abraham our father.",
+          "ref": "Gen 17:10-11"
+        },
         {
           "id": "readings-jewish-why",
           "prompt": "Jubilees and Genesis Rabbah both tell of young Abram and his father's idols. What gap in Genesis do these stories fill?",
@@ -1112,12 +1222,12 @@
             "On the road to Canaan"
           ],
           "answer": 1,
-          "explanation": "Genesis 11:28 says only that Haran died before his father in Ur. Jubilees fills the gap: he died trying to save the idols from Abram's fire. Genesis Rabbah gives a different fire, Nimrod's furnace.",
+          "explanation": "Genesis 11:28 says only that Haran died before his father in Ur. Jubilees fills the gap: he died trying to save the idols from Abram's fire. Genesis Rabbah gives a different fire, the furnace of King Nimrod.",
           "ref": "Gen 11:28"
         },
         {
           "id": "readings-jewish-isaac",
-          "prompt": "Josephus makes Isaac twenty-five and some rabbis thirty-seven. What does a grown Isaac change in the reading of Genesis 22?",
+          "prompt": "Josephus makes Isaac twenty-five and the midrash thirty-seven. What does a grown Isaac change in the reading of Genesis 22?",
           "choices": [
             "Nothing: the story is the same",
             "Isaac could have resisted, so he becomes a willing partner in the test",
@@ -1132,17 +1242,22 @@
     },
     {
       "id": "readings-new-testament",
-      "lens": "biblical",
+      "lens": "historical",
       "title": "The father of all who believe",
       "body": [
-        "The first followers of Jesus were Jews, and they called Abraham their father as other Jews did. The argument that split them was over who else could. When Gentiles began joining the churches, some teachers said they must first be circumcised, as Abraham was. Paul said no, and Abraham was his chief witness.",
-        "In Romans 4 Paul looks at the order of events in Genesis. Abram believed God and it was credited to him as righteousness in chapter 15. He was circumcised in chapter 17, years later. So, Paul argues, the trust came first and the sign after. That makes Abraham father of the uncircumcised who believe, and father too of the circumcised who walk in the same faith.",
-        "Galatians makes the same move with sharper edges. Paul quotes the first promise, that all nations will be blessed through Abraham, and calls it the gospel told in advance. Later in the letter he reads Sarah and Hagar as two covenants, a reading he himself calls an allegory. It is Paul's own reading; Jewish and Muslim tradition tell Hagar's story differently. For Paul, anyone who belongs to Christ is Abraham's seed and heir.",
-        "James reads the same verse from the other side. Abraham believed God, James agrees, but his faith was made complete when he offered Isaac on the altar. Readers have argued for centuries over whether Paul and James clash. Luther found James hard to square with Paul; Calvin read the two as answering different questions, how a person is made right and how true faith shows itself.",
-        "Hebrews 11 gives Abraham the longest entry in its roll call of faith. It praises him for setting out without knowing where he was going, for living in tents in the land he was promised, and for the binding. Then it adds a reason Genesis does not give: Abraham reasoned that God could raise the dead.",
-        "Stephen, on trial in Acts 7, begins his speech with Abraham and makes a pointed observation. God appeared to Abraham in Mesopotamia, far from any temple, and gave him not even a foot of ground in the land. For Stephen the story shows a God who goes with his people wherever they are."
+        "The first followers of Jesus were Jews, and they called Abraham their father as other Jews did. The Gospels already argue over what that means. John the Baptist warns his hearers against relying on descent, since God can raise up children for Abraham from stones. Matthew opens by calling Jesus the son of Abraham.",
+        "The sharpest scene is in John 8. Jesus tells opponents who claim Abraham as father that Abraham's children would do what Abraham did. He says Abraham rejoiced to see his day, and then: before Abraham was born, I am. Christians read that as a claim to be greater than Abraham. The chapter has a painful history. Its hard words about Jesus' opponents were later used against Jews as a people, a use the Catholic Church and many other churches now reject.",
+        "When Gentiles began joining the churches, some teachers said they must first be circumcised, as Abraham was. Paul said no, and Abraham was his chief witness. In Romans 4 he looks at the order of events in Genesis. Abram's faith was credited as righteousness in chapter 15, and he was circumcised in chapter 17, years later. So, Paul argues, Abraham is father of the uncircumcised who believe, and father too of the circumcised who walk in the same faith.",
+        "Galatians makes the same move with sharper edges. Paul quotes the promise that all nations will be blessed through Abraham and calls it the gospel told in advance. He argues that the promises were made to Abraham's seed, a single heir, who is Christ, so that anyone who belongs to Christ is Abraham's seed too. Later he reads Sarah and Hagar as two covenants, a reading he himself calls an allegory. Jewish and Muslim tradition tell Hagar's story differently.",
+        "James reads Genesis 15 from the other side. Abraham believed God, James agrees, but his faith was made complete when he offered Isaac on the altar. Christians have long differed over how Paul and James fit. Luther found James hard to square with Paul. Calvin read them as answering different questions. Catholic and Orthodox teaching, followed by most of the world's Christians, holds that faith and works belong together in being made right with God, and reads the two writers as agreeing.",
+        "Hebrews 11 gives Abraham the longest entry in its roll call of faith. It praises him for setting out without knowing where he was going, for living in tents in the land he was promised, and for the binding. Then it adds a reason Genesis does not give: Abraham reasoned that God could raise the dead. Stephen, in Acts 7, notes that God gave Abraham no ground of his own in the land, not even a foot."
       ],
       "quotes": [
+        {
+          "ref": "John 8:56-58",
+          "translation": "BSB",
+          "text": "Your father Abraham rejoiced that he would see My day. He saw it and was glad.” Then the Jews said to Him, “You are not yet fifty years old, and You have seen Abraham?” “Truly, truly, I tell you,” Jesus declared, “before Abraham was born, I am!”"
+        },
         {
           "ref": "Rom 4:10-11",
           "translation": "BSB",
@@ -1152,23 +1267,33 @@
           "ref": "Jas 2:21-22",
           "translation": "BSB",
           "text": "Was not our father Abraham justified by what he did when he offered his son Isaac on the altar? You see that his faith was working with his actions, and his faith was perfected by what he did."
-        },
-        {
-          "ref": "Heb 11:17-19",
-          "translation": "BSB",
-          "text": "By faith Abraham, when he was tested, offered up Isaac on the altar. He who had received the promises was ready to offer his one and only son, even though God had said to him, “Through Isaac your offspring will be reckoned.” Abraham reasoned that God could raise the dead, and in a sense, he did receive Isaac back from death."
         }
       ],
       "claims": [
+        {
+          "text": "John the Baptist says God can raise up children for Abraham from stones, and Matthew opens by calling Jesus the son of Abraham.",
+          "certainty": "scripture",
+          "refs": ["Matt 3:9", "Matt 1:1"]
+        },
+        {
+          "text": "In John 8 Jesus says Abraham's children would do the works of Abraham, that Abraham rejoiced to see his day, and that before Abraham was born, I am.",
+          "certainty": "scripture",
+          "refs": ["John 8:39", "John 8:56-58"]
+        },
+        {
+          "text": "The Second Vatican Council taught that Jews should not be presented as rejected or accursed by God on the basis of the Scriptures.",
+          "certainty": "consensus",
+          "sources": ["nostra-aetate"]
+        },
         {
           "text": "Paul argues that Abraham's faith was credited as righteousness before he was circumcised, so he is father of all who believe.",
           "certainty": "scripture",
           "refs": ["Rom 4:9-12"]
         },
         {
-          "text": "Paul calls the promise that all nations would be blessed through Abraham the gospel told in advance, and calls those who belong to Christ Abraham's seed.",
+          "text": "Paul calls the promise that all nations would be blessed through Abraham the gospel told in advance, says the promised seed is Christ, and calls those who belong to Christ Abraham's seed.",
           "certainty": "scripture",
-          "refs": ["Gal 3:8", "Gal 3:29"]
+          "refs": ["Gal 3:8", "Gal 3:16", "Gal 3:29"]
         },
         {
           "text": "Paul reads Hagar and Sarah as two covenants and calls this an allegory.",
@@ -1176,7 +1301,7 @@
           "refs": ["Gal 4:22-26"]
         },
         {
-          "text": "Whether James 2 contradicts Paul on faith and works has long been argued.",
+          "text": "How James 2 and Paul fit together on faith and works has long been argued among Christians.",
           "certainty": "debated",
           "sources": ["wikipedia-epistle-of-james"],
           "positions": [
@@ -1187,8 +1312,16 @@
             },
             {
               "label": "Two different questions",
-              "text": "John Calvin read James as describing how true faith shows itself in deeds, not as denying that faith alone makes a person right with God.",
+              "text": "John Calvin read James as describing how true faith shows itself in deeds, and Paul as describing how a person is made right with God.",
               "sources": ["calvin-james-2"]
+            },
+            {
+              "label": "Faith and works together",
+              "text": "Catholic teaching, set out at the Council of Trent, and Orthodox teaching hold that faith and works belong together in being made right with God, and read James and Paul as agreeing.",
+              "sources": [
+                "council-of-trent-session-6",
+                "wikipedia-justification-theology"
+              ]
             }
           ]
         },
@@ -1217,27 +1350,46 @@
         {
           "kind": "pull",
           "after": 2,
-          "text": "He is the father of us all.",
-          "by": "Paul, Romans 4:16"
+          "text": "Before Abraham was born, I am!",
+          "by": "Jesus, John 8:58"
         },
         {
-          "kind": "figure",
+          "kind": "pull",
           "after": 3,
-          "layout": "wide",
-          "art": {
-            "brief": "Myrtle sketch: Abraham's camp of goat-hair tents on a stony hillside at dusk, with a distant walled town on the ridge he never owns."
-          },
-          "caption": "Hebrews pictures Abraham living in tents in the promised land, a stranger in a foreign country, looking for a city God would build."
+          "text": "He is the father of us all.",
+          "by": "Paul, Romans 4:16"
         },
         {
           "kind": "fact",
           "after": 5,
           "title": "Abraham's side",
-          "text": "In Jesus' parable of the rich man and Lazarus, the poor man dies and the angels carry him to Abraham's side, the bosom of Abraham in older English. The picture of Abraham welcoming the faithful dead became a common image in Jewish and Christian art.",
+          "text": "In Jesus' parable of the rich man and Lazarus (Luke 16:22), the poor man dies and the angels carry him to Abraham's side, the bosom of Abraham in older English. The phrase was a Jewish way of speaking of the rest of the faithful dead. The picture of Abraham holding souls in his lap became common in Christian art.",
           "sources": ["wikipedia-bosom-of-abraham"]
+        },
+        {
+          "kind": "figure",
+          "after": 6,
+          "layout": "wide",
+          "art": {
+            "brief": "Myrtle sketch: Abraham's camp of goat-hair tents on a stony hillside at dusk, with a distant walled town on the ridge he never owns."
+          },
+          "caption": "Hebrews pictures Abraham living in tents in the promised land, a stranger in a foreign country, looking for a city God would build."
         }
       ],
       "questions": [
+        {
+          "id": "readings-new-testament-seed",
+          "prompt": "In Galatians 3:16, who does Paul say is the 'seed' to whom the promises were made?",
+          "choices": [
+            "Isaac",
+            "The people of Israel",
+            "Christ",
+            "All the nations"
+          ],
+          "answer": 2,
+          "explanation": "Paul reads the word seed as one heir, Christ, and then says that all who belong to Christ are Abraham's seed too. It is Paul's reading; Jewish readers take the seed as Abraham's descendants through Isaac and Jacob.",
+          "ref": "Gal 3:16"
+        },
         {
           "id": "readings-new-testament-order",
           "prompt": "Paul's case in Romans 4 rests on an order of events in Genesis. Which one?",
@@ -1268,7 +1420,7 @@
           "id": "readings-new-testament-hebrews",
           "prompt": "What does Hebrews 11 add to Genesis 22 that Genesis itself does not say?",
           "choices": [
-            "That the ram was a gift from Melchizedek",
+            "That an angel brought the ram down from heaven",
             "That Abraham reasoned God could raise the dead",
             "That Sarah went with them to Moriah",
             "That Isaac was thirty-seven"
@@ -1276,32 +1428,19 @@
           "answer": 1,
           "explanation": "Genesis records what Abraham did. Hebrews gives his reasoning: God had promised offspring through Isaac, so God could raise him from death.",
           "ref": "Heb 11:17-19"
-        },
-        {
-          "id": "readings-new-testament-stephen",
-          "prompt": "Stephen says God gave Abraham 'not even a foot of ground' in the land. What does Genesis say Abraham did own there?",
-          "choices": [
-            "The city of Hebron",
-            "The well at Beersheba only",
-            "A field and cave he bought at Machpelah, as a grave",
-            "Nothing at all"
-          ],
-          "answer": 2,
-          "explanation": "Stephen's point is that the land itself stayed a promise. The one piece Abraham held was a burial place, bought at full price for Sarah's grave.",
-          "ref": "Acts 7:5; Gen 23:17-20"
         }
       ]
     },
     {
       "id": "readings-ibrahim",
-      "lens": "impact",
+      "lens": "historical",
       "title": "Ibrahim, the friend of God",
       "body": [
-        "In the Qur'an Abraham is Ibrahim, a prophet, and one sura bears his name. The Qur'an tells his life in scenes spread across many suras rather than one long story, and each scene teaches. It calls him a hanif, an upright man who turned from idols to the one God, and it gives him a title that names a city today: Khalil Allah, the friend of God.",
-        "One scene is set under the night sky. Ibrahim sees a star and says, this is my Lord; it sets. Then the moon, then the sun, and each one goes down. He turns from all of them to the One who made them.",
-        "In another he breaks his people's idols, all but the chief one, and tells them to go and ask it who did this. They throw him into a fire, and God says: O fire, be coolness and peace for Abraham. Readers who know Genesis Rabbah will hear the idol shop and Nimrod's furnace in it. The two stories grew up side by side.",
-        "Ibrahim's family story in Islam runs through Mecca. Muslims hold that he settled Hagar, called Hajar, and the baby Ismail in a dry valley. Hajar ran seven times between the hills of Safa and Marwa looking for water until a spring, Zamzam, broke out at the child's feet. Later Ibrahim and Ismail raised the foundations of the House, the Kaaba.",
-        "Pilgrims on the Hajj walk in those steps. They pass seven times between Safa and Marwa, drink from Zamzam and pray at the Station of Ibrahim beside the Kaaba. In 2026 about 1.7 million made the pilgrimage. At the feast of Eid al-Adha, Muslims everywhere sacrifice an animal to remember Ibrahim and his son.",
+        "In the Qur'an Abraham is Ibrahim, a prophet, and one sura bears his name. The Qur'an tells his life in scenes spread across many suras, and each scene teaches. It calls him a hanif, an upright man who turned from idols to the one God, and it says God took him as a friend. Muslims call him Khalil Allah, the friend of God. Islam does not see itself as beginning with him. It understands itself as the religion he already followed.",
+        "One scene is set under the night sky. Ibrahim sees a star and says, this is my Lord; it sets. Then the moon, then the sun, and each one goes down. He turns his face to the One who made the heavens and the earth. Some Muslim commentators read this as a young man's search. Many others hold that a prophet never worshiped anything but God, and that Ibrahim was arguing with his people in their own terms.",
+        "In another scene he breaks his people's idols, all but the chief one, and tells them to ask it who did this. They throw him into a fire, and God says: O fire, be coolness and peace for Abraham. Jewish midrash told of the smashed idols and the furnace centuries earlier. Muslims receive the Qur'an's account as revelation. Historians see one story shared across the late ancient Near East.",
+        "Ibrahim's family story in Islam runs through Mecca. The Qur'an has him settle some of his family in a valley without crops, beside God's House. The hadith, the collected reports of Muhammad's words, name the mother Hajar, who is not named in the Qur'an. They tell how she ran seven times between the hills of Safa and Marwa looking for water until a spring, Zamzam, broke out beside the child Ismail. Later, the Qur'an says, Ibrahim and Ismail raised the foundations of the House, the Kaaba.",
+        "Pilgrims on the Hajj walk in those steps. They pass seven times between Safa and Marwa, drink from Zamzam and pray at the Station of Ibrahim beside the Kaaba. In 2023 about 1.8 million people made the pilgrimage. At the feast of Eid al-Adha, Muslims who are able sacrifice an animal, or pay for one to be given to the poor, to remember Ibrahim and his son.",
         "The sacrifice itself is told in sura 37, and the Qur'an does not name the son. Early Muslim scholars argued it both ways, and al-Tabari reports both views. Most Muslims today hold that it was Ismail. Below, the three faiths tell that moment, each in its own terms."
       ],
       "quotes": [],
@@ -1312,7 +1451,7 @@
           "sources": ["wikipedia-abraham-in-islam"]
         },
         {
-          "text": "The Qur'an says God took Abraham as a friend; Hebron's Arabic name, al-Khalil, comes from that title.",
+          "text": "The Qur'an says God took Abraham as a friend (4:125); Muslims call him Khalil Allah, the friend of God, and Hebron's Arabic name, al-Khalil, comes from that title.",
           "certainty": "consensus",
           "sources": ["quran-pickthall", "wikipedia-hebron"]
         },
@@ -1323,7 +1462,7 @@
         },
         {
           "text": "Muslims believe Abraham and Ishmael built the Kaaba; the Qur'an says they raised the foundations of the House.",
-          "certainty": "consensus",
+          "certainty": "tradition",
           "sources": [
             "wikipedia-abraham-in-islam",
             "quran-pickthall",
@@ -1331,7 +1470,7 @@
           ]
         },
         {
-          "text": "Hajj pilgrims walk between Safa and Marwa, remembering Hagar's search for water, and pray at the Place of Abraham; about 1.7 million made the Hajj in 2026.",
+          "text": "Hajj pilgrims walk between Safa and Marwa, remembering Hagar's search for water, and pray at the Place of Abraham; about 1.8 million people made the Hajj in 2023.",
           "certainty": "consensus",
           "sources": ["wikipedia-hajj", "wikipedia-zamzam-well"]
         },
@@ -1342,8 +1481,26 @@
         },
         {
           "text": "Eid al-Adha remembers Ibrahim's willingness to sacrifice his son.",
-          "certainty": "consensus",
+          "certainty": "tradition",
           "sources": ["wikipedia-eid-al-adha"]
+        },
+        {
+          "text": "Hajar is not named in the Qur'an; her search for water between Safa and Marwa is told in the hadith.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-hagar-in-islam", "wikipedia-zamzam-well"]
+        },
+        {
+          "text": "Muslim commentators differ on the star, moon and sun scene: some read it as Ibrahim's own search, and many hold that he never worshiped them and was arguing with his people.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-abraham-in-islam"]
+        },
+        {
+          "text": "The story of Abraham breaking idols and surviving a furnace is told in Jewish midrash (Genesis Rabbah 38:13), compiled before the Qur'an.",
+          "certainty": "consensus",
+          "sources": [
+            "sefaria-genesis-rabbah-38-13",
+            "wikipedia-genesis-rabbah"
+          ]
         }
       ],
       "ideas": [],
@@ -1354,10 +1511,10 @@
         {
           "kind": "primary",
           "after": 1,
-          "cite": "Qur'an 6:76-79",
+          "cite": "Qur'an 6:76-78",
           "edition": "tr. Marmaduke Pickthall, The Meaning of the Glorious Koran (1930)",
           "text": "When the night grew dark upon him he beheld a star. He said: This is my Lord. But when it set, he said: I love not things that set. And when he saw the moon uprising, he exclaimed: This is my Lord. But when it set, he said: Unless my Lord guide me, I surely shall become one of the folk who are astray. And when he saw the sun uprising, he cried: This is my Lord! This is greater! And when it set he exclaimed: O my people! Lo! I am free from all that ye associate (with Him).",
-          "note": "Jubilees also has Abram watching the stars at night and deciding they are all in God's hand. Here the lesson is drawn by Ibrahim aloud, for his people to hear.",
+          "note": "In the next verse Ibrahim turns his face to the One who made the heavens and the earth. Jubilees also has Abram watching the stars at night and deciding they are all in God's hand.",
           "sources": ["quran-pickthall", "jubilees-charles-1913"]
         },
         {
@@ -1367,7 +1524,7 @@
           "art": {
             "brief": "Myrtle sketch: a young mother running between two low rocky hills under a hard sun, a water skin in her hand, a baby lying in the shade of a thorn bush behind her."
           },
-          "caption": "Hajar's search for water between Safa and Marwa, remembered by every pilgrim on the Hajj."
+          "caption": "Hajar's search for water between Safa and Marwa, told in the hadith and remembered by every pilgrim on the Hajj."
         },
         {
           "kind": "pull",
@@ -1388,7 +1545,7 @@
       "views": [
         {
           "tradition": "Judaism",
-          "text": "The Akedah, the binding of Isaac: “your only son Isaac, whom you love.” The rabbis count it as the last and hardest of Abraham's ten tests, and many make Isaac a grown man who went willingly. Read on Rosh Hashanah, it is remembered as the moment the father and son both held faith.",
+          "text": "The binding of Isaac: “your only son Isaac, whom you love.” The rabbis count it among the hardest of Abraham's ten tests, and many make Isaac a grown man who went willingly. It is read on Rosh Hashanah, when the prayers ask God to remember the binding for the good of Isaac's children.",
           "sources": [
             "wikipedia-binding-of-isaac",
             "sefaria-pirkei-avot-5-3",
@@ -1401,7 +1558,7 @@
           "sources": [
             "wikipedia-binding-of-isaac",
             "wikipedia-hebrews-11",
-            "wikipedia-sacrifice-of-isaac-caravaggio"
+            "wikipedia-typology-theology"
           ]
         },
         {
@@ -1430,7 +1587,7 @@
         },
         {
           "id": "readings-ibrahim-hajj",
-          "prompt": "Which Hajj rite remembers Hagar rather than Abraham himself?",
+          "prompt": "Which Hajj rite remembers Hajar's search for water?",
           "choices": [
             "Praying at the Station of Ibrahim",
             "Walking seven times between Safa and Marwa",
@@ -1438,7 +1595,7 @@
             "The sacrifice at Eid al-Adha"
           ],
           "answer": 1,
-          "explanation": "Pilgrims retrace Hajar's search for water between the two hills. Genesis has its own version of her thirst in the wilderness of Beersheba, ending with a well.",
+          "explanation": "Pilgrims retrace Hajar's search between the two hills, a story told in the hadith. Genesis has its own account of her thirst in the wilderness of Beersheba, ending with a well.",
           "ref": "Gen 21:14-19"
         },
         {
@@ -1451,156 +1608,8 @@
             "The idols are buried at Bethel"
           ],
           "answer": 0,
-          "explanation": "In both, Abraham spares the biggest idol and tells his accusers to ask it. Both grow from the Bible's brief note that Terah served other gods.",
+          "explanation": "In both, Abraham spares the biggest idol and tells his accusers to ask it. The midrash is the older of the two by some centuries. Muslims receive the Qur'an's account as revelation.",
           "ref": "Josh 24:2"
-        }
-      ]
-    },
-    {
-      "id": "legacy-hebron",
-      "lens": "geographical",
-      "title": "Two sons at one grave",
-      "body": [
-        "Abraham was promised a whole land and owned one piece of it: a field with a cave, bought at full price to bury Sarah. He paid four hundred shekels of silver, weighed out in front of witnesses. When he died, Isaac and Ishmael buried him there together. It is the last time Genesis shows the two brothers side by side.",
-        "The site honoured as that cave stands in Hebron, in the hills of the southern West Bank. Between 31 and 4 BC Herod the Great built a great walled enclosure over it, and his walls of huge fitted stone still stand. Under Byzantine rule a church went up inside. It became a mosque, then a church again under the Crusaders, and in 1188 Saladin made it a mosque once more.",
-        "Under the Mamluks, Jews were barred from the building. They could climb only part of a stair along the outside wall, at last as far as the seventh step, and pray there. After Israel took Hebron in 1967, the stair was removed.",
-        "The city carries wounds from both sides. In 1929 Arab rioters killed some 64 to 67 Jews in Hebron. In February 1994 an Israeli settler, Baruch Goldstein, opened fire on Muslims at dawn prayer in the Ibrahimi Mosque and killed 29. After the massacre the building was divided, with most of it a mosque under the Muslim waqf and a smaller part a synagogue.",
-        "The city is split too. Under a 1997 agreement, Hebron has two parts: H1, governed by the Palestinian Authority, and H2, the old centre around the cave, under Israeli control. In 2017 UNESCO listed Hebron's old town as a World Heritage Site and placed it on its list of sites in danger.",
-        "It is a hard place to end the story of a man promised to be a blessing to all the families of the earth. It is also the one place where his two sons stood together. Today Jews and Muslims pray at the tomb of the same father, a few metres apart, through a wall."
-      ],
-      "quotes": [
-        {
-          "ref": "Gen 25:9-10",
-          "translation": "BSB",
-          "text": "His sons Isaac and Ishmael buried him in the cave of Machpelah near Mamre, in the field of Ephron son of Zohar the Hittite. This was the field that Abraham had bought from the Hittites. Abraham was buried there with his wife Sarah."
-        }
-      ],
-      "claims": [
-        {
-          "text": "Abraham bought the field and cave of Machpelah for four hundred shekels of silver.",
-          "certainty": "scripture",
-          "refs": ["Gen 23:16-19"]
-        },
-        {
-          "text": "Isaac and Ishmael buried Abraham in the cave of Machpelah.",
-          "certainty": "scripture",
-          "refs": ["Gen 25:9"]
-        },
-        {
-          "text": "Herod the Great built the enclosure over the traditional cave between 31 and 4 BC; the Byzantines built a church there, the Crusaders made it a church, and Saladin made it a mosque again in 1188.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-cave-of-the-patriarchs"]
-        },
-        {
-          "text": "The Mamluks barred Jews from the site, letting them climb only to the fifth and later the seventh step; after the Six-Day War the stair was destroyed.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-cave-of-the-patriarchs"]
-        },
-        {
-          "text": "In 1929 Arab rioters killed some 64 to 67 Jews in Hebron.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-hebron"]
-        },
-        {
-          "text": "In February 1994 Baruch Goldstein killed 29 Palestinian Muslims at prayer in the Ibrahimi Mosque.",
-          "certainty": "consensus",
-          "sources": [
-            "wikipedia-cave-of-the-patriarchs-massacre",
-            "wikipedia-cave-of-the-patriarchs"
-          ]
-        },
-        {
-          "text": "The waqf controls most of the building; part of it is a synagogue.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-cave-of-the-patriarchs"]
-        },
-        {
-          "text": "The 1997 Hebron Protocol divided the city into H1, governed by the Palestinian Authority, and H2, under Israeli control.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-hebron-protocol", "wikipedia-hebron"]
-        },
-        {
-          "text": "UNESCO inscribed Hebron's old town as a World Heritage Site in 2017 and listed it as in danger.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-hebron"]
-        }
-      ],
-      "place": "hebron",
-      "art": {
-        "brief": "The Herodian enclosure over the Cave of the Patriarchs in Hebron in late afternoon light: huge fitted stone blocks, the later minarets above, the old town's roofs around it."
-      },
-      "inserts": [
-        {
-          "kind": "figure",
-          "after": 1,
-          "layout": "wide",
-          "art": {
-            "brief": "Photo of the Cave of the Patriarchs, Hebron: the long Herodian wall of huge fitted blocks with pilasters, minarets above, seen from the street below."
-          },
-          "caption": "Herod's enclosure over the traditional Cave of Machpelah. Its walls have stood for two thousand years."
-        },
-        {
-          "kind": "fact",
-          "after": 2,
-          "title": "The Friend's city",
-          "text": "Hebron's Arabic name is al-Khalil, from the Qur'an's title for Abraham, Khalil al-Rahman, the friend of the Merciful. The Bible gives him the same title: Isaiah and James both call Abraham God's friend.",
-          "sources": ["wikipedia-hebron"]
-        },
-        {
-          "kind": "pull",
-          "after": 4,
-          "text": "I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead.",
-          "by": "Abraham to the Hittites, Genesis 23:4"
-        },
-        {
-          "kind": "figure",
-          "after": 6,
-          "layout": "side",
-          "art": {
-            "brief": "Photo inside the Ibrahimi Mosque: the cenotaph of Abraham, a tall draped monument behind a grille, under a stone arch."
-          },
-          "caption": "The cenotaph of Abraham inside the building. The cave itself lies below and is closed to visitors."
-        }
-      ],
-      "questions": [
-        {
-          "id": "legacy-hebron-sons",
-          "prompt": "Who buried Abraham, according to Genesis, and why does it matter to the story of three faiths?",
-          "choices": [
-            "Isaac alone, the son of the promise",
-            "Isaac and Ishmael together, the fathers of two peoples",
-            "Jacob and Esau, his grandsons",
-            "Lot and his household"
-          ],
-          "answer": 1,
-          "explanation": "Genesis 25:9 has Isaac and Ishmael bury him side by side. Jewish tradition traces its line through Isaac, Muslim tradition honours Ismail, and both meet at the one grave.",
-          "ref": "Gen 25:9"
-        },
-        {
-          "id": "legacy-hebron-herod",
-          "prompt": "What is the oldest standing part of the building over the traditional cave?",
-          "choices": [
-            "A Crusader church",
-            "Herod's walled enclosure",
-            "A Mamluk minaret",
-            "An Ottoman gate"
-          ],
-          "answer": 1,
-          "explanation": "Herod the Great built the great stone enclosure between 31 and 4 BC. Churches and mosques were later built inside it, and its walls still stand.",
-          "ref": "Gen 23:19"
-        },
-        {
-          "id": "legacy-hebron-name",
-          "prompt": "Hebron's Arabic name, al-Khalil, honours Abraham as what?",
-          "choices": [
-            "The father of nations",
-            "The friend of God",
-            "The first builder",
-            "The wanderer"
-          ],
-          "answer": 1,
-          "explanation": "Al-Khalil comes from Khalil al-Rahman, friend of the Merciful. Isaiah 41:8 and James 2:23 use the same title.",
-          "ref": "Isa 41:8; Jas 2:23"
         }
       ]
     },
@@ -1609,15 +1618,15 @@
       "lens": "impact",
       "title": "A knife held in the air",
       "body": [
-        "Artists have painted Abraham at his tent door with three visitors, on the long road from Ur, and with Hagar in the desert. The scene they came back to most is the one on the mountain. It has all a painter could want: an old man, a raised knife, a bound son, an angel, a ram in a thicket, and a moment that stops just in time.",
+        "Artists have painted Abraham at his tent door with three visitors and with Hagar in the desert. The scene they came back to most is the one on the mountain: an old man, a raised knife, a bound son, an angel and a ram in a thicket.",
         "Among the oldest pictures that survive are Jewish. At Dura-Europos, a garrison town on the Euphrates, a synagogue was painted with Bible scenes about the year 244, the binding among them, above the niche where the Torah scroll was kept. Three centuries later two craftsmen laid the same scene in a synagogue floor at Beth Alpha.",
-        "In 1401 Florence held a contest for new bronze doors on its Baptistery, and the set subject was the binding. Ghiberti won; his rival Brunelleschi went off to Rome. Two centuries on, Caravaggio and Rembrandt painted the moment the angel stops the knife. Muslim painters showed Ibrahim and Ismail, the son calm, the angel bringing the ram.",
-        "Modern artists turned the story toward their own griefs. In 1978 Kent State University asked George Segal for a memorial to four students shot by the National Guard. He made Abraham standing over Isaac with a knife. The university said no, and the bronze went to Princeton. Wilfred Owen, a soldier-poet of the First World War, had already written a darker ending."
+        "In 1401 Florence held a contest for new bronze doors on its Baptistery, and the set subject was the binding. Ghiberti won; his rival Brunelleschi went off to Rome. Two centuries on, Caravaggio and Rembrandt painted the moment the angel stops the knife, and Persian painters showed Ibrahim and Ismail with the angel bringing the ram.",
+        "Modern artists turned the story toward their own griefs. In 1978 Kent State University asked George Segal for a memorial to four students shot by the National Guard. He made Abraham standing over Isaac with a knife. The university said no, and the bronze went to Princeton. Wilfred Owen, a soldier-poet of the First World War, had retold the story in 1918 with the ending changed. In his poem the old man refuses the ram."
       ],
       "quotes": [],
       "claims": [
         {
-          "text": "The Dura-Europos synagogue was finished about 244, has a scene of the sacrifice of Isaac above the Torah niche, and was buried in 256 as part of the town's defences; its remains are in the National Museum of Damascus.",
+          "text": "The Dura-Europos synagogue was finished about 244, has a scene of the sacrifice of Isaac above the Torah niche, and was buried in 256 as part of the town's defenses; its remains are in the National Museum of Damascus.",
           "certainty": "consensus",
           "sources": ["wikipedia-dura-europos-synagogue"]
         },
@@ -1728,7 +1737,7 @@
         {
           "kind": "pull",
           "after": 4,
-          "text": "But the old man would not so, but slew his son, And half the seed of Europe, one by one.",
+          "text": "But the old man would not so, but slew his son, / And half the seed of Europe, one by one.",
           "by": "Wilfred Owen, The Parable of the Old Man and the Young (1918)"
         }
       ],
@@ -1751,11 +1760,11 @@
           "prompt": "Segal's Kent State sculpture shows Abraham with a knife over Isaac. Why does the ending of Genesis 22 matter to how it is read?",
           "choices": [
             "In Genesis, Isaac dies and the sculpture mourns him",
-            "In Genesis, Isaac is spared, so the sculpture can be read as a plea to stop",
             "Genesis has no knife in it",
+            "In Genesis, Isaac is spared, so the sculpture can be read as a plea to stop",
             "Genesis ends before Abraham reaches the mountain"
           ],
-          "answer": 1,
+          "answer": 2,
           "explanation": "The angel stops Abraham and a ram is offered instead. Segal pointed to that ending; Owen's poem reverses it to accuse a generation that did not stop.",
           "ref": "Gen 22:11-13"
         }
@@ -1766,8 +1775,7 @@
       "lens": "historical",
       "title": "Abraham through time",
       "body": [
-        "Abraham's own life cannot be dated, but his story has had a long life since. It was retold by Jewish writers before Jesus, argued over by Paul, given a voice by Josephus, painted in a synagogue on the Euphrates, honoured in the Qur'an, and built over, fought over and prayed over at Hebron.",
-        "Follow it in order below, from the road out of Haran to today. Notice how often the story is told again, not only remembered: each age added a scene, a speech or a picture of its own."
+        "Abraham's own life cannot be dated, and the first two entries below are placed by one reading of the Bible's own numbers. The rest can be dated from outside. They follow the story as later ages retold it, from Jubilees to the present."
       ],
       "quotes": [],
       "claims": [],
@@ -1783,7 +1791,7 @@
             "refs": ["Gen 12:4"]
           },
           {
-            "year": -1850,
+            "year": -1838,
             "when": "Date debated",
             "title": "A grave at Machpelah",
             "text": "Abraham buys the cave at Hebron to bury Sarah. Isaac and Ishmael later bury him there too.",
@@ -1800,9 +1808,9 @@
           },
           {
             "year": -18,
-            "when": "31 to 4 BC",
-            "title": "Herod builds over the cave",
-            "text": "Herod the Great raises a great stone enclosure over the traditional cave at Hebron. Its walls still stand.",
+            "when": "Late 1st century BC",
+            "title": "A wall around the cave",
+            "text": "A great stone enclosure goes up over the traditional cave at Hebron. It is generally credited to Herod the Great, on the evidence of its masonry. Its walls still stand.",
             "certainty": "consensus",
             "sources": ["wikipedia-cave-of-the-patriarchs"]
           },
@@ -1859,7 +1867,7 @@
             "year": 1965,
             "when": "1965",
             "title": "Nostra Aetate",
-            "text": "The Second Vatican Council speaks of the Church's bond with Abraham's stock, and of Muslims, whose faith takes pleasure in linking itself with Abraham.",
+            "text": "The Second Vatican Council speaks of the Church's bond with Abraham's stock, and of Muslims, who link their faith with Abraham. It rejects the charge that Jews are accursed by God.",
             "certainty": "consensus",
             "sources": ["nostra-aetate"]
           },
@@ -1878,15 +1886,15 @@
             "year": 2023,
             "when": "2023",
             "title": "The Abrahamic Family House",
-            "text": "In Abu Dhabi a mosque, a church and a synagogue open side by side on one site, named for the father the three faiths share.",
+            "text": "In Abu Dhabi a mosque, a church and a synagogue open side by side on one site named for Abraham.",
             "certainty": "consensus",
             "sources": ["wikipedia-abrahamic-family-house"]
           },
           {
             "year": 2026,
             "when": "Today",
-            "title": "Father to billions",
-            "text": "Jews, Christians and Muslims, billions of people between them, still call Abraham their father in faith.",
+            "title": "Still claimed",
+            "text": "Jews, Christians and Muslims each still call Abraham father, and each means something different by it.",
             "certainty": "consensus",
             "sources": ["wikipedia-abrahamic-religions"]
           }
@@ -1916,7 +1924,7 @@
             "Only one tradition kept it"
           ],
           "answer": 1,
-          "explanation": "Jubilees added the burning of the idols, Josephus a speech for Isaac, the Qur'an the Kaaba, and artists the binding in bronze and paint. Even within the Bible, Nehemiah 9 retells the call.",
+          "explanation": "Jubilees added the burning of the idols, Josephus a speech for Isaac, and the Qur'an the Kaaba. Even within the Bible, Nehemiah 9 retells the call.",
           "ref": "Neh 9:7-8"
         }
       ]
@@ -1926,12 +1934,10 @@
       "lens": "impact",
       "title": "Who was Abraham?",
       "body": [
-        "This dive began with a question: who was Abraham, and why do three faiths still claim him? After the story, the world, the readings and the legacy, here is the honest answer, in two parts.",
-        "First, what history can say. No inscription, tablet or tomb outside the Bible names him. Scholars disagree about whether the stories keep memories of a real world in the second millennium BC, or were shaped much later, in the time of Israel's kings and the exile. Archaeology shows that Ur and Haran were real cities and that families moved with their flocks between them. It cannot show that one man named Abram made that walk.",
-        "Second, what the texts can say, and here the answer is clearer. Genesis already makes him more than one man. He is given a new name, father of many nations, and his family is wide: Isaac, Ishmael, the sons of Keturah, and the peoples who came from them. Each faith took one line of that family as its own, and kept the others in view.",
-        "Jews call him Avraham Avinu, father of a people bound to God by covenant through Isaac and Jacob. Christians, following Paul, call him the father of all who believe. Muslims honour Ibrahim the upright, whose religion the Qur'an calls its own, and whose son Ismail helped build the Kaaba. Each reading is told in its own scripture's words, and each stands without the others' agreement.",
-        "That shared father has become a meeting place in modern times. In 1965 the Catholic Church spoke of its bond with Abraham's stock and of Muslims who link their faith with him. In 2023 a mosque, a church and a synagogue opened side by side in Abu Dhabi, under his name.",
-        "So history cannot say for certain who Abraham was. The traditions can say why he matters. In each telling, he is the one who left the gods of his father to trust one God, and the first to hear that the blessing was meant for all the families of the earth. Three faiths claim him because each finds its own beginning in that walk out of Haran."
+        "History can say little about the man. No inscription, tablet or tomb outside the Bible names him. Ur and Haran were real cities, and herding clans moved along the Euphrates between town and steppe. Scholars differ on whether his stories keep memories of the second millennium BC or took shape between the late monarchy and the Persian period.",
+        "The three faiths share one point. In each tradition's telling, Abraham turned from his father's idols to the one God. From there they part. For Jews he is the father of a people bound to God by covenant, with circumcision as its sign and a land as its promise. For Christians he is the father of all who believe, and the promise to him is kept in Christ. For Muslims he is Ibrahim the upright, who submitted to God and raised the House at Mecca with his son.",
+        "The claims differ in kind as well. Jews trace descent from Abraham through Isaac and Jacob. Arab tradition traces descent through Ishmael, and Islam honors both sons as prophets. Christians claim him by faith and take no bloodline.",
+        "The three are often called the Abrahamic religions, and the name has helped bring them to one table. Some scholars, Jewish scholars among them, object to it. They argue that the word suggests a shared Abraham when each faith's Abraham is a different figure, and that each reading leaves little room for the other two."
       ],
       "quotes": [
         {
@@ -1947,7 +1953,7 @@
       ],
       "claims": [
         {
-          "text": "No source outside the Bible names Abraham, and scholars disagree about whether the patriarchal stories reflect a real second-millennium setting.",
+          "text": "No source outside the Bible names Abraham, and scholars disagree about whether the patriarchal stories reflect a real second-millennium setting or took shape between the late monarchy and the Persian period.",
           "certainty": "debated",
           "sources": ["wikipedia-patriarchal-age"],
           "positions": [
@@ -1979,19 +1985,18 @@
           "sources": ["wikipedia-abraham-in-islam"]
         },
         {
-          "text": "Nostra Aetate (1965) speaks of the bond between the Church and Abraham's stock, and of Muslims linking their faith with Abraham.",
+          "text": "Some scholars argue that the term Abrahamic religions can mislead, because it suggests a common ground in history and theology that does not hold up on closer study.",
           "certainty": "consensus",
-          "sources": ["nostra-aetate"]
+          "sources": ["wikipedia-abrahamic-religions"]
         },
         {
-          "text": "The Abrahamic Family House in Abu Dhabi, with a mosque, a church and a synagogue, opened in 2023.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-abrahamic-family-house"]
-        },
-        {
-          "text": "Abraham's sons by Keturah are listed in Genesis 25.",
-          "certainty": "scripture",
-          "refs": ["Gen 25:1-4"]
+          "text": "Jewish tradition traces descent from Abraham through Isaac and Jacob; Arab tradition traces descent through Ishmael, and Islam counts both Ishmael and Isaac as prophets; Paul counts all who believe as Abraham's children.",
+          "certainty": "tradition",
+          "refs": ["Rom 4:16"],
+          "sources": [
+            "wikipedia-abraham-in-islam",
+            "wikipedia-abrahamic-religions"
+          ]
         }
       ],
       "ideas": ["genesis/leave-your-country", "romans/abraham-believed"],
@@ -2006,20 +2011,7 @@
           "art": {
             "brief": "Myrtle sketch: two grown brothers, Isaac and Ishmael, standing together at the mouth of a rock-cut cave, heads bowed, a field and an oak behind them."
           },
-          "caption": "Isaac and Ishmael bury their father. Three faiths still meet at this grave."
-        },
-        {
-          "kind": "fact",
-          "after": 3,
-          "title": "Friend of God, three times",
-          "text": "Isaiah 41:8 has God call him Abraham My friend. James 2:23 says he was called a friend of God. The Qur'an says God chose Abraham for friend (4:125). One title, in three scriptures.",
-          "sources": ["quran-pickthall", "wikipedia-abraham-in-islam"]
-        },
-        {
-          "kind": "pull",
-          "after": 5,
-          "text": "It remembers the bond that spiritually ties the people of the New Covenant to Abraham's stock.",
-          "by": "Nostra Aetate 4 (Second Vatican Council, 1965)"
+          "caption": "Isaac and Ishmael bury their father, as Genesis 25:9 tells it."
         }
       ],
       "questions": [
@@ -2028,39 +2020,187 @@
           "prompt": "Which statement best fits what the evidence shows about Abraham as a historical person?",
           "choices": [
             "A tablet from Ur names him as a merchant",
-            "Archaeology shows his cities were real, but no outside source names him, and scholars disagree on when the stories took shape",
             "His tomb has been excavated and his bones identified",
-            "All scholars date him to 1900 BC"
+            "All scholars date him to 1900 BC",
+            "Archaeology shows his cities were real, but no outside source names him, and scholars disagree on when the stories took shape"
           ],
-          "answer": 1,
-          "explanation": "Ur and Haran are real places. No inscription names Abraham, and the setting of the stories is argued between an early second-millennium world and a later time of writing.",
+          "answer": 3,
+          "explanation": "Ur and Haran are real places. No inscription names Abraham, and scholars place the shaping of his stories anywhere from the second millennium BC to the Persian period.",
           "ref": "Gen 11:31"
         },
         {
           "id": "legacy-father-of-many-lines",
-          "prompt": "Genesis calls Abraham a father of many nations. How does each faith trace its line to him?",
+          "prompt": "How does each faith relate itself to Abraham?",
           "choices": [
+            "Jews by descent through Isaac and Jacob; Christians by faith; Muslims by following the religion of Ibrahim",
             "All three through Isaac only",
-            "Judaism through Isaac and Jacob; Islam honours Ismail; Christianity through faith, as Paul argues",
             "All three through Ishmael",
             "None of them claims descent"
           ],
-          "answer": 1,
-          "explanation": "Genesis gives Abraham several sons. Jewish tradition follows Isaac and Jacob, Muslim tradition honours Ismail, and Paul counts all who believe as Abraham's offspring.",
+          "answer": 0,
+          "explanation": "Jews trace descent through Isaac and Jacob. Christians, following Paul, claim Abraham by faith. Islam calls itself the religion of Ibrahim and honors both his sons as prophets; Arab tradition traces descent through Ishmael, but most Muslims are not Arabs.",
           "ref": "Gen 17:5; Rom 4:16"
         },
         {
           "id": "legacy-father-of-many-blessing",
-          "prompt": "Which promise to Abraham do all three faiths' readings come back to?",
+          "prompt": "Which promise to Abraham does Paul quote in Galatians 3:8?",
           "choices": [
             "That he would rule Egypt",
-            "That all the families of the earth would be blessed through him",
             "That he would never die",
+            "That all the families of the earth would be blessed through him",
             "That he would build the Temple"
           ],
-          "answer": 1,
-          "explanation": "Genesis 12:3 ends with a blessing for all the families of the earth. Paul quotes it in Galatians 3:8, and the wide family of Genesis gives each faith its own way in.",
+          "answer": 2,
+          "explanation": "Paul quotes the promise of Genesis 12:3 and calls it the gospel told in advance. That reading is Paul's. Many Jewish readers take the verse to mean that the nations will bless themselves by Abraham's name, and the Qur'an's account of Ibrahim does not turn on it.",
           "ref": "Gen 12:3; Gal 3:8"
+        }
+      ]
+    },
+    {
+      "id": "legacy-hebron",
+      "lens": "geographical",
+      "title": "Two sons at one grave",
+      "body": [
+        "Abraham was promised a whole land and owned one piece of it, a field with a cave, bought to bury Sarah. When he died, Isaac and Ishmael buried him there. It is the last time Genesis shows the two brothers together.",
+        "The site honored as that cave stands in Hebron, in the hills of the southern West Bank. A walled enclosure of huge fitted stone stands over it. It is generally credited to Herod the Great, who ruled from 37 to 4 BC. No ancient writer names the builder, and the masonry is the evidence. Under Byzantine rule a church went up inside. It became a mosque, then a church again under the Crusaders, and in 1188 Saladin made it a mosque once more.",
+        "Under the Mamluks, Jews and Christians were barred from the building. Jews could climb only part of a stair along the outside wall, at last as far as the seventh step, and pray there. After Israel took Hebron in 1967, the stair was removed.",
+        "The city carries wounds from both sides. In 1929 Arab rioters killed some 64 to 67 Jews in Hebron. In February 1994 an Israeli settler, Baruch Goldstein, opened fire on Muslims at dawn prayer in the Ibrahimi Mosque and killed 29. After the massacre the building was divided, with most of it a mosque under the Muslim waqf and a smaller part a synagogue.",
+        "The city is split too. Under a 1997 agreement Hebron has two parts: H1, governed by the Palestinian Authority, and H2, the old center around the cave, under Israeli control. In 2017 UNESCO listed Hebron's old town as a World Heritage Site in danger. The listing was made on Palestine's nomination, and Israel disputed it.",
+        "Today Jews and Muslims pray at the tomb of the same father, a few meters apart, on either side of a wall."
+      ],
+      "quotes": [
+        {
+          "ref": "Gen 25:9-10",
+          "translation": "BSB",
+          "text": "His sons Isaac and Ishmael buried him in the cave of Machpelah near Mamre, in the field of Ephron son of Zohar the Hittite. This was the field that Abraham had bought from the Hittites. Abraham was buried there with his wife Sarah."
+        }
+      ],
+      "claims": [
+        {
+          "text": "Abraham bought the field and cave of Machpelah for four hundred shekels of silver.",
+          "certainty": "scripture",
+          "refs": ["Gen 23:16-19"]
+        },
+        {
+          "text": "Isaac and Ishmael buried Abraham in the cave of Machpelah.",
+          "certainty": "scripture",
+          "refs": ["Gen 25:9"]
+        },
+        {
+          "text": "The enclosure over the traditional cave is generally credited to Herod the Great (ruled 37 to 4 BC) on the evidence of its masonry; the Byzantines built a church there, the Crusaders made it a church again, and Saladin made it a mosque in 1188.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cave-of-the-patriarchs"]
+        },
+        {
+          "text": "The Mamluks barred Jews and Christians from the site, letting Jews climb only to the fifth and later the seventh step of an outside stair; after the Six-Day War the stair was destroyed.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cave-of-the-patriarchs"]
+        },
+        {
+          "text": "In 1929 Arab rioters killed some 64 to 67 Jews in Hebron.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hebron"]
+        },
+        {
+          "text": "In February 1994 Baruch Goldstein killed 29 Palestinian Muslims at prayer in the Ibrahimi Mosque.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-cave-of-the-patriarchs-massacre",
+            "wikipedia-cave-of-the-patriarchs"
+          ]
+        },
+        {
+          "text": "The waqf controls most of the building; part of it is a synagogue.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cave-of-the-patriarchs"]
+        },
+        {
+          "text": "The 1997 Hebron Protocol divided the city into H1, governed by the Palestinian Authority, and H2, under Israeli control.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hebron-protocol", "wikipedia-hebron"]
+        },
+        {
+          "text": "UNESCO inscribed Hebron's old town as a World Heritage Site in 2017, on Palestine's nomination, and listed it as in danger; Israel disputed the listing.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hebron"]
+        }
+      ],
+      "place": "hebron",
+      "art": {
+        "brief": "The Herodian enclosure over the Cave of the Patriarchs in Hebron in late afternoon light: huge fitted stone blocks, the later minarets above, the old town's roofs around it."
+      },
+      "inserts": [
+        {
+          "kind": "figure",
+          "after": 1,
+          "layout": "wide",
+          "art": {
+            "brief": "Photo of the Cave of the Patriarchs, Hebron: the long Herodian wall of huge fitted blocks with pilasters, minarets above, seen from the street below."
+          },
+          "caption": "The enclosure over the traditional Cave of Machpelah, generally credited to Herod the Great. Its walls have stood for about two thousand years."
+        },
+        {
+          "kind": "fact",
+          "after": 2,
+          "title": "The Friend's city",
+          "text": "Hebron's Arabic name is al-Khalil, the Friend. It comes from the title Muslims give Abraham, Khalil Allah, the friend of God, drawn from Qur'an 4:125. The Bible has the title too: 2 Chronicles 20:7, Isaiah 41:8 and James 2:23 each call Abraham God's friend.",
+          "sources": ["wikipedia-hebron", "quran-pickthall"]
+        },
+        {
+          "kind": "pull",
+          "after": 4,
+          "text": "I am a foreigner and an outsider among you. Give me a burial site among you so that I can bury my dead.",
+          "by": "Abraham to the Hittites, Genesis 23:4"
+        },
+        {
+          "kind": "figure",
+          "after": 6,
+          "layout": "side",
+          "art": {
+            "brief": "Photo inside the Ibrahimi Mosque: the cenotaph of Abraham, a tall draped monument behind a grille, under a stone arch."
+          },
+          "caption": "The cenotaph of Abraham inside the building. The cave itself lies below and is closed to visitors."
+        }
+      ],
+      "questions": [
+        {
+          "id": "legacy-hebron-sons",
+          "prompt": "Who buried Abraham, according to Genesis?",
+          "choices": [
+            "Isaac and Ishmael together",
+            "Isaac alone, the son of the promise",
+            "Jacob and Esau, his grandsons",
+            "Lot and his household"
+          ],
+          "answer": 0,
+          "explanation": "Genesis 25:9 has Isaac and Ishmael bury him side by side. Jews trace descent through Isaac and Jacob. Arab tradition traces descent through Ishmael, and Islam honors both sons as prophets. Today Jews and Muslims pray at the site.",
+          "ref": "Gen 25:9"
+        },
+        {
+          "id": "legacy-hebron-herod",
+          "prompt": "What is the oldest standing part of the building over the traditional cave?",
+          "choices": [
+            "A Crusader church",
+            "A Mamluk minaret",
+            "An Ottoman gate",
+            "The walled enclosure credited to Herod"
+          ],
+          "answer": 3,
+          "explanation": "The great stone enclosure is generally credited to Herod the Great, who ruled from 37 to 4 BC. Churches and mosques were later built inside it, and its walls still stand.",
+          "ref": "Gen 23:19"
+        },
+        {
+          "id": "legacy-hebron-name",
+          "prompt": "Hebron's Arabic name, al-Khalil, honors Abraham as what?",
+          "choices": [
+            "The father of nations",
+            "The first builder",
+            "The friend of God",
+            "The wanderer"
+          ],
+          "answer": 2,
+          "explanation": "Al-Khalil means the Friend, from the title Khalil Allah, drawn from Qur'an 4:125. Isaiah 41:8 and James 2:23 give Abraham the same title.",
+          "ref": "Isa 41:8; Jas 2:23"
         }
       ]
     }
@@ -2071,9 +2211,9 @@
     {
       "id": "the-story",
       "title": "The story",
-      "minutes": 13,
+      "minutes": 12,
       "question": "Who is Abraham as Genesis tells it, with the hard parts left in?",
-      "bridge": "Genesis gives a man who trusts and lies, bargains and obeys, and a family split in two that still meets at his grave. But where and when could such a man have lived? The next sitting goes to the ruins and the clay tablets.",
+      "bridge": "Genesis gives a man who trusts and lies, bargains and obeys, and two sons who part and then bury him together. Where and when could such a man have lived? The next sitting goes to the ruins and the clay tablets.",
       "hero": {
         "brief": "Abram, Sarai and the young Lot leaving the walls of Haran at first light, with donkeys, goats and a few servants, the road bending southwest toward hills on the horizon."
       },
@@ -2082,9 +2222,9 @@
     {
       "id": "the-world",
       "title": "The world",
-      "minutes": 13,
+      "minutes": 14,
       "question": "Can history find the Abraham of Genesis, and when would he have lived?",
-      "bridge": "The ground gives a world that fits him in places and resists him in others, and no tablet names him. Long before anyone dug, though, Jews, Christians and Muslims were reading him. The next sitting hears each of them in its own words.",
+      "bridge": "The ground gives a world that fits him in places and resists him in others, and no tablet names him. Long before anyone dug, Jews, Christians and Muslims were reading him. The next sitting hears each of them in its own words.",
       "hero": {
         "brief": "The great stepped ziggurat of Ur standing alone on the flat desert plain of southern Iraq in low evening light, as it looks today."
       },
@@ -2093,9 +2233,9 @@
     {
       "id": "the-readings",
       "title": "The readings",
-      "minutes": 14,
+      "minutes": 17,
       "question": "How did Jews, Christians and Muslims each come to read Abraham as their own?",
-      "bridge": "Each faith told Abraham from its own sources: the idol-breaker of Jubilees and the midrash, Paul's father of all who believe, the Qur'an's Ibrahim at the Kaaba. Next: where those readings meet today, at one grave in Hebron.",
+      "bridge": "Each faith told Abraham from its own sources: the covenant and the idol-breaker of Jewish teaching, Paul's father of all who believe, the Qur'an's Ibrahim at the Kaaba. The last sitting goes to Hebron, where Jews and Muslims pray at his tomb.",
       "hero": {
         "brief": "Myrtle sketch: three books open side by side on one table under a single lamp, a Torah scroll, a codex of Paul's letters and a Qur'an manuscript, a few stars through the window."
       },
@@ -2108,17 +2248,17 @@
     {
       "id": "the-legacy",
       "title": "The legacy",
-      "minutes": 13,
-      "question": "What has Abraham meant since, and what is the honest answer to who he was?",
-      "bridge": "A shared grave divided by a wall, a knife held in the air for two thousand years of art, and a father three faiths still claim. History cannot name him; the traditions explain why he matters.",
+      "minutes": 10,
+      "question": "What has Abraham meant since, and what can be said about who he was?",
+      "bridge": "History cannot name him. Each tradition says in its own terms why he matters, and the three do not say the same thing. At Hebron, Jews and Muslims still pray at his tomb.",
       "hero": {
         "brief": "Photo of Hebron at dusk: the Herodian walls of the Cave of the Patriarchs with its minarets, the old town's stone roofs around it and hills beyond."
       },
       "sections": [
-        "legacy-hebron",
         "legacy-in-art",
         "legacy-through-time",
-        "legacy-father-of-many"
+        "legacy-father-of-many",
+        "legacy-hebron"
       ]
     }
   ]

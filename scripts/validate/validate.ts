@@ -1470,6 +1470,20 @@ export function validate(
           x.people.forEach((p, k) => {
             if (p.parent && !ids.has(p.parent))
               err(d.file, `${iat}.people.${k}.parent`, `unknown "${p.parent}"`);
+            if (p.spouse && !ids.has(p.spouse))
+              err(d.file, `${iat}.people.${k}.spouse`, `unknown "${p.spouse}"`);
+            if (p.spouse && p.parent)
+              err(
+                d.file,
+                `${iat}.people.${k}`,
+                "set parent or spouse, not both: a spouse is drawn beside the person they married",
+              );
+            if (p.spouse && x.people.find((q) => q.id === p.spouse)?.spouse)
+              err(
+                d.file,
+                `${iat}.people.${k}.spouse`,
+                "set spouse on the one who married in only",
+              );
             p.refs.forEach((r, m) =>
               ref(d.file, `${iat}.people.${k}.refs.${m}`, r),
             );

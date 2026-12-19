@@ -1558,6 +1558,11 @@ export const DiveInsert = z.discriminatedUnion("kind", [
           name: z.string().min(2).max(40),
           /** The id of the parent in this tree; absent for the root. */
           parent: Id.optional(),
+          /**
+           * The id of a spouse in this tree, for someone who married in: drawn
+           * beside them, not under a parent. Set this or parent, not both.
+           */
+          spouse: Id.optional(),
           text: z.string().min(20).max(260),
           refs: z.array(Ref).default([]),
         }),

@@ -93,31 +93,51 @@ export function DiveDating({
 
 /** A family tree that opens: tap a person for a line on them. */
 export function DiveTree({ insert }: { insert: Tree }) {
-  const root = insert.people.find((p) => !p.parent) ?? insert.people[0];
+  const root =
+    insert.people.find((p) => !p.parent && !p.spouse) ?? insert.people[0];
   const [openId, setOpenId] = useState<string>(root.id);
   const open = insert.people.find((p) => p.id === openId) ?? root;
   const kids = (id: string) => insert.people.filter((p) => p.parent === id);
+  const spouses = (id: string) => insert.people.filter((p) => p.spouse === id);
 
-  // a plain function, not a component made in render: a component would
+  // plain functions, not components made in render: a component would
   // remount the whole tree on every press and drop the keyboard's focus
+  const person = (p: Tree["people"][number]) => (
+    <button
+      type="button"
+      onClick={() => setOpenId(p.id)}
+      aria-pressed={openId === p.id}
+      className={cn(
+        "rounded-md border px-2.5 py-1 text-left text-sm",
+        openId === p.id
+          ? "border-ink bg-ink text-page"
+          : "border-rule-strong bg-surface hover:bg-surface-sunken",
+      )}
+    >
+      {p.name}
+    </button>
+  );
   const node = (id: string) => {
     const p = insert.people.find((x) => x.id === id)!;
     const c = kids(id);
+    const m = spouses(id);
     return (
       <li key={id} className="relative">
-        <button
-          type="button"
-          onClick={() => setOpenId(id)}
-          aria-pressed={openId === id}
-          className={cn(
-            "rounded-md border px-2.5 py-1 text-left text-sm",
-            openId === id
-              ? "border-ink bg-ink text-page"
-              : "border-rule-strong bg-surface hover:bg-surface-sunken",
-          )}
-        >
-          {p.name}
-        </button>
+        {m.length === 0 ? (
+          person(p)
+        ) : (
+          // a married couple on one line, joined by a short rule
+          <span className="inline-flex flex-wrap items-center gap-x-1.5 gap-y-1">
+            {person(p)}
+            {m.map((s) => (
+              <span key={s.id} className="inline-flex items-center gap-1.5">
+                <span aria-hidden className="h-px w-3 bg-rule-strong" />
+                <span className="sr-only">married to</span>
+                {person(s)}
+              </span>
+            ))}
+          </span>
+        )}
         {c.length > 0 && (
           <ul className="mt-2 ml-3 space-y-2 border-l border-rule-strong pl-4">
             {c.map((k) => node(k.id))}

@@ -688,6 +688,49 @@ describe("content validator", () => {
         "journey/awards.json": [AWARD],
       }),
     ).toEqual([]);
+
+    // a family tree: someone who married in hangs beside a spouse
+    const person = (id: string, more = {}) => ({
+      id,
+      name: id,
+      text: `A line about ${id} in the family.`,
+      ...more,
+    });
+    const withTree = (people: object[]) => ({
+      ...DIVE,
+      sections: DIVE.sections.map((x, i) =>
+        i === 0
+          ? {
+              ...x,
+              inserts: [{ kind: "tree", after: 1, title: "Kin", people }],
+            }
+          : x,
+      ),
+    });
+    const family = [
+      person("elimelech"),
+      person("naomi", { spouse: "elimelech" }),
+      person("mahlon", { parent: "elimelech" }),
+      person("ruth", { spouse: "mahlon" }),
+    ];
+    expect(
+      run({
+        "deep-dives/ruth.json": withTree(family),
+        "journey/awards.json": [AWARD],
+      }),
+    ).toEqual([]);
+    const treeErrs = run({
+      "deep-dives/ruth.json": withTree([
+        ...family,
+        person("orpah", { spouse: "chilion" }),
+        person("boaz", { parent: "elimelech", spouse: "naomi" }),
+        person("obed", { spouse: "naomi" }),
+      ]),
+      "journey/awards.json": [AWARD],
+    }).join("\n");
+    expect(treeErrs).toMatch(/spouse: unknown "chilion"/);
+    expect(treeErrs).toMatch(/set parent or spouse, not both/);
+    expect(treeErrs).toMatch(/set spouse on the one who married in only/);
   });
 
   it("checks journey stations and awards", () => {
