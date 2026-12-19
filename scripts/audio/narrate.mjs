@@ -32,6 +32,7 @@ const STYLE =
 // ~2.5 words a second spoken; 25 audio tokens a second; Batch at $4.50/M
 // (half the $9/M list price through 2026-12-31).
 const WORDS_PER_SEC = 2.5;
+const CHUNK = 40;
 const USD_PER_SEC = (25 * 4.5) / 1e6;
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
@@ -136,8 +137,11 @@ const key = process.env.GEMINI_API_KEY;
 const headers = { "Content-Type": "application/json", "x-goog-api-key": key };
 
 async function submit() {
-  const only = rest[rest.indexOf("--only") + 1] ?? null;
-  const ls = todo(rest.includes("--only") ? only : null);
+  const at = rest.indexOf("--only");
+  const only = at < 0 ? null : rest[at + 1];
+  if (at >= 0 && (!only || only.startsWith("--")))
+    throw new Error("--only needs a key prefix, e.g. --only at-sinai/");
+  const ls = todo(only);
   if (!ls.length)
     return console.log("Nothing to voice: every clip is current.");
   if (/pro/i.test(MODEL)) throw new Error("Myrtle voices on Flash only.");
@@ -151,34 +155,51 @@ async function submit() {
         },
       },
     },
-    metadata: { key: l.key },
+    // What was sent, so a line edited while the batch runs is re-voiced.
+    metadata: { key: l.key, hash: hash(l.text), text: l.text },
   }));
-  const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
-    method: "POST",
-    headers,
-    body: JSON.stringify({
-      batch: {
-        display_name: `myrtle-narration-${pathId}`,
-        input_config: { requests: { requests } },
-      },
-    }),
-  });
-  const job = await res.json();
-  if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
+  // Batches of CHUNK clips: a whole path's audio comes back as nearly a
+  // gigabyte of base64, more than one JSON string can hold.
+  const names = [];
+  for (let i = 0; i < requests.length; i += CHUNK) {
+    const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        batch: {
+          display_name: `myrtle-narration-${pathId}-${i / CHUNK + 1}`,
+          input_config: {
+            requests: { requests: requests.slice(i, i + CHUNK) },
+          },
+        },
+      }),
+    });
+    const job = await res.json();
+    if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
+    names.push(job.name);
+  }
   const e = estimate(ls);
   console.log(
-    `${job.name}: ${ls.length} clips, ~${e.minutes} min, ~$${e.usd.toFixed(2)}`,
+    `${names.length} batches, ${ls.length} clips, ~${e.minutes} min, ~$${e.usd.toFixed(2)}`,
   );
   console.log(
-    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${job.name}`,
+    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${names.join(" ")}`,
   );
 }
 
-async function fetchBatch() {
-  const name = rest[0];
+async function fetchBatches() {
+  if (!rest.length)
+    throw new Error("fetch needs the batch names submit printed");
+  for (const name of rest) await fetchBatch(name);
+}
+
+async function fetchBatch(name) {
   let job;
   for (;;) {
-    job = await (await fetch(`${API}/${name}`, { headers })).json();
+    const res = await fetch(`${API}/${name}`, { headers });
+    job = await res.json();
+    if (!res.ok)
+      throw new Error(`${name}: ${JSON.stringify(job).slice(0, 400)}`);
     const state = job.metadata?.state ?? job.state ?? "";
     if (/SUCCEEDED/.test(state)) break;
     if (/FAILED|CANCELLED|EXPIRED/.test(state))
@@ -191,9 +212,7 @@ async function fetchBatch() {
   if (!Array.isArray(list)) list = list.inlinedResponses ?? [];
   const byKey = new Map(lines().map((l) => [l.key, l]));
   const m = manifest();
-  const tmp = mkdtempSync(
-    path.join(process.env.CLAUDE_JOB_DIR ?? os.tmpdir(), "narrate-"),
-  );
+  const tmp = mkdtempSync(path.join(os.tmpdir(), "narrate-"));
   const dir = `public/audio/paths/${pathId}`;
   let saved = 0;
   for (const r of list) {
@@ -253,12 +272,13 @@ async function fetchBatch() {
         ),
       ) * 1000,
     );
-    const line = byKey.get(k);
+    const sent = r.metadata ?? {};
+    const text = sent.text ?? byKey.get(k)?.text ?? "";
     m[k] = {
       src: `/${file.replace(/^public\//, "")}`,
-      hash: line ? hash(line.text) : "",
+      hash: sent.hash ?? hash(text),
       ms,
-      text: line?.text ?? "",
+      text,
     };
     saved++;
   }
@@ -284,5 +304,5 @@ if (cmd === "lines") {
   console.error("Set GEMINI_API_KEY (node --env-file=.env). Never commit it.");
   process.exit(1);
 } else if (cmd === "submit") await submit();
-else if (cmd === "fetch") await fetchBatch();
+else if (cmd === "fetch") await fetchBatches();
 else throw new Error(`unknown command ${cmd}`);
