@@ -25,6 +25,8 @@ export type Deck = {
   title: string;
   back?: CardBackView;
   faces: CardFaceDisplay[];
+  /** Backs by book, for a deck mixing books (a Path stop's); else `back`. */
+  backs?: Map<string, CardBackView>;
 };
 
 const STACK = 150;
@@ -237,6 +239,7 @@ export function Spread({
             const far = Math.abs(d);
             if (far > HAND) return null;
             const c = standing.get(f.idea);
+            const back = deck.backs?.get(f.book) ?? deck.back;
             const mid = d === 0;
             // a hand: every card turns about a point far below, so they arc;
             // the chosen one rises out of it. Before the deal, all sit in the deck.
@@ -279,8 +282,14 @@ export function Spread({
                   >
                     <span inert className="block [&_.animate-bounce]:hidden">
                       {/* not collected: face down (Rob, 2026-12-15) */}
-                      {!c && deck.back ? (
-                        <CardBack back={deck.back} width={CARD} />
+                      {!c && back ? (
+                        <CardBack back={back} width={CARD} />
+                      ) : !c ? (
+                        // its back still loading: a blank, never the face
+                        <span
+                          className="block rounded-md border border-rule bg-surface-sunken"
+                          style={{ width: CARD, height: CARD * 1.4 }}
+                        />
                       ) : (
                         <FixedFace face={f} width={CARD} scene={false} />
                       )}

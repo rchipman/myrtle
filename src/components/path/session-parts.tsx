@@ -9,7 +9,8 @@
  * missing as a fault; nothing earned is taken away; nothing is locked.
  */
 import dynamic from "next/dynamic";
-import { useDeck } from "@/components/progress/deck-card";
+import { useDeck, useDecks } from "@/components/progress/deck-card";
+import type { Standing } from "@/components/progress/deck-shelf";
 import Link from "@/components/myrtle/link";
 import {
   useEffect,
@@ -29,7 +30,12 @@ import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { CheckRunner, type CheckItem } from "./check-runner";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { clearReturn, getReturn, setReturn } from "@/lib/path-return";
-import { useProgress, useToday } from "@/lib/progress/hooks";
+import {
+  useJourney,
+  useJourneyData,
+  useProgress,
+  useToday,
+} from "@/lib/progress/hooks";
 import { dueQuestionKeys, questionKey } from "@/lib/progress/rules";
 import { markSeen, recordView, saveReflection } from "@/lib/progress/store";
 import { usePath, usePathProgress } from "./path-context";
@@ -858,16 +864,19 @@ function OpenCards({
   start: number;
   onClose: () => void;
 }) {
-  const deck = useDeck(faces[0].book);
+  const decks = useDecks(faces.map((f) => f.book));
+  const backs = new Map([...decks].map(([book, d]) => [book, d.back]));
+  // each collected card's standing as My Journey has it (strength, practice,
+  // explorer); a card just taken here and not yet summed there stands plain
+  const cards = useJourney(useJourneyData())?.cards ?? [];
+  const mine = new Map(cards.map((c) => [c.idea, c]));
+  const standing = new Map<string, Standing>(
+    [...collected].map((idea) => [idea, mine.get(idea) ?? {}]),
+  );
   return (
     <Spread
-      deck={{
-        id: session,
-        title: "This stop’s cards",
-        back: deck?.back,
-        faces,
-      }}
-      standing={new Map([...collected].map((idea) => [idea, {}]))}
+      deck={{ id: session, title: "This stop’s cards", faces, backs }}
+      standing={standing}
       start={start}
       onClose={onClose}
     />

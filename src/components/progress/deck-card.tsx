@@ -44,6 +44,27 @@ export function useDeck(book: string): DeckView | null | undefined {
   return decks.get(book) ?? deck;
 }
 
+/** Several books' decks, for cards drawn from more than one book. */
+export function useDecks(books: string[]): Map<string, DeckView> {
+  const key = [...new Set(books)].join(",");
+  const [, loaded] = useState(0);
+  useEffect(() => {
+    let live = true;
+    void Promise.all(key.split(",").map(loadDeck)).then(
+      () => live && loaded((n) => n + 1),
+    );
+    return () => {
+      live = false;
+    };
+  }, [key]);
+  const out = new Map<string, DeckView>();
+  for (const b of key.split(",")) {
+    const d = decks.get(b);
+    if (d) out.set(b, d);
+  }
+  return out;
+}
+
 /**
  * The gilt edge: none at strength 0, then a little more gold with each review
  * the card came through. `--gilt` is the brand's only gold, so it stays thin.
