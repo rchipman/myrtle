@@ -4,11 +4,17 @@
  * sessionStorage under `myrtle-return`, so the pages they land on can offer
  * the way back to that exact step. It lasts for this tab only, and clears when
  * they go back or close it. Small pieces only; nothing here is progress.
+ *
+ * It also runs out: an hour after the reader left the step, and, for the
+ * read-along's Return card, once that card has shown on one chapter
+ * (r2-read-along-return-expiry), so later chapters autoplay on as usual.
  */
 import { useSyncExternalStore } from "react";
 
 export const RETURN_KEY = "myrtle-return";
 const CHANGE_EVENT = "myrtle-return-change";
+/** How long the way back is offered after the reader left the step. */
+export const RETURN_TTL = 60 * 60 * 1000;
 
 export type ReturnTarget = {
   session: string;
@@ -17,6 +23,8 @@ export type ReturnTarget = {
   /** The step's anchor ("read", "check"…). */
   step: string;
   at: number;
+  /** The chapter page whose reading ended on the Return card, once it has. */
+  ended?: string;
 };
 
 const SLUG = /^[a-z0-9-]{1,80}$/;
@@ -34,7 +42,9 @@ export function parseReturn(raw: string | null): ReturnTarget | null {
       (v.n as number) > 0 &&
       typeof v.title === "string" &&
       v.title.length <= 120 &&
-      typeof v.at === "number"
+      typeof v.at === "number" &&
+      (v.ended === undefined ||
+        (typeof v.ended === "string" && v.ended.length <= 200))
     )
       return {
         session: v.session,
@@ -42,6 +52,7 @@ export function parseReturn(raw: string | null): ReturnTarget | null {
         title: v.title,
         step: v.step,
         at: v.at,
+        ...(v.ended ? { ended: v.ended } : {}),
       };
   } catch {
     // unreadable: as if there were none
@@ -60,25 +71,41 @@ function readRaw(): string | null {
   }
 }
 
+/** Past its hour, the way back is no longer offered. */
+export const isStale = (t: ReturnTarget, now: number) =>
+  now - t.at > RETURN_TTL;
+
 export function getReturn(): ReturnTarget | null {
   const raw = readRaw();
   if (raw !== cachedRaw) {
     cachedRaw = raw;
     cached = parseReturn(raw);
   }
-  return cached;
+  return cached && !isStale(cached, Date.now()) ? cached : null;
 }
 
-export function setReturn(target: Omit<ReturnTarget, "at">) {
+function write(target: ReturnTarget) {
   try {
-    sessionStorage.setItem(
-      RETURN_KEY,
-      JSON.stringify({ ...target, at: Date.now() }),
-    );
+    sessionStorage.setItem(RETURN_KEY, JSON.stringify(target));
   } catch {
     // storage refused: the way back simply isn't offered
   }
   window.dispatchEvent(new Event(CHANGE_EVENT));
+}
+
+export function setReturn(target: Omit<ReturnTarget, "at" | "ended">) {
+  write({ ...target, at: Date.now() });
+}
+
+/** Whether a reading ending on `page` should end on the Return card: only
+ * the first chapter's, so a reader who read on gets the next one as usual. */
+export const returnCardDue = (t: ReturnTarget | null, page: string) =>
+  !!t && (!t.ended || t.ended === page);
+
+/** The reading on `page` ended on the Return card: later chapters don't. */
+export function markReturnEnded(page: string) {
+  const t = getReturn();
+  if (t && !t.ended) write({ ...t, ended: page });
 }
 
 export function clearReturn() {

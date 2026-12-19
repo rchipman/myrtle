@@ -72,7 +72,12 @@ import {
 } from "@/lib/chapter-finish";
 import { buttonClass } from "@/components/myrtle/button";
 import { ReturnCard } from "@/components/path/return-bar";
-import { getReturn } from "@/lib/path-return";
+import {
+  clearReturn,
+  getReturn,
+  markReturnEnded,
+  returnCardDue,
+} from "@/lib/path-return";
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
@@ -945,8 +950,11 @@ export function ReadAlong({
     heard.current = 0;
     heardAt.current = -1;
     setPlaying(false);
-    // sent here by a Path: the way back, not the next chapter
-    if (getReturn()) {
+    // sent here by a Path: the way back, not the next chapter, but only on
+    // the first chapter read; one read on from it goes on as usual
+    const page = location.pathname;
+    if (returnCardDue(getReturn(), page)) {
+      markReturnEnded(page);
       close();
       sendChapterFinished("listened", done);
       setBackCard(true);
@@ -1040,7 +1048,15 @@ export function ReadAlong({
           />
         );
       })}
-      {backCard && <ReturnCard onClose={() => setBackCard(false)} />}
+      {backCard && (
+        <ReturnCard
+          onClose={() => {
+            // dismissed: the way back is let go everywhere
+            clearReturn();
+            setBackCard(false);
+          }}
+        />
+      )}
       {audio.note && (
         // the reader changes for this chapter: said where it shows, not
         // buried in the credits (Rob, 2026-12-11: "with a call out")
