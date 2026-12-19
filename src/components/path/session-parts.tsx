@@ -770,9 +770,11 @@ function ReflectCards({
       className="mt-(--space-4) flex items-center gap-(--space-4) border-t border-rule pt-(--space-3) sm:mt-(--space-3) sm:flex-col sm:border-0 sm:pt-0 sm:text-center"
     >
       <div
-        className={`relative w-[140px] shrink-0 sm:w-[200px] ${fan.length > 1 ? "h-32 sm:h-[186px]" : "h-[116px] sm:h-[164px]"}`}
+        className={`relative shrink-0 sm:w-[200px] ${fan.length > 1 ? "h-32 w-[140px] sm:h-[186px]" : "h-[116px] w-[80px] sm:h-[164px]"}`}
       >
-        <div className="absolute top-1 left-0 flex w-[200px] origin-top-left scale-70 justify-center sm:scale-100">
+        <div
+          className={`absolute top-1 flex w-[200px] origin-top-left scale-70 justify-center sm:left-0 sm:scale-100 ${fan.length > 1 ? "left-0" : "-left-[31px]"}`}
+        >
           {order.map((i, k) => {
             const f = fan[i];
             const d = k - mid;
