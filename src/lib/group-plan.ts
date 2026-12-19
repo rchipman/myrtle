@@ -66,7 +66,7 @@ export function lentDates(year: number) {
 /** The weeks: which stops, in path order, and the one question each. */
 const WEEKS: Array<Omit<PlanWeek, "label">> = [
   {
-    title: "In the Beginning",
+    title: "In the beginning",
     stops: [
       { id: "in-the-beginning" },
       { id: "flood-and-tower" },
@@ -87,7 +87,7 @@ const WEEKS: Array<Omit<PlanWeek, "label">> = [
     ask: "at-sinai",
   },
   {
-    title: "A Land and a King",
+    title: "A land and a king",
     stops: [
       { id: "into-the-land" },
       { id: "when-the-judges-ruled" },
@@ -97,7 +97,7 @@ const WEEKS: Array<Omit<PlanWeek, "label">> = [
     ask: "king-after-gods-heart",
   },
   {
-    title: "Kingdoms Fall and Rise",
+    title: "Kingdoms fall and rise",
     stops: [
       { id: "wisdom-and-a-temple" },
       { id: "a-kingdom-splits" },
@@ -108,7 +108,7 @@ const WEEKS: Array<Omit<PlanWeek, "label">> = [
     ask: "exiles-in-babylon",
   },
   {
-    title: "The King Has Come",
+    title: "The King has come",
     stops: [{ id: "word-became-flesh" }, { id: "follow-me" }],
     ask: "follow-me",
   },
@@ -127,7 +127,7 @@ const WEEKS: Array<Omit<PlanWeek, "label">> = [
     holy: true,
   },
   {
-    title: "To the Ends of the Earth, and All Things New",
+    title: "To the ends of the earth, and all things new",
     stops: [
       { id: "the-spirit-comes" },
       { id: "the-door-opens" },

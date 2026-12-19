@@ -109,10 +109,10 @@ export default function Page() {
       >
         <div className="space-y-10">
           <header>
-            <p className={cn(KICKER, "flex items-center gap-3")}>
-              For Lent {YEAR}
+            <div className="flex items-center gap-3">
+              <p className={KICKER}>For Lent {YEAR}</p>
               <DraftBadge />
-            </p>
+            </div>
             <h1 className="mt-3 font-reading text-4xl font-medium">
               Use Myrtle with a group
             </h1>
@@ -212,7 +212,7 @@ export default function Page() {
                 key={w.label}
                 className={cn(
                   "grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-(--space-4) gap-y-(--space-3) border-t py-(--space-5) md:grid-cols-[4.5rem_minmax(0,1fr)_15rem] md:gap-x-(--space-5)",
-                  w.holy ? "border-ink" : "border-rule",
+                  w.holy ? "border-rule-strong" : "border-rule",
                 )}
               >
                 <Medallion
@@ -222,7 +222,7 @@ export default function Page() {
                 />
                 <div className="min-w-0">
                   <p className={KICKER}>{w.label}</p>
-                  <h3 className="mt-1 font-reading text-2xl text-ink">
+                  <h3 className="mt-1 font-reading text-xl text-ink">
                     {w.title}
                   </h3>
                   <ul className="mt-2 flex flex-wrap gap-x-2 gap-y-1 font-ui text-sm text-ink-muted">
