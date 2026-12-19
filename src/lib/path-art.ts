@@ -25,6 +25,49 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     focus: [0.55, 0.5],
     status: "draft",
   },
+  // The paths added since (path-card-paintings, 2026-12-18): a book's
+  // picture where one fits, else a stop's own painting or a new file.
+  abraham: ["hebrews", "hero"], // La Hyre, Abraham and Melchizedek
+  bethel: {
+    src: "/art/paths/bethel-path.webp",
+    alt: "Jacob lies asleep on the bare ground under a broken tree, his head on his hand, as a shaft of golden light breaks through the clouds above him.",
+    title: "Jusepe de Ribera, Jacob's Dream, 1639. Museo del Prado, Madrid",
+    credit: "Museo del Prado, Madrid. Public domain, via Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:El_sue%C3%B1o_de_Jacob,_by_Jos%C3%A9_de_Ribera,_from_Prado_in_Google_Earth.jpg",
+    focus: [0.6, 0.5],
+    status: "draft",
+  },
+  "easter-week": {
+    src: "/art/paths/the-stone-rolled-away.webp",
+    alt: "At dawn Peter and John run side by side toward the tomb, John in white with hands clasped and the grey-bearded Peter in dark robes.",
+    title:
+      "Eugène Burnand, The Disciples Peter and John Running to the Tomb on the Morning of the Resurrection, 1898. Musée d'Orsay, Paris",
+    credit: "Public domain",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Disciples_running_by_EB.jpg",
+    focus: [0.45, 0.35],
+    status: "draft",
+  },
+  elijah: ["2-kings", "hero"], // Angeli, Elijah taken up in a chariot of fire
+  jerusalem: ["zechariah", "setting"], // Lear, Jerusalem from the Mount of Olives
+  joseph: {
+    src: "/art/paths/joseph-path.webp",
+    alt: "Joseph, in a red robe and a feathered turban, embraces his young brother Benjamin while the older brothers kneel and stare around them.",
+    title: "Gerbrand van den Eeckhout, Joseph and His Brothers, 1657",
+    credit: "Public domain, via Wikimedia Commons (Google Art Project)",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Josef_and_his_brothers_-_Google_Art_Project.jpg",
+    focus: [0.5, 0.3],
+    status: "draft",
+  },
+  "line-of-david": ["1-chronicles", "hero"], // Honthorst, King David Playing the Harp
+  "pauls-journeys": ["1-timothy", "hero"], // Le Sueur, Saint Paul Preaching at Ephesus
+  peter: ["1-peter", "hero"], // El Greco, Saint Peter in Tears
+  "the-ark": ["2-samuel", "hero"], // The Ark Brought to Jerusalem
+  "the-jordan": ["joshua", "hero"], // West, Joshua Passing the River Jordan
+  "the-parables": ["luke", "hero"], // Murillo, The Return of the Prodigal Son
+  "women-of-the-bible": ["esther", "hero"], // Gentileschi, Esther before Ahasuerus
 };
 
 export function pathPlain(id: string): BookArtImage | undefined {
