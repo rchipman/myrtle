@@ -41,6 +41,10 @@ export type SessionStep = {
   foot?: ReactNode;
   /** On the first step: a picture above the session's title. */
   lead?: ReactNode;
+  /** A line held directly under the progress bar, the same spot on every
+   * card of the step, however tall the card is (Rob, 2026-12-18: the deck
+   * line "should sit directly below the progress bar and not move"). */
+  pin?: ReactNode;
   /** The heading is for screen readers only (the session's title says it). */
   quietTitle?: boolean;
   content: ReactNode;
@@ -351,6 +355,11 @@ export function SessionSteps({
           and be full width with a max height"). */}
           {index === 0 && steps[0].lead && (
             <div className="shrink-0">{steps[0].lead}</div>
+          )}
+          {here.pin && (
+            <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-4) sm:px-7 md:px-0">
+              {here.pin}
+            </div>
           )}
           <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0">
             <header className="pt-(--space-3)">

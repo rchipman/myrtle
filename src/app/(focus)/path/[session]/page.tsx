@@ -446,6 +446,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         backdrop: ideaArt(k),
         crumb: `Idea ${i + 1} of ${ideas.length} · ${k.bookTitle}`,
         mark: <ReadMark idea={k.id} session={session.id} />,
+        pin: fromDeck(k),
         foot: (
           <span className="inline-flex items-center gap-x-2 whitespace-nowrap sm:gap-x-4">
             {ideaHref(k) && (
@@ -464,7 +465,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         ),
         content: (
           <>
-            {fromDeck(k)}
             <ReadTracker idea={k.id} book={k.book} session={session.id}>
               <IdeaCards
                 idea={k}

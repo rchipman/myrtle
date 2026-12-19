@@ -6,10 +6,12 @@ import { useProgress } from "@/lib/progress/hooks";
 import { collectedCards, type CatalogBook } from "@/lib/progress/rules";
 
 /**
- * On a Path stop's first panel of an idea: the idea is the book's own, so say
- * which deck and card it is (Rob, 2026-12-17: "From the Genesis deck · Idea 4
- * of 9"). A reader who already holds the card is told so and may skip to the
- * reflection; the quiz stays optional.
+ * On a Path stop's idea step, pinned under the progress bar (SessionStep's
+ * pin): the idea is the book's own, so say which deck and card it is (Rob,
+ * 2026-12-17: "From the Genesis deck · Idea 4 of 9"), with the reader's
+ * progress toward the deck on the same line. A reader who already holds the
+ * card is told so on the line below and may skip to the reflection; the quiz
+ * stays optional.
  */
 export function FromDeck({
   idea,
@@ -34,28 +36,37 @@ export function FromDeck({
   const held = mine.some((c) => c.idea === idea);
   const total = catalog.cards?.length ?? of;
   return (
-    <div className="mb-(--space-4) font-ui type-ui-label-s text-ink-muted">
-      <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <Link href={href} className="link-underline hover:text-ink">
+    <div className="font-ui type-ui-label-s text-ink-muted">
+      {/* The deck and the reader's progress toward it on one line. */}
+      <p className="flex items-center justify-between gap-3">
+        <Link
+          href={href}
+          className="min-w-0 truncate link-underline hover:text-ink"
+        >
           From the {bookTitle} deck · Idea {at} of {of}
         </Link>
-        {held && (
-          <span className="text-ink">
-            You have this card
-            <span aria-hidden> · </span>
-            <a href="#reflect" className="link-underline hover:text-ink">
-              Skip to the reflection
-            </a>
+        {/* Always drawn, so the line holds its place while progress loads. */}
+        <span className="flex shrink-0 items-center gap-2 tabular-nums">
+          <MetaBar
+            value={mine.length}
+            max={total}
+            className="mt-0 w-12 sm:w-20"
+          />
+          <span>
+            {mine.length} of {total}
+            <span className="max-sm:sr-only"> cards collected</span>
           </span>
-        )}
-      </p>
-      {/* Always drawn, so the line holds its place while progress loads. */}
-      <div className="mt-1.5 flex items-center gap-3">
-        <MetaBar value={mine.length} max={total} className="mt-0 w-32" />
-        <span className="tabular-nums">
-          {mine.length} of {total} cards collected
         </span>
-      </div>
+      </p>
+      {held && (
+        <p className="mt-1 text-ink">
+          You have this card
+          <span aria-hidden> · </span>
+          <a href="#reflect" className="link-underline hover:text-ink">
+            Skip to the reflection
+          </a>
+        </p>
+      )}
     </div>
   );
 }
