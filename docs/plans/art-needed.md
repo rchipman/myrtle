@@ -358,6 +358,23 @@ docs/plans/paths.md (trimmed 2026-12-06).
 | Section 5 | Abraham and Isaac from behind, climbing; the boy carries the wood. Quiet |
 | Section 8 | **Commons**: photo of the Cave of the Patriarchs. The Cave of the Patriarchs enclosure in Hebron (a photo may suit better) |
 
+## Deep dive: Moses
+
+No Moses scene exists yet (only `scene-red-sea`), so the dive's hero has no `scene`. Briefs are in content/deep-dives/moses.json; none generated.
+
+| Slot | Brief |
+| --- | --- |
+| Dive hero | Moses as an old man on the summit of Mount Nebo at evening, staff in hand, looking west across the Jordan valley to hills he will not reach |
+| Sitting 1, The story | The infant Moses in a reed basket at the Nile's edge, his sister in the reeds, Pharaoh's daughter coming down to the water |
+| Sitting 2, The world | **Commons**: photo of the Merneptah Stele in the Cairo museum |
+| Sitting 3, The readings | An open Torah scroll on a synagogue reading desk, a silver pointer on the column |
+| Sitting 4, The legacy | A family Seder table, a child holding a Haggadah open to ask the first question |
+| story-plagues-and-sea | The Israelites crossing the divided sea before dawn, Moses at the shore with his staff raised, a pillar of fire far off |
+| world-egypt | **Commons**: the brickmaking scene from the tomb of Rekhmire at Thebes (photo or line drawing, outside media) |
+| world-sinai | Map: the Delta, Sinai, the Negev and northwest Arabia, marking Rameses, Kadesh-barnea, Jebel Musa, Har Karkom, Sin Bishar and Jabal al-Lawz, two routes dotted |
+| legacy-freedom | **Commons**: photograph of Harriet Tubman, late 1860s (public domain) |
+| legacy-art gallery | **Commons**, six works, rights and files to find: the Dura-Europos burning bush panel, Sluter's Well of Moses, Botticelli's Trials of Moses, Michelangelo's Moses, Rembrandt's Moses with the Ten Commandments, Alma-Tadema's The Finding of Moses |
+
 ## Bookmarks
 
 Each book of the Bible has a bookmark for reading it all (66), and long books have arc bookmarks along the way (77 more). Each award can carry `art: { src, focus }` in `content/journey/awards.json`. The ribbon then shows a tall slice of that painting: faded until begun, coming into colour from the top as chapters are read, full colour once earned. With no `art`, the ribbon falls back to the ink fill.

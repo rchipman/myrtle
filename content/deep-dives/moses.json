@@ -1,0 +1,2079 @@
+{
+  "id": "moses",
+  "entity": "person:moses",
+  "dek": "A Hebrew child raised in Pharaoh's house, a shepherd called from a burning bush, and the teacher three faiths claim. His story read closely, set in its world, and followed to the present.",
+  "hero": {
+    "brief": "Moses as an old man standing on the summit of Mount Nebo at evening, staff in hand, looking west across the Jordan valley toward green hills he will not reach."
+  },
+  "tags": {
+    "passages": [
+      "Exod 2:1-22",
+      "Exod 3:1-4:17",
+      "Exod 14:1-31",
+      "Exod 19:1-20:21",
+      "Exod 32:1-34:35",
+      "Num 20:1-13",
+      "Deut 34:1-12"
+    ],
+    "people": ["aaron", "miriam", "jethro", "joshua", "jesus"],
+    "places": [
+      "egypt",
+      "midian",
+      "red-sea",
+      "mount-sinai",
+      "kadesh",
+      "mount-nebo"
+    ],
+    "objects": [],
+    "themes": ["covenant", "law", "passover", "redemption"]
+  },
+  "question": "Who was Moses, and why do Jews, Christians and Muslims all claim him?",
+  "sittings": [
+    {
+      "id": "the-story",
+      "title": "The story",
+      "minutes": 17,
+      "question": "Who is Moses as the Torah tells it, with his failures left in?",
+      "bridge": "Exodus to Deuteronomy gives a man who kills, runs, argues with God and dies outside the land. When and where could this have happened? The next sitting goes to Egypt's records and the desert.",
+      "hero": {
+        "brief": "The infant Moses in a reed basket among papyrus at the edge of the Nile, his sister watching from the reeds, and Pharaoh's daughter coming down to the water with her attendants."
+      },
+      "sections": [
+        "story-birth-and-bush",
+        "story-plagues-and-sea",
+        "story-sinai-and-calf",
+        "story-wilderness-and-nebo"
+      ]
+    },
+    {
+      "id": "the-world",
+      "title": "The world",
+      "minutes": 12,
+      "question": "What do Egypt's records and the desert say, and what do they leave unsaid?",
+      "bridge": "The evidence fixes a people called Israel in Canaan by about 1208 BC and leaves the rest disputed. The next sitting turns from what can be dug up to what Jews, Christians and Muslims have heard in the story.",
+      "hero": {
+        "brief": "The granite Merneptah Stele standing in a museum gallery, rows of hieroglyphs under a curved top showing the king before the god Amun."
+      },
+      "sections": ["world-egypt", "world-dating", "world-sinai"]
+    },
+    {
+      "id": "the-readings",
+      "title": "The readings",
+      "minutes": 13,
+      "question": "How do Judaism, Christianity and Islam each read Moses, in their own terms?",
+      "bridge": "Three faiths honor Moses and disagree about what became of his Torah. The last sitting follows his law and his story into courts, churches, songs and studios, down to the Passover table.",
+      "hero": {
+        "brief": "An open Torah scroll on a reading desk in a synagogue, a silver pointer resting on the column of Hebrew text."
+      },
+      "sections": ["readings-jewish", "readings-christian", "readings-islam"]
+    },
+    {
+      "id": "the-legacy",
+      "title": "The legacy",
+      "minutes": 13,
+      "question": "What have later ages done with the law of Moses and the story of the exodus?",
+      "bridge": "From the laws of Sinai to a song at Fort Monroe and a speech in Memphis, the story has kept being retold, and each spring it is told again at the Passover table.",
+      "hero": {
+        "brief": "A family Seder table set with flat bread, a plate of bitter herbs and cups of wine, a child holding a Haggadah open to ask the first question."
+      },
+      "sections": [
+        "legacy-law",
+        "legacy-freedom",
+        "legacy-art",
+        "legacy-passover"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "story-birth-and-bush",
+      "lens": "biblical",
+      "title": "Drawn from the water, called from the fire",
+      "place": "midian",
+      "ideas": [
+        "exodus/a-new-king",
+        "exodus/drawn-from-the-water",
+        "exodus/burning-bush"
+      ],
+      "body": [
+        "Exodus opens with a new king who does not know Joseph. Jacob's family has grown into a people, and Pharaoh fears them. He puts them to forced labor, then orders every Hebrew boy thrown into the Nile. Two midwives, Shiphrah and Puah, quietly refuse to kill. The first people to resist Pharaoh in this book are women. The story keeps their names and never gives the king's.",
+        "A Levite woman hides her son for three months, then sets him among the reeds in a basket coated with tar and pitch. His sister watches from a distance. Pharaoh's daughter finds the baby, pities him, and without knowing it pays his own mother to nurse him. She names him Moses. The child who will one day break Egypt's hold grows up in the royal house, raised by the daughter of the man who ordered his death.",
+        "As a grown man, Moses sees an Egyptian beating a Hebrew. He kills the Egyptian and hides the body in the sand. The next day a Hebrew throws it back at him: who made you ruler and judge over us? Pharaoh hears of it, and Moses runs to Midian. There he defends seven sisters at a well, marries one of them, Zipporah, and keeps sheep for her father. Exodus gives no verdict on the killing. It reports it and moves on.",
+        "Many years pass. At Horeb, the mountain of God, Moses turns aside to look at a bush that burns and is not burned up. A voice calls his name twice and tells him to take off his sandals. God has seen the misery of his people and is sending Moses to Pharaoh. Moses answers with five objections. Who am I? What is your name? They will not believe me. I cannot speak well. Please send someone else.",
+        "The second objection draws the most studied answer in the book. Asked for a name, God says “I AM WHO I AM,” and then gives the four-letter name that English Bibles print as the LORD. The Hebrew can also be read as “I will be what I will be.” The name is tied to the verb to be, and it follows a promise made a few lines earlier: I will be with you. God gives Aaron as a spokesman, and the unwilling shepherd goes back to Egypt."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 2:10",
+          "translation": "BSB",
+          "text": "When the child had grown older, she brought him to Pharaoh’s daughter, and he became her son. She named him Moses and explained, “I drew him out of the water.”"
+        },
+        {
+          "ref": "Exod 3:5",
+          "translation": "BSB",
+          "text": "“Do not come any closer,” God said. “Take off your sandals, for the place where you are standing is holy ground.”"
+        },
+        {
+          "ref": "Exod 4:10",
+          "translation": "BSB",
+          "text": "“Please, Lord,” Moses replied, “I have never been eloquent, neither in the past nor since You have spoken to Your servant, for I am slow of speech and tongue.”"
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "fact",
+          "after": 2,
+          "title": "A name with two homes",
+          "text": "Exodus explains the name Moses from a Hebrew verb meaning to draw out. Many scholars also hear in it the Egyptian word for is born, the same element that ends the royal names Thutmose and Ramesses. A princess giving a foundling an Egyptian name, and Hebrew speakers later hearing their own language in it, would fit the story's setting.",
+          "sources": ["wikipedia-moses"]
+        },
+        {
+          "kind": "tree",
+          "after": 3,
+          "title": "The family of Moses",
+          "people": [
+            {
+              "id": "levi",
+              "name": "Levi",
+              "text": "Third son of Jacob and father of the tribe from which Israel's priests and temple servants come.",
+              "refs": ["Exod 6:16"]
+            },
+            {
+              "id": "kohath",
+              "name": "Kohath",
+              "parent": "levi",
+              "text": "Son of Levi and grandfather of Moses in the family list of Exodus 6.",
+              "refs": ["Exod 6:16-18"]
+            },
+            {
+              "id": "amram",
+              "name": "Amram",
+              "parent": "kohath",
+              "text": "Son of Kohath, husband of Jochebed and father of Aaron, Moses and Miriam. He lives 137 years.",
+              "refs": ["Exod 6:18-20"]
+            },
+            {
+              "id": "jochebed",
+              "name": "Jochebed",
+              "spouse": "amram",
+              "text": "A daughter of Levi who marries her nephew Amram, so she is his father's sister. She hides her baby for three months and is then paid to nurse him.",
+              "refs": ["Exod 6:20", "Num 26:59", "Exod 2:1-9"]
+            },
+            {
+              "id": "miriam",
+              "name": "Miriam",
+              "parent": "amram",
+              "text": "The sister, called a prophetess, who leads the women in song at the sea. She later challenges Moses and dies at Kadesh.",
+              "refs": ["Exod 15:20-21", "Num 12:1-15", "Num 20:1"]
+            },
+            {
+              "id": "aaron",
+              "name": "Aaron",
+              "parent": "amram",
+              "text": "The older brother, three years ahead of Moses. He is Moses' spokesman, the maker of the golden calf and Israel's first high priest.",
+              "refs": ["Exod 7:7", "Exod 4:14-16", "Exod 32:1-6"]
+            },
+            {
+              "id": "moses",
+              "name": "Moses",
+              "parent": "amram",
+              "text": "Raised in Pharaoh's house, a shepherd in Midian, then the leader of Israel for forty years. He marries Zipporah, daughter of a priest of Midian.",
+              "refs": ["Exod 2:10", "Exod 2:21"]
+            },
+            {
+              "id": "gershom",
+              "name": "Gershom",
+              "parent": "moses",
+              "text": "First son of Moses and Zipporah, born in Midian. His name recalls that Moses was a foreigner in a foreign land.",
+              "refs": ["Exod 2:22"]
+            },
+            {
+              "id": "eliezer",
+              "name": "Eliezer",
+              "parent": "moses",
+              "text": "Second son of Moses and Zipporah. His name means my God is help, for rescue from Pharaoh's sword.",
+              "refs": ["Exod 18:4"]
+            }
+          ]
+        },
+        {
+          "kind": "pull",
+          "after": 4,
+          "text": "I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’",
+          "by": "God to Moses, Exodus 3:14"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The midwives Shiphrah and Puah feared God and did not kill the Hebrew boys as the king of Egypt had ordered.",
+          "certainty": "scripture",
+          "refs": ["Exod 1:15-17"]
+        },
+        {
+          "text": "Pharaoh's daughter drew the child from the Nile, his own mother nursed him, and the princess named him Moses.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:5-10"]
+        },
+        {
+          "text": "Moses killed an Egyptian who was beating a Hebrew, fled to Midian and married Zipporah.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:11-21"]
+        },
+        {
+          "text": "At the burning bush God sent Moses to Pharaoh and gave Aaron as his spokesman.",
+          "certainty": "scripture",
+          "refs": ["Exod 3:1-10", "Exod 4:14-16"]
+        },
+        {
+          "text": "The name Moses resembles an Egyptian word meaning is born, found in royal names such as Thutmose.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-moses"]
+        },
+        {
+          "text": "How the words of Exodus 3:14 should be translated is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-i-am-that-i-am"],
+          "positions": [
+            {
+              "label": "I am who I am",
+              "text": "Most English Bibles, the BSB among them, use the present tense, which stresses that God simply is.",
+              "sources": ["bsb", "wikipedia-i-am-that-i-am"]
+            },
+            {
+              "label": "I will be what I will be",
+              "text": "The Hebrew verb form often points to the future, so many Jewish translations and some Christian ones read a promise of presence: I will be there.",
+              "sources": ["wikipedia-i-am-that-i-am"]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "story-birth-midwives",
+          "prompt": "Who are the first people in Exodus to defy Pharaoh's order?",
+          "choices": [
+            "Moses and Aaron",
+            "The elders of Israel",
+            "The midwives Shiphrah and Puah",
+            "Pharaoh's own officials"
+          ],
+          "answer": 2,
+          "explanation": "Before Moses is born, two midwives refuse to kill the Hebrew boys. Exodus names them and leaves the king unnamed.",
+          "ref": "Exod 1:15-17"
+        },
+        {
+          "id": "story-birth-objections",
+          "prompt": "How does Moses respond when God sends him to Pharaoh?",
+          "choices": [
+            "With a run of objections that ends in asking God to send someone else",
+            "With a vow to free his people or die",
+            "With silence until Aaron speaks for him",
+            "With a request for an army"
+          ],
+          "answer": 0,
+          "explanation": "Moses raises five objections at the bush. The last is a plain plea to send another person, and God answers by giving him Aaron.",
+          "ref": "Exod 4:13"
+        },
+        {
+          "id": "story-birth-killing",
+          "prompt": "What does Exodus leave out when it tells of Moses killing the Egyptian?",
+          "choices": [
+            "Where the body was hidden",
+            "Who saw it happen",
+            "Why Moses fled",
+            "Any verdict on whether the killing was right"
+          ],
+          "answer": 3,
+          "explanation": "The text says what Moses did and what followed. It does not praise or condemn the act, and later readers have judged it in both ways.",
+          "ref": "Exod 2:11-15"
+        }
+      ]
+    },
+    {
+      "id": "story-plagues-and-sea",
+      "lens": "biblical",
+      "title": "Let My people go",
+      "place": "red-sea",
+      "ideas": [
+        "exodus/let-my-people-go",
+        "exodus/passover-lamb",
+        "exodus/through-the-sea"
+      ],
+      "body": [
+        "The first meeting with Pharaoh fails. Pharaoh asks who the LORD is that he should obey him, and then makes the work harder: the same number of bricks, with no straw supplied. The Israelite foremen blame Moses, and Moses turns on God. Why did you ever send me? You have not rescued your people at all. The book lets its leader complain early, and God does not rebuke him for it.",
+        "Then ten blows fall on Egypt. The Nile turns to blood. Frogs, gnats and flies swarm. Livestock die, boils break out, hail and locusts strip the fields, and darkness covers the land for three days. Again and again Pharaoh gives way and then takes it back. The stated aim is knowledge. Egypt will know who the LORD is, and so will Israel, who are told to repeat the story to their grandchildren.",
+        "The tenth blow is the death of every firstborn in Egypt. Before it comes, each Israelite household kills a lamb and paints its blood on the doorposts. They eat it in a hurry, with flat bread and bitter herbs, dressed for the road. The meal is ordered as a yearly memorial before the night it remembers has even happened. Children will ask what it means, and parents are given the words to answer.",
+        "Pharaoh sends the people away in the night, then changes his mind and chases them with chariots. Caught between the army and the sea, the people cry that Moses has brought them out to die. Moses stretches out his hand. An east wind blows all night, the waters divide, and Israel walks through on dry ground. At dawn the sea returns over the Egyptian army.",
+        "On the far shore they sing. Miriam, here called a prophetess, takes a tambourine and leads the women in dance. Exodus says the people feared the LORD and believed in him and in his servant Moses. Three days later they are grumbling about bitter water, and a month after that about food. Rescue, then complaint: the pattern holds for the next forty years."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 5:1-2",
+          "translation": "BSB",
+          "text": "After that, Moses and Aaron went to Pharaoh and said, “This is what the LORD, the God of Israel, says: ‘Let My people go, so that they may hold a feast to Me in the wilderness.’” But Pharaoh replied, “Who is the LORD that I should obey His voice and let Israel go? I do not know the LORD, and I will not let Israel go.”"
+        },
+        {
+          "ref": "Exod 12:13",
+          "translation": "BSB",
+          "text": "The blood on the houses where you are staying will be a sign; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt."
+        },
+        {
+          "ref": "Exod 14:21-22",
+          "translation": "BSB",
+          "text": "Then Moses stretched out his hand over the sea, and all that night the LORD drove back the sea with a strong east wind that turned it into dry land. So the waters were divided, and the Israelites went through the sea on dry ground, with walls of water on their right and on their left."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "fact",
+          "after": 2,
+          "title": "Who hardened Pharaoh's heart?",
+          "text": "Exodus says it both ways. After several of the early plagues Pharaoh hardens his own heart, as in Exodus 8:15 and 8:32. From the sixth plague on, the text says the LORD hardened it, as in 9:12, which God had foretold in 4:21. Jewish and Christian interpreters have long argued over how a king can be judged for a choice God had a hand in.",
+          "sources": ["bsb", "wikipedia-plagues-of-egypt"]
+        },
+        {
+          "kind": "figure",
+          "after": 4,
+          "layout": "wide",
+          "art": {
+            "brief": "The Israelites walking through the divided sea before dawn, a wall of dark water on each side, Moses at the shore behind them with his staff raised, a pillar of fire in the distance."
+          },
+          "caption": "Exodus 14 gives the crossing a whole night and a strong east wind. The song in chapter 15 tells the same event as poetry."
+        }
+      ],
+      "claims": [
+        {
+          "text": "Pharaoh refused the first request and ordered the Israelites to make bricks without being given straw.",
+          "certainty": "scripture",
+          "refs": ["Exod 5:1-9"]
+        },
+        {
+          "text": "Moses complained to God that he had not rescued his people at all.",
+          "certainty": "scripture",
+          "refs": ["Exod 5:22-23"]
+        },
+        {
+          "text": "The Passover meal was commanded as a lasting yearly memorial on the night of the tenth plague.",
+          "certainty": "scripture",
+          "refs": ["Exod 12:1-14"]
+        },
+        {
+          "text": "The LORD drove the sea back with a strong east wind all night, and Israel crossed on dry ground.",
+          "certainty": "scripture",
+          "refs": ["Exod 14:21-22"]
+        },
+        {
+          "text": "Exodus attributes the hardening of Pharaoh's heart both to Pharaoh himself and to the LORD.",
+          "certainty": "scripture",
+          "refs": ["Exod 8:15", "Exod 9:12"]
+        },
+        {
+          "text": "The ten plagues have been read as strikes against the gods and the natural order of Egypt, and as natural disasters seen as God's hand; neither reading can be tested against Egyptian records.",
+          "certainty": "speculative",
+          "sources": ["wikipedia-plagues-of-egypt"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "story-plagues-purpose",
+          "prompt": "What aim does Exodus give for the plagues?",
+          "choices": [
+            "To destroy Egypt for good",
+            "That Egypt and Israel would know who the LORD is",
+            "To make Moses king in Pharaoh's place",
+            "To win Egypt's treasure for Israel"
+          ],
+          "answer": 1,
+          "explanation": "The plague stories repeat one purpose: that Pharaoh, Egypt and Israel will know the LORD. Pharaoh had opened by asking who the LORD was.",
+          "ref": "Exod 5:2"
+        },
+        {
+          "id": "story-plagues-memorial",
+          "prompt": "What is unusual about when the Passover meal is commanded?",
+          "choices": [
+            "It is given only after Israel reaches Sinai",
+            "It is given to Aaron and kept from Moses",
+            "It is set as a yearly memorial before the night it remembers",
+            "It is given by Pharaoh's daughter"
+          ],
+          "answer": 2,
+          "explanation": "Exodus 12 lays down the yearly feast while Israel is still in Egypt, before the tenth plague falls.",
+          "ref": "Exod 12:14"
+        },
+        {
+          "id": "story-plagues-after-sea",
+          "prompt": "What do the people do three days after the song at the sea?",
+          "choices": [
+            "Grumble against Moses about water",
+            "Build an altar of thanks",
+            "Turn back toward Egypt",
+            "Choose Miriam as leader"
+          ],
+          "answer": 0,
+          "explanation": "At Marah the water is bitter and the people grumble. The swing from rescue to complaint sets the tone for the wilderness years.",
+          "ref": "Exod 15:22-24"
+        }
+      ]
+    },
+    {
+      "id": "story-sinai-and-calf",
+      "lens": "biblical",
+      "title": "The mountain and the calf",
+      "place": "mount-sinai",
+      "ideas": [
+        "exodus/eagles-wings",
+        "exodus/ten-words",
+        "exodus/golden-calf",
+        "exodus/goodness-passes-by"
+      ],
+      "body": [
+        "In the third month Israel camps at Sinai. Before any law is given, God makes an offer. You have seen what I did to Egypt and how I carried you on eagles' wings. If you keep my covenant, you will be my treasured possession, a kingdom of priests and a holy nation. The people agree at once, before they have heard a single term.",
+        "With thunder, cloud and a long trumpet blast, God speaks the Ten Words. They open with a reminder of rescue before any command is given. The frightened people beg Moses to stand between them and God. He goes up and receives further laws, reads the Book of the Covenant aloud, and the people answer that they will do all of it. Moses sprinkles blood on the altar and on the people to seal the covenant.",
+        "Moses climbs again and stays forty days. Below, the people ask Aaron for gods to go ahead of them. He casts a golden calf and calls a feast to the LORD. The covenant is broken within weeks of the oath. God tells Moses to stand aside so that he can destroy them and begin again with Moses alone. Moses turns the offer down and argues: what will Egypt say, and what about the promise to Abraham?",
+        "Then he goes down, sees the dancing and smashes the tablets. He burns the calf, grinds it to powder and makes the people drink it. At his word the Levites kill about three thousand men. Exodus does not soften this. The next day Moses climbs back up and puts his own life on the table: forgive them, and if not, blot me out of your book.",
+        "Moses asks to see God's glory. Hidden in a cleft of the rock, he hears the name proclaimed: compassionate and gracious, slow to anger, abounding in loving devotion, and yet not clearing the guilty. New tablets are cut. When Moses comes down his face shines, and he begins to wear a veil. The book ends with the tabernacle built and filled with glory. The God of the mountain now lives in the middle of the camp."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 19:5-6",
+          "translation": "BSB",
+          "text": "Now if you will indeed obey My voice and keep My covenant, you will be My treasured possession out of all the nations—for the whole earth is Mine. And unto Me you shall be a kingdom of priests and a holy nation.’ These are the words that you are to speak to the Israelites.”"
+        },
+        {
+          "ref": "Exod 32:31-32",
+          "translation": "BSB",
+          "text": "So Moses returned to the LORD and said, “Oh, what a great sin these people have committed! They have made gods of gold for themselves. Yet now, if You would only forgive their sin.... But if not, please blot me out of the book that You have written.”"
+        },
+        {
+          "ref": "Exod 34:6-7",
+          "translation": "BSB",
+          "text": "Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness, maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”"
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "pull",
+          "after": 2,
+          "text": "All that the LORD has spoken we will do, and we will be obedient.",
+          "by": "Israel at Sinai, Exodus 24:7"
+        },
+        {
+          "kind": "fact",
+          "after": 4,
+          "title": "Words that are quoted back",
+          "text": "The description of God in Exodus 34:6 to 7 becomes a refrain across the Hebrew Bible. Moses himself quotes it to God in Numbers 14:18 when the people refuse the land, and Jonah, Joel and several psalms repeat it. Jewish tradition counts thirteen attributes of mercy in these verses and recites them on fast days and at the High Holy Days.",
+          "sources": ["bsb", "wikipedia-thirteen-attributes-of-mercy"]
+        }
+      ],
+      "claims": [
+        {
+          "text": "At Sinai God offered Israel a covenant: to be his treasured possession, a kingdom of priests and a holy nation.",
+          "certainty": "scripture",
+          "refs": ["Exod 19:3-6"]
+        },
+        {
+          "text": "The people heard the Book of the Covenant read and promised to do all that the LORD had spoken.",
+          "certainty": "scripture",
+          "refs": ["Exod 24:7-8"]
+        },
+        {
+          "text": "Aaron made a golden calf while Moses was on the mountain, and Moses broke the tablets when he saw it.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:1-6", "Exod 32:19"]
+        },
+        {
+          "text": "About three thousand men died at the hands of the Levites after the calf.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:26-28"]
+        },
+        {
+          "text": "Moses refused God's offer to make a new nation from him and asked to be blotted out if Israel was not forgiven.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:10-14", "Exod 32:32"]
+        },
+        {
+          "text": "Jewish tradition counts thirteen attributes of mercy in Exodus 34:6 to 7 and recites them in prayers of repentance.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-thirteen-attributes-of-mercy"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "story-sinai-first-word",
+          "prompt": "How do the Ten Words begin?",
+          "choices": [
+            "With a ban on idols",
+            "With the command to keep the Sabbath",
+            "With a warning of punishment",
+            "With a reminder that the LORD brought Israel out of slavery"
+          ],
+          "answer": 3,
+          "explanation": "Exodus 20:2 comes first: the LORD names himself as the one who brought Israel out of Egypt. The commands follow from that rescue.",
+          "ref": "Exod 20:2"
+        },
+        {
+          "id": "story-sinai-offer",
+          "prompt": "What does Moses do when God offers to destroy Israel and start again with him?",
+          "choices": [
+            "He accepts and asks for time",
+            "He refuses and pleads for the people",
+            "He asks that Aaron be spared",
+            "He says nothing and goes down"
+          ],
+          "answer": 1,
+          "explanation": "Moses argues from God's name among the nations and from the promise to Abraham, Isaac and Israel. Later he offers his own life.",
+          "ref": "Exod 32:11-13"
+        },
+        {
+          "id": "story-sinai-name",
+          "prompt": "Which phrase belongs to the name God proclaims in Exodus 34?",
+          "choices": [
+            "Mighty in battle and swift to judge",
+            "Hidden in thick darkness",
+            "Slow to anger, abounding in loving devotion",
+            "Jealous for his holy mountain"
+          ],
+          "answer": 2,
+          "explanation": "The LORD is called compassionate and gracious, slow to anger and abounding in loving devotion and faithfulness, and one who does not leave the guilty unpunished.",
+          "ref": "Exod 34:6-7"
+        }
+      ]
+    },
+    {
+      "id": "story-wilderness-and-nebo",
+      "lens": "biblical",
+      "title": "Forty years and a view from Nebo",
+      "place": "mount-nebo",
+      "journey": "wilderness-to-moab",
+      "ideas": [
+        "numbers/twelve-spies",
+        "numbers/water-from-the-rock",
+        "deuteronomy/choose-life",
+        "deuteronomy/the-view-from-nebo"
+      ],
+      "body": [
+        "Numbers follows the march from Sinai, and the complaints come quickly: the food, the water, Moses himself. At one point Moses breaks. He tells God he cannot carry this people alone and asks to die. Seventy elders are given a share of his load. Then Miriam and Aaron question his standing, and God answers that with Moses he speaks face to face. The narrator adds that Moses was the humblest man on earth.",
+        "From Kadesh, twelve spies go into Canaan. Ten report that its people are too strong. The camp weeps all night and talks of choosing a leader to take them back to Egypt. God again offers to start over with Moses, and again Moses pleads, quoting God's own words from Sinai. The people are forgiven, but that generation will die in the wilderness. Forty years are set, one for each day of spying. Only Caleb and Joshua will enter.",
+        "The years pass in a few chapters. Korah, a fellow Levite, leads a revolt, saying the whole community is holy and Moses has set himself too high. The ground opens under the rebels. Snakes strike the camp, and Moses lifts a bronze snake on a pole so that the bitten may look and live. Then Miriam dies at Kadesh, and the water runs out again.",
+        "At Meribah God tells Moses to take his staff and speak to the rock. Moses calls the people rebels, asks whether we must bring them water, and strikes the rock twice. Water pours out. Then comes the sentence on Moses and Aaron: because you did not trust me, you will not bring this people into the land. The text does not spell out the fault, and readers have never settled what it was.",
+        "Deuteronomy is his farewell, spoken in Moab to the children of those who left Egypt. He retells the journey and tells them the covenant was made with them, the living. He gives them the words that Jews still say daily: Hear, O Israel. He sets life and death before them and urges them to choose life. He admits he begged to cross the Jordan and was told to stop asking. He lays his hands on Joshua.",
+        "Then he climbs Mount Nebo. God shows him the whole land and repeats the oath to Abraham. Moses dies there at a hundred and twenty, his eyes still clear, and God buries him in a valley that no one can find. Israel mourns thirty days. The five books end there, east of the Jordan, with the land still ahead."
+      ],
+      "quotes": [
+        {
+          "ref": "Num 20:10-12",
+          "translation": "BSB",
+          "text": "Then Moses and Aaron gathered the assembly in front of the rock, and Moses said to them, “Listen now, you rebels, must we bring you water out of this rock?” Then Moses raised his hand and struck the rock twice with his staff, so that a great amount of water gushed out, and the congregation and their livestock were able to drink. But the LORD said to Moses and Aaron, “Because you did not trust Me to show My holiness in the sight of the Israelites, you will not bring this assembly into the land that I have given them.”"
+        },
+        {
+          "ref": "Deut 34:5-6",
+          "translation": "BSB",
+          "text": "So Moses the servant of the LORD died there in the land of Moab, as the LORD had said. And He buried him in a valley in the land of Moab facing Beth-peor, and no one to this day knows the location of his grave."
+        },
+        {
+          "ref": "Deut 34:10",
+          "translation": "BSB",
+          "text": "Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face—"
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "pull",
+          "after": 2,
+          "text": "Would it not be better for us to go back to Egypt?",
+          "by": "Israel at Kadesh, Numbers 14:3"
+        },
+        {
+          "kind": "fact",
+          "after": 4,
+          "title": "What did Moses do wrong?",
+          "text": "Numbers 20:12 names a failure of trust and no more. Rashi, in 11th-century France, said Moses struck the rock when he had been told to speak to it. Maimonides, a century later, said the fault was his anger at the people. Others point to the word we, as if Moses and Aaron were the ones giving water. Psalm 106:33 says only that rash words came from his lips.",
+          "sources": [
+            "rashi-numbers-20-12",
+            "maimonides-eight-chapters-4",
+            "wikipedia-massah-and-meribah"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "text": "Moses told God the people were too heavy a burden and asked to die.",
+          "certainty": "scripture",
+          "refs": ["Num 11:14-15"]
+        },
+        {
+          "text": "God said he spoke with Moses face to face, and the narrator calls Moses more humble than anyone on earth.",
+          "certainty": "scripture",
+          "refs": ["Num 12:3", "Num 12:6-8"]
+        },
+        {
+          "text": "After the spies' report the generation that left Egypt was sentenced to forty years in the wilderness.",
+          "certainty": "scripture",
+          "refs": ["Num 14:26-35"]
+        },
+        {
+          "text": "At Meribah Moses struck the rock twice, and God told him and Aaron they would not bring Israel into the land.",
+          "certainty": "scripture",
+          "refs": ["Num 20:7-12"]
+        },
+        {
+          "text": "Moses died on Mount Nebo at 120 and was buried in a valley in Moab; no one knows the grave.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:1-7"]
+        },
+        {
+          "text": "What Moses' sin at Meribah was is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-massah-and-meribah"],
+          "positions": [
+            {
+              "label": "He struck the rock",
+              "text": "Rashi holds that Moses was told to speak to the rock and struck it, so the people missed the lesson of a rock obeying a word.",
+              "sources": ["rashi-numbers-20-12"]
+            },
+            {
+              "label": "He lost his temper",
+              "text": "Maimonides holds that the fault was anger: Moses called the people rebels, and they took his anger for God's.",
+              "sources": ["maimonides-eight-chapters-4"]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "story-wilderness-plea",
+          "prompt": "What argument does Moses use when God threatens to destroy Israel after the spies return?",
+          "choices": [
+            "He quotes God's own words about being slow to anger",
+            "He promises the people will fight",
+            "He offers to return to Egypt himself",
+            "He blames the ten spies alone"
+          ],
+          "answer": 0,
+          "explanation": "In Numbers 14 Moses repeats the name God proclaimed at Sinai and asks him to act in keeping with it.",
+          "ref": "Num 14:17-19"
+        },
+        {
+          "id": "story-wilderness-meribah",
+          "prompt": "What reason does Numbers give for keeping Moses out of the land?",
+          "choices": [
+            "He killed an Egyptian in his youth",
+            "He married a foreign wife",
+            "He broke the first tablets",
+            "He did not trust God to show his holiness before Israel"
+          ],
+          "answer": 3,
+          "explanation": "Numbers 20:12 names a failure of trust at the rock. It does not say which act showed it, and interpreters differ.",
+          "ref": "Num 20:12"
+        },
+        {
+          "id": "story-wilderness-grave",
+          "prompt": "What does Deuteronomy say about the grave of Moses?",
+          "choices": [
+            "It lies beside Aaron's on Mount Hor",
+            "No one knows where it is",
+            "Joshua carried his bones into Canaan",
+            "It is marked by twelve stones"
+          ],
+          "answer": 1,
+          "explanation": "Deuteronomy 34:6 says God buried Moses in a valley in Moab and that no one knows the place to this day.",
+          "ref": "Deut 34:6"
+        }
+      ]
+    },
+    {
+      "id": "world-egypt",
+      "lens": "historical",
+      "title": "Egypt of the New Kingdom",
+      "place": "egypt",
+      "body": [
+        "The Egypt of the exodus story is the New Kingdom, the age of Egypt's empire. It began about 1550 BC, when kings from Thebes drove out the Hyksos, rulers of West Asian origin who had held the Nile Delta. The new dynasties pushed their armies into Canaan and Syria. For most dates proposed for Moses, Canaan itself was under Egyptian control. Leaving Egypt for Canaan meant going from the center of an empire to its edge.",
+        "People from Canaan were a common sight in Egypt. Egyptian records show small groups of Semitic speakers moving in and out during these centuries, as traders, as herders in dry years, and as prisoners of war. One papyrus from the reign of Seti II, known as Anastasi V, holds a border officer's report about two slaves who slipped past the forts into the desert. They were not Israelites, but the report shows the kind of flight Exodus describes.",
+        "What Egypt does not supply is any mention of Moses, the plagues or a mass departure. Surveys of the Sinai Peninsula have found almost no trace of settlement from the second millennium BC. Those who defend the story answer that pharaohs did not carve their defeats in stone and that the damp Delta has kept very little papyrus. Those who doubt it answer that two million people would leave some mark. The silence is real, and each side reads it differently.",
+        "The birth story has a well-known relative. An Akkadian text about Sargon, a king of Mesopotamia a thousand years before Moses, says his mother set him on the river in a reed basket sealed with bitumen, and a water-drawer raised him. Some scholars think Exodus borrows a familiar pattern. Others note how Exodus turns it around: Sargon's tale lifts an unknown child to a throne, while Moses leaves a palace to join slaves.",
+        "One more piece of evidence concerns the name of God. Egyptian lists carved at Soleb and Amara, in what is now Sudan, name groups of Shasu, nomads of the southern deserts. One group carries a name written yhw. Some scholars connect it with the four-letter name and with the region where the Bible sets Sinai and Midian. Moses' father-in-law is a priest of Midian, and one theory holds that Israel first learned the name there. It remains a theory."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 1:11",
+          "translation": "BSB",
+          "text": "So the Egyptians appointed taskmasters over the Israelites to oppress them with forced labor. As a result, they built Pithom and Rameses as store cities for Pharaoh."
+        },
+        {
+          "ref": "Acts 7:22",
+          "translation": "BSB",
+          "text": "So Moses was educated in all the wisdom of the Egyptians and was powerful in speech and action."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "fact",
+          "after": 2,
+          "title": "The city called Rameses",
+          "text": "Ramesses II ruled Egypt from about 1279 to 1213 BC. He built a new capital, Pi-Ramesses, in the eastern Delta. Exodus 1:11 says the Israelites built Rameses and Pithom. The Egyptian forms of Rameses, Pithom and Yam Suph turn up together only in texts from the age of the Ramesses kings. The name Pi-Ramesse fell out of use by about 1085 BC.",
+          "sources": ["wikipedia-pi-ramesses", "bas-exodus-fact-or-fiction"]
+        },
+        {
+          "kind": "figure",
+          "after": 4,
+          "layout": "wide",
+          "art": {
+            "brief": "Photo or line drawing of the brickmaking scene from the tomb of Rekhmire at Thebes: foreign workers drawing water, molding mud bricks and carrying them, with an overseer holding a rod."
+          },
+          "caption": "A wall painting from a vizier's tomb at Thebes shows captives from Syria and Nubia making mud bricks for a temple. It dates from the 15th century BC."
+        }
+      ],
+      "claims": [
+        {
+          "text": "Exodus says the Israelites built Pithom and Rameses as store cities for Pharaoh.",
+          "certainty": "scripture",
+          "refs": ["Exod 1:11"]
+        },
+        {
+          "text": "The Hyksos were expelled from Egypt about 1550 BC, and the Jewish historian Josephus later linked them with the Israelites.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-sources-and-parallels-of-the-exodus",
+            "wikipedia-hyksos"
+          ]
+        },
+        {
+          "text": "Small groups of Semitic speakers are documented moving into and out of Egypt in the 18th and 19th dynasties.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-sources-and-parallels-of-the-exodus",
+            "wikipedia-the-exodus"
+          ]
+        },
+        {
+          "text": "No Egyptian text mentions Moses or the exodus, and the Sinai shows almost no occupation in the second millennium BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sources-and-parallels-of-the-exodus"]
+        },
+        {
+          "text": "How the birth story of Moses relates to the birth story of Sargon of Akkad is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-sargon-of-akkad"],
+          "positions": [
+            {
+              "label": "A borrowed pattern",
+              "text": "The Sargon text is known from Assyrian copies of the first millennium BC, and some scholars think Exodus 2 adapts it or a shared folk pattern of the exposed child.",
+              "sources": ["wikipedia-sargon-of-akkad", "wikipedia-moses"]
+            },
+            {
+              "label": "A different story",
+              "text": "Others stress the differences: an Egyptian setting and Egyptian loanwords, a child hidden to escape a decree, and a hero who moves down from the palace to the slaves.",
+              "sources": ["jewish-encyclopedia-moses", "wikipedia-moses"]
+            }
+          ]
+        },
+        {
+          "text": "The name yhw among the Shasu in Egyptian lists may be linked with Israel's God, and the Kenite hypothesis proposes that the name was learned in Midian.",
+          "certainty": "speculative",
+          "sources": ["wikipedia-shasu", "wikipedia-kenite-hypothesis"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "world-egypt-canaan",
+          "prompt": "Why does the reach of New Kingdom Egypt matter for the exodus story?",
+          "choices": [
+            "Egypt had no army in this period",
+            "Canaan was empty of people",
+            "Egypt controlled Canaan for much of the period, so leaving Egypt did not mean leaving its power",
+            "Egypt and Canaan shared one language"
+          ],
+          "answer": 2,
+          "explanation": "Egyptian armies and governors held Canaan through much of the New Kingdom. Historians weigh this when they ask how a people could flee Egypt into Canaan.",
+          "ref": "Exod 13:17"
+        },
+        {
+          "id": "world-egypt-anastasi",
+          "prompt": "What does Papyrus Anastasi V show?",
+          "choices": [
+            "That slaves did sometimes escape past Egypt's border forts into the desert",
+            "That Moses was known to Egyptian scribes",
+            "That the Nile once turned red",
+            "That Israel built the pyramids"
+          ],
+          "answer": 0,
+          "explanation": "The papyrus reports two runaway slaves in the reign of Seti II. It does not mention Israel. It shows that such flight was part of life on Egypt's frontier.",
+          "ref": "Exod 14:5"
+        },
+        {
+          "id": "world-egypt-silence",
+          "prompt": "How do the two sides read Egypt's silence about the exodus?",
+          "choices": [
+            "Both sides say it settles the matter",
+            "Both sides ignore it",
+            "Neither side accepts that Egypt is silent",
+            "One says kings did not record defeats, the other that so large a group would leave traces"
+          ],
+          "answer": 3,
+          "explanation": "Defenders point to the habits of royal inscriptions and the poor survival of papyrus in the Delta. Doubters point to the numbers Exodus gives and the empty Sinai surveys.",
+          "ref": "Exod 12:37"
+        }
+      ]
+    },
+    {
+      "id": "world-dating",
+      "lens": "historical",
+      "title": "When, and whether",
+      "body": [
+        "The Bible gives two anchors, and they point to different centuries. First Kings says Solomon began the temple in the 480th year after Israel left Egypt. Solomon's fourth year is usually put at about 966 BC, which sets the exodus at about 1446 BC. Exodus, though, names the store city Rameses, and the kings called Ramesses belong to the 13th century BC and later.",
+        "Readers who take the 480 years as a plain count hold the early date. By the usual Egyptian chronology it falls in the reign of Thutmose III, the great conqueror of the 18th dynasty. On this view the name Rameses in Exodus is a later name for an older site. The main difficulty lies in Canaan. Excavations there have not found a wave of destruction about 1400 BC to match the book of Joshua.",
+        "The late date puts the exodus under Ramesses II in the 13th century BC. It rests on the city names, on the Ramesside setting of the place names in Exodus, and on the hundreds of small villages that appear in the hills of Canaan about 1200 BC. The 480 years are then read as a round figure, twelve generations of forty years. This date has a limit, and the limit is a stone.",
+        "In 1896 Flinders Petrie found a granite slab at Thebes set up by Merneptah, the son of Ramesses II. Most of it celebrates a victory over Libya in the king's fifth year, about 1208 BC. The closing lines turn to Canaan and name Ashkelon, Gezer, Yanoam and Israel. The hieroglyphs mark the first three as towns and Israel as a people. By then a group called Israel was in Canaan and known to Egypt. It is the earliest mention of Israel outside the Bible.",
+        "A third position doubts that an exodus on the Bible's scale took place. Israel Finkelstein and Neil Asher Silberman argue that Israel arose mostly from within Canaan and that the story took its present shape in the 7th century BC. Others, such as Avraham Faust, think a small group did leave Egypt and that its memory became the story of the whole people. The prophets Amos and Hosea already refer to the exodus in the 8th century BC, so the tradition is older than its final written form.",
+        "The dating debate is tied to another: who wrote the Torah? Deuteronomy says Moses wrote down this law, and Jews and Christians long held that he wrote all five books. In the 12th century Abraham ibn Ezra hinted that a few lines came later, and in the 17th Baruch Spinoza said so outright. Most university scholars now see several sources joined over centuries and finished in the Persian period. Orthodox Jews and many conservative Christians hold that the Torah comes from Moses."
+      ],
+      "quotes": [
+        {
+          "ref": "1Kgs 6:1",
+          "translation": "BSB",
+          "text": "In the four hundred and eightieth year after the Israelites had come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month of Ziv, the second month, he began to build the house of the LORD."
+        },
+        {
+          "ref": "Exod 12:37",
+          "translation": "BSB",
+          "text": "The Israelites journeyed from Rameses to Succoth with about 600,000 men on foot, besides women and children."
+        },
+        {
+          "ref": "Deut 31:9",
+          "translation": "BSB",
+          "text": "So Moses wrote down this law and gave it to the priests, the sons of Levi, who carried the ark of the covenant of the LORD, and to all the elders of Israel."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "dating",
+          "after": 2,
+          "title": "When did Israel leave Egypt?",
+          "positions": [
+            {
+              "label": "Early date",
+              "from": -1446,
+              "to": -1406,
+              "text": "Counting 480 years back from Solomon's fourth year gives about 1446 BC, in the reign of Thutmose III, with forty years in the wilderness after it. The count is the Bible's own. Canaan shows no matching wave of destruction about 1400 BC.",
+              "sources": ["bas-dating-the-exodus"]
+            },
+            {
+              "label": "Late date",
+              "from": -1279,
+              "to": -1213,
+              "text": "The store city Rameses points to Ramesses II, and new hill villages appear in Canaan about 1200 BC. The bar covers his reign. The Merneptah Stele means Israel was in Canaan by about 1208 BC.",
+              "sources": ["bas-dating-the-exodus", "bas-exodus-fact-or-fiction"]
+            },
+            {
+              "label": "A memory written later",
+              "from": -750,
+              "to": -450,
+              "text": "On this view no single date fits, because the story grew from older memories and was written and edited between the 8th and 5th centuries BC. Some who hold it allow for a small group that left Egypt in the 13th or 12th century BC.",
+              "sources": [
+                "wikipedia-the-exodus",
+                "finkelstein-silberman-bibleinterp-2001"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "primary",
+          "after": 4,
+          "cite": "Merneptah Stele, closing lines",
+          "edition": "translation as given by the Biblical Archaeology Society, Bible History Daily",
+          "text": "Ashkelon is carried off, and Gezer is captured. Yeno’am is made into nonexistence; Israel is wasted, its seed is not.",
+          "note": "Royal boasts of this kind were formulas, and Israel plainly was not wiped out. The line matters for what it takes for granted: a people named Israel, in Canaan, worth listing beside three towns.",
+          "sources": ["bas-exodus-fact-or-fiction", "wikipedia-merneptah-stele"]
+        }
+      ],
+      "claims": [
+        {
+          "text": "First Kings dates the start of Solomon's temple to the 480th year after the exodus.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 6:1"]
+        },
+        {
+          "text": "Exodus counts about 600,000 men on foot leaving Egypt, besides women and children.",
+          "certainty": "scripture",
+          "refs": ["Exod 12:37"]
+        },
+        {
+          "text": "The Merneptah Stele, found at Thebes in 1896 and dated about 1208 BC, names Israel as a people in Canaan and is the earliest mention of Israel outside the Bible.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-merneptah-stele", "bas-exodus-fact-or-fiction"]
+        },
+        {
+          "text": "When the exodus happened, and whether it happened as told, is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-the-exodus", "bas-dating-the-exodus"],
+          "positions": [
+            {
+              "label": "Early date, about 1446 BC",
+              "text": "Taking 1 Kings 6:1 as a plain count places the exodus in the 15th century BC under Thutmose III.",
+              "sources": ["bas-dating-the-exodus"]
+            },
+            {
+              "label": "Late date, 13th century BC",
+              "text": "The city of Rameses, the Ramesside place names and new settlements in the hill country point to the time of Ramesses II.",
+              "sources": ["bas-dating-the-exodus", "bas-exodus-fact-or-fiction"]
+            },
+            {
+              "label": "Not a single event",
+              "text": "Finkelstein and Silberman hold that Israel emerged within Canaan and the story was shaped in the 7th century BC; others allow a small exodus group behind it.",
+              "sources": [
+                "finkelstein-silberman-bibleinterp-2001",
+                "wikipedia-the-bible-unearthed",
+                "wikipedia-the-exodus"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Who wrote the five books of the Torah is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-mosaic-authorship"],
+          "positions": [
+            {
+              "label": "Moses",
+              "text": "Jewish and Christian tradition holds that Moses wrote the Torah, and Orthodox Judaism and many conservative Christians hold this today.",
+              "sources": [
+                "wikipedia-mosaic-authorship",
+                "sefaria-mishneh-torah-repentance-3"
+              ]
+            },
+            {
+              "label": "Several sources over centuries",
+              "text": "Since Spinoza, and above all since the 19th century, most academic scholars have seen several sources combined and edited, with the finished work dated to the Persian period.",
+              "sources": [
+                "wikipedia-mosaic-authorship",
+                "wikipedia-composition-of-the-torah",
+                "wikipedia-the-exodus"
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "world-dating-480",
+          "prompt": "Which verse is the main support for an exodus about 1446 BC?",
+          "choices": [
+            "Exodus 1:11, which names the city Rameses",
+            "1 Kings 6:1, which counts 480 years to Solomon's temple",
+            "Exodus 12:37, which counts 600,000 men",
+            "Deuteronomy 34:7, which gives Moses' age"
+          ],
+          "answer": 1,
+          "explanation": "The early date comes from counting 480 years back from Solomon's fourth year, about 966 BC.",
+          "ref": "1Kgs 6:1"
+        },
+        {
+          "id": "world-dating-stele",
+          "prompt": "What does the Merneptah Stele establish?",
+          "choices": [
+            "That Moses led Israel out under Merneptah",
+            "That Israel was destroyed for good",
+            "That the plagues reached Thebes",
+            "That a people called Israel was in Canaan by about 1208 BC"
+          ],
+          "answer": 3,
+          "explanation": "The stele lists Israel with a sign for a people, beside three towns in Canaan. It says nothing of Moses or an exodus, but it sets a latest date for Israel's presence in the land.",
+          "ref": "Exod 1:11"
+        },
+        {
+          "id": "world-dating-problem",
+          "prompt": "What is the main difficulty raised against the early date?",
+          "choices": [
+            "Canaan shows no matching wave of destruction about 1400 BC",
+            "Thutmose III never ruled Egypt",
+            "The Bible gives no figure of years",
+            "The Merneptah Stele names Moses"
+          ],
+          "answer": 0,
+          "explanation": "Supporters of the early date have the Bible's own count. What they lack is evidence in Canaan for a conquest a generation later.",
+          "ref": "1Kgs 6:1"
+        }
+      ]
+    },
+    {
+      "id": "world-sinai",
+      "lens": "geographical",
+      "title": "The road and the mountain",
+      "place": "mount-sinai",
+      "journey": "out-of-egypt",
+      "body": [
+        "Exodus says God did not lead Israel by the coast road, though it was shorter, because the people might meet war and turn back. They went by the wilderness toward Yam Suph. The Hebrew words mean sea of reeds. The Greek translators wrote Red Sea, and English Bibles followed. Proposals for the crossing run from the marshy lakes east of the Delta to the Gulf of Suez and the Gulf of Aqaba.",
+        "The mountain has two names in the Bible, Sinai and Horeb, and few fixed points. Israel reaches it in the third month. It is close enough to Midian for Moses to graze Jethro's flock there. Deuteronomy puts it eleven days from Kadesh-barnea by the Mount Seir road. Paul speaks of Mount Sinai in Arabia, a name the Romans also gave to the province that took in the Sinai Peninsula.",
+        "The traditional site is Jebel Musa, the mountain of Moses, 2,285 meters high in the south of the Sinai Peninsula. Christian monks settled around it, and in the 4th century the pilgrim Egeria described her climb. Between 548 and 565 the emperor Justinian built a walled monastery at its foot around a chapel of the burning bush. Now called Saint Catherine's, it is the oldest Christian monastery still lived in. No remains linked with the exodus have been found on the mountain.",
+        "Other candidates have their champions. The archaeologist Emmanuel Anati argues for Har Karkom, a ridge in the Negev covered with rock art and ancient shrines. Menashe Har-El proposed Mount Sin Bishar in western Sinai in 1983. Popular writers have pressed the case for Jabal al-Lawz in northwest Saudi Arabia, on the ground that Midian lay east of the Gulf of Aqaba. When scholars met in Israel in 2013 to debate the question, they reached no agreement.",
+        "The Bible itself shows little interest in going back. Elijah flees to Horeb once, and after him no one in its pages returns. The tablets traveled in the ark, the ark came to rest in Jerusalem, and the law was read from a scroll wherever Israel lived. The grave of Moses was never marked either."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 13:17-18",
+          "translation": "BSB",
+          "text": "When Pharaoh let the people go, God did not lead them along the road through the land of the Philistines, though it was shorter. For God said, “If the people face war, they might change their minds and return to Egypt.” So God led the people around by the way of the wilderness toward the Red Sea. And the Israelites left the land of Egypt arrayed for battle."
+        },
+        {
+          "ref": "Deut 1:2",
+          "translation": "BSB",
+          "text": "It is an eleven-day journey from Horeb to Kadesh-barnea by way of Mount Seir."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "figure",
+          "after": 2,
+          "layout": "wide",
+          "art": {
+            "brief": "Map of the Nile Delta, the Sinai Peninsula, the Negev and northwest Arabia, marking Rameses, Kadesh-barnea, Jebel Musa, Har Karkom, Mount Sin Bishar and Jabal al-Lawz, with the coast road and a southern route drawn as dotted lines."
+          },
+          "caption": "Four of the mountains proposed as Sinai, and the two roads out of Egypt. None of the routes on any map of the exodus is certain."
+        },
+        {
+          "kind": "fact",
+          "after": 4,
+          "title": "Between Egypt and Arabia",
+          "text": "The oldest description outside the Bible comes from Josephus in the 1st century AD. He wrote that Moses went up a mountain that lay between Egypt and Arabia and was called Sinai, and that it was the highest in the region. Modern lists of candidates run to a dozen or more peaks in Egypt, Israel, Jordan and Saudi Arabia.",
+          "sources": [
+            "wikipedia-mount-sinai-bible",
+            "wikisource-whiston-antiquities-4"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "text": "God led Israel by the wilderness road toward the Red Sea and not by the shorter road through Philistine country.",
+          "certainty": "scripture",
+          "refs": ["Exod 13:17-18"]
+        },
+        {
+          "text": "Deuteronomy puts Horeb eleven days from Kadesh-barnea by way of Mount Seir.",
+          "certainty": "scripture",
+          "refs": ["Deut 1:2"]
+        },
+        {
+          "text": "Yam Suph means sea of reeds in Hebrew; the Greek translation rendered it Red Sea.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-yam-suph"]
+        },
+        {
+          "text": "Saint Catherine's Monastery was built between 548 and 565 by order of Justinian and is the oldest continuously inhabited Christian monastery.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-saint-catherines-monastery"]
+        },
+        {
+          "text": "Where Mount Sinai stood is debated.",
+          "certainty": "debated",
+          "sources": [
+            "bas-searching-for-mount-sinai",
+            "wikipedia-mount-sinai-bible"
+          ],
+          "positions": [
+            {
+              "label": "Jebel Musa, southern Sinai",
+              "text": "The traditional site. Its identification grew with Christian monasticism in the early Byzantine period, though Graham Davies argues Jewish pilgrims knew it earlier.",
+              "sources": [
+                "bas-searching-for-mount-sinai",
+                "wikipedia-mount-sinai-bible"
+              ]
+            },
+            {
+              "label": "Har Karkom, the Negev",
+              "text": "Emmanuel Anati argues for this ridge on the strength of its many cult sites and rock carvings.",
+              "sources": [
+                "bas-searching-for-mount-sinai",
+                "wikipedia-har-karkom"
+              ]
+            },
+            {
+              "label": "Northwest Arabia",
+              "text": "Because Midian lay east of the Gulf of Aqaba, some place Sinai in Saudi Arabia, at Jabal al-Lawz or nearby.",
+              "sources": [
+                "bas-searching-for-mount-sinai",
+                "wikipedia-jabal-al-lawz"
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "world-sinai-yam-suph",
+          "prompt": "What do the Hebrew words Yam Suph mean?",
+          "choices": [
+            "Sea of salt",
+            "Great sea",
+            "Sea of reeds",
+            "Sea of the south"
+          ],
+          "answer": 2,
+          "explanation": "Yam Suph is sea of reeds. The Greek translation gave Red Sea, which is why the place of the crossing is still argued over.",
+          "ref": "Exod 13:18"
+        },
+        {
+          "id": "world-sinai-jebel-musa",
+          "prompt": "When did Jebel Musa become widely identified as Mount Sinai?",
+          "choices": [
+            "In the time of Joshua",
+            "As Christian monks settled the area in the early Byzantine period",
+            "After Petrie's digs in 1896",
+            "During the Crusades"
+          ],
+          "answer": 1,
+          "explanation": "Monks and pilgrims such as Egeria fixed the tradition by the 4th century, and Justinian's monastery followed in the 6th. Some argue for an older Jewish tradition.",
+          "ref": "Exod 19:1-2"
+        },
+        {
+          "id": "world-sinai-return",
+          "prompt": "Who is the only person the Bible shows going back to Horeb after Israel leaves it?",
+          "choices": ["Joshua", "David", "Elijah", "Ezra"],
+          "answer": 2,
+          "explanation": "Elijah flees to Horeb in 1 Kings 19. After that the mountain drops out of the Bible's story, and Israel's worship centers on Jerusalem.",
+          "ref": "1Kgs 19:8"
+        }
+      ]
+    },
+    {
+      "id": "readings-jewish",
+      "lens": "historical",
+      "title": "Moshe Rabbenu, Moses our teacher",
+      "ideas": ["deuteronomy/hear-o-israel"],
+      "body": [
+        "Judaism's name for him is Moshe Rabbenu, Moses our teacher. What he taught is Torah, and Jewish life is built on the covenant made at Sinai and on the commandments that give it daily shape. Deuteronomy has Moses tell a generation born after Sinai that the covenant was made with them. Jews have read that line as addressed to every generation. The festival of Shavuot each year marks the giving of the Torah.",
+        "The rabbis taught that the Torah came from Sinai in two forms: the written text, and an oral Torah that explains it and was handed down from teacher to student. The Mishnah, compiled by Judah ha-Nasi early in the 3rd century, set the oral teaching in writing, and the Talmud is built on it. Not all Jews accepted this. The Sadducees in the time of the temple, and the Karaites in the Middle Ages, held to the written Torah alone.",
+        "A story in the Talmud shows how the rabbis saw their link to Moses. He goes up to heaven and finds God tying small crowns onto the letters of the Torah. God says that one day Rabbi Akiva will draw heaps of laws from each stroke. Moses asks to see him, is set down in the back row of Akiva's class, and cannot follow the lesson. He takes heart only when Akiva names the source of a ruling: a law given to Moses at Sinai.",
+        "For Maimonides, the great 12th-century jurist, Moses' prophecy stands above that of every other prophet, and his law code counts anyone who denies the prophecy of Moses, or the oral law, among those who deny the Torah. Yet Judaism has guarded against treating Moses as more than a man. His grave is unknown. The Torah records his temper and his sentence. The Passover Haggadah tells the whole rescue and barely speaks his name, giving the credit to God.",
+        "The rabbis also filled in his life. They taught that he was born and died on the same date, the seventh of Adar. They said the angels protested when a mortal came up to receive the Torah. And because God himself buried Moses, the Talmud takes burying the dead as a way of walking in God's ways. Each autumn, on Simchat Torah, the yearly reading reaches the death of Moses, and the same morning it starts again at Genesis."
+      ],
+      "quotes": [
+        {
+          "ref": "Deut 5:3",
+          "translation": "BSB",
+          "text": "He did not make this covenant with our fathers, but with all of us who are alive here today."
+        },
+        {
+          "ref": "Deut 6:4-5",
+          "translation": "BSB",
+          "text": "Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength."
+        },
+        {
+          "ref": "Deut 34:10",
+          "translation": "BSB",
+          "text": "Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face—"
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "primary",
+          "after": 2,
+          "cite": "Mishnah, Pirkei Avot 1:1",
+          "edition": "tr. Joshua Kulp, Mishnah Yomit, via Sefaria",
+          "text": "Moses received the Torah at Sinai and transmitted it to Joshua, Joshua to the elders, and the elders to the prophets, and the prophets to the Men of the Great Assembly.",
+          "note": "The chain names no priest and no king. It runs from Moses through teachers to the sages, and it presents the rabbis' own teaching as the same Torah that Moses received.",
+          "sources": ["sefaria-pirkei-avot-1-1"]
+        },
+        {
+          "kind": "primary",
+          "after": 3,
+          "cite": "Babylonian Talmud, Menachot 29b",
+          "edition": "William Davidson Edition, tr. Adin Even-Israel Steinsaltz, via Sefaria",
+          "text": "When Moses ascended on High, he found the Holy One, Blessed be He, sitting and tying crowns on the letters of the Torah. ... Rabbi Akiva said to them: It is a halakha transmitted to Moses from Sinai. When Moses heard this, his mind was put at ease",
+          "note": "This edition weaves short explanations into the translation. The story goes on: Moses asks to see Akiva's reward and is shown his death under Rome, and God tells him to be silent.",
+          "sources": ["sefaria-menachot-29b"]
+        },
+        {
+          "kind": "fact",
+          "after": 5,
+          "title": "The angels object",
+          "text": "In the Talmud, tractate Shabbat 88b, the angels ask God what one born of a woman is doing among them. Told that Moses has come to receive the Torah, they want it kept in heaven. Moses answers by reading its commands aloud. Did you go down to Egypt? Do you work, so that you need a day of rest? Have you parents to honor? The Torah, he argues, was written for human beings.",
+          "sources": ["sefaria-shabbat-88b"]
+        }
+      ],
+      "claims": [
+        {
+          "text": "Moses told the generation in Moab that the covenant at Horeb was made with them, the living.",
+          "certainty": "scripture",
+          "refs": ["Deut 5:2-3"]
+        },
+        {
+          "text": "Rabbinic Judaism holds that Moses received a written and an oral Torah at Sinai and passed both down through a chain of teachers.",
+          "certainty": "tradition",
+          "sources": ["sefaria-pirkei-avot-1-1", "wikipedia-oral-torah"]
+        },
+        {
+          "text": "The Mishnah was compiled by Judah ha-Nasi early in the 3rd century; Sadducees and Karaites rejected the authority of the oral Torah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-oral-torah"]
+        },
+        {
+          "text": "Maimonides lists one who denies the prophecy of Moses or the oral law among those who deny the Torah.",
+          "certainty": "tradition",
+          "sources": ["sefaria-mishneh-torah-repentance-3"]
+        },
+        {
+          "text": "The Talmud teaches that Moses was born and died on the seventh of Adar and that God's burial of Moses is a model for burying the dead.",
+          "certainty": "tradition",
+          "sources": ["sefaria-megillah-13b", "sefaria-sotah-14a"]
+        },
+        {
+          "text": "The traditional Passover Haggadah names Moses only in passing, in a verse it quotes.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-passover-haggadah"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "readings-jewish-title",
+          "prompt": "What does the title Moshe Rabbenu mean?",
+          "choices": [
+            "Moses our king",
+            "Moses our teacher",
+            "Moses our priest",
+            "Moses our father"
+          ],
+          "answer": 1,
+          "explanation": "Rabbenu means our teacher, or our rabbi. Judaism remembers Moses first as the one who taught Israel the Torah.",
+          "ref": "Deut 4:5"
+        },
+        {
+          "id": "readings-jewish-akiva",
+          "prompt": "In the Talmud's story, what puts Moses at ease in Rabbi Akiva's class?",
+          "choices": [
+            "Akiva seats him in the front row",
+            "God explains the lesson to him",
+            "The students recognize him",
+            "Akiva says a ruling is a law given to Moses at Sinai"
+          ],
+          "answer": 3,
+          "explanation": "Moses cannot follow the debate, but he hears his own name given as its source. The story holds that later teaching, however far it has grown, belongs to the Torah of Moses.",
+          "ref": "Deut 31:9"
+        },
+        {
+          "id": "readings-jewish-oral",
+          "prompt": "Which groups rejected the authority of the oral Torah?",
+          "choices": [
+            "The Sadducees and the Karaites",
+            "The Pharisees and the rabbis",
+            "The Levites and the priests",
+            "The prophets and the elders"
+          ],
+          "answer": 0,
+          "explanation": "The Sadducees of the temple period and the later Karaites held to the written Torah. Rabbinic Judaism, which became the mainstream, holds both.",
+          "ref": "Deut 17:11"
+        }
+      ]
+    },
+    {
+      "id": "readings-christian",
+      "lens": "historical",
+      "title": "Moses and Jesus",
+      "ideas": [
+        "deuteronomy/prophet-like-moses",
+        "2-corinthians/the-veil-removed",
+        "luke/beginning-with-moses"
+      ],
+      "body": [
+        "Moses is named in the New Testament more often than any other figure of the Hebrew Bible. Jesus speaks of him as a Jew who keeps the Torah. He says he has not come to abolish the Law or the Prophets but to fulfill them. Asked for the greatest commandment, he gives two lines of Moses: love God with all your heart, from Deuteronomy, and love your neighbor as yourself, from Leviticus. He tells his critics that Moses wrote about him.",
+        "Matthew tells the life of Jesus with Moses in view. A king kills baby boys and one child escapes. The child comes up out of Egypt, passes through water, spends forty days in the wilderness and then teaches from a mountain. The first Christians read Jesus as the prophet like Moses promised in Deuteronomy 18. Peter quotes that verse in the temple courts, and Stephen quotes it at his trial.",
+        "At the Transfiguration the two meet. On a mountain the face of Jesus shines like the sun, and Moses and Elijah appear and talk with him. Luke says they spoke of his departure, and the Greek word is exodos. A voice from the cloud says: listen to him. Origen, in the 3rd century, was the first to write that the two visitors stand for the Law and the Prophets. Catholic and Orthodox churches keep the feast on August 6, and Orthodox prayer returns often to its light.",
+        "Hebrews 3 sets the two side by side. Moses was faithful as a servant in all God's house, a phrase taken from Numbers 12. Christ is faithful as a son over the house. The comparison honors Moses, since it would mean little if the servant were not great. Paul uses the veil of Exodus 34 in a similar way: the glory on Moses' face was real, and Paul says a greater glory has come.",
+        "Christians have not agreed on what the law of Moses now asks of them. The council in Acts 15 did not require circumcision of Gentile believers. Catholic, Orthodox and Protestant catechisms all teach the Ten Commandments. Luther drew a sharp line between law and gospel, while Calvin stressed the law as a guide for the believer's life. The contrast of law and grace has at times been turned against Jews. In 1965 the Catholic Church, in Nostra Aetate, rejected the idea that the Jews are rejected by God."
+      ],
+      "quotes": [
+        {
+          "ref": "Matt 5:17",
+          "translation": "BSB",
+          "text": "Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them."
+        },
+        {
+          "ref": "Matt 17:2-3",
+          "translation": "BSB",
+          "text": "There He was transfigured before them. His face shone like the sun, and His clothes became as white as the light. Suddenly Moses and Elijah appeared before them, talking with Jesus."
+        },
+        {
+          "ref": "Heb 3:5-6",
+          "translation": "BSB",
+          "text": "Now Moses was faithful as a servant in all God’s house, testifying to what would be spoken later. But Christ is faithful as the Son over God’s house. And we are His house, if we hold firmly to our confidence and the hope of which we boast."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "pull",
+          "after": 2,
+          "text": "For the law was given through Moses; grace and truth came through Jesus Christ.",
+          "by": "John 1:17"
+        },
+        {
+          "kind": "fact",
+          "after": 4,
+          "title": "Gregory's Life of Moses",
+          "text": "In the 4th century Gregory of Nyssa, a bishop in what is now Turkey, wrote a Life of Moses that reads the journey as a map of the soul. The light of the bush, the cloud and the darkness on Sinai become stages of a climb toward God that never ends, because God has no limit. The book has shaped Christian teaching on prayer in the Greek East and the Latin West.",
+          "sources": ["iep-gregory-of-nyssa", "wikipedia-gregory-of-nyssa"]
+        }
+      ],
+      "claims": [
+        {
+          "text": "Jesus said he came to fulfill the Law and the Prophets and not to abolish them.",
+          "certainty": "scripture",
+          "refs": ["Matt 5:17"]
+        },
+        {
+          "text": "Jesus told his critics that Moses wrote about him.",
+          "certainty": "scripture",
+          "refs": ["John 5:46"]
+        },
+        {
+          "text": "Moses and Elijah appeared with Jesus at the Transfiguration and spoke of his departure.",
+          "certainty": "scripture",
+          "refs": ["Matt 17:1-5", "Luke 9:30-31"]
+        },
+        {
+          "text": "Hebrews calls Moses a faithful servant in God's house and Christ the Son over it.",
+          "certainty": "scripture",
+          "refs": ["Heb 3:1-6"]
+        },
+        {
+          "text": "Peter and Stephen apply the promise of a prophet like Moses to Jesus.",
+          "certainty": "scripture",
+          "refs": ["Acts 3:22", "Acts 7:37"]
+        },
+        {
+          "text": "Origen was the first to write that Moses and Elijah at the Transfiguration stand for the Law and the Prophets.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-transfiguration-of-jesus"]
+        },
+        {
+          "text": "Christian traditions differ on how the law of Moses applies to believers, with Lutheran and Reformed teaching placing the stress differently.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-john-calvin", "wikipedia-ten-commandments"]
+        },
+        {
+          "text": "Nostra Aetate (1965) teaches that the Jews should not be presented as rejected or accursed by God.",
+          "certainty": "tradition",
+          "sources": ["nostra-aetate"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "readings-christian-commandments",
+          "prompt": "Where do the two commandments Jesus calls the greatest come from?",
+          "choices": [
+            "The Psalms and Isaiah",
+            "The Sermon on the Mount",
+            "Deuteronomy and Leviticus",
+            "The letters of Paul"
+          ],
+          "answer": 2,
+          "explanation": "Love for God is from Deuteronomy 6:5 and love of neighbor from Leviticus 19:18. Both stand in the Torah of Moses.",
+          "ref": "Matt 22:37-40"
+        },
+        {
+          "id": "readings-christian-hebrews",
+          "prompt": "How does Hebrews 3 compare Moses and Christ?",
+          "choices": [
+            "Moses as a faithful servant in the house, Christ as the Son over it",
+            "Moses as a false prophet, Christ as the true one",
+            "Moses as a king, Christ as a priest",
+            "Moses as the builder, Christ as the house"
+          ],
+          "answer": 0,
+          "explanation": "Hebrews borrows the praise of Moses from Numbers 12:7 and then sets the Son above the servant. It does not belittle Moses to do so.",
+          "ref": "Heb 3:5-6"
+        },
+        {
+          "id": "readings-christian-exodos",
+          "prompt": "In Luke, what do Moses and Elijah talk about with Jesus on the mountain?",
+          "choices": [
+            "The rebuilding of the temple",
+            "The fall of Rome",
+            "The law of the Sabbath",
+            "His departure, which he would accomplish at Jerusalem"
+          ],
+          "answer": 3,
+          "explanation": "Luke 9:31 says they spoke of his departure. The Greek word is exodos, which ties the death of Jesus to the story of Moses.",
+          "ref": "Luke 9:30-31"
+        }
+      ]
+    },
+    {
+      "id": "readings-islam",
+      "lens": "historical",
+      "title": "Musa, the one God spoke to",
+      "body": [
+        "The Qur'an names Musa 136 times, more than any other person. It does not tell his life in one place. Episodes return across many surahs, each time for a purpose of its own, with the longest accounts in surahs 7, 20, 26 and 28. Muslims call him Kalim Allah, the one who spoke with God, from the Qur'an's words that God spoke directly to Moses. He is a prophet and a messenger, and he brings the Tawrat, the Torah, which the Qur'an calls guidance and light.",
+        "In the Qur'an God inspires the mother of Musa to cast him on the river and promises to bring him back to her. Pharaoh's wife takes him in. As a young man he strikes a man and kills him, calls it the work of Satan, asks forgiveness and is forgiven. At the fire in the holy valley of Tuwa he is told to remove his sandals and to establish prayer. He asks God to ease his task and to loose the knot from his tongue.",
+        "Some details differ from Exodus. Pharaoh's magicians come to believe and hold to their faith under threat of death. Pharaoh himself declares belief as he drowns, and it comes too late; his body is kept as a sign for those after him. Harun, Aaron, does not make the calf. He tells his angry brother that the people judged him weak and nearly killed him, and the Qur'an lays the calf on a man it calls the Samiri.",
+        "Musa is also shown as one who has more to learn. He asks to see God and is told to watch the mountain; when God's glory appears, the mountain crumbles and Musa falls senseless, then repents. In surah 18 he travels with a servant of God, whom tradition names al-Khidr, and cannot keep quiet at acts he does not understand. His people refuse to enter the holy land and tell him to go and fight with his Lord, and the land is closed to them for forty years.",
+        "Muslims read the life of Musa beside that of Muhammad: a prophet opposed by the powerful, leading a people out and bringing them a law. The Qur'an says the coming Prophet is described in the Torah and the Gospel. Muslim teaching honors the Tawrat as revelation, and most Muslim scholars hold that the text now in Jewish and Christian hands has been changed or misread. Jews and Christians do not accept that claim. On this the three faiths remain apart."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 33:11",
+          "translation": "BSB",
+          "text": "Thus the LORD would speak to Moses face to face, as a man speaks to his friend. Then Moses would return to the camp, but his young assistant Joshua son of Nun would not leave the tent."
+        },
+        {
+          "ref": "Deut 18:15",
+          "translation": "BSB",
+          "text": "The LORD your God will raise up for you a prophet like me from among your brothers. You must listen to him."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "primary",
+          "after": 2,
+          "cite": "Qur'an 20:11-14",
+          "edition": "tr. Marmaduke Pickthall, The Meaning of the Glorious Koran (1930)",
+          "text": "And when he reached it, he was called by name: O Moses! Lo! I, even I, am thy Lord, So take off thy shoes, for lo! thou art in the holy valley of Tuwa. And I have chosen thee, so hearken unto that which is inspired. Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
+          "note": "Set this beside Exodus 3. The fire, the call by name and the sandals are shared. Where Exodus gives the name I AM and a mission to Pharaoh, the Qur'an gives first the oneness of God and the duty of prayer.",
+          "sources": ["quran-pickthall"]
+        },
+        {
+          "kind": "fact",
+          "after": 4,
+          "title": "From the hadith, not the Qur'an",
+          "text": "Several well-known traditions about Musa come from the hadith, the reports of Muhammad's words and deeds. In the account of the Night Journey, Musa meets Muhammad in heaven and sends him back again and again until the fifty daily prayers are reduced to five. The name Asiya for Pharaoh's wife is from hadith too. Sunni Muslims fast on Ashura in thanks for the day God saved Musa and his people at the sea.",
+          "sources": ["wikipedia-moses-in-islam", "wikipedia-ashura"]
+        }
+      ],
+      "views": [
+        {
+          "tradition": "Judaism",
+          "text": "Moses our teacher, the greatest of the prophets, who received the written and the oral Torah at Sinai. The covenant he sealed still binds Israel, and no later prophet can set his Torah aside.",
+          "sources": [
+            "sefaria-pirkei-avot-1-1",
+            "sefaria-mishneh-torah-repentance-3"
+          ]
+        },
+        {
+          "tradition": "Christianity",
+          "text": "A faithful servant in God's house and a witness to Christ, the Son over the house. Churches differ on how the law of Moses applies to Christians, and all of them read it as fulfilled in Jesus.",
+          "sources": ["bsb", "wikipedia-hebrews-3"]
+        },
+        {
+          "tradition": "Islam",
+          "text": "Musa, a prophet and messenger to whom God spoke directly and gave the Tawrat. Muslims hold that his message is confirmed and completed by the Qur'an given to Muhammad, the last of the prophets.",
+          "sources": ["quran-pickthall", "wikipedia-moses-in-islam"]
+        }
+      ],
+      "claims": [
+        {
+          "text": "Musa is the most often named person in the Qur'an, with 136 mentions.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-moses-in-islam"]
+        },
+        {
+          "text": "The Qur'an says God spoke directly to Moses, the basis of the title Kalim Allah.",
+          "certainty": "tradition",
+          "sources": ["quran-pickthall", "wikipedia-moses-in-islam"]
+        },
+        {
+          "text": "In the Qur'an Moses kills a man, calls the act the devil's doing, asks forgiveness and is forgiven (28:15-16).",
+          "certainty": "tradition",
+          "sources": ["quran-pickthall"]
+        },
+        {
+          "text": "In the Qur'an Pharaoh professes belief while drowning and his body is preserved as a sign (10:90-92).",
+          "certainty": "tradition",
+          "sources": ["quran-pickthall"]
+        },
+        {
+          "text": "In the Qur'an Aaron protests that the people judged him weak and almost killed him at the time of the calf (7:150).",
+          "certainty": "tradition",
+          "sources": ["quran-pickthall"]
+        },
+        {
+          "text": "The story of the daily prayers reduced from fifty to five at Musa's urging, and the name Asiya, come from hadith and not from the Qur'an.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-moses-in-islam"]
+        },
+        {
+          "text": "The LORD spoke to Moses face to face, as a man speaks to his friend.",
+          "certainty": "scripture",
+          "refs": ["Exod 33:11"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "readings-islam-kalim",
+          "prompt": "What does the title Kalim Allah say about Musa?",
+          "choices": [
+            "That he was the first prophet",
+            "That God spoke with him directly",
+            "That he wrote the Qur'an",
+            "That he never sinned"
+          ],
+          "answer": 1,
+          "explanation": "The title means the one who spoke with God. It rests on the Qur'an's statement in surah 4 that God spoke directly to Moses.",
+          "ref": "Exod 33:11"
+        },
+        {
+          "id": "readings-islam-calf",
+          "prompt": "How does the Qur'an's account of the golden calf differ from the one in Exodus?",
+          "choices": [
+            "There is no calf in the Qur'an",
+            "Musa makes the calf himself",
+            "Aaron does not make the calf and says the people nearly killed him",
+            "Pharaoh sends the calf as a gift"
+          ],
+          "answer": 2,
+          "explanation": "In Exodus 32 Aaron casts the calf. In the Qur'an he protests that he was overpowered, and another man is blamed.",
+          "ref": "Exod 32:2-4"
+        },
+        {
+          "id": "readings-islam-hadith",
+          "prompt": "Which of these comes from the hadith, not from the Qur'an?",
+          "choices": [
+            "Musa urging Muhammad to ask for fewer daily prayers",
+            "The fire in the valley of Tuwa",
+            "The parting of the sea",
+            "Musa's prayer for a loosened tongue"
+          ],
+          "answer": 0,
+          "explanation": "The meeting in heaven on the Night Journey is told in the hadith. The fire, the sea and the prayer of Musa are all in the Qur'an itself.",
+          "ref": "Exod 4:10"
+        }
+      ]
+    },
+    {
+      "id": "legacy-law",
+      "lens": "impact",
+      "title": "The law after Moses",
+      "ideas": ["exodus/book-of-the-covenant", "exodus/ten-words"],
+      "body": [
+        "The Ten Commandments are the best-known words tied to Moses. The Bible gives them twice, in Exodus 20 and in Deuteronomy 5, and the two differ in small ways. Exodus roots the Sabbath in creation. Deuteronomy roots it in slavery: you were a slave in Egypt, so your servants must rest as you do. Jews, Catholics and Lutherans, and other Protestants and the Orthodox also divide the ten differently, so the same number can mean a different command.",
+        "Israel's laws were not the first in the region. The laws of Hammurabi of Babylon are older by centuries, and the Book of the Covenant in Exodus 21 to 23 shares cases with them, such as the ox that gores and the rule of an eye for an eye. Scholars also note differences. Hammurabi's penalties change with the rank of the victim. The Torah asks for one standard for the native and the foreigner, and it ties its laws to a memory.",
+        "Modern readers also meet laws in the Torah that trouble them. Slavery is limited but not ended. Death is the penalty for many offenses, and Deuteronomy commands wars of destruction in Canaan. Neither Jews nor Christians read these laws bare. Jewish practice reads them through the oral Torah, where the rabbis took an eye for an eye to mean payment in money. Christians read them through the teaching of Jesus.",
+        "The reach of these laws is wide. A weekly day of rest, now common far beyond Judaism and Christianity, began with the Sabbath command. The line from Leviticus about proclaiming liberty through the land is cast on the Liberty Bell in Philadelphia. Synagogues and many churches still read or recite the Ten Commandments. In Jewish life the law of Moses is practiced daily, in food, prayer, rest and business, as the terms of a living covenant."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 22:21",
+          "translation": "BSB",
+          "text": "You must not exploit or oppress a foreign resident, for you yourselves were foreigners in the land of Egypt."
+        },
+        {
+          "ref": "Lev 19:18",
+          "translation": "BSB",
+          "text": "Do not seek revenge or bear a grudge against any of your people, but love your neighbor as yourself. I am the LORD."
+        },
+        {
+          "ref": "Lev 25:10",
+          "translation": "BSB",
+          "text": "So you are to consecrate the fiftieth year and proclaim liberty in the land for all its inhabitants. It shall be your Jubilee, when each of you is to return to his property and to his clan."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "fact",
+          "after": 2,
+          "title": "An eye for an eye, in Babylon and in Israel",
+          "text": "The stone that carries Hammurabi's laws was carved about 1750 BC and stands in the Louvre. Its law 196 says that a man who puts out the eye of another man of rank loses his own eye, while the next laws set a fine in silver if the victim is a commoner or a slave. Exodus 21:23 to 25 states the rule with no ranks named, and Leviticus 24:22 asks one standard for the foreigner and the native.",
+          "sources": [
+            "avalon-code-of-hammurabi",
+            "wikipedia-code-of-hammurabi",
+            "wikipedia-covenant-code"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "text": "The Ten Commandments appear twice, and Deuteronomy grounds the Sabbath in the memory of slavery in Egypt.",
+          "certainty": "scripture",
+          "refs": ["Exod 20:1-17", "Deut 5:6-21"]
+        },
+        {
+          "text": "The Torah commands one standard of law for the foreign resident and the native.",
+          "certainty": "scripture",
+          "refs": ["Lev 24:22"]
+        },
+        {
+          "text": "Jewish, Catholic and Lutheran, and Reformed and Orthodox traditions number the Ten Commandments differently.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ten-commandments"]
+        },
+        {
+          "text": "The Code of Hammurabi, about 1750 BC, is older than any proposed date for Moses and shares several legal cases with the Covenant Code of Exodus 21 to 23.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-code-of-hammurabi", "wikipedia-covenant-code"]
+        },
+        {
+          "text": "Rabbinic law understands an eye for an eye as monetary compensation.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-oral-torah", "wikipedia-covenant-code"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "legacy-law-sabbath",
+          "prompt": "What reason does Deuteronomy give for the Sabbath?",
+          "choices": [
+            "God rested on the seventh day",
+            "The fields need rest",
+            "The priests need time to teach",
+            "Israel was a slave in Egypt and was brought out"
+          ],
+          "answer": 3,
+          "explanation": "Exodus 20 points to creation. Deuteronomy 5:15 points to Egypt, and so the rest must extend to servants and foreigners.",
+          "ref": "Deut 5:15"
+        },
+        {
+          "id": "legacy-law-hammurabi",
+          "prompt": "How do Hammurabi's laws on injury differ from the rule in Exodus?",
+          "choices": [
+            "Hammurabi has no penalties for injury",
+            "Hammurabi's penalties depend on the rank of the victim",
+            "Hammurabi forbids all fines",
+            "Hammurabi's laws are later than Moses"
+          ],
+          "answer": 1,
+          "explanation": "Hammurabi's code sets different penalties for nobles, commoners and slaves. Exodus states the rule without ranks, and Leviticus asks for one standard.",
+          "ref": "Exod 21:23-25"
+        },
+        {
+          "id": "legacy-law-foreigner",
+          "prompt": "What memory does Exodus attach to the law against oppressing a foreigner?",
+          "choices": [
+            "You yourselves were foreigners in Egypt",
+            "Abraham came from Ur",
+            "Joseph ruled Egypt",
+            "The spies visited Canaan"
+          ],
+          "answer": 0,
+          "explanation": "Exodus 22:21 gives the reason in a single line. The experience of Egypt becomes the ground for how Israel treats outsiders.",
+          "ref": "Exod 22:21"
+        }
+      ]
+    },
+    {
+      "id": "legacy-freedom",
+      "lens": "impact",
+      "title": "The exodus in freedom movements",
+      "ideas": ["exodus/let-my-people-go"],
+      "body": [
+        "The exodus has given later peoples a way to tell their own story. In 1776 a committee of the American Congress was asked to design a national seal. Benjamin Franklin proposed Moses standing on the shore with his hand stretched over the sea as Pharaoh drowned. Thomas Jefferson suggested the children of Israel led by the cloud and the pillar of fire. Congress set the design aside, but the colonists had already cast the British king as Pharaoh.",
+        "Enslaved African Americans read the same book from the other side. For them America was Egypt. The spiritual Go Down Moses was first written down in 1862 as a song of freed slaves at Fort Monroe in Virginia. Harriet Tubman, who escaped slavery and went back about thirteen times to lead some seventy people north, was called Moses. She told her biographer that she used the song as a signal on the road.",
+        "After emancipation, tens of thousands of Black families left the South for Kansas and were named the Exodusters. On April 3, 1968, in Memphis, Martin Luther King Jr. ended a speech with the view from Nebo. He said he had been to the mountaintop and seen the promised land, and that he might not get there with his people. He was shot the next day.",
+        "In Latin America in the 1970s, Catholic theologians such as Gustavo Gutiérrez read Exodus as proof that God takes the side of the poor. Critics inside the churches reply that the story is about worship as well as freedom: let my people go, so that they may serve me. Others point to the far end of the journey. Settlers have used the same book to claim land and to cast the people already living there as Canaanites."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 2:23-25",
+          "translation": "BSB",
+          "text": "After a long time, the king of Egypt died. The Israelites groaned and cried out under their burden of slavery, and their cry for deliverance from bondage ascended to God. So God heard their groaning, and He remembered His covenant with Abraham, Isaac, and Jacob. God saw the Israelites and took notice."
+        },
+        {
+          "ref": "Deut 34:4",
+          "translation": "BSB",
+          "text": "And the LORD said to him, “This is the land that I swore to give Abraham, Isaac, and Jacob when I said, ‘I will give it to your descendants.’ I have let you see it with your own eyes, but you will not cross into it.”"
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "pull",
+          "after": 2,
+          "text": "Go down, Moses, way down in Egypt's land. Tell old Pharaoh: let my people go.",
+          "by": "African American spiritual, refrain as published by the Jubilee Singers in 1872"
+        },
+        {
+          "kind": "figure",
+          "after": 3,
+          "layout": "side",
+          "art": {
+            "brief": "Photograph of Harriet Tubman standing, taken in the late 1860s, in a dark dress with a white collar, one hand resting on a chair back."
+          },
+          "caption": "Harriet Tubman, photographed a few years after the Civil War. People she led to freedom called her Moses."
+        }
+      ],
+      "claims": [
+        {
+          "text": "God heard the groaning of Israel in slavery and remembered his covenant.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:23-25"]
+        },
+        {
+          "text": "In 1776 Franklin proposed a national seal showing Moses at the sea, and Jefferson proposed Israel led by cloud and fire.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-great-seal-of-the-united-states"]
+        },
+        {
+          "text": "Go Down Moses was first recorded in writing in 1862 among freed slaves at Fort Monroe.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-go-down-moses"]
+        },
+        {
+          "text": "Harriet Tubman made about thirteen missions, rescued about seventy people and was nicknamed Moses.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-harriet-tubman"]
+        },
+        {
+          "text": "Martin Luther King Jr. gave his mountaintop speech in Memphis on April 3, 1968, the day before he was killed.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ive-been-to-the-mountaintop"]
+        },
+        {
+          "text": "Liberation theology reads the exodus as showing that God sides with the oppressed.",
+          "certainty": "tradition",
+          "sources": [
+            "wikipedia-liberation-theology",
+            "firestone-gutierrez-exodus"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "legacy-freedom-seal",
+          "prompt": "What did Benjamin Franklin propose for the seal of the United States in 1776?",
+          "choices": [
+            "An eagle with arrows",
+            "The tablets of the law",
+            "Moses at the sea with Pharaoh overwhelmed",
+            "A burning bush"
+          ],
+          "answer": 2,
+          "explanation": "Franklin's design showed Moses stretching his hand over the sea. Congress did not adopt it, but it shows how the founders read their own break with Britain.",
+          "ref": "Exod 14:26-28"
+        },
+        {
+          "id": "legacy-freedom-tubman",
+          "prompt": "Why was Harriet Tubman called Moses?",
+          "choices": [
+            "She wrote a book of laws",
+            "She led enslaved people out to freedom",
+            "She was found in a river as a child",
+            "She preached in Memphis"
+          ],
+          "answer": 1,
+          "explanation": "Tubman returned to the South about thirteen times and led some seventy people north. Those who followed her gave her the name.",
+          "ref": "Exod 3:10"
+        },
+        {
+          "id": "legacy-freedom-king",
+          "prompt": "Which scene from the life of Moses did Martin Luther King Jr. use in his last speech?",
+          "choices": [
+            "The burning bush",
+            "The golden calf",
+            "The rock at Meribah",
+            "The view of the land from the mountain"
+          ],
+          "answer": 3,
+          "explanation": "King spoke of seeing the promised land from the mountaintop and of perhaps not entering it with his people, as in Deuteronomy 34.",
+          "ref": "Deut 34:1-4"
+        }
+      ]
+    },
+    {
+      "id": "legacy-art",
+      "lens": "impact",
+      "title": "Moses in art",
+      "body": [
+        "The oldest surviving cycle of Moses pictures was painted by Jews. At Dura-Europos, a frontier town on the Euphrates, a synagogue finished about the year 244 had its walls covered with scenes from the Bible. Moses appears seven times on the west wall alone, at the bush, at the sea and with the scroll of the law. The paintings show that some ancient Jews did picture their story on the walls of a house of prayer.",
+        "The best-known Moses is Michelangelo's. Pope Julius II ordered a tomb in 1505, and the seated marble figure, 235 centimeters high, was carved about 1513 to 1515. It is in the church of San Pietro in Vincoli in Rome. The figure has two horns. Jerome's Latin Bible says the face of Moses was horned when he came down from Sinai. The Hebrew verb is related to the word for horn and is now usually taken to mean that his face sent out rays.",
+        "Later ages made Moses over for their own uses. Rembrandt painted him lifting the tablets, and Victorian painters filled the Nile scenes with careful Egyptian detail. Arnold Schoenberg left an opera on Moses and Aaron unfinished. In 1956 the film The Ten Commandments gave millions their mental picture of the sea. Persian and Ottoman books show Musa as well, though many Muslims avoid images of the prophets."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 34:29",
+          "translation": "BSB",
+          "text": "And when Moses came down from Mount Sinai with the two tablets of the Testimony in his hands, he was unaware that his face had become radiant from speaking with the LORD."
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "gallery",
+          "after": 2,
+          "title": "Moses through the centuries",
+          "items": [
+            {
+              "art": {
+                "brief": "Photo of the Dura-Europos synagogue west wall panel of Moses and the burning bush: Moses standing in a pale robe, sandals removed, beside a small bush. Crop to the figure."
+              },
+              "year": "About 244",
+              "caption": "Dura-Europos, Syria. One of seven figures of Moses on the west wall of the synagogue, painted in a mix of Roman and Persian styles."
+            },
+            {
+              "art": {
+                "brief": "Photo of the Moses figure on Claus Sluter's Well of Moses at the Chartreuse de Champmol, Dijon: a heavy bearded prophet with small horns, holding a scroll."
+              },
+              "year": "1395 to 1405",
+              "caption": "Claus Sluter, Well of Moses, Dijon. Six prophets stand around the base of a lost crucifixion group. The horned Moses gave the monument its name."
+            },
+            {
+              "art": {
+                "brief": "Botticelli's fresco The Trials of Moses in the Sistine Chapel: several episodes in one landscape, with Moses in a yellow robe and green cloak at the well with Jethro's daughters."
+              },
+              "year": "1481 to 1482",
+              "caption": "Sandro Botticelli, The Trials of Moses, Sistine Chapel. The chapel's south wall tells the life of Moses, facing the life of Christ on the north wall."
+            },
+            {
+              "art": {
+                "brief": "Michelangelo's marble Moses in San Pietro in Vincoli, Rome: seated, with a long beard, two short horns, the tablets under his right arm. Frontal view."
+              },
+              "year": "About 1513 to 1515",
+              "caption": "Michelangelo, Moses, Rome. Carved for the tomb of Pope Julius II. The horns follow the wording of the Latin Vulgate at Exodus 34:29."
+            },
+            {
+              "art": {
+                "brief": "Rembrandt's Moses with the Ten Commandments: an old bearded Moses holding two dark tablets with Hebrew lettering above his head, against a rocky brown ground."
+              },
+              "year": "1659",
+              "caption": "Rembrandt, Moses with the Ten Commandments, Berlin. Viewers still argue whether he is about to break the tablets or is showing them to the people."
+            },
+            {
+              "art": {
+                "brief": "Lawrence Alma-Tadema's The Finding of Moses: Pharaoh's daughter carried in a chair by attendants, the baby in a basket decked with lotus flowers, the Nile and pyramids behind."
+              },
+              "year": "1904",
+              "caption": "Lawrence Alma-Tadema, The Finding of Moses. A late Victorian painter uses the latest finds of Egyptology to stage the scene from Exodus 2."
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "text": "When Moses came down from Sinai, his face had become radiant from speaking with the LORD.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:29"]
+        },
+        {
+          "text": "The Dura-Europos synagogue was completed about the year 244 and shows Moses seven times on its west wall.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-dura-europos-synagogue"]
+        },
+        {
+          "text": "Michelangelo's Moses was commissioned in 1505 for the tomb of Julius II and carved about 1513 to 1515.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-moses-michelangelo"]
+        },
+        {
+          "text": "The horns of Moses in Western art come from the word cornuta in Jerome's Vulgate at Exodus 34, a reading already found in the 2nd-century Greek version of Aquila.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-horns-of-moses", "wikipedia-vulgate"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "legacy-art-horns",
+          "prompt": "Why does Michelangelo's Moses have horns?",
+          "choices": [
+            "The Latin Bible of his day said the face of Moses was horned",
+            "Horns were a sign of evil",
+            "The pope asked for them",
+            "They stand for the golden calf"
+          ],
+          "answer": 0,
+          "explanation": "Jerome's Vulgate uses the word cornuta at Exodus 34:29. The Hebrew is now usually read as shining or sending out rays, as in the BSB.",
+          "ref": "Exod 34:29"
+        },
+        {
+          "id": "legacy-art-dura",
+          "prompt": "What is notable about the Moses paintings at Dura-Europos?",
+          "choices": [
+            "They are the work of Michelangelo's teacher",
+            "They were painted in Egypt",
+            "They are in a synagogue, made by Jews about the year 244",
+            "They show Moses without a face"
+          ],
+          "answer": 2,
+          "explanation": "The Dura synagogue shows that some Jewish communities of the 3rd century filled a prayer hall with pictures of the Bible's story.",
+          "ref": "Exod 3:1-5"
+        }
+      ]
+    },
+    {
+      "id": "legacy-passover",
+      "lens": "impact",
+      "title": "Passover today, and Moses through time",
+      "ideas": ["exodus/passover-lamb"],
+      "body": [
+        "Each spring Jewish families sit down to the Seder and tell the story again. They drink four cups of wine, eat flat bread and bitter herbs, and lean back like free people. The youngest child asks why this night is different. The answer follows the command in Exodus to tell your child what the LORD did for me when I came out of Egypt. The Mishnah says that in every generation each person should see himself as one who came out.",
+        "The Seder ends with the words next year in Jerusalem, in use by about 1300. The small Samaritan community still offers lambs on Mount Gerizim at Passover. Christians place the Last Supper at Passover, and Paul calls Christ our Passover lamb. In Greek, Latin and many modern languages, the word for Easter comes from the Hebrew Pesach.",
+        "The three faiths that honor Moses do not say the same thing about what he gave. For Jews it is a Torah that still binds. For Christians it is a law and a witness fulfilled in Christ. For Muslims it is a scripture that the Qur'an confirms and corrects. These differences are real. All three read of a man who argued with God for a people who wanted to stone him, and who died in sight of a land he did not enter."
+      ],
+      "quotes": [
+        {
+          "ref": "Exod 12:26-27",
+          "translation": "BSB",
+          "text": "When your children ask you, ‘What does this service mean to you?’ you are to reply, ‘It is the Passover sacrifice to the LORD, who passed over the houses of the Israelites in Egypt when He struck down the Egyptians and spared our homes.’” Then the people bowed down and worshiped."
+        },
+        {
+          "ref": "Exod 13:8",
+          "translation": "BSB",
+          "text": "And on that day you are to explain to your son, ‘This is because of what the LORD did for me when I came out of Egypt.’"
+        }
+      ],
+      "inserts": [
+        {
+          "kind": "fact",
+          "after": 2,
+          "title": "Four cups, even for the poor",
+          "text": "The order of the Seder goes back to the Mishnah, tractate Pesachim chapter 10. It rules that even the poorest person in Israel must have four cups of wine and must recline at the meal, as free people did at banquets. It also sets the pattern of the telling: begin with the shame and end with the praise.",
+          "sources": ["mishnah-pesachim-10", "wikipedia-passover-seder"]
+        }
+      ],
+      "timeline": {
+        "ends": "today",
+        "events": [
+          {
+            "year": -1446,
+            "when": "Date debated",
+            "title": "Israel leaves Egypt",
+            "text": "Exodus tells of the night of Passover and the crossing of the sea. The early date is about 1446 BC and the late date falls in the 13th century BC; some scholars doubt a single event.",
+            "certainty": "scripture",
+            "refs": ["Exod 12:40-42"]
+          },
+          {
+            "year": -1406,
+            "when": "Date debated",
+            "title": "Moses dies on Nebo",
+            "text": "After forty years in the wilderness Moses sees the land from Mount Nebo and dies in Moab at 120.",
+            "certainty": "scripture",
+            "refs": ["Deut 34:5-7"]
+          },
+          {
+            "year": -1208,
+            "when": "About 1208 BC",
+            "title": "Egypt names Israel",
+            "text": "A victory stele of Pharaoh Merneptah lists Israel as a people in Canaan, the earliest mention outside the Bible.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-merneptah-stele"]
+          },
+          {
+            "year": 200,
+            "when": "About 200",
+            "title": "The Mishnah is compiled",
+            "text": "Judah ha-Nasi sets the oral Torah in writing. Its tractate Avot opens with Moses receiving the Torah at Sinai.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-oral-torah", "sefaria-pirkei-avot-1-1"]
+          },
+          {
+            "year": 244,
+            "when": "About 244",
+            "title": "Moses on a synagogue wall",
+            "text": "The synagogue at Dura-Europos is finished, with seven figures of Moses painted on its west wall.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-dura-europos-synagogue"]
+          },
+          {
+            "year": 565,
+            "when": "548 to 565",
+            "title": "A monastery at Jebel Musa",
+            "text": "Justinian builds the monastery now called Saint Catherine's at the foot of the traditional Mount Sinai.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-saint-catherines-monastery"]
+          },
+          {
+            "year": 632,
+            "when": "7th century",
+            "title": "Musa in the Qur'an",
+            "text": "The Qur'an names Musa 136 times, more than any other person, and calls the Torah guidance and light.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-moses-in-islam", "quran-pickthall"]
+          },
+          {
+            "year": 1515,
+            "when": "About 1513 to 1515",
+            "title": "Michelangelo carves Moses",
+            "text": "The horned marble Moses is made for the tomb of Pope Julius II in Rome.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-moses-michelangelo"]
+          },
+          {
+            "year": 1776,
+            "when": "1776",
+            "title": "Moses proposed for a seal",
+            "text": "Franklin suggests Moses at the sea for the seal of the United States. Congress sets the design aside.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-great-seal-of-the-united-states"]
+          },
+          {
+            "year": 1862,
+            "when": "1862",
+            "title": "Go Down Moses in print",
+            "text": "The spiritual is published as the song of freed slaves at Fort Monroe, Virginia.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-go-down-moses"]
+          },
+          {
+            "year": 1968,
+            "when": "April 3, 1968",
+            "title": "King on the mountaintop",
+            "text": "In Memphis, Martin Luther King Jr. says he has seen the promised land. He is killed the next day.",
+            "certainty": "consensus",
+            "sources": ["wikipedia-ive-been-to-the-mountaintop"]
+          }
+        ]
+      },
+      "claims": [
+        {
+          "text": "Israel is commanded to explain the Passover to its children in every generation.",
+          "certainty": "scripture",
+          "refs": ["Exod 12:26-27", "Exod 13:8"]
+        },
+        {
+          "text": "Paul calls Christ our Passover lamb.",
+          "certainty": "scripture",
+          "refs": ["1Cor 5:7"]
+        },
+        {
+          "text": "The Mishnah requires four cups of wine at the Seder even for the poor and teaches each person to see himself as having come out of Egypt.",
+          "certainty": "tradition",
+          "sources": ["mishnah-pesachim-10", "wikipedia-passover-seder"]
+        },
+        {
+          "text": "The closing words next year in Jerusalem are attested in the Passover liturgy by about 1300.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-passover-seder"]
+        },
+        {
+          "text": "Samaritans still sacrifice lambs on Mount Gerizim at Passover.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-samaritans"]
+        }
+      ],
+      "questions": [
+        {
+          "id": "legacy-passover-child",
+          "prompt": "What does Exodus 13:8 tell a parent to say at the feast?",
+          "choices": [
+            "This is what Moses did for our fathers",
+            "This is because of what the LORD did for me when I came out of Egypt",
+            "This is the bread Pharaoh gave us",
+            "This is the law of the priests"
+          ],
+          "answer": 1,
+          "explanation": "The verse puts the story in the first person. Jewish tradition builds on it: each generation tells the exodus as its own.",
+          "ref": "Exod 13:8"
+        },
+        {
+          "id": "legacy-passover-differ",
+          "prompt": "How do the three faiths differ on what Moses gave?",
+          "choices": [
+            "They do not differ",
+            "Only Judaism holds that he gave a law",
+            "Jews hold a Torah still binding, Christians a law fulfilled in Christ, Muslims a scripture the Qur'an confirms and corrects",
+            "Only Islam counts him a prophet"
+          ],
+          "answer": 2,
+          "explanation": "All three honor Moses as one who spoke with God. They part over what became of his Torah.",
+          "ref": "Deut 34:10"
+        },
+        {
+          "id": "legacy-passover-cups",
+          "prompt": "What does the Mishnah require of even the poorest person at the Seder?",
+          "choices": [
+            "A whole roasted lamb",
+            "A journey to Jerusalem",
+            "A gift to the priests",
+            "Four cups of wine"
+          ],
+          "answer": 3,
+          "explanation": "Pesachim 10:1 says the poor must be given four cups. The meal is meant to let every Jew sit as a free person.",
+          "ref": "Exod 12:14"
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}
