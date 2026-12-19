@@ -6,18 +6,16 @@
  * as it lands, a little different each time. It sits at the reader's "Sound
  * of the scene" level (sound-mix.tsx), so it is silent when that is off.
  */
-import { readMix } from "@/components/bible/sound-mix";
+import { audioContext, level as layerLevel } from "@/lib/sound/controller";
 
-let ctx: AudioContext | null = null;
 let noise: AudioBuffer | null = null;
 
 /** How loud a turn is at a scene level of 1: under everything else. */
 const LEVEL = 0.05;
 
 export function context() {
-  if (typeof AudioContext === "undefined") return null;
-  ctx ??= new AudioContext();
-  void ctx.resume();
+  const ctx = audioContext();
+  if (!ctx) return null;
   if (!noise) {
     const len = Math.floor(ctx.sampleRate * 0.8);
     noise = ctx.createBuffer(1, len, ctx.sampleRate);
@@ -60,7 +58,7 @@ export function burst(
 /** The reader's scene level; 0 when sound is off. */
 export function sceneLevel() {
   try {
-    return readMix().sound;
+    return layerLevel("sound");
   } catch {
     return 1;
   }
@@ -99,7 +97,7 @@ export function pageTurn(leaves = 1) {
   if (leaves < 1) return;
   let level = 1;
   try {
-    level = readMix().sound;
+    level = sceneLevel();
   } catch {}
   if (!level) return;
   const a = context();

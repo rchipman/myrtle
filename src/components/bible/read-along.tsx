@@ -54,7 +54,8 @@ import { claimFromMini, handToMini, stopMini } from "@/lib/mini-reader";
 import { PLAY_FROM } from "./verse-menu";
 import { HARD_STORIES_HREF } from "./hard-note";
 import { useSoundBed, type Bed, type BedKind } from "./sound-bed";
-import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
+import { SoundMix } from "./sound-mix";
+import * as soundCtl from "@/lib/sound/controller";
 import { MusicNote } from "./music-note";
 import { READ_SCENE, type ReadScene } from "./reading-scene";
 import {
@@ -389,21 +390,17 @@ export function ReadAlong({
   /** Three layers, each with its own level, kept per device (Rob,
    * 2026-12-08: "three layers, music, effects, narration - with volume
    * controls or toggling off"): the music and the sound of the scene on
-   * unless turned down. */
-  const [mix, setMix] = useState<Mix>({ voice: 1, music: 0.7, sound: 1 });
+   * unless turned down. The levels are the app's one sound controller's
+   * (lib/sound/controller.ts): this player's mixer is a view of them. */
+  const sounds = soundCtl.useSound();
+  const mix = sounds.mix;
+  const setLevel = soundCtl.setLevel;
+  const voiceLevel = soundCtl.level("voice", sounds);
   const [bedVerse, setBedVerse] = useState(-1);
-  useEffect(() => {
-    setMix(readMix());
-  }, []);
-  function setLevel(layer: keyof Mix, v: number) {
-    const m = { ...mix, [layer]: v };
-    setMix(m);
-    saveMix(m);
-  }
   // the narrator's own volume (Safari on iPhone keeps it at full)
   useEffect(() => {
-    for (const el of els.current) if (el) el.volume = mix.voice;
-  }, [mix.voice, version]);
+    for (const el of els.current) if (el) el.volume = voiceLevel;
+  }, [voiceLevel, version]);
   const musicBeds = beds.filter((b) => b.clip.kind === "music");
   const soundBeds = beds.filter((b) => b.clip.kind === "sound");
   // through the countdown the bed plays on, into the next chapter, and
@@ -515,6 +512,8 @@ export function ReadAlong({
   // the controls sit under the text's own column, not the window's middle:
   // it moves when the panel opens beside it
   const bar = useRef<HTMLDivElement>(null);
+  // the player's own controls are on screen: the corner widget steps aside
+  soundCtl.useOwnControls(bar, open);
   useEffect(() => {
     const box = bar.current;
     const text = document
@@ -832,6 +831,32 @@ export function ReadAlong({
     takeBack();
     return () => handOn();
   }, []);
+
+  /** The reading as the app's sound controller knows it: a control
+   * anywhere plays or pauses it. Handed to the mini reader, that claims it. */
+  const ctl = useRef<soundCtl.Player>(null);
+  const startNow = useRef(() => {});
+  useEffect(() => {
+    startNow.current = start;
+  });
+  useEffect(() => {
+    if (playing) {
+      ctl.current = {
+        source: "reader",
+        label: here.current.label || document.title.split(" · ")[0],
+        href: here.current.href || location.pathname,
+        play: () => startNow.current(),
+        pause: () => player.current?.pause(),
+      };
+      soundCtl.claim(ctl.current);
+    } else if (ctl.current) soundCtl.playing(ctl.current, false);
+  }, [playing]);
+  useEffect(
+    () => () => {
+      if (ctl.current) soundCtl.release(ctl.current);
+    },
+    [],
+  );
 
   // leave the page as it was
   const tidy = useEffectEvent(() => {

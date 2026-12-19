@@ -4,7 +4,8 @@
  * music and the sound of the scene its first verse plays under in Read
  * (stopSound), through the reader's own beds (useSoundBed), so a stop's
  * pieces fade into the next stop's over 2.5 seconds and the same piece
- * carries on unbroken. The levels are the reader's mix, kept per device;
+ * carries on unbroken. The levels are the app's one sound controller's
+ * (lib/sound/controller.ts), the reader's own;
  * browsers only start sound after a tap, so it begins on the reader's first
  * move along the road (start) or first touch of a level.
  */
@@ -14,7 +15,8 @@ import {
   type Bed,
   type BedClip,
 } from "@/components/bible/sound-bed";
-import { readMix, saveMix, type Mix } from "@/components/bible/sound-mix";
+import type { Mix } from "@/components/bible/sound-mix";
+import * as soundCtl from "@/lib/sound/controller";
 import type { StopSound } from "@/lib/content/path-stops";
 import type { Piece } from "@/components/bible/music-note";
 
@@ -24,11 +26,7 @@ const TUNE_MS = 7000;
 const one = (clip?: BedClip): Bed[] => (clip ? [{ from: 1, to: 1, clip }] : []);
 
 export function useBoardSound(sound: StopSound | undefined) {
-  const [mix, setMix] = useState<Mix>({ voice: 1, music: 0.7, sound: 1 });
-  useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- the kept mix is only readable after hydration
-    setMix(readMix());
-  }, []);
+  const mix = soundCtl.useSound().mix;
   const [started, setStarted] = useState(false);
 
   const music = useSoundBed({
@@ -55,9 +53,7 @@ export function useBoardSound(sound: StopSound | undefined) {
   }
 
   function setLevel(layer: keyof Mix, v: number) {
-    const m = { ...mix, [layer]: v };
-    setMix(m);
-    saveMix(m);
+    soundCtl.setLevel(layer, v);
     start();
   }
 

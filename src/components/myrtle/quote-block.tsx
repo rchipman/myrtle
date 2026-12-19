@@ -3,7 +3,8 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Headphones, Pause } from "lucide-react";
 import { useSoundBed, type Bed } from "@/components/bible/sound-bed";
-import { readMix, type Mix } from "@/components/bible/sound-mix";
+import type { Mix } from "@/components/bible/sound-mix";
+import { getSound } from "@/lib/sound/controller";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { hasDivine, type SpeechSegment } from "@/lib/speech";
@@ -315,7 +316,7 @@ export function ListenButton({
 
   function play() {
     stopCurrent?.();
-    const m = readMix();
+    const m = getSound().mix;
     setMix(m);
     // an iPhone opens audio only inside the tap
     music.prime();
@@ -323,7 +324,7 @@ export function ListenButton({
     const a = (el.current ??= new Audio());
     a.preload = "auto";
     // the narrator turned all the way down would leave nothing to hear
-    a.volume = m.voice > 0 ? m.voice : 1;
+    a.volume = getSound().muted ? 0 : m.voice > 0 ? m.voice : 1;
     const from = listen.start / 1000;
     const to = listen.end / 1000;
     a.ontimeupdate = () => {

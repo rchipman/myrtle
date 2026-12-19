@@ -49,7 +49,8 @@ import {
   readTranslation,
   subscribeTranslation,
 } from "@/lib/translation";
-import { SoundMix, readMix, saveMix, type Mix } from "./sound-mix";
+import { SoundMix, type Mix } from "./sound-mix";
+import * as soundCtl from "@/lib/sound/controller";
 import { useSoundBed } from "./sound-bed";
 import { readNarrator } from "@/lib/narrator-pref";
 import { AtlasPops } from "./atlas-pops";
@@ -110,19 +111,18 @@ export function MiniReader() {
   // the music and the sound of the scene carry on under the reading, taken
   // up from the chapter page without a break (sound-bed.ts keeps the tracks)
   const beds = chapter?.beds ?? [];
-  const [mix, setMix] = useState<Mix>(() =>
-    typeof window === "undefined"
-      ? { voice: 1, music: 0.7, sound: 1 }
-      : readMix(),
-  );
   // the mixer in the player (Rob, 2026-12-08: "the mini player needs to have
-  // ambiance controls"), kept with the chapter page's
+  // ambiance controls"): the app's one sound controller's levels
+  // (lib/sound/controller.ts), the same as the chapter page's
+  const sounds = soundCtl.useSound();
+  const mix = sounds.mix;
+  const voiceLevel = soundCtl.level("voice", sounds);
   function setLevel(layer: keyof Mix, v: number) {
-    const m = { ...mix, [layer]: v };
-    setMix(m);
-    saveMix(m);
-    if (layer === "voice" && el.current) el.current.volume = v;
+    soundCtl.setLevel(layer, v);
   }
+  useEffect(() => {
+    if (el.current) el.current.volume = voiceLevel;
+  }, [voiceLevel]);
   const music = useSoundBed({
     kind: "music",
     beds: beds.filter((b) => b.clip.kind === "music"),
@@ -150,7 +150,7 @@ export function MiniReader() {
     part.current = k;
     const src = new URL(ps[k].src, location.href).href;
     if (a.src !== src) a.src = src;
-    a.volume = readMix().voice;
+    a.volume = soundCtl.level("voice");
     a.playbackRate = rate;
     const go = () => {
       a.currentTime = (ps[k].start + at - ps[k].at) / 1000;
@@ -605,6 +605,31 @@ export function MiniReader() {
     if (a.paused) void a.play().catch(() => setFailed(true));
     else a.pause();
   }
+
+  // the reading as the app's sound controller knows it: claimed while a
+  // chapter is in the mini reader, let go when it closes
+  const ctl = useRef<soundCtl.Player>(null);
+  const toggleNow = useRef(toggle);
+  useEffect(() => {
+    toggleNow.current = toggle;
+  });
+  useEffect(() => {
+    if (!chapter) {
+      if (ctl.current) soundCtl.release(ctl.current);
+      ctl.current = null;
+      return;
+    }
+    if (ctl.current?.href !== chapter.href) {
+      ctl.current = {
+        source: "mini",
+        label: chapter.label,
+        href: chapter.href,
+        play: () => el.current?.paused && toggleNow.current(),
+        pause: () => el.current?.pause(),
+      };
+      soundCtl.claim(ctl.current, playing);
+    } else soundCtl.playing(ctl.current, playing);
+  }, [chapter, playing]);
 
   // on its own chapter's page the page's player has it
   if (!chapter || path === chapter.href) return null;

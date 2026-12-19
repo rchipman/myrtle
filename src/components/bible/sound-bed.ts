@@ -16,6 +16,7 @@
  * missing they fall back to the element's own volume.
  */
 import { useEffect, useRef, useState } from "react";
+import { audioContext, setLayer, useSound } from "@/lib/sound/controller";
 
 export type BedKind = "music" | "sound";
 export type BedClip = {
@@ -35,10 +36,6 @@ const LEVEL = 0.4;
 const FADE = 2.5;
 /** Seconds to follow a slider. */
 const NUDGE = 0.15;
-/** The reader's mix, kept per device: narration, music, sound, 0 to 1. */
-export const MIX_KEY = "myrtle:read-mix";
-/** The old on/off switch ("off" turns both layers off). */
-export const BED_KEY = "myrtle:read-bed";
 
 type Track = {
   el: HTMLAudioElement;
@@ -53,7 +50,6 @@ type Track = {
  * unbroken or crossfaded into the next chapter's (Rob, 2026-12-08: "have the
  * music cross fade to the music from the next chapter so there is no pause").
  */
-let ctx: AudioContext | null = null;
 const tracks = new Map<string, Track>();
 /** The clip each layer last asked for. */
 const lastClip: Partial<Record<BedKind, string>> = {};
@@ -96,16 +92,10 @@ function nextInMood(want: BedClip, now: string) {
   return next.id === now ? undefined : next;
 }
 
-function audioContext() {
-  if (typeof AudioContext === "undefined") return null;
-  ctx ??= new AudioContext();
-  void ctx.resume();
-  return ctx;
-}
-
 function track(clip: BedClip) {
   let t = tracks.get(clip.id);
   if (t) return t;
+  const ctx = audioContext();
   const el = new Audio();
   el.crossOrigin = "anonymous";
   el.loop = true;
@@ -125,6 +115,7 @@ function track(clip: BedClip) {
 
 function fade(t: Track, level: number, secs: number) {
   const { el, gain } = t;
+  const ctx = gain ? audioContext() : null;
   if (level > 0 && el.paused) void el.play().catch(() => {});
   if (gain && ctx) {
     const now = ctx.currentTime;
@@ -155,6 +146,7 @@ function fade(t: Track, level: number, secs: number) {
 /** Fade a whole layer out. */
 function hush(kind: BedKind) {
   lastClip[kind] = undefined;
+  setLayer(kind, undefined);
   for (const t of tracks.values()) if (t.kind === kind) fade(t, 0, FADE);
 }
 
@@ -163,7 +155,7 @@ export function useSoundBed({
   beds,
   verse,
   playing,
-  level,
+  level: slider,
 }: {
   kind: BedKind;
   beds: Bed[];
@@ -172,6 +164,9 @@ export function useSoundBed({
   /** The reader's slider for this layer; 0 is off. */
   level: number;
 }) {
+  // the app-wide mute (lib/sound/controller.ts) quiets every bed
+  const muted = useSound().muted;
+  const level = muted ? 0 : slider;
   // before the first verse is reached the first stretch's bed is already up
   const at = verse < 1 ? 1 : verse;
   const on = level > 0;
@@ -213,6 +208,7 @@ export function useSoundBed({
     // a new clip crossfades; the same clip follows the slider at once
     const secs = lastClip[kind] === want?.id ? NUDGE : FADE;
     lastClip[kind] = want?.id;
+    setLayer(kind, want?.id);
     for (const [id, t] of tracks)
       if (t.kind === kind)
         fade(

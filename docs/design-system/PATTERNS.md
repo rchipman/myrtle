@@ -84,6 +84,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **Close or dismiss**: `CloseButton` (myrtle/close-button.tsx), sm or md. Pages: everywhere. Specimen: #close.
 - **One choice that is always set**: `Segmented` (myrtle/segmented.tsx); in settings, a `ChoiceRow` (myrtle/reading-settings.tsx). Pages: settings, the Atlas, the reader. Specimen: #switches.
 - **A filter or layer, on or off**: `FilterPill` (myrtle/filter-pill.tsx); a setting that is on or off is a `SwitchButton` (myrtle/reading-settings.tsx). Pages: /glossary, /sources, the Atlas. Specimen: #filters.
+- **Sound levels, mute, what plays**: the one controller, `useSound` and its actions (lib/sound/controller.ts); a page's own controls (`SoundMix`, bible/sound-mix.tsx) are views of it and register with `useOwnControls`. Pages: the reader, the mini reader, Path stops, quotes. Specimen: #reading-mode.
 - **A text link**: `Link` (myrtle/link.tsx) with `link-underline`. Pages: everywhere. Specimen: #small.
 - **A draft mark**: `DraftBadge` (myrtle/draft-badge.tsx), the `BADGE` pill. Pages: wherever content ships as a draft. Specimen: #small.
 

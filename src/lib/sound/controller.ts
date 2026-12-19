@@ -1,0 +1,294 @@
+"use client";
+/**
+ * The one sound controller for the whole app (global-sound-widget; Rob,
+ * 2026-12-18: "the sound management is always talking to the same
+ * underlying controller"). Any page may draw its own sound controls (the
+ * reader's player and mixer, a Path stop, the mini reader, a quote's
+ * Listen), but none of them owns audio state: every level, the mute, what is
+ * playing and the queue live here, kept for the whole visit across page
+ * changes, so a reader's levels set in one place are the levels everywhere.
+ *
+ * - The mix: narration, music and the sound of the scene, 0 to 1, kept per
+ *   device. `level()` is what a layer should play at now (0 while muted).
+ * - One AudioContext for the app (an iPhone opens audio only inside a tap,
+ *   once): the beds (sound-bed.ts) and the made sounds (page and card
+ *   turns) all play through it.
+ * - Now playing: the player that is speaking (the chapter page, the mini
+ *   reader, a quote, a Path stop) claims the controller with its own play
+ *   and pause, so a control anywhere (the corner widget, when it is built)
+ *   can pause or go on with whatever plays.
+ * - The layers: the music and scene clips the beds are playing.
+ * - A queue: a list of things to hear in order (the Whole Story's stops,
+ *   chapters read on), each with the page that plays it.
+ * - Page controls: a page that draws its own sound controls registers them
+ *   while they are on screen; the corner widget steps aside meanwhile.
+ */
+import { useEffect, useSyncExternalStore, type RefObject } from "react";
+
+export type Mix = { voice: number; music: number; sound: number };
+export type Layer = keyof Mix;
+
+/** Who is speaking: each kind of player that claims the controller. */
+export type Source = "reader" | "mini" | "quote" | "path" | "library";
+
+export type Player = {
+  source: Source;
+  /** What is playing, as a reader would name it ("Genesis 1"). */
+  label: string;
+  /** The page it belongs to. */
+  href?: string;
+  play: () => void;
+  pause: () => void;
+  next?: () => void;
+  prev?: () => void;
+};
+
+export type QueueItem = { id: string; label: string; href?: string };
+
+export type SoundState = {
+  mix: Mix;
+  muted: boolean;
+  /** The player that last claimed the controller, and whether it plays. */
+  now?: { source: Source; label: string; href?: string; playing: boolean };
+  /** The clip each bed layer is playing (data/audio/beds.json ids). */
+  layers: { music?: string; sound?: string };
+  queue: { items: QueueItem[]; at: number };
+  /** How many page sound controls are on screen now. */
+  controls: number;
+};
+
+export const DEFAULT_MIX: Mix = { voice: 1, music: 0.7, sound: 1 };
+/** The mix, kept per device: narration, music, sound, 0 to 1. */
+export const MIX_KEY = "myrtle:read-mix";
+/** The old on/off switch for the beds ("off" turns both layers off). */
+export const BED_KEY = "myrtle:read-bed";
+/** The mute, kept per device. */
+export const MUTE_KEY = "myrtle:sound-muted";
+
+const SERVER: SoundState = {
+  mix: DEFAULT_MIX,
+  muted: false,
+  layers: {},
+  queue: { items: [], at: 0 },
+  controls: 0,
+};
+
+let state: SoundState | null = null;
+const listeners = new Set<() => void>();
+
+function readKept(): Pick<SoundState, "mix" | "muted"> {
+  let mix = DEFAULT_MIX;
+  let muted = false;
+  try {
+    const kept = JSON.parse(
+      localStorage.getItem(MIX_KEY) ?? "null",
+    ) as Partial<Mix> | null;
+    if (kept) mix = { ...DEFAULT_MIX, ...kept };
+    // the earlier on/off switch, turned off, keeps both layers off
+    else if (localStorage.getItem(BED_KEY) === "off")
+      mix = { ...DEFAULT_MIX, music: 0, sound: 0 };
+    muted = localStorage.getItem(MUTE_KEY) === "on";
+  } catch {}
+  return { mix, muted };
+}
+
+/** The controller's state now (the defaults on the server). */
+export function getSound(): SoundState {
+  if (typeof window === "undefined") return SERVER;
+  state ??= { ...SERVER, ...readKept() };
+  return state;
+}
+
+function update(change: Partial<SoundState>) {
+  state = { ...getSound(), ...change };
+  for (const l of listeners) l();
+}
+
+export function subscribe(fn: () => void) {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+}
+
+/** The controller's state, kept in step: the server and the first render
+ * see the defaults, then the reader's own levels. */
+export function useSound(): SoundState {
+  return useSyncExternalStore(subscribe, getSound, () => SERVER);
+}
+
+// ---- the mix ----
+
+export function setLevel(layer: Layer, v: number) {
+  const mix = { ...getSound().mix, [layer]: v };
+  try {
+    localStorage.setItem(MIX_KEY, JSON.stringify(mix));
+    localStorage.removeItem(BED_KEY);
+  } catch {}
+  // turning a layer up is a wish to hear it: the mute lifts
+  update(v > 0 ? { mix, muted: false } : { mix });
+  if (v > 0) keepMute(false);
+}
+
+export function setMuted(muted: boolean) {
+  keepMute(muted);
+  update({ muted });
+}
+
+function keepMute(muted: boolean) {
+  try {
+    if (muted) localStorage.setItem(MUTE_KEY, "on");
+    else localStorage.removeItem(MUTE_KEY);
+  } catch {}
+}
+
+/** What a layer plays at now: its level, or 0 while muted. */
+export function level(layer: Layer, s: SoundState = getSound()) {
+  return s.muted ? 0 : s.mix[layer];
+}
+
+// ---- one audio context ----
+
+let ctx: AudioContext | null = null;
+
+/** The app's one AudioContext, woken: call it inside a tap the first time. */
+export function audioContext() {
+  if (typeof AudioContext === "undefined") return null;
+  ctx ??= new AudioContext();
+  void ctx.resume();
+  return ctx;
+}
+
+// ---- now playing ----
+
+let current: Player | null = null;
+
+/**
+ * A player starts speaking: it is now what the controller's play and pause
+ * reach. Returns the release, for when it stops for good (leaving the page,
+ * the mini reader closing); a release by a player that has since been
+ * replaced does nothing.
+ */
+export function claim(p: Player, playing = true) {
+  current = p;
+  update({
+    now: { source: p.source, label: p.label, href: p.href, playing },
+  });
+  return () => release(p);
+}
+
+export function release(p: Player) {
+  if (current !== p) return;
+  current = null;
+  update({ now: undefined });
+}
+
+/** The player tells the controller it played or paused on its own. */
+export function playing(p: Player, on: boolean) {
+  if (current !== p) return;
+  const now = getSound().now;
+  if (now && now.playing !== on) update({ now: { ...now, playing: on } });
+}
+
+/** Play or pause whatever has the controller. */
+export function toggle() {
+  const now = getSound().now;
+  if (!current || !now) return;
+  if (now.playing) current.pause();
+  else current.play();
+}
+
+// ---- the bed layers ----
+
+export function setLayer(kind: "music" | "sound", clip: string | undefined) {
+  const layers = getSound().layers;
+  if (layers[kind] === clip) return;
+  update({ layers: { ...layers, [kind]: clip } });
+}
+
+// ---- the queue ----
+
+let goTo: ((item: QueueItem, i: number) => void) | null = null;
+
+/** Set what plays in order, and how to go to one of them (open its page,
+ * start its reading). */
+export function setQueue(
+  items: QueueItem[],
+  at: number,
+  go: (item: QueueItem, i: number) => void,
+) {
+  goTo = go;
+  update({ queue: { items, at } });
+}
+
+/** The queue's place moved by its player (a stop finished, a chapter read on). */
+export function queueAt(i: number) {
+  const q = getSound().queue;
+  if (i === q.at || i < 0 || i >= q.items.length) return;
+  update({ queue: { ...q, at: i } });
+}
+
+/** Go on (+1) or back (-1) in the queue; false at either end. */
+export function step(by: 1 | -1) {
+  const q = getSound().queue;
+  const i = q.at + by;
+  const item = q.items[i];
+  if (!item || !goTo) return false;
+  update({ queue: { ...q, at: i } });
+  goTo(item, i);
+  return true;
+}
+
+export function clearQueue() {
+  goTo = null;
+  update({ queue: { items: [], at: 0 } });
+}
+
+// ---- page controls ----
+
+/** A page's own sound controls are on screen: the widget steps aside. */
+export function showControls() {
+  update({ controls: getSound().controls + 1 });
+  let done = false;
+  return () => {
+    if (done) return;
+    done = true;
+    update({ controls: Math.max(0, getSound().controls - 1) });
+  };
+}
+
+/**
+ * Register a page's sound controls with the controller while they are
+ * mounted, and, given their element, only while it is in view (scrolled
+ * away, the widget comes back).
+ */
+export function useOwnControls(
+  ref?: RefObject<Element | null>,
+  on: boolean = true,
+) {
+  useEffect(() => {
+    if (!on) return;
+    const el = ref?.current;
+    if (!el || typeof IntersectionObserver === "undefined")
+      return showControls();
+    let hide: (() => void) | null = null;
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) hide ??= showControls();
+      else {
+        hide?.();
+        hide = null;
+      }
+    });
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      hide?.();
+    };
+  }, [ref, on]);
+}
+
+/** For tests: forget everything. */
+export function resetSound() {
+  state = null;
+  current = null;
+  goTo = null;
+  listeners.clear();
+}

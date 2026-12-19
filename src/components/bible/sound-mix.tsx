@@ -4,39 +4,21 @@
  * narration - with volume controls or toggling off"): one button in the
  * player opens three sliders, the narrator, the music and the sound of the
  * scene. A slider at the left is off; the name beside it turns that layer
- * off and back to where it was. Kept per device.
+ * off and back to where it was. The levels are the app's one sound
+ * controller's (lib/sound/controller.ts): this is one view of them.
  */
 import { useRef } from "react";
 import { Waves } from "lucide-react";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
-import { BED_KEY, MIX_KEY } from "./sound-bed";
+import { DEFAULT_MIX as DEFAULT, type Mix } from "@/lib/sound/controller";
 import { setAiArt, useAiArt } from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
 
-export type Mix = { voice: number; music: number; sound: number };
-const DEFAULT: Mix = { voice: 1, music: 0.7, sound: 1 };
-
-export function readMix(): Mix {
-  try {
-    const kept = JSON.parse(
-      localStorage.getItem(MIX_KEY) ?? "null",
-    ) as Partial<Mix> | null;
-    if (kept) return { ...DEFAULT, ...kept };
-  } catch {}
-  // the earlier on/off switch, turned off, keeps both layers off
-  if (localStorage.getItem(BED_KEY) === "off")
-    return { ...DEFAULT, music: 0, sound: 0 };
-  return DEFAULT;
-}
-
-export function saveMix(m: Mix) {
-  localStorage.setItem(MIX_KEY, JSON.stringify(m));
-  localStorage.removeItem(BED_KEY);
-}
+export type { Mix };
 
 const ROWS: Array<[keyof Mix, string]> = [
   ["voice", "Narration"],
