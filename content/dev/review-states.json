@@ -247,5 +247,18 @@
         "abraham": 6
       }
     }
+  },
+  {
+    "name": "exodus-sea-earned",
+    "group": "Paths",
+    "shows": "The Exodus path's first four stops done, so Through the sea's Reflect shows both its cards collected, small and fanned beside the note",
+    "path": "/path/through-the-sea#reflect",
+    "recipe": {
+      "mode": "scholar",
+      "days": 3,
+      "paths": {
+        "the-exodus": 4
+      }
+    }
   }
 ]

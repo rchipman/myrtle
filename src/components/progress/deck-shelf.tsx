@@ -139,13 +139,17 @@ export function Spread({
   deck,
   standing,
   onClose,
+  start,
 }: {
   deck: Deck;
   standing: Map<string, Standing>;
   onClose: () => void;
+  /** The card to open on (a tap on it in a small fan); else the first collected. */
+  start?: number;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const [at, setAt] = useState(() => {
+    if (start !== undefined) return start;
     const first = deck.faces.findIndex((f) => standing.has(f.idea));
     return Math.max(0, first);
   });

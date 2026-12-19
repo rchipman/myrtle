@@ -22,6 +22,8 @@ import {
 import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { Button, ButtonLink, buttonClass } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
+import { FixedFace } from "@/components/progress/card-face";
+import { CardBack } from "@/components/myrtle/card-back";
 import { cardMomentKey, countWord } from "@/components/progress/moments";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { CheckRunner, type CheckItem } from "./check-runner";
@@ -39,6 +41,11 @@ const CardCelebration = dynamic(() =>
   import("@/components/progress/card-celebration").then(
     (m) => m.CardCelebration,
   ),
+);
+
+/** The deck's hand, opened from the small fan on Reflect. */
+const Spread = dynamic(() =>
+  import("@/components/progress/deck-shelf").then((m) => m.Spread),
 );
 
 /** "two questions", "one idea": small counts in words, as the copy reads. */
@@ -479,30 +486,24 @@ function pickDue(
 }
 
 /**
- * The cards a stop's questions earn. They sit under the Review questions; on a
- * stop with no Review step they ride on Reflect as a short row.
+ * The cards a stop's questions earn, under the Review questions. On a stop
+ * with no Review step they sit small beside the reflection (ReflectCards).
  */
 export function SessionCards({
   session,
   faces,
-  compact,
 }: {
   session: string;
   faces: CardFaceDisplay[];
-  /** On Reflect, when the stop has no Review step. */
-  compact?: boolean;
 }) {
   const p = usePathProgress();
   const s = stepOf(p, session);
   const collected = new Set(s?.collected ?? []);
   if (faces.length === 0) return null;
   return (
-    <section
-      aria-labelledby="session-cards"
-      className={compact ? "mt-(--space-8)" : undefined}
-    >
+    <section aria-labelledby="session-cards">
       <h3 id="session-cards" className="type-headline-s">
-        {compact ? "Cards you collected here" : "Your cards from this step"}
+        Your cards from this step
       </h3>
       <p className="mt-1 type-ui-caption text-ink-muted" role="status">
         {s
@@ -534,9 +535,12 @@ export function SessionCards({
 export function Reflection({
   session,
   prompt,
+  aside,
 }: {
   session: string;
   prompt: string;
+  /** Beside the note on a wide screen, under it on a phone: the stop's cards. */
+  aside?: ReactNode;
 }) {
   const progress = useProgress();
   const saved = progress?.reflections.findLast((r) => r.session === session);
@@ -547,6 +551,7 @@ export function Reflection({
       session={session}
       prompt={prompt}
       initial={saved?.text ?? ""}
+      aside={aside}
     />
   );
 }
@@ -555,10 +560,12 @@ function ReflectionForm({
   session,
   prompt,
   initial,
+  aside,
 }: {
   session: string;
   prompt: string;
   initial: string;
+  aside?: ReactNode;
 }) {
   const id = useId();
   const [text, setText] = useState(initial);
@@ -571,14 +578,19 @@ function ReflectionForm({
         saveReflection(session, text);
         setStatus(text.trim() ? "Saved." : "Cleared.");
       }}
+      // the cards in a column beside the note, when they show (reflect-cards-beside)
+      className="sm:has-[[data-reflect-cards]]:grid sm:has-[[data-reflect-cards]]:grid-cols-[minmax(0,1fr)_12.5rem] sm:has-[[data-reflect-cards]]:gap-x-(--space-6)"
     >
       <label
         htmlFor={id}
-        className="block font-reading text-lg leading-relaxed"
+        className="block font-reading text-lg leading-relaxed sm:col-span-2"
       >
         {prompt}
       </label>
-      <p id={`${id}-note`} className="mt-1 type-ui-caption text-ink-muted">
+      <p
+        id={`${id}-note`}
+        className="mt-1 type-ui-caption text-ink-muted sm:col-span-2"
+      >
         Stays in this browser.
       </p>
       <textarea
@@ -601,6 +613,11 @@ function ReflectionForm({
           {status}
         </span>
       </div>
+      {aside && (
+        <div className="sm:col-start-2 sm:row-span-2 sm:row-start-3">
+          {aside}
+        </div>
+      )}
     </form>
   );
 }
@@ -699,5 +716,160 @@ export function CardsWhenReviewSkipped({
 }) {
   const shown = useReviewShown();
   if (shown) return null;
-  return <SessionCards session={session} faces={faces} compact />;
+  return <ReflectCards session={session} faces={faces} />;
+}
+
+/** The fan's card width: My Journey's (Glance), drawn at the grid size and scaled down. */
+const FAN = 112;
+const FACE = 240;
+
+/**
+ * The stop's cards on Reflect, small and fanned as My Journey fans them
+ * (Glance), beside the note on a wide screen and in a short row under it on
+ * a phone, so nobody scrolls past a full-size card (Rob, 2026-12-18). A tap
+ * opens them full size in the deck's Spread, on the card tapped.
+ */
+function ReflectCards({
+  session,
+  faces,
+}: {
+  session: string;
+  faces: CardFaceDisplay[];
+}) {
+  const id = useId();
+  const p = usePathProgress();
+  const s = stepOf(p, session);
+  const collected = new Set(s?.collected ?? []);
+  const [open, setOpen] = useState<number | null>(null);
+  if (faces.length === 0) return null;
+  const n = faces.length;
+  const has = faces.filter((f) => collected.has(f.idea)).length;
+  const fan = faces.slice(0, 3);
+  const order = [1, 0, 2].filter((i) => i < fan.length);
+  const mid = (order.length - 1) / 2;
+  const words =
+    has === n
+      ? n === 1
+        ? "Collected. It's on your shelf in My Journey."
+        : "All collected. They're on your shelf in My Journey."
+      : has === 0
+        ? n === 1
+          ? "Not collected yet. Tap it to look."
+          : "None collected yet. Tap one to look."
+        : `${capital(word(has))} of ${word(n)} collected. Tap one to look.`;
+  return (
+    <section
+      data-reflect-cards=""
+      aria-labelledby={id}
+      className="mt-(--space-5) flex items-center gap-(--space-4) border-t border-rule pt-(--space-4) sm:mt-(--space-3) sm:flex-col sm:border-0 sm:pt-0 sm:text-center"
+    >
+      <div className="relative h-32 w-[140px] shrink-0 sm:h-[186px] sm:w-[200px]">
+        <div className="absolute top-1 left-0 flex w-[200px] origin-top-left scale-70 justify-center sm:scale-100">
+          {order.map((i, k) => {
+            const f = fan[i];
+            const d = k - mid;
+            const got = collected.has(f.idea);
+            return (
+              <button
+                key={f.idea}
+                type="button"
+                onClick={() => setOpen(i)}
+                aria-label={`Open ${f.title}${got ? "" : ", not collected yet"}`}
+                className="absolute top-0 cursor-pointer rounded-md shadow-md hover:z-20! focus-visible:z-20! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                style={{
+                  transform: `translateX(${d * 34}px) translateY(${Math.abs(d) * 8}px) rotate(${d * 9}deg)`,
+                  zIndex: 10 - i,
+                }}
+              >
+                <FanCard face={f} collected={got} />
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      <div>
+        <h3 id={id} className="type-kicker text-ink">
+          This stop&rsquo;s cards
+        </h3>
+        <p className="mt-1 type-ui-caption text-ink-muted" role="status">
+          {words}
+        </p>
+      </div>
+      {open !== null && (
+        <OpenCards
+          session={session}
+          faces={faces}
+          collected={collected}
+          start={open}
+          onClose={() => setOpen(null)}
+        />
+      )}
+    </section>
+  );
+}
+
+const word = (n: number) => (n < SMALL.length ? SMALL[n] : countWord(n));
+
+/** One small card in the fan: its face once collected, else its book's back. */
+function FanCard({
+  face,
+  collected,
+}: {
+  face: CardFaceDisplay;
+  collected: boolean;
+}) {
+  const deck = useDeck(face.book);
+  const box = { width: FAN, height: (FAN * 7) / 5 };
+  if (collected)
+    return (
+      <span inert className="block overflow-hidden rounded-md" style={box}>
+        <span
+          className="block origin-top-left"
+          style={{ width: FACE, transform: `scale(${FAN / FACE})` }}
+        >
+          <FixedFace face={face} width={FACE} scene={false} />
+        </span>
+      </span>
+    );
+  // face down until collected (Rob, 2026-12-15: never a greyed face)
+  return deck?.back ? (
+    <span inert className="block">
+      <CardBack back={deck.back} width={FAN} />
+    </span>
+  ) : (
+    <span
+      className="block rounded-md border border-rule bg-surface-sunken"
+      style={box}
+    />
+  );
+}
+
+/** The stop's cards opened full size: the deck's Spread, on the card tapped. */
+function OpenCards({
+  session,
+  faces,
+  collected,
+  start,
+  onClose,
+}: {
+  session: string;
+  faces: CardFaceDisplay[];
+  collected: Set<string>;
+  start: number;
+  onClose: () => void;
+}) {
+  const deck = useDeck(faces[0].book);
+  return (
+    <Spread
+      deck={{
+        id: session,
+        title: "This stop’s cards",
+        back: deck?.back,
+        faces,
+      }}
+      standing={new Map([...collected].map((idea) => [idea, {}]))}
+      start={start}
+      onClose={onClose}
+    />
+  );
 }

@@ -643,8 +643,12 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           <Reflection
             session={session.id}
             prompt={session.reflect ?? "What stayed with you from this step?"}
+            aside={
+              faces.length > 0 && (
+                <CardsWhenReviewSkipped session={session.id} faces={faces} />
+              )
+            }
           />
-          <CardsWhenReviewSkipped session={session.id} faces={faces} />
           {!side && (
             <ReviewFirstLink
               data={{
