@@ -73,9 +73,9 @@ import {
 import { buttonClass } from "@/components/myrtle/button";
 import { ReturnCard } from "@/components/path/return-bar";
 import {
+  claimReturnChapter,
   clearReturn,
   getReturn,
-  markReturnEnded,
   returnCardDue,
 } from "@/lib/path-return";
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
@@ -338,6 +338,8 @@ export function ReadAlong({
   const [autoNext, setAutoNext] = useState(true);
   useEffect(() => {
     setAutoNext(localStorage.getItem(AUTOPLAY_KEY) !== "off");
+    // the first chapter opened after a Path stop is the one it sent here
+    claimReturnChapter(location.pathname);
   }, []);
   function toggleAutoNext() {
     const on = !autoNext;
@@ -951,10 +953,8 @@ export function ReadAlong({
     heardAt.current = -1;
     setPlaying(false);
     // sent here by a Path: the way back, not the next chapter, but only on
-    // the first chapter read; one read on from it goes on as usual
-    const page = location.pathname;
-    if (returnCardDue(getReturn(), page)) {
-      markReturnEnded(page);
+    // the passage it sent the reader to; a chapter read on from it goes on
+    if (returnCardDue(getReturn(), location.pathname)) {
       close();
       sendChapterFinished("listened", done);
       setBackCard(true);

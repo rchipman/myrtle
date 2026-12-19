@@ -6,7 +6,7 @@
  * they go back or close it. Small pieces only; nothing here is progress.
  *
  * It also runs out: an hour after the reader left the step, and, for the
- * read-along's Return card, once that card has shown on one chapter
+ * read-along's Return card, past the first chapter opened after it
  * (r2-read-along-return-expiry), so later chapters autoplay on as usual.
  */
 import { useSyncExternalStore } from "react";
@@ -23,8 +23,8 @@ export type ReturnTarget = {
   /** The step's anchor ("read", "check"…). */
   step: string;
   at: number;
-  /** The chapter page whose reading ended on the Return card, once it has. */
-  ended?: string;
+  /** The first chapter page the reader opened after leaving the step. */
+  chapter?: string;
 };
 
 const SLUG = /^[a-z0-9-]{1,80}$/;
@@ -43,8 +43,8 @@ export function parseReturn(raw: string | null): ReturnTarget | null {
       typeof v.title === "string" &&
       v.title.length <= 120 &&
       typeof v.at === "number" &&
-      (v.ended === undefined ||
-        (typeof v.ended === "string" && v.ended.length <= 200))
+      (v.chapter === undefined ||
+        (typeof v.chapter === "string" && v.chapter.length <= 200))
     )
       return {
         session: v.session,
@@ -52,7 +52,7 @@ export function parseReturn(raw: string | null): ReturnTarget | null {
         title: v.title,
         step: v.step,
         at: v.at,
-        ...(v.ended ? { ended: v.ended } : {}),
+        ...(v.chapter ? { chapter: v.chapter } : {}),
       };
   } catch {
     // unreadable: as if there were none
@@ -93,20 +93,21 @@ function write(target: ReturnTarget) {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
-export function setReturn(target: Omit<ReturnTarget, "at" | "ended">) {
+export function setReturn(target: Omit<ReturnTarget, "at" | "chapter">) {
   write({ ...target, at: Date.now() });
 }
 
-/** Whether a reading ending on `page` should end on the Return card: only
- * the first chapter's, so a reader who read on gets the next one as usual. */
-export const returnCardDue = (t: ReturnTarget | null, page: string) =>
-  !!t && (!t.ended || t.ended === page);
-
-/** The reading on `page` ended on the Return card: later chapters don't. */
-export function markReturnEnded(page: string) {
+/** The reader opened the chapter on `page`: the first one opened after
+ * leaving the step is the passage the way back is for. */
+export function claimReturnChapter(page: string) {
   const t = getReturn();
-  if (t && !t.ended) write({ ...t, ended: page });
+  if (t && !t.chapter) write({ ...t, chapter: page });
 }
+
+/** Whether a reading ending on `page` should end on the Return card: only
+ * the passage's, so a reader who read on gets the next chapter as usual. */
+export const returnCardDue = (t: ReturnTarget | null, page: string) =>
+  !!t && (!t.chapter || t.chapter === page);
 
 export function clearReturn() {
   try {
@@ -117,14 +118,29 @@ export function clearReturn() {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
-function subscribe(onChange: () => void) {
-  window.addEventListener(CHANGE_EVENT, onChange);
-  return () => window.removeEventListener(CHANGE_EVENT, onChange);
+export function subscribeReturn(onChange: () => void) {
+  // the hour runs out with no write: tell the subscriber when it does
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const schedule = () => {
+    clearTimeout(timer);
+    const t = getReturn();
+    if (t) timer = setTimeout(onChange, t.at + RETURN_TTL - Date.now() + 1);
+  };
+  const changed = () => {
+    schedule();
+    onChange();
+  };
+  schedule();
+  window.addEventListener(CHANGE_EVENT, changed);
+  return () => {
+    clearTimeout(timer);
+    window.removeEventListener(CHANGE_EVENT, changed);
+  };
 }
 
 /** The way back into a session, or null (always null on the server and during hydration). */
 export function useReturn(): ReturnTarget | null {
-  return useSyncExternalStore(subscribe, getReturn, () => null);
+  return useSyncExternalStore(subscribeReturn, getReturn, () => null);
 }
 
 export const returnHref = (t: ReturnTarget) => `/path/${t.session}#${t.step}`;
