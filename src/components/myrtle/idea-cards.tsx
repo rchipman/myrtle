@@ -185,14 +185,16 @@ export function IdeaCards({
       <CardPicture image={image} preload={preloadFirst && n === 0} />
     );
     switch (card.kind) {
-      case "body":
+      case "body": {
+        // A card without its own head goes unheaded rather than repeat the
+        // title (path-slide-titles-unique); validate asks for the heads.
+        const head =
+          card.index === 0 ? idea.title : idea.heads?.[card.index - 1];
         return (
           <>
-            {paired && (
+            {paired && head && (
               <h3 className="mb-(--space-4) type-headline-m text-balance">
-                {card.index === 0
-                  ? idea.title
-                  : (idea.heads?.[card.index - 1] ?? idea.title)}
+                {head}
               </h3>
             )}
             {/* flow-root holds the floated medallion inside this block, so
@@ -218,6 +220,7 @@ export function IdeaCards({
             )}
           </>
         );
+      }
       case "quote": {
         const q = idea.quotes[card.index];
         if (isWorkQuote(q))

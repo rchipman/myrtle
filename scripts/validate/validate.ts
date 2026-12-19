@@ -63,6 +63,7 @@ import {
   SESSION_TEXT_FIELDS,
   sessionText,
 } from "./outside-bible";
+import { slideTitleProblems } from "./slide-titles";
 
 export function validate(
   content: Content,
@@ -1125,7 +1126,10 @@ export function validate(
     ...content.beyondQuizzes.map((q) => [q.id, q] as const),
   ]);
   const factsById = new Map(content.facts.map((f) => [f.id, f]));
-  const ideasById = new Map<string, { status: Status }>([
+  const ideasById = new Map<
+    string,
+    { status: Status } & Parameters<typeof slideTitleProblems>[0][number]
+  >([
     ...content.ideas.map((k) => [k.id, k] as const),
     ...content.beyondIdeas.map((k) => [k.id, k] as const),
   ]);
@@ -1221,6 +1225,11 @@ export function validate(
         onPath.add(id);
         check(`${at}.ideas.${j}`, `key idea "${id}"`, ideasById.get(id));
       });
+      // Each card in the stop has its own heading (path-slide-titles-unique).
+      for (const problem of slideTitleProblems(
+        s.ideas.flatMap((id) => ideasById.get(id) ?? []),
+      ))
+        err(p.file, `${at}.ideas`, problem);
       s.quizzes.forEach((id, j) =>
         check(`${at}.quizzes.${j}`, `quiz "${id}"`, quizzesById.get(id)),
       );
