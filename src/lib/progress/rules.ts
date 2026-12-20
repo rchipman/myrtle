@@ -858,7 +858,10 @@ export function pathsDone(
 ): Map<string, { done: number; total: number }> {
   state = sessionSide(state);
   const read = new Set(state.reads.map((r) => r.idea));
-  const got = new Set(collectedCards(state, catalog).map((c) => c.idea));
+  const cards = collectedCards(state, catalog);
+  const got = new Set(cards.map((c) => c.idea));
+  // a card won by its questions counts as its idea read, as on the passport
+  for (const c of cards) if (!c.explorer) read.add(c.idea);
   return new Map(
     (catalog.paths ?? []).map((p) => [
       p.id,

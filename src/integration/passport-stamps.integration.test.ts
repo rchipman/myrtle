@@ -8,6 +8,8 @@ vi.mock("server-only", () => ({}));
 import { passportArcs } from "@/components/passport/path-arcs";
 import { pathIndex, visiblePaths } from "@/lib/content/paths";
 import { pathProgress } from "@/lib/progress/path";
+import { pathsDone } from "@/lib/progress/rules";
+import { journeyCatalog } from "@/lib/content/site-content";
 import {
   _resetStoreForTests,
   getProgress,
@@ -102,6 +104,11 @@ describe("Women of the Bible: a stop's card won, its read not counted", () => {
 
   it("stamps the Red Sea when its card was won though a read never counted", () => {
     expect(walk(three, ["a-new-king"], [])).toEqual([true, true, true]);
+    // the path award counts the same three stops as the passport
+    expect(
+      pathsDone(getProgress(), journeyCatalog()).get("women-of-the-bible")
+        ?.done,
+    ).toBe(3);
   });
 
   it("stamps the Red Sea from the cards alone, Tabor not yet", () => {

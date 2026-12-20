@@ -229,12 +229,15 @@ export function PathJourney({
     const own = progress && sessionSide(progress);
     const latest = latestAnswers(own?.answers ?? []);
     const read = new Set((own?.reads ?? []).map((r) => r.idea));
-    // Side stops stay out of the road's rules: only whether each is done.
+    // Side stops stay out of the road's rules: only whether each is done,
+    // by the passport's own rule when the path's progress is here.
     const sideDone = new Set(
-      stops
-        .flatMap((s) => s.side ?? [])
-        .filter((x) => sideStopDone(x, latest, read))
-        .map((x) => x.id),
+      walked
+        ? walked.sideStops.filter((x) => x.complete).map((x) => x.id)
+        : stops
+            .flatMap((s) => s.side ?? [])
+            .filter((x) => sideStopDone(x, latest, read))
+            .map((x) => x.id),
     );
     // A stop opens, and shows mastered, by the stamp: its step finished.
     const stamped = walked
