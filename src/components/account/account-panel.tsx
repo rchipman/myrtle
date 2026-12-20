@@ -33,19 +33,18 @@ export function AccountPanel() {
 
   useEffect(
     () =>
-      watchSession((s, error) => {
+      watchSession((s, error, returned) => {
         setSession(s);
         if (error) setMessage({ error: true, text: error });
+        // Coming back from Google or an email link lands at the top of
+        // Settings: bring the reader to this section, signed in or not.
+        if (returned)
+          requestAnimationFrame(() =>
+            document.getElementById("account")?.scrollIntoView(),
+          );
       }),
     [],
   );
-
-  // Coming back from Google or an email link lands at the top of Settings;
-  // once signed in, bring the reader to this section.
-  useEffect(() => {
-    if (session && window.location.search.includes("code="))
-      document.getElementById("account")?.scrollIntoView();
-  }, [session]);
 
   async function run(
     act: () => Promise<{ error: string } | null>,
@@ -174,8 +173,9 @@ function SignedOut({
   return (
     <>
       <p className="text-sm leading-relaxed text-ink-muted">
-        You never need an account: everything in Myrtle works without one. Sign
-        in if you want your progress kept with you, not just in this browser.
+        You never need an account: everything in Myrtle works without one.
+        Signing in doesn&apos;t move your progress yet; until it does, Your
+        progress file above carries it to another device.
       </p>
       <div className="mt-4">
         <Button onClick={onGoogle} disabled={busy}>
@@ -223,7 +223,7 @@ function SignedOut({
         </div>
       </form>
       <p className="mt-4 text-sm text-ink-muted">
-        We keep only your email address and your progress.{" "}
+        We keep only your email address.{" "}
         <Link href="/privacy" className="link-underline text-ink">
           How we look after it
         </Link>

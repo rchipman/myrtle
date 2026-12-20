@@ -96,14 +96,18 @@ export async function deleteAccount(): Promise<AccountError | null> {
 /**
  * The session now, then every change (sign-in finishing, sign-out, a refresh
  * that fails). Returns the unsubscribe. A failed sign-in that came back in the
- * address (an expired or already used link) arrives as `error`.
+ * address (an expired or already used link) arrives as `error`, and so does
+ * a return that didn't sign in (a link opened in another browser has no PKCE
+ * verifier here, so Supabase leaves the code unused). `returned` says the
+ * page came back from sign-in, read before Supabase clears the address.
  */
 export function watchSession(
-  on: (s: Session | null, error?: string) => void,
+  on: (s: Session | null, error?: string, returned?: boolean) => void,
 ): () => void {
   let stop = () => {};
   let live = true;
   const failed = linkError();
+  const returned = new URLSearchParams(window.location.search).has("code");
   void supabase()
     .then(async (sb) => {
       if (!live) return;
@@ -112,8 +116,13 @@ export function watchSession(
       );
       stop = () => data.subscription.unsubscribe();
       const { data: s, error } = await sb.auth.getSession();
-      if (live)
-        on(s.session, failed ?? (error ? friendly(error.message) : undefined));
+      if (!live) return;
+      let problem = failed ?? (error ? friendly(error.message) : undefined);
+      if (returned && !s.session) {
+        problem ??= friendly("code verifier");
+        window.history.replaceState(null, "", `${RETURN_PATH}#account`);
+      }
+      on(s.session, problem, returned);
     })
     .catch(() => {
       // supabase-js didn't load (offline, a blocked chunk): signed out, said so.

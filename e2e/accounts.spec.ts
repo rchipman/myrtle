@@ -50,7 +50,7 @@ async function signIn(browser: Browser, email: string): Promise<Page> {
   const ctx = await browser.newContext();
   const page = await ctx.newPage();
   await page.goto("/journey/settings#account");
-  await page.getByLabel("Or get a sign-in link by email").fill(email);
+  await page.getByLabel("Sign in with a link by email").fill(email);
   await page.getByRole("button", { name: "Email me a link" }).click();
   await expect(
     page.getByText(`We sent a sign-in link to ${email}`),
