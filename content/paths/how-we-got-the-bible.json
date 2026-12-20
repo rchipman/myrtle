@@ -3,6 +3,11 @@
   "title": "How We Got the Bible",
   "summary": "From words passed on by mouth to the oldest copies we still have: scribes and their scrolls, the Bible in Greek, the first letters and Gospels, and the first books with pages.",
   "kind": "topic",
+  "structure": {
+    "name": "A relay",
+    "why": "The Bible reached us hand to hand. Each stop passes the words to a new keeper: parents telling stories, a scribe, a reader, a translator, a letter-carrier, a copyist."
+  },
+  "lesson": "The Bible came to us hand to hand. Parents told its stories, a scribe wrote down a prophet's words, a king burned the scroll and it was written again, a forgotten book was found and read aloud, and people wept at the words, then feasted because they understood. It went into the language people spoke, grew with letters read aloud to churches and Gospels written down, and was copied into books with pages. Each keeper passed it on, and what they kept is in the Bibles we read today.",
   "status": "draft",
   "sessions": [
     {
@@ -13,6 +18,9 @@
       "ideas": ["before-writing"],
       "quizzes": ["before-writing-quiz"],
       "reflect": "What words did you learn by heart as a child, and who taught them to you?",
+      "bridge": {
+        "after": "The stories lived by being told, at home and on the road, and the Bible says Moses also wrote down the words of the LORD. Next, a prophet speaks his words to a scribe, and a king hears them read."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/before-writing.webp",
@@ -39,6 +47,10 @@
       "ideas": ["the-scroll-the-king-burned"],
       "quizzes": ["the-scroll-the-king-burned-quiz"],
       "reflect": "Jehoiakim burned the scroll, but the words came back. Why do you think the message outlasted the page?",
+      "bridge": {
+        "before": "The words were spoken in homes and kept on the heart. Here is another way words were kept: a prophet speaks, and his scribe Baruch writes.",
+        "after": "The king cut the scroll up and burned it, column by column, and Baruch wrote it all again, with more besides. The message outlasted the page. So what was that page made of?"
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/writing-it-down.webp",
@@ -64,6 +76,10 @@
       "ideas": ["scrolls-ink-and-letters"],
       "quizzes": ["scrolls-ink-and-letters-quiz"],
       "reflect": "Writing with no vowels means a reader has to know the language well. What helps you understand words you read?",
+      "bridge": {
+        "before": "A scroll can be cut up and burned, and then written out again. Here is how one was made: what it was written on, and with what ink.",
+        "after": "Deeds sealed in a clay jar, Jeremiah was told, would last a long time. But a scroll can be kept and still be forgotten, as one was in the temple, years before Baruch wrote his."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/scrolls-ink-and-letters.webp",
@@ -89,6 +105,10 @@
       "ideas": ["a-book-found-in-the-temple"],
       "quizzes": ["a-book-found-in-the-temple-quiz"],
       "reflect": "Josiah's reform began with an old book read aloud again. Is there something old you have come back to and seen afresh?",
+      "bridge": {
+        "before": "Step back some years before Baruch's scroll, to King Josiah's day. Workers are repairing the temple, and in the house of the LORD the high priest finds a book.",
+        "after": "One book, read aloud, turned a king and his people back to the covenant. But Judah later fell to Babylon, and its people were carried into exile. The next stop finds them home again, asking to hear the Law."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/a-book-found.webp",
@@ -114,6 +134,10 @@
       "ideas": ["read-aloud-and-explained"],
       "quizzes": ["read-aloud-and-explained-quiz"],
       "reflect": "The people wept, then celebrated, once they understood. When has understanding something changed how you felt about it?",
+      "bridge": {
+        "before": "Josiah read the found book to all Judah. Since then Jerusalem has fallen and its people have been taken away, and now some are home, gathered in a square to hear the Law read.",
+        "after": "Ezra read, the Levites explained, and the people wept and then feasted because they understood. In time the books read like this came to be spoken of in groups."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/read-and-explained.webp",
@@ -130,6 +154,10 @@
       "ideas": ["law-prophets-and-writings"],
       "quizzes": ["law-prophets-and-writings-quiz"],
       "reflect": "Jesus said the whole of Israel's Scriptures spoke about him. Which part of the Old Testament would you most like to read with that in mind?",
+      "bridge": {
+        "before": "The people of Ezra's day heard the Law of Moses. Israel's other books were gathered beside it, and in time the Scriptures were named in groups.",
+        "after": "In Luke, after he rose, Jesus spoke of the Law, the Prophets and the Psalms together. But by then many Jews lived far from Judea and spoke another language, and the Scriptures had to go with them."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/law-prophets-writings.webp",
@@ -155,6 +183,18 @@
       "ideas": ["the-bible-in-greek"],
       "quizzes": ["the-bible-in-greek-quiz"],
       "reflect": "The Septuagint let people read God's word in the language they spoke. What difference does it make to you to read the Bible in your own language?",
+      "bridge": {
+        "before": "Jesus' Scriptures were the Law, the Prophets and the Psalms. But many Jews now lived far from Judea, in Egypt for one, where their children grew up speaking Greek.",
+        "after": "The Scriptures in Greek became the Bible of Jews who spoke it, and then of the first Christians. Philip met an official from Ethiopia reading Isaiah on his road home. Next, Christians begin to write too."
+      },
+      "claims": [
+        {
+          "text": "The books of Moses were put into Greek by Jews in Egypt, probably in or around Alexandria, and the Septuagint became the Bible of Greek-speaking Jews and of the early church.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-septuagint"],
+          "section": "bridge"
+        }
+      ],
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/the-bible-in-greek.webp",
@@ -180,6 +220,22 @@
       "ideas": ["letters-read-aloud"],
       "quizzes": ["letters-read-aloud-quiz"],
       "reflect": "Paul's letters were first heard, not read alone. How might hearing a letter read to your whole church change how you take it in?",
+      "bridge": {
+        "before": "The first Christians read Israel's Scriptures, many of them in Greek. Among the earliest writings of their own that we still have are letters, not stories of Jesus.",
+        "after": "Paul's letters were read aloud to whole churches, passed from one church to another and gathered together. Meanwhile the stories of Jesus, handed down, Luke says, from those who saw it from the start, were being written down."
+      },
+      "claims": [
+        {
+          "text": "The Septuagint was the Bible of the early church, and Paul's letters, such as 1 Thessalonians from around AD 49 to 51, are among the earliest surviving Christian writings.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-septuagint",
+            "wikipedia-first-thessalonians",
+            "wikipedia-pauline-epistles"
+          ],
+          "section": "bridge"
+        }
+      ],
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/letters-read-aloud.webp",
@@ -205,6 +261,10 @@
       "ideas": ["the-gospels-written-down"],
       "quizzes": ["the-gospels-written-down-quiz"],
       "reflect": "John says his Gospel was written so that you may believe. Which story of Jesus has meant the most to you, and why?",
+      "bridge": {
+        "before": "Paul's letters were read, passed on and gathered. Now the stories of Jesus, long told aloud, take their turn on the page, each Gospel a telling of its own.",
+        "after": "Four Gospels were written, each choosing what to tell, and John says much more was left out. Letters and Gospels alike had to be copied, and Christians chose another kind of book to copy them into."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/the-gospels-written-down.webp",
@@ -230,6 +290,18 @@
       "ideas": ["from-scroll-to-book"],
       "quizzes": ["from-scroll-to-book-quiz"],
       "reflect": "A codex made it easy to find a passage and carry the whole story. How do you carry Scripture with you?",
+      "bridge": {
+        "before": "Every copy was made by hand, and every copy had to be written on something. Most books then were scrolls.",
+        "after": "A codex, a book with pages, held more than a scroll and was easy to carry and to search. Next, the oldest of those Christian copies that we still have."
+      },
+      "claims": [
+        {
+          "text": "Christians took to the codex early and used it for their Scriptures, while most other books were still scrolls; a codex holds more than a scroll and is easier to carry and to find a passage in.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-codex"],
+          "section": "bridge"
+        }
+      ],
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/from-scroll-to-book.webp",
@@ -255,6 +327,24 @@
       "ideas": ["the-earliest-copies"],
       "quizzes": ["the-earliest-copies-quiz"],
       "reflect": "A scrap of John 18 holds Pilate's question, \"What is truth?\" How would you answer him?",
+      "bridge": {
+        "before": "Each copy was made from another copy, by hand. Here are some of the oldest that are still with us.",
+        "after": "A small scrap of John, a book of Paul's letters, large Greek Bibles: copies of copies, compared with one another, carry the words from the first writers to the Bibles we read today."
+      },
+      "claims": [
+        {
+          "text": "The oldest New Testament copies include P52, a small papyrus scrap of John 18, P46, much of a papyrus codex of Paul's letters, and the fourth-century Greek Bibles Codex Sinaiticus and Codex Vaticanus; comparing copies shows where copyists slipped.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-rylands-p52",
+            "wikipedia-papyrus-46",
+            "wikipedia-codex-sinaiticus",
+            "wikipedia-codex-vaticanus",
+            "wikipedia-textual-variants-nt"
+          ],
+          "section": "bridge"
+        }
+      ],
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/the-earliest-copies.webp",
