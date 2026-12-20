@@ -4,6 +4,7 @@ import {
   FinishButton,
   GoOnButton,
   ReviewFirstLink,
+  StampLeftLine,
 } from "@/components/path/go-on";
 import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
@@ -288,10 +289,12 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
 
   // Each idea's checkpoint: its questions right after its cards. Every one
   // right earns the card and opens Go further.
-  const checkpoint = (k: (typeof ideas)[number], i: number): SessionStep[] => {
+  const checkItems = (k: (typeof ideas)[number]) => {
     const q = quizForIdea(k);
-    if (!q || !session.quizzes.includes(q.id)) return [];
-    const items = ideaCheckItems(k.book, k);
+    return q && session.quizzes.includes(q.id) ? ideaCheckItems(k.book, k) : [];
+  };
+  const checkpoint = (k: (typeof ideas)[number], i: number): SessionStep[] => {
+    const items = checkItems(k);
     if (items.length === 0) return [];
     const prefix = `${session.id}-${k.id}`;
     const { notes, sources } = ideaSources(k, prefix);
@@ -656,6 +659,16 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 stations: journeyStations(),
                 awards: journeyAwards(),
               }}
+            />
+          )}
+          {!side && (
+            <StampLeftLine
+              session={session.id}
+              ideas={ideas.map((k) => ({
+                id: k.id,
+                title: k.title,
+                card: checkItems(k).length > 0,
+              }))}
             />
           )}
         </>

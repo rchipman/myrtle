@@ -3,7 +3,9 @@
 import { ArrowRight } from "lucide-react";
 import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { useRouter as useNextRouter } from "next/navigation";
-import { useEffect, useRef, type MouseEvent } from "react";
+import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
+import type { SessionProgress } from "@/lib/progress/path";
+import { usePathProgress } from "./path-context";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
 import { useJourney, type JourneyData } from "@/lib/progress/hooks";
@@ -99,6 +101,97 @@ export function FinishButton({ href }: { href: string }) {
       Finish the path
       <ArrowRight aria-hidden className="size-4" />
     </Link>
+  );
+}
+
+/** An idea named in the stamp line, linked to its step in the deck. */
+const stepLink = (title: string, href: string) => (
+  <Link key={href} href={href} className="link-underline hover:text-ink">
+    {title}
+  </Link>
+);
+
+/** "A", "A and B", "A, B and C", as nodes. */
+function andList(items: ReactNode[]): ReactNode[] {
+  return items.flatMap((x, i) =>
+    i === 0 ? [x] : [i === items.length - 1 ? " and " : ", ", x],
+  );
+}
+
+/**
+ * The words for what a stop still needs before its stamp, or null when it
+ * is stamped. The stamp's rule is pathProgress's (each idea read and its
+ * card collected); `ideas` are the stop's ideas in deck order, each
+ * reached at #read-N, and its card at #check-N.
+ */
+export function stampLeft(
+  row: Pick<SessionProgress, "complete" | "toRead" | "collected"> | undefined,
+  ideas: { id: string; title: string; card: boolean }[],
+): ReactNode | null {
+  if (!row || row.complete) return null;
+  const toRead = ideas.flatMap((k, i) =>
+    row.toRead.includes(k.id) ? [{ ...k, n: i + 1 }] : [],
+  );
+  const toWin = ideas.flatMap((k, i) =>
+    k.card && !row.collected.includes(k.id) ? [{ ...k, n: i + 1 }] : [],
+  );
+  if (toRead.length === 0 && toWin.length === 0) return null;
+  // Every idea left to read has its card left too (the usual case): "read A
+  // and earn its card", "read A and B, and earn their cards", naming each once.
+  const unread = new Set(toRead.map((k) => k.id));
+  const cardsOfUnread =
+    toRead.length > 0 &&
+    toRead.every((k) => k.card && toWin.some((w) => w.id === k.id));
+  const winElse = cardsOfUnread
+    ? toWin.filter((k) => !unread.has(k.id))
+    : toWin;
+  const read = toRead.length > 0 && (
+    <>
+      read {andList(toRead.map((k) => stepLink(k.title, `#read-${k.n}`)))}
+      {cardsOfUnread &&
+        (toRead.length === 1 ? " and earn its card" : ", and earn their cards")}
+    </>
+  );
+  const win = winElse.length > 0 && (
+    <>
+      earn the card{winElse.length > 1 ? "s" : ""} for{" "}
+      {andList(winElse.map((k) => stepLink(k.title, `#check-${k.n}`)))}
+    </>
+  );
+  return (
+    <>
+      To stamp this stop, {read}
+      {read && win && ", and "}
+      {win}.
+    </>
+  );
+}
+
+/**
+ * Above the way on: a quiet line when this stop isn't stamped yet, naming
+ * what's left and linking to its step. "On to stop N" still moves on
+ * (reflect-stamp-whats-left). Nothing before the records load.
+ */
+export function StampLeftLine({
+  session,
+  ideas,
+}: {
+  session: string;
+  ideas: { id: string; title: string; card: boolean }[];
+}) {
+  const p = usePathProgress();
+  const words = stampLeft(
+    p?.sessions.find((s) => s.id === session),
+    ideas,
+  );
+  if (!words) return null;
+  return (
+    <p
+      data-stamp-left
+      className="mt-(--space-6) type-ui-caption text-ink-muted"
+    >
+      {words}
+    </p>
   );
 }
 
