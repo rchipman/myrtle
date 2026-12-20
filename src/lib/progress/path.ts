@@ -9,7 +9,8 @@
  *    idea's card is collected (collectedCards: every question of the idea's
  *    quiz has a right latest answer, never taken away once held; or, while
  *    the reader explores, taken as an Explorer card). An idea without a card
- *    only needs reading.
+ *    only needs reading. A card won by its questions inside a session
+ *    counts as that idea read (an Explorer's taken card does not).
  *  - The current session is the first one not complete. When every session
  *    is complete the path is finished and there is no current session.
  *  - The percentage counts steps: one per idea read and one per card
@@ -129,11 +130,17 @@ export function pathProgress(
   // a Scholar's path asks for the questions.
   const scholar = readerMode(state) === "scholar";
   const sides = path.sideStops ?? [];
-  const collected = new Set(
-    collectedCards(state, asCatalog(path, [...path.sessions, ...sides]))
-      .filter((c) => !(scholar && c.explorer))
-      .map((c) => c.idea),
+  const cards = collectedCards(
+    state,
+    asCatalog(path, [...path.sessions, ...sides]),
   );
+  const collected = new Set(
+    cards.filter((c) => !(scholar && c.explorer)).map((c) => c.idea),
+  );
+  // A card won by answering its questions on a stop says the idea was read
+  // there, though the read's 20 seconds never counted (passport-wrong-stamp:
+  // Miriam's song left unstamped behind a finished Deborah).
+  for (const c of cards) if (!c.explorer) read.add(c.idea);
   const latest = latestAnswers(state.answers);
   const row = (s: PathSessionInfo, n: number): SessionProgress => {
     const cardIdeas = new Set(s.cards.map((c) => c.idea));

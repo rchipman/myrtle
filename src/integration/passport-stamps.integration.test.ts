@@ -64,3 +64,57 @@ describe("each path's stamps land in their own slots", () => {
     });
   }
 });
+
+/**
+ * Rob's picture (2026-12-18): Mamre and Mount Tabor stamped, the Red Sea
+ * blank. The stamps follow each stop's own records, so a stop whose read
+ * never counted (under 20 seconds on screen, or the window not in focus)
+ * stays blank behind a finished one. A card won on the stop now counts as
+ * its idea read, so the Red Sea stamps from the records already kept.
+ */
+describe("Women of the Bible: a stop's card won, its read not counted", () => {
+  const walk = (stops: string[], skipReads: string[], skipCards: string[]) => {
+    const path = pathIndex("women-of-the-bible")!;
+    let t = AT;
+    for (const s of path.sessions.filter((x) => stops.includes(x.id))) {
+      s.ideas
+        .filter((idea) => !skipReads.includes(idea))
+        .forEach((idea) => recordIdeaRead(idea, path.id, t++, s.id));
+      for (const c of s.cards.filter((x) => !skipCards.includes(x.idea)))
+        c.questions.forEach((q) =>
+          recordQuizAnswer({
+            quiz: c.quiz,
+            q,
+            book: path.id,
+            idea: c.idea,
+            session: s.id,
+            choice: 0,
+            correct: true,
+            at: t++,
+            day: "2026-12-14",
+          } as never),
+        );
+    }
+    const p = pathProgress(getProgress(), path);
+    return passportArcs(path.id, p.sessions, [])![0].stops.map((x) => x.got);
+  };
+  const three = ["sarah-laughs", "miriam-sings", "deborah-judges"];
+
+  it("stamps the Red Sea when its card was won though a read never counted", () => {
+    expect(walk(three, ["a-new-king"], [])).toEqual([true, true, true]);
+  });
+
+  it("stamps the Red Sea from the cards alone, Tabor not yet", () => {
+    expect(
+      walk(three.slice(0, 2), ["a-new-king", "through-the-sea"], []),
+    ).toEqual([true, true, false]);
+  });
+
+  it("leaves it blank while its card is still to win and its read uncounted", () => {
+    expect(walk(three, ["a-new-king"], ["a-new-king"])).toEqual([
+      true,
+      false,
+      true,
+    ]);
+  });
+});

@@ -126,11 +126,12 @@ describe("path progress", () => {
     expect(one.questionsLeft).toBe(1);
   });
 
-  it("needs the reading as well as the card", () => {
+  it("counts a card won on the stop as its idea read, and still needs the rest", () => {
     const s = state({ answers: [answer("a", "q1"), answer("a", "q2")] });
     const one = pathProgress(s, PATH).sessions[0];
     expect(one.collected).toEqual(["a"]);
-    expect(one.toRead).toEqual(["a", "b"]);
+    expect(one.read).toEqual(["a"]);
+    expect(one.toRead).toEqual(["b"]);
     expect(one.complete).toBe(false);
   });
 
