@@ -15,7 +15,7 @@ import { speechLegend, SpeechText, type VerseNumber } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
 import { TextNoteMark } from "./text-note";
-import { mediaUrl } from "@/lib/media";
+import { mediaUrl, onMediaHost } from "@/lib/media";
 
 export type QuoteView = {
   ref: string;
@@ -398,6 +398,8 @@ export function ListenButton({
       aria-pressed={playing}
       aria-label={`${playing ? "Stop" : "Listen to"} ${label}`}
       data-tip={`Read by ${listen.narrator}`}
+      // a reading from the media host rests with it (media-fail-soft)
+      data-listen={onMediaHost(listen.src) ? "" : undefined}
       className={cn(
         "inline-flex items-center gap-1 rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
         compact ? "p-[0.3em]" : "px-1.5 py-0.5",

@@ -5,6 +5,7 @@ import {
   nudityBootScript,
 } from "@/lib/ai-art";
 import { TipLayer } from "@/components/myrtle/tip";
+import { MediaFailSoft } from "@/components/shell/media-fail-soft";
 import { translationBootScript } from "@/lib/translation";
 import type { Metadata, Viewport } from "next";
 import { fontVariables } from "@/lib/fonts";
@@ -14,7 +15,7 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
-import { MEDIA_BASE } from "@/lib/media";
+import { MEDIA_BASE, mediaBootScript } from "@/lib/media";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
@@ -40,7 +41,8 @@ export const viewport: Viewport = {
 
 /*
  * data-theme, the Reading Settings attributes (data-read-*, data-contrast) and the
- * art settings (data-ai-art, data-nudity) are set by an inline
+ * art settings (data-ai-art, data-nudity) and the media host's health
+ * (data-listening, failed pictures; media-fail-soft) are set by an inline
  * script before first paint, so there is no flash of the wrong theme. The server
  * renders data-theme="parchment"; suppressHydrationWarning covers the swap.
  */
@@ -62,7 +64,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               aiArtBootScript +
               nudityBootScript +
               hardNotesBootScript +
-              glossBootScript,
+              glossBootScript +
+              mediaBootScript(),
           }}
         />
         {/* Narration and the plain pictures come from the media host
@@ -81,6 +84,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SoundWidget />
         <AccountSync />
         <TipLayer />
+        <MediaFailSoft />
         <ListenTour />
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
         <Analytics />

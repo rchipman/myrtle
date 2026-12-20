@@ -78,6 +78,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **Waiting for a page**: its page type's skeleton (`ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`, myrtle/skeletons.tsx), built from the atoms in myrtle/skeleton.tsx. Pages: every followed link that is still loading, through `NavSkeleton` (myrtle/nav-skeleton.tsx; no route has a loading.tsx, so the page is in its first HTML). Specimen: #skeletons.
 - **Waiting for the reader's progress**: `Loading` (myrtle/loading.tsx), the one loading line. Pages: /journey and progress panels. Specimen: #small.
 - **Nothing here**: `LostPage` (shell/lost-page.tsx) for a page that is gone; an empty list says so in one muted line with the way to fill it, in the panel it would fill. Pages: 404, empty lists. Specimen: #shell.
+- **The media host is down, blocked or capped**: a picture that won't load becomes the hatched "picture to come" slot, as with AI art off (`img[data-failed]`, from the boot script in lib/media.ts and `MediaFailSoft`, shell/media-fail-soft.tsx); listening rests: controls for audio Myrtle serves itself carry `data-listen` and hide, and `ListeningResting` (myrtle/listening-resting.tsx) says "Listening is resting" in their place, an inset note on a page, words only in a Path step's foot bar. Pages: every page, when the host fails. Specimen: #small.
 
 ### Controls
 
@@ -118,6 +119,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `shell/journey-badge.tsx`: `JourneyBadge`, `JourneyDataProvider`, `FocusJourneyBadge`. My Journey on every top bar: portrait, title, level ring; opens the journey menu.
 - `shell/journey-menu.tsx`: `JourneyMenuPanel`. What opens from the My Journey badge: where you stand, pick up, the most-used settings.
 - `shell/lost-page.tsx`: `LostPage`. The 404 page's body: what happened and three ways back.
+- `shell/media-fail-soft.tsx`: `MediaFailSoft`. Marks the pictures that failed before hydration, so they show the picture-to-come slot. Nothing to see.
 - `shell/nav-links.tsx`: `NavLinks`. The four doors in the header, quiet links with icons.
 - `shell/site-footer.tsx`: `SiteFooter`. The footer, two rows by importance.
 - `shell/site-header.tsx`: `SiteHeader`. The site header: letterhead, doors, My Journey.
@@ -224,6 +226,8 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/mention-cards.tsx`: `MentionCards`. A name's hover card and sheet, drawn in the browser from its view.
 - `myrtle/mention-chip.tsx`: `MentionChip`, `placeMap`. A name in idea prose with a dashed underline and hover card.
 - `myrtle/mention-entry.tsx`: `MentionEntry`. A name's entry in the reader's side panel.
+- `myrtle/fail-soft-image.tsx`: `FailSoftImage`. MediaImage's client half: next/image that marks itself when it can't load, so the picture-to-come slot shows. Nothing of its own to see.
+- `myrtle/listening-resting.tsx`: `ListeningResting`. The quiet "Listening is resting" note where narration would be while the media host is down; hidden otherwise.
 - `myrtle/media-image.tsx`: `MediaImage`, `getImageProps`. next/image with art read from the media host when one is set (media-to-r2); every picture imports Image from here. Nothing of its own to see.
 - `myrtle/meta-bar.tsx`: `MetaBar`. The hairline under a count caption.
 - `myrtle/mode-setting.tsx`: `ModeSetting`. Explorer or Scholar, on Settings.

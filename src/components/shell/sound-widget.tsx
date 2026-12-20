@@ -205,7 +205,9 @@ export function SoundWidget() {
   );
 
   return (
-    <div className="font-ui text-ink">
+    // every bed is on the media host: while it is down the widget rests
+    // (data-listen, media-fail-soft)
+    <div className="font-ui text-ink" data-listen>
       {/* closed: the pill */}
       <div
         aria-hidden={away || open}

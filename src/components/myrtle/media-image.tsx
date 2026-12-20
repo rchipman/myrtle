@@ -1,8 +1,9 @@
-import NextImage, {
+import {
   getImageProps as nextGetImageProps,
   type ImageProps,
 } from "next/image";
 import { mediaUrl } from "@/lib/media";
+import { FailSoftImage } from "./fail-soft-image";
 
 /**
  * next/image with art read from the media host (media-to-r2). Every picture
@@ -13,7 +14,9 @@ import { mediaUrl } from "@/lib/media";
  */
 export default function MediaImage(props: ImageProps) {
   const src = typeof props.src === "string" ? mediaUrl(props.src) : props.src;
-  return <NextImage {...props} src={src} />;
+  // FailSoftImage: a picture that won't load becomes the "picture to come"
+  // slot (media-fail-soft)
+  return <FailSoftImage {...props} src={src} />;
 }
 
 /** next/image's getImageProps, with the same media host. */

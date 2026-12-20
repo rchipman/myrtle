@@ -103,3 +103,61 @@ export function mirroredUrl(url: string, base: string): string | null {
   if (!/\.mp3$/i.test(u.pathname)) return null;
   return `${base}${READINGS}${u.hostname}${u.pathname}${u.search}${u.hash}`;
 }
+
+/** True when a path or URL is fetched from the media host. */
+export function onMediaHost(src: string, base: string = MEDIA_BASE): boolean {
+  return base !== "" && mediaUrl(src, base).startsWith(`${base}/`);
+}
+
+/**
+ * The file the boot probe asks the media host for (media-fail-soft): the
+ * hand of God mark, 7 KB, used on every God medallion, so it is always in the
+ * bucket. A picture, not a fetch, so neither CORS nor the CSP's connect-src
+ * stand in the way; a picture's error fires on a refused reply (a block, a
+ * cap) as well as on a host that does not answer.
+ */
+export const MEDIA_PROBE = "/art/marks/god-hand.webp";
+
+/** The boot script's queue of pictures that failed before hydration. */
+const FAILED_QUEUE = "__myrtleFailedPictures";
+/** Set once the app has mounted: from then on a failure is marked at once. */
+const FAILED_LIVE = "__myrtleFailedLive";
+
+/**
+ * Once the app has mounted (MediaFailSoft, in the root layout): marks the
+ * pictures that failed before hydration and has the boot script mark later
+ * ones at once. One that has loaded since, or left the page, is let be.
+ */
+export function markFailedPictures(w: Window = window) {
+  const g = w as unknown as Record<string, unknown>;
+  g[FAILED_LIVE] = true;
+  const q = (g[FAILED_QUEUE] as HTMLImageElement[] | undefined) ?? [];
+  for (const img of q.splice(0))
+    if (img.isConnected && !(img.complete && img.naturalWidth > 0))
+      img.setAttribute("data-failed", "");
+}
+
+/**
+ * Before first paint (media-fail-soft, Rob 2026-12-20: a spending cap or a
+ * block must never break a page):
+ * - every <img> that fails to load gets data-failed, which globals.css turns
+ *   into the hatched "picture to come" slot (the same as AI art off), and
+ *   loses it if a later source loads. Error events don't bubble, so the
+ *   listener is on the capture phase, and it is there before the body parses.
+ *   An attribute React didn't render is a hydration mismatch, so the
+ *   pictures next/image draws (data-nimg) are left to FailSoftImage, which
+ *   marks one once it has mounted, however late its part of the page
+ *   hydrates; a plain <img> that fails before the app has mounted is queued
+ *   and markFailedPictures marks it then.
+ * - with a media host set, one small picture is asked of it, with an hourly
+ *   query so a cached copy can't hide an outage; if it fails,
+ *   <html data-listening="resting"> hides the controls marked data-listen
+ *   (the audio Myrtle serves itself) and shows the quiet note in their place.
+ */
+export function mediaBootScript(base: string = MEDIA_BASE): string {
+  const pictures = `var d=document,w=window,q=w.${FAILED_QUEUE}=[];d.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&!t.hasAttribute("data-nimg")){if(w.${FAILED_LIVE})t.setAttribute("data-failed","");else q.push(t)}},true);d.addEventListener("load",function(e){var t=e.target;if(t&&t.tagName==="IMG"&&t.hasAttribute("data-failed"))t.removeAttribute("data-failed")},true);`;
+  const probe = base
+    ? `var i=new Image();i.onerror=function(){d.documentElement.dataset.listening="resting"};i.src=${JSON.stringify(base + MEDIA_PROBE + "?probe=")}+Math.floor(Date.now()/36e5);`
+    : "";
+  return `(()=>{try{${pictures}${probe}}catch(e){}})();`;
+}

@@ -25,6 +25,7 @@ import { readerMode } from "@/lib/progress/rules";
 import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
+import { ListeningResting } from "@/components/myrtle/listening-resting";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -340,7 +341,14 @@ export function StopNarrator({
 
   return (
     <>
-      <span className="flex items-center gap-1 font-ui" data-side-action>
+      {/* the stop's voice and beds are Myrtle's own, on the media host: while
+          it is down the note takes their place (media-fail-soft) */}
+      <ListeningResting foot />
+      <span
+        className="flex items-center gap-1 font-ui"
+        data-side-action
+        data-listen
+      >
         <span className="contents max-sm:[&>button]:hidden">
           <PlayRing
             playing={playing}

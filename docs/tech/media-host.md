@@ -111,6 +111,31 @@ rules on the Cloudflare zone, scoped to the media host and named
 Bot Fight Mode stays off: on the Free plan nothing can exempt the resizer
 from its challenge. The token needs Zone WAF Edit as well as Cache Purge.
 
+## When the host fails
+
+If the host is down, blocked or capped, pages keep working
+(media-fail-soft):
+
+- Pictures: `MediaImage` renders `FailSoftImage`
+  (`src/components/myrtle/fail-soft-image.tsx`), which marks a picture that
+  can't load `data-failed` once it has mounted (next/image replays an error
+  from before hydration when given an onError). Plain `<img>`s are marked by
+  the boot script, `mediaBootScript` in `src/lib/media.ts`, queued until
+  `MediaFailSoft` (shell/) has mounted, since an attribute React didn't
+  render is a hydration mismatch. `globals.css` ("Media fail soft") shows
+  the hatched picture-to-come slot in their place.
+- Listening: with a host set, the boot script loads one small picture from
+  it (`MEDIA_PROBE`, with an hourly query so a cached copy can't hide an
+  outage). A picture, not a fetch, so neither CORS nor the CSP's
+  connect-src applies. If it fails, `<html data-listening="resting">` hides
+  every control marked `data-listen` and shows `ListeningResting` in their
+  place. Mark a new control for audio from the host with `data-listen`
+  (`onMediaHost(src)` says whether a URL is); readings from openbible.com
+  and archive.org keep playing.
+- To see it: run the dev server with `NEXT_PUBLIC_MEDIA_BASE` on a closed
+  port (`http://127.0.0.1:9`), and `NEXT_PUBLIC_READINGS_MIRROR=1` to see
+  the reader's note.
+
 ## Changing it
 
 - A new player or plain `<img>` for our own media: pass its src through

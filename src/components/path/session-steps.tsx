@@ -361,7 +361,12 @@ export function SessionSteps({
                 )}
                 {!narration && (beds.music || beds.scene) && (
                   // a stop not read aloud: the levels alone, as on the board
-                  <span className="flex items-center font-ui" data-side-action>
+                  // (on the media host: rests with it, media-fail-soft)
+                  <span
+                    className="flex items-center font-ui"
+                    data-side-action
+                    data-listen
+                  >
                     <SoundMix
                       id="stop-sound"
                       heading="Under the stop"

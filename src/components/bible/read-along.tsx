@@ -81,7 +81,8 @@ import {
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
-import { mediaUrl } from "@/lib/media";
+import { mediaUrl, onMediaHost } from "@/lib/media";
+import { ListeningResting } from "@/components/myrtle/listening-resting";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -246,6 +247,9 @@ export function ReadAlong({
   const pieces = audio.pieces ?? [
     { src: audio.src, start: from, end: to, at: from },
   ];
+  // read from the media host (the readings mirror on): rests with it
+  // (media-fail-soft); from openbible.com or archive.org it plays on
+  const hosted = pieces.some((p) => onMediaHost(p.src));
   const els = useRef<(HTMLAudioElement | null)[]>([]);
   const part = useRef(0);
   /** Where the reading is on the chapter's clock. */
@@ -1087,10 +1091,12 @@ export function ReadAlong({
           onSkip={goNext}
         />
       )}
+      {hosted && <ListeningResting className="mb-5" />}
       {!open && (
         <button
           type="button"
           onClick={start}
+          data-listen={hosted ? "" : undefined}
           className="mb-5 inline-flex items-center gap-2 rounded-full border border-rule bg-surface-raised py-1.5 pr-4 pl-3 type-ui-label text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus"
         >
           <Volume2 aria-hidden className="size-4" />
@@ -1105,6 +1111,7 @@ export function ReadAlong({
               role="region"
               ref={bar}
               aria-label="Chapter reading"
+              data-listen={hosted ? "" : undefined}
               className={
                 docked
                   ? "min-w-0"
@@ -1146,15 +1153,19 @@ export function ReadAlong({
                     </span>
                   )}
                   {(beds.length > 0 || scenes) && (
-                    <SoundMix
-                      look={{ weather: soundBeds.length > 0, scenes }}
-                      mix={mix}
-                      onLevel={setLevel}
-                      music={musicBeds.length > 0}
-                      sound={soundBeds.length > 0}
-                      draft={bedStatus === "draft"}
-                      carries
-                    />
+                    // the beds are always on the media host: they rest with
+                    // it, the reading plays on (media-fail-soft)
+                    <span data-listen className="contents">
+                      <SoundMix
+                        look={{ weather: soundBeds.length > 0, scenes }}
+                        mix={mix}
+                        onLevel={setLevel}
+                        music={musicBeds.length > 0}
+                        sound={soundBeds.length > 0}
+                        draft={bedStatus === "draft"}
+                        carries
+                      />
+                    </span>
                   )}
                   {/* the rest in one menu, in words (Rob, 2026-12-08: "too
                       much there ... the player be simplified") */}

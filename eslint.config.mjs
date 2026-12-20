@@ -25,7 +25,11 @@ const eslintConfig = defineConfig([
     // Pictures read from the media host when one is set (media-to-r2):
     // MediaImage puts the host on, so nothing imports next/image directly.
     files: ["src/**/*.{ts,tsx}"],
-    ignores: ["src/components/myrtle/media-image.tsx"],
+    ignores: [
+      "src/components/myrtle/media-image.tsx",
+      // its client half, which marks a picture that fails (media-fail-soft)
+      "src/components/myrtle/fail-soft-image.tsx",
+    ],
     rules: {
       "no-restricted-imports": [
         "error",

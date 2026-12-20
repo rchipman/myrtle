@@ -9,7 +9,8 @@
     "LastChapterRecorder": "records the last chapter read; renders nothing",
     "CameFromRecorder": "records followed links; renders nothing",
     "ReadTracker": "wraps a key idea's text to credit the read; adds nothing visible",
-    "MediaImage": "next/image with the media host's URL; looks exactly like next/image"
+    "MediaImage": "next/image with the media host's URL; looks exactly like next/image",
+    "FailSoftImage": "MediaImage's client half: next/image that marks itself data-failed when it can't load; the slot it then shows is globals.css's"
   },
   "backlog": []
 }

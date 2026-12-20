@@ -1356,6 +1356,54 @@ html[data-ai-art="off"] [data-ai-art-main] {
   display: none !important;
 }
 
+/* ---------- Media fail soft ----------
+   (media-fail-soft) A picture that will not load (the media host down,
+   blocked or capped) gets data-failed from the boot script in lib/media.ts
+   and shows the same hatched "picture to come" slot as AI art off, with its
+   kind icon where the component gives one. When the boot probe finds the
+   media host down, <html data-listening="resting"> hides the controls for
+   the audio Myrtle serves itself ([data-listen]) and shows the quiet note
+   ([data-listening-note], ListeningResting) where they were. */
+img[data-failed] {
+  visibility: hidden;
+}
+:has(> img[data-failed]) {
+  background:
+    repeating-linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--rule) 70%, transparent) 0 1px,
+      transparent 1px 7px
+    ),
+    var(--surface-sunken) !important;
+}
+:has(> img[data-failed]) > [data-ai-art-icon] {
+  display: flex;
+}
+[data-listening-note] {
+  display: none;
+}
+html[data-listening="resting"] [data-listening-note] {
+  display: inline-flex;
+}
+html[data-listening="resting"] [data-listen] {
+  display: none !important;
+}
+/* Decoration that fails goes, as it does with AI art off: the reader's
+   landscape band, and any block where a blank slot would only be noise. */
+.read-scene:has(img[data-failed]),
+[data-ai-art-hide]:has(img[data-failed]) {
+  display: none !important;
+}
+/* A Path stop's bleeding sketch that fails keeps its place as the slot, in
+   the text column (mock A) rather than a hatched wall across the card; the
+   top controls go back into the flow ("Bleeding lead" below). */
+[data-bleed]:has(img[data-failed]) > div {
+  max-width: 42rem;
+  margin-inline: auto;
+  border-radius: var(--radius-md);
+  mask-image: none;
+}
+
 /* ---------- Bleeding lead ----------
    A FocusCard lead picture marked data-bleed (a Path stop's sketch) runs up
    under the card's top controls. They float over the sketch on a soft wash,
@@ -1363,8 +1411,11 @@ html[data-ai-art="off"] [data-ai-art-main] {
    light on one marked data-tone="dark" (npm run art:tones measures it), so
    the progress bar and caption keep their contrast. Once the reader scrolls
    they take the card's own ground and theme back. With AI art off the
-   sketch is gone and the controls sit in the flow again. */
-html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) > .focus-card-head {
+   sketch is gone and the controls sit in the flow again, and so they do
+   when the sketch fails to load (img[data-failed], media-fail-soft). */
+html:not([data-ai-art="off"])
+  .focus-card:has([data-bleed]):not(:has([data-bleed] img[data-failed]))
+  > .focus-card-head {
   position: absolute;
   inset-inline: 0;
   top: 0;
@@ -1384,7 +1435,9 @@ html:not([data-ai-art="off"]) .focus-card:has([data-bleed]) > .focus-card-head {
   );
 }
 html:not([data-ai-art="off"])
-  .focus-card:has([data-bleed][data-tone="dark"])
+  .focus-card:has([data-bleed][data-tone="dark"]):not(
+    :has([data-bleed] img[data-failed])
+  )
   > .focus-card-head {
   --wash: 30 22 16;
   --ink: #fbf8f1;
@@ -1394,7 +1447,9 @@ html:not([data-ai-art="off"])
   --surface-raised: #2e2219;
 }
 html:not([data-ai-art="off"])
-  .focus-card[data-scrolled]:has([data-bleed])
+  .focus-card[data-scrolled]:has([data-bleed]):not(
+    :has([data-bleed] img[data-failed])
+  )
   > .focus-card-head {
   --wash: initial;
   --ink: inherit;
@@ -1408,7 +1463,9 @@ html:not([data-ai-art="off"])
 }
 @media (min-width: 48rem) {
   html:not([data-ai-art="off"])
-    .focus-card[data-scrolled]:has([data-bleed])
+    .focus-card[data-scrolled]:has([data-bleed]):not(
+      :has([data-bleed] img[data-failed])
+    )
     > .focus-card-head {
     background: var(--surface-raised);
   }
