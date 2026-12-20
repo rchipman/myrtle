@@ -15,7 +15,7 @@ import { speechLegend, SpeechText, type VerseNumber } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
 import { TextNoteMark } from "./text-note";
-import { fallBackToSource, mediaUrl } from "@/lib/media";
+import { mediaUrl } from "@/lib/media";
 
 export type QuoteView = {
   ref: string;
@@ -351,7 +351,6 @@ export function ListenButton({
     music.prime();
     sound.prime();
     const a = (el.current ??= new Audio());
-    fallBackToSource(a);
     a.preload = "auto";
     a.volume = voice;
     const from = listen.start / 1000;

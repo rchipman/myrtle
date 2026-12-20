@@ -81,7 +81,7 @@ import {
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
-import { fallBackToSource, mediaUrl } from "@/lib/media";
+import { mediaUrl } from "@/lib/media";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -1030,7 +1030,6 @@ export function ReadAlong({
               // reading is handed on from the element (handOn), so keep it
               if (!el) return;
               els.current[i] = el;
-              fallBackToSource(el);
               if (i === part.current) player.current = el;
             }}
             // a windowed file starts at the chapter, past its spoken intro

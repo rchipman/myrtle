@@ -58,7 +58,7 @@ import { MiniContextPanel } from "./mini-context";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
-import { fallBackToSource, mediaUrl } from "@/lib/media";
+import { mediaUrl } from "@/lib/media";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -142,7 +142,6 @@ export function MiniReader() {
   /** Play chapter c from ms on its clock. */
   function load(c: MiniChapter, at: number, speed?: number, play = true) {
     const a = (el.current ??= new Audio());
-    fallBackToSource(a);
     const rate = speed ?? (a.playbackRate || 1);
     const ps = piecesOf(c);
     const k = Math.max(

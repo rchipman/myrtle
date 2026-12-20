@@ -80,13 +80,15 @@ host too (readings-mirror-r2), so a busy month never leans on those sites.
 - `NEXT_PUBLIC_READINGS_MIRROR=1` (its own switch in `.env.production`, on
   only with a media host) makes `mediaUrl` in `src/lib/media.ts` map those
   URLs to the copies. Every reading player already calls it.
-- `fallBackToSource` (same file), called where each player makes its audio
-  element, plays the original URL when the copy fails to load, resuming if
-  the reader had pressed play.
+- No file goes missing instead of falling back at play time: while the
+  mirror is on, `build:main` runs `media:mirror-readings --if-on` before the
+  build, copying any new reading, and stops the release if one can't be
+  copied. A runtime fallback was tried and dropped (Codex on 4723f686): each
+  player has its own error, seek and play-promise handling, and a swapped
+  source broke them. The host being down is media-fail-soft's job.
 - The credits keep naming the sources (they read the data's `source`, not
   the URL). Once the mirror is on and checked, openbible.com and archive.org
-  can leave the CSP's media-src and `scripts/check/pages.json`'s hosts,
-  except as the fallback: keep them while it stays.
+  can leave the CSP's media-src and `scripts/check/pages.json`'s hosts.
 
 ## The guard
 

@@ -103,35 +103,3 @@ export function mirroredUrl(url: string, base: string): string | null {
   if (!/\.mp3$/i.test(u.pathname)) return null;
   return `${base}${READINGS}${u.hostname}${u.pathname}${u.search}${u.hash}`;
 }
-
-/** The source of a mirrored reading's URL, or null when it isn't one. */
-export function readingSource(
-  url: string,
-  base: string = MEDIA_BASE,
-): string | null {
-  if (!base || !url.startsWith(`${base}${READINGS}`)) return null;
-  const rest = url.slice(base.length + READINGS.length);
-  const host = rest.split("/")[0];
-  if (!(READING_HOSTS as readonly string[]).includes(host)) return null;
-  return `https://${rest}`;
-}
-
-/**
- * If a mirrored reading fails to load (a file the mirror hasn't copied, the
- * media host down), play it from its source instead, resuming if the reader
- * had pressed play. Once per element; later failures are left to the player.
- */
-export function fallBackToSource(el: HTMLAudioElement) {
-  if (!READINGS_MIRROR || el.dataset.fallback) return;
-  el.dataset.fallback = "1";
-  let wanted = false;
-  el.addEventListener("play", () => (wanted = true));
-  el.addEventListener("pause", () => (wanted = false));
-  el.addEventListener("error", () => {
-    const from = readingSource(el.currentSrc || el.src);
-    if (!from) return;
-    el.src = from;
-    el.load();
-    if (wanted) void el.play().catch(() => {});
-  });
-}

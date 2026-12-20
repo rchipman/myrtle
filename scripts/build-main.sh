@@ -31,6 +31,9 @@ npm run -s check:tests
 # (media-to-r2); nothing to do while NEXT_PUBLIC_MEDIA_BASE is empty. Files
 # the live site already uses are replaced only after every check below.
 npm run -s media:sync -- --new-only
+# With the readings mirror on, every reading the build plays is copied
+# first, or the release stops (readings-mirror-r2).
+npm run -s media:mirror-readings -- --if-on
 start=$(date +%s)
 npm run build --silent
 # Keep it fast: no page kind much slower than its baseline (speed plan step 8).

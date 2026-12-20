@@ -10,10 +10,16 @@
 //   npm run media:mirror-readings               copy what's missing
 //   npm run media:mirror-readings -- --dry-run  count what it would copy
 //   npm run media:mirror-readings -- --only souer  URLs containing "souer"
+//   npm run media:mirror-readings -- --if-on  only while the mirror is on
 //
 // Settings as media:sync reads them (R2_* in .env). Turn the mirror on with
 // NEXT_PUBLIC_READINGS_MIRROR=1 in .env.production once a run reports
 // nothing left to copy; until then the readings stream from their sources.
+// While it is on, build:main runs it with --if-on before the build and stops
+// if any reading can't be copied, so no page asks the host for one it lacks.
+// (A copy that fails at play time isn't retried from the source: each player
+// has its own error, seek and play handling, and the host being down is
+// media-fail-soft's job.)
 
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -70,6 +76,15 @@ async function main() {
   }
   const argv = process.argv.slice(2);
   const dry = argv.includes("--dry-run");
+  if (
+    argv.includes("--if-on") &&
+    process.env.NEXT_PUBLIC_READINGS_MIRROR !== "1"
+  ) {
+    console.log(
+      "media:mirror-readings: the readings mirror is off; nothing to do",
+    );
+    return;
+  }
   const only = argv.includes("--only") ? argv[argv.indexOf("--only") + 1] : "";
   const urls = new Map();
   for (const f of jsonFiles(join(ROOT, "data/audio"))) {
