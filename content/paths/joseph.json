@@ -4,6 +4,11 @@
   "summary": "Five stops from a pit at Dothan to a grave at Shechem: the favorite son, prison and palace, a brother's test, what was meant for good, and the bones that came home.",
   "kind": "entity",
   "follows": "person",
+  "structure": {
+    "name": "A round trip",
+    "why": "Joseph is sent to find his brothers near Shechem, and in Joshua he comes back there as bones, generations later. Between, the story goes down to the pit and the prison and up to the palace, and Joseph comes to see God in all of it."
+  },
+  "lesson": "Joseph's story goes down and then up, and in time Joseph sees God's hand in all of it. A favored son is sold by his brothers, and in Egypt the LORD stays with him in house and prison. Joseph explains Pharaoh's dreams, is set over Egypt, and his grain feeds many. His brothers come, and Judah, who proposed selling him, offers himself for Benjamin. Joseph weeps, tells them God turned their wrong to good, and asks that his bones go home. Joshua says they were buried at Shechem.",
   "scene": "scene-door-paths",
   "sessions": [
     {
@@ -25,6 +30,9 @@
       },
       "quizzes": ["coat-and-the-pit-quiz"],
       "reflect": "Joseph's brothers did the cruel thing and then lived with it for twenty years. What have you done, or had done to you, that is still unfinished?",
+      "bridge": {
+        "after": "The brothers sold the dreamer to be rid of his dreams, and Jacob mourns him as dead. Genesis gives the next chapter to Judah, who proposed the sale, before it follows Joseph down into Egypt."
+      },
       "stamp": {
         "place": "DOTHAN"
       },
@@ -81,6 +89,10 @@
       },
       "quizzes": ["prison-to-palace-quiz"],
       "reflect": "The text says the LORD was with Joseph in a house and again in a prison. Where do you need to hear it said of your own place?",
+      "bridge": {
+        "before": "Joseph is carried down to Egypt and sold to Potiphar, the captain of Pharaoh's guard.",
+        "after": "Pharaoh's dreams warned of seven good years and seven of famine, and Joseph stored grain in the cities. When the famine came, it spread to every land."
+      },
       "stamp": {
         "place": "THE PALACE"
       },
@@ -143,6 +155,10 @@
       },
       "quizzes": ["judah-steps-forward-quiz"],
       "reflect": "Judah proposed selling Joseph and later offered to stay a slave in place of Benjamin. What would have to change in you for that kind of turn?",
+      "bridge": {
+        "before": "Before the famine Joseph has two sons, and he names them for forgetting his troubles and for being fruitful in a hard land. When the famine bites in Canaan, Jacob sends ten sons for grain but keeps Benjamin home.",
+        "after": "The brothers go home with wagons and the news that Joseph is alive. Jacob cannot believe it until he sees the wagons Joseph sent to carry him."
+      },
       "stamp": {
         "place": "THE RECOGNITION"
       },
@@ -199,6 +215,10 @@
       },
       "quizzes": ["meant-for-good-quiz"],
       "reflect": "Joseph did not say it did not matter. He said God had used it. Is there a wrong done to you that you may be able to say that of, in time?",
+      "bridge": {
+        "before": "Jacob sets out for Egypt with all he has. At Beersheba he stops to offer sacrifices to the God of his father Isaac.",
+        "after": "Jacob's family grows into a great people in Egypt. Then, Exodus says, a new king arises who knows nothing of Joseph, and the Israelites are set to hard labor."
+      },
       "stamp": {
         "place": "THE COFFIN"
       },
@@ -255,6 +275,10 @@
       },
       "quizzes": ["as-for-me-and-my-house-quiz"],
       "reflect": "Joseph trusted a promise he never saw kept. What are you building toward that you may not see finished?",
+      "bridge": {
+        "before": "Israel is enslaved, and Joseph's wish to be carried up to the promised land is still unmet. When the people finally leave Egypt, his bones go with them.",
+        "after": "Joseph's bones lie at Shechem, near the fields where his father once sent him to look for his brothers. The boy who left home that day has come back, in the land promised to his fathers."
+      },
       "stamp": {
         "place": "SHECHEM"
       },
