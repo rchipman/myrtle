@@ -28,8 +28,9 @@ describe("namedPeople", () => {
     expect(ids("as the book of Luke says")).toEqual([]);
   });
 
-  it("still finds a person after a year", () => {
+  it("still finds a person after a year or a verse ending a paragraph", () => {
     expect(ids("In AD 50 Peter reached Corinth.")).toEqual(["peter"]);
+    expect(ids("(Acts 12:1)\nPeter escaped.")).toEqual(["peter"]);
   });
 
   it("passes a modern person sharing the first name", () => {
