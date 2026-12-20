@@ -2025,11 +2025,11 @@ export default function DesignPage() {
           <Section
             id="account"
             title="Account"
-            note="AccountPanel (account/account-panel.tsx), Settings' Account section, only while accounts are on (src/lib/account/flag.ts). Signed out: a lone filled Sign in with Google, an or rule, then an email-link field with a quiet button (Mock A). Signed in: Sign out beside who you are, Delete my account in its own row, which asks twice. Buttons here do nothing."
+            note="AccountPanel (account/account-panel.tsx), Settings' Account section, only while accounts are on (src/lib/account/flag.ts). Signed out: one row of pills, Sign in with Google filled and Sign in with Facebook outlined beside it (stacking on a phone), an or rule, then an email-link field with a quiet button (Mock A). Signed in: Sign out beside who you are, Delete my account in its own row, which asks twice. Buttons here do nothing."
             height={420}
           >
             <Both>
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+              <div className="grid grid-cols-1 gap-6">
                 <AccountSpecimen state="out" />
                 <AccountSpecimen state="in" />
                 <AccountSpecimen state="confirm" />

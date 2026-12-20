@@ -48,15 +48,32 @@ function returnTo() {
 
 export type AccountError = { error: string };
 
-/** Leaves for Google; the page comes back signed in. */
-export async function signInWithGoogle(): Promise<AccountError | null> {
+/**
+ * The sign-in services a reader can choose, beside the email link. Each goes
+ * through Supabase's OAuth redirect: no Google or Meta script on any page.
+ */
+export type Provider = "google" | "facebook";
+
+/** What each asks for: Facebook only the public profile and email. */
+const SCOPES: Record<Provider, string | undefined> = {
+  google: undefined,
+  facebook: "public_profile email",
+};
+
+/** Leaves for the service; the page comes back signed in. */
+export async function signInWith(
+  provider: Provider,
+): Promise<AccountError | null> {
   const sb = await supabase();
   const { error } = await sb.auth.signInWithOAuth({
-    provider: "google",
-    options: { redirectTo: returnTo() },
+    provider,
+    options: { redirectTo: returnTo(), scopes: SCOPES[provider] },
   });
   return error ? { error: friendly(error.message) } : null;
 }
+
+export const signInWithGoogle = () => signInWith("google");
+export const signInWithFacebook = () => signInWith("facebook");
 
 /** A plain check before Supabase sees it; the server checks again. */
 export function looksLikeEmail(s: string) {

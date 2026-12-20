@@ -4,8 +4,9 @@
  * while accounts are on (lib/account/flag.ts); Myrtle never asks a reader to
  * sign in, and everything works signed out.
  *
- * Signed out: Continue with Google, or an email link for readers without
- * Google. Signed in: who you are, Sign out (this browser only), and Delete
+ * Signed out: Sign in with Google or Facebook (account-signin-facebook, one
+ * row, Google filled and Facebook outlined beside it), or an email link for
+ * readers with neither. Signed in: who you are, Sign out (this browser only), and Delete
  * my account, which asks twice, as Replace does under Your progress file.
  */
 import { useEffect, useState, type FormEvent } from "react";
@@ -18,6 +19,7 @@ import {
   deleteAccount,
   looksLikeEmail,
   sendEmailLink,
+  signInWithFacebook,
   signInWithGoogle,
   signOut,
   watchSession,
@@ -36,7 +38,7 @@ export function AccountPanel() {
       watchSession((s, error, returned) => {
         setSession(s);
         if (error) setMessage({ error: true, text: error });
-        // Coming back from Google or an email link lands at the top of
+        // Coming back from Google, Facebook or an email link lands at the top of
         // Settings: bring the reader to this section, signed in or not.
         if (returned)
           requestAnimationFrame(() =>
@@ -94,6 +96,7 @@ export function AccountPanel() {
           <SignedOut
             busy={busy}
             onGoogle={() => void run(signInWithGoogle)}
+            onFacebook={() => void run(signInWithFacebook)}
             onEmail={(email) =>
               run(
                 () => sendEmailLink(email),
@@ -129,7 +132,12 @@ export function AccountSpecimen({
       <h3 className="type-ui-heading text-ink">Account</h3>
       <div className="mt-(--space-3) font-ui">
         {state === "out" ? (
-          <SignedOut busy={false} onGoogle={none} onEmail={never} />
+          <SignedOut
+            busy={false}
+            onGoogle={none}
+            onFacebook={none}
+            onEmail={never}
+          />
         ) : (
           <SignedIn
             email="ruth@example.org"
@@ -158,10 +166,12 @@ function AccountSkeleton() {
 function SignedOut({
   busy,
   onGoogle,
+  onFacebook,
   onEmail,
 }: {
   busy: boolean;
   onGoogle: () => void;
+  onFacebook: () => void;
   onEmail: (email: string) => Promise<boolean>;
 }) {
   const [email, setEmail] = useState("");
@@ -177,10 +187,16 @@ function SignedOut({
         Signing in doesn&apos;t move your progress yet; until it does, Your
         progress file above carries it to another device.
       </p>
-      <div className="mt-4">
+      {/* One row of equal pills, stacking on a narrow card: Google filled,
+          Facebook outlined beside it, so the page keeps one primary. */}
+      <div className="mt-4 flex flex-wrap gap-3 *:min-w-0 *:flex-[1_1_12.5rem]">
         <Button onClick={onGoogle} disabled={busy}>
           <GoogleMark />
           <span>Sign in with Google</span>
+        </Button>
+        <Button variant="secondary" onClick={onFacebook} disabled={busy}>
+          <FacebookMark />
+          <span>Sign in with Facebook</span>
         </Button>
       </div>
       {/* Mock A: a plain "or" rule, then the email link with a quiet
@@ -224,7 +240,8 @@ function SignedOut({
       </form>
       <p className="mt-4 text-sm text-ink-muted">
         An account keeps your email address and when you signed in, and your
-        name if you use Google; your progress stays in this browser.{" "}
+        name if you use Google or Facebook, which then know that you use Myrtle.
+        Your progress stays in this browser.{" "}
         <Link href="/privacy" className="link-underline text-ink">
           How we look after it
         </Link>
@@ -242,7 +259,7 @@ function SignedIn({
   confirming = false,
 }: {
   email?: string;
-  /** How they signed in: "google", "email". */
+  /** How they signed in: "google", "facebook", "email". */
   provider?: string;
   busy: boolean;
   onSignOut: () => void;
@@ -262,7 +279,7 @@ function SignedIn({
               as <strong className="font-semibold">{email}</strong>
             </>
           ) : null}
-          {provider === "google" ? " with Google" : ""}.
+          {withService(provider)}.
         </p>
         {/* One filled button at a time: the confirm's own while it asks. */}
         {!confirm && (
@@ -317,11 +334,41 @@ function SignedIn({
   );
 }
 
+const PROVIDER_NAME: Record<string, string> = {
+  google: "Google",
+  facebook: "Facebook",
+};
+
+/** " with Google" for a service sign-in; nothing for an email link. */
+function withService(provider?: string) {
+  const name = provider ? PROVIDER_NAME[provider] : undefined;
+  return name ? ` with ${name}` : "";
+}
+
 /** Google's G, one ink colour (the interface is monochrome). */
 function GoogleMark() {
   return (
-    <svg aria-hidden viewBox="0 0 24 24" className="size-4" fill="currentColor">
+    <svg
+      aria-hidden
+      viewBox="0 0 24 24"
+      className="size-4 shrink-0"
+      fill="currentColor"
+    >
       <path d="M21.35 11.1H12v2.98h5.35c-.23 1.4-1.65 4.1-5.35 4.1-3.22 0-5.85-2.67-5.85-5.96S8.78 6.26 12 6.26c1.83 0 3.06.78 3.76 1.45l2.57-2.47C16.68 3.7 14.55 2.7 12 2.7 6.92 2.7 2.8 6.82 2.8 11.9S6.92 21.1 12 21.1c5.3 0 8.82-3.73 8.82-8.98 0-.6-.07-1.06-.15-1.52z" />
+    </svg>
+  );
+}
+
+/** Facebook's f, one ink colour like Google's G; our own mark, no Meta file. */
+function FacebookMark() {
+  return (
+    <svg
+      aria-hidden
+      viewBox="0 0 24 24"
+      className="size-4 shrink-0"
+      fill="currentColor"
+    >
+      <path d="M13.5 21.9v-7.4h2.5l.4-2.9h-2.9V9.8c0-.8.2-1.4 1.4-1.4h1.6V5.8c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.1H7.8v2.9h2.6v7.4" />
     </svg>
   );
 }
