@@ -45,6 +45,24 @@ export type Player = {
 
 export type QueueItem = { id: string; label: string; href?: string };
 
+/**
+ * Who plays the beds when no voice leads them: the Path board (a stop's
+ * music and scene) or the corner widget carrying a page's sound on. The
+ * widget's play and pause reach them through it.
+ */
+export type BedsPlayer = {
+  /** What the beds play under, as the widget says it ("Stop 1"). */
+  label: string;
+  href?: string;
+  play: () => void;
+  pause: () => void;
+};
+
+/** The switches for what the scene shows (weather, painted scenes) that
+ * mean something on this page; the widget draws them for a page that has
+ * no mixer of its own. */
+export type Look = { weather?: boolean; scenes?: boolean };
+
 export type SoundState = {
   mix: Mix;
   muted: boolean;
@@ -55,6 +73,10 @@ export type SoundState = {
   queue: { items: QueueItem[]; at: number };
   /** How many page sound controls are on screen now. */
   controls: number;
+  /** Who plays the beds, and whether they play. */
+  beds?: { label: string; href?: string; playing: boolean };
+  /** The scene switches this page offers, if any. */
+  look?: Look;
 };
 
 export const DEFAULT_MIX: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -212,6 +234,52 @@ export function setLayer(kind: "music" | "sound", clip: string | undefined) {
   update({ layers: { ...layers, [kind]: clip } });
 }
 
+// ---- who plays the beds ----
+
+let bedsBy: BedsPlayer | null = null;
+
+/** A page (or the widget) plays the beds now; returns the release. */
+export function claimBeds(p: BedsPlayer, on = true) {
+  bedsBy = p;
+  update({ beds: { label: p.label, href: p.href, playing: on } });
+  return () => releaseBeds(p);
+}
+
+export function releaseBeds(p: BedsPlayer) {
+  if (bedsBy !== p) return;
+  bedsBy = null;
+  update({ beds: undefined });
+}
+
+/** The beds' player says they began or stopped (or took a new label). */
+export function bedsPlaying(p: BedsPlayer, on: boolean) {
+  if (bedsBy !== p) return;
+  const b = getSound().beds;
+  if (b && (b.playing !== on || b.label !== p.label))
+    update({ beds: { label: p.label, href: p.href, playing: on } });
+}
+
+/** Play or pause the beds. */
+export function toggleBeds() {
+  const b = getSound().beds;
+  if (!bedsBy || !b) return;
+  if (b.playing) bedsBy.pause();
+  else bedsBy.play();
+}
+
+// ---- the scene switches a page offers ----
+
+/** While mounted, the widget offers this page's scene switches. */
+export function useLook(look: Look | undefined) {
+  const weather = !!look?.weather;
+  const scenes = !!look?.scenes;
+  useEffect(() => {
+    if (!weather && !scenes) return;
+    update({ look: { weather, scenes } });
+    return () => update({ look: undefined });
+  }, [weather, scenes]);
+}
+
 // ---- the queue ----
 
 let goTo: ((item: QueueItem, i: number) => void) | null = null;
@@ -299,6 +367,7 @@ export function useOwnControls(
 export function resetSound() {
   state = null;
   current = null;
+  bedsBy = null;
   goTo = null;
   listeners.clear();
 }

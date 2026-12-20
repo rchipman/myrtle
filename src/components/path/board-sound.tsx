@@ -48,11 +48,23 @@ let handedAt = 0;
 /** How long the next page has to take them (as sound-bed's hand-off). */
 const HANDED_MS = 9000;
 
-/** `deck`: the stop's page, where the beds sit under the reading. */
-export function useBoardSound(sound: StopSound | undefined, deck = false) {
+/**
+ * `deck`: the stop's page, where the beds sit under the reading. `label`:
+ * on the board, what the corner widget says the beds play under ("Stop 1");
+ * the board has no sound button of its own, so the widget's play and pause
+ * reach its beds (global-sound-widget, mock B).
+ */
+export function useBoardSound(
+  sound: StopSound | undefined,
+  deck = false,
+  label?: string,
+) {
   const { mix, now } = soundCtl.useSound();
   const [started, setStarted] = useState(false);
   const playing = useRef(false);
+  /** The reader paused the beds in the widget: a move along the road
+   * doesn't start them again. */
+  const paused = useRef(false);
   useEffect(() => {
     playing.current = started;
   }, [started]);
@@ -93,9 +105,11 @@ export function useBoardSound(sound: StopSound | undefined, deck = false) {
     duck,
   });
 
-  /** Call from a tap: an iPhone opens audio only inside one. */
-  function start() {
-    if (started) return;
+  /** Call from a tap: an iPhone opens audio only inside one. `auto`: a move
+   * along the road, which leaves beds the reader paused alone. */
+  function start(auto = false) {
+    if (started || (auto && paused.current)) return;
+    paused.current = false;
     music.prime();
     scene.prime();
     setStarted(true);
@@ -105,6 +119,39 @@ export function useBoardSound(sound: StopSound | undefined, deck = false) {
     soundCtl.setLevel(layer, v);
     start();
   }
+
+  // on the board, the widget's play and pause reach these beds once begun
+  const startRef = useRef(start);
+  useEffect(() => {
+    startRef.current = start;
+  });
+  const player = useRef<soundCtl.BedsPlayer>(null);
+  const claimed = !deck && !!label && started;
+  const hasBeds = !!(sound?.music || sound?.scene);
+  useEffect(() => {
+    if (!claimed && !player.current) return;
+    if (!player.current) {
+      const p: soundCtl.BedsPlayer = {
+        label: label ?? "",
+        href: location.pathname,
+        play: () => startRef.current(),
+        pause: () => {
+          paused.current = true;
+          setStarted(false);
+        },
+      };
+      player.current = p;
+      soundCtl.claimBeds(p, started);
+    }
+    player.current.label = label ?? "";
+    soundCtl.bedsPlaying(player.current, started && hasBeds);
+  }, [claimed, label, started, hasBeds]);
+  useEffect(
+    () => () => {
+      if (player.current) soundCtl.releaseBeds(player.current);
+    },
+    [],
+  );
 
   // a new piece names itself for a moment; the last stays while it fades
   // (the piece is kept per clip, so a stop that carries it on says nothing)

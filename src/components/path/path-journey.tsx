@@ -79,8 +79,7 @@ import { Tip } from "@/components/myrtle/tip";
 import { StepStamp } from "./step-stamp";
 import { usePathProgress } from "./path-context";
 import { useBoardSound } from "./board-sound";
-import { SoundMix } from "@/components/bible/sound-mix";
-import { MusicNote } from "@/components/bible/music-note";
+import { useLook, useSound } from "@/lib/sound/controller";
 import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
@@ -276,14 +275,16 @@ export function PathJourney({
 
   // the chosen stop's music and scene, from the first move on
   // (path-board-sound)
-  const sound = useBoardSound(stops[sel]?.sound);
-  const hasMusic = stops.some((s) => s.sound?.music);
-  const hasScene = stops.some((s) => s.sound?.scene);
+  // the corner widget names it, pauses it and holds the levels: the board
+  // has no sound button of its own (global-sound-widget, mock B)
+  const sound = useBoardSound(stops[sel]?.sound, false, `Stop ${sel + 1}`);
+  const hasSound = stops.some((s) => s.sound?.music || s.sound?.scene);
+  useLook(hasSound ? { weather: true, scenes: true } : undefined);
 
   const go = (i: number, at = sel) => {
     const next = Math.max(0, Math.min(stops.length - 1, i));
     if (next === at) return;
-    sound.start();
+    sound.start(true);
     const { ms, out } = trip(Math.abs(next - at));
     setChosen(next);
     setFanned(null);
@@ -690,43 +691,12 @@ export function PathJourney({
         )}
       </div>
 
-      {sound.note && (
-        // where the map is empty, clear of the stop dots (mock A)
-        <MusicNote
-          piece={sound.note.piece}
-          shown={sound.note.shown}
-          className={cn(
-            "pointer-events-none absolute left-3 z-20 md:left-5",
-            // below the side stops' strip while it is down
-            isFanned && shown.side ? "top-24" : "top-3 md:top-4",
-          )}
-        />
-      )}
-
       <Controls
         stops={stops}
         states={states}
         sel={sel}
         go={go}
         narrow={narrow}
-        mix={
-          (hasMusic || hasScene) && (
-            <SoundMix
-              id="path-sound"
-              heading="Under the path"
-              voice={false}
-              end
-              look={{ weather: true, scenes: true }}
-              mix={sound.mix}
-              onLevel={sound.setLevel}
-              music={hasMusic}
-              sound={hasScene}
-              draft={sound.draft}
-              playing={sound.started}
-              className="size-11"
-            />
-          )
-        }
       />
       {move && <Letterbox line={journeyLine(j)} />}
     </section>
@@ -1299,26 +1269,24 @@ function Controls({
   sel,
   go,
   narrow,
-  mix,
 }: {
   stops: PathStop[];
   states: StopState[];
   sel: number;
   go: (i: number) => void;
   narrow: boolean;
-  /** The sound button, at the row's end as in the reading player. */
-  mix?: ReactNode;
 }) {
   const stop = stops[sel];
   const state = states[sel];
   const prev = states[sel - 1];
+  // the corner sound widget sits under the foot on a phone, never over Start
+  const widget = !!useSound().beds;
   // Only the stops near the chosen one, with the first and the last at the
   // ends and a gap mark for the stops between (Rob, 2026-12-13: "doesnt need
   // to show every single step"); the chosen stop always in the middle, the
   // ones before it filling leftward and the ones after rightward ("the
   // current step should always be in the center").
-  // one fewer each side on a phone with the sound button, so the row fits
-  const span = narrow ? (mix ? 1 : 2) : 4;
+  const span = narrow ? 2 : 4;
   const last = stops.length - 1;
   const lo = Math.max(0, sel - span);
   const hi = Math.min(last, sel + span);
@@ -1397,11 +1365,13 @@ function Controls({
   const arrow =
     "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
   return (
-    <div className="relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6">
+    <div
+      className={cn(
+        "relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6",
+        widget && "pb-20 lg:pb-4",
+      )}
+    >
       <div className="mx-auto flex max-w-3xl items-center gap-3">
-        {/* as wide as the sound button, so the stops stay centred over
-            Walk the path */}
-        {mix && !narrow && <span aria-hidden className="size-11 shrink-0" />}
         <button
           type="button"
           className={arrow}
@@ -1429,7 +1399,6 @@ function Controls({
         >
           <ChevronRight className="size-5" />
         </button>
-        {mix}
       </div>
       <div className="mt-4 flex justify-center">
         {state.open ? (

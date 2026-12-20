@@ -3,7 +3,11 @@ import {
   BED_KEY,
   MIX_KEY,
   MUTE_KEY,
+  bedsPlaying,
   claim,
+  claimBeds,
+  releaseBeds,
+  toggleBeds,
   getSound,
   level,
   playing,
@@ -142,5 +146,47 @@ describe("page controls", () => {
     expect(getSound().controls).toBe(1);
     b();
     expect(getSound().controls).toBe(0);
+  });
+});
+
+describe("who plays the beds", () => {
+  const beds = (label: string) => ({
+    label,
+    href: "/path",
+    play: vi.fn(),
+    pause: vi.fn(),
+  });
+  it("the widget's play and pause reach whoever plays the beds", () => {
+    const board = beds("Stop 1");
+    claimBeds(board, true);
+    expect(getSound().beds).toEqual({
+      label: "Stop 1",
+      href: "/path",
+      playing: true,
+    });
+    toggleBeds();
+    expect(board.pause).toHaveBeenCalledOnce();
+    bedsPlaying(board, false);
+    toggleBeds();
+    expect(board.play).toHaveBeenCalledOnce();
+  });
+  it("a new player takes the beds; the old one's release does nothing", () => {
+    const board = beds("Stop 1");
+    const widget = beds("Genesis 1");
+    const letBoardGo = claimBeds(board);
+    claimBeds(widget);
+    letBoardGo();
+    bedsPlaying(board, false);
+    expect(getSound().beds?.label).toBe("Genesis 1");
+    expect(getSound().beds?.playing).toBe(true);
+    releaseBeds(widget);
+    expect(getSound().beds).toBeUndefined();
+  });
+  it("a new label goes with the next word from its player", () => {
+    const board = beds("Stop 1");
+    claimBeds(board);
+    board.label = "Stop 2";
+    bedsPlaying(board, true);
+    expect(getSound().beds?.label).toBe("Stop 2");
   });
 });

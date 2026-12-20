@@ -48,7 +48,11 @@ export function SoundMix({
   voice = true,
   heading = "Under the reading",
   playing = true,
+  carries = false,
 }: {
+  /** Say that the music and scene play on in the corner widget once the
+   * reader leaves (the chapter reader). */
+  carries?: boolean;
   /** Whether sound has begun: until then the button is not shown on. */
   playing?: boolean;
   /** Whether there is a narrator to set (the Path board has none). */
@@ -79,9 +83,6 @@ export function SoundMix({
   useOwnControls(button);
   useEdgeAware([id], { side: "above", align: end ? "end" : "center" });
   const on = playing && ((music && mix.music > 0) || (sound && mix.sound > 0));
-  const shown = useSceneLook();
-  const switches = LOOKS.filter(([k]) => look?.[k]);
-  const artOff = useAiArt() === "off";
   const rows = ROWS.filter(([k]) =>
     k === "voice" ? voice : k === "music" ? music : sound,
   );
@@ -166,48 +167,60 @@ export function SoundMix({
             );
           })}
         </ul>
-        {switches.length > 0 && (
-          <>
-            <p className="mt-4 type-ui-heading text-ink">On the screen</p>
-            <ul className="mt-2 grid gap-1">
-              {switches.map(([k, label, about]) => (
-                <li key={k}>
-                  <label className="flex cursor-pointer items-start gap-2.5 py-1 text-sm">
-                    <input
-                      type="checkbox"
-                      checked={shown[k]}
-                      onChange={(e) =>
-                        saveLook({ ...shown, [k]: e.target.checked })
-                      }
-                      className="mt-0.5 size-4 accent-(--color-ink)"
-                    />
-                    <span className="min-w-0">
-                      <span className="block text-ink">{label}</span>
-                      <span className="block text-xs text-ink-muted">
-                        {about}
-                      </span>
-                    </span>
-                  </label>
-                  {k === "scenes" && artOff && shown.scenes && (
-                    // the art setting hides the painted scenes: say so,
-                    // with the sketches alone a tap away
-                    <p className="ml-6.5 text-xs text-ink-muted">
-                      Hidden by your art setting.{" "}
-                      <button
-                        type="button"
-                        onClick={() => setAiArt("on")}
-                        className="underline underline-offset-2 hover:text-ink"
-                      >
-                        Show the sketches
-                      </button>
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </>
+        {carries && (music || sound) && (
+          // the hand-off promised before it happens (global-sound-widget, mock B)
+          <p className="mt-3 text-xs text-ink-muted">
+            The music and the scene play on in the corner when you leave.
+          </p>
         )}
+        <SceneSwitches look={look} />
       </div>
+    </>
+  );
+}
+
+/** The switches for what the scene shows (weather, painted scenes) that mean
+ * something here: in a mixer, and in the corner widget for a page with none. */
+export function SceneSwitches({ look }: { look?: Partial<SceneLook> }) {
+  const shown = useSceneLook();
+  const artOff = useAiArt() === "off";
+  const switches = LOOKS.filter(([k]) => look?.[k]);
+  if (!switches.length) return null;
+  return (
+    <>
+      <p className="mt-4 type-ui-heading text-ink">On the screen</p>
+      <ul className="mt-2 grid gap-1">
+        {switches.map(([k, label, about]) => (
+          <li key={k}>
+            <label className="flex cursor-pointer items-start gap-2.5 py-1 text-sm">
+              <input
+                type="checkbox"
+                checked={shown[k]}
+                onChange={(e) => saveLook({ ...shown, [k]: e.target.checked })}
+                className="mt-0.5 size-4 accent-(--color-ink)"
+              />
+              <span className="min-w-0">
+                <span className="block text-ink">{label}</span>
+                <span className="block text-xs text-ink-muted">{about}</span>
+              </span>
+            </label>
+            {k === "scenes" && artOff && shown.scenes && (
+              // the art setting hides the painted scenes: say so,
+              // with the sketches alone a tap away
+              <p className="ml-6.5 text-xs text-ink-muted">
+                Hidden by your art setting.{" "}
+                <button
+                  type="button"
+                  onClick={() => setAiArt("on")}
+                  className="underline underline-offset-2 hover:text-ink"
+                >
+                  Show the sketches
+                </button>
+              </p>
+            )}
+          </li>
+        ))}
+      </ul>
     </>
   );
 }

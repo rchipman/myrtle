@@ -66,6 +66,27 @@ const HANDOFF_MS = 9000;
 /** How far each layer was last ducked, so a change of duck glides. */
 const ducked: Partial<Record<BedKind, number>> = {};
 
+/** Every clip played this visit, so the corner widget can carry one on. */
+const known = new Map<string, BedClip>();
+
+/** A clip played this visit, by id (the layers the controller names). */
+export function knownClip(id: string | undefined) {
+  return id ? known.get(id) : undefined;
+}
+
+type Carrier = (kind: BedKind, clip: BedClip) => void;
+let carrier: Carrier | null = null;
+
+/**
+ * The corner widget (shell/sound-widget.tsx) takes up a layer that a page
+ * lets go of while it still plays, so leaving the reader or the Path board
+ * carries the sound on at the same levels (global-sound-widget, mock B)
+ * rather than fading it out.
+ */
+export function setCarrier(fn: Carrier | null) {
+  carrier = fn;
+}
+
 /** A page that plays the beds is about to give way to another that may take
  * them up (a Path stop's deck and its board): every layer playing waits for
  * it, as one chapter's bed waits for the next. */
@@ -110,6 +131,8 @@ function nextInMood(want: BedClip, now: string) {
 }
 
 function track(clip: BedClip) {
+  // a stand-in from a mood's list has no list of its own: keep the first seen
+  if (!known.get(clip.id)?.list) known.set(clip.id, clip);
   let t = tracks.get(clip.id);
   if (t) return t;
   const ctx = audioContext();
@@ -174,6 +197,8 @@ export function useSoundBed({
   playing,
   level: slider,
   duck = 1,
+  carries = true,
+  take = 0,
 }: {
   kind: BedKind;
   beds: Bed[];
@@ -183,6 +208,12 @@ export function useSoundBed({
   level: number;
   /** How far under the page it sits, 0 to 1 (1: as the slider says). */
   duck?: number;
+  /** Leaving while it plays hands the layer to the corner widget (the
+   * widget's own beds don't). */
+  carries?: boolean;
+  /** Changed to take the layer up again from whoever has it (the widget
+   * carrying a page's sound on). */
+  take?: number;
 }) {
   // the app-wide mute (lib/sound/controller.ts) quiets every bed
   const muted = useSound().muted;
@@ -214,8 +245,7 @@ export function useSoundBed({
   me.current ??= Symbol(kind);
 
   useEffect(() => {
-    const self = me.current!;
-    // the next chapter's reading has begun: this page has the bed now
+    const self = me.current!; // the next chapter's reading has begun: this page has the bed now
     if (playing) {
       handing[kind] = undefined;
       owner[kind] = self;
@@ -245,7 +275,7 @@ export function useSoundBed({
         );
     // the bed changes with the clip wanted, the slider and the duck
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [want?.id, level, playing, duck]);
+  }, [want?.id, level, playing, duck, take]);
 
   // count how long the piece has been heard; past its fill, move on in its mood
   useEffect(() => {
@@ -275,7 +305,17 @@ export function useSoundBed({
       // another player has the layer now: leave it be
       if (owner[kind] && owner[kind] !== me.current) return;
       const until = handing[kind] ?? 0;
-      if (until <= Date.now()) return hush(kind);
+      if (until <= Date.now()) {
+        // still playing as the page goes: the corner widget carries it on
+        const id = lastClip[kind];
+        const clip = id ? known.get(id) : undefined;
+        if (carries && clip && carrier && owner[kind] === me.current) {
+          handing[kind] = Date.now() + HANDOFF_MS;
+          carrier(kind, clip);
+          return;
+        }
+        return hush(kind);
+      }
       // the next chapter takes it up, or it fades
       window.setTimeout(() => {
         if (handing[kind] === until) {
@@ -284,7 +324,7 @@ export function useSoundBed({
         }
       }, until - Date.now());
     },
-    [kind],
+    [kind, carries],
   );
 
   return { prime, handOff, active: !!want, clip: want?.id };

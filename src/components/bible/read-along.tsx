@@ -1148,6 +1148,7 @@ export function ReadAlong({
                       music={musicBeds.length > 0}
                       sound={soundBeds.length > 0}
                       draft={bedStatus === "draft"}
+                      carries
                     />
                   )}
                   {/* the rest in one menu, in words (Rob, 2026-12-08: "too

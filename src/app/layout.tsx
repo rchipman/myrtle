@@ -17,6 +17,7 @@ import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
+import { SoundWidget } from "@/components/shell/sound-widget";
 import { ReviewStateBar } from "@/components/dev/review-state-bar";
 
 export const metadata: Metadata = {
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         )}
         {children}
         <MiniReader />
+        <SoundWidget />
         <TipLayer />
         <ListenTour />
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}

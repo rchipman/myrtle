@@ -98,6 +98,41 @@ export function chapterBeds(osis: string, chapter: number) {
   return { beds, credits: used, status };
 }
 
+/**
+ * What the corner sound widget offers (global-sound-widget, mock B): a
+ * soundscape by music mood (its first piece, with the mood's playlist) and
+ * by the sound of a scene, and every piece's name for the widget to say
+ * what plays. Fetched by the widget from /api/sounds.
+ */
+export type SoundCatalog = {
+  moods: Array<{ id: string; label: string; clip: BedClip }>;
+  scenes: Array<{ id: string; label: string; clip: BedClip }>;
+  pieces: Record<string, { title: string; credit: string; year?: number }>;
+};
+
+export function soundCatalog(): SoundCatalog {
+  const data = load();
+  const moods = Object.entries(loadMoods().moods).flatMap(([id, m]) => {
+    const clip = m.clips.map((c) => bedClip(c, data)).find(Boolean);
+    return clip ? [{ id, label: m.label, clip }] : [];
+  });
+  const scenes = Object.entries(data.clips)
+    .filter(([, c]) => c.kind === "sound")
+    .flatMap(([id]) => {
+      const clip = bedClip(id, data);
+      // the chip says the short name ("Birdsong"); the title is a credit
+      const label = id.charAt(0).toUpperCase() + id.slice(1);
+      return clip ? [{ id, label, clip }] : [];
+    });
+  const pieces = Object.fromEntries(
+    Object.entries(data.clips).map(([id, c]) => [
+      id,
+      { title: c.title, credit: c.credit, year: c.year },
+    ]),
+  );
+  return { moods, scenes, pieces };
+}
+
 /** Every clip we host, with the chapters it plays under, for the page that
  * lets a reader hear each one on its own (/sounds). */
 export function allBeds() {

@@ -84,7 +84,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **Close or dismiss**: `CloseButton` (myrtle/close-button.tsx), sm or md. Pages: everywhere. Specimen: #close.
 - **One choice that is always set**: `Segmented` (myrtle/segmented.tsx); in settings, a `ChoiceRow` (myrtle/reading-settings.tsx). Pages: settings, the Atlas, the reader. Specimen: #switches.
 - **A filter or layer, on or off**: `FilterPill` (myrtle/filter-pill.tsx); a setting that is on or off is a `SwitchButton` (myrtle/reading-settings.tsx). Pages: /glossary, /sources, the Atlas. Specimen: #filters.
-- **Sound levels, mute, what plays**: the one controller, `useSound` and its actions (lib/sound/controller.ts); a page's own controls (`SoundMix`, bible/sound-mix.tsx) are views of it and register with `useOwnControls`. Pages: the reader, the mini reader, Path stops, quotes. Specimen: #reading-mode.
+- **Sound levels, mute, what plays**: the one controller, `useSound` and its actions (lib/sound/controller.ts); a page's own controls (`SoundMix`, bible/sound-mix.tsx) are views of it and register with `useOwnControls`; everywhere else `SoundWidget` (shell/sound-widget.tsx), which carries a page's beds on when it leaves and is the Path board's only sound control. Pages: the reader, the mini reader, Path stops, quotes, every page with sound playing. Specimen: #reading-mode.
 - **A text link**: `Link` (myrtle/link.tsx) with `link-underline`. Pages: everywhere. Specimen: #small.
 - **A draft mark**: `DraftBadge` (myrtle/draft-badge.tsx), the `BADGE` pill. Pages: wherever content ships as a draft. Specimen: #small.
 
@@ -117,6 +117,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `shell/nav-links.tsx`: `NavLinks`. The four doors in the header, quiet links with icons.
 - `shell/site-footer.tsx`: `SiteFooter`. The footer, two rows by importance.
 - `shell/site-header.tsx`: `SiteHeader`. The site header: letterhead, doors, My Journey.
+- `shell/sound-widget.tsx`: `SoundWidget`. The corner sound widget: a pill naming what plays, opening a panel (a bottom sheet on a phone) with one mute, the music and the scene's levels and soundscapes.
 - `shell/story-ribbon.tsx`: `StoryRibbon`. The grand story's thin breadcrumb on every page, the reader's place marked.
 
 ### progress
