@@ -22,7 +22,7 @@ const SECTIONS: LegalSection[] = [
     heading: "Your reading stays on your device",
     body: [
       "Myrtle has no accounts. Your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them.",
-      "Because they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. You can save them to a file and load them elsewhere from your Journey page.",
+      "Because they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. From Settings, under Your progress file, you can download them to a file and import it on another device. The file is plain text that anyone who opens it can read, notes and reflections included, so keep it as you would a private journal. Your settings are not in the file.",
     ],
   },
   {
