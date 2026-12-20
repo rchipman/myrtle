@@ -4,6 +4,11 @@
   "summary": "One hill town through the Bible: where Abram built an altar and Jacob dreamed of heaven's stairway, where Israel wept and Samuel judged, where a king set up a golden calf, until Josiah tore its altar down.",
   "kind": "entity",
   "follows": "place",
+  "structure": {
+    "name": "A journey across time",
+    "why": "The path stays on one hill while the years go by. It is an altar, then a place to weep, a judge's stop, a king's shrine, and at last a broken altar."
+  },
+  "lesson": "Bethel's story is the story of a name. Jacob called the place the house of God because God met him there, a runaway who had not come looking. Later the tribes wept there and Samuel judged there. Then a king set up golden calves, prophets spoke against them, and another king broke the altar. The Bible tells of God meeting people at Bethel, and Kings and the prophets judge its later worship as unfaithful to the God Jacob met there.",
   "scene": "scene-abraham",
   "sessions": [
     {
@@ -25,6 +30,9 @@
       },
       "quizzes": ["jacobs-ladder-quiz"],
       "reflect": "Jacob found God in a place he was only passing through. Where have you met God where you did not expect to?",
+      "bridge": {
+        "after": "Jacob leaves Bethel with a vow: if God brings him back safely, the LORD will be his God. The next stop is his return to Bethel, after his twenty years with Laban."
+      },
       "stamp": {
         "place": "BETHEL"
       },
@@ -149,6 +157,10 @@
       },
       "quizzes": ["back-to-bethel-quiz"],
       "reflect": "Before going back to Bethel, Jacob's household buried what they had been holding on to. Is there something you would need to put down to start again with God?",
+      "bridge": {
+        "before": "The runaway made a vow at Bethel on his way out. Now, after twenty years away, it is God who tells him to go back up there and build an altar.",
+        "after": "At Bethel God confirmed the name Israel to Jacob, and his sons' families grow into twelve tribes. Long after, in the land at last, those tribes come to Bethel at a terrible moment."
+      },
       "stamp": {
         "place": "EL-BETHEL"
       },
@@ -238,6 +250,10 @@
       },
       "quizzes": ["the-levite-and-his-concubine-quiz"],
       "reflect": "When things fell apart, Israel came to Bethel to weep before God. Where do you take your grief?",
+      "bridge": {
+        "before": "Bethel was where Jacob met God and was given a new name. Now the tribes named for his sons go up there to ask God what to do about a crime in their own ranks.",
+        "after": "The war ends with one tribe nearly wiped out and the people grieving what they have done. The book of Judges closes by saying that in those days Israel had no king, and everyone did as he saw fit. The next stop brings Samuel, who judged Israel all his life, to Bethel."
+      },
       "stamp": {
         "place": "BETHEL AND GIBEAH"
       },
@@ -330,6 +346,10 @@
       },
       "quizzes": ["ebenezer-quiz"],
       "reflect": "Samuel walked the same circuit year after year. What small, faithful habit keeps you close to God?",
+      "bridge": {
+        "before": "The tribes once came to Bethel in grief. Now Samuel, raised in the house of the LORD at Shiloh, makes it one of the towns where he judges Israel year after year.",
+        "after": "When Samuel is old, Israel asks for a king, and he anoints Saul. Kings bring a kingdom, and after Solomon it splits in two, with Bethel on the northern side."
+      },
       "stamp": {
         "place": "BETHEL TO RAMAH"
       },
@@ -392,6 +412,10 @@
       },
       "quizzes": ["golden-calves-quiz"],
       "reflect": "Jeroboam chose what was easy and safe for himself over what God asked. Where are you tempted to do the same?",
+      "bridge": {
+        "before": "Bethel has been an altar, a place of grief and a stop on a judge's round. Now it lies in the northern kingdom, and its new king needs his people to stop going up to the temple in Jerusalem.",
+        "after": "A man of God from Judah comes to Bethel while Jeroboam stands at the altar, and says in the LORD's name that a king named Josiah will burn bones on it. The altar splits. Jeroboam does not turn back, and the calf at Bethel outlasts him by many kings."
+      },
       "stamp": {
         "place": "BETHEL AND DAN"
       },
@@ -460,6 +484,10 @@
       },
       "quizzes": ["i-am-not-a-prophet-quiz", "lack-of-knowledge-quiz"],
       "reflect": "Amaziah wanted Bethel kept comfortable for the king. When has a hard word from God been one you wanted to send away?",
+      "bridge": {
+        "before": "The first warning against Bethel's altar came from a man of God from Judah. Generations later, another man from Judah comes north with the same kind of word.",
+        "after": "Amaziah told Amos to go back to Judah. Amos had said Israel would go into exile, and the next stop opens after it has."
+      },
       "stamp": {
         "place": "BETH-AVEN"
       },
@@ -558,6 +586,10 @@
       },
       "quizzes": ["the-book-of-the-law-quiz"],
       "reflect": "Bethel began as the place where God met a runaway and ended with its altar torn down. What would it look like to keep God's house in you a true one?",
+      "bridge": {
+        "before": "Assyria has carried the northern kingdom into exile, but Jeroboam's altar at Bethel is untouched. The king who will break it comes from Judah, and in 1 Kings 13 a man of God names him long before.",
+        "after": "Josiah breaks the altar Jeroboam built and spares the grave of the man who said he would. Later, after the exile in Babylon, men of Bethel are among those who come home."
+      },
       "stamp": {
         "place": "THE ALTAR AT BETHEL"
       },
