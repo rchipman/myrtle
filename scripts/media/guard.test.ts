@@ -1,0 +1,63 @@
+import { describe, expect, it } from "vitest";
+import { TAG, guardRules, merge } from "./guard.mjs";
+import { mediaOrigins } from "./origins.mjs";
+
+const host = "media.myrtlebible.org";
+
+describe("media guard rules", () => {
+  const rules = guardRules(host, ["https://myrtlebible.org"]);
+
+  it("refuses only other sites, never an empty Referer", () => {
+    const e = rules.http_request_firewall_custom.expression;
+    expect(e).toBe(
+      '(http.host eq "media.myrtlebible.org" and http.referer ne "" and not (starts_with(http.referer, "https://myrtlebible.org/")))',
+    );
+  });
+
+  it("limits audio per visitor within the Free plan's window, not art", () => {
+    const r = rules.http_ratelimit;
+    expect(r.expression).toContain('"/audio/"');
+    expect(r.expression).not.toContain("/art/");
+    expect(r.ratelimit).toMatchObject({
+      characteristics: ["ip.src", "cf.colo.id"],
+      period: 10,
+      mitigation_timeout: 10,
+    });
+  });
+
+  it("replaces its own rule and keeps everyone else's", () => {
+    const existing = [
+      {
+        id: "1",
+        description: `${TAG} old`,
+        expression: "x",
+        action: "block",
+        version: "3",
+      },
+      {
+        id: "2",
+        description: "Rob's rule",
+        expression: "y",
+        action: "log",
+        version: "1",
+      },
+    ];
+    const out = merge(existing, rules.http_request_firewall_custom);
+    expect(out).toEqual([
+      { id: "2", description: "Rob's rule", expression: "y", action: "log" },
+      rules.http_request_firewall_custom,
+    ]);
+    expect(merge(undefined, rules.http_ratelimit)).toEqual([
+      rules.http_ratelimit,
+    ]);
+  });
+
+  it("takes extra origins from the setting and refuses a non-origin", () => {
+    expect(
+      mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://mac.example.ts.net/" }),
+    ).toContain("https://mac.example.ts.net");
+    expect(() =>
+      mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://x.org/path" }),
+    ).toThrow();
+  });
+});

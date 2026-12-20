@@ -65,6 +65,23 @@ file at the host, set
 and release as usual. `build:main` refuses to go on if the host is set and
 the keys are missing.
 
+## The guard
+
+`scripts/media/guard.mjs` (`npm run media:guard`, media-bot-guard) puts two
+rules on the Cloudflare zone, scoped to the media host and named
+`myrtle-media: ...` so a rerun replaces only them:
+
+- Other sites' embeds are refused: a Referer that is set and isn't one of
+  Myrtle's origins (`scripts/media/origins.mjs`, the same list the bucket's
+  CORS rules use; `MEDIA_EXTRA_ORIGINS` adds the hub's review copy) is
+  blocked. An empty Referer passes, since Vercel's resizer sends none.
+- Audio is rate-limited per visitor: 120 requests in 10 seconds from one
+  address (the Free plan's only window) blocks it for 10 seconds. Art is
+  left out, since the resizer's few addresses fetch for every reader.
+
+Bot Fight Mode stays off: on the Free plan nothing can exempt the resizer
+from its challenge. The token needs Zone WAF Edit as well as Cache Purge.
+
 ## Changing it
 
 - A new player or plain `<img>` for our own media: pass its src through

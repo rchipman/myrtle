@@ -40,6 +40,7 @@ import {
 } from "node:fs";
 import { extname, join, relative } from "node:path";
 import { r2 } from "./r2.mjs";
+import { mediaOrigins } from "./origins.mjs";
 import { artRoot } from "../art/art-root.mjs";
 
 const ROOT = new URL("../../", import.meta.url).pathname;
@@ -79,15 +80,8 @@ export const TYPES = {
   ".json": "application/json",
 };
 
-/** The site's origins allowed to read the files from script (Web Audio). */
-export const CORS_ORIGINS = [
-  "https://myrtlebible.org",
-  "https://www.myrtlebible.org",
-  "http://localhost:3000",
-  "http://127.0.0.1:3000",
-];
-
-export function corsXml(origins = CORS_ORIGINS) {
+/** The site's origins may read the files from script (Web Audio): origins.mjs. */
+export function corsXml(origins = mediaOrigins()) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <CORSConfiguration><CORSRule>${origins
     .map((o) => `<AllowedOrigin>${o}</AllowedOrigin>`)
