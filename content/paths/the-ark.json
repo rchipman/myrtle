@@ -4,6 +4,11 @@
   "summary": "Follow the gold-covered chest from Sinai through the Jordan, into Philistine hands and up to Jerusalem, then to the day it vanishes from the story: what the Bible says, and what no one knows.",
   "kind": "entity",
   "follows": "thing",
+  "structure": {
+    "name": "A road to a resting place",
+    "why": "Psalm 132 asks God to rise and go with the ark to his resting place. The path follows the ark on the move, lost and sent home, at rest in the temple, and then gone from the story."
+  },
+  "lesson": "As these books tell it, the ark goes with Israel, but it cannot be sent for to win a battle. It leads the people across the Jordan and around Jericho, yet when the elders bring it into battle, it is lost. Captured, it still brings Dagon down. When Uzzah takes hold of it on the cart, he dies, and David brings it up to Jerusalem only when the Levites carry it as Moses commanded. It comes to rest in the temple, then drops out of the story.",
   "scene": "scene-david-goliath",
   "sessions": [
     {
@@ -25,6 +30,9 @@
       },
       "quizzes": ["dwelling-among-them-quiz"],
       "reflect": "God chose to meet his people above a chest they carried with them. Where do you most expect to meet God?",
+      "bridge": {
+        "after": "When the tent is finished, Exodus says, the cloud covers it and the LORD's glory fills it, so that even Moses cannot go in. From then on, the cloud lifting is Israel's sign to set out."
+      },
       "stamp": {
         "place": "MOUNT SINAI"
       },
@@ -111,6 +119,10 @@
       },
       "quizzes": ["stones-from-the-jordan-quiz"],
       "reflect": "The people followed the ark on a road they had never travelled. What new road are you on, and what helps you see the way?",
+      "bridge": {
+        "before": "In Numbers, whenever the camp moves, the ark goes ahead and Moses asks the LORD to drive off Israel's foes. In Deuteronomy, Moses dies within sight of the land, and Joshua takes his place.",
+        "after": "Joshua has twelve men lift twelve stones from the riverbed and set them up at Gilgal, so that when children ask what the stones mean, their parents can tell them how the river stopped."
+      },
       "stamp": {
         "place": "THE JORDAN"
       },
@@ -185,6 +197,10 @@
       },
       "quizzes": ["the-walls-of-jericho-quiz"],
       "reflect": "For six days Israel marched in silence before anything happened. What are you waiting on God for right now?",
+      "bridge": {
+        "before": "At Gilgal the people keep the Passover in the new land, and the manna stops. Near Jericho, Joshua meets an armed stranger who says he leads the LORD's army.",
+        "after": "The book of Joshua says everyone in the city is killed except Rahab and her household, as the spies promised her. Joshua lays a curse on anyone who would build it again."
+      },
       "stamp": {
         "place": "JERICHO"
       },
@@ -287,6 +303,10 @@
       },
       "quizzes": ["the-glory-has-departed-quiz"],
       "reflect": "Israel treated the ark like a lucky charm. Is there anything you lean on to make God do what you want?",
+      "bridge": {
+        "before": "As the land is being shared out, Joshua sets up the tent of meeting at Shiloh. The book of Judges, which follows, ends with no king in Israel and everyone doing what they themselves thought right.",
+        "after": "That same day Eli's daughter-in-law gives birth and dies. She names her son Ichabod, a name that mourns the glory gone from Israel with the ark."
+      },
       "stamp": {
         "place": "SHILOH"
       },
@@ -349,6 +369,10 @@
       },
       "quizzes": ["ebenezer-quiz"],
       "reflect": "The Philistines thought they had captured Israel's God. When has God turned out to be bigger than a defeat you faced?",
+      "bridge": {
+        "before": "When the ark came into Israel's camp, the Philistines were afraid, thinking of the plagues that struck Egypt. Now the ark is in their hands.",
+        "after": "At Beth-shemesh, First Samuel says, the LORD strikes down men of the town for looking into the ark, and the people there ask who could keep it among them. At Kiriath-jearim a man named Eleazar is set apart to guard it."
+      },
       "stamp": {
         "place": "ASHDOD"
       },
@@ -417,6 +441,10 @@
       },
       "quizzes": ["uzzah-and-the-ark-quiz"],
       "reflect": "David meant well but did not ask how God wanted the ark moved. Is there something good you are doing in your own way without asking?",
+      "bridge": {
+        "before": "In First Chronicles, David says Israel did not seek God at the ark in Saul's days, and he means to change that.",
+        "after": "David names the place Perez-uzzah, for the outburst against Uzzah. Afraid of the LORD that day, he will not take the ark into the City of David."
+      },
       "stamp": {
         "place": "KIRIATH-JEARIM"
       },
@@ -497,6 +525,10 @@
       },
       "quizzes": ["the-ark-comes-home-quiz", "the-levites-carry-the-ark-quiz"],
       "reflect": "David danced with all his might and did not mind looking foolish. What would it look like for you to worship with all your heart?",
+      "bridge": {
+        "before": "In First Chronicles, David tells the Levites to make themselves holy. The LORD broke out against them the first time, he says, because the ark was not carried in the way laid down for it.",
+        "after": "Michal, Saul's daughter, watches from a window and despises David for dancing. Later David wants a better home for the ark than a tent, and through the prophet Nathan God answers with a promise about David's own line."
+      },
       "stamp": {
         "place": "CITY OF DAVID"
       },
@@ -578,6 +610,10 @@
       },
       "quizzes": ["the-cloud-fills-the-temple-quiz"],
       "reflect": "The ark that had travelled so far finally came to rest. Where in your life do you need God to settle and stay?",
+      "bridge": {
+        "before": "First Chronicles says David gathers gold, bronze and cedar for a house he will not build himself. Second Chronicles puts Solomon's building on Mount Moriah, at the threshing floor David had prepared.",
+        "after": "Solomon prays that no building could hold God, and asks him to hear every prayer turned toward this house, even from exile in a far country."
+      },
       "stamp": {
         "place": "THE TEMPLE"
       },
@@ -647,6 +683,10 @@
       },
       "quizzes": ["where-did-the-ark-go-quiz"],
       "reflect": "Jeremiah said a day would come when no one would miss the ark. What would it mean for you to need God more than any sign of him?",
+      "bridge": {
+        "before": "Kings tells how Solomon turns to other gods in his old age and the kingdom splits in two. Later kings, Ahaz and Manasseh among them, set up other altars in the temple's courts.",
+        "after": "When Babylon strips the temple, Second Kings lists the bronze pillars, the basins and the gold and silver bowls carried off, but never names the ark. Kings and Chronicles do not say what became of it."
+      },
       "stamp": {
         "place": "JERUSALEM"
       },
