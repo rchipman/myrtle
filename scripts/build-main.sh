@@ -27,9 +27,10 @@ fi
 # No known high or critical holes, no new copyleft or unknown licence.
 npm run -s check:deps
 npm run -s check:tests
-# Art and audio up to the media host before the build that points at it
-# (media-to-r2); nothing to do while NEXT_PUBLIC_MEDIA_BASE is empty.
-npm run -s media:sync
+# New art and audio up to the media host before the build that points at it
+# (media-to-r2); nothing to do while NEXT_PUBLIC_MEDIA_BASE is empty. Files
+# the live site already uses are replaced only after every check below.
+npm run -s media:sync -- --new-only
 start=$(date +%s)
 npm run build --silent
 # Keep it fast: no page kind much slower than its baseline (speed plan step 8).
@@ -38,5 +39,7 @@ BUILD_SECONDS=$(($(date +%s) - start)) npm run -s check:speed
 npm run -s check:pages
 # No sideways scroll on a 390px phone (design rules; contrast is in check:pages).
 npm run -s check:design-pages
+# Every check passed: replaced art and audio go up now, and are purged.
+npm run -s media:sync
 echo "$sha" > "$(git rev-parse --git-dir)/myrtle-built"
 echo "build passed for $(git log -1 --format='%h %s' "$sha")"

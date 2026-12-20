@@ -200,6 +200,8 @@ function start(clip: BoardClip) {
     }
   }
   void ctx?.resume();
+  // Web Audio hears a file from another host only if it was asked for with CORS
+  audio.crossOrigin = "anonymous";
   audio.src = mediaUrl(clip.src);
   audio.onended = () => {
     playing = null;

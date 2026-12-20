@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { corsXml, plan } from "./sync-r2.mjs";
+import { ENV_FILES, corsXml, plan } from "./sync-r2.mjs";
 
 describe("media:sync plan", () => {
   it("uploads new and changed files and never deletes", () => {
@@ -18,6 +18,16 @@ describe("media:sync plan", () => {
       changed: ["art/b.webp"],
       onlyRemote: ["art/gone.webp"],
     });
+  });
+
+  it("reads settings in the order next build does", () => {
+    // first to set a name wins (process.loadEnvFile never overwrites)
+    expect(ENV_FILES).toEqual([
+      ".env.production.local",
+      ".env.local",
+      ".env.production",
+      ".env",
+    ]);
   });
 
   it("lets the site read the files from script and by range", () => {

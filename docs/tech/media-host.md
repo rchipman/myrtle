@@ -27,8 +27,11 @@ served from Vercel as before.
 - `.env.production`: the committed setting (public, never a secret).
 - `scripts/media/sync-r2.mjs` and `scripts/media/r2.mjs`: `npm run
   media:sync` uploads new and changed files, purges replaced ones from
-  Cloudflare's cache, never deletes. `scripts/build-main.sh` runs it before
-  the build.
+  Cloudflare's cache, never deletes. `scripts/build-main.sh` runs it twice:
+  `--new-only` before the build (files no live page uses yet), then whole
+  once every check has passed, so a failed release never changes what
+  readers get. Purges still owed after a run that stopped part way are kept
+  in the data root (`media-purge-pending.json`) and sent next time.
 
 ## How it works
 
@@ -55,8 +58,9 @@ served from Vercel as before.
 
 Secrets go in `.env` in the main checkout (git ignores it): `R2_ACCOUNT_ID`,
 `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, and for the purge
-`CF_ZONE_ID`, `CF_API_TOKEN`. Then `npm run media:sync -- --setup` (the
-first upload, about 1 GB), check a file at the host, set
+`CF_ZONE_ID`, `CF_API_TOKEN`. Then `npm run media:sync -- --setup` (CORS
+and the first upload, about 1 GB; it runs with the host still off), check a
+file at the host, set
 `NEXT_PUBLIC_MEDIA_BASE=https://media.myrtlebible.org` in `.env.production`,
 and release as usual. `build:main` refuses to go on if the host is set and
 the keys are missing.
@@ -69,6 +73,9 @@ the keys are missing.
   spines do (`bookshelf.tsx` SPINE_ART).
 - A new kind of file under `public/art` or `public/audio` needs its type in
   `TYPES` in `sync-r2.mjs`, or the sync skips it with a warning.
+- The sync reads its settings in Next.js's order (`ENV_FILES`: the
+  environment, `.env.production.local`, `.env.local`, `.env.production`,
+  `.env`), so it agrees with the build about whether the host is on.
 - To check locally, serve the main checkout's `public/` on
   `http://127.0.0.1:<port>` with CORS and start dev with
   `NEXT_PUBLIC_MEDIA_BASE` set to it (http is allowed for 127.0.0.1 only).

@@ -1,35 +1,59 @@
 #!/usr/bin/env node
 // Uploads public/art and public/audio to the media host's R2 bucket
 // (media-to-r2, 2026-12-20), so the site can serve them from
-// media.myrtlebible.org instead of Vercel. Run by build:main before the
-// build; safe to run any time.
+// media.myrtlebible.org instead of Vercel. build:main runs it twice: with
+// --new-only before the build, then whole once every release check passes.
 //
-//   npm run media:sync              upload what is new or changed
-//   npm run media:sync -- --dry-run say what it would upload, change nothing
-//   npm run media:sync -- --setup   also set the bucket's CORS rules (once)
+//   npm run media:sync               upload what is new or changed, purge
+//                                    the replaced files from the cache
+//   npm run media:sync -- --new-only upload only files the bucket lacks: no
+//                                    file a live page uses changes
+//   npm run media:sync -- --dry-run  say what it would upload, change nothing
+//   npm run media:sync -- --setup    set the bucket's CORS rules and upload,
+//                                    even before the host is switched on
 //
 // A file is uploaded when the bucket lacks it or its MD5 differs from the
 // bucket's ETag; a replaced file is purged from Cloudflare's cache by URL.
+// Purges still owed (a run that stopped part way) are kept in the data root
+// (scripts/art/art-root.mjs) and sent on the next run.
 // Nothing is ever deleted from the bucket: an old page still cached
 // somewhere may ask for a file this checkout no longer has.
 //
-// Settings (from the environment, then .env, then .env.production; secrets
-// only in .env, which git ignores):
-//   NEXT_PUBLIC_MEDIA_BASE   the media host; unset means the host is off and
-//                            there is nothing to do (exit 0)
+// Settings, read as next build reads them (the environment, then
+// .env.production.local, .env.local, .env.production, .env); secrets only in
+// .env, which git ignores:
+//   NEXT_PUBLIC_MEDIA_BASE   the media host; unset means the host is off and,
+//                            without --setup, there is nothing to do (exit 0)
 //   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET
 //   CF_ZONE_ID, CF_API_TOKEN for the cache purge (a purge is skipped, with a
 //                            warning, when they are missing)
 
 import { createHash } from "node:crypto";
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
 import { extname, join, relative } from "node:path";
 import { r2 } from "./r2.mjs";
+import { artRoot } from "../art/art-root.mjs";
 
 const ROOT = new URL("../../", import.meta.url).pathname;
 const DIRS = ["art", "audio"];
 const args = new Set(process.argv.slice(2));
 const dry = args.has("--dry-run");
+const setup = args.has("--setup");
+const newOnly = args.has("--new-only");
+/** Next.js's order for a production build: the first file to set a name wins. */
+export const ENV_FILES = [
+  ".env.production.local",
+  ".env.local",
+  ".env.production",
+  ".env",
+];
 
 /**
  * Names aren't content-hashed (an art pass overwrites a picture in place),
@@ -107,17 +131,37 @@ async function pool(items, n, fn) {
   );
 }
 
-async function purge(urls) {
+/** Purges still owed from an earlier run: keys, kept beside the source art. */
+const PENDING = join(artRoot(), "media-purge-pending.json");
+
+function readPending() {
+  try {
+    return JSON.parse(readFileSync(PENDING, "utf8"));
+  } catch {
+    return [];
+  }
+}
+
+function writePending(keys) {
+  mkdirSync(artRoot(), { recursive: true });
+  writeFileSync(PENDING, JSON.stringify([...new Set(keys)].sort(), null, 1));
+}
+
+/**
+ * Purge these keys' URLs from Cloudflare's cache. True when done (or there
+ * was nothing to do); false when it couldn't, so the keys stay owed.
+ */
+async function purge(base, keys) {
   const { CF_ZONE_ID: zone, CF_API_TOKEN: token } = process.env;
-  if (!urls.length) return;
+  if (!keys.length) return true;
   if (!zone || !token) {
     console.warn(
-      `media:sync: ${urls.length} replaced files not purged (no CF_ZONE_ID or CF_API_TOKEN); browsers and the edge may show the old ones for a day`,
+      `media:sync: ${keys.length} replaced files not purged (no CF_ZONE_ID or CF_API_TOKEN); the edge may show the old ones until it checks again. Kept for the next run.`,
     );
-    return;
+    return false;
   }
   // 30 URLs per call is the limit on every plan.
-  for (let i = 0; i < urls.length; i += 30) {
+  for (let i = 0; i < keys.length; i += 30) {
     const res = await fetch(
       `https://api.cloudflare.com/client/v4/zones/${zone}/purge_cache`,
       {
@@ -126,24 +170,26 @@ async function purge(urls) {
           authorization: `Bearer ${token}`,
           "content-type": "application/json",
         },
-        body: JSON.stringify({ files: urls.slice(i, i + 30) }),
+        body: JSON.stringify({
+          files: keys.slice(i, i + 30).map((k) => `${base}/${k}`),
+        }),
       },
     );
     if (!res.ok)
       throw new Error(
-        `Cloudflare purge: ${res.status} ${(await res.text()).slice(0, 300)}`,
+        `Cloudflare purge: ${res.status} ${(await res.text()).slice(0, 300)} (the keys are kept for the next run)`,
       );
   }
+  return true;
 }
 
 async function main() {
-  // The environment wins; then .env (secrets), then .env.production (the
-  // committed host), as next build reads them.
-  for (const f of [".env", ".env.production"]) {
+  // The environment wins, then the files in Next.js's order.
+  for (const f of ENV_FILES) {
     if (existsSync(join(ROOT, f))) process.loadEnvFile(join(ROOT, f));
   }
   const base = (process.env.NEXT_PUBLIC_MEDIA_BASE ?? "").trim();
-  if (!base) {
+  if (!base && !setup) {
     console.log(
       "media:sync: no media host set (NEXT_PUBLIC_MEDIA_BASE); nothing to upload",
     );
@@ -178,7 +224,7 @@ async function main() {
       return;
     }
     console.error(
-      `media:sync: the media host is on (${base}) but ${missing.join(", ")} ${missing.length > 1 ? "are" : "is"} unset. Add them to .env (never commit them), or the release would point at files that were never uploaded.`,
+      `media:sync: ${base ? `the media host is on (${base}) but ` : ""}${missing.join(", ")} ${missing.length > 1 ? "are" : "is"} unset. Add them to .env (never commit them)${base ? ", or the release would point at files that were never uploaded" : ""}.`,
     );
     process.exit(1);
   }
@@ -188,7 +234,7 @@ async function main() {
     secretKey: env.R2_SECRET_ACCESS_KEY,
     bucket: env.R2_BUCKET,
   });
-  if (args.has("--setup") && !dry) {
+  if (setup && !dry) {
     await bucket.putCors(corsXml());
     console.log("media:sync: CORS rules set");
   }
@@ -196,15 +242,19 @@ async function main() {
   for (const d of DIRS)
     for (const [k, v] of await bucket.list(`${d}/`)) remote.set(k, v);
   const { added, changed, onlyRemote } = plan(local, remote);
-  const todo = [...added, ...changed];
+  const todo = newOnly ? added : [...added, ...changed];
   console.log(
-    `media:sync: ${local.size} files, ${added.length} new, ${changed.length} changed, ${onlyRemote.length} only in the bucket (kept)`,
+    `media:sync${newOnly ? " --new-only" : ""}: ${local.size} files, ${added.length} new, ${changed.length} changed${newOnly && changed.length ? " (left for the run after the checks)" : ""}, ${onlyRemote.length} only in the bucket (kept)`,
   );
   if (dry) {
     for (const k of todo.slice(0, 20)) console.log(`  would upload ${k}`);
     if (todo.length > 20) console.log(`  ...and ${todo.length - 20} more`);
     return;
   }
+  // Owed before a replacement lands, so a run that stops part way still
+  // purges it next time, when its ETag already matches.
+  const owed = base && !newOnly ? [...readPending(), ...changed] : [];
+  if (owed.length) writePending(owed);
   let done = 0;
   await pool(todo, 8, async (key) => {
     const f = files.get(key);
@@ -214,8 +264,11 @@ async function main() {
     });
     if (++done % 250 === 0) console.log(`  ${done} of ${todo.length}`);
   });
-  await purge(changed.map((k) => `${base}/${k}`));
-  console.log(`media:sync: uploaded ${todo.length}, purged ${changed.length}`);
+  const keys = [...new Set(owed)];
+  if (keys.length && (await purge(base, keys))) writePending([]);
+  console.log(
+    `media:sync: uploaded ${todo.length}${keys.length ? `, purged ${keys.length}` : ""}`,
+  );
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
