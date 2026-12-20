@@ -258,6 +258,11 @@ export function atlasWorldEvents(): AtlasWorldEvent[] {
           credit: e.image.credit,
           sourceUrl: e.image.sourceUrl,
           focus: e.image.focus,
+          ...(e.hero?.from === e.image.sourceUrl &&
+            e.hero.checked &&
+            !e.image.swap && {
+              large: { src: e.hero.src, focus: e.hero.focus },
+            }),
           ...swapPart(e.image),
         },
       }),

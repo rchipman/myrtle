@@ -7,6 +7,7 @@
  * recap and places. On phones either one is a sheet over the lower map.
  */
 import { HoverFacts } from "@/components/myrtle/hover-facts";
+import Image from "next/image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { PictureCredit } from "@/components/myrtle/outside-picture";
 import Link from "@/components/myrtle/link";
@@ -753,22 +754,31 @@ export function EventDetail({
       {e.image && (
         // the hover card's picture, larger, at the top of the card
         <figure className="mb-(--space-3)">
-          <ArtSwap img={e.image}>
-            {(pic, paired) => (
-              // eslint-disable-next-line @next/next/no-img-element -- a small local webp, already sized
-              <img
-                src={pic.src}
-                alt={pic.alt}
-                loading={paired ? "lazy" : undefined}
-                className="aspect-[3/2] w-full rounded-lg border border-rule bg-surface-sunken object-cover"
-                style={
-                  pic.focus && {
-                    objectPosition: `${pic.focus[0] * 100}% ${pic.focus[1] * 100}%`,
-                  }
-                }
-              />
-            )}
-          </ArtSwap>
+          <span className="relative block aspect-[3/2] w-full overflow-hidden rounded-lg border border-rule bg-surface-sunken">
+            <ArtSwap img={e.image}>
+              {(pic, paired) => {
+                // the large picture where there is one (world-event-pictures-
+                // sharp): the 320px medallion crop is soft this wide; sized
+                // by next/image, so the card loads a copy its own width
+                const focus = pic.large?.focus ?? pic.focus;
+                return (
+                  <Image
+                    src={pic.large?.src ?? pic.src}
+                    alt={pic.alt}
+                    fill
+                    sizes="(min-width: 768px) 22rem, 100vw"
+                    loading={paired ? "lazy" : undefined}
+                    className="object-cover"
+                    style={
+                      focus && {
+                        objectPosition: `${focus[0] * 100}% ${focus[1] * 100}%`,
+                      }
+                    }
+                  />
+                );
+              }}
+            </ArtSwap>
+          </span>
           <figcaption className="mt-1 type-ui-caption text-ink-muted">
             <PictureCredit img={e.image} />
           </figcaption>

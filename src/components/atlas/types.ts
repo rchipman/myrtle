@@ -100,6 +100,11 @@ export type AtlasWorldEvent = {
     sourceUrl: string;
     /** Where crops should centre (x, y as fractions). */
     focus?: [number, number];
+    /**
+     * The same picture up to 1600px wide (public/art/world/large) with its
+     * checked focus, for the side card's wide frame; never on a swapped one.
+     */
+    large?: { src: string; focus: [number, number] };
     /** An artwork with nudity, and the picture shown when the reader hides it. */
     nudity?: true;
     swap?: SwapFields;
