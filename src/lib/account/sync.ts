@@ -53,7 +53,7 @@ import {
   type SettingsMap,
 } from "./sync-core";
 
-import { setStatus } from "./sync-status";
+import { currentStatus, setStatus, type SyncStatus } from "./sync-status";
 
 /**
  * Wait after a change before saving, so a burst of reading is one write: at
@@ -68,6 +68,10 @@ let again = false;
 let applying = false;
 let restUntil = 0;
 let retry: ReturnType<typeof setTimeout> | undefined;
+/** Bumped on every sign-in and sign-out: a sync from before is dropped. */
+let epoch = 0;
+/** Taking another account's copy failed on this page: sync no more here. */
+let switchFailed = false;
 
 /** Each synced setting's own change event, in this tab. */
 const SETTINGS_EVENTS = [
@@ -75,6 +79,7 @@ const SETTINGS_EVENTS = [
   "myrtle-translation-change",
   "myrtle-theme-change",
   "myrtle-reading-change",
+  "myrtle-narrator-picks-change",
 ];
 
 type Pulled = {
@@ -92,10 +97,13 @@ function readLocal(key: string): string | null {
   }
 }
 
-function writeLocal(key: string, value: string) {
+function writeLocal(key: string, value: string): boolean {
   try {
     localStorage.setItem(key, value);
-  } catch {}
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 /** A stored settings map; null when there is none. */
@@ -161,14 +169,20 @@ function applySettings(merged: SettingsMap, mine: SettingsMap) {
 
 /** One pull, merge and write back; again from the pull when it lost a race. */
 async function syncOnce(): Promise<void> {
-  if (Date.now() < restUntil) return;
+  if (Date.now() < restUntil || switchFailed) return;
   const sb = await supabase();
   const { data: s } = await sb.auth.getSession();
   if (!s.session) return setStatus({ state: "off" });
   const me = s.session.user.id;
+  const began = epoch;
+  // Still the reader this sync began for (another tab may have switched).
+  const same = async () =>
+    epoch === began &&
+    (await sb.auth.getSession()).data.session?.user.id === me;
   setStatus({ state: "syncing" });
   for (let attempt = 0; attempt < 4; attempt++) {
     const pulled = await sb.rpc("pull_progress");
+    if (!(await same())) return;
     if (pulled.error) return failed(pulled.error.message);
     const remote = pulled.data as Pulled;
 
@@ -193,13 +207,21 @@ async function syncOnce(): Promise<void> {
       }
     }
     applying = true;
+    let taken = true;
     try {
-      if (switched) {
-        writeLocal(OTHER_ACCOUNT_KEY, serialize(getProgress()));
-        takeAccountCopy(remoteState);
-      } else if (remote.doc) syncProgress(remoteState);
+      if (switched)
+        // Kept first; and only once both are stored does this browser's
+        // progress count as the new reader's.
+        taken =
+          writeLocal(OTHER_ACCOUNT_KEY, serialize(getProgress())) &&
+          takeAccountCopy(remoteState);
+      else if (remote.doc) syncProgress(remoteState);
     } finally {
       applying = false;
+    }
+    if (!taken) {
+      switchFailed = true;
+      return setStatus({ state: "refused", message: SWITCH_FAILED });
     }
     writeLocal(SYNC_OWNER_KEY, me);
 
@@ -229,6 +251,7 @@ async function syncOnce(): Promise<void> {
       return setStatus({ state: "saved", at: Date.now() });
 
     const { doc, journal } = splitJournal(JSON.parse(here));
+    if (!(await same())) return;
     const pushed = await sb.rpc("push_progress", {
       base_rev: remote.rev,
       doc,
@@ -254,6 +277,9 @@ async function syncOnce(): Promise<void> {
   setStatus({ state: "refused", message: REFUSAL_MESSAGE.stale });
 }
 
+const SWITCH_FAILED =
+  "This browser is too full to keep the last reader's progress apart from yours, so Myrtle won't save here. Your account is unchanged.";
+
 function failed(message: string) {
   const refusal = refusalOf(message);
   if (refusal)
@@ -266,11 +292,11 @@ function failed(message: string) {
   });
 }
 
-/** Syncs now, or once more after the sync already running. */
-export function syncNow(): Promise<void> {
+/** Syncs now, or once more after the sync already running; then where it stands. */
+export function syncNow(): Promise<SyncStatus> {
   if (running) {
     again = true;
-    return running;
+    return running.then(currentStatus);
   }
   running = (async () => {
     try {
@@ -284,7 +310,7 @@ export function syncNow(): Promise<void> {
       running = null;
     }
   })();
-  return running;
+  return running.then(currentStatus);
 }
 
 /**
@@ -334,6 +360,7 @@ export function startSync(): () => void {
     const { data } = sb.auth.onAuthStateChange((event) => {
       // Out of the callback: supabase-js holds its auth lock while it runs,
       // and the sync's getSession would wait on it for ever.
+      if (event === "SIGNED_IN" || event === "SIGNED_OUT") epoch++;
       if (event === "SIGNED_IN") setTimeout(() => void syncNow(), 0);
       if (event === "SIGNED_OUT") setStatus({ state: "off" });
     });

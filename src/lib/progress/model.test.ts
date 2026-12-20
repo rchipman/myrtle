@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import {
   EMPTY_PROGRESS,
   PROGRESS_KEY,
+  PROGRESS_V1_KEY,
   mergeProgress,
   parseImportFile,
   parseStored,
@@ -33,6 +34,7 @@ import {
   recordIdeaRead,
   recordQuizAnswer,
   saveReflection,
+  takeAccountCopy,
 } from "./store";
 
 /**
@@ -659,6 +661,23 @@ describe("import, undo and a full store", () => {
     expect(after.reads).toHaveLength(0);
     expect(data.has(IMPORT_BACKUP_KEY)).toBe(false);
     expect(undoImport()).toBe("none");
+  });
+  it("takes another account's copy whole, the old version 1 key with it (account-sync)", () => {
+    data.set(
+      PROGRESS_V1_KEY,
+      JSON.stringify({
+        v: 1,
+        reads: [
+          { idea: "x", book: "ruth", session: "s", at: 1, day: "1970-01-01" },
+        ],
+      }),
+    );
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    expect(takeAccountCopy({ ...EMPTY_PROGRESS, reads: [READ] })).toBe(true);
+    expect(data.has(PROGRESS_V1_KEY)).toBe(false);
+    _resetStoreForTests();
+    expect(getProgress().answers).toHaveLength(0);
+    expect(getProgress().reads.map((r) => r.idea)).toEqual([READ.idea]);
   });
   it("Undo import outranks a copy that already carried the import (account-sync)", () => {
     recordQuizAnswer({ ...ANSWER, at: 5000 });

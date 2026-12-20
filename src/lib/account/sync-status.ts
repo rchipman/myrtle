@@ -15,6 +15,8 @@ export type SyncStatus =
 let status: SyncStatus = { state: "off" };
 const listeners = new Set<() => void>();
 
+export const currentStatus = (): SyncStatus => status;
+
 export function setStatus(s: SyncStatus) {
   status = s;
   for (const l of listeners) l();

@@ -58,7 +58,7 @@ export function AccountPanel() {
 
   async function run(
     act: () => Promise<{ error: string } | null>,
-    done?: string,
+    done?: string | (() => string),
   ) {
     setBusy(true);
     setMessage(null);
@@ -68,7 +68,11 @@ export function AccountPanel() {
     }));
     setBusy(false);
     if (r) setMessage({ error: true, text: r.error });
-    else if (done) setMessage({ error: false, text: done });
+    else if (done)
+      setMessage({
+        error: false,
+        text: typeof done === "function" ? done() : done,
+      });
     return !r;
   }
 
@@ -91,16 +95,25 @@ export function AccountPanel() {
             provider={onlyService(session.user.app_metadata)}
             busy={busy}
             sync={sync}
-            onSignOut={() =>
-              void run(async () => {
-                // Save what's here to the account first, so nothing waits
-                // on this browser for a reader who signs in next.
-                await import("@/lib/account/sync")
-                  .then((m) => m.syncNow())
-                  .catch(() => {});
-                return signOut();
-              }, "You're signed out on this browser.")
-            }
+            onSignOut={() => {
+              // Save what's here to the account first, so nothing waits on
+              // this browser for a reader who signs in next; say so if it
+              // didn't reach the account.
+              let saved = false;
+              void run(
+                async () => {
+                  saved = await import("@/lib/account/sync")
+                    .then((m) => m.syncNow())
+                    .then((s) => s.state === "saved")
+                    .catch(() => false);
+                  return signOut();
+                },
+                () =>
+                  saved
+                    ? "You're signed out on this browser."
+                    : "You're signed out on this browser. Your newest progress hadn't reached your account yet, so it stays here; sign in again to save it.",
+              );
+            }}
             onDelete={() =>
               run(
                 deleteAccount,

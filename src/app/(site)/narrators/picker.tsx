@@ -53,6 +53,8 @@ export function NarratorPicker({ books }: { books: BookSamples[] }) {
     setPicks(next);
     try {
       localStorage.setItem(KEY, JSON.stringify(next));
+      // Account sync saves the picks (account-sync).
+      window.dispatchEvent(new Event("myrtle-narrator-picks-change"));
     } catch {
       /* private mode: picks last until the page closes */
     }
