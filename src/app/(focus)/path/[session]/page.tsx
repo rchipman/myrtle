@@ -61,6 +61,10 @@ import { stopScript } from "@/lib/content/stop-narration";
 import { pathHref } from "@/lib/path-href";
 import { bodySources, ideaSources } from "@/lib/content/idea-sources";
 import { SourcesList } from "@/components/myrtle/sources-list";
+import { Footnotes } from "@/components/myrtle/footnote";
+import { numberNotes } from "@/lib/content/footnotes";
+import { claimSourceIds } from "@/lib/content/read";
+import { KICKER } from "@/lib/ui";
 import {
   cardFaces,
   factView,
@@ -70,6 +74,7 @@ import {
   journeyStations,
   quizForIdea,
   quizView,
+  sourcesById,
   taggedEntities,
   thenNowViews,
   visibleFacts,
@@ -392,6 +397,19 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // superscript lands on the same screen (inline-sources-phone-fixes).
   const read = (k: (typeof ideas)[number]) =>
     bodySources(k, `${session.id}-${k.id}-read`);
+  // The world paragraph's sources: those of the stop's claims that back it.
+  const worldIds = claimSourceIds(
+    session.claims.filter((c) => c.section === "world"),
+  );
+  const worldSources = sourcesById(worldIds);
+  const world = {
+    sources: worldSources,
+    notes: numberNotes(
+      worldSources.map((s) => s.id),
+      (id) => worldSources.find((s) => s.id === id),
+      `${session.id}-world`,
+    ),
+  };
   const steps: SessionStep[] = [
     {
       id: "where",
@@ -445,6 +463,40 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             <p className="mt-(--space-4) border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
               {session.bridge.before}
             </p>
+          )}
+          {session.world && (
+            // The world around the story, under Where we are (Rob's pick;
+            // path-world-paragraph, mock A): past a hairline, on the card
+            // itself (no-card-in-card), its sources cited and listed.
+            <section
+              aria-labelledby={`${session.id}-world`}
+              className="mt-(--space-5) border-t border-rule pt-(--space-4)"
+            >
+              <h3 id={`${session.id}-world`} className={KICKER}>
+                The world around the story
+              </h3>
+              <div className="mt-(--space-2) prose-myrtle">
+                <p>
+                  {session.world}
+                  <Footnotes
+                    ids={world.sources.map((s) => s.id)}
+                    notes={world.notes}
+                  />
+                </p>
+              </div>
+              {world.sources.length > 0 && (
+                <div className="mt-(--space-4)">
+                  <SourcesList
+                    sources={world.sources}
+                    notes={world.notes}
+                    brief
+                    // a short panel (Rob's pick): the rest fold away, and a
+                    // cite opens the fold to light its row
+                    limit={3}
+                  />
+                </div>
+              )}
+            </section>
           )}
         </>
       ),
