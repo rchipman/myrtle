@@ -104,11 +104,15 @@ export function FinishButton({ href }: { href: string }) {
   );
 }
 
-/** An idea named in the stamp line, linked to its step in the deck. */
+/**
+ * An idea named in the stamp line, linked to its step in the deck. A plain
+ * anchor, as from-deck's "Skip to the reflection": the deck follows
+ * hashchange, which next/link's in-page navigation never fires.
+ */
 const stepLink = (title: string, href: string) => (
-  <Link key={href} href={href} className="link-underline hover:text-ink">
+  <a key={href} href={href} className="link-underline hover:text-ink">
     {title}
-  </Link>
+  </a>
 );
 
 /** "A", "A and B", "A, B and C", as nodes. */
@@ -136,8 +140,10 @@ export function stampLeft(
     k.card && !row.collected.includes(k.id) ? [{ ...k, n: i + 1 }] : [],
   );
   if (toRead.length === 0 && toWin.length === 0) return null;
-  // Every idea left to read has its card left too (the usual case): "read A
-  // and earn its card", "read A and B, and earn their cards", naming each once.
+  // What's left comes first, its step a tap away (mock A): "Read A and win
+  // its card to stamp this stop." Every idea left to read has its card left
+  // too (the usual case), so each is named once: "Read A and B, and win
+  // their cards"; a card alone left: "Win the card for A".
   const unread = new Set(toRead.map((k) => k.id));
   const cardsOfUnread =
     toRead.length > 0 &&
@@ -147,22 +153,21 @@ export function stampLeft(
     : toWin;
   const read = toRead.length > 0 && (
     <>
-      read {andList(toRead.map((k) => stepLink(k.title, `#read-${k.n}`)))}
+      Read {andList(toRead.map((k) => stepLink(k.title, `#read-${k.n}`)))}
       {cardsOfUnread &&
-        (toRead.length === 1 ? " and earn its card" : ", and earn their cards")}
+        (toRead.length === 1 ? " and win its card" : ", and win their cards")}
     </>
   );
   const win = winElse.length > 0 && (
     <>
-      earn the card{winElse.length > 1 ? "s" : ""} for{" "}
+      {read ? ", and win" : "Win"} the card{winElse.length > 1 ? "s" : ""} for{" "}
       {andList(winElse.map((k) => stepLink(k.title, `#check-${k.n}`)))}
     </>
   );
   return (
     <>
-      To stamp this stop, {read}
-      {read && win && ", and "}
-      {win}.
+      {read}
+      {win} to stamp this stop.
     </>
   );
 }
@@ -188,7 +193,7 @@ export function StampLeftLine({
   return (
     <p
       data-stamp-left
-      className="mt-(--space-6) type-ui-caption text-ink-muted"
+      className="mt-(--space-6) type-ui-caption text-pretty text-ink-muted"
     >
       {words}
     </p>

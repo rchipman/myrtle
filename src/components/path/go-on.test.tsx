@@ -26,14 +26,13 @@ describe("stampLeft", () => {
   it("names one idea to read and its card, linked to its read step", () => {
     const one = [ideas[0]];
     expect(html(stampLeft(row(["a"], []), one))).toBe(
-      'To stamp this stop, read <a class="link-underline hover:text-ink" href="#read-1">A promised son</a> and earn its card.',
+      'Read <a href="#read-1" class="link-underline hover:text-ink">A promised son</a> and win its card to stamp this stop.',
     );
   });
 
-  it("links a card still to earn to its check step", () => {
+  it("links a card still to win to its check step", () => {
     const out = html(stampLeft(row([], ["a"]), ideas))!;
-    expect(out).toContain("earn the card for");
-    expect(out).toContain('href="#check-2">The ram</a>');
+    expect(out).toMatch(/^Win the card for .*#check-2.*The ram.* to stamp/);
     expect(out).not.toContain("#read-");
   });
 
@@ -41,15 +40,15 @@ describe("stampLeft", () => {
     const two = ideas.slice(0, 2);
     const out = html(stampLeft(row(["a", "b"], []), two))!;
     expect(out).toMatch(
-      /^To stamp this stop, read .*#read-1.* and .*#read-2.*, and earn their cards\.$/,
+      /^Read .*#read-1.* and .*#read-2.*, and win their cards to stamp this stop\.$/,
     );
     expect(out).not.toContain("#check-");
   });
 
-  it("lists what's left to read and to earn together", () => {
+  it("lists what's left to read and to win together", () => {
     const out = html(stampLeft(row(["b", "c"], ["a"]), ideas))!;
     expect(out).toMatch(
-      /^To stamp this stop, read .*#read-2.*The ram.* and .*#read-3.*No card here.* and earn the card for .*#check-2.*The ram.*\.$/,
+      /^Read .*#read-2.*The ram.* and .*#read-3.*No card here.*, and win the card for .*#check-2.*The ram.* to stamp this stop\.$/,
     );
   });
 });
