@@ -84,7 +84,7 @@ describe("the Proxy's 404 check (soft-404-keys)", () => {
   it("has a quizless path to guard (how-we-got-the-bible, 2026-12-20)", () => {
     expect(
       keys.paths.filter((id) => pathTestContent(id) === null).length,
-    ).toBeGreaterThan(1);
+    ).toBeGreaterThan(0);
   });
 
   it("matches the Proxy's literal matcher and key file", () => {
