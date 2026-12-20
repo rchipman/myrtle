@@ -33,7 +33,10 @@ describe("a deep dive's folio", () => {
       sides: 0,
       gilt: false,
       next: "the-story",
+      // begun, so the shelf says Continue, though no side is drawn
+      begun: true,
     });
+    expect(folioStanding(answered([]), dive).begun).toBe(false);
   });
 
   it("draws a side for each sitting whose questions all have an answer, right or not", () => {

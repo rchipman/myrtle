@@ -17,6 +17,8 @@ import { useId } from "react";
 import type { FolioView } from "@/lib/content/dive-folio";
 import { useProgress } from "@/lib/progress/hooks";
 import { folioStanding, type FolioStanding } from "@/lib/progress/folio";
+import { quizScore } from "@/lib/progress/rules";
+import type { DiveSectionRef } from "@/components/deep-dive/dive-progress";
 import { cn } from "@/lib/cn";
 
 /** Where the reader stands on a dive's folio; null until progress loads. */
@@ -144,12 +146,25 @@ export function DiveFolio({
 /** The dive's award beside its sittings: the kicker, the folio, one caption. */
 export function DiveFolioPanel({
   view,
+  sections,
   className,
 }: {
   view: FolioView;
+  /** The dive's sections, to link the ones with a miss once every sitting is drawn. */
+  sections?: DiveSectionRef[];
   className?: string;
 }) {
+  const progress = useProgress();
   const standing = useFolioStanding(view);
+  const missed =
+    progress && standing?.gilt && !standing.diamond
+      ? (sections ?? [])
+          .map((s) => ({
+            ...s,
+            right: quizScore(progress, view.quiz, s.questions).correct,
+          }))
+          .filter((s) => s.right < s.questions.length)
+      : [];
   const questions = view.sittings.reduce((n, s) => n + s.questions.length, 0);
   return (
     <aside
@@ -174,6 +189,21 @@ export function DiveFolioPanel({
               ? `Every sitting drawn. Get all ${questions} questions right for its diamond; the latest answer counts.`
               : `${standing.done} of ${standing.total} sittings drawn. It gilds when the last is done.`}
       </p>
+      {missed.length > 0 && (
+        <ul className="mt-2 space-y-1 font-ui text-sm">
+          {missed.map((s) => (
+            <li key={s.id}>
+              <a href={s.href ?? `#${s.id}`} className="link-underline">
+                {s.title}
+              </a>
+              <span className="text-ink-muted">
+                {" "}
+                · {s.right} of {s.questions.length} right
+              </span>
+            </li>
+          ))}
+        </ul>
+      )}
     </aside>
   );
 }

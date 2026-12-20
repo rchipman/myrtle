@@ -25,6 +25,8 @@ export type FolioStanding = {
   gilt: boolean;
   /** Every question right: the diamond is gilt. */
   diamond: boolean;
+  /** Any question answered at all, finished sitting or not. */
+  begun: boolean;
   /** The id of the first sitting not yet finished. */
   next?: string;
 };
@@ -53,6 +55,7 @@ export function folioStanding(
     sides: gilt ? 4 : total ? Math.min(3, Math.round((4 * done) / total)) : 0,
     gilt,
     diamond: all.total > 0 && all.correct === all.total,
+    begun: all.answered > 0,
     next: dive.sittings[finished.indexOf(false)]?.id,
   };
 }

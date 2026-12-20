@@ -48,7 +48,7 @@ export function FolioShelf({ folios }: { folios: FolioView[] }) {
         </Link>
       </div>
       <p className="mt-1 font-ui text-sm text-ink-muted">{summary}</p>
-      <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-8 sm:justify-start">
+      <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-8">
         {folios.map((f) => (
           <ShelfFolio key={f.id} view={f} />
         ))}
@@ -60,22 +60,24 @@ export function FolioShelf({ folios }: { folios: FolioView[] }) {
 function ShelfFolio({ view }: { view: FolioView }) {
   const standing = useFolioStanding(view);
   const base = `/deep-dives/${view.id}`;
-  const started = !!standing && standing.done > 0;
+  const started = !!standing?.begun;
   const status = !standing
     ? `${view.sittings.length} sittings`
-    : standing.gilt
-      ? "Finished"
-      : started
-        ? `${standing.done} of ${standing.total} sittings`
-        : `${standing.total} sittings`;
+    : standing.diamond
+      ? "Award earned"
+      : standing.gilt
+        ? "Finished"
+        : started
+          ? `${standing.done} of ${standing.total} sittings`
+          : `${standing.total} sittings`;
   const cta = standing?.gilt ? "Read again" : started ? "Continue" : "Start";
   const href = started && standing?.next ? `${base}/${standing.next}` : base;
   return (
     <li className="flex flex-col items-center">
-      <Link href={base} className="block w-36" tabIndex={-1} aria-hidden>
+      <Link href={base} className="block w-32" tabIndex={-1} aria-hidden>
         <DiveFolio view={view} standing={standing} sizes="112px" small />
       </Link>
-      <span className="mt-3 mb-2 block max-w-36 text-center font-ui text-xs leading-snug">
+      <span className="mt-3 mb-2 block max-w-32 text-center font-ui text-xs leading-snug">
         <span className="block font-medium text-ink">{view.name}</span>
         <span className="block text-ink-muted">{status}</span>
       </span>

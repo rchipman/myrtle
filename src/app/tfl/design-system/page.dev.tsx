@@ -2187,6 +2187,7 @@ function FolioSpecimens() {
     sides: done === n ? 4 : Math.min(3, Math.round((4 * done) / n)),
     gilt: done === n,
     diamond,
+    begun: done > 0,
   });
   const stages = [
     ["Not started", stage(0)],

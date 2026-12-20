@@ -379,7 +379,11 @@ export function DivePage({
           )}
 
           {folio && lastSitting && (
-            <DiveFolioPanel view={folio} className="mt-16" />
+            <DiveFolioPanel
+              view={folio}
+              sections={sectionRefs}
+              className="mt-16"
+            />
           )}
 
           {!folio && award && (!sittings || overview || lastSitting) && (
@@ -408,6 +412,7 @@ export function DivePage({
         </article>
         {folio && overview && (
           <DiveFolioPanel
+            sections={sectionRefs}
             view={folio}
             className="lg:sticky lg:top-8 lg:mt-10 lg:mr-0 lg:self-start"
           />
