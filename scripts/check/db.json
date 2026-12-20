@@ -1,5 +1,5 @@
 {
-  "$comment": "check:db (tfl-kit-db, docs/plans/supabase-check.md). Every table in public is listed here with who may touch it, or the check fails: a new table can't ship without its rules. owner: the column holding the reader's id. reader: what a signed-in reader may do to their own rows directly (anything else, and anything on another reader's rows, must be refused). Functions in public run by a signed-in reader are listed in functions; a visitor (anon) may run none. isolation: steps run as reader a or b (or as the visitor) after both are made, each with the value it must return. queries: what the app runs, timed on a seeded load, none allowed a full scan of a table.",
+  "$comment": "check:db (tfl-kit-db, docs/plans/supabase-check.md). Every table in public is listed here with who may touch it, or the check fails: a new table can't ship without its rules. owner: the column holding the reader's id. reader: what a signed-in reader may do to their own rows directly (anything else, and anything on another reader's rows, must be refused). Functions in public run by a signed-in reader are listed in functions; a visitor (anon) may run only those in visitor (check_invite answers whether one invite code is open, nothing more). isolation: steps run as reader a or b (or as the visitor) after both are made, each with the value it must return. queries: what the app runs, timed on a seeded load, none allowed a full scan of a table.",
   "tables": {
     "accounts": {
       "owner": "id",
@@ -12,7 +12,10 @@
       "why": "only through pull_progress and push_progress, which check the caps and encrypt the journal"
     }
   },
+  "visitor": ["check_invite"],
   "functions": [
+    "check_invite",
+    "claim_invite",
     "delete_my_account",
     "progress_caps",
     "pull_progress",

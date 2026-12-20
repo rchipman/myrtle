@@ -13,6 +13,8 @@
 export const STORED: Record<string, string> = {
   "accounts.id": "a random number that stands for your account",
   "accounts.created_at": "when your account was made",
+  "accounts.invite":
+    "the invite code your account was opened with, if you had one",
   "progress.id": "the same number, tying your progress to your account",
   "progress.doc":
     "your progress: what you read, heard and marked, your highlights, saved echoes, cards, stamps and awards",

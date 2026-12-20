@@ -1,0 +1,119 @@
+"use client";
+/**
+ * The invite's note at the top of the Account section (account-invite-codes,
+ * mock A): a PANEL_INSET note with a ticket. Open: sign-in is open on this
+ * browser, and the sign-in buttons follow as ever. Used up, ended or
+ * unknown: says so plainly in place of the buttons, with a field for
+ * another code built like the email-link field. Shows only after an invite
+ * link was opened here, so a reader who never had one sees none of it.
+ */
+import { useState, type FormEvent } from "react";
+import { Ticket } from "lucide-react";
+import { Button } from "@/components/myrtle/button";
+import { PANEL_INSET } from "@/lib/ui";
+import { cn } from "@/lib/cn";
+import { tryInviteCode, type InviteStatus } from "@/lib/account/invite";
+
+type Closed = Exclude<InviteStatus, "open">;
+
+/** Each closed invite's title and what to do. */
+export const INVITE_CLOSED: Record<Closed, { title: string; text: string }> = {
+  "used-up": {
+    title: "This invite has been used up.",
+    text: "All of its places are taken, so sign-in stays closed on this browser. Everything in Myrtle works without an account. If whoever sent the link has a new code, you can use it here.",
+  },
+  expired: {
+    title: "This invite has ended.",
+    text: "Sign-in stays closed on this browser. Everything in Myrtle works without an account. If whoever sent the link has a new code, you can use it here.",
+  },
+  unknown: {
+    title: "Myrtle doesn't know this invite code.",
+    text: "Check the link you were sent, or ask whoever sent it. Everything in Myrtle works without an account.",
+  },
+};
+
+function Note({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div
+      className={cn(PANEL_INSET, "flex items-start gap-3 px-4 py-3", className)}
+    >
+      <Ticket aria-hidden className="mt-0.5 size-4 shrink-0 text-ink" />
+      {children}
+    </div>
+  );
+}
+
+export function InviteOpenNote() {
+  return (
+    <Note className="mb-4">
+      <p className="text-sm leading-relaxed text-ink">
+        An invite opened sign-in on this browser. To sign in on another device
+        too, open the same link there: it won&rsquo;t use up another place.
+      </p>
+    </Note>
+  );
+}
+
+export function InviteClosedNote({ status }: { status: Closed }) {
+  const [code, setCode] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  const { title, text } = INVITE_CLOSED[status];
+  async function submit(e: FormEvent) {
+    e.preventDefault();
+    setBusy(true);
+    setMessage("");
+    const got = await tryInviteCode(code);
+    setBusy(false);
+    // Open, the section redraws with sign-in; closed, its note changes.
+    if (got === null)
+      setMessage(
+        "Myrtle couldn't reach the sign-in service. Check your connection and try again.",
+      );
+  }
+  return (
+    <>
+      <Note>
+        <div>
+          <p className="text-sm leading-relaxed font-semibold text-ink">
+            {title}
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-ink-muted">{text}</p>
+        </div>
+      </Note>
+      <form onSubmit={submit} className="mt-4" noValidate>
+        <label htmlFor="invite-code" className="type-ui-label-s text-ink-muted">
+          Invite code
+        </label>
+        <div className="mt-1 flex flex-wrap gap-3">
+          <input
+            id="invite-code"
+            type="text"
+            autoComplete="off"
+            autoCapitalize="characters"
+            spellCheck={false}
+            value={code}
+            onChange={(e) => setCode(e.target.value)}
+            className="min-h-11 min-w-0 flex-1 basis-56 rounded-lg border border-rule bg-page px-3 font-ui tracking-[0.08em] text-ink uppercase focus-visible:outline-2 focus-visible:outline-focus"
+          />
+          <Button
+            type="submit"
+            variant="quiet"
+            disabled={busy || code.trim().length < 4}
+          >
+            Use this code
+          </Button>
+        </div>
+      </form>
+      <p role="status" className="mt-2 text-sm">
+        {message}
+      </p>
+    </>
+  );
+}

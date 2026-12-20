@@ -36,6 +36,9 @@ export async function standinDb(): Promise<PGlite> {
 const b64url = (v: unknown) =>
   Buffer.from(JSON.stringify(v)).toString("base64url");
 
+/** The stand-in's secret key, for scripts that act as the project (npm run invite). */
+export const STANDIN_SECRET = "standin-service";
+
 /** A session supabase-js accepts from storage, for reader `id`, a year long. */
 export function standinSession(id: string, email: string) {
   const exp = Math.floor(Date.now() / 1000) + 365 * 86_400;
@@ -95,6 +98,9 @@ export async function serveStandin(port: number) {
     req.on("end", () => {
       void (async () => {
         const sub = subOf(req.headers.authorization);
+        // The stand-in's secret key (npm run invite): Supabase's service_role.
+        const service =
+          req.headers.authorization === `Bearer ${STANDIN_SECRET}`;
         const args = (body ? JSON.parse(body) : {}) as Record<string, unknown>;
         const names = Object.keys(args);
         try {
@@ -104,7 +110,9 @@ export async function serveStandin(port: number) {
                 "insert into auth.users (id) values ($1) on conflict do nothing",
                 [sub],
               );
-            await tx.query(`set local role ${sub ? "authenticated" : "anon"}`);
+            await tx.query(
+              `set local role ${service ? "service_role" : sub ? "authenticated" : "anon"}`,
+            );
             if (sub)
               await tx.query(
                 "select set_config('request.jwt.claim.sub', $1, true)",

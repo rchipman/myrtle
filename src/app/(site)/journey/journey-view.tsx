@@ -102,7 +102,8 @@ import { cn } from "@/lib/cn";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
 import { JourneySkeleton } from "@/components/myrtle/skeletons";
 import { AccountPanel } from "@/components/account/account-panel";
-import { accountsOn, signInAvailable } from "@/lib/account/flag";
+import { accountsOn } from "@/lib/account/flag";
+import { useInvite, useSignInHere } from "@/lib/account/invite";
 import { SESSION_KEY } from "@/lib/account/client";
 import { ACCOUNT_OFFER_KEY, shouldOfferAccount } from "@/lib/account/offer";
 
@@ -165,6 +166,11 @@ export function JourneyView({
     (review || !!section) && (faces || !(!section || section === "cards"));
   const j = extrasIn ? journey : null;
   const name = useReaderName();
+  // The Account section: sign-in open here, or an invite to answer for
+  // (used up or ended says so there) (account-invite-codes).
+  const signInHere = useSignInHere();
+  const invite = useInvite();
+  const showAccount = accountsOn && (signInHere || invite !== null);
   const ready = !!j;
   const settled = useSkeletonDone(ready);
 
@@ -263,7 +269,7 @@ export function JourneyView({
            with a left nav to jump between short sections (one sticky line
            on phones) instead of one long scroll */
         <div className="mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-(--space-5) lg:grid-cols-[11rem_minmax(0,1fr)]">
-          <SettingsNav sections={SETTINGS_SECTIONS} />
+          <SettingsNav sections={settingsSections(showAccount)} />
           <div className="grid max-w-2xl grid-cols-[minmax(0,1fr)] gap-(--space-5)">
             <SettingsPanel id="appearance" title="Appearance">
               <div className="mb-(--space-2)">
@@ -281,7 +287,7 @@ export function JourneyView({
               <ModeSetting />
             </SettingsPanel>
             <YourData data={data!} />
-            {accountsOn && <AccountPanel />}
+            {showAccount && <AccountPanel />}
           </div>
         </div>
       ) : section === "awards" ? (
@@ -322,6 +328,7 @@ function Hub({
   paths: PathInfo[];
   folios: FolioView[];
 }) {
+  const signInHere = useSignInHere();
   const last = lastViewedOnSite(j.progress);
   const byIdea = new Map(faces.map((f) => [f.idea, f]));
   const newest = [...j.cards]
@@ -485,7 +492,7 @@ function Hub({
           icon={Settings2}
           title="Settings"
           detail={
-            accountsOn
+            signInHere
               ? "How you read, your account and your progress file"
               : "How you read, and your progress file"
           }
@@ -582,10 +589,11 @@ function SaveOffer({
   awards: number;
 }) {
   const signedIn = useSignedIn();
+  const signInHere = useSignInHere();
   const show =
     calm &&
     shouldOfferAccount({
-      available: signInAvailable(),
+      available: signInHere,
       signedIn,
       awardsEarned: j.earned.length + awards,
       chaptersRead: j.bible.reduce((n, b) => n + b.chaptersRead, 0),
@@ -1027,15 +1035,18 @@ function downloadProgress() {
 }
 
 /** One group of settings on the Settings page, as a card. */
-const SETTINGS_SECTIONS: Array<[string, string]> = [
-  ["appearance", "Appearance"],
-  ["reading", "Reading"],
-  ["art", "Art"],
-  ["questions", "Questions"],
-  ["your-data", "Your progress file"],
-  // Only while accounts are on (account-signin): off, no entry shows.
-  ...(accountsOn ? [["account", "Account"] as [string, string]] : []),
-];
+function settingsSections(account: boolean): Array<[string, string]> {
+  return [
+    ["appearance", "Appearance"],
+    ["reading", "Reading"],
+    ["art", "Art"],
+    ["questions", "Questions"],
+    ["your-data", "Your progress file"],
+    // Only while sign-in shows here (account-signin, account-invite-codes):
+    // off, no entry shows.
+    ...(account ? [["account", "Account"] as [string, string]] : []),
+  ];
+}
 
 function SettingsPanel({
   id,

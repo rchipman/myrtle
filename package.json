@@ -56,6 +56,7 @@
     "check:deps": "node scripts/tfl-kit/check-deps.mjs",
     "check:tests": "node scripts/tfl-kit/check-tests.mjs",
     "check:db": "tsx scripts/check/db.ts",
+    "invite": "tsx scripts/account/invite.ts",
     "check:path-pictures": "tsx --conditions=react-server scripts/check/path-pictures.ts",
     "check:named-scholars": "tsx scripts/check/named-scholars.ts",
     "check:first-html": "node scripts/check/first-html.mjs",

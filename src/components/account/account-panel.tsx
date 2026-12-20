@@ -26,6 +26,9 @@ import {
   watchSession,
 } from "@/lib/account/client";
 import { onlyService } from "@/lib/account/service";
+import { accountsOpen } from "@/lib/account/flag";
+import { useInvite } from "@/lib/account/invite";
+import { InviteClosedNote, InviteOpenNote } from "./invite-note";
 import {
   syncLine,
   useSyncStatus,
@@ -40,6 +43,9 @@ export function AccountPanel() {
   const [message, setMessage] = useState<Message>(null);
   const [busy, setBusy] = useState(false);
   const sync = useSyncStatus();
+  // While sign-in is invite-only, the invite kept here decides what shows.
+  const kept = useInvite();
+  const invite = accountsOpen ? null : kept;
 
   useEffect(
     () =>
@@ -124,19 +130,24 @@ export function AccountPanel() {
               )
             }
           />
+        ) : invite && invite.status !== "open" ? (
+          <InviteClosedNote status={invite.status} />
         ) : (
-          <SignedOut
-            busy={busy}
-            onGoogle={() => void run(signInWithGoogle)}
-            onFacebook={() => void run(signInWithFacebook)}
-            onApple={() => void run(signInWithApple)}
-            onEmail={(email) =>
-              run(
-                () => sendEmailLink(email),
-                `We sent a sign-in link to ${email.trim()}. Open it in this browser to finish.`,
-              )
-            }
-          />
+          <>
+            {invite && <InviteOpenNote />}
+            <SignedOut
+              busy={busy}
+              onGoogle={() => void run(signInWithGoogle)}
+              onFacebook={() => void run(signInWithFacebook)}
+              onApple={() => void run(signInWithApple)}
+              onEmail={(email) =>
+                run(
+                  () => sendEmailLink(email),
+                  `We sent a sign-in link to ${email.trim()}. Open it in this browser to finish.`,
+                )
+              }
+            />
+          </>
         )}
         <p
           role={message?.error ? "alert" : "status"}
@@ -221,8 +232,8 @@ function SignedOut({
     <>
       <p className="text-sm leading-relaxed text-ink-muted">
         You never need an account: everything in Myrtle works without one.
-        Signing in doesn&apos;t move your progress yet; until it does, Your
-        progress file above carries it to another device.
+        Signed in, your progress, notes and settings follow you to every device
+        you sign in on.
       </p>
       {/* One row of equal pills, stacking on a narrow card: Google filled,
           Facebook outlined beside it, so the page keeps one primary. */}
@@ -280,12 +291,16 @@ function SignedOut({
         </div>
       </form>
       <p className="mt-4 text-sm text-ink-muted">
-        An account keeps your email address and when you signed in, and your
-        name if you use Google or Facebook. Whichever of Google, Facebook or
-        Apple you use learns that you use Myrtle. Your progress stays in this
-        browser.{" "}
+        An account keeps your email address and when your account was made, and
+        your name if you use Google or Facebook. Whichever of Google, Facebook
+        or Apple you use learns that you use Myrtle. Accounts are for readers 13
+        and over.{" "}
         <Link href="/privacy" className="link-underline text-ink">
           How we look after it
+        </Link>{" "}
+        &middot;{" "}
+        <Link href="/terms" className="link-underline text-ink">
+          Terms
         </Link>
       </p>
     </>

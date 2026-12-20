@@ -6,12 +6,12 @@
  *
  *   1. A reader sees only their own rows. Every table in public must be in
  *      scripts/check/db.json, or it fails. A visitor can touch no table and
- *      run no function; reader a can do only what db.json allows to their
+ *      run no function but db.json's visitor list; reader a can do only what db.json allows to their
  *      own rows and nothing to reader b's; the isolation steps run through
  *      the functions; Delete my account leaves no row of a's anywhere.
  *   2. An advisor, as far as one can run here: row-level security on every
  *      table, every security definer function with its search_path set,
- *      no function in public a visitor may run, and every foreign key
+ *      no function in public a visitor may run past that list, and every foreign key
  *      indexed. (Supabase's own advisors, and comparing the live schema
  *      with the migrations, wait for the live project.)
  *   3. The app's queries stay fast: seeded with db.json's readers, each
@@ -48,6 +48,8 @@ const FLOOR_MS = 5;
 type Config = {
   tables: Record<string, { owner: string; reader: string[]; why: string }>;
   functions: string[];
+  /** The functions a visitor may run too (check_invite: is a code open?). */
+  visitor?: string[];
   isolation: Array<{ as: "a" | "b" | "admin"; sql: string; expect: string }>;
   seed: { readers: number; sql: string };
   queries: Record<string, string>;
@@ -290,7 +292,8 @@ async function advisor(db: PGlite) {
       !(f.config ?? []).some((c) => c.startsWith("search_path="))
     )
       fail(`security definer function ${f.name} has no search_path set`);
-    if (f.anon) fail(`a visitor may run ${f.name}()`);
+    if (f.anon && !(cfg.visitor ?? []).includes(f.name))
+      fail(`a visitor may run ${f.name}()`);
     if (f.authed && !cfg.functions.includes(f.name))
       fail(`readers may run ${f.name}(), which db.json doesn't list`);
   }

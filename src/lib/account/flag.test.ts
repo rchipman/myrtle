@@ -15,6 +15,12 @@ describe("the accounts switch", () => {
     expect(accountsConfig({ on: "1", url: URL_, key: KEY })).toEqual({
       url: URL_,
       key: KEY,
+      open: true,
+    });
+    expect(accountsConfig({ on: "invite", url: URL_, key: KEY })).toEqual({
+      url: URL_,
+      key: KEY,
+      open: false,
     });
     expect(accountsConfig({ url: URL_, key: KEY })).toBeNull();
     expect(accountsConfig({ on: "true", url: URL_, key: KEY })).toBeNull();
@@ -33,7 +39,7 @@ describe("the accounts switch", () => {
       accountsConfig({ on: "1", url: `${URL_}/rest/v1/`, key: KEY })?.url,
     ).toBe(URL_);
     expect(accountsConfig({ on: "1", url: "not a url", key: KEY })).toBeNull();
-    expect(accountsOrigin({ url: URL_, key: KEY })).toBe(URL_);
+    expect(accountsOrigin({ url: URL_, key: KEY, open: true })).toBe(URL_);
   });
 });
 
