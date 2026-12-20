@@ -1,0 +1,77 @@
+---
+kind: brief
+summary: Every service that could bill Myrtle, its cap, its alert and who sees it, so a busy month never brings a surprise bill.
+status: current
+---
+
+# No surprise bills: caps and alerts
+
+Every partner that could charge for Myrtle, what stops the bill growing, and
+who hears first. Rob set the rule on 2026-12-20: never be blindsided by a bill
+for thousands of dollars. The answer is a hard cap where the service has one,
+a free plan that stops rather than bills where it doesn't, and every billing
+alert in Rob's email on his phone. Account details (ids, logins) live in the
+company folder's accounts sheet, not here: this repo is public.
+
+## Key facts
+
+- **What:** the cost guard for Myrtle's hosting, media, email, accounts and AI
+  tools.
+- **Who for:** Rob, and any builder adding a service.
+- **Where:** each service's billing page; the accounts sheet in
+  `~/Projects/tfl/product/myrtle/accounts.md`.
+- **Owner:** Rob. A new paid service is his call and gets its line here in the
+  same commit that starts using it.
+
+## Each partner
+
+**Vercel (hosting, image resizing, analytics).** Pro team, shared with
+tinyforestlabs.com. Budget $100 a month on metered spend, emails at 50, 75 and
+100 percent, and production deployments pause at 100 percent (set by Rob
+2026-12-20). Pausing takes every project on the team offline, Myrtle and
+tinyforestlabs.com both, until Rob raises the budget or the month turns. Alerts
+go to the team owner's email. Webhook off (the hub isn't reachable from the
+internet). Revisit the $100 before Lent once media-to-r2 is live and Vercel
+serves only pages; a viral month of pages alone could pass it.
+
+**Cloudflare (DNS and the R2 media bucket, once media-to-r2 is on).** DNS on
+the Free plan, which has no usage bill. R2 charges for storage past its free
+10 GB and for requests past the free monthly counts, never for downloads.
+Myrtle's art, audio and mirrored readings come to about 11 GB, so cents a
+month. R2 has no spend cap: what holds it is media-bot-guard (no embedding from
+other sites, audio rate-limited per visitor) and that downloads are free.
+Billing emails go to the TFL Cloudflare account's email.
+
+**Supabase (accounts, when account-signin is turned on).** Not created yet. When
+the project is made: the spend cap stays on (Supabase's default on paid plans),
+so going past a quota slows or stops the service instead of billing more. The
+free plan has no bill at all but pauses after a week idle; Pro ($25 a month) when
+accounts open to the public. Billing emails to Rob.
+
+**Resend (sign-in emails, through Supabase).** Free plan until volume says
+otherwise: sending stops at the plan's limit, nothing is billed. Moving to a
+paid plan is Rob's call.
+
+**Google AI Studio (Gemini art and narration).** Used from Rob's Mac only, never
+by the site, so readers can't run it up. Batch and Flash only (images never
+Pro). Spend shows in Google Cloud billing on Rob's account; set a budget alert
+there if one isn't on (Google's budgets alert, they don't stop spend).
+
+**GitHub, Zoho Mail, the domains.** GitHub is free for a public repo, Actions
+included. Zoho Mail is on its free plan. myrtlebible.org and .com renew through
+Vercel once a year (next 2027-12-10), billed to the team's card.
+
+**No account, no bill.** openbible.com and archive.org (the readings, until the
+mirror is on), OpenFreeMap (maps), Wikimedia Commons (paintings).
+
+## What it does not cover
+
+- Donations (Ko-fi) are money in, not a bill; they live on the Keep Myrtle free
+  page.
+- If a cap is hit, the site should stay up and read without sound or pictures:
+  that is media-fail-soft (Launch), not built yet.
+
+## Read next
+
+- `docs/tech/media-host.md`: the media host and its guard.
+- `docs/plans/apps-and-accounts.md`: accounts and their cost.
