@@ -1,67 +1,88 @@
-# Deep dives: the format (proposal for Rob)
+---
+kind: plan
+summary: The agreed deep-dive format, set with Rob 2026-12-18; Abraham is built to it and dives 2 to 10 follow it.
+status: agreed
+---
 
-Status: draft for discussion, 9 December 2026. Rob: "a deep dive should take
-some time to get through as the name implies". We set the format together;
-Abraham is the test case. No new dives until it is agreed, and the rebuild waits until the books are done (Rob).
+# Deep dives: the format
 
-The page itself should be a stunning example of a well designed and laid out
-Myrtle page, at the level of the era front doors and book pages (Rob): its
-own hero, a sittings layout, and pictures and maps that carry the story, not a
-long single column.
+**Status:** agreed with Rob, 2026-12-18 (status deep-dive-format). Abraham is
+the first dive built to it (abraham-dive-rebuild, abraham-dive-fixes). Dives 2
+to 10 (deep-dives-top-10) wait on Rob's yes to Abraham. The top-10 list is in
+status.yaml, not here.
 
-A dive is a **visual essay** (Rob, 2026-12-09): it should look great and read
-great, packed with anecdotes, Did you know facts, Then & Now words, pictures,
-references, and quotes, from the Bible or, for someone outside it (a Martin
-Luther dive), from the person's own words. It is broken into parts like a path,
-so the reader doesn't have to finish it in one sitting.
+## Goal
 
-## Where we are
+A dive is the 360 view of one person, place or idea, for the curious reader
+who wants more than the key ideas. Rob: "a deep dive should take some time to
+get through as the name implies", and "interesting and informative for the
+curious reader who wants to learn more, not just a massive text dump no one
+will read".
 
-The Abraham dive has 9 sections, about 920 words in all (about 100 a
-section), 20 questions, a timeline and a world-faiths panel. It reads in about
-10 minutes and mostly repeats the Genesis key ideas. It is a long article, not
-a dive.
+## The format
 
-## What a dive should be
+- **Length.** 45 to 60 minutes in 3 to 4 sittings, each 10 to 17 minutes and
+  its own page (`/deep-dives/<id>/<sitting>`), with an overview at
+  `/deep-dives/<id>`. About 5,000 to 7,000 words in all.
+- **Story shape, like a path, where it fits.** The dive asks one question;
+  each sitting asks its own and ends on a bridge into the next; the last ends
+  on what the evidence shows (schema: `question`, `sittings[].question`,
+  `sittings[].bridge`).
+- **A 360 view.** Other faiths' and traditions' readings are in (Jewish,
+  Christian, Muslim, and others where they belong), each told from its own
+  sources, side by side, never ranked.
+- **Evidence shown, not summed up.** Where a key idea says "scholars debate",
+  the dive lays out the finds and the arguments with a source at each step,
+  and marks how sure we are (`CertaintyBadge`).
+- **Primary sources** in their own blocks: short excerpts of ancient texts.
+- **A visual essay, magazine style.** Each sitting is one long scroll: a
+  full-width opening picture, reading-width text broken by pictures, place
+  photos, maps that open the Atlas, pull quotes, Did you know and Then & Now
+  (in the margin on desktop, inline on a phone). No run of more than about
+  three paragraphs (roughly 250 words) without something to look at, and
+  layouts vary across a sitting: full-bleed picture, picture beside text, a
+  two-column comparison for the readings, a gallery for art through time.
+  The rule is in docs/design-system/RULES.md; validate warns on a bare run.
+- **Interactive pieces where they explain better than words**: a route drawn
+  step by step on the Atlas, a dating slider for the early and late
+  arguments, a family tree that opens, the traditions side by side on one
+  moment, a then-and-now place slider. Each is a reusable dive component with
+  its line in PATTERNS.md (`DiveInsertView`, `DiveDating`, `DiveTree` so far);
+  a new one is Rob's call through a Look.
+- **Pictures.** Lots of them: public-domain art and place photos first, new
+  sketches drawn where a dive needs them (Batch, Flash only), each logged in
+  docs/plans/art-needed.md before it is made.
+- **Short quizzes** along the way (Abraham carries them per section) and a
+  Next at the end of each sitting. Questions test the history and the reading
+  more than recall of the story.
+- **The award** is the dive's folio, below a book's award and above a card
+  (dive-folio-award; its rule in RULES.md).
+- **Not slides.** Slides and decks are paths; a dive is read.
 
-- **Time.** 45 to 60 minutes to read through, or two or three sittings.
-  About 5,000 to 7,000 words, plus the things to look at and listen to.
-- **Sittings, not one page.** Three or four chapters of a dive, each with its own
-  page, its own picture and an end point where the reader can stop. Progress is
-  saved, and the Continue pill picks up the next chapter.
-- **Evidence shown, not summed up.** Where a key idea says "scholars debate the
-  date", the dive lays out the evidence: the Mari and Nuzi tablets, the camels
-  question, the early-date and late-date arguments, with sources at each step.
-- **What only a dive can do.** Angles the books don't cover:
-  - Abraham in Jewish writing (Jubilees, the midrash of the idols), the
-    Qur'an and Islam (Ibrahim, the Kaaba).
-  - How the New Testament reads him (Paul in Romans and Galatians, James,
-    Hebrews 11), side by side.
-  - How art saw him through time: a gallery of 6 to 10 paintings, each with
-    a line of history.
-- **Places for real.** Photos of Ur and Machpelah. The route from Ur to Haran
-  to Canaan drawn on the Atlas, opening inside the dive.
-- **Primary sources.** Short excerpts of ancient texts in their own blocks.
-  For Abraham: a Nuzi adoption tablet, Josephus, Philo, Jubilees.
-- **Harder questions.** Fewer recall questions about the story, more that test
-  the history and the reading. For example, "Which find is often cited for
-  early dates, and what is the objection?"
-- **Narrated.** Watch mode, like the paths: Gemini voice in batch, the
-  narrator introducing quotes and pictures.
+## Open questions
 
-## Proposed shape for Abraham
+- Narration (Watch mode, as on the paths): with the first dives or after?
+  Not decided; no dive is narrated yet. Rob.
 
-1. **The story** (Genesis 11 to 25, read closely, the hard parts included).
-2. **The world** (Ur, Haran, Canaan around 2000 to 1500 BC; the evidence and the dating).
-3. **The readings** (Jewish, Christian and Muslim Abraham; the New Testament's use).
-4. **The legacy** (Hebron today, art through time, "father of many").
+## The feel
 
-Each sitting is 12 to 15 minutes, with its own quiz at the end, and the award
-for the whole dive.
+Touchstones, for feel only (copy none of their layouts or art): Encarta 95, an
+article you explore, with media, maps, sidebars and links to wander off into;
+Motel of the Mysteries, the delight of artifacts examined, labelled diagrams
+and finds with captions; National Geographic, big photography, maps and a
+strong narrative voice. Every page rewards a dip in, and all of it is in
+Myrtle's own look: its type, parchment and ink, the line-and-diamond, the
+sketches. A dive's Look names these three so Rob can check it against them.
 
-## Questions for Rob
+## Abraham, the test
 
-- Is 45 to 60 minutes the right length, or longer?
-- Separate pages for each sitting, or one long page with stopping points?
-- Which subjects come after Abraham? Moses, David, Jerusalem, the Temple, Paul?
-- Should Watch mode come with the first rebuild, or after?
+Four sittings: the story (Genesis 11 to 25, the hard parts left in), the world
+(Ur, Haran and Canaan; the evidence and the dating), the readings (Jewish,
+Christian and Muslim Abraham, and the New Testament's use) and the legacy
+(Hebron today, art through time, "father of many").
+
+## How a dive is written
+
+Opus at medium effort writes; a source and fact review and a fairness review
+check it, and their fixes are verified. Dives ship marked draft (Rob is not the
+scholarly gate).

@@ -166,8 +166,14 @@ export function validate(s, { requestsDir } = {}) {
     }
     if (i.proposal && i.state !== "done" && !i.waitingOn && !i.decision)
       p.push(`${at}: a proposal waits on rob (state: review, waitingOn: rob)`);
-    if ((i.before || i.after) && !i.proposal && i.state !== "done")
-      p.push(`${at}: before and after go with a proposal, or a done item`);
+    if (
+      (i.before || i.after) &&
+      !i.proposal &&
+      !["done", "doing", "review"].includes(i.state)
+    )
+      p.push(
+        `${at}: before and after go with a proposal, an item being built or in review, or a done item`,
+      );
     for (const k of ["before", "after"]) {
       const v = i[k];
       if (v && !v.startsWith("/") && !v.startsWith("http"))
