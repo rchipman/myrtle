@@ -420,6 +420,35 @@ describe("content validator", () => {
       "Photo: Jane Doe, CC BY-SA 4.0",
     ])
       expect(warnings(art(named)).join()).not.toMatch(/names no collection/);
+    // the swap shown when nudity is hidden carries its own credit
+    const files = art("Louvre, Paris. Public domain");
+    const image = files["art/books.json"].books.ruth.hero.image;
+    const swapped = (credit: string) => ({
+      "art/books.json": {
+        books: {
+          ruth: {
+            hero: {
+              brief: "Ruth in the field.",
+              image: {
+                ...image,
+                nudity: true,
+                swap: {
+                  ...image,
+                  src: "/art/books/ruth/hero-swap.webp",
+                  credit,
+                },
+              },
+            },
+          },
+        },
+      },
+    });
+    expect(warnings(swapped("Public domain, cropped")).join()).toMatch(
+      /ruth\.hero\.image\.swap\.credit: .* names no collection/,
+    );
+    expect(
+      warnings(swapped("Louvre, Paris. Public domain, cropped")).join(),
+    ).not.toMatch(/names no collection/);
   });
   describe("pictures with nudity", () => {
     const IMAGE = {

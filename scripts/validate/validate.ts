@@ -354,12 +354,16 @@ export function validate(
       if (!fileExists(img.src))
         err(a.file, `${at}.src`, `image "${img.src}" not found under public/`);
       picture(a.file, at, img);
-      if (namesOnlyLicence(img.credit))
-        warn(
-          a.file,
-          `${at}.credit`,
-          `"${img.credit}" names no collection: add the museum or library that holds it (the Commons file's Institution field)`,
-        );
+      for (const [pic, where] of [
+        [img, at],
+        [img.swap, `${at}.swap`],
+      ] as const)
+        if (pic && namesOnlyLicence(pic.credit))
+          warn(
+            a.file,
+            `${where}.credit`,
+            `"${pic.credit}" names no collection: add the museum or library that holds it (the Commons file's Institution field)`,
+          );
       const prev = bookSrcs.get(img.src);
       if (prev)
         err(
