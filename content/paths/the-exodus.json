@@ -3,6 +3,11 @@
   "title": "The Exodus",
   "summary": "From slavery in Egypt to the edge of the promised land: the burning bush, the Passover, the sea, Sinai, the tabernacle, forty years in the wilderness and Moses' farewell.",
   "kind": "topic",
+  "structure": {
+    "name": "A road with a mountain in the middle",
+    "why": "Exodus brings Israel out of Egypt to Sinai, where the story stays almost a year for the law and the tent. Numbers takes up the march, and Deuteronomy stops at the edge of the land to tell it all again."
+  },
+  "lesson": "As Exodus to Deuteronomy tell it, God hears a people groaning in slavery, brings them out through the sea, and at Sinai gives them his words and a tent to live among them. They make a golden calf there. When they refuse to enter the land, Numbers says that generation will die in the wilderness. Their children are brought to its edge, where an old Moses tells it all again to people who were children or not yet born at Sinai.",
   "scene": "scene-red-sea",
   "sessions": [
     {
@@ -22,6 +27,9 @@
       },
       "quizzes": ["a-new-king-quiz", "drawn-from-the-water-quiz"],
       "reflect": "The midwives feared God more than the king. Where does that kind of courage come from?",
+      "bridge": {
+        "after": "Moses grows up as the son of Pharaoh's daughter. Grown, he goes out to his own people and sees their hard labor, and one day he strikes down an Egyptian who is beating one of them."
+      },
       "minutes": 16,
       "sketch": {
         "src": "/art/paths/sketch/slaves-in-egypt.webp",
@@ -56,6 +64,10 @@
       },
       "quizzes": ["burning-bush-quiz"],
       "reflect": "God tells Moses his name before he sends him. Why might that matter?",
+      "bridge": {
+        "before": "In Midian Moses marries Zipporah and has a son. Years pass, the king of Egypt dies, and Israel still groans under slavery.",
+        "after": "Even after God's answers, Moses asks him to send someone else. God is angry, and names Moses' brother Aaron, who speaks well, to go with him."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/the-burning-bush.webp",
@@ -90,6 +102,10 @@
       },
       "quizzes": ["let-my-people-go-quiz", "passover-lamb-quiz"],
       "reflect": "Jews still keep the Passover as if they themselves came out of Egypt. What story of rescue do you return to?",
+      "bridge": {
+        "before": "Moses and Aaron's first visit to Pharaoh only makes things worse. The slaves must now gather their own straw for the same count of bricks, and their foremen blame Moses.",
+        "after": "Once they are out, God claims every firstborn son and animal as his own, and the people are to buy back their sons."
+      },
       "minutes": 16,
       "sketch": {
         "src": "/art/paths/sketch/the-passover-lamb.webp",
@@ -128,6 +144,10 @@
         "jethros-advice-quiz"
       ],
       "reflect": "Free at last, the people soon miss Egypt. Why is freedom sometimes harder than it looks?",
+      "bridge": {
+        "before": "Exodus says God does not lead them by the short road through Philistine country, so that war will not make them turn back. A cloud leads them by day and a fire by night.",
+        "after": "Jethro goes home to his own land, and the people set out for the mountain where God told Moses they would worship him."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/through-the-sea.webp",
@@ -166,6 +186,10 @@
         "book-of-the-covenant-quiz"
       ],
       "reflect": "Which of the Ten Commandments do you find hardest to keep, and why?",
+      "bridge": {
+        "before": "At Rephidim, Amalek attacks, and Israel wins while Aaron and Hur hold up Moses' tired hands.",
+        "after": "Moses, Aaron, Nadab, Abihu and seventy of Israel's elders go up the mountain, see the God of Israel, and eat and drink there."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/at-the-mountain.webp",
@@ -209,6 +233,10 @@
         "glory-fills-the-tent-quiz"
       ],
       "reflect": "God shows Moses his goodness right after the people's worst failure. What does that say about him?",
+      "bridge": {
+        "before": "Moses leaves Aaron and Hur in charge of the camp and climbs higher, and he is gone a long time.",
+        "after": "Moses sees that all the work on the tent has been done as the LORD commanded, and he blesses the people who made it."
+      },
       "minutes": 24,
       "sketch": {
         "src": "/art/paths/sketch/a-tent-and-a-calf.webp",
@@ -252,6 +280,10 @@
         "strange-fire-quiz"
       ],
       "reflect": "The offerings came in sizes rich and poor could afford. What does that tell you about who is welcome?",
+      "bridge": {
+        "before": "The people are still camped at Sinai, and there they will stay through the whole of Leviticus.",
+        "after": "Nadab and Abihu are carried out of the camp in their tunics, and Aaron and his other sons are told not to leave the entrance of the tent."
+      },
       "minutes": 24,
       "sketch": {
         "src": "/art/paths/sketch/offerings-and-priests.webp",
@@ -289,6 +321,10 @@
         "day-of-atonement-quiz"
       ],
       "reflect": "What would it feel like to hear that every wrong you had done was carried far away?",
+      "bridge": {
+        "before": "Moses is angry that a goat from the sin offering was burned instead of eaten, but Aaron answers him, and Moses is satisfied.",
+        "after": "On that day everyone, Israelite or foreigner, is to go without and do no work. They are to keep it every year."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/the-day-of-atonement.webp",
@@ -322,6 +358,10 @@
         "love-your-neighbor-quiz"
       ],
       "reflect": "Jesus called love your neighbor the second greatest command. Who is the neighbor hardest for you to love?",
+      "bridge": {
+        "before": "Next the LORD tells Moses where animals may be killed and what is to be done with their blood.",
+        "after": "The next chapter sets penalties for the gravest wrongs, among them giving children to Molech, and says again that Israel is set apart from the nations."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/be-holy.webp",
@@ -346,6 +386,10 @@
         "walk-among-you-quiz"
       ],
       "reflect": "The Jubilee was a reset for a whole society. What would you most want reset?",
+      "bridge": {
+        "before": "The priests are held to a stricter standard still, and any animal brought as an offering must be without defect.",
+        "after": "One chapter remains, on paying what was vowed to the LORD and on the tenth that is holy to him. Leviticus closes with the people still at Sinai."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/feasts-and-freedom.webp",
@@ -392,6 +436,10 @@
         "face-to-face-quiz"
       ],
       "reflect": "Israel moved only when the cloud moved. Is there somewhere you are waiting for God's timing?",
+      "bridge": {
+        "before": "The Levites are set apart for God in place of Israel's firstborn, and the people keep the Passover before they leave Sinai.",
+        "after": "The cloud lifts again, and the camp moves on from Hazeroth."
+      },
       "minutes": 28,
       "sketch": {
         "src": "/art/paths/sketch/breaking-camp.webp",
@@ -417,6 +465,10 @@
       },
       "quizzes": ["twelve-spies-quiz", "forty-years-quiz"],
       "reflect": "Ten spies saw giants; two saw God. What makes the difference in what we see?",
+      "bridge": {
+        "before": "Now they camp in the wilderness of Paran, with the land God says he is giving them just ahead.",
+        "after": "Told they will not enter, the people try to go up the next morning anyway, without Moses or the ark, and are beaten back."
+      },
       "minutes": 16,
       "sketch": {
         "src": "/art/paths/sketch/twelve-spies.webp",
@@ -455,6 +507,10 @@
         "the-bronze-snake-quiz"
       ],
       "reflect": "Jesus said he would be lifted up like the bronze snake. What do you think he meant?",
+      "bridge": {
+        "before": "Numbers goes on with laws for when the people come into the land, though this generation will not.",
+        "after": "Numbers tells how Israel marches on, strikes down the kings Sihon and Og, and takes their land east of the Jordan."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/in-the-wilderness.webp",
@@ -489,6 +545,10 @@
       },
       "quizzes": ["balaams-donkey-quiz", "a-star-out-of-jacob-quiz"],
       "reflect": "A donkey saw what a famous prophet missed. When have you missed what was right in front of you?",
+      "bridge": {
+        "before": "On the way, Numbers says, Israel sings to a well its leaders dug in the desert. Deuteronomy recalls that they were told to leave Moab in peace.",
+        "after": "Then at Peor, Israel's men join the women of Moab in worshipping Baal of Peor, and Numbers says the LORD's anger brings a plague that kills twenty-four thousand. Later it says this was Balaam's advice."
+      },
       "minutes": 16,
       "sketch": {
         "src": "/art/paths/sketch/the-seer-and-the-star.webp",
@@ -531,6 +591,10 @@
         "cities-of-refuge-quiz"
       ],
       "reflect": "Moses asked for a shepherd for the people before he thought of himself. Who has shepherded you?",
+      "bridge": {
+        "before": "Phinehas, Aaron's grandson, kills an Israelite man and the Midianite woman he has brought into the camp, and the plague ends. Numbers says God promises him peace and a lasting priesthood.",
+        "after": "Israel fights Midian, and Balaam is among the dead. Reuben, Gad and half of Manasseh ask for land east of the Jordan, promising to cross and fight beside the others first."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/edge-of-the-promise.webp",
@@ -560,6 +624,10 @@
         "alive-here-today-quiz"
       ],
       "reflect": "Moses retold the story so a new generation would know it was theirs too. Which part of your story do you want the next generation to know?",
+      "bridge": {
+        "before": "Numbers ends with its last commands given by the Jordan. Deuteronomy turns from rules to Moses' own speeches.",
+        "after": "God tells Moses to stay with him and hear all the commands Israel is to keep in the land, and Moses begins to teach them."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/remember-the-road.webp",
@@ -599,6 +667,10 @@
         "what-the-lord-asks-quiz"
       ],
       "reflect": "Moses told Israel to keep these words on their hearts and talk about them at home. Which words do you want to keep that close?",
+      "bridge": {
+        "before": "Moses urges them to keep to the way the LORD has commanded, turning neither right nor left, so that they live long in the land.",
+        "after": "Moses tells them the land is not like Egypt, watered by hand, but a land of hills and valleys that drinks the rain, a land the LORD watches over all year."
+      },
       "minutes": 24,
       "sketch": {
         "src": "/art/paths/sketch/hear-o-israel.webp",
@@ -634,6 +706,10 @@
         "two-mountains-quiz"
       ],
       "reflect": "Israel brought its first fruits with a story of what God had done for them. What are you thankful for right now?",
+      "bridge": {
+        "before": "Then come rules for life in the land: one place for sacrifice, which animals may be eaten, and a tithe that feeds the Levite, the foreigner, the orphan and the widow.",
+        "after": "Moses says that in all their forty years their clothes did not wear out. The covenant is renewed, and he says it binds even those who are not there that day."
+      },
       "minutes": 24,
       "sketch": {
         "src": "/art/paths/sketch/laws-for-the-land.webp",
@@ -667,6 +743,10 @@
         "the-view-from-nebo-quiz"
       ],
       "reflect": "Moses saw the promise from far off and trusted it anyway. What promise are you still waiting to see?",
+      "bridge": {
+        "before": "Moses has warned what will come if they turn away, and says that some things belong to God alone, but what they need to live by has been made known to them.",
+        "after": "Deuteronomy ends by saying no prophet since has been like Moses, whom the LORD knew so closely and sent to do such signs in Egypt."
+      },
       "minutes": 20,
       "sketch": {
         "src": "/art/paths/sketch/from-the-mountaintop.webp",
