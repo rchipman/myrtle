@@ -904,6 +904,12 @@ export const EventSheet = z.object({
   figure: z.lazy(() => BookArtImage).optional(),
   /** People with glossary entries it names (person ids), for the side rail. */
   people: z.array(Id).default([]),
+  /**
+   * Names in its text that belong to someone other than the Bible's person
+   * of that name ("Titus" the emperor, "Judah" the kingdom), so validate's
+   * named-people check passes them (elsewhere-bible-links).
+   */
+  notPeople: z.array(z.string()).optional(),
   status: Status,
 });
 export type EventSheet = z.infer<typeof EventSheet>;

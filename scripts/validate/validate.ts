@@ -58,6 +58,7 @@ import { checkCues } from "./cues";
 import { checkPicture, namesOnlyLicence } from "./pictures";
 import { checkSpeech } from "./speech";
 import { citedIds, stripCites } from "../../src/lib/content/footnotes";
+import { namedPeople } from "../../src/lib/content/named-people";
 import {
   outsideBibleHints,
   SESSION_TEXT_FIELDS,
@@ -923,6 +924,14 @@ export function validate(
     const people = new Set(
       content.entities.flatMap((x) => (x.kind === "person" ? [x.id] : [])),
     );
+    const persons = content.entities.flatMap((x) =>
+      x.kind === "person" ? [{ id: x.id, name: x.name }] : [],
+    );
+    const placeNames = new Set(
+      content.entities.flatMap((x) =>
+        x.kind === "place" ? [x.name, ...(x.aliases ?? [])] : [],
+      ),
+    );
     const wiki = new Set(
       content.sources.flatMap((s) =>
         /wikipedia\.org/.test(s.url ?? "") ? [s.id] : [],
@@ -967,6 +976,25 @@ export function validate(
         if (!people.has(id))
           err(s.file, `people.${i}`, `"${id}" is not a person entry`);
       });
+      // the People rail reads only the people list, so everyone the text
+      // names is in it (elsewhere-bible-links)
+      const text = [
+        s.what,
+        s.where,
+        s.who,
+        s.why,
+        ...Object.values(s.sections).flat(),
+      ]
+        .map(stripCites)
+        .join("\n");
+      const others = new Set(s.notPeople ?? []);
+      for (const p of namedPeople(text, persons, placeNames))
+        if (!s.people.includes(p.id) && !others.has(p.name))
+          err(
+            s.file,
+            "people",
+            `the text names ${p.name} ("${p.id}"): add the id to people, or the name to notPeople if it means someone else`,
+          );
     }
   }
 

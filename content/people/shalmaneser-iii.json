@@ -1,0 +1,46 @@
+{
+  "kind": "person",
+  "id": "shalmaneser-iii",
+  "name": "Shalmaneser III",
+  "say": {
+    "respell": "shal-muh-NEE-zer"
+  },
+  "aliases": [],
+  "placeholder": "king-foreign",
+  "summary": "King of Assyria in the days of Ahab and Jehu. The Bible does not name him, but his own monuments name both kings of Israel.",
+  "claims": [
+    {
+      "text": "Shalmaneser III ruled Assyria from 859 to 824 BC, the son of Ashurnasirpal II.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shalmaneser-iii"],
+      "section": "when-where"
+    },
+    {
+      "text": "He spent most of his reign at war, marching west toward the Mediterranean again and again.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-shalmaneser-iii"],
+      "section": "role"
+    },
+    {
+      "text": "In 853 BC he fought a league of kings at Qarqar on the Orontes. His Kurkh Monolith lists Ahab the Israelite among them, with 2,000 chariots.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-battle-of-qarqar",
+        "wikipedia-kurkh-monoliths",
+        "steinmeyer-kurkh-monolith"
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "His Black Obelisk, found at Nimrud in 1846, shows Jehu, or his envoy, bowing before him with tribute: the oldest known picture of an Israelite king.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-black-obelisk-of-shalmaneser-iii"],
+      "section": "outside"
+    }
+  ],
+  "tags": {
+    "people": ["ahab", "jehu"],
+    "places": ["assyria"]
+  },
+  "status": "draft"
+}

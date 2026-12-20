@@ -31,6 +31,11 @@ The main shapes:
   book, chapter and idea art).
 - `content/sources.json` and `content/sources/*.json`: every source, merged
   into one list. A claim or stat names a source by id, and the id must exist.
+- `content/event-sheets/<event id>.json`: a world event's one sheet
+  (`EventSheet`). Its `people` feed the side rail, and validate fails a sheet
+  whose prose names a Bible person not in that list
+  (`src/lib/content/named-people.ts` says which names it can tell apart); a
+  name that means someone else goes in `notPeople`.
 
 ## Evidence rules live in the schema
 
