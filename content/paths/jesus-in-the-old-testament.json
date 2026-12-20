@@ -3,6 +3,11 @@
   "title": "Jesus in the Old Testament",
   "summary": "Sixteen stops through the Old Testament, from the first promise in Eden to the road to Emmaus, where Jesus explained what all the Scriptures said about himself.",
   "kind": "topic",
+  "structure": {
+    "name": "A mystery",
+    "why": "Like the two friends on the road to Emmaus, the reader walks the Scriptures before seeing whom they point to: a promise, a lamb, a prophet, a king, a servant. At the last stop, Luke says, Jesus opened them."
+  },
+  "lesson": "Christians read the Old Testament as leaving room for someone to come. The woman's offspring will crush the serpent. God provides a ram on Moriah and a lamb in Egypt, and bread, water and healing in the desert. Moses looks ahead to a prophet, and David is promised a son. In the psalms and prophets Christians hear a sufferer who ends in praise, a servant wounded for others and a covenant on the heart. At Emmaus, Luke says, Jesus showed two friends that the Scriptures spoke of him.",
   "scene": "scene-empty-tomb",
   "status": "draft",
   "sessions": [
@@ -24,6 +29,9 @@
       },
       "quizzes": ["first-promise-quiz"],
       "reflect": "What does it tell you about God that the first promise comes on the worst day?",
+      "bridge": {
+        "after": "The promise names no one yet, only the woman's offspring and a struck heel. Genesis goes on to follow one family, Abraham's, and then one son on a mountain."
+      },
       "minutes": 10,
       "sketch": {
         "src": "/art/paths/sketch/the-first-promise.webp",
@@ -59,6 +67,10 @@
       },
       "quizzes": ["binding-of-isaac-quiz"],
       "reflect": "Where have you had to trust that God would provide before you could see how?",
+      "bridge": {
+        "before": "In Eden God promised that the woman's offspring would crush the serpent's head and be struck on the heel. Now Genesis follows Abraham's family, and Abraham is told to offer Isaac, the son God's promise rests on.",
+        "after": "God provides a ram in Isaac's place, and Abraham names the place for what the LORD will provide. Isaac had asked where the lamb was, and the story moves on to a night when every Israelite household in Egypt needs one."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/god-will-provide-the-lamb.webp",
@@ -94,6 +106,10 @@
       },
       "quizzes": ["passover-lamb-quiz"],
       "reflect": "Israel told the story every year so their children would ask. What story of God's rescue would you want to pass on?",
+      "bridge": {
+        "before": "On Moriah a ram was offered in a son's place. Now Abraham's descendants are slaves in Egypt, and on the night of the last plague a lamb's blood on each Israelite door keeps the firstborn inside safe.",
+        "after": "The lamb opened the way out of Egypt, but freedom leads first into the desert. There the people will need bread, water and healing, and God gives each."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/the-passover-lamb.webp",
@@ -128,6 +144,10 @@
       },
       "quizzes": ["in-the-wilderness-quiz"],
       "reflect": "Which of the three, bread, water or the lifted serpent, speaks most to where you are now?",
+      "bridge": {
+        "before": "The Passover night set Israel free. Now the freed people are hungry and thirsty in a dry land, and they grumble against Moses and against God.",
+        "after": "Bread, water and the lifted serpent kept a complaining people alive. But at Sinai God had already set out how a sinful people could live near him, and Leviticus gives one day a year for it."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/in-the-wilderness.webp",
@@ -158,6 +178,10 @@
       },
       "quizzes": ["day-of-atonement-quiz"],
       "reflect": "What would it mean for you to believe that what Jesus did was enough, once for all?",
+      "bridge": {
+        "before": "The story steps back to Sinai, where God came to dwell among his people in the tabernacle. The question was how a sinful people could live so near him.",
+        "after": "Hebrews reads the yearly return as a sign that those offerings could never finish their work. Then, at the end of his life, Moses speaks of someone still to come."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/the-day-of-atonement.webp",
@@ -184,6 +208,10 @@
       },
       "quizzes": ["prophet-like-moses-quiz"],
       "reflect": "God promised a prophet to speak his words. How do you listen for them today?",
+      "bridge": {
+        "before": "Priests and sacrifices let Israel come near God. Now Israel is camped on the plains of Moab, and Moses gives his last speeches before they cross the Jordan.",
+        "after": "Deuteronomy's last chapter says Israel never again saw a prophet like Moses, and later readers took the promise as still waiting. The next clue comes through Israel's kings, in a promise God makes to David."
+      },
       "minutes": 10,
       "sketch": {
         "src": "/art/paths/sketch/a-prophet-like-moses.webp",
@@ -219,6 +247,10 @@
       },
       "quizzes": ["davids-son-quiz"],
       "reflect": "David's plan was turned into God's bigger promise. When has God answered you with something better than you asked?",
+      "bridge": {
+        "before": "Moses promised a prophet. Generations later Israel has a king, and David, settled in Jerusalem with rest from his enemies, wants to build a house for God.",
+        "after": "The promise kept Israel looking to David's line. Many psalms carry David's name, and some pray from very dark places, where the New Testament hears the one God would set on David's throne."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/davids-son-on-davids-throne.webp",
@@ -254,6 +286,10 @@
       },
       "quizzes": ["forsaken-and-pierced-quiz"],
       "reflect": "Psalm 22 shows it is right to bring even a cry of abandonment to God. What would you bring him today?",
+      "bridge": {
+        "before": "God promised David a son whose throne would last. Now a psalm with David's name over it speaks from the other side of power: mocked, surrounded and close to death.",
+        "after": "The cry turns to praise before the psalm is over. Another psalm with David's name over it seats a king at God's right hand, then swears he is a priest as well."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/forsaken-and-pierced.webp",
@@ -302,6 +338,10 @@
       },
       "quizzes": ["priest-and-king-quiz"],
       "reflect": "A king rules for you, a priest stands before God for you. Which do you need more today?",
+      "bridge": {
+        "before": "Psalm 22 ended in praise. Psalm 110 opens with a puzzle: the LORD speaks to someone the psalmist calls his lord.",
+        "after": "A king and a priest in one is a puzzle the psalm leaves unsolved. The prophets take the clues further, starting with Isaiah and a sign for a frightened king."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/priest-and-king.webp",
@@ -328,6 +368,10 @@
       },
       "quizzes": ["sign-of-immanuel-quiz"],
       "reflect": "Isaiah's sign came to a king who refused to ask for one. Where do you need to hear “God with us” right now?",
+      "bridge": {
+        "before": "The psalms crowned a king who is also a priest. Now Isaiah goes out to Ahaz, a king of David's house, who is afraid of two enemy kings.",
+        "after": "Isaiah keeps looking ahead. Later in the book God speaks of a servant, and the last of the servant's songs is the darkest."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/immanuel-and-bethlehem.webp",
@@ -367,6 +411,10 @@
       },
       "quizzes": ["suffering-servant-quiz"],
       "reflect": "Read Isaiah 53:4-6 slowly. Which line do you most need to hear about yourself?",
+      "bridge": {
+        "before": "Isaiah promised a child called God with us. The songs in Isaiah's later chapters speak of someone else: a servant chosen by God, and yet rejected.",
+        "after": "Christians have long read this song as a picture of the cross; many Jewish readers hear Israel itself as the servant. Next, as Jerusalem nears its fall, Jeremiah looks ahead to a new covenant."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/the-suffering-servant.webp",
@@ -393,6 +441,10 @@
       },
       "quizzes": ["new-covenant-quiz"],
       "reflect": "What is the difference between a law on stone and a law written on your heart?",
+      "bridge": {
+        "before": "Isaiah's servant carried the sins of others. Now Babylon is the power over Judah, and Jeremiah, who has warned for years that Jerusalem will fall, speaks of what God will do after.",
+        "after": "Jeremiah's covenant was promised to Israel and Judah. In Babylon, Daniel has a vision of a different kind."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/the-new-covenant.webp",
@@ -423,6 +475,10 @@
       },
       "quizzes": ["one-like-a-son-of-man-quiz"],
       "reflect": "Daniel saw beasts rise and fall. What helps you remember whose kingdom lasts?",
+      "bridge": {
+        "before": "Jeremiah had promised a new covenant. Now Daniel, an exile in Babylon, dreams of four beasts from the sea and of a court that sits to judge them.",
+        "after": "In the Gospels Jesus calls himself the Son of Man more than by any other title, and many hear Daniel's vision behind it; some readers take Daniel's figure as God's faithful people. The next clue steps back to an earlier prophet, Jonah, sent to Nineveh."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/one-like-a-son-of-man.webp",
@@ -473,6 +529,10 @@
       },
       "quizzes": ["three-days-in-the-fish-quiz"],
       "reflect": "Jonah was angry that God spared his enemies. Is there anyone you would rather God didn't forgive?",
+      "bridge": {
+        "before": "Daniel saw a kingdom given over every people. Jonah, a prophet 2 Kings places in the days of Jeroboam II, shows God's mercy reaching one of those peoples: Nineveh, the great city of Assyria.",
+        "after": "Matthew has Jesus tie Jonah's three days to his own burial and rising. The last prophet on this path speaks after the exile, to the people back in Jerusalem."
+      },
       "minutes": 10,
       "sketch": {
         "src": "/art/paths/sketch/three-days-in-the-fish.webp",
@@ -508,6 +568,10 @@
       },
       "quizzes": ["king-on-a-donkey-quiz"],
       "reflect": "Jesus came humble, not as a warrior. What does that tell you about the kind of king he is?",
+      "bridge": {
+        "before": "Jonah came back from the deep and preached to an enemy city. Now the exiles are home and rebuilding, and Zechariah tells Jerusalem to rejoice: its king is on his way.",
+        "after": "In the Gospels, the king who rode in humble was crucified within the week. Luke's last scene begins on the Sunday after."
+      },
       "minutes": 11,
       "sketch": {
         "src": "/art/paths/sketch/hosanna.webp",
@@ -542,6 +606,10 @@
       },
       "quizzes": ["beginning-with-moses-quiz"],
       "reflect": "Of all the stops on this road, which one made your heart burn, and why?",
+      "bridge": {
+        "before": "The clues ran from Eden to a king on a donkey, and in the Gospels that king has been crucified. Two of his followers leave Jerusalem, sure their hope is over.",
+        "after": "They knew him when he broke the bread, and hurried back to Jerusalem that same night. Luke names no passages: the stops on this path are some of the places Christians have looked."
+      },
       "minutes": 12,
       "sketch": {
         "src": "/art/paths/sketch/the-road-to-emmaus.webp",
