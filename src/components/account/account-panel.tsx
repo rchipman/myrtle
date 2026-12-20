@@ -24,6 +24,7 @@ import {
   signOut,
   watchSession,
 } from "@/lib/account/client";
+import { onlyService } from "@/lib/account/service";
 
 type Message = { error: boolean; text: string } | null;
 
@@ -80,7 +81,7 @@ export function AccountPanel() {
         ) : session ? (
           <SignedIn
             email={session.user.email}
-            provider={session.user.app_metadata.provider}
+            provider={onlyService(session.user.app_metadata)}
             busy={busy}
             onSignOut={() =>
               void run(signOut, "You're signed out on this browser.")

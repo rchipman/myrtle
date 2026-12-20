@@ -60,7 +60,7 @@ const SECTIONS: LegalSection[] = [
         {
           heading: "If you choose to sign in",
           body: [
-            "Signing in is never needed. If you choose to, Myrtle keeps your account with Supabase, which stores your email address and when you signed in. Signing in with Google tells Google that you use Myrtle and gives us your name and email address from it. Signing in with Facebook does the same with Meta: Meta learns that you use Myrtle, and we receive only your name and email address (your public profile and email, nothing else); no Facebook or Meta code runs on Myrtle's pages. A sign-in link by email is sent through Resend, which sees your email address to deliver it.",
+            "Signing in is never needed. If you choose to, Myrtle keeps your account with Supabase, which stores your email address and when you signed in. Signing in with Google tells Google that you use Myrtle and gives us your name and email address from it. Signing in with Facebook does the same with Meta: Meta learns that you use Myrtle and gives us what you allow, your public profile (your name, profile picture and a number that identifies you to Myrtle alone) and your email address, which Supabase keeps with your account. We ask for nothing else, and no Facebook or Meta code runs on Myrtle's pages. A sign-in link by email is sent through Resend, which sees your email address to deliver it.",
             "Delete my account, in Settings under Account, removes your account and everything it keeps at once. Signing out leaves your progress in this browser as it is.",
           ],
         },
