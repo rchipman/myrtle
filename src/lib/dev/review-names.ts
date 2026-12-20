@@ -46,5 +46,11 @@ export function pageName(path = "/") {
     const words = m[1].replace(/-/g, " ");
     return `the ${words.charAt(0).toUpperCase()}${words.slice(1)} stop`;
   }
+  // a deep dive: /deep-dives/abraham → the Abraham deep dive
+  m = p.match(/^\/deep-dives\/([a-z0-9-]+)$/);
+  if (m) {
+    const words = m[1].replace(/-/g, " ");
+    return `the ${words.charAt(0).toUpperCase()}${words.slice(1)} deep dive`;
+  }
   return p;
 }

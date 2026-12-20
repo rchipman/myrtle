@@ -273,5 +273,31 @@
         "the-exodus": 4
       }
     }
+  },
+  {
+    "name": "abraham-folio-half",
+    "group": "Deep dives",
+    "shows": "Abraham's deep dive two sittings in: two sides of the folio drawn, two dotted",
+    "path": "/deep-dives/abraham",
+    "recipe": { "mode": "explorer", "days": 2, "dives": { "abraham": 18 } }
+  },
+  {
+    "name": "abraham-folio-drawn",
+    "group": "Deep dives",
+    "shows": "Every sitting of Abraham's dive finished with two answers wrong: the folio gilt, its diamond still open",
+    "path": "/deep-dives/abraham",
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "dives": { "abraham": "all" },
+      "diveMisses": { "abraham": 2 }
+    }
+  },
+  {
+    "name": "abraham-folio-earned",
+    "group": "Deep dives",
+    "shows": "Every question in Abraham's dive right: the folio gilt with its diamond, Friend of God earned",
+    "path": "/deep-dives/abraham",
+    "recipe": { "mode": "explorer", "days": 3, "dives": { "abraham": "all" } }
   }
 ]

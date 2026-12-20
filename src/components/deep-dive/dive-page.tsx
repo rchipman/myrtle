@@ -5,6 +5,11 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { DiveArtFigure } from "@/components/deep-dive/dive-art";
 import {
+  DiveFolioPanel,
+  FolioLine,
+  SittingFinished,
+} from "@/components/deep-dive/dive-folio";
+import {
   DiveFinish,
   DiveProgressLine,
   SectionTick,
@@ -18,6 +23,7 @@ import { getPortrait } from "@/lib/art";
 import { formatRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import type { Source } from "@/lib/content/schema";
+import { diveFolio } from "@/lib/content/dive-folio";
 import {
   diveQuizId,
   getContent,
@@ -82,6 +88,10 @@ export function DivePage({
   const award = journeyAwards().find(
     (a) => a.rule.type === "deep-dive-complete" && a.rule.dive === dive.id,
   );
+  // a dive in sittings earns a folio, one side drawn per sitting finished;
+  // one without keeps the finish panel at its foot
+  const folio = diveFolio(dive);
+  const lastSitting = !!sittings && sittingIx === sittings.length - 1;
   const sectionRefs = dive.sections.map((s) => {
     // a section on another sitting's page is linked there, not as an anchor
     const home = sittings?.find((x) => x.sections.includes(s.id));
@@ -170,190 +180,209 @@ export function DivePage({
         className="mt-6 max-w-5xl"
       />
 
-      <article className="max-w-3xl">
-        <ReadingSurface>
-          <header
-            className={
-              portrait
-                ? "flex flex-col items-start gap-x-6 gap-y-3 sm:flex-row"
-                : "mt-8"
-            }
-          >
-            {portrait && (
-              <span className="relative z-10 -mt-14 ml-2 grid aspect-square shrink-0 place-items-center rounded-full bg-page p-1.5 shadow-md sm:-mt-16 md:ml-6">
-                <Portrait id={portrait} size={112} preload />
-              </span>
-            )}
-            <div className="mt-4 w-full min-w-0 flex-1 sm:mt-6">
-              <p className={KICKER_ROW}>
-                <span>
-                  Deep dive · {KIND_LABEL[kind]}
-                  {sitting &&
-                    ` · Sitting ${sittingIx + 1} of ${sittings!.length} · ${sitting.minutes} minutes`}
+      <div
+        className={
+          folio && overview
+            ? "grid gap-(--space-7) lg:grid-cols-[minmax(0,48rem)_minmax(0,1fr)]"
+            : undefined
+        }
+      >
+        <article className="max-w-3xl">
+          <ReadingSurface>
+            <header
+              className={
+                portrait
+                  ? "flex flex-col items-start gap-x-6 gap-y-3 sm:flex-row"
+                  : "mt-8"
+              }
+            >
+              {portrait && (
+                <span className="relative z-10 -mt-14 ml-2 grid aspect-square shrink-0 place-items-center rounded-full bg-page p-1.5 shadow-md sm:-mt-16 md:ml-6">
+                  <Portrait id={portrait} size={112} preload />
                 </span>
-              </p>
-              <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
-                {sitting ? sitting.title : subject.name}
-              </h1>
-              {(subject.say || subject.original) && (
-                <p className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
-                  {subject.say && (
-                    <SayName name={subject.name} say={subject.say} />
-                  )}
-                  {subject.original && (
-                    <OriginalName original={subject.original} />
-                  )}
+              )}
+              <div className="mt-4 w-full min-w-0 flex-1 sm:mt-6">
+                <p className={KICKER_ROW}>
+                  <span>
+                    Deep dive · {KIND_LABEL[kind]}
+                    {sitting &&
+                      ` · Sitting ${sittingIx + 1} of ${sittings!.length} · ${sitting.minutes} minutes`}
+                  </span>
                 </p>
-              )}
-              <p className="mt-3 font-sans text-base text-ink-muted">
-                {sitting ? sitting.question : dive.dek}
-              </p>
-              {overview && dive.question && (
-                <p className="mt-3 font-read text-read-1 leading-read italic">
-                  {dive.question}
+                <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
+                  {sitting ? sitting.title : subject.name}
+                </h1>
+                {(subject.say || subject.original) && (
+                  <p className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+                    {subject.say && (
+                      <SayName name={subject.name} say={subject.say} />
+                    )}
+                    {subject.original && (
+                      <OriginalName original={subject.original} />
+                    )}
+                  </p>
+                )}
+                <p className="mt-3 font-sans text-base text-ink-muted">
+                  {sitting ? sitting.question : dive.dek}
                 </p>
-              )}
-              {award && (
-                <DiveProgressLine
-                  quiz={quiz}
-                  questions={sectionRefs.flatMap((s) => s.questions)}
-                  award={award.title}
-                />
-              )}
-            </div>
-          </header>
+                {overview && dive.question && (
+                  <p className="mt-3 font-read text-read-1 leading-read italic">
+                    {dive.question}
+                  </p>
+                )}
+                {folio ? (
+                  <FolioLine view={folio} />
+                ) : (
+                  award && (
+                    <DiveProgressLine
+                      quiz={quiz}
+                      questions={sectionRefs.flatMap((s) => s.questions)}
+                      award={award.title}
+                    />
+                  )
+                )}
+              </div>
+            </header>
 
-          {overview && (
-            <nav aria-labelledby="dive-sittings" className="mt-8">
-              <h2 id="dive-sittings" className="type-ui-heading text-ink">
-                {sittings!.length} sittings
-              </h2>
-              <ol className="mt-3 space-y-4">
-                {sittings!.map((si, i) => {
-                  const qs = si.sections.flatMap(
-                    (id) =>
-                      sectionRefs.find((r) => r.id === id)?.questions ?? [],
-                  );
-                  return (
-                    <li key={si.id}>
-                      <Link
-                        href={`${base}/${si.id}`}
-                        className="grid gap-4 rounded-lg border border-rule bg-surface p-3 hover:shadow-lift sm:grid-cols-[14rem_1fr]"
-                      >
-                        <DiveArtFigure
-                          art={si.hero}
-                          shape="card"
-                          className="[&_figcaption]:hidden"
-                        />
-                        <span className="block font-ui">
-                          <span className="block text-xs text-ink-muted">
-                            Sitting {i + 1} · {si.minutes} minutes
+            {overview && (
+              <nav aria-labelledby="dive-sittings" className="mt-8">
+                <h2 id="dive-sittings" className="type-ui-heading text-ink">
+                  {sittings!.length} sittings
+                </h2>
+                <ol className="mt-3 space-y-4">
+                  {sittings!.map((si, i) => {
+                    const qs = si.sections.flatMap(
+                      (id) =>
+                        sectionRefs.find((r) => r.id === id)?.questions ?? [],
+                    );
+                    return (
+                      <li key={si.id}>
+                        <Link
+                          href={`${base}/${si.id}`}
+                          className="grid gap-4 rounded-lg border border-rule bg-surface p-3 hover:shadow-lift sm:grid-cols-[14rem_1fr]"
+                        >
+                          <DiveArtFigure
+                            art={si.hero}
+                            shape="card"
+                            className="[&_figcaption]:hidden"
+                          />
+                          <span className="block font-ui">
+                            <span className="block text-xs text-ink-muted">
+                              Sitting {i + 1} · {si.minutes} minutes
+                              {folio && (
+                                <SittingFinished view={folio} sitting={si.id} />
+                              )}
+                            </span>
+                            <span className="mt-1 flex items-center gap-2 font-read text-xl leading-tight font-medium">
+                              {si.title}
+                              {!folio && (
+                                <SectionTick quiz={quiz} questions={qs} />
+                              )}
+                            </span>
+                            <span className="mt-1 block text-sm text-ink-muted">
+                              {si.bridge}
+                            </span>
                           </span>
-                          <span className="mt-1 flex items-center gap-2 font-read text-xl leading-tight font-medium">
-                            {si.title}
-                            <SectionTick quiz={quiz} questions={qs} />
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </nav>
+            )}
+
+            {!overview && (
+              <nav aria-labelledby="dive-contents" className="mt-8">
+                <h2 id="dive-contents" className="type-ui-heading text-ink">
+                  {sitting ? "In this sitting" : "In this deep dive"}
+                </h2>
+                <ol className="mt-3 divide-y divide-rule border-y border-rule">
+                  {shown.map((s) => {
+                    const i = dive.sections.indexOf(s);
+                    const lens = LENS[s.lens];
+                    return (
+                      <li key={s.id}>
+                        <a
+                          href={`#${s.id}`}
+                          className="flex items-center gap-3 py-2.5 font-ui hover:bg-surface"
+                        >
+                          <span className="w-5 text-right text-sm text-ink-muted tabular-nums">
+                            {i + 1}
                           </span>
-                          <span className="mt-1 block text-sm text-ink-muted">
-                            {si.bridge}
+                          <lens.icon
+                            aria-hidden
+                            className="size-4 shrink-0 text-ink-muted"
+                          />
+                          <span className="min-w-0 flex-1">
+                            <span className="block text-base leading-snug">
+                              {s.title}
+                            </span>
+                            <span className="block text-xs text-ink-muted">
+                              {lens.label}
+                            </span>
                           </span>
-                        </span>
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ol>
+                          <SectionTick
+                            quiz={quiz}
+                            questions={sectionRefs[i].questions}
+                          />
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </nav>
+            )}
+          </ReadingSurface>
+
+          {shown.map((s, n) => (
+            <DiveSection
+              key={s.id}
+              diveId={dive.id}
+              quiz={quiz}
+              section={s}
+              number={dive.sections.indexOf(s) + 1}
+              body={bodies[n]}
+              sources={allSources}
+            />
+          ))}
+
+          {sitting && (
+            <nav
+              aria-label="Sittings"
+              className="mt-14 border-t border-rule pt-6 font-ui"
+            >
+              <p className="text-sm text-ink-muted">{sitting.bridge}</p>
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                {sittingIx > 0 ? (
+                  <Link
+                    href={`${base}/${sittings![sittingIx - 1].id}`}
+                    className="link-underline"
+                  >
+                    Back: {sittings![sittingIx - 1].title}
+                  </Link>
+                ) : (
+                  <Link href={base} className="link-underline">
+                    All sittings
+                  </Link>
+                )}
+                {sittingIx < sittings!.length - 1 && (
+                  <Link
+                    href={`${base}/${sittings![sittingIx + 1].id}`}
+                    className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-page"
+                  >
+                    Next: {sittings![sittingIx + 1].title}
+                    <ArrowRight aria-hidden className="size-4" />
+                  </Link>
+                )}
+              </div>
             </nav>
           )}
 
-          {!overview && (
-            <nav aria-labelledby="dive-contents" className="mt-8">
-              <h2 id="dive-contents" className="type-ui-heading text-ink">
-                {sitting ? "In this sitting" : "In this deep dive"}
-              </h2>
-              <ol className="mt-3 divide-y divide-rule border-y border-rule">
-                {shown.map((s) => {
-                  const i = dive.sections.indexOf(s);
-                  const lens = LENS[s.lens];
-                  return (
-                    <li key={s.id}>
-                      <a
-                        href={`#${s.id}`}
-                        className="flex items-center gap-3 py-2.5 font-ui hover:bg-surface"
-                      >
-                        <span className="w-5 text-right text-sm text-ink-muted tabular-nums">
-                          {i + 1}
-                        </span>
-                        <lens.icon
-                          aria-hidden
-                          className="size-4 shrink-0 text-ink-muted"
-                        />
-                        <span className="min-w-0 flex-1">
-                          <span className="block text-base leading-snug">
-                            {s.title}
-                          </span>
-                          <span className="block text-xs text-ink-muted">
-                            {lens.label}
-                          </span>
-                        </span>
-                        <SectionTick
-                          quiz={quiz}
-                          questions={sectionRefs[i].questions}
-                        />
-                      </a>
-                    </li>
-                  );
-                })}
-              </ol>
-            </nav>
+          {folio && lastSitting && (
+            <DiveFolioPanel view={folio} className="mt-16" />
           )}
-        </ReadingSurface>
 
-        {shown.map((s, n) => (
-          <DiveSection
-            key={s.id}
-            diveId={dive.id}
-            quiz={quiz}
-            section={s}
-            number={dive.sections.indexOf(s) + 1}
-            body={bodies[n]}
-            sources={allSources}
-          />
-        ))}
-
-        {sitting && (
-          <nav
-            aria-label="Sittings"
-            className="mt-14 border-t border-rule pt-6 font-ui"
-          >
-            <p className="text-sm text-ink-muted">{sitting.bridge}</p>
-            <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-              {sittingIx > 0 ? (
-                <Link
-                  href={`${base}/${sittings![sittingIx - 1].id}`}
-                  className="link-underline"
-                >
-                  Back: {sittings![sittingIx - 1].title}
-                </Link>
-              ) : (
-                <Link href={base} className="link-underline">
-                  All sittings
-                </Link>
-              )}
-              {sittingIx < sittings!.length - 1 && (
-                <Link
-                  href={`${base}/${sittings![sittingIx + 1].id}`}
-                  className="inline-flex items-center gap-2 rounded-md bg-ink px-4 py-2 text-page"
-                >
-                  Next: {sittings![sittingIx + 1].title}
-                  <ArrowRight aria-hidden className="size-4" />
-                </Link>
-              )}
-            </div>
-          </nav>
-        )}
-
-        {award &&
-          (!sittings || overview || sittingIx === sittings.length - 1) && (
+          {!folio && award && (!sittings || overview || lastSitting) && (
             <div className="mt-16">
               <DiveFinish
                 quiz={quiz}
@@ -376,7 +405,14 @@ export function DivePage({
               />
             </div>
           )}
-      </article>
+        </article>
+        {folio && overview && (
+          <DiveFolioPanel
+            view={folio}
+            className="lg:sticky lg:top-8 lg:mt-10 lg:mr-0 lg:self-start"
+          />
+        )}
+      </div>
     </div>
   );
 }

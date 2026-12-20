@@ -90,6 +90,10 @@ export type Recipe = {
   paths?: Record<string, Amount>;
   /** The path test passed at this tier (a Scholar's seal on a finished passport). */
   pathTest?: Record<string, Tier>;
+  /** Deep-dive questions answered, in the dive's order, by dive id: all right but the first `diveMisses`. */
+  dives?: Record<string, Amount>;
+  /** Of those, how many of the first are answered wrong (a finished folio without its diamond). */
+  diveMisses?: Record<string, number>;
   /** Leave what was reached uncelebrated, so the celebrations play. Default: all seen. */
   celebrate?: boolean;
 };
@@ -215,6 +219,13 @@ export function buildRecipe(
     for (const [i, c] of firstN(book(id).chapters ?? [], n).entries())
       for (const [k, q] of c.questions.entries())
         answer({ quiz: c.quiz, q, book: id, correct: i % 2 === 0 || k > 0 });
+  for (const [id, n] of Object.entries(recipe.dives ?? {})) {
+    const d = catalog.dives?.find((x) => x.id === id);
+    if (!d) throw new Error(`review preset: no deep dive "${id}"`);
+    const missed = recipe.diveMisses?.[id] ?? 0;
+    for (const [k, q] of firstN(d.questions, n).entries())
+      answer({ quiz: d.quiz, q, dive: id, correct: k >= missed });
+  }
   for (const id of recipe.reflect ?? [])
     events.push((t) =>
       s.reflections.push({

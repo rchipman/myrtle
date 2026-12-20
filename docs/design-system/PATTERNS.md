@@ -48,6 +48,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **A path, stop by stop**: `PathBoard` (path/path-board.tsx), each stop a `StepStamp` (path/step-stamp.tsx) in a frame from the award family. Pages: /path, /paths/[path]. Specimen: #path-board.
 - **One step of a path**: `SessionSteps` (path/session-steps.tsx) inside `FocusCard`, its sources in `SourcesSheet`. Pages: /path/[session]. Specimen: #path-step.
 - **Moving to the next stop**: Reflect's `GoOnButton` (path/go-on.tsx) slides the deck down and hands off to `PathJourney`, which travels the marker with a `Letterbox` and slides the next deck up (src/lib/path-travel.ts carries the hand-off). Pages: /path/[session], /paths/[path]. Specimen: #path-step.
+- **A deep dive as a folio**: `DiveFolio` (deep-dive/dive-folio.tsx), the page whose vine border draws a side per sitting finished; `DiveFolioPanel` beside a dive's sittings, `FolioShelf` (deep-dive/folio-shelf.tsx) on My Journey. Where the reader stands comes from `folioStanding` (src/lib/progress/folio.ts). Pages: /deep-dives/[id], /journey. Specimen: #deep-dive-pages.
 - **A path as a passport**: the passport `Cover` (passport/flip-passport.tsx), `PassportCard` (progress/journey-row.tsx) on My Journey. Pages: /journey, /paths. Specimen: #passports.
 
 ### Sources and evidence

@@ -103,7 +103,9 @@ import {
   PassportSpecimen,
   ScreenSpecimen,
 } from "./journey-specimens";
-import { journeyStations } from "@/lib/content/site-content";
+import { journeyStations, visibleDive } from "@/lib/content/site-content";
+import { DiveFolio } from "@/components/deep-dive/dive-folio";
+import { diveFolio } from "@/lib/content/dive-folio";
 
 export const metadata: Metadata = {
   title: "Design system",
@@ -353,6 +355,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "keep",
     "Every path a passport, every step a stamp.",
   ],
+  [
+    "folios",
+    "Folios",
+    "keep",
+    "Every deep dive a folio, every sitting a side.",
+  ],
   ["decks", "Decks", "keep", "A book's cards, bundled behind its back."],
   [
     "awards",
@@ -516,6 +524,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
       "books",
       "book-covers",
       "passports",
+      "folios",
       "decks",
       "cards",
       "awards",
@@ -2050,6 +2059,14 @@ export default function DesignPage() {
           </Section>
 
           <Section
+            id="folios"
+            title="Folios"
+            note="DiveFolio: a deep dive's award. Each sitting finished draws one side of the vine border, the rest dotted; every sitting finished gilds it; every question right fills the diamond. Here Abraham at each stage: not started, 2 of 4, every sitting finished, every question right."
+          >
+            <FolioSpecimens />
+          </Section>
+
+          <Section
             id="decks"
             title="Decks"
             note="DeckShelf: each book's cards bundled behind its card back (the book's painting), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
@@ -2154,6 +2171,40 @@ export default function DesignPage() {
         </div>
       </div>
     </main>
+  );
+}
+
+/** Abraham's folio at each stage, drawn from a made-up standing. */
+function FolioSpecimens() {
+  const dive = visibleDive("abraham");
+  const view = dive && diveFolio(dive);
+  if (!view) return null;
+  const n = view.sittings.length;
+  const stage = (done: number, diamond = false) => ({
+    finished: view.sittings.map((_, i) => i < done),
+    done,
+    total: n,
+    sides: done === n ? 4 : Math.min(3, Math.round((4 * done) / n)),
+    gilt: done === n,
+    diamond,
+  });
+  const stages = [
+    ["Not started", stage(0)],
+    ["2 of 4 sittings", stage(2)],
+    ["Every sitting finished", stage(n)],
+    ["Every question right", stage(n, true)],
+  ] as const;
+  return (
+    <ul className="grid max-w-4xl grid-cols-2 gap-x-4 gap-y-6 md:grid-cols-4 md:gap-x-8">
+      {stages.map(([label, standing]) => (
+        <li key={label}>
+          <DiveFolio view={view} standing={standing} sizes="200px" />
+          <p className="mt-2 text-center font-ui text-sm text-ink-muted">
+            {label}
+          </p>
+        </li>
+      ))}
+    </ul>
   );
 }
 
