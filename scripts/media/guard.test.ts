@@ -16,8 +16,10 @@ describe("media guard rules", () => {
 
   it("limits audio per visitor within the Free plan's window, not art", () => {
     const r = rules.http_ratelimit;
-    expect(r.expression).toContain('"/audio/"');
-    expect(r.expression).not.toContain("/art/");
+    // the Free plan lets a rate limit read the path only
+    expect(r.expression).toBe(
+      '(starts_with(http.request.uri.path, "/audio/"))',
+    );
     expect(r.ratelimit).toMatchObject({
       characteristics: ["ip.src", "cf.colo.id"],
       period: 10,
@@ -56,6 +58,10 @@ describe("media guard rules", () => {
     expect(
       mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://mac.example.ts.net/" }),
     ).toContain("https://mac.example.ts.net");
+    // as a browser writes it, or the exact matches miss it
+    expect(
+      mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://Review.Example.org:443" }),
+    ).toContain("https://review.example.org");
     expect(() =>
       mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://x.org/path" }),
     ).toThrow();

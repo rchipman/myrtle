@@ -77,7 +77,11 @@ rules on the Cloudflare zone, scoped to the media host and named
   blocked. An empty Referer passes, since Vercel's resizer sends none.
 - Audio is rate-limited per visitor: 120 requests in 10 seconds from one
   address (the Free plan's only window) blocks it for 10 seconds. Art is
-  left out, since the resizer's few addresses fetch for every reader.
+  left out, since the resizer's few addresses fetch for every reader. The
+  Free plan lets a rate limit read only the path, so it matches `/audio/`
+  zone-wide; that is the media host alone while myrtlebible.org and www
+  stay DNS-only (grey cloud). Proxying them would put the site's own
+  `/audio/` redirects under it too.
 
 Bot Fight Mode stays off: on the Free plan nothing can exempt the resizer
 from its challenge. The token needs Zone WAF Edit as well as Cache Purge.

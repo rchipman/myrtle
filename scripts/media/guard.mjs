@@ -51,7 +51,10 @@ export function guardRules(host, origins) {
     },
     http_ratelimit: {
       description: `${TAG} audio per visitor`,
-      expression: `(http.host eq ${quote(host)} and starts_with(http.request.uri.path, "/audio/"))`,
+      // The Free plan lets a rate limit read the path only, not the host.
+      // Zone-wide is still the media host alone: myrtlebible.org and www
+      // are DNS-only (grey cloud), so their traffic never passes Cloudflare.
+      expression: `(starts_with(http.request.uri.path, "/audio/"))`,
       action: "block",
       enabled: true,
       ratelimit: {
@@ -104,7 +107,7 @@ async function api(method, path, body) {
     },
     body: body ? JSON.stringify(body) : undefined,
   });
-  const json = await res.json().catch(() => ({}));
+  const json = await res.json().catch(() => null);
   return { status: res.status, json };
 }
 
@@ -134,14 +137,23 @@ async function main() {
     const got = await api("GET", path);
     if (got.status !== 200 && got.status !== 404)
       throw new Error(
-        `${phase}: ${got.status} ${JSON.stringify(got.json.errors ?? got.json)}`,
+        `${phase}: ${got.status} ${JSON.stringify(got.json?.errors ?? got.json)}`,
       );
-    const put = await api("PUT", path, {
-      rules: merge(got.json.result?.rules, rule),
-    });
+    // The PUT replaces the whole phase: start empty only when Cloudflare says
+    // the phase has no ruleset, never from a reply that didn't read.
+    const before = got.status === 404 ? [] : got.json?.result?.rules;
+    if (got.status === 200 && !Array.isArray(before ?? []))
+      throw new Error(
+        `${phase}: the current rules didn't read; nothing changed`,
+      );
+    if (got.status === 200 && !got.json?.result)
+      throw new Error(
+        `${phase}: the current rules didn't read; nothing changed`,
+      );
+    const put = await api("PUT", path, { rules: merge(before, rule) });
     if (put.status !== 200)
       throw new Error(
-        `${phase}: ${put.status} ${JSON.stringify(put.json.errors ?? put.json)}`,
+        `${phase}: ${put.status} ${JSON.stringify(put.json?.errors ?? put.json)}`,
       );
     console.log(`media:guard: ${rule.description} on ${host}`);
   }

@@ -15,11 +15,31 @@ export const SITE_ORIGINS = [
 export function mediaOrigins(env = process.env) {
   const extra = (env.MEDIA_EXTRA_ORIGINS ?? "")
     .split(",")
-    .map((s) => s.trim().replace(/\/+$/, ""))
-    .filter(Boolean);
-  for (const o of extra) {
-    if (!/^https?:\/\/[a-z0-9.:-]+$/i.test(o))
-      throw new Error(`MEDIA_EXTRA_ORIGINS: ${o} is not an origin`);
-  }
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .map(canonical);
   return [...new Set([...SITE_ORIGINS, ...extra])];
+}
+
+/**
+ * An origin as a browser writes it (lower case, no default port), since the
+ * Referer prefix and the CORS match are exact; anything more is refused.
+ */
+function canonical(s) {
+  let u;
+  try {
+    u = new URL(s);
+  } catch {
+    throw new Error(`MEDIA_EXTRA_ORIGINS: ${s} is not an origin`);
+  }
+  if (
+    !["http:", "https:"].includes(u.protocol) ||
+    u.username ||
+    u.password ||
+    u.search ||
+    u.hash ||
+    (u.pathname !== "/" && u.pathname !== "")
+  )
+    throw new Error(`MEDIA_EXTRA_ORIGINS: ${s} is not an origin`);
+  return u.origin;
 }
