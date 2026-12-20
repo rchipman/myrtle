@@ -72,6 +72,8 @@ export function PrintInParchment() {
     return () => {
       window.removeEventListener("beforeprint", before);
       window.removeEventListener("afterprint", after);
+      // leaving the page mid-print still gives the reader's theme back
+      after();
     };
   }, []);
   return null;
