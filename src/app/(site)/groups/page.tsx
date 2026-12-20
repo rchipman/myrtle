@@ -16,7 +16,7 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 import { KICKER, PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { LEGAL_LINK } from "../legal-page";
-import { CopyLink, PrintButton } from "./copy-link";
+import { CopyLink, PrintButton, PrintInParchment } from "./copy-link";
 
 const YEAR = 2027;
 const HREF = "/groups";
@@ -105,6 +105,10 @@ export default function Page() {
     .reduce((n, w) => n + w.stops.length, 0);
   const sideStops = path.sideStops.map((s) => s.title);
   const opener = byId.get("in-the-beginning")?.sketch;
+  const stops = weeks.flatMap((w) => w.stops);
+  const perStop = Math.round(
+    stops.reduce((n, s) => n + s.session.minutes, 0) / (stops.length || 1),
+  );
 
   return (
     <article
@@ -149,7 +153,6 @@ export default function Page() {
                   Start The Whole Story
                 </ButtonLink>
                 <CopyLink url={`${SITE_URL}${HREF}`} />
-                <PrintButton />
               </div>
               <p className="font-ui text-sm text-ink-muted">
                 Send your group this page:{" "}
@@ -217,6 +220,7 @@ export default function Page() {
           Easter Sunday, {dayMonth(easter)}. Each week is one part of the path;
           it slows down near the end so the cross falls in Holy Week.
         </p>
+        <PrintButton />
         <ol className="border-b border-rule">
           {weeks.map((w) => {
             const minutes = w.stops.reduce((n, s) => n + s.session.minutes, 0);
@@ -302,6 +306,7 @@ export default function Page() {
         </Link>{" "}
         says how every page is checked.
       </p>
+      <PrintInParchment />
       {/* the handout's foot: who made it and where the path is */}
       <p className="hidden font-ui text-xs text-ink-muted print:block">
         Myrtle, free with no sign-up:{" "}
@@ -309,8 +314,8 @@ export default function Page() {
           {SITE_URL.replace(/^https:\/\//, "")}
           {HREF}
         </span>
-        . Each stop is about 10 minutes; your place is kept on your own phone or
-        computer.
+        . Each stop is about {perStop} minutes; your place is kept on your own
+        phone or computer.
       </p>
     </article>
   );
