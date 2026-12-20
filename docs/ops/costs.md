@@ -31,15 +31,23 @@ tinyforestlabs.com. Budget $100 a month on metered spend, emails at 50, 75 and
 2026-12-20). Pausing takes every project on the team offline, Myrtle and
 tinyforestlabs.com both, until Rob raises the budget or the month turns. Alerts
 go to the team owner's email. Webhook off (the hub isn't reachable from the
-internet). Revisit the $100 before Lent once media-to-r2 is live and Vercel
-serves only pages; a viral month of pages alone could pass it.
+internet). Revisit the $100 before Lent once media-to-r2 is live. Vercel then
+serves pages and the resized pictures (its resizer still fetches each original
+from R2 and delivers the AVIF and WebP copies, billed per resize and per GB),
+but no audio and no originals; a viral month of pages and pictures could pass
+it.
 
 **Cloudflare (DNS and the R2 media bucket, once media-to-r2 is on).** DNS on
 the Free plan, which has no usage bill. R2 charges for storage past its free
 10 GB and for requests past the free monthly counts, never for downloads.
 Myrtle's art, audio and mirrored readings come to about 11 GB, so cents a
-month. R2 has no spend cap: what holds it is media-bot-guard (no embedding from
-other sites, audio rate-limited per visitor) and that downloads are free.
+month. R2 has no spend cap: what holds it is that downloads are free and
+media-bot-guard, which has two gaps worth knowing. Its rate limit covers
+`/audio/` only, not `/readings/` (the mirrored Bible readings) or art, and its
+embedding rule lets a request with no Referer through (Vercel's resizer sends
+none), so a bot calling the host directly is held only by the free monthly
+request counts and then by R2's per-million-request price. Watch R2's request
+count in the Cloudflare dashboard after Lent's first week.
 Billing emails go to the TFL Cloudflare account's email.
 
 **Supabase (accounts, when account-signin is turned on).** Not created yet. When
