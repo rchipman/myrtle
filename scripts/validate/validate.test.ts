@@ -391,6 +391,36 @@ describe("content validator", () => {
     expect(errs).toMatch(/must cite at least one passage/);
     expect(errs).toMatch(/must match the file name/);
   });
+  it("warns on a book picture whose credit names no collection", () => {
+    const art = (credit: string) => ({
+      "art/books.json": {
+        books: {
+          ruth: {
+            hero: {
+              brief: "Ruth in the field.",
+              image: {
+                src: "/art/books/ruth/hero.webp",
+                alt: "Reapers in a field.",
+                title: "Nicolas Poussin, Summer (Ruth and Boaz)",
+                credit,
+                sourceUrl: "https://commons.wikimedia.org/wiki/File:X.jpg",
+                status: "draft",
+              },
+            },
+          },
+        },
+      },
+    });
+    for (const bare of ["Public domain", "Public domain (CC0), cropped"])
+      expect(warnings(art(bare)).join()).toMatch(
+        /ruth\.hero\.image\.credit: .* names no collection/,
+      );
+    for (const named of [
+      "Louvre, Paris. Public domain",
+      "Photo: Jane Doe, CC BY-SA 4.0",
+    ])
+      expect(warnings(art(named)).join()).not.toMatch(/names no collection/);
+  });
   describe("pictures with nudity", () => {
     const IMAGE = {
       src: "/art/ideas/mark/cranach-children.webp",

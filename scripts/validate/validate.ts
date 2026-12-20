@@ -55,7 +55,7 @@ import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
 import { ERAS } from "../../src/lib/story";
 import { checkCues } from "./cues";
-import { checkPicture } from "./pictures";
+import { checkPicture, namesOnlyLicence } from "./pictures";
 import { checkSpeech } from "./speech";
 import { citedIds, stripCites } from "../../src/lib/content/footnotes";
 import {
@@ -354,6 +354,12 @@ export function validate(
       if (!fileExists(img.src))
         err(a.file, `${at}.src`, `image "${img.src}" not found under public/`);
       picture(a.file, at, img);
+      if (namesOnlyLicence(img.credit))
+        warn(
+          a.file,
+          `${at}.credit`,
+          `"${img.credit}" names no collection: add the museum or library that holds it (the Commons file's Institution field)`,
+        );
       const prev = bookSrcs.get(img.src);
       if (prev)
         err(

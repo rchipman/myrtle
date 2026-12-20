@@ -15,6 +15,19 @@ const CLOSED = /\bCC BY(?:-SA)?-(?:NC|ND)\b|\bCC BY-NC|all rights reserved/i;
 
 export type PictureProblem = { path: string; message: string };
 
+/**
+ * A credit that names only its licence ("Public domain", "CC0, cropped"),
+ * with no collection, artist or photographer. /how-we-built-this promises
+ * historical art is credited to its collection beside the picture.
+ */
+export function namesOnlyLicence(credit: string): boolean {
+  const rest = credit
+    .replace(new RegExp(OPEN.source, "gi"), "")
+    .replace(/via Wikimedia Commons|cropped|detail|\d+(?:\.\d+)?/gi, "")
+    .replace(/[\s(),.;:-]/g, "");
+  return rest === "";
+}
+
 function licence(
   img: { credit: string; sourceUrl: string },
   at: string,
