@@ -103,8 +103,11 @@ export function AccountPanel() {
               void run(
                 async () => {
                   saved = await import("@/lib/account/sync")
-                    .then((m) => m.syncNow())
-                    .then((s) => s.state === "saved")
+                    .then((m) =>
+                      m
+                        .syncNow()
+                        .then((s) => s.state === "saved" && !m.unsaved()),
+                    )
                     .catch(() => false);
                   return signOut();
                 },

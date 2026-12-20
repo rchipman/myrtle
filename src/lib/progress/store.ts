@@ -717,12 +717,19 @@ export function takeAccountCopy(incoming: ProgressState): boolean {
   if (!hasWindow()) return false;
   // The version 1 key is the last reader's too: it would merge back in on
   // the next load. The caller has kept a copy of it all.
+  let v1: string | null = null;
   try {
+    v1 = localStorage.getItem(PROGRESS_V1_KEY);
     localStorage.removeItem(PROGRESS_V1_KEY);
   } catch {}
   v1Merged = false;
   v1Folded = null;
-  return write(normalize(incoming));
+  if (write(normalize(incoming))) return true;
+  // Not stored: put the version 1 value back, so nothing of it is lost.
+  try {
+    if (v1 !== null) localStorage.setItem(PROGRESS_V1_KEY, v1);
+  } catch {}
+  return false;
 }
 
 /** Everything this browser has stored, as a downloadable JSON file's text. */

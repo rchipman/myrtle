@@ -72,6 +72,11 @@ let retry: ReturnType<typeof setTimeout> | undefined;
 let epoch = 0;
 /** Taking another account's copy failed on this page: sync no more here. */
 let switchFailed = false;
+/** A change came in since the last sync took its copy of this browser's. */
+let dirty = false;
+
+/** Whether a change here hasn't been taken into a sync yet (for Sign out). */
+export const unsaved = () => dirty;
 
 /** Each synced setting's own change event, in this tab. */
 const SETTINGS_EVENTS = [
@@ -243,6 +248,7 @@ async function syncOnce(): Promise<void> {
     }
     writeLocal(SETTINGS_EDITED_KEY, "{}");
 
+    dirty = false;
     const here = serialize(getProgress());
     if (
       canonical(JSON.parse(here)) === remoteRaw &&
@@ -258,6 +264,7 @@ async function syncOnce(): Promise<void> {
       journal,
       settings: merged,
     });
+    if (!(await same())) return;
     if (pushed.error) {
       if (refusalOf(pushed.error.message) === "stale") continue;
       return failed(pushed.error.message);
@@ -323,7 +330,9 @@ export function startSync(): () => void {
   // every few seconds (listening time) would otherwise never save. It reads
   // what's here when it runs, so later changes go with it.
   const later = () => {
-    if (applying || timer !== undefined) return;
+    if (applying) return;
+    dirty = true;
+    if (timer !== undefined) return;
     timer = setTimeout(() => {
       timer = undefined;
       void syncNow();
