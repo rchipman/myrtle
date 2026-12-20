@@ -78,7 +78,9 @@ async function main() {
   const dry = argv.includes("--dry-run");
   if (
     argv.includes("--if-on") &&
-    process.env.NEXT_PUBLIC_READINGS_MIRROR !== "1"
+    // on as src/lib/media.ts has it: the switch and a media host
+    (process.env.NEXT_PUBLIC_READINGS_MIRROR !== "1" ||
+      !(process.env.NEXT_PUBLIC_MEDIA_BASE ?? "").trim())
   ) {
     console.log(
       "media:mirror-readings: the readings mirror is off; nothing to do",
