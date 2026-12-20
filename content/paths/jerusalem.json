@@ -4,6 +4,11 @@
   "summary": "Nine stops from Melchizedek's Salem to the new Jerusalem: Moriah, David's capture, Solomon's temple, Sennacherib's siege, the fall, Nehemiah's wall, the cleared temple court and the city John sees.",
   "kind": "entity",
   "follows": "place",
+  "structure": {
+    "name": "A journey across time",
+    "why": "One city through the whole story: the Salem of a priest-king, as many read it, then David's capital, Solomon's temple, spared, burned, rebuilt, and seen at last in John's vision. The thread is the house where God puts his name."
+  },
+  "lesson": "Jerusalem's story is the story of a house for God. A priest-king blesses Abram at Salem, which many take to be Jerusalem. David later takes the city, and the cloud fills Solomon's temple. The city is spared from Assyria and burned by Babylon, and its people rebuild the wall stretch by stretch. Jesus clears its temple for all nations and weeps over it. And in John's vision the city comes down from heaven with no temple at all, because God and the Lamb are its temple.",
   "scene": "scene-door-paths",
   "sessions": [
     {
@@ -25,6 +30,9 @@
       },
       "quizzes": ["a-priest-like-melchizedek-quiz"],
       "reflect": "Melchizedek blessed Abram and asked for nothing. When has someone's blessing reached you before you had earned it?",
+      "bridge": {
+        "after": "Salem appears once, as the town of a priest who blesses, and the story moves on. Abraham's later climb, with his son and the wood for an offering, is to a mountain in the land of Moriah."
+      },
       "stamp": {
         "place": "SALEM"
       },
@@ -87,6 +95,10 @@
       },
       "quizzes": ["binding-of-isaac-quiz", "a-house-on-moriah-quiz"],
       "reflect": "A place of the hardest test became a place of worship. Where has a place of loss in your life become somewhere you now go to pray?",
+      "bridge": {
+        "before": "Melchizedek met Abram with bread, wine and a blessing. Now God sends Abraham up a mountain in the land of Moriah, with the son he loves.",
+        "after": "In Chronicles, Solomon will build on a hill called Moriah one day. But first the city must become Israel's, and the Jebusites still live there."
+      },
       "stamp": {
         "place": "MORIAH"
       },
@@ -143,6 +155,10 @@
       },
       "quizzes": ["city-of-david-quiz"],
       "reflect": "David took a city the tribes had never held and made it the centre for everyone. What place or group has been left out that you could help belong?",
+      "bridge": {
+        "before": "Joshua and Judges both say Judah and Benjamin could not drive the Jebusites out of Jerusalem, and they lived there side by side. Now David, newly king over all Israel, marches on it.",
+        "after": "David has made the stronghold the City of David, and later brings the ark up to it. He wants to build a house for God too, but God tells him his son will build it."
+      },
       "stamp": {
         "place": "THE CITY"
       },
@@ -229,6 +245,10 @@
         "the-cloud-fills-the-temple-quiz"
       ],
       "reflect": "The cloud came when the music and the people were together. Where have you felt that something bigger than the room was present?",
+      "bridge": {
+        "before": "David brought the ark to the city but did not build the house. His son Solomon does, on the hill Chronicles calls Mount Moriah.",
+        "after": "The glory of the LORD has filled the house, and Solomon has asked God to watch over it night and day. After him the kingdom splits in two, and Jerusalem stays the capital of Judah. Much later, Assyria comes to its walls."
+      },
       "stamp": {
         "place": "THE TEMPLE"
       },
@@ -297,6 +317,10 @@
       },
       "quizzes": ["sennacherib-at-the-gates-quiz"],
       "reflect": "Hezekiah did not argue with the letter; he put it down in front of God. What is the thing you most need to lay out like that?",
+      "bridge": {
+        "before": "Assyria has already carried off the northern kingdom. Now its king turns on Judah, and Hezekiah, who trusts the LORD, has rebelled against him.",
+        "after": "The city was spared and Hezekiah's prayer answered. It will not be spared the next time. Isaiah warns Hezekiah that what is in his house will one day be carried off to Babylon."
+      },
       "stamp": {
         "place": "THE SIEGE"
       },
@@ -368,6 +392,10 @@
       },
       "quizzes": ["jerusalem-falls-quiz", "how-lonely-lies-the-city-quiz"],
       "reflect": "Lamentations does not hurry to comfort. What loss have you had to sit with before anyone could help?",
+      "bridge": {
+        "before": "Jerusalem came through Assyria's threat. But Hezekiah's son Manasseh did great evil, and Kings says the LORD was unwilling to forgive it, and now Babylon is at the gates.",
+        "after": "The house the cloud once filled is burned and the walls torn down, and Lamentations finds no one to comfort the city. But Jeremiah promised a return, and when Persia rules, the exiles go home."
+      },
       "stamp": {
         "place": "THE FALL"
       },
@@ -463,6 +491,10 @@
       },
       "quizzes": ["let-us-start-rebuilding-quiz", "two-great-choirs-quiz"],
       "reflect": "Many built the wall in front of their own house. Which small piece of repair is yours?",
+      "bridge": {
+        "before": "The exiles have come home and the temple stands again, but the city's walls still lie in rubble. Far off in Persia, the king's cupbearer hears of it and weeps.",
+        "after": "The wall is done and the choirs have sung on it, though the city inside is still thin of people. The path now goes to the days of Jesus, when buyers, sellers and money changers fill the temple's courts."
+      },
       "stamp": {
         "place": "THE WALL"
       },
@@ -537,6 +569,10 @@
       },
       "quizzes": ["house-of-prayer-quiz"],
       "reflect": "Jesus cleared the court meant for outsiders. Who is missing from the places where you pray?",
+      "bridge": {
+        "before": "Long after Nehemiah's wall, Jesus rides into Jerusalem on a colt, and in Luke he weeps over the city as he comes near it.",
+        "after": "In Luke, Jesus also says enemies will surround the city and leave not one stone on another. The last stop is a city seen in a vision."
+      },
       "stamp": {
         "place": "THE TEMPLE COURT"
       },
@@ -599,6 +635,10 @@
       },
       "quizzes": ["a-new-heaven-and-a-new-earth-quiz"],
       "reflect": "The story that began with a priest-king ends with a city where God lives with people. What from your life do you most want to see made new?",
+      "bridge": {
+        "before": "On the island of Patmos, John sees the new Jerusalem coming down out of heaven.",
+        "after": "John's vision ends with God living among his people, in a city with no temple and no need of one. It echoes the places on this path where God put his name."
+      },
       "stamp": {
         "place": "THE NEW CITY"
       },
