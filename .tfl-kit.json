@@ -4,5 +4,11 @@
     "config": "scripts/check",
     "logs": "~/Dev/studio/products/myrtle/logs"
   },
-  "statusDir": "~/Dev/studio/products/myrtle"
+  "statusDir": "~/Dev/studio/products/myrtle",
+  "off": {
+    "release": "npm run build:main (scripts/build-main.sh) is Myrtle's release gate until its steps move into release.mjs (the follow-up Myrtle item)"
+  },
+  "release": {
+    "product": "myrtle"
+  }
 }

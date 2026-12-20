@@ -1,4 +1,10 @@
 #!/bin/sh
+# tfl-kit:begin (status updated and release checks passed before main moves; ~/Dev/studio/kit)
+tfl_kit_push="$(mktemp)"; cat > "$tfl_kit_push"
+node "$(git rev-parse --show-toplevel)/scripts/tfl-kit/check-status.mjs" --release < "$tfl_kit_push" || { rm -f "$tfl_kit_push"; exit 1; }
+node "$(git rev-parse --show-toplevel)/scripts/tfl-kit/release.mjs" --pre-push < "$tfl_kit_push" || { rm -f "$tfl_kit_push"; exit 1; }
+exec < "$tfl_kit_push"; rm -f "$tfl_kit_push"
+# tfl-kit:end
 # Runs CI's checks locally before every push, in place of GitHub Actions
 # (disabled 2026-12-06: one developer, free GitHub).
 #

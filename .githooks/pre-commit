@@ -1,4 +1,9 @@
 #!/bin/sh
+# tfl-kit:begin (status + design pages; ~/Dev/studio/kit)
+tfl_kit_root="$(git rev-parse --show-toplevel)"
+node "$tfl_kit_root/scripts/tfl-kit/check-status.mjs" || exit 1
+[ ! -f "$tfl_kit_root/scripts/tfl-kit/check-design.mjs" ] || node "$tfl_kit_root/scripts/tfl-kit/check-design.mjs" || exit 1
+# tfl-kit:end
 # Blocks commits that contain secrets, or that leave a component off /tfl/design-system. Enable once per clone: npm run hooks
 if ! command -v gitleaks >/dev/null 2>&1; then
   echo "pre-commit: gitleaks is not installed (brew install gitleaks); refusing to commit unscanned." >&2

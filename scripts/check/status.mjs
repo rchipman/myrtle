@@ -1,7 +1,8 @@
 /**
  * npm run check:status: Myrtle's status.yaml, kept in the studio repo
  * (products/myrtle, .tfl-kit.json statusDir), parses and follows the format's rules
- * (scripts/tfl-kit/status-lib.mjs, from the TFL kit), and every mock and idea
+ * (the studio's own kit/status-lib.mjs, beside status.yaml: it reads hub
+ * files, so no vendored copy can match it), and every mock and idea
  * under /tfl is tied to an open item until it is retired into the design
  * system (Rob, 2026-12-13), Myrtle's own rule. Run by the pre-commit hook and
  * npm run check.
@@ -9,11 +10,15 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
-import { isOpen, loadStatus, validate } from "../tfl-kit/status-lib.mjs";
+import { pathToFileURL } from "node:url";
 
 const ROOT = process.cwd();
 const KIT = JSON.parse(readFileSync(join(ROOT, ".tfl-kit.json"), "utf8"));
 const DIR = KIT.statusDir.replace(/^~(?=\/)/, homedir());
+// statusDir is <studio>/products/myrtle, so the studio is two folders up.
+const { isOpen, loadStatus, validate } = await import(
+  pathToFileURL(join(DIR, "../../kit/status-lib.mjs")).href
+);
 const TRIALS = ["mocks", "ideas"];
 const refersTo = (i, href) => i.ref === href || !!i.ref?.startsWith(href + "#");
 

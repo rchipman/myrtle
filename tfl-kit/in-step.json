@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {
+      "name": "privacy counts",
+      "when": ["src/lib/analytics.ts"],
+      "need": ["src/app/(site)/privacy/page.tsx"],
+      "excuse": "Privacy",
+      "why": "src/lib/analytics.ts is the whole list of reader counts and the privacy page names each one; a count added, changed or dropped updates the page in the same commit."
+    }
+  ]
+}

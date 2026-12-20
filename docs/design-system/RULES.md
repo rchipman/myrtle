@@ -4,6 +4,8 @@ Draft (design-rule-book, 2026-12-15). Every design call Rob has made, in one pla
 
 Each line: the rule. *Why* it holds. *From:* where it came from (DECISIONS = docs/DECISIONS.md, README = this folder's README.md, memory = Claude's old per-repo notes, sorted on 2026-12-15 into this file, DECISIONS, STYLE_GUIDE, ILLUSTRATION_GUIDE and ~/Projects/tfl/memory/myrtle, so the rule line here is now the record; status = the item in status.yaml). **Held by:** `check` (a machine test fails when it breaks, named), `review` (the design review agent looks for it in the pictures) or `eye` (only Rob can judge).
 
+The rules every TFL app keeps (loading skeletons, phone first, one tooltip portal, speed) are in [DESIGN-BASELINE.md](DESIGN-BASELINE.md), copied in by the kit; this file adds Myrtle's own look.
+
 The design review agent reads this file and nothing else, so it carries the README's principles too. Where a rule here and an older doc differ, this file wins; the open disagreements are listed first.
 
 ## Open: sources disagree, Rob to settle

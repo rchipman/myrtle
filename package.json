@@ -58,7 +58,8 @@
     "check:named-scholars": "tsx scripts/check/named-scholars.ts",
     "check:first-html": "node scripts/check/first-html.mjs",
     "art:manifest": "node scripts/art/manifest.mjs",
-    "art:manifest:check": "node scripts/art/manifest.mjs --check"
+    "art:manifest:check": "node scripts/art/manifest.mjs --check",
+    "check:in-step": "node scripts/tfl-kit/check-in-step.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

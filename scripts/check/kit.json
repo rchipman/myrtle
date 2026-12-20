@@ -267,7 +267,7 @@
       "by": "script",
       "when": "commit",
       "command": "npm run check:status",
-      "does": "status.yaml parses and follows the TFL format's rules (scripts/tfl-kit/status-lib.mjs), and every mock and idea under /tfl has an open item. Line: no problem."
+      "does": "status.yaml parses and follows the TFL format's rules (the studio's kit/status-lib.mjs), and every mock and idea under /tfl has an open item. Line: no problem."
     }
   ]
 }
