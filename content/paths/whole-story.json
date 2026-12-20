@@ -864,7 +864,7 @@
       "arc": "a-land-and-a-king",
       "when": "A generation after Sinai",
       "recap": "On the plains of Moab, Moses gave the new generation the Shema and sent them on without him. He climbed Mount Nebo, saw the land from far off, and died there. Now Joshua leads. The people cross the Jordan into Canaan, and the walled city of Jericho stands in their way. This session follows Joshua, from the fall of Jericho to his last speech at Shechem, where he asks every family to choose whom they will serve.",
-      "world": "Canaan was a land of small cities, each with its own king. The book of Joshua lists thirty-one that Israel defeated. Many homes kept household idols, called teraphim, and Joshua told the people to throw away the gods their fathers had served. Jericho itself is debated. A dig in the 1930s dated its fallen walls to about 1400 BC. Kathleen Kenyon's dig in the 1950s dated them centuries earlier, and most archaeologists follow her, though some still argue for the earlier date.",
+      "world": "Canaan was ruled by many small kings, and Joshua 12 lists thirty-one that Israel defeated. Deuteronomy gives a reason for the war: the nations' wickedness, not Israel's goodness. Joshua 10 says no one was left alive, yet Judges 1 lists peoples Israel did not drive out, and readers disagree about how to take such totals. Jericho is debated too: a dig in the 1930s dated its fallen walls to about 1400 BC, Kathleen Kenyon's to about 1550 BC.",
       "ideas": ["the-walls-of-jericho", "as-for-me-and-my-house"],
       "seeIt": {
         "place": "jericho",
@@ -895,15 +895,50 @@
           "section": "recap"
         },
         {
-          "text": "Joshua 12 lists thirty-one kings defeated by Israel, and Joshua tells the people to throw away the gods their fathers served.",
+          "text": "Joshua 12 lists thirty-one kings defeated by Israel.",
           "certainty": "scripture",
-          "refs": ["Josh 12:24", "Josh 24:14"],
+          "refs": ["Josh 12:7-24"],
           "section": "world"
         },
         {
-          "text": "Teraphim were household idols, though the word's exact meaning is unknown; many translations call them household gods.",
-          "certainty": "consensus",
-          "sources": ["wikipedia-teraphim"],
+          "text": "Moses tells Israel the nations are driven out not because of Israel's righteousness but because of their own wickedness, and God tells Abraham the iniquity of the Amorites is not yet complete.",
+          "certainty": "scripture",
+          "refs": ["Deut 9:4-5", "Gen 15:16"],
+          "section": "world"
+        },
+        {
+          "text": "Joshua 10 says Joshua left no survivor in the whole region, while Judges 1 lists Canaanite cities Israel did not take, and readers disagree about how to take Joshua's totals.",
+          "certainty": "debated",
+          "refs": ["Josh 10:40", "Judg 1:21", "Judg 1:27-33"],
+          "sources": [
+            "wikipedia-herem",
+            "wikipedia-israelite-conquest-of-canaan",
+            "copan-flannagan-crj-genocide",
+            "calvin-joshua-6",
+            "maimonides-kings-and-wars-6-5"
+          ],
+          "positions": [
+            {
+              "label": "War language of the time",
+              "text": "Paul Copan and Matthew Flannagan argue that ancient war reports used sweeping, stock language of total victory, so Joshua's 'no survivor' sits beside Judges' unfinished conquest without contradiction.",
+              "sources": ["copan-flannagan-crj-genocide", "wikipedia-herem"]
+            },
+            {
+              "label": "Read as written",
+              "text": "John Calvin, writing on Jericho, read the killing as it is written and defended it as God's just judgment on the nations of Canaan.",
+              "sources": ["calvin-joshua-6", "wikipedia-herem"]
+            },
+            {
+              "label": "Peace offered first",
+              "text": "Maimonides held that Joshua offered each city the choice to flee, make peace or fight, so the killing fell only on those who chose to fight.",
+              "sources": ["maimonides-kings-and-wars-6-5", "wikipedia-herem"]
+            },
+            {
+              "label": "A later account",
+              "text": "Many historians think the book of Joshua was written centuries afterward and that Israel grew up mostly within Canaan, so its conquest is not a record of events.",
+              "sources": ["wikipedia-israelite-conquest-of-canaan"]
+            }
+          ],
           "section": "world"
         },
         {
@@ -2710,6 +2745,15 @@
       },
       "minutes": 10,
       "claims": [
+        {
+          "text": "Revelation is commonly dated to about AD 95, under Domitian, a generation or more after Roman forces destroyed the Jerusalem temple in AD 70.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-book-of-revelation",
+            "wikipedia-siege-of-jerusalem-70-ce"
+          ],
+          "section": "bridge"
+        },
         {
           "text": "When Revelation was written is debated.",
           "certainty": "debated",
