@@ -42,3 +42,11 @@ export const accountsOn = ACCOUNTS !== null;
 export function accountsOrigin(c: AccountsConfig | null = ACCOUNTS) {
   return c ? c.url : null;
 }
+
+/**
+ * Whether this reader can sign in: accounts on. account-invite-codes adds an
+ * invite code that opens it for the readers Rob picks.
+ */
+export function signInAvailable(): boolean {
+  return accountsOn;
+}

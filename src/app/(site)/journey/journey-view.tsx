@@ -15,7 +15,13 @@ import {
   Settings2,
   type LucideIcon,
 } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from "react";
 import { JourneyBook } from "@/components/progress/journey-book";
 import { TIER_LABEL } from "@/lib/progress/chapters";
 import type { DeckArt } from "@/components/myrtle/deck";
@@ -52,7 +58,12 @@ import {
   JournalQuestions,
   JournalReflections,
 } from "@/components/progress/journal-parts";
-import { LevelLine, LevelUp, PortraitPicker } from "./levels-header";
+import {
+  LevelLine,
+  LevelUp,
+  PortraitPicker,
+  useLevelUpDue,
+} from "./levels-header";
 import { levelStanding } from "@/lib/progress/levels";
 import {
   useFetchedJson,
@@ -86,12 +97,14 @@ import {
   type ImportOutcome,
 } from "@/lib/progress/store";
 import { useReaderName } from "@/lib/prefs";
-import { CARD, PANEL_RAISED } from "@/lib/ui";
+import { CARD, PANEL_INSET, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
 import { JourneySkeleton } from "@/components/myrtle/skeletons";
 import { AccountPanel } from "@/components/account/account-panel";
-import { accountsOn } from "@/lib/account/flag";
+import { accountsOn, signInAvailable } from "@/lib/account/flag";
+import { SESSION_KEY } from "@/lib/account/client";
+import { ACCOUNT_OFFER_KEY, shouldOfferAccount } from "@/lib/account/offer";
 
 export type ReviewQuestion = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
@@ -335,6 +348,7 @@ function Hub({
     usageCounts(j.progress, j.facts.longestStreak),
   );
   const ideasDone = j.books.filter((b) => b.complete).length;
+  const levelUpDue = useLevelUpDue(j.xp.total);
 
   return (
     <>
@@ -353,6 +367,11 @@ function Hub({
       </section>
 
       <LevelUp xp={j.xp.total} />
+
+      {/* Held for a calm visit: never beside the level-up card or a waiting
+          review, so the page keeps one announcement and one filled action
+          (design review, account-save-offer). */}
+      <SaveOffer j={j} calm={!levelUpDue && !reviewLink} />
 
       <section
         aria-label="At a glance"
@@ -464,7 +483,11 @@ function Hub({
           sketch="settings"
           icon={Settings2}
           title="Settings"
-          detail="How you read, and your progress file"
+          detail={
+            accountsOn
+              ? "How you read, your account and your progress file"
+              : "How you read, and your progress file"
+          }
         />
       </ul>
     </>
@@ -483,6 +506,115 @@ export type BookCoverArt = {
   nudity?: true;
   swap?: SwapFields;
 };
+
+/**
+ * A hub row's sketch medallion (Rob, 2026-12-08: "can get some sketches for
+ * the categories there"), a stand-in that follows the AI art setting: with it
+ * off, the row's own icon shows instead.
+ */
+function HubMedallion({
+  sketch,
+  icon: Icon,
+}: {
+  sketch: string;
+  icon: LucideIcon;
+}) {
+  return (
+    <span
+      aria-hidden
+      className="relative size-11 shrink-0 rounded-full p-[1.5px]"
+      style={{ background: "var(--medallion-canvas)" }}
+    >
+      <Image
+        src={`/art/portraits/placeholder-hub-${sketch}-medallion.webp`}
+        alt=""
+        width={44}
+        height={44}
+        sizes="44px"
+        className="block size-full rounded-full object-cover"
+      />
+      <span
+        data-ai-art-icon
+        className="absolute inset-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted"
+      >
+        <Icon className="size-5" strokeWidth={1.5} />
+      </span>
+    </span>
+  );
+}
+
+/** Whether this browser holds an account session (accounts on only). */
+function useSignedIn(): boolean {
+  return useSyncExternalStore(
+    (on) => {
+      const onStorage = (e: StorageEvent) => {
+        if (e.key === null || e.key === SESSION_KEY) on();
+      };
+      window.addEventListener("storage", onStorage);
+      return () => window.removeEventListener("storage", onStorage);
+    },
+    () => {
+      try {
+        return localStorage.getItem(SESSION_KEY) !== null;
+      } catch {
+        return false;
+      }
+    },
+    () => true,
+  );
+}
+
+/**
+ * The one offer to save progress to an account (account-save-offer, mock A):
+ * an inline note under the reader's name, never over the page. Not now and
+ * Sign in each hide it for good (lib/account/offer.ts); the Account section
+ * in Settings stays.
+ */
+function SaveOffer({ j, calm }: { j: Journey; calm: boolean }) {
+  const signedIn = useSignedIn();
+  const show =
+    calm &&
+    shouldOfferAccount({
+      available: signInAvailable(),
+      signedIn,
+      awardsEarned: j.earned.length,
+      chaptersRead: j.bible.reduce((n, b) => n + b.chaptersRead, 0),
+      seen: j.progress.seen,
+    });
+  if (!show) return null;
+  const answer = () => markSeen([ACCOUNT_OFFER_KEY]);
+  return (
+    <aside
+      aria-labelledby="save-offer-title"
+      className={cn(
+        PANEL_INSET,
+        "mt-(--space-7) grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-(--space-4) gap-y-(--space-3) px-(--space-5) py-(--space-4) sm:grid-cols-[auto_minmax(0,1fr)_auto]",
+      )}
+    >
+      <HubMedallion sketch="settings" icon={Settings2} />
+      <div className="min-w-0">
+        <h2
+          id="save-offer-title"
+          className="font-reading text-xl leading-tight text-ink"
+        >
+          Save your progress
+        </h2>
+        <p className="mt-0.5 font-ui text-sm text-ink-muted">
+          Keep it on every device. Sign in and your cards, chapters and notes go
+          with you.
+        </p>
+      </div>
+      <div className="col-start-2 -ml-3 flex items-center gap-2 sm:col-start-3 sm:ml-0">
+        <Button variant="quiet" onClick={answer}>
+          Not now
+        </Button>
+        <ButtonLink href="/journey/settings#account" onClick={answer}>
+          Sign in
+        </ButtonLink>
+      </div>
+    </aside>
+  );
+}
 
 function HubRow({
   href,
@@ -509,29 +641,7 @@ function HubRow({
         className="flex min-h-16 items-center gap-4 px-5 py-4 transition-colors hover:bg-surface-sunken focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus sm:px-6"
       >
         {sketch ? (
-          // Its sketch medallion (Rob, 2026-12-08: "can get some sketches for
-          // the categories there"), a stand-in that follows the AI art
-          // setting: with it off, the row's own icon shows instead.
-          <span
-            aria-hidden
-            className="relative size-11 shrink-0 rounded-full p-[1.5px]"
-            style={{ background: "var(--medallion-canvas)" }}
-          >
-            <Image
-              src={`/art/portraits/placeholder-hub-${sketch}-medallion.webp`}
-              alt=""
-              width={44}
-              height={44}
-              sizes="44px"
-              className="block size-full rounded-full object-cover"
-            />
-            <span
-              data-ai-art-icon
-              className="absolute inset-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted"
-            >
-              <Icon className="size-5" strokeWidth={1.5} />
-            </span>
-          </span>
+          <HubMedallion sketch={sketch} icon={Icon} />
         ) : (
           <span
             aria-hidden

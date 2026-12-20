@@ -19,9 +19,15 @@
     "path": "/read/genesis",
     "recipe": {
       "days": 3,
-      "chapters": { "genesis": 25 },
-      "ideas": { "genesis": 6 },
-      "cards": { "genesis": 3 }
+      "chapters": {
+        "genesis": 25
+      },
+      "ideas": {
+        "genesis": 6
+      },
+      "cards": {
+        "genesis": 3
+      }
     }
   },
   {
@@ -32,8 +38,12 @@
     "recipe": {
       "mode": "explorer",
       "days": 7,
-      "chapters": { "genesis": "all" },
-      "ideas": { "genesis": "all" }
+      "chapters": {
+        "genesis": "all"
+      },
+      "ideas": {
+        "genesis": "all"
+      }
     }
   },
   {
@@ -44,7 +54,9 @@
     "recipe": {
       "mode": "explorer",
       "days": 7,
-      "chapters": { "genesis": "all" },
+      "chapters": {
+        "genesis": "all"
+      },
       "reflect": ["genesis"]
     }
   },
@@ -56,8 +68,12 @@
     "recipe": {
       "mode": "scholar",
       "days": 3,
-      "chapters": { "genesis": 25 },
-      "chapterQuizzes": { "genesis": 8 },
+      "chapters": {
+        "genesis": 25
+      },
+      "chapterQuizzes": {
+        "genesis": 8
+      },
       "reflect": ["genesis-1"]
     }
   },
@@ -68,7 +84,9 @@
     "path": "/bible/genesis/50",
     "recipe": {
       "mode": "explorer",
-      "chapters": { "genesis": "all" },
+      "chapters": {
+        "genesis": "all"
+      },
       "celebrate": true
     }
   },
@@ -95,8 +113,12 @@
     "recipe": {
       "mode": "scholar",
       "days": 2,
-      "ideas": { "genesis": "all" },
-      "cards": { "genesis": "all" }
+      "ideas": {
+        "genesis": "all"
+      },
+      "cards": {
+        "genesis": "all"
+      }
     }
   },
   {
@@ -106,8 +128,12 @@
     "path": "/journey",
     "recipe": {
       "mode": "explorer",
-      "ideas": { "genesis": "all" },
-      "takes": { "genesis": "all" }
+      "ideas": {
+        "genesis": "all"
+      },
+      "takes": {
+        "genesis": "all"
+      }
     }
   },
   {
@@ -115,7 +141,13 @@
     "group": "Passports",
     "shows": "The Whole Story's passport half stamped: 14 of its steps done",
     "path": "/path",
-    "recipe": { "mode": "explorer", "days": 5, "paths": { "whole-story": 14 } }
+    "recipe": {
+      "mode": "explorer",
+      "days": 5,
+      "paths": {
+        "whole-story": 14
+      }
+    }
   },
   {
     "name": "passport-full",
@@ -125,7 +157,9 @@
     "recipe": {
       "mode": "explorer",
       "days": 14,
-      "paths": { "whole-story": "all" }
+      "paths": {
+        "whole-story": "all"
+      }
     }
   },
   {
@@ -136,7 +170,9 @@
     "recipe": {
       "mode": "scholar",
       "days": 14,
-      "pathTest": { "whole-story": "gold" }
+      "pathTest": {
+        "whole-story": "gold"
+      }
     }
   },
   {
@@ -146,8 +182,29 @@
     "path": "/journey",
     "recipe": {
       "days": 7,
-      "chapters": { "genesis": 14, "exodus": 7 },
-      "ideas": { "genesis": 8, "exodus": 4 }
+      "chapters": {
+        "genesis": 14,
+        "exodus": 7
+      },
+      "ideas": {
+        "genesis": 8,
+        "exodus": 4
+      }
+    }
+  },
+  {
+    "name": "account-offer",
+    "group": "Reader stages",
+    "shows": "Three chapters of Genesis read, nothing due and no new level: with accounts on, My Journey offers once to save progress to an account",
+    "path": "/journey",
+    "recipe": {
+      "days": 2,
+      "chapters": {
+        "genesis": 3
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
     }
   },
   {
@@ -157,10 +214,19 @@
     "path": "/journey/review",
     "recipe": {
       "days": 4,
-      "chapters": { "genesis": 20 },
-      "ideas": { "genesis": 8, "exodus": 2 },
-      "cards": { "genesis": 6 },
-      "misses": { "exodus": 2 }
+      "chapters": {
+        "genesis": 20
+      },
+      "ideas": {
+        "genesis": 8,
+        "exodus": 2
+      },
+      "cards": {
+        "genesis": 6
+      },
+      "misses": {
+        "exodus": 2
+      }
     }
   },
   {
@@ -170,8 +236,12 @@
     "path": "/journey/review",
     "recipe": {
       "days": 3,
-      "ideas": { "exodus": 2 },
-      "misses": { "exodus": 2 }
+      "ideas": {
+        "exodus": 2
+      },
+      "misses": {
+        "exodus": 2
+      }
     }
   },
   {
@@ -181,8 +251,12 @@
     "path": "/journey/review",
     "recipe": {
       "days": 3,
-      "ideas": { "exodus": 11 },
-      "misses": { "exodus": 11 }
+      "ideas": {
+        "exodus": 11
+      },
+      "misses": {
+        "exodus": 11
+      }
     }
   },
   {
@@ -190,28 +264,36 @@
     "group": "Settings",
     "shows": "Clothed swaps in place of art with nudity; joins any other state",
     "path": "/read/genesis",
-    "prefs": { "hideNudity": true }
+    "prefs": {
+      "hideNudity": true
+    }
   },
   {
     "name": "ai-art-off",
     "group": "Settings",
     "shows": "Openly licensed twins or kind icons where AI art would be",
     "path": "/read/genesis",
-    "prefs": { "aiArt": "off" }
+    "prefs": {
+      "aiArt": "off"
+    }
   },
   {
     "name": "kjv",
     "group": "Settings",
     "shows": "The King James Version as the reader's Bible text",
     "path": "/bible/genesis/1",
-    "storage": { "myrtle-translation": "KJV" }
+    "storage": {
+      "myrtle-translation": "KJV"
+    }
   },
   {
     "name": "ink",
     "group": "Settings",
     "shows": "The Ink theme, whatever the device prefers",
     "path": "/",
-    "storage": { "myrtle-theme": "ink" }
+    "storage": {
+      "myrtle-theme": "ink"
+    }
   },
   {
     "name": "atlas-tidied",
@@ -279,7 +361,13 @@
     "group": "Deep dives",
     "shows": "Abraham's deep dive two sittings in: two sides of the folio drawn, two dotted",
     "path": "/deep-dives/abraham",
-    "recipe": { "mode": "explorer", "days": 2, "dives": { "abraham": 18 } }
+    "recipe": {
+      "mode": "explorer",
+      "days": 2,
+      "dives": {
+        "abraham": 18
+      }
+    }
   },
   {
     "name": "abraham-folio-drawn",
@@ -289,8 +377,12 @@
     "recipe": {
       "mode": "explorer",
       "days": 3,
-      "dives": { "abraham": "all" },
-      "diveMisses": { "abraham": 2 }
+      "dives": {
+        "abraham": "all"
+      },
+      "diveMisses": {
+        "abraham": 2
+      }
     }
   },
   {
@@ -298,6 +390,12 @@
     "group": "Deep dives",
     "shows": "Every question in Abraham's dive right: the folio gilt with its diamond, Friend of God earned",
     "path": "/deep-dives/abraham",
-    "recipe": { "mode": "explorer", "days": 3, "dives": { "abraham": "all" } }
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "dives": {
+        "abraham": "all"
+      }
+    }
   }
 ]

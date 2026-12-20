@@ -169,10 +169,16 @@ export function LevelLine({ xp }: { xp: number }) {
  * Readers who were already past level 1 when levels came are not shown
  * every level they skipped, only the one they are at.
  */
+/** Whether the level-up card is showing (a new level's portraits not yet seen). */
+export function useLevelUpDue(xp: number): boolean {
+  const { level } = levelStanding(xp);
+  const seen = usePrefs()?.levelSeen;
+  return seen !== undefined && level > 1 && seen < level;
+}
+
 export function LevelUp({ xp }: { xp: number }) {
   const { level, here } = levelStanding(xp);
-  const seen = usePrefs()?.levelSeen;
-  if (seen === undefined || level <= 1 || seen >= level) return null;
+  if (!useLevelUpDue(xp)) return null;
   return (
     <div
       role="status"
