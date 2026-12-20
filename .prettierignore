@@ -10,3 +10,6 @@ docs/design-system/
 
 # generated map borders (scripts/assets/borders.ts), kept compact
 public/atlas/
+
+# vendored from the studio kit (install.mjs); they must match ~/Dev/studio/kit byte for byte
+scripts/tfl-kit/
