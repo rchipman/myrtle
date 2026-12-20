@@ -170,10 +170,12 @@ export function JourneyView({
 
   // The sections render after hydration, so a link to "#your-data" lands
   // here before its target exists: scroll once they are in.
+  // Once the skeleton has gone (settled), not just once progress is ready:
+  // until then the target isn't drawn (the account offer's Sign in link).
   useEffect(() => {
-    if (!ready || !location.hash) return;
+    if (!settled || !location.hash) return;
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  }, [ready]);
+  }, [settled]);
 
   const title = section
     ? SECTION_TITLE[section]
@@ -368,10 +370,9 @@ function Hub({
 
       <LevelUp xp={j.xp.total} />
 
-      {/* Held for a calm visit: never beside the level-up card or a waiting
-          review, so the page keeps one announcement and one filled action
-          (design review, account-save-offer). */}
-      <SaveOffer j={j} calm={!levelUpDue && !reviewLink} />
+      {/* Held while the level-up card shows, so the page keeps one
+          announcement (design review, account-save-offer). */}
+      <SaveOffer j={j} calm={!levelUpDue} awards={awardsEarned} />
 
       <section
         aria-label="At a glance"
@@ -570,14 +571,23 @@ function useSignedIn(): boolean {
  * Sign in each hide it for good (lib/account/offer.ts); the Account section
  * in Settings stays.
  */
-function SaveOffer({ j, calm }: { j: Journey; calm: boolean }) {
+function SaveOffer({
+  j,
+  calm,
+  awards,
+}: {
+  j: Journey;
+  calm: boolean;
+  /** The usage awards My Journey shows, beside the rule-based ones. */
+  awards: number;
+}) {
   const signedIn = useSignedIn();
   const show =
     calm &&
     shouldOfferAccount({
       available: signInAvailable(),
       signedIn,
-      awardsEarned: j.earned.length,
+      awardsEarned: j.earned.length + awards,
       chaptersRead: j.bible.reduce((n, b) => n + b.chaptersRead, 0),
       seen: j.progress.seen,
     });
@@ -608,6 +618,8 @@ function SaveOffer({ j, calm }: { j: Journey; calm: boolean }) {
         <Button variant="quiet" onClick={answer}>
           Not now
         </Button>
+        {/* Filled, as mock A: beside Continue reading it makes two filled
+            actions, which is Rob's call (account-save-offer's ask). */}
         <ButtonLink href="/journey/settings#account" onClick={answer}>
           Sign in
         </ButtonLink>
