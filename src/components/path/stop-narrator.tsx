@@ -24,7 +24,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
-import { mediaUrl } from "@/lib/media";
+import { fallBackToSource, mediaUrl } from "@/lib/media";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -34,6 +34,7 @@ const GAP_MS = 700;
 let voiceEl: HTMLAudioElement | null = null;
 function voice() {
   voiceEl ??= new Audio();
+  fallBackToSource(voiceEl);
   voiceEl.preload = "auto";
   return voiceEl;
 }

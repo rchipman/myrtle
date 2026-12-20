@@ -65,6 +65,29 @@ file at the host, set
 and release as usual. `build:main` refuses to go on if the host is set and
 the keys are missing.
 
+## The readings mirror
+
+The Bible readings (Bob Souer's BSB and openbible.com's other voices,
+LibriVox's KJV on archive.org, all public domain) can play from the media
+host too (readings-mirror-r2), so a busy month never leans on those sites.
+
+- `scripts/media/mirror-readings.mjs` (`npm run media:mirror-readings`)
+  finds every reading URL in `data/audio` (about 2,000 files) and copies
+  each once to `readings/<host><path>` in the bucket, with its source URL
+  and licence note as object metadata, two at a time; a file the bucket has
+  is skipped, so a stopped run just starts again. The word timings don't
+  change: the files are the same bytes.
+- `NEXT_PUBLIC_READINGS_MIRROR=1` (its own switch in `.env.production`, on
+  only with a media host) makes `mediaUrl` in `src/lib/media.ts` map those
+  URLs to the copies. Every reading player already calls it.
+- `fallBackToSource` (same file), called where each player makes its audio
+  element, plays the original URL when the copy fails to load, resuming if
+  the reader had pressed play.
+- The credits keep naming the sources (they read the data's `source`, not
+  the URL). Once the mirror is on and checked, openbible.com and archive.org
+  can leave the CSP's media-src and `scripts/check/pages.json`'s hosts,
+  except as the fallback: keep them while it stays.
+
 ## The guard
 
 `scripts/media/guard.mjs` (`npm run media:guard`, media-bot-guard) puts two

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { mediaUrl } from "@/lib/media";
+import { fallBackToSource, mediaUrl } from "@/lib/media";
 
 export type Sample = {
   id: string;
@@ -61,6 +61,7 @@ export function NarratorPicker({ books }: { books: BookSamples[] }) {
   function play(key: string, s: Sample) {
     const a = audio.current;
     if (!a) return;
+    fallBackToSource(a);
     if (playing === key) {
       a.pause();
       setPlaying(null);

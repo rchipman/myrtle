@@ -61,6 +61,7 @@
     "art:manifest": "node scripts/art/manifest.mjs",
     "media:sync": "node scripts/media/sync-r2.mjs",
     "media:guard": "node scripts/media/guard.mjs",
+    "media:mirror-readings": "node scripts/media/mirror-readings.mjs",
     "art:manifest:check": "node scripts/art/manifest.mjs --check",
     "check:in-step": "node scripts/tfl-kit/check-in-step.mjs"
   },

@@ -30,6 +30,19 @@ describe("media host", () => {
     expect(isMediaPath("/audiobook")).toBe(false);
   });
 
+  it("plays readings from the mirror only when it is on", () => {
+    const b = "https://media.myrtlebible.org";
+    const src = "https://openbible.com/audio/souer/BSB_08_Rut_001.mp3";
+    expect(mediaUrl(src, b, false)).toBe(src);
+    expect(mediaUrl(src, b, true)).toBe(
+      `${b}/readings/openbible.com/audio/souer/BSB_08_Rut_001.mp3`,
+    );
+    expect(mediaUrl(src, "", true)).toBe(src);
+    expect(mediaUrl("https://example.org/a.mp3", b, true)).toBe(
+      "https://example.org/a.mp3",
+    );
+  });
+
   it("takes only a bare origin, so a typo stops the build", () => {
     expect(mediaBase(undefined)).toBe("");
     expect(mediaBase("  ")).toBe("");
