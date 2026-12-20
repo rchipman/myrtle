@@ -28,6 +28,13 @@ const Day = z.string().check(z.regex(DAY_RE));
 const At = z.int().check(z.nonnegative());
 const Count = At;
 const opt = z.optional;
+/** A point in the merge order: `[seq, at]`. */
+const Stamp = z.tuple([At, At]);
+type Stamp = [number, number];
+const stampOf = (r: { seq?: number; at: number }): Stamp => [r.seq ?? 0, r.at];
+const afterStamp = (a: Stamp, b: Stamp) => a[0] - b[0] || a[1] - b[1];
+const laterStamp = (a: Stamp | undefined, b: Stamp | undefined) =>
+  !a ? b : !b ? a : afterStamp(a, b) >= 0 ? a : b;
 
 /** A record's id: lower-case letters and digits. */
 export const ID_RE = /^[a-z0-9]{6,24}$/;
@@ -152,6 +159,12 @@ export const ChapterRecord = z.object({
    * the reading heard to the end, or the text read through (the chapter's
    * awards; Rob, 2026-12-07). */
   how: opt(z.array(z.enum(["listened", "read"])).check(z.maxLength(2))),
+  /** For sync: when each way was last seen (`[seq, at]`), and when the chapter
+   * was last unmarked (`cut`). A way counts while it is later than the cut,
+   * so a merge keeps a way another device saw and still clears an unmark,
+   * in any grouping. Absent on records from before. */
+  ways: opt(z.object({ listened: opt(Stamp), read: opt(Stamp) })),
+  cut: opt(Stamp),
   at: At,
   day: Day,
 });
@@ -504,6 +517,7 @@ const keepsLatest = (key: string) => key.startsWith("opened:");
  * the two the same way whichever copy came first.
  */
 function mergeUnknown(x: unknown, y: unknown): unknown {
+  if (JSON.stringify(x) === JSON.stringify(y)) return x;
   if (!Array.isArray(x) || !Array.isArray(y)) return byJson(x, y) >= 0 ? x : y;
   const key = (e: unknown) =>
     isObject(e) && typeof e.id === "string"
@@ -767,16 +781,48 @@ export function normalize(s: ProgressState): ProgressState {
     (r, p) =>
       (compareOrder(r, p) || r.text.length - p.text.length || byJson(r, p)) > 0,
   );
-  // The latest mark per chapter (ties: "read" wins). The ways it was finished
-  // add up when the mark is made (store.ts markChapter), not here, so the
-  // merge stays the same in any grouping.
-  const chapters = keepOne(
-    ready("chapters"),
-    (c) => `${c.book}|${c.chapter}`,
-    (c, p) =>
-      (compareOrder({ ...c, id: undefined }, { ...p, id: undefined }) ||
-        Number(c.read) - Number(p.read) ||
-        byJson(c, p)) > 0,
+  // The latest mark per chapter (ties: "read" wins). A way it was finished
+  // counts while it is later than the last unmark, from whichever device saw
+  // it: the latest of each way and of the unmark are kept, so the merge is
+  // the same in any grouping and nothing either device saw is lost.
+  const chapterKey = (c: ChapterRecord) => `${c.book}|${c.chapter}`;
+  const chapterWins = (c: ChapterRecord, p: ChapterRecord) =>
+    (compareOrder({ ...c, id: undefined }, { ...p, id: undefined }) ||
+      Number(c.read) - Number(p.read) ||
+      byJson(c, p)) > 0;
+  const trail = new Map<
+    string,
+    { ways: Partial<Record<ChapterWay, Stamp>>; cut?: Stamp }
+  >();
+  for (const c of ready("chapters")) {
+    const t = trail.get(chapterKey(c)) ?? { ways: {} };
+    const own =
+      c.ways ??
+      (c.read
+        ? Object.fromEntries((c.how ?? []).map((w) => [w, stampOf(c)]))
+        : {});
+    for (const [w, at] of Object.entries(own) as [ChapterWay, Stamp][])
+      t.ways[w] = laterStamp(t.ways[w], at);
+    t.cut = laterStamp(t.cut, c.read ? c.cut : laterStamp(c.cut, stampOf(c)));
+    trail.set(chapterKey(c), t);
+  }
+  const chapters = keepOne(ready("chapters"), chapterKey, chapterWins).map(
+    (c) => {
+      const { ways, cut } = trail.get(chapterKey(c))!;
+      const live = Object.fromEntries(
+        Object.entries(ways).filter(
+          ([, at]) => !cut || afterStamp(at, cut) > 0,
+        ),
+      ) as Partial<Record<ChapterWay, Stamp>>;
+      const how = (Object.keys(live) as ChapterWay[]).sort();
+      const { how: _how, ways: _ways, cut: _cut, ...rest } = c;
+      return {
+        ...rest,
+        ...(c.read && how.length ? { how } : {}),
+        ...(Object.keys(live).length ? { ways: live } : {}),
+        ...(cut ? { cut } : {}),
+      } as ChapterRecord;
+    },
   );
   // The latest edit per mark and per echo (ties: removed wins).
   const goneFirst = <T extends Ordered & { gone?: true }>(r: T, p: T) =>

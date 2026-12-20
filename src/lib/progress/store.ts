@@ -331,25 +331,15 @@ export function markChapter(
   at: number = Date.now(),
   how?: ChapterWay,
 ) {
-  // While a chapter stays read, the ways it was finished add up. Done here,
-  // when the mark is made, so a merge only has to keep the latest mark.
-  const prev = getProgress().chapters.find(
-    (c) => c.book === book && c.chapter === chapter,
-  );
-  const ways = [
-    ...new Set([
-      ...(read && prev?.read ? (prev.how ?? []) : []),
-      ...(how && read ? [how] : []),
-    ]),
-  ].sort() as ChapterWay[];
   const record: ChapterRecord = {
     book,
     chapter,
     read,
     at,
     day: localDay(at),
-    ...(ways.length ? { how: ways } : {}),
+    ...(how && read ? { how: [how] } : {}),
   };
+  // The ways it was finished add up in normalize while it stays read.
   update((p, stamp) => ({ ...p, chapters: [...p.chapters, stamp(record)] }));
   if (read)
     count("chapter_finished", { how: how ?? "marked", text: currentText() });

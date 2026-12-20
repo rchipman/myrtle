@@ -65,9 +65,12 @@ wrong clock can't decide which edit wins. The keys and tie-breaks:
 
 - reads, answers, milestones: one per id; all kept.
 - reflections: the last edit per id; a tie keeps the longer text.
-- chapters: the last mark per chapter; a tie goes to "read". The ways it was
-  finished (`listened`, `read`) add up in `markChapter` while it stays read,
-  not in the merge, so the merge is the same in any grouping.
+- chapters: the last mark per chapter; a tie goes to "read". Each way it was
+  finished (`listened`, `read`) keeps when it was last seen (`ways`) and the
+  chapter keeps its last unmark (`cut`); a way counts while it is later than
+  the cut, whichever device saw it, so a listen on one device and a tick on
+  another both count, an unmark clears both, and the merge is the same in any
+  grouping.
 - marks (by id) and echoes (by book, other and link): the last edit; a tie
   goes to the removed one. A removed record stays as `gone: true`, so a merge
   cannot bring it back.

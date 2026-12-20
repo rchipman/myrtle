@@ -519,4 +519,27 @@ describe("Codex on 233793c9", () => {
     on(d, () => syncProgress(forged));
     expect(on(d, getProgress).reads).toEqual([]);
   });
+
+  it("keeps a way a chapter was finished on another device", () => {
+    const ear = device("Europe/London");
+    const tick = device("Asia/Tokyo");
+    on(ear, () => markChapter("ruth", 2, true, T, "listened"));
+    // Not yet synced: the other device ticks it read by hand, later.
+    on(tick, () => markChapter("ruth", 2, true, T + HOUR));
+    sync(ear, tick);
+    for (const d of [ear, tick])
+      expect(on(d, getProgress).chapters[0].how).toEqual(["listened"]);
+    // An unmark seen by both still clears it.
+    on(tick, () => markChapter("ruth", 2, false, T + 2 * HOUR));
+    on(tick, () => markChapter("ruth", 2, true, T + 3 * HOUR));
+    sync(ear, tick);
+    for (const d of [ear, tick])
+      expect(on(d, getProgress).chapters[0].how).toBeUndefined();
+  });
+
+  it("leaves a newer build's list as it is when both copies agree", () => {
+    const list = [{ id: "p2" }, { id: "p1" }, 1, 1];
+    const a = normalize({ ...EMPTY_PROGRESS, extra: { prayers: list } });
+    expect(mergeProgress(a, a).extra?.prayers).toEqual(list);
+  });
 });

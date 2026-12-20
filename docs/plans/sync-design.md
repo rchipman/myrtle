@@ -48,7 +48,7 @@ can't tell old work from new without the generation.
 | --- | --- | --- |
 | reads, answers, milestones | id | (all kept; rules count each idea, question and sitting once) |
 | reflections | id (one per session per day on a device) | last in order |
-| chapters | book and chapter | last in order (the ways it was finished add up when a mark is made, not in the merge) |
+| chapters | book and chapter | last in order; a way it was finished counts while later than the last unmark, from any device (`ways`, `cut`) |
 | marks, echoes | id; book, other and link | last in order; a tie goes to removed |
 | takes | idea | first in order |
 | time uses | id (one per kind, day and device) | the larger seconds |
