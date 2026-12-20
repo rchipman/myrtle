@@ -58,7 +58,8 @@ accounts open to the public. Billing emails to Rob.
 
 **Resend (sign-in emails, through Supabase).** Free plan until volume says
 otherwise: sending stops at the plan's limit, nothing is billed. Moving to a
-paid plan is Rob's call.
+paid plan is Rob's call. The daily idle-account sweep (account-idle-delete)
+sends its warnings through Resend's API too, at most 50 a day.
 
 **Google AI Studio (Gemini art and narration).** Used from Rob's Mac only, never
 by the site, so readers can't run it up. Batch and Flash only (images never

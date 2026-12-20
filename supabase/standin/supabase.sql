@@ -12,7 +12,18 @@ create role service_role nologin;
 grant usage on schema public to anon, authenticated, service_role;
 create schema auth;
 grant usage on schema auth to anon, authenticated;
-create table auth.users (id uuid primary key);
+-- The columns of Supabase's auth.users and auth.sessions that the idle
+-- sweep reads (account-idle-delete).
+create table auth.users (
+  id uuid primary key,
+  email text,
+  last_sign_in_at timestamptz
+);
+create table auth.sessions (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users (id) on delete cascade,
+  updated_at timestamptz
+);
 create function auth.uid() returns uuid language sql stable as $$
   select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid
 $$;

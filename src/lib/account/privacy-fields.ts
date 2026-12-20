@@ -15,6 +15,8 @@ export const STORED: Record<string, string> = {
   "accounts.created_at": "when your account was made",
   "accounts.invite":
     "the invite code your account was opened with, if you had one",
+  "accounts.idle_warned_at":
+    "when we emailed you that your account had gone unused for 3 years, if we ever have",
   "progress.id": "the same number, tying your progress to your account",
   "progress.doc":
     "your progress: what you read, heard and marked, your highlights, saved echoes, cards, stamps and awards",
