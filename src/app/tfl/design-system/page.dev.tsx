@@ -106,6 +106,7 @@ import {
 import { journeyStations, visibleDive } from "@/lib/content/site-content";
 import { DiveFolio } from "@/components/deep-dive/dive-folio";
 import { diveFolio } from "@/lib/content/dive-folio";
+import { AccountSpecimen } from "@/components/account/account-panel";
 
 export const metadata: Metadata = {
   title: "Design system",
@@ -444,6 +445,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Framed live: the journey, its marks and journal.",
   ],
   [
+    "account",
+    "Account",
+    "keep",
+    "Settings' Account section: sign in, sign out, delete. Shown only while accounts are on.",
+  ],
+  [
     "glossary-pages",
     "Glossary",
     "keep",
@@ -520,6 +527,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
     "My Journey",
     [
       "journey-page",
+      "account",
       "journey-header",
       "books",
       "book-covers",
@@ -2012,6 +2020,21 @@ export default function DesignPage() {
                 { id: "journey", label: "My Journey", src: "/journey" },
               ]}
             />
+          </Section>
+
+          <Section
+            id="account"
+            title="Account"
+            note="AccountPanel (account/account-panel.tsx), Settings' Account section, only while accounts are on (src/lib/account/flag.ts). Signed out: a lone filled Sign in with Google, an "or" rule, then an email-link field with a quiet button (Mock A). Signed in: Sign out beside who you are, Delete my account in its own row, which asks twice. Buttons here do nothing."
+            height={420}
+          >
+            <Both>
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+                <AccountSpecimen state="out" />
+                <AccountSpecimen state="in" />
+                <AccountSpecimen state="confirm" />
+              </div>
+            </Both>
           </Section>
 
           <Section

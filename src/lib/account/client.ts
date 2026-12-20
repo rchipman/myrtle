@@ -1,0 +1,150 @@
+"use client";
+/**
+ * Myrtle accounts in the browser (account-signin). Browser-only supabase-js:
+ * the PKCE flow, the session kept in localStorage, no cookies, nothing on the
+ * server, so every page stays static. supabase-js is loaded by dynamic import
+ * the first time the Account section asks for it, and never while accounts
+ * are off.
+ *
+ * Sign-in leaves for Google (or the reader's email) and comes back to
+ * Settings, where this client, loading again, finishes it from the `code` in
+ * the address. Delete my account calls delete_my_account() (the migration in
+ * supabase/migrations), which removes the reader's auth user; every row of
+ * theirs goes with it by cascade. No service key exists in the browser or
+ * anywhere in the app.
+ */
+import type { Session, SupabaseClient } from "@supabase/supabase-js";
+import { ACCOUNTS } from "./flag";
+
+/** Where sign-in returns: the Account section of Settings. */
+export const RETURN_PATH = "/journey/settings";
+
+/** The session key in localStorage, so tests and Settings can name it. */
+export const SESSION_KEY = "myrtle-account";
+
+let client: Promise<SupabaseClient> | null = null;
+
+export function supabase(): Promise<SupabaseClient> {
+  if (!ACCOUNTS) return Promise.reject(new Error("Accounts are off"));
+  const { url, key } = ACCOUNTS;
+  client ??= import("@supabase/supabase-js").then(({ createClient }) =>
+    createClient(url, key, {
+      auth: {
+        flowType: "pkce",
+        persistSession: true,
+        autoRefreshToken: true,
+        detectSessionInUrl: true,
+        storage: window.localStorage,
+        storageKey: SESSION_KEY,
+      },
+    }),
+  );
+  return client;
+}
+
+function returnTo() {
+  return `${window.location.origin}${RETURN_PATH}`;
+}
+
+export type AccountError = { error: string };
+
+/** Leaves for Google; the page comes back signed in. */
+export async function signInWithGoogle(): Promise<AccountError | null> {
+  const sb = await supabase();
+  const { error } = await sb.auth.signInWithOAuth({
+    provider: "google",
+    options: { redirectTo: returnTo() },
+  });
+  return error ? { error: friendly(error.message) } : null;
+}
+
+/** A plain check before Supabase sees it; the server checks again. */
+export function looksLikeEmail(s: string) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.trim());
+}
+
+/** Sends the sign-in link. Never creates a second account for one address. */
+export async function sendEmailLink(
+  email: string,
+): Promise<AccountError | null> {
+  if (!looksLikeEmail(email))
+    return { error: "That doesn't look like an email address." };
+  const sb = await supabase();
+  const { error } = await sb.auth.signInWithOtp({
+    email: email.trim(),
+    options: { emailRedirectTo: returnTo(), shouldCreateUser: true },
+  });
+  return error ? { error: friendly(error.message) } : null;
+}
+
+export async function signOut(): Promise<AccountError | null> {
+  const sb = await supabase();
+  // "local": this browser only, so another device stays signed in.
+  const { error } = await sb.auth.signOut({ scope: "local" });
+  return error ? { error: friendly(error.message) } : null;
+}
+
+/** Deletes the account and every row of it, then signs this browser out. */
+export async function deleteAccount(): Promise<AccountError | null> {
+  const sb = await supabase();
+  const { error } = await sb.rpc("delete_my_account");
+  if (error) return { error: friendly(error.message) };
+  await sb.auth.signOut({ scope: "local" });
+  return null;
+}
+
+/**
+ * The session now, then every change (sign-in finishing, sign-out, a refresh
+ * that fails). Returns the unsubscribe. A failed sign-in that came back in the
+ * address (an expired or already used link) arrives as `error`.
+ */
+export function watchSession(
+  on: (s: Session | null, error?: string) => void,
+): () => void {
+  let stop = () => {};
+  let live = true;
+  const failed = linkError();
+  void supabase()
+    .then(async (sb) => {
+      if (!live) return;
+      const { data } = sb.auth.onAuthStateChange((_event, session) =>
+        on(session),
+      );
+      stop = () => data.subscription.unsubscribe();
+      const { data: s, error } = await sb.auth.getSession();
+      if (live)
+        on(s.session, failed ?? (error ? friendly(error.message) : undefined));
+    })
+    .catch(() => {
+      // supabase-js didn't load (offline, a blocked chunk): signed out, said so.
+      if (live) on(null, friendly("Failed to fetch"));
+    });
+  return () => {
+    live = false;
+    stop();
+  };
+}
+
+/** An error Supabase put in the return address, cleared from it once read. */
+function linkError(): string | undefined {
+  const q = new URLSearchParams(window.location.search);
+  const h = new URLSearchParams(window.location.hash.slice(1));
+  const msg = q.get("error_description") ?? h.get("error_description");
+  if (!msg) return undefined;
+  window.history.replaceState(null, "", `${RETURN_PATH}#account`);
+  return friendly(msg);
+}
+
+/** Supabase's messages, in Myrtle's plain words where we know them. */
+export function friendly(message: string): string {
+  const m = message.toLowerCase();
+  if (m.includes("code verifier") || m.includes("both auth code"))
+    return "Open the sign-in link in the same browser you asked for it from, or ask for a new one here.";
+  if (m.includes("expired") || m.includes("invalid"))
+    return "That sign-in link has expired or was already used. Ask for a new one.";
+  if (m.includes("rate limit") || m.includes("too many"))
+    return "Too many sign-in emails just now. Wait a few minutes, then try again.";
+  if (m.includes("fetch") || m.includes("network"))
+    return "Myrtle couldn't reach the sign-in service. Check your connection and try again.";
+  return "Something went wrong signing in. Try again in a moment.";
+}

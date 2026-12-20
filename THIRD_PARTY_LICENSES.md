@@ -38,6 +38,8 @@ no non-commercial (NC) data.
 | maplibre-gl (the Atlas map) | BSD-3-Clause |
 | @vercel/analytics (cookieless page counts) | MIT |
 | @vercel/speed-insights (page speed from real visits) | Apache-2.0 |
+| @supabase/supabase-js, with auth-js, postgrest-js, realtime-js, storage-js, functions-js and phoenix (Myrtle accounts; loaded only while accounts are on) | MIT |
+| tslib (a helper supabase-js pulls in) | 0BSD |
 
 Development tooling (TypeScript, ESLint, Tailwind, Vitest, Playwright, sharp, tsx) is not shipped and is
 covered by the automated license check in CI (`npm run check:licenses`).

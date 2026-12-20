@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 import { CONTAINER } from "@/lib/ui";
 import { MAIN_PATH } from "@/lib/path-href";
 import { visiblePath } from "@/lib/content/paths";
+import { accountsOn } from "@/lib/account/flag";
 
 /**
  * Two rows, in order of use to a reader (Rob, 2026-12-14: "some are more
@@ -29,6 +30,9 @@ const MORE = [
   { href: "/terms", label: "Terms" },
 ];
 
+/** Your account, in Settings; only while accounts are on (account-signin). */
+const ACCOUNT = { href: "/journey/settings#account", label: "Account" };
+
 /** Use with a group walks The Whole Story, so it shows only while the path does. */
 const GROUPS = { href: "/groups", label: "Use with a group" };
 
@@ -36,6 +40,8 @@ export function SiteFooter() {
   const main = visiblePath(MAIN_PATH)
     ? [...MAIN.slice(0, -1), GROUPS, ...MAIN.slice(-1)]
     : MAIN;
+  // Quiet, beside Privacy: Myrtle never asks a reader to sign in.
+  const more = accountsOn ? [ACCOUNT, ...MORE] : MORE;
   return (
     <footer className="mt-(--space-7) border-t border-rule lg:mt-(--space-8)">
       <div className={cn(CONTAINER, "space-y-5 py-8")}>
@@ -56,7 +62,7 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-3 type-ui-caption text-ink-muted">
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
-            {MORE.map((l) => (
+            {more.map((l) => (
               <li key={l.href}>
                 <Link
                   href={l.href}

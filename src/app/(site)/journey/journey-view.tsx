@@ -90,6 +90,8 @@ import { CARD, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
 import { JourneySkeleton } from "@/components/myrtle/skeletons";
+import { AccountPanel } from "@/components/account/account-panel";
+import { accountsOn } from "@/lib/account/flag";
 
 export type ReviewQuestion = {
   quiz: Pick<QuizView, "id" | "book" | "idea">;
@@ -264,6 +266,7 @@ export function JourneyView({
               <ModeSetting />
             </SettingsPanel>
             <YourData data={data!} />
+            {accountsOn && <AccountPanel />}
           </div>
         </div>
       ) : section === "awards" ? (
@@ -908,6 +911,8 @@ const SETTINGS_SECTIONS: Array<[string, string]> = [
   ["art", "Art"],
   ["questions", "Questions"],
   ["your-data", "Your progress file"],
+  // Only while accounts are on (account-signin): off, no entry shows.
+  ...(accountsOn ? [["account", "Account"] as [string, string]] : []),
 ];
 
 function SettingsPanel({

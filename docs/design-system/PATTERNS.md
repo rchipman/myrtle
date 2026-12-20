@@ -93,6 +93,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 - **A section title**: `SectionHeading` (myrtle/section-heading.tsx) over a `KICKER`; inside a panel `PANEL_HEADING`. Pages: book and era pages. Specimen: #headings.
 - **Jump between a page's sections**: `SectionNav` (myrtle/section-nav.tsx) on book and era pages, `SettingsNav` (myrtle/settings-nav.tsx) on Settings. Pages: /read/[book], /eras/[era], /journey/settings. Specimen: #book-page.
+- **Sign in, sign out, delete an account**: `AccountPanel` (account/account-panel.tsx), the Account section of Settings, shown only while accounts are on (src/lib/account/flag.ts); a lone filled Continue with Google, an "or" rule, then an email-link field with a quiet button; signed in, Sign out beside who you are and Delete my account in its own row, which asks twice as Replace does under Your progress file. Pages: /journey/settings. Specimen: #account.
 - **The site's frame**: `SiteHeader`, `StoryRibbon`, `SiteFooter` (shell/); on a focus page `FocusBar` (shell/focus-bar.tsx) with `FocusJourneyBadge`. Pages: everywhere. Specimen: #shell.
 - **Back to the top of a long page**: `BackToTop` (shell/back-to-top.tsx). Pages: every long page. Specimen: #back-to-top.
 

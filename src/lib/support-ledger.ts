@@ -61,7 +61,7 @@ export const SAMPLE_LEDGER: LedgerMonth[] = [
       {
         kind: "accounts",
         title: "Accounts",
-        note: "Not on yet; about $25 a month once they open",
+        note: "Not on yet; Supabase and Resend, about $25 a month once they open",
         cents: 0,
       },
     ],

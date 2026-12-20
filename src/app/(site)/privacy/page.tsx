@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
+import { accountsOn } from "@/lib/account/flag";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
 
 export const metadata: Metadata = {
@@ -52,6 +53,19 @@ const SECTIONS: LegalSection[] = [
       </>,
     ],
   },
+  // Only while accounts are on (account-signin); account-privacy-text
+  // writes the whole of what accounts store before they open.
+  ...(accountsOn
+    ? [
+        {
+          heading: "If you choose to sign in",
+          body: [
+            "Signing in is never needed. If you choose to, Myrtle keeps your account with Supabase, which stores your email address and when you signed in. Signing in with Google tells Google that you use Myrtle and gives us your name and email address from it. A sign-in link by email is sent through Resend, which sees your email address to deliver it.",
+            "Delete my account, in Settings under Account, removes your account and everything it keeps at once. Signing out leaves your progress in this browser as it is.",
+          ],
+        },
+      ]
+    : []),
   {
     heading: "When you write to us",
     body: [

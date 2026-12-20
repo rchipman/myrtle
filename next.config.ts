@@ -1,12 +1,16 @@
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
+import { accountsOrigin } from "./src/lib/account/flag";
 
 /**
  * What a page may load. Scripts and styles allow inline because Next.js
  * writes its start-up data inline and nonces would make every page dynamic;
  * the policy still stops outside scripts, plugins, framing and form posts.
- * Map tiles come from OpenFreeMap and the elevation tiles from AWS.
+ * Map tiles come from OpenFreeMap and the elevation tiles from AWS. While
+ * accounts are on (account-signin), the browser also talks to Myrtle's
+ * Supabase project; off, its host is not in the policy at all.
  */
+const SUPABASE = accountsOrigin();
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline'",
@@ -15,7 +19,7 @@ const CSP = [
   "font-src 'self' data:",
   // Narration: Bob Souer's BSB from openbible.com, the KJV from archive.org.
   "media-src 'self' blob: https://openbible.com https://archive.org https://*.archive.org",
-  "connect-src 'self' https://tiles.openfreemap.org https://elevation-tiles-prod.s3.amazonaws.com",
+  `connect-src 'self' https://tiles.openfreemap.org https://elevation-tiles-prod.s3.amazonaws.com${SUPABASE ? ` ${SUPABASE}` : ""}`,
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",
