@@ -603,8 +603,28 @@ export function validate(
   }
 
   // ---- key ideas
+  // The ideas a Lent reader or a leader's link reaches first open with one
+  // line naming the passage and why it matters (idea-opening-lines; Rob: the
+  // Whole Story's ideas now, the rest by book in mvp).
+  const wholeStory = content.paths.find((p) => p.id === "whole-story");
+  const needOpening = new Set(
+    [...(wholeStory?.sessions ?? []), ...(wholeStory?.sideStops ?? [])].flatMap(
+      (s) => s.ideas,
+    ),
+  );
   for (const k of content.ideas) {
     const b = books.get(k.book);
+    if (k.opening) {
+      prose(k.file, "opening", [k.opening]);
+      // "Psalm 23" names Psalms
+      if (b && !k.opening.includes(b.title.replace(/^Psalms$/, "Psalm")))
+        warn(k.file, "opening", `name the passage: "${b.title}" isn't in it`);
+    } else if (needOpening.has(k.id))
+      err(
+        k.file,
+        "opening",
+        "a Whole Story idea opens with one line: the passage and why it matters",
+      );
     if (!b) err(k.file, "book", `unknown book "${k.book}"`);
     else {
       if (!k.file.includes(`/books/${b.id}/`))

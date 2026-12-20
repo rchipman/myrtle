@@ -9,7 +9,10 @@
  * few made on first visit rather than at build time, it fails when:
  *   - <main> holds no <h1> (the page's own heading is not in the HTML), or
  *   - <main> opens on a pending Suspense boundary (<!--$?--> before the h1), or
- *   - the page carries a $RC( swap script.
+ *   - the page carries a $RC( swap script, or
+ *   - its <title> uses a product word a searcher never types ("Deep dive",
+ *     "The Path"): titles say what the page is about (idea-opening-lines,
+ *     after seo-titles-round-2 took them out).
  * Runs on the production build, on its own port, after check:pages.
  *
  *   npm run check:first-html          after `npm run build`
@@ -32,6 +35,9 @@ const EXTRA = {
   sources: "/sources",
   "hard stories": "/about/hard-stories",
 };
+/** Myrtle's own names for its parts, never a searcher's words. Case kept:
+ * "on the path to Emmaus" is a story, "The Path" is the product. */
+const PRODUCT_WORDS = /\bDeep [Dd]ives?\b|\bThe Path\b/;
 /** Pages whose heading is drawn from the reader's own progress, on the client. */
 const CLIENT_HEADED = new Set(["/journey", "/journey/settings", "/atlas"]);
 
@@ -80,6 +86,9 @@ for (const [kind, path] of Object.entries(pages)) {
   if (pendingAt >= 0 && (h1 < 0 || pendingAt < h1))
     why.push("<main> opens on a pending boundary (a skeleton)");
   if (html.includes("$RC(")) why.push("swaps content in by $RC()");
+  const title = html.match(/<title[^>]*>([^<]*)<\/title>/)?.[1] ?? "";
+  const word = title.match(PRODUCT_WORDS)?.[0];
+  if (word) why.push(`title says "${word}": "${title}"`);
   if (why.length) problems.push(`${kind} (${path}): ${why.join("; ")}`);
 }
 

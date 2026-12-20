@@ -399,6 +399,10 @@ export const KeyIdea = z.object({
   arc: Id,
   order: z.number().int().nonnegative(),
   title: z.string().min(3).max(90),
+  /** One plain sentence before the story: the passage it is and why it
+   * matters. The page's first text and its meta description
+   * (idea-opening-lines). */
+  opening: z.string().min(40).max(220).optional(),
   /** The 2-minute version. */
   body: z.array(z.string().min(20)).min(1).max(5),
   /** One short BSB passage per `body` paragraph, in order, shown under it on

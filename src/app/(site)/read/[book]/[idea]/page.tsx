@@ -93,7 +93,9 @@ export async function generateMetadata({
           found.idea.title,
           found.idea.whereToRead[0] && chapterLabel(found.idea.whereToRead[0]),
         ),
-        description: describe(stripEmphasis(found.idea.body[0])),
+        description: describe(
+          stripEmphasis(found.idea.opening ?? found.idea.body[0]),
+        ),
         ...canonical(`/read/${found.book.id}/${found.idea.id}`),
       }
     : {};
@@ -161,7 +163,7 @@ export default async function Page({
             idea.title,
             idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]),
           ),
-          description: describe(stripEmphasis(idea.body[0])),
+          description: describe(stripEmphasis(idea.opening ?? idea.body[0])),
           path: `${base}/${idea.id}`,
           image: neighbourArt(book.id, idea.id),
           dates: contentDates([
