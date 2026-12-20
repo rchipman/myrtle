@@ -6,7 +6,7 @@ status: building
 
 # Progress sync: plan
 
-**Status:** building (sync-ready-progress). The server side is account-sync's.
+**Status:** building (sync-ready-progress, account-sync). The server side is in supabase/migrations (20261221000000_progress_sync.sql) and src/lib/account/sync.ts: pull, merge by this rule, write back naming the revision pulled, journal text encrypted in Postgres.
 
 ## Goal
 

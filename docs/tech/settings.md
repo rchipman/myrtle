@@ -2,7 +2,11 @@
 
 What a reader can set, and where each setting is kept. Settings live in the
 browser, per device, and are separate from progress (the progress store is
-`progress-store.md`). None of them is in the progress export, and none is sent
+`progress-store.md`). None of them is in the progress export. While accounts
+are on and a reader is signed in, account sync (`src/lib/account/sync.ts`,
+`SYNCED_SETTINGS` in `sync-core.ts`) carries `myrtle-prefs` without the name,
+the translation, the theme, the reading settings and the narrator picks to
+their account, the later change winning key by key; otherwise none is sent
 anywhere.
 
 Source files: `src/lib/reading-settings.ts` (the "Aa" panel),
@@ -72,5 +76,6 @@ needed for correctness; each page must work with the key absent.
 Keep storage keys stable (a rename silently resets every reader). Add a value
 to the allowed list and the parser together. If the setting affects the first
 paint, update the boot script and `layout.tsx`. If it must travel with a
-reader to another device, it does not belong here: it belongs in the progress
-store.
+reader to another device, add its key to `SYNCED_SETTINGS` (a whole value, the
+later change wins) or, if it is a record of what they did, put it in the
+progress store.

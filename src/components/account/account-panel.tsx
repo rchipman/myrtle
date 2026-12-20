@@ -26,6 +26,11 @@ import {
   watchSession,
 } from "@/lib/account/client";
 import { onlyService } from "@/lib/account/service";
+import {
+  syncLine,
+  useSyncStatus,
+  type SyncStatus,
+} from "@/lib/account/sync-status";
 
 type Message = { error: boolean; text: string } | null;
 
@@ -34,6 +39,7 @@ export function AccountPanel() {
   const [session, setSession] = useState<Session | null | undefined>();
   const [message, setMessage] = useState<Message>(null);
   const [busy, setBusy] = useState(false);
+  const sync = useSyncStatus();
 
   useEffect(
     () =>
@@ -84,6 +90,7 @@ export function AccountPanel() {
             email={session.user.email}
             provider={onlyService(session.user.app_metadata)}
             busy={busy}
+            sync={sync}
             onSignOut={() =>
               void run(signOut, "You're signed out on this browser.")
             }
@@ -146,6 +153,7 @@ export function AccountSpecimen({
           <SignedIn
             email="ruth@example.org"
             busy={false}
+            sync={{ state: "saved", at: Date.UTC(2027, 1, 18, 16, 12) }}
             onSignOut={none}
             onDelete={never}
             confirming={state === "confirm"}
@@ -268,6 +276,7 @@ function SignedIn({
   onSignOut,
   onDelete,
   confirming = false,
+  sync,
 }: {
   email?: string;
   /** How they signed in: "google", "facebook", "email". */
@@ -277,6 +286,8 @@ function SignedIn({
   onDelete: () => Promise<boolean>;
   /** Opens on the second ask (the design-system specimen). */
   confirming?: boolean;
+  /** Where account sync stands (account-sync). */
+  sync: SyncStatus;
 }) {
   const [confirm, setConfirm] = useState(confirming);
   return (
@@ -299,8 +310,14 @@ function SignedIn({
           </Button>
         )}
       </div>
-      <p className="mt-1 text-sm text-ink-muted">
-        Signing out leaves your progress in this browser.
+      <p
+        role="status"
+        className={cn(
+          "mt-1 text-sm text-ink-muted",
+          sync.state === "refused" && "font-semibold text-ink",
+        )}
+      >
+        {syncLine(sync)}
       </p>
       {confirm ? (
         <div

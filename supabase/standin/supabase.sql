@@ -1,0 +1,27 @@
+-- What a Supabase project gives every database, as far as Myrtle's
+-- migrations use it, for running them in PGlite with no Docker
+-- (account-sync): the extensions schema with pgcrypto, the anon and
+-- authenticated roles, auth.users and auth.uid() (read from the
+-- request.jwt.claim.sub setting, as Supabase's does), and Vault.
+-- Never applied to a real project: Supabase has all of this already.
+create schema extensions;
+create extension pgcrypto schema extensions;
+create role anon nologin;
+create role authenticated nologin;
+grant usage on schema public to anon, authenticated;
+create schema auth;
+grant usage on schema auth to anon, authenticated;
+create table auth.users (id uuid primary key);
+create function auth.uid() returns uuid language sql stable as $$
+  select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid
+$$;
+grant execute on function auth.uid() to anon, authenticated;
+create schema vault;
+create table vault.secrets (name text unique, secret text not null);
+create view vault.decrypted_secrets as
+  select name, secret as decrypted_secret from vault.secrets;
+create function vault.create_secret(s text, n text, d text default '')
+returns uuid language sql as $$
+  insert into vault.secrets (name, secret) values (n, s);
+  select gen_random_uuid();
+$$;
