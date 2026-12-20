@@ -56,7 +56,8 @@ const config = (phase: string): NextConfig => ({
   // The art page lists the sketch covers by reading their folder.
   outputFileTracingIncludes: {
     // The checked content, read once per server start (lib/content/load.ts).
-    "*": [".snapshot/content.json"],
+    // The keys the Proxy checks before a page streams (src/proxy.ts).
+    "*": [".snapshot/content.json", ".snapshot/route-keys.json"],
     "/generated-art": ["public/art/covers/sketch/**"],
   },
   // Rob opens the dev server at 127.0.0.1 too; without this its client

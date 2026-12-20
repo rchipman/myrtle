@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "npm run -s art:slim && npm run -s content:snapshot",
+    "prebuild": "npm run -s art:slim && npm run -s content:snapshot && npm run -s content:route-keys",
     "content:snapshot": "tsx scripts/content/snapshot.ts",
+    "content:route-keys": "tsx --conditions=react-server scripts/content/route-keys.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
