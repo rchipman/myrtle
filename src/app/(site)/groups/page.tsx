@@ -16,7 +16,7 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 import { KICKER, PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { LEGAL_LINK } from "../legal-page";
-import { CopyLink } from "./copy-link";
+import { CopyLink, PrintButton } from "./copy-link";
 
 const YEAR = 2027;
 const HREF = "/groups";
@@ -81,6 +81,11 @@ function Medallion({
  * sketch, its stops as links and one Reflect question to talk about. The
  * weeks follow the path's arcs (src/lib/group-plan.ts) and slow near the end
  * so the cross falls in Holy Week. A draft, like the path itself.
+ *
+ * Printed, it is a one-page handout for groups that meet in a room
+ * (groups-print-handout, Rob's pick: a print stylesheet): the title, the
+ * weeks with their dates, stops and question, and Myrtle's name and link at
+ * the foot; no nav, buttons, pictures or the how-it-works notes.
  */
 export default function Page() {
   const path = visiblePath(MAIN_PATH);
@@ -102,21 +107,24 @@ export default function Page() {
   const opener = byId.get("in-the-beginning")?.sketch;
 
   return (
-    <article className="space-y-14 py-6">
+    <article
+      data-handout
+      className="space-y-14 py-6 print:space-y-3 print:py-0"
+    >
       <SideSketch
         src="/art/covers/sketch/creation.webp"
         alt="A sketch of a river winding between orchards toward a lake and hills, birds in the evening sky."
       >
-        <div className="space-y-10">
+        <div className="space-y-10 print:space-y-0">
           <header>
             <div className="flex items-center gap-3">
               <p className={KICKER}>For Lent {YEAR}</p>
               <DraftBadge />
             </div>
-            <h1 className="mt-3 font-reading text-4xl font-medium">
+            <h1 className="mt-3 font-reading text-4xl font-medium print:mt-1 print:text-2xl">
               Use Myrtle with a group
             </h1>
-            <p className="mt-4 max-w-prose font-reading text-xl text-ink-muted">
+            <p className="mt-4 max-w-prose font-reading text-xl text-ink-muted print:hidden">
               Seven weeks through The Whole Story, from creation to the empty
               tomb, ending on Easter Sunday. Everyone reads a few short stops on
               their own each week, and the group meets once to talk about them.
@@ -127,7 +135,7 @@ export default function Page() {
             aria-label="Start"
             className={cn(
               PANEL_INSET,
-              "flex max-w-2xl flex-col items-start gap-5 p-(--space-5) sm:flex-row sm:items-center sm:gap-6",
+              "flex max-w-2xl flex-col items-start gap-5 p-(--space-5) sm:flex-row sm:items-center sm:gap-6 print:hidden",
             )}
           >
             <Medallion
@@ -141,6 +149,7 @@ export default function Page() {
                   Start The Whole Story
                 </ButtonLink>
                 <CopyLink url={`${SITE_URL}${HREF}`} />
+                <PrintButton />
               </div>
               <p className="font-ui text-sm text-ink-muted">
                 Send your group this page:{" "}
@@ -154,7 +163,7 @@ export default function Page() {
             </div>
           </section>
 
-          <section aria-labelledby="how" className="space-y-5">
+          <section aria-labelledby="how" className="space-y-5 print:hidden">
             <SectionHeading id="how" title="How it works" />
             <ul className="max-w-2xl space-y-5">
               <li className="flex gap-4">
@@ -197,9 +206,13 @@ export default function Page() {
         </div>
       </SideSketch>
 
-      <section aria-labelledby="weeks" className="space-y-6">
-        <SectionHeading id="weeks" title="Seven weeks to Easter" />
-        <p className="max-w-prose font-ui text-ink-muted">
+      <section aria-labelledby="weeks" className="space-y-6 print:space-y-2">
+        <SectionHeading
+          id="weeks"
+          title="Seven weeks to Easter"
+          className="print:[&>h2]:text-xl"
+        />
+        <p className="max-w-prose font-ui text-ink-muted print:max-w-none print:text-xs">
           Lent {YEAR} runs from Ash Wednesday, {dayMonth(ashWednesday)}, to
           Easter Sunday, {dayMonth(easter)}. Each week is one part of the path;
           it slows down near the end so the cross falls in Holy Week.
@@ -211,21 +224,21 @@ export default function Page() {
               <li
                 key={w.label}
                 className={cn(
-                  "grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-(--space-4) gap-y-(--space-3) border-t py-(--space-5) md:grid-cols-[4.5rem_minmax(0,1fr)_15rem] md:gap-x-(--space-5)",
+                  "grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-(--space-4) gap-y-(--space-3) border-t py-(--space-5) break-inside-avoid md:grid-cols-[4.5rem_minmax(0,1fr)_15rem] md:gap-x-(--space-5) print:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] print:gap-x-(--space-4) print:gap-y-0 print:py-1.5",
                   w.holy ? "border-rule-strong" : "border-rule",
                 )}
               >
                 <Medallion
                   src={w.asked?.sketch?.src}
                   focus={w.asked?.sketch?.focus}
-                  className="size-14 md:size-18"
+                  className="size-14 md:size-18 print:hidden"
                 />
                 <div className="min-w-0">
                   <p className={KICKER}>{w.label}</p>
-                  <h3 className="mt-1 font-reading text-xl text-ink">
+                  <h3 className="mt-1 font-reading text-xl text-ink print:mt-0 print:text-base">
                     {w.title}
                   </h3>
-                  <ul className="mt-2 flex flex-wrap gap-x-2 gap-y-1 font-ui text-sm text-ink-muted">
+                  <ul className="mt-2 flex flex-wrap gap-x-2 gap-y-1 font-ui text-sm text-ink-muted print:mt-0.5 print:gap-y-0 print:text-xs">
                     {w.stops.map((s, i) => (
                       <li key={s.id} className="flex gap-2">
                         <span>
@@ -238,18 +251,18 @@ export default function Page() {
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-2 type-ui-caption text-ink-muted">
+                  <p className="mt-2 type-ui-caption text-ink-muted print:hidden">
                     {w.after
                       ? `${w.stops.length} stops to finish the path, for one more meeting or on your own`
                       : `${w.stops.length} stops · about ${minutes} minutes`}
                   </p>
                 </div>
                 {w.asked && (
-                  <div className="col-start-2 md:col-start-3 md:border-l md:border-rule md:pl-(--space-5)">
-                    <p className="font-ui text-sm font-semibold text-ink-muted">
+                  <div className="col-start-2 md:col-start-3 md:border-l md:border-rule md:pl-(--space-5) print:col-start-2 print:border-l print:border-rule print:pl-(--space-4) print:leading-snug">
+                    <p className="font-ui text-sm font-semibold text-ink-muted print:inline print:text-xs">
                       To talk about
                     </p>
-                    <p className="mt-1 font-reading text-lg leading-snug text-ink">
+                    <p className="mt-1 font-reading text-lg leading-snug text-ink print:ml-1 print:inline print:text-sm">
                       {w.asked.reflect}
                     </p>
                   </div>
@@ -259,7 +272,7 @@ export default function Page() {
           })}
         </ol>
         {sideStops.length > 0 && (
-          <p className="max-w-prose font-ui text-sm text-ink-muted">
+          <p className="max-w-prose font-ui text-sm text-ink-muted print:hidden">
             {sideStops.length} side stops wait along the way for anyone who
             wants more: {sideStops.slice(0, -1).join(", ")} and{" "}
             {sideStops.at(-1)}.
@@ -268,7 +281,7 @@ export default function Page() {
       </section>
 
       {path.lesson && (
-        <section aria-labelledby="shows" className="space-y-5">
+        <section aria-labelledby="shows" className="space-y-5 print:hidden">
           <SectionHeading id="shows" title="What the story shows" />
           <p className="max-w-prose font-reading text-xl text-ink">
             {path.lesson}
@@ -276,7 +289,7 @@ export default function Page() {
         </section>
       )}
 
-      <p className="max-w-prose border-t border-rule pt-6 font-ui text-sm text-ink-muted">
+      <p className="max-w-prose border-t border-rule pt-6 font-ui text-sm text-ink-muted print:hidden">
         The Whole Story is a draft, checked by review agents and open to
         correction; if something reads wrong,{" "}
         <Link href="/report" className={LEGAL_LINK}>
@@ -288,6 +301,16 @@ export default function Page() {
           How we built this
         </Link>{" "}
         says how every page is checked.
+      </p>
+      {/* the handout's foot: who made it and where the path is */}
+      <p className="hidden font-ui text-xs text-ink-muted print:block">
+        Myrtle, free with no sign-up:{" "}
+        <span className="font-semibold text-ink">
+          {SITE_URL.replace(/^https:\/\//, "")}
+          {HREF}
+        </span>
+        . Each stop is about 10 minutes; your place is kept on your own phone or
+        computer.
       </p>
     </article>
   );

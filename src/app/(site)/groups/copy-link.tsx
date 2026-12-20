@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Link2 } from "lucide-react";
+import { Check, Link2, Printer } from "lucide-react";
 import { Button } from "@/components/myrtle/button";
 
 /**
@@ -27,6 +27,19 @@ export function CopyLink({ url }: { url: string }) {
     <Button variant="secondary" size="lg" onClick={copy}>
       <Icon aria-hidden className="size-4" strokeWidth={1.75} />
       <span aria-live="polite">{copied ? "Copied" : "Copy link"}</span>
+    </Button>
+  );
+}
+
+/**
+ * Print this page as the group's one-page handout (groups-print-handout):
+ * the print styles on /groups leave the weeks, stops and questions.
+ */
+export function PrintButton() {
+  return (
+    <Button variant="secondary" size="lg" onClick={() => window.print()}>
+      <Printer aria-hidden className="size-4" strokeWidth={1.75} />
+      Print
     </Button>
   );
 }

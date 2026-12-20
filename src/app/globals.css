@@ -1436,6 +1436,25 @@ html[data-hard-notes="off"] .hard-note {
   display: none !important;
 }
 
+/* ---------- The group handout ----------
+ * Printing /groups gives one page for groups that meet in a room
+ * (groups-print-handout): the page's own print: classes keep the weeks; here
+ * the site's header, footer and floating controls leave. */
+@media print {
+  body:has([data-handout]) header:has(> a[href="#main"]),
+  body:has([data-handout]) footer,
+  body:has([data-handout]) nextjs-portal {
+    display: none !important;
+  }
+  body:has([data-handout]) main {
+    padding-top: 0;
+  }
+  /* links mean nothing on paper: the stops read as plain words */
+  [data-handout] a {
+    text-decoration: none;
+  }
+}
+
 /* ---------- Toast timer ----------
  * The bar along a toast's top running down its time (celebration.tsx,
  * ToastTimer); the card leaves when it ends. Paused while the reader hovers
