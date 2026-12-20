@@ -107,7 +107,8 @@ export function watchSession(
   let stop = () => {};
   let live = true;
   const failed = linkError();
-  const returned = new URLSearchParams(window.location.search).has("code");
+  const returned =
+    !!failed || new URLSearchParams(window.location.search).has("code");
   void supabase()
     .then(async (sb) => {
       if (!live) return;
@@ -118,7 +119,9 @@ export function watchSession(
       const { data: s, error } = await sb.auth.getSession();
       if (!live) return;
       let problem = failed ?? (error ? friendly(error.message) : undefined);
-      if (returned && !s.session) {
+      // Supabase clears the code only when its exchange succeeds, so a code
+      // still in the address failed, even if an older session is kept.
+      if (new URLSearchParams(window.location.search).has("code")) {
         problem ??= friendly("code verifier");
         window.history.replaceState(null, "", `${RETURN_PATH}#account`);
       }

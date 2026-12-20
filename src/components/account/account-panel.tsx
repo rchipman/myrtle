@@ -223,7 +223,8 @@ function SignedOut({
         </div>
       </form>
       <p className="mt-4 text-sm text-ink-muted">
-        We keep only your email address.{" "}
+        An account keeps your email address and when you signed in, and your
+        name if you use Google; your progress stays in this browser.{" "}
         <Link href="/privacy" className="link-underline text-ink">
           How we look after it
         </Link>
