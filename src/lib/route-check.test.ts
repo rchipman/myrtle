@@ -8,6 +8,7 @@ import {
   pageMissing,
 } from "./route-check";
 import { routeKeys } from "./route-keys";
+import { pathTestContent } from "./content/path-test-content";
 import { SITEMAP_KINDS, sitemapPages } from "./sitemap";
 
 const keys = routeKeys();
@@ -72,11 +73,18 @@ describe("the Proxy's 404 check (soft-404-keys)", () => {
       `/read/${book}/echoes`,
       `/read/${book}/echoes/${book}`,
       "/paths/no-such-path/test",
+      // decided by the page's own lookup, not the key list under test
       ...keys.paths
-        .filter((id) => !keys.pathTests.includes(id))
+        .filter((id) => pathTestContent(id) === null)
         .map((id) => `/paths/${id}/test`),
     ])
       expect(pageMissing(path, keys), path).toBe(true);
+  });
+
+  it("has a quizless path to guard (how-we-got-the-bible, 2026-12-20)", () => {
+    expect(
+      keys.paths.filter((id) => pathTestContent(id) === null).length,
+    ).toBeGreaterThan(1);
   });
 
   it("matches the Proxy's literal matcher and key file", () => {
