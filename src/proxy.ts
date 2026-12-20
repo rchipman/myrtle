@@ -52,6 +52,7 @@ export const config = {
     "/eras/:era",
     "/read/:path+",
     "/paths/:path",
+    "/paths/:path/test",
     "/path/:session",
     "/bible/:book/:chapter",
   ],

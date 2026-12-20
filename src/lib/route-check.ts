@@ -26,10 +26,14 @@ export type RouteKeys = {
   eras: string[];
   /** /read/[book]/[idea] and /read/[book]/open/[idea]: visible book → its ideas. */
   ideas: Record<string, string[]>;
-  /** /read/[book]/echoes/[other]: every book's slug. */
-  bookSlugs: string[];
+  /** /read/[book]/echoes/[other]: visible book → the books it has echoes with. */
+  echoes: Record<string, string[]>;
+  /** /read/[book]/test: the books with chapter quizzes. */
+  bookTests: string[];
   /** /paths/[path] */
   paths: string[];
+  /** /paths/[path]/test: every path but the main one. */
+  pathTests: string[];
   /** /path/[session]: stops and side stops. */
   sessions: string[];
   /** /bible/[book]/[chapter]: book slug → its chapter count. */
@@ -44,12 +48,17 @@ export const ROUTE_CHECK_MATCHER = [
   "/eras/:era",
   "/read/:path+",
   "/paths/:path",
+  "/paths/:path/test",
   "/path/:session",
   "/bible/:book/:chapter",
 ];
 
 const has = (list: string[] | undefined, key: string) =>
   !!list && list.includes(key);
+
+/** A record's own entry only, so "constructor" or "toString" is never a key. */
+const own = <T>(rec: Record<string, T>, key: string): T | undefined =>
+  Object.hasOwn(rec, key) ? rec[key] : undefined;
 
 function decode(part: string): string | undefined {
   try {
@@ -72,30 +81,32 @@ export function pageMissing(pathname: string, keys: RouteKeys): boolean {
     case "reference":
       return n === 2 && !has(keys.reference, a);
     case "deep-dives":
-      if (n === 2) return !(a in keys.dives);
-      if (n === 3) return !has(keys.dives[a], b);
+      if (n === 2) return !own(keys.dives, a);
+      if (n === 3) return !has(own(keys.dives, a), b);
       return false;
     case "eras":
       return n === 2 && !has(keys.eras, a);
     case "paths":
-      return n === 2 && !has(keys.paths, a);
+      if (n === 2) return !has(keys.paths, a);
+      if (n === 3 && b === "test") return !has(keys.pathTests, a);
+      return false;
     case "path":
       // /path/test is a page of its own beside /path/[session]
       return n === 2 && a !== "test" && !has(keys.sessions, a);
     case "read": {
       if (n < 2) return false;
-      const ideas = keys.ideas[a];
+      const ideas = own(keys.ideas, a);
       if (!ideas) return true;
-      if (n === 3 && !["echoes", "open", "test"].includes(b))
-        return !ideas.includes(b);
+      if (n === 3 && b === "test") return !has(keys.bookTests, a);
+      // /read/[book]/open redirects to the book; any other third part is an idea
+      if (n === 3 && b !== "open") return !ideas.includes(b);
       if (n === 4 && b === "open") return !ideas.includes(c);
-      // a book's echoes with itself is left to the page
-      if (n === 4 && b === "echoes") return !has(keys.bookSlugs, c);
+      if (n === 4 && b === "echoes") return !has(own(keys.echoes, a), c);
       return false;
     }
     case "bible": {
       if (n !== 3) return false;
-      const count = keys.chapters[a.toLowerCase()];
+      const count = own(keys.chapters, a.toLowerCase());
       const ch = Number(b);
       return !count || !Number.isInteger(ch) || ch < 1 || ch > count;
     }

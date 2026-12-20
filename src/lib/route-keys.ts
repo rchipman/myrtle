@@ -6,11 +6,14 @@
  */
 import "server-only";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { pairEchoes } from "@/lib/bible/xrefs";
 import { eraDoorIds } from "@/lib/content/era-door";
 import { eventSheetKeys } from "@/lib/content/event-sheet";
 import { isVisible } from "@/lib/content/load";
+import { MAIN_PATH } from "@/lib/path-href";
 import { sessionIds, visiblePaths } from "@/lib/content/paths";
 import {
+  chapterQuizzes,
   getContent,
   visibleBooks,
   visibleDives,
@@ -36,8 +39,27 @@ export function routeKeys(): RouteKeys {
     ideas: Object.fromEntries(
       visibleBooks().map((b) => [b.id, visibleIdeas(b.id).map((i) => i.id)]),
     ),
-    bookSlugs: BOOKS.map(bookSlug),
+    // as the echoes page's find(): another book, with at least one echo
+    echoes: Object.fromEntries(
+      visibleBooks().map((b) => [
+        b.id,
+        BOOKS.filter(
+          (o) => o.osis !== b.osis && pairEchoes(b.osis, o.osis).length > 0,
+        ).map(bookSlug),
+      ]),
+    ),
+    // as the book test page: a known book with chapter quizzes
+    bookTests: visibleBooks()
+      .filter(
+        (b) =>
+          BOOKS.some((i) => bookSlug(i) === b.id) &&
+          chapterQuizzes(b.id).length > 0,
+      )
+      .map((b) => b.id),
     paths: visiblePaths().map((p) => p.id),
+    pathTests: visiblePaths()
+      .map((p) => p.id)
+      .filter((id) => id !== MAIN_PATH),
     sessions: sessionIds(),
     chapters: Object.fromEntries(
       BOOKS.map((b) => [b.osis.toLowerCase(), b.chapters]),

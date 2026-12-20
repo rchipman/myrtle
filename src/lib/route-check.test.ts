@@ -27,13 +27,13 @@ describe("the Proxy's 404 check (soft-404-keys)", () => {
     for (const path of [
       "/path/test",
       "/paths",
-      `/paths/${keys.paths[0]}/test`,
+      `/paths/${keys.pathTests[0]}/test`,
       `/read/${book}`,
-      `/read/${book}/test`,
+      `/read/${keys.bookTests[0]}/test`,
       `/read/${book}/open`,
       `/read/${book}/${keys.ideas[book][0]}`,
       `/read/${book}/open/${keys.ideas[book][0]}`,
-      `/read/${book}/echoes/exodus`,
+      `/read/${book}/echoes/${keys.echoes[book][0]}`,
       `/glossary/${keys.glossary[0]}/`,
       `/reference/${keys.reference[0]}`,
       `/deep-dives/${dive}`,
@@ -64,6 +64,14 @@ describe("the Proxy's 404 check (soft-404-keys)", () => {
       "/bible/gen/0",
       "/bible/nope/1",
       "/glossary/%E0%A4%A",
+      "/read/constructor/anything",
+      "/read/constructor",
+      "/deep-dives/constructor",
+      "/deep-dives/constructor/anything",
+      "/bible/constructor/1",
+      `/read/${book}/echoes`,
+      `/read/${book}/echoes/${book}`,
+      "/paths/no-such-path/test",
     ])
       expect(pageMissing(path, keys), path).toBe(true);
   });
