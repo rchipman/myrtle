@@ -72,6 +72,9 @@ describe("the Proxy's 404 check (soft-404-keys)", () => {
       `/read/${book}/echoes`,
       `/read/${book}/echoes/${book}`,
       "/paths/no-such-path/test",
+      ...keys.paths
+        .filter((id) => !keys.pathTests.includes(id))
+        .map((id) => `/paths/${id}/test`),
     ])
       expect(pageMissing(path, keys), path).toBe(true);
   });

@@ -12,6 +12,7 @@ import { eventSheetKeys } from "@/lib/content/event-sheet";
 import { isVisible } from "@/lib/content/load";
 import { MAIN_PATH } from "@/lib/path-href";
 import { sessionIds, visiblePaths } from "@/lib/content/paths";
+import { pathTestContent } from "@/lib/content/path-test-content";
 import {
   chapterQuizzes,
   getContent,
@@ -59,7 +60,8 @@ export function routeKeys(): RouteKeys {
     paths: visiblePaths().map((p) => p.id),
     pathTests: visiblePaths()
       .map((p) => p.id)
-      .filter((id) => id !== MAIN_PATH),
+      // as PathTestPage: only a path with a test to draw
+      .filter((id) => id !== MAIN_PATH && pathTestContent(id) !== null),
     sessions: sessionIds(),
     chapters: Object.fromEntries(
       BOOKS.map((b) => [b.osis.toLowerCase(), b.chapters]),
