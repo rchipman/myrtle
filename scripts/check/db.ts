@@ -1,0 +1,350 @@
+/**
+ * check:db (tfl-kit-db; plan in docs/plans/supabase-check.md): Myrtle's
+ * database rules, checked against the real migrations in Postgres (PGlite,
+ * with supabase/standin for Supabase's auth, Vault and roles), since this Mac
+ * has no Docker for the Supabase CLI. No network, no live data.
+ *
+ *   1. A reader sees only their own rows. Every table in public must be in
+ *      scripts/check/db.json, or it fails. A visitor can touch no table and
+ *      run no function; reader a can do only what db.json allows to their
+ *      own rows and nothing to reader b's; the isolation steps run through
+ *      the functions; Delete my account leaves no row of a's anywhere.
+ *   2. An advisor, as far as one can run here: row-level security on every
+ *      table, every security definer function with its search_path set,
+ *      no function in public a visitor may run, and every foreign key
+ *      indexed. (Supabase's own advisors, and comparing the live schema
+ *      with the migrations, wait for the live project.)
+ *   3. The app's queries stay fast: seeded with db.json's readers, each
+ *      query's slowest of 5 runs against scripts/check/db-baseline.json,
+ *      failing at 1.5x and over 250 ms; each lookup in `plans` must use an
+ *      index, never a full scan.
+ *
+ *   npm run check:db              check, and log a line to db-log.jsonl
+ *   npm run check:db -- --update  record today's times as the baseline
+ *
+ * Exit 0 pass, 1 fail (tfl-kit results).
+ */
+import { execSync } from "node:child_process";
+import {
+  appendFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
+import type { PGlite, Transaction } from "@electric-sql/pglite";
+import { standinDb } from "../dev/supabase-standin";
+
+const ROOT = join(import.meta.dirname, "..", "..");
+const CONFIG = join(import.meta.dirname, "db.json");
+const BASELINE = join(import.meta.dirname, "db-baseline.json");
+const SLOWER = 1.5;
+const LIMIT_MS = 250;
+
+type Config = {
+  tables: Record<string, { owner: string; reader: string[]; why: string }>;
+  functions: string[];
+  isolation: Array<{ as: "a" | "b" | "admin"; sql: string; expect: string }>;
+  seed: { readers: number; sql: string };
+  queries: Record<string, string>;
+  plans: Record<string, string>;
+};
+
+const cfg = JSON.parse(readFileSync(CONFIG, "utf8")) as Config;
+const update = process.argv.includes("--update");
+const failures: string[] = [];
+const fail = (s: string) => failures.push(s);
+
+const A = "00000000-0000-4000-8000-00000000000a";
+const B = "00000000-0000-4000-8000-00000000000b";
+const OPS = ["select", "insert", "update", "delete"] as const;
+
+/** Runs `fn` as a signed-in reader (or the visitor), then rolls back. */
+async function as<T>(
+  db: PGlite,
+  who: string | null,
+  fn: (tx: Transaction) => Promise<T>,
+  keep = false,
+): Promise<T> {
+  let out: T | undefined;
+  const run = db.transaction(async (tx) => {
+    await tx.query(`set local role ${who ? "authenticated" : "anon"}`);
+    if (who)
+      await tx.query("select set_config('request.jwt.claim.sub', $1, true)", [
+        who,
+      ]);
+    out = await fn(tx);
+    if (!keep) await tx.rollback();
+  });
+  await run;
+  return out as T;
+}
+
+/** Whether `sql` is refused (an error) or touches no row. */
+async function refused(tx: Transaction, sql: string, params: unknown[] = []) {
+  try {
+    await tx.query("savepoint probe");
+    const r = await tx.query(sql, params);
+    await tx.query("release savepoint probe");
+    return (r.affectedRows ?? 0) === 0 && r.rows.length === 0;
+  } catch {
+    await tx.query("rollback to savepoint probe");
+    return true;
+  }
+}
+
+function opSql(op: (typeof OPS)[number], table: string, owner: string) {
+  switch (op) {
+    case "select":
+      return `select * from public.${table} where ${owner} = $1`;
+    case "insert":
+      return `insert into public.${table} (${owner}) values ($1)`;
+    case "update":
+      return `update public.${table} set ${owner} = ${owner} where ${owner} = $1`;
+    case "delete":
+      return `delete from public.${table} where ${owner} = $1`;
+  }
+}
+
+async function readersApart(db: PGlite) {
+  const { rows: tables } = await db.query<{ name: string; rls: boolean }>(
+    `select c.relname as name, c.relrowsecurity as rls from pg_class c
+       join pg_namespace n on n.oid = c.relnamespace
+      where n.nspname = 'public' and c.relkind = 'r' order by 1`,
+  );
+  const listed = Object.keys(cfg.tables);
+  for (const t of tables)
+    if (!listed.includes(t.name))
+      fail(`table ${t.name} has no rules in scripts/check/db.json`);
+  for (const name of listed)
+    if (!tables.some((t) => t.name === name))
+      fail(`db.json lists ${name}, which no migration makes`);
+
+  // Both readers made the way sign-in makes them; b with rows of every kind
+  // already, so a has something of b's to reach for. a's come in isolation.
+  await db.query("insert into auth.users (id) values ($1), ($2)", [A, B]);
+  await as(
+    db,
+    B,
+    (tx) =>
+      tx.query(
+        "select public.push_progress(0, '{\"v\":2}'::jsonb, '{}'::jsonb, '{}'::jsonb)",
+      ),
+    true,
+  );
+
+  for (const step of cfg.isolation) {
+    const run = (tx: Transaction | PGlite) =>
+      tx.query<{ v: unknown }>(`select (${step.sql}) as v`);
+    try {
+      const r =
+        step.as === "admin"
+          ? await run(db)
+          : await as(db, step.as === "a" ? A : B, run, true);
+      const got = r.rows[0]?.v;
+      if (String(got) !== step.expect)
+        fail(
+          `as ${step.as}: ${step.sql.slice(0, 60)}… gave ${String(got)}, not ${step.expect}`,
+        );
+    } catch (e) {
+      fail(
+        `as ${step.as}: ${step.sql.slice(0, 60)}… failed: ${(e as Error).message}`,
+      );
+    }
+  }
+
+  for (const [table, rule] of Object.entries(cfg.tables)) {
+    if (!tables.some((t) => t.name === table)) continue;
+    for (const op of OPS) {
+      const sql = opSql(op, table, rule.owner);
+      await as(db, null, async (tx) => {
+        if (!(await refused(tx, sql, [A])))
+          fail(`a visitor can ${op} ${table}`);
+      });
+      await as(db, A, async (tx) => {
+        if (!(await refused(tx, sql, [B])))
+          fail(`reader a can ${op} reader b's ${table}`);
+        const own = !(await refused(tx, sql, [A]));
+        // An insert of one's own row already made fails on its key: allowed
+        // or not, it shows nothing; select, update and delete must match.
+        if (op !== "insert" && own !== rule.reader.includes(op))
+          fail(
+            own
+              ? `reader a can ${op} their own ${table}, which db.json doesn't allow`
+              : `reader a can't ${op} their own ${table}, which db.json allows`,
+          );
+      });
+    }
+  }
+
+  await as(db, A, (tx) => tx.query("select public.delete_my_account()"), true);
+  for (const [table, rule] of Object.entries(cfg.tables)) {
+    const { rows } = await db.query<{ n: number }>(
+      `select count(*)::int as n from public.${table} where ${rule.owner} = $1`,
+      [A],
+    );
+    if (rows[0]?.n)
+      fail(`Delete my account left ${rows[0].n} of a's rows in ${table}`);
+  }
+}
+
+async function advisor(db: PGlite) {
+  const { rows: fns } = await db.query<{
+    name: string;
+    definer: boolean;
+    config: string[] | null;
+    anon: boolean;
+    authed: boolean;
+  }>(
+    `select p.proname as name, p.prosecdef as definer, p.proconfig as config,
+            has_function_privilege('anon', p.oid, 'execute') as anon,
+            has_function_privilege('authenticated', p.oid, 'execute') as authed
+       from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+      where n.nspname = 'public'`,
+  );
+  for (const f of fns) {
+    if (
+      f.definer &&
+      !(f.config ?? []).some((c) => c.startsWith("search_path="))
+    )
+      fail(`security definer function ${f.name} has no search_path set`);
+    if (f.anon) fail(`a visitor may run ${f.name}()`);
+    if (f.authed && !cfg.functions.includes(f.name))
+      fail(`readers may run ${f.name}(), which db.json doesn't list`);
+  }
+  for (const name of cfg.functions)
+    if (!fns.some((f) => f.name === name))
+      fail(`db.json lists ${name}(), which no migration makes`);
+  const { rows: tables } = await db.query<{ name: string; rls: boolean }>(
+    `select c.relname as name, c.relrowsecurity as rls from pg_class c
+       join pg_namespace n on n.oid = c.relnamespace
+      where n.nspname = 'public' and c.relkind = 'r'`,
+  );
+  for (const t of tables)
+    if (!t.rls) fail(`table ${t.name} has no row-level security`);
+  // A foreign key with no index starting with its columns.
+  const { rows: fks } = await db.query<{ fk: string; tbl: string }>(
+    `select c.conname as fk, c.conrelid::regclass::text as tbl
+       from pg_constraint c join pg_namespace n on n.oid = c.connamespace
+      where c.contype = 'f' and n.nspname = 'public'
+        and not exists (
+          select 1 from pg_index i
+           where i.indrelid = c.conrelid
+             and (i.indkey::int2[])[0:cardinality(c.conkey) - 1] = c.conkey
+        )`,
+  );
+  for (const f of fks) fail(`foreign key ${f.fk} on ${f.tbl} has no index`);
+}
+
+async function speed(db: PGlite): Promise<Record<string, number>> {
+  for (const statement of cfg.seed.sql.split(/;\s*/).filter(Boolean))
+    await db.query(
+      statement,
+      statement.includes("$1") ? [cfg.seed.readers] : [],
+    );
+  await db.query("analyze");
+  const { rows } = await db.query<{ id: string }>(
+    "select id from public.progress order by id limit 1 offset $1",
+    [Math.floor(cfg.seed.readers / 2)],
+  );
+  const reader = rows[0].id;
+
+  for (const [name, sql] of Object.entries(cfg.plans)) {
+    const plan = await db.query<{ "QUERY PLAN": string }>(`explain ${sql}`, [
+      reader,
+    ]);
+    const text = plan.rows.map((r) => r["QUERY PLAN"]).join("\n");
+    if (/Seq Scan/.test(text)) fail(`${name}: a full table scan (${sql})`);
+  }
+
+  const times: Record<string, number> = {};
+  for (const [name, sql] of Object.entries(cfg.queries)) {
+    let slowest = 0;
+    for (let i = 0; i < 5; i++) {
+      const ms = await as(db, reader, async (tx) => {
+        const t = performance.now();
+        await tx.query(sql);
+        return performance.now() - t;
+      });
+      slowest = Math.max(slowest, ms);
+    }
+    times[name] = Math.round(slowest * 10) / 10;
+  }
+  const base = existsSync(BASELINE)
+    ? (JSON.parse(readFileSync(BASELINE, "utf8")) as Record<string, number>)
+    : {};
+  for (const [name, ms] of Object.entries(times)) {
+    if (ms > LIMIT_MS) fail(`${name}: ${ms} ms, over ${LIMIT_MS} ms`);
+    else if (
+      !update &&
+      base[name] &&
+      ms > base[name] * SLOWER &&
+      ms - base[name] > 5
+    )
+      fail(
+        `${name}: ${ms} ms, over ${SLOWER}x the baseline's ${base[name]} ms`,
+      );
+    else if (!update && !base[name])
+      fail(
+        `${name}: no baseline; run npm run check:db -- --update once it looks right`,
+      );
+  }
+  if (update) writeFileSync(BASELINE, JSON.stringify(times, null, 2) + "\n");
+  return times;
+}
+
+async function main() {
+  const started = performance.now();
+  // Each part on its own fresh database, so one can't hide another's rows.
+  await readersApart(await standinDb());
+  await advisor(await standinDb());
+  const times = await speed(await standinDb());
+
+  let commit = "";
+  try {
+    commit = execSync("git rev-parse --short HEAD", {
+      cwd: ROOT,
+      stdio: ["ignore", "pipe", "ignore"],
+    })
+      .toString()
+      .trim();
+  } catch {}
+  const kit = JSON.parse(readFileSync(join(ROOT, ".tfl-kit.json"), "utf8")) as {
+    checks?: { logs?: string };
+  };
+  const logs = (kit.checks?.logs ?? "docs/tfl-kit").replace(
+    /^~(?=\/)/,
+    homedir(),
+  );
+  mkdirSync(logs, { recursive: true });
+  appendFileSync(
+    join(logs, "db-log.jsonl"),
+    JSON.stringify({
+      date: new Date().toISOString().slice(0, 10),
+      commit,
+      tables: Object.keys(cfg.tables).length,
+      failed: failures.length,
+      times,
+      seconds: Math.round((performance.now() - started) / 100) / 10,
+      ...(update && { updated: true }),
+    }) + "\n",
+  );
+
+  const tables = Object.keys(cfg.tables).join(", ");
+  if (failures.length) {
+    console.log(`check:db: ${failures.length} problem(s):`);
+    for (const f of failures) console.log(`  - ${f}`);
+    process.exit(1);
+  }
+  console.log(
+    `check:db: readers kept apart in ${tables}; advisor clean; ${Object.entries(
+      times,
+    )
+      .map(([n, ms]) => `${n} ${ms} ms`)
+      .join(", ")}${update ? " (baseline recorded)" : ""}.`,
+  );
+}
+
+void main();

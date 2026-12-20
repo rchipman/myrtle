@@ -5,10 +5,17 @@ for supabase". Status item `tfl-kit-db`. Built with `account-sync` (after
 MVP, shipped switched off), and it passes before the switch goes on.
 Ratings (apps-and-accounts.md, step 1) are the first tables it guards.
 
-Myrtle has no database today, so nothing here runs yet. When it does, it
-reads like the other kit checks: `npm run check:db`, one line a run in
-`docs/plans/db-log.jsonl`, shown on /tfl/kit, and a baseline that only
-accepts what a person has looked at.
+**Built (tfl-kit-db, 2026-12-20), as far as this Mac allows.** `npm run
+check:db` (scripts/check/db.ts, its rules in scripts/check/db.json, times in
+db-baseline.json) runs on every build:main, one line a run in the studio's
+`products/myrtle/logs/db-log.jsonl`. This Mac has no Docker for the Supabase
+CLI, so it runs the real migrations in PGlite with supabase/standin standing
+in for Supabase's auth, Vault and roles: parts 1 and 3 below in full, part 2
+as its own advisor (row-level security on every table, definer functions
+with a search_path, nothing a visitor may run, every foreign key indexed).
+Supabase's own advisors (2) and the live schema compare (4) wait for the
+live project (account-signin's steps); part 5 too. Not yet on /tfl/kit, and
+not yet in the studio kit for Attic and Woodshed.
 
 ## What it guards, most important first
 

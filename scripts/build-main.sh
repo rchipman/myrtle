@@ -27,6 +27,8 @@ fi
 # No known high or critical holes, no new copyleft or unknown licence.
 npm run -s check:deps
 npm run -s check:tests
+# Readers kept apart, the database advisor, query speed (tfl-kit-db).
+npm run -s check:db
 # New art and audio up to the media host before the build that points at it
 # (media-to-r2); nothing to do while NEXT_PUBLIC_MEDIA_BASE is empty. Files
 # the live site already uses are replaced only after every check below.

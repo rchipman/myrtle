@@ -1,0 +1,66 @@
+{
+  "$comment": "check:db (tfl-kit-db, docs/plans/supabase-check.md). Every table in public is listed here with who may touch it, or the check fails: a new table can't ship without its rules. owner: the column holding the reader's id. reader: what a signed-in reader may do to their own rows directly (anything else, and anything on another reader's rows, must be refused). Functions in public run by a signed-in reader are listed in functions; a visitor (anon) may run none. isolation: steps run as reader a or b (or as the visitor) after both are made, each with the value it must return. queries: what the app runs, timed on a seeded load; plans: lookups that must use an index.",
+  "tables": {
+    "accounts": {
+      "owner": "id",
+      "reader": ["select"],
+      "why": "made by a trigger on auth.users, removed with the auth user"
+    },
+    "progress": {
+      "owner": "id",
+      "reader": [],
+      "why": "only through pull_progress and push_progress, which check the caps and encrypt the journal"
+    }
+  },
+  "functions": [
+    "delete_my_account",
+    "progress_caps",
+    "pull_progress",
+    "push_progress"
+  ],
+  "isolation": [
+    {
+      "as": "a",
+      "sql": "select public.push_progress(0, '{\"v\":2,\"reflections\":[{\"id\":\"aaaaaaaaaaaa\"}]}'::jsonb, '{\"reflections/0\":\"only a\"}'::jsonb, '{}'::jsonb)::text",
+      "expect": "1"
+    },
+    {
+      "as": "b",
+      "sql": "select public.pull_progress()->'journal'->>'reflections/0' is null",
+      "expect": "true"
+    },
+    {
+      "as": "a",
+      "sql": "select public.pull_progress()->'journal'->>'reflections/0'",
+      "expect": "only a"
+    },
+    {
+      "as": "b",
+      "sql": "select public.push_progress(1, '{\"v\":2}'::jsonb, '{}'::jsonb, '{}'::jsonb)::text",
+      "expect": "2"
+    },
+    {
+      "as": "a",
+      "sql": "select public.pull_progress()->'journal'->>'reflections/0'",
+      "expect": "only a"
+    },
+    {
+      "as": "admin",
+      "sql": "select count(*)::text from public.progress where position(convert_to('only a', 'UTF8') in journal) > 0",
+      "expect": "0"
+    }
+  ],
+  "seed": {
+    "readers": 10000,
+    "sql": "insert into auth.users (id) select gen_random_uuid() from generate_series(1, $1); insert into public.progress (id, rev, doc, settings, bytes) select id, 1, jsonb_build_object('v', 2, 'reads', (select jsonb_agg(jsonb_build_object('id', md5(id::text || g), 'seq', g, 'idea', 'idea-' || g, 'book', 'genesis', 'at', 1790000000000 + g, 'day', '2026-11-04')) from generate_series(1, 40) g)), '{}'::jsonb, 4000 from auth.users"
+  },
+  "queries": {
+    "load my progress": "select public.pull_progress()",
+    "save my progress": "select public.push_progress((public.pull_progress()->>'rev')::bigint, public.pull_progress()->'doc', '{\"reflections/0\":\"a note\"}'::jsonb, '{}'::jsonb)",
+    "delete my account": "select public.delete_my_account()"
+  },
+  "plans": {
+    "a reader's progress": "select * from public.progress where id = $1",
+    "a reader's account": "select * from public.accounts where id = $1"
+  }
+}
