@@ -225,6 +225,20 @@ async function readersApart(db: PGlite) {
     }
   }
 
+  // Reader b's rows, whole, before a deletes: they must come through as
+  // they were, not just still be there.
+  const rowsOf = async (table: string, owner: string, id: string) =>
+    JSON.stringify(
+      (
+        await db.query(
+          `select to_jsonb(t) as r from public.${table} t where ${owner} = $1 order by 1`,
+          [id],
+        )
+      ).rows,
+    );
+  const before = new Map<string, string>();
+  for (const [table, rule] of Object.entries(cfg.tables))
+    before.set(table, await rowsOf(table, rule.owner, B));
   await as(db, A, (tx) => tx.query("select public.delete_my_account()"), true);
   for (const [table, rule] of Object.entries(cfg.tables)) {
     const count = async (id: string) =>
@@ -238,6 +252,8 @@ async function readersApart(db: PGlite) {
     if (left) fail(`Delete my account left ${left} of a's rows in ${table}`);
     if (!(await count(B)))
       fail(`reader a's Delete my account took reader b's ${table}`);
+    else if ((await rowsOf(table, rule.owner, B)) !== before.get(table))
+      fail(`reader a's Delete my account changed reader b's ${table}`);
   }
   for (const [who, id, want] of [
     ["a", A, 0],
