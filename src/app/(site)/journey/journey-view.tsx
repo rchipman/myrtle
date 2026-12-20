@@ -1054,10 +1054,16 @@ function YourData({ data }: { data: JourneyData }) {
           Your progress lives only in this browser. Download a copy to keep it
           safe or to move it to another device, then import it there.
         </p>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <Button onClick={download}>Download my progress</Button>
+        {/* Side by side at every width; on a phone the section's heading
+            carries "progress file", so the pair says just Download and
+            Import (settings-phone-tidy). */}
+        <div className="mt-4 flex gap-3">
+          <Button onClick={download}>
+            Download<span className="hidden sm:inline">&nbsp;my progress</span>
+          </Button>
           <Button variant="secondary" onClick={() => input.current?.click()}>
-            Import a progress file
+            Import
+            <span className="hidden sm:inline">&nbsp;a progress file</span>
           </Button>
           <input
             ref={input}

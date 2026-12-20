@@ -59,11 +59,14 @@ function Row({
 }) {
   return (
     <div className="py-1.5">
-      <div className="flex min-h-11 items-center justify-between gap-3">
-        <span id={`${id}-l`} className="min-w-0">
+      {/* A label never wraps beside its control: when both can't fit on
+          one line, the control moves under the label, still on the right
+          (settings-phone-tidy). */}
+      <div className="flex min-h-11 flex-wrap items-center justify-between gap-x-3 gap-y-1">
+        <span id={`${id}-l`} className="whitespace-nowrap">
           {label}
         </span>
-        {children}
+        <div className="ml-auto flex shrink-0">{children}</div>
       </div>
       {hint && (
         <p
