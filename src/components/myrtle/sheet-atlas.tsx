@@ -4,7 +4,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MlMap } from "maplibre-gl";
 import Link from "@/components/myrtle/link";
 import { useRouter } from "./nav-skeleton";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useNearView } from "@/lib/use-near-view";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import {
@@ -25,7 +25,6 @@ import {
 import { cn } from "@/lib/cn";
 import { EraArt } from "@/components/atlas/atlas-timeline";
 import type { EraId } from "@/lib/story";
-import { ChipHoverCard } from "./chip-hover-card";
 import { PANEL_RAISED } from "@/lib/ui";
 
 export type SheetAtlasPlace = {
@@ -42,6 +41,12 @@ export type SheetAtlasEra = { era: EraId; label: string; text: string };
 
 /** The room a fitted frame leaves round its places, in map pixels. */
 const FIT_EDGE = 48;
+const FIT_PAD = {
+  top: FIT_EDGE,
+  right: FIT_EDGE,
+  bottom: FIT_EDGE,
+  left: FIT_EDGE,
+};
 
 /** Each era's borders, fetched once. */
 const realms = new Map<EraId, Promise<GeoJSON.FeatureCollection>>();
@@ -85,6 +90,20 @@ const points = (
     },
   ],
 });
+
+/** A power's key swatch: its border's dashed tint, as drawn on the map. */
+function PowerSwatch({ power }: { power: { tone: number; dark: boolean } }) {
+  const tint =
+    POWER_TINTS[power.dark ? "ink" : "paper"][power.tone] ??
+    POWER_TINTS.paper[0];
+  return (
+    <span
+      aria-hidden
+      className="size-3 shrink-0 rounded-[3px] border border-dashed"
+      style={{ borderColor: tint, backgroundColor: `${tint}55` }}
+    />
+  );
+}
 
 /**
  * A place's sheet: the Atlas's own live map beside the place's story through
@@ -136,7 +155,6 @@ export function SheetAtlas({
   const [failed, setFailed] = useState(false);
   /** Who held the place in the era shown. */
   const [rulers, setRulers] = useState<string[]>([]);
-  const uid = useId();
   // a power's sheet or card; until it has one, the Atlas at this era
   const powerHref = (name: string) => powers[name]?.href ?? `/atlas?era=${era}`;
   // the powers drawn in view, for the legend (Rob, 2026-12-08: "a legend in
@@ -223,7 +241,12 @@ export function SheetAtlas({
                   Math.max(here.lat, ...near.map((p) => p.lat)),
                 ],
               ] as [[number, number], [number, number]],
-              fitBoundsOptions: { padding: FIT_EDGE, maxZoom: 7 },
+              // more room on top, so a place at the frame's top edge sits
+              // clear of the era chip (event-maps-phone: Marathon under it)
+              fitBoundsOptions: {
+                padding: { ...FIT_PAD, top: FIT_EDGE * 1.5 },
+                maxZoom: 7,
+              },
             }
           : { center: [here.lon, here.lat] as [number, number], zoom: 8 }),
         minZoom: 3,
@@ -327,96 +350,43 @@ export function SheetAtlas({
           column && "md:grid-cols-[minmax(0,1fr)_16rem]",
         )}
       >
-        <div
-          className={cn(
-            "relative bg-map-land md:aspect-auto md:min-h-96",
-            tall ? "aspect-square" : "aspect-[4/3]",
-          )}
-        >
-          {/* MapLibre makes its container position: relative, so it fills a box */}
-          <div className="absolute inset-0">
-            <div ref={box} className="size-full" />
+        <div className="flex flex-col">
+          <div
+            className={cn(
+              "relative bg-map-land md:aspect-auto md:min-h-96 md:flex-1",
+              tall ? "aspect-square" : "aspect-[4/3]",
+            )}
+          >
+            {/* MapLibre makes its container position: relative, so it fills a box */}
+            <div className="absolute inset-0">
+              <div ref={box} className="size-full" />
+            </div>
+            {year !== undefined && (
+              <p className="absolute top-2 left-2 z-10 max-w-[calc(100%-4rem)] rounded-full bg-surface-raised/90 px-2.5 py-0.5 type-ui-caption text-ink-muted shadow-raised">
+                {aboutYear(year)[0].toUpperCase() + aboutYear(year).slice(1)}
+              </p>
+            )}
+            {failed && (
+              <p className="absolute inset-x-3 bottom-3 z-10 rounded-md bg-surface-raised/95 px-3 py-2 type-ui-caption text-ink-muted shadow-raised">
+                The map could not load.
+              </p>
+            )}
           </div>
-          {year !== undefined && (
-            <p className="absolute top-2 left-2 z-10 max-w-[calc(100%-4rem)] rounded-full bg-surface-raised/90 px-2.5 py-0.5 type-ui-caption text-ink-muted shadow-raised">
-              {aboutYear(year)[0].toUpperCase() + aboutYear(year).slice(1)}
-            </p>
-          )}
           {legend.length > 0 && (
+            // the key is one plain line under the map, never a card over
+            // it, so no pin hides beneath it (Rob, event-maps-phone:
+            // "Caption line under the map")
             <ul
               aria-label="Powers on the map"
-              className="absolute bottom-2 left-2 z-10 flex max-w-[calc(100%-3.5rem)] flex-col gap-1 rounded-md bg-surface-raised/90 px-2.5 py-2 type-ui-caption text-ink-muted shadow-raised"
+              className="flex flex-wrap gap-x-4 gap-y-1 border-t border-rule px-3 py-2 type-ui-caption text-ink-muted"
             >
-              {legend.map((p) => {
-                const tint =
-                  POWER_TINTS[p.dark ? "ink" : "paper"][p.tone] ??
-                  POWER_TINTS.paper[0];
-                return (
-                  <li key={p.name} className="flex items-center gap-1.5">
-                    <span
-                      aria-hidden
-                      className="size-3 shrink-0 rounded-[3px] border border-dashed"
-                      style={{
-                        borderColor: tint,
-                        backgroundColor: `${tint}55`,
-                      }}
-                    />
-                    <Link
-                      href={powerHref(p.name)}
-                      data-hover-card={`${uid}-power-${p.name}`}
-                      className="text-ink link-underline"
-                    >
-                      {p.name}
-                    </Link>
-                    {/* the same hover card as a name in the text */}
-                    <ChipHoverCard popId={`${uid}-power-${p.name}`}>
-                      <span className="block max-w-72 leading-snug">
-                        <span className="block text-xs text-ink-muted">
-                          {rulers.includes(p.name)
-                            ? `Held ${here.name} ${year !== undefined ? aboutYear(year) : "then"}`
-                            : `A neighbour ${year !== undefined ? aboutYear(year) : "then"}`}
-                        </span>
-                        <span className="mt-0.5 block font-medium">
-                          {p.name}
-                        </span>
-                        {powers[p.name] && (
-                          <span className="block text-xs text-ink-muted">
-                            {powers[p.name].when}
-                          </span>
-                        )}
-                        <span className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs">
-                          <Link
-                            href={powerHref(p.name)}
-                            className="inline-flex items-center gap-0.5 text-ink link-underline"
-                          >
-                            {powers[p.name]
-                              ? "Read about it"
-                              : "See it in the Atlas"}
-                            <ArrowRight aria-hidden className="size-3" />
-                          </Link>
-                          {p.wiki && (
-                            <a
-                              href={`https://en.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replaceAll(" ", "_"))}`}
-                              target="_blank"
-                              rel="noreferrer"
-                              className="inline-flex items-center gap-0.5 text-ink link-underline"
-                            >
-                              Wikipedia
-                              <ArrowUpRight aria-hidden className="size-3" />
-                            </a>
-                          )}
-                        </span>
-                      </span>
-                    </ChipHoverCard>
-                  </li>
-                );
-              })}
+              {legend.map((p) => (
+                <li key={p.name} className="flex items-center gap-1.5">
+                  <PowerSwatch power={p} />
+                  {p.name}
+                </li>
+              ))}
             </ul>
-          )}
-          {failed && (
-            <p className="absolute inset-x-3 bottom-3 z-10 rounded-md bg-surface-raised/95 px-3 py-2 type-ui-caption text-ink-muted shadow-raised">
-              The map could not load.
-            </p>
           )}
         </div>
         {column && (
