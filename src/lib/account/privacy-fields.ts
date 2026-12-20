@@ -12,7 +12,7 @@
  */
 export const STORED: Record<string, string> = {
   "accounts.id": "a random number that stands for your account",
-  "accounts.created_at": "when you first signed in",
+  "accounts.created_at": "when your account was made",
   "progress.id": "the same number, tying your progress to your account",
   "progress.doc":
     "your progress: what you read, heard and marked, your highlights, saved echoes, cards, stamps and awards",
@@ -33,6 +33,9 @@ export const STORED: Record<string, string> = {
 export const AUTH_STORES =
   "your email address, when you signed in, and which way you signed in (an email link, Google, Facebook or Apple), with the name or id that service gave us";
 
-/** The caps on one account, from progress_caps() in the migrations. */
-export const CAPS_TEXT =
-  "A reflection holds up to 2,000 characters and a note up to 4,000; an account holds up to 6 MB, far more than a year of daily reading needs.";
+/** The caps the page states; the test holds them to progress_caps(). */
+export const CAPS = { reflection: 2000, note: 4000, bytes: 6_000_000 };
+
+const n = (v: number) => v.toLocaleString("en-US");
+
+export const CAPS_TEXT = `A reflection holds up to ${n(CAPS.reflection)} characters and a note up to ${n(CAPS.note)}; an account holds up to ${CAPS.bytes / 1_000_000} MB, far more than a year of daily reading needs.`;

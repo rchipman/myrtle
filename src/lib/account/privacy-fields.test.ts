@@ -7,7 +7,7 @@
 import type { PGlite } from "@electric-sql/pglite";
 import { beforeAll, describe, expect, it } from "vitest";
 import { standinDb } from "../../../scripts/dev/supabase-standin";
-import { CAPS_TEXT, STORED } from "./privacy-fields";
+import { CAPS, STORED } from "./privacy-fields";
 
 let db: PGlite;
 beforeAll(async () => {
@@ -33,9 +33,6 @@ describe("privacy page fields", () => {
       "select public.progress_caps() as caps",
     );
     const { reflection, note, bytes } = rows[0].caps;
-    const n = (v: number) => v.toLocaleString("en-US");
-    expect(CAPS_TEXT).toContain(`${n(reflection)} characters`);
-    expect(CAPS_TEXT).toContain(`${n(note)}`);
-    expect(CAPS_TEXT).toContain(`${bytes / 1_000_000} MB`);
+    expect(CAPS).toEqual({ reflection, note, bytes });
   });
 });
