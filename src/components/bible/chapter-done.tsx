@@ -159,8 +159,9 @@ export function ChapterDone({
             {here ? "Read" : `Mark ${title} read`}
           </Button>
         </div>
-        {/* sent here by a Path: the way back, under the card's heading */}
-        <ReturnButton className="mt-4" />
+        {/* sent here by a Path: the way back, under the card's heading, at the
+            end of that passage only (end-card-return-due) */}
+        <ReturnButton className="mt-4" passageOnly />
         <BookStrip
           chapters={p.chapters}
           read={read}

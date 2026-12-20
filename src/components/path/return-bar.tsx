@@ -1,9 +1,17 @@
 "use client";
 import { ArrowLeft, X } from "lucide-react";
+import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
-import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
+import {
+  claimReturnChapter,
+  clearReturn,
+  returnCardDue,
+  returnHref,
+  useReturn,
+} from "@/lib/path-return";
 
 /**
  * In the Bible reader, after a Path or idea sent the reader here: a slim bar
@@ -49,12 +57,22 @@ export function ReturnBar() {
 export function ReturnButton({
   className,
   variant = "secondary",
+  passageOnly = false,
 }: {
   className?: string;
   variant?: "primary" | "secondary";
+  /** Only at the end of the passage the step sent the reader to (the first
+   * chapter opened after it), as the narrated card does
+   * (end-card-return-due): a reader who reads on gets the plain end card. */
+  passageOnly?: boolean;
 }) {
   const back = useReturn();
-  if (!back) return null;
+  const page = usePathname();
+  // the first chapter opened after the step is the passage, narrated or not
+  useEffect(() => {
+    if (passageOnly) claimReturnChapter(page);
+  }, [passageOnly, page]);
+  if (!back || (passageOnly && !returnCardDue(back, page))) return null;
   return (
     <ButtonLink href={returnHref(back)} variant={variant} className={className}>
       <ArrowLeft aria-hidden className="size-4" />
