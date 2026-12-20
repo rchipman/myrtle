@@ -64,3 +64,11 @@ skip_nonce_check = false
 enabled = true
 client_id = "env(SUPABASE_AUTH_FACEBOOK_CLIENT_ID)"
 secret = "env(SUPABASE_AUTH_FACEBOOK_SECRET)"
+
+# Apple (account-signin-apple): the Services ID for myrtlebible.org on TFL's
+# Apple developer account, and a client secret (a JWT signed with its key,
+# good for six months) made from that key; neither is committed.
+[auth.external.apple]
+enabled = true
+client_id = "env(SUPABASE_AUTH_APPLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_APPLE_SECRET)"

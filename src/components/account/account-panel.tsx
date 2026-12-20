@@ -4,9 +4,9 @@
  * while accounts are on (lib/account/flag.ts); Myrtle never asks a reader to
  * sign in, and everything works signed out.
  *
- * Signed out: Sign in with Google or Facebook (account-signin-facebook, one
- * row, Google filled and Facebook outlined beside it), or an email link for
- * readers with neither. Signed in: who you are, Sign out (this browser only), and Delete
+ * Signed out: Sign in with Google, Facebook or Apple (account-signin-facebook,
+ * -apple: one row, Google filled, Facebook and Apple outlined beside it), or
+ * an email link for readers with none of them. Signed in: who you are, Sign out (this browser only), and Delete
  * my account, which asks twice, as Replace does under Your progress file.
  */
 import { useEffect, useState, type FormEvent } from "react";
@@ -19,6 +19,7 @@ import {
   deleteAccount,
   looksLikeEmail,
   sendEmailLink,
+  signInWithApple,
   signInWithFacebook,
   signInWithGoogle,
   signOut,
@@ -98,6 +99,7 @@ export function AccountPanel() {
             busy={busy}
             onGoogle={() => void run(signInWithGoogle)}
             onFacebook={() => void run(signInWithFacebook)}
+            onApple={() => void run(signInWithApple)}
             onEmail={(email) =>
               run(
                 () => sendEmailLink(email),
@@ -137,6 +139,7 @@ export function AccountSpecimen({
             busy={false}
             onGoogle={none}
             onFacebook={none}
+            onApple={none}
             onEmail={never}
           />
         ) : (
@@ -168,11 +171,13 @@ function SignedOut({
   busy,
   onGoogle,
   onFacebook,
+  onApple,
   onEmail,
 }: {
   busy: boolean;
   onGoogle: () => void;
   onFacebook: () => void;
+  onApple: () => void;
   onEmail: (email: string) => Promise<boolean>;
 }) {
   const [email, setEmail] = useState("");
@@ -198,6 +203,10 @@ function SignedOut({
         <Button variant="secondary" onClick={onFacebook} disabled={busy}>
           <FacebookMark />
           <span>Sign in with Facebook</span>
+        </Button>
+        <Button variant="secondary" onClick={onApple} disabled={busy}>
+          <AppleMark />
+          <span>Sign in with Apple</span>
         </Button>
       </div>
       {/* Mock A: a plain "or" rule, then the email link with a quiet
@@ -241,8 +250,8 @@ function SignedOut({
       </form>
       <p className="mt-4 text-sm text-ink-muted">
         An account keeps your email address and when you signed in, and your
-        name if you use Google or Facebook, which then know that you use Myrtle.
-        Your progress stays in this browser.{" "}
+        name if you use Google, Facebook or Apple, which then know that you use
+        Myrtle. Your progress stays in this browser.{" "}
         <Link href="/privacy" className="link-underline text-ink">
           How we look after it
         </Link>
@@ -338,6 +347,7 @@ function SignedIn({
 const PROVIDER_NAME: Record<string, string> = {
   google: "Google",
   facebook: "Facebook",
+  apple: "Apple",
 };
 
 /** " with Google" for a service sign-in; nothing for an email link. */
@@ -370,6 +380,20 @@ function FacebookMark() {
       fill="currentColor"
     >
       <path d="M13.5 21.9v-7.4h2.5l.4-2.9h-2.9V9.8c0-.8.2-1.4 1.4-1.4h1.6V5.8c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.1H7.8v2.9h2.6v7.4" />
+    </svg>
+  );
+}
+
+/** Apple's mark, one ink colour like the others; our own, no Apple file. */
+function AppleMark() {
+  return (
+    <svg
+      aria-hidden
+      viewBox="0 0 24 24"
+      className="size-4 shrink-0"
+      fill="currentColor"
+    >
+      <path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.65-1.05 1.68-.92 2.68.97.07 1.96-.5 2.57-1.23z" />
     </svg>
   );
 }

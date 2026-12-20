@@ -50,14 +50,19 @@ export type AccountError = { error: string };
 
 /**
  * The sign-in services a reader can choose, beside the email link. Each goes
- * through Supabase's OAuth redirect: no Google or Meta script on any page.
+ * through Supabase's OAuth redirect: no Google, Meta or Apple script on any
+ * page.
  */
-export type Provider = "google" | "facebook";
+export type Provider = "google" | "facebook" | "apple";
 
-/** What each asks for: Facebook only the public profile and email. */
+/**
+ * What each asks for: Facebook only the public profile and email; Apple the
+ * name and email, which the reader may hide behind Apple's private relay.
+ */
 const SCOPES: Record<Provider, string | undefined> = {
   google: undefined,
   facebook: "public_profile email",
+  apple: "name email",
 };
 
 /** Leaves for the service; the page comes back signed in. */
@@ -74,6 +79,7 @@ export async function signInWith(
 
 export const signInWithGoogle = () => signInWith("google");
 export const signInWithFacebook = () => signInWith("facebook");
+export const signInWithApple = () => signInWith("apple");
 
 /** A plain check before Supabase sees it; the server checks again. */
 export function looksLikeEmail(s: string) {

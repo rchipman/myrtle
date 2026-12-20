@@ -86,6 +86,7 @@ test("sign in on two browsers, sign out, delete", async ({ browser }) => {
   await a.getByRole("button", { name: "Sign out" }).click();
   await expect(a.locator("#account")).toContainText("Sign in with Google");
   await expect(a.locator("#account")).toContainText("Sign in with Facebook");
+  await expect(a.locator("#account")).toContainText("Sign in with Apple");
   await expect(b.locator("#account")).toContainText("Signed in as");
 
   const token = await b.evaluate(
