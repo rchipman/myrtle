@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { TAG, guardRules, merge } from "./guard.mjs";
+import { TAG, currentRules, guardRules, merge } from "./guard.mjs";
 import { mediaOrigins } from "./origins.mjs";
 
 const host = "media.myrtlebible.org";
@@ -62,8 +62,20 @@ describe("media guard rules", () => {
     expect(
       mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://Review.Example.org:443" }),
     ).toContain("https://review.example.org");
-    expect(() =>
-      mediaOrigins({ MEDIA_EXTRA_ORIGINS: "https://x.org/path" }),
-    ).toThrow();
+    for (const bad of [
+      "https://x.org/path",
+      "https://*.example.org",
+      "https://a&b.example.org",
+    ])
+      expect(() => mediaOrigins({ MEDIA_EXTRA_ORIGINS: bad })).toThrow();
+  });
+
+  it("starts a phase empty only when Cloudflare says it has none", () => {
+    expect(currentRules(404, null)).toEqual([]);
+    const rules = [{ id: "1" }];
+    expect(currentRules(200, { result: { rules } })).toBe(rules);
+    for (const reply of [null, {}, { result: {} }, { result: { rules: null } }])
+      expect(currentRules(200, reply)).toBeNull();
+    expect(currentRules(500, { result: { rules } })).toBeNull();
   });
 });

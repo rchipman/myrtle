@@ -67,6 +67,17 @@ export function guardRules(host, origins) {
   };
 }
 
+/**
+ * A phase's rules now, or null when the reply doesn't say. The PUT replaces
+ * the whole phase, so it starts empty only on Cloudflare's 404 (no ruleset
+ * yet), never from a reply whose rules aren't a list.
+ */
+export function currentRules(status, json) {
+  if (status === 404) return [];
+  const rules = json?.result?.rules;
+  return status === 200 && Array.isArray(rules) ? rules : null;
+}
+
 /** A phase's rules with ours replaced and everyone else's kept as they were. */
 export function merge(existing, rule) {
   const keep = (existing ?? [])
@@ -139,14 +150,8 @@ async function main() {
       throw new Error(
         `${phase}: ${got.status} ${JSON.stringify(got.json?.errors ?? got.json)}`,
       );
-    // The PUT replaces the whole phase: start empty only when Cloudflare says
-    // the phase has no ruleset, never from a reply that didn't read.
-    const before = got.status === 404 ? [] : got.json?.result?.rules;
-    if (got.status === 200 && !Array.isArray(before ?? []))
-      throw new Error(
-        `${phase}: the current rules didn't read; nothing changed`,
-      );
-    if (got.status === 200 && !got.json?.result)
+    const before = currentRules(got.status, got.json);
+    if (!before)
       throw new Error(
         `${phase}: the current rules didn't read; nothing changed`,
       );

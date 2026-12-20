@@ -38,7 +38,9 @@ function canonical(s) {
     u.password ||
     u.search ||
     u.hash ||
-    (u.pathname !== "/" && u.pathname !== "")
+    (u.pathname !== "/" && u.pathname !== "") ||
+    // a plain host name or address: no wildcard, nothing XML would trip on
+    !/^[a-z0-9.-]+$/.test(u.hostname)
   )
     throw new Error(`MEDIA_EXTRA_ORIGINS: ${s} is not an origin`);
   return u.origin;
