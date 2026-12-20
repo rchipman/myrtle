@@ -38,7 +38,8 @@ function meansPerson(before: string, after: string): boolean {
   // "Peter Kuniholm", or another ruler of the name: "Shalmaneser III" for
   // the Shalmaneser entry (his own entry's name runs to the numeral)
   if (/^ [A-Z]/.test(after)) return false;
-  if (/\d\s$/.test(before)) return false; // "1 Peter"
+  // a numbered book ("1 Peter"), not a year ("In AD 50 Paul")
+  if (/(^|[^\d])[123] $/.test(before)) return false;
   if (/\b(book|Book|Gospel|gospel|letter|Letter) of $/.test(before))
     return false;
   return true;
