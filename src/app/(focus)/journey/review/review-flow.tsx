@@ -1,7 +1,7 @@
 "use client";
 import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 import Link from "@/components/myrtle/link";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import {
   ChartNoAxesColumn,
   Clock,

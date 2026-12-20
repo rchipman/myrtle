@@ -2,7 +2,7 @@
 
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Map as MlMap, Marker } from "maplibre-gl";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";

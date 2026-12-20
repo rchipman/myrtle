@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { Fragment, type ReactNode } from "react";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";

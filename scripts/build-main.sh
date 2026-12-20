@@ -27,6 +27,9 @@ fi
 # No known high or critical holes, no new copyleft or unknown licence.
 npm run -s check:deps
 npm run -s check:tests
+# Art and audio up to the media host before the build that points at it
+# (media-to-r2); nothing to do while NEXT_PUBLIC_MEDIA_BASE is empty.
+npm run -s media:sync
 start=$(date +%s)
 npm run build --silent
 # Keep it fast: no page kind much slower than its baseline (speed plan step 8).

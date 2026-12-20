@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { LucideIcon } from "lucide-react";
 import { BookOpen, Footprints, Users } from "lucide-react";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { notFound } from "next/navigation";
 import { canonical } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";

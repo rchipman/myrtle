@@ -16,7 +16,7 @@ import { ArtSwap } from "@/components/myrtle/art-swap";
 import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
 import { BibleNumbers } from "@/components/bible/bible-numbers";
 import { bibleStats } from "@/lib/bible/stats";

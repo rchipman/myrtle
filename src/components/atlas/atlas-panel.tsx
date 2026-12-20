@@ -7,7 +7,7 @@
  * recap and places. On phones either one is a sheet over the lower map.
  */
 import { HoverFacts } from "@/components/myrtle/hover-facts";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { PictureCredit } from "@/components/myrtle/outside-picture";
 import Link from "@/components/myrtle/link";

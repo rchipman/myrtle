@@ -18,6 +18,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Landscape } from "./types";
+import { mediaUrl } from "@/lib/media";
 
 export type LandView = {
   land: Landscape;
@@ -53,11 +54,11 @@ function Sketch({
           portraits manifest stays off the client. A fixed 640px sketch. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={
+        src={mediaUrl(
           view.band
             ? `/art/atlas/band-${view.band}.webp`
-            : `/art/portraits/${view.sketch}-painted.webp`
-        }
+            : `/art/portraits/${view.sketch}-painted.webp`,
+        )}
         alt=""
       />
     </figure>

@@ -222,6 +222,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/mention-cards.tsx`: `MentionCards`. A name's hover card and sheet, drawn in the browser from its view.
 - `myrtle/mention-chip.tsx`: `MentionChip`, `placeMap`. A name in idea prose with a dashed underline and hover card.
 - `myrtle/mention-entry.tsx`: `MentionEntry`. A name's entry in the reader's side panel.
+- `myrtle/media-image.tsx`: `MediaImage`, `getImageProps`. next/image with art read from the media host when one is set (media-to-r2); every picture imports Image from here. Nothing of its own to see.
 - `myrtle/meta-bar.tsx`: `MetaBar`. The hairline under a count caption.
 - `myrtle/mode-setting.tsx`: `ModeSetting`. Explorer or Scholar, on Settings.
 - `myrtle/name-setting.tsx`: `NameSetting`. What Myrtle calls the reader.

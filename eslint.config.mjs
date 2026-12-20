@@ -21,6 +21,26 @@ const eslintConfig = defineConfig([
       ],
     },
   },
+  {
+    // Pictures read from the media host when one is set (media-to-r2):
+    // MediaImage puts the host on, so nothing imports next/image directly.
+    files: ["src/**/*.{ts,tsx}"],
+    ignores: ["src/components/myrtle/media-image.tsx"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        {
+          paths: [
+            {
+              name: "next/image",
+              message:
+                "Import Image from @/components/myrtle/media-image, which serves art from the media host (media-to-r2).",
+            },
+          ],
+        },
+      ],
+    },
+  },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:

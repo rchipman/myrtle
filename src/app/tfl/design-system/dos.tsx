@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { ReactNode } from "react";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { Check, X } from "lucide-react";
 import { Button } from "@/components/myrtle/button";
 import { DraftBadge } from "@/components/myrtle/draft-badge";

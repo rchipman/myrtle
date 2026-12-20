@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { cn } from "@/lib/cn";
 
 /**

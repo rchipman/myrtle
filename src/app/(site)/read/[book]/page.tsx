@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { bookDescription, bookTitle, breadcrumbs, canonical } from "@/lib/seo";
 import { shareCard } from "@/lib/share";
 import { SectionNav } from "@/components/myrtle/section-nav";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";

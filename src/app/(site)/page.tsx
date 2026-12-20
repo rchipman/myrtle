@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { canonical, jsonLd, WEBSITE } from "@/lib/seo";
 import { SITE_DESCRIPTION } from "@/lib/site";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";

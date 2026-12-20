@@ -1078,26 +1078,25 @@ html[data-ai-art="off"] .spine[data-sketch] .spine-mark {
   z-index: 1;
 }
 /* The spine sketches through the image resizer, as next/image would send
-   them (speed pass, 2026-12-11): 128 wide, against about 400 by 1850 for the
-   files, is still twice the widest spine (3.75rem by 15rem) on a 2x screen.
-   128 is one of Next's image sizes and 75 the quality next.config allows. */
+   them (speed pass, 2026-12-11), 128 wide; the shelf sets the six URLs as
+   variables (bookshelf.tsx SPINE_ART) so they follow the media host. */
 .spine[data-sketch^="dark-1"] {
-  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fdark-1.webp&w=128&q=75");
+  --spine-art: var(--spine-art-dark-1);
 }
 .spine[data-sketch^="dark-2"] {
-  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fdark-2.webp&w=128&q=75");
+  --spine-art: var(--spine-art-dark-2);
 }
 .spine[data-sketch^="dark-3"] {
-  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fdark-3.webp&w=128&q=75");
+  --spine-art: var(--spine-art-dark-3);
 }
 .spine[data-sketch^="pale-1"] {
-  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fpale-1.webp&w=128&q=75");
+  --spine-art: var(--spine-art-pale-1);
 }
 .spine[data-sketch^="pale-2"] {
-  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fpale-2.webp&w=128&q=75");
+  --spine-art: var(--spine-art-pale-2);
 }
 .spine[data-sketch^="pale-3"] {
-  --spine-art: url("/_next/image?url=%2Fart%2Fcovers%2Fsketch%2Fspines%2Fpale-3.webp&w=128&q=75");
+  --spine-art: var(--spine-art-pale-3);
 }
 .spine[data-sketch]:not([data-sketch$="-flip"]) {
   background-image: var(--spine-art);

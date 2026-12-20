@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { BookArtImage } from "@/lib/content/schema";

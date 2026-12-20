@@ -9,7 +9,7 @@
  * or the arrow keys. Escape, the close button or a click on the paper
  * closes it.
  */
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/cn";

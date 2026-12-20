@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ImageIcon } from "lucide-react";
 import type { BookArtImage, DiveArt } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";

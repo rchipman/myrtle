@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { BookOpenCheck, Check, Headphones } from "lucide-react";
 import { BookAward, type SealTier } from "@/components/myrtle/book-stamp";

@@ -15,7 +15,7 @@
  * frames them and opens it in the side panel.
  */
 import { ArtSwap } from "@/components/myrtle/art-swap";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { Route } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { portraitSrc } from "@/lib/art";

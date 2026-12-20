@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import type { CSSProperties } from "react";
 import { ChevronDown } from "lucide-react";

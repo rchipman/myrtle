@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ArrowLeft, ArrowLeftRight, ArrowUp } from "lucide-react";
 import { BookCover } from "@/components/myrtle/book-cover";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";

@@ -1,6 +1,6 @@
 "use client";
 import { modalOpen } from "@/lib/modal-open";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { X } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";

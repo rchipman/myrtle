@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "@/components/myrtle/link";
 import { useEffect, useState, useSyncExternalStore } from "react";

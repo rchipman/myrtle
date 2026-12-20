@@ -14,6 +14,7 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
+import { MEDIA_BASE } from "@/lib/media";
 import { CameFromRecorder } from "@/components/shell/came-from";
 import { ListenTour } from "@/components/bible/listen-tour";
 import { MiniReader } from "@/components/bible/mini-reader";
@@ -63,6 +64,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               glossBootScript,
           }}
         />
+        {/* Narration and the plain pictures come from the media host
+            (media-to-r2): open the connection early. */}
+        {MEDIA_BASE && <link rel="preconnect" href={MEDIA_BASE} />}
       </head>
       <body className="min-h-dvh">
         <CameFromRecorder />

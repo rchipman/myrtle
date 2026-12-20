@@ -1,0 +1,76 @@
+---
+kind: tech
+summary: How art and audio move to the media host (Cloudflare R2), for a builder about to change it.
+---
+
+# The media host
+
+Myrtle's art (`public/art`, about 670 MB) and its own audio (`public/audio`:
+sound beds, path narration, names, about 310 MB) can be served from a
+Cloudflare R2 bucket at media.myrtlebible.org instead of Vercel. R2 charges
+nothing for downloads, so a busy month costs the same as a quiet one
+(media-to-r2, Rob 2026-12-20). One setting switches it; empty, everything is
+served from Vercel as before.
+
+## Files
+
+- `src/lib/media.ts`: `MEDIA_BASE` from `NEXT_PUBLIC_MEDIA_BASE`, and
+  `mediaUrl(path)`, which puts the host on `/art/...` and `/audio/...` paths
+  and leaves every other URL alone.
+- `src/components/myrtle/media-image.tsx`: next/image with the host on.
+  Every picture imports Image from here; eslint refuses `next/image`
+  anywhere else.
+- `src/lib/art-bg.ts`: CSS backgrounds through the resizer, the same way.
+- `next.config.ts`: with a host set, the resizer may fetch from it
+  (`remotePatterns`), the CSP allows it for images and media, and `/art/*`
+  and `/audio/*` on the site redirect (307) to it.
+- `.env.production`: the committed setting (public, never a secret).
+- `scripts/media/sync-r2.mjs` and `scripts/media/r2.mjs`: `npm run
+  media:sync` uploads new and changed files, purges replaced ones from
+  Cloudflare's cache, never deletes. `scripts/build-main.sh` runs it before
+  the build.
+
+## How it works
+
+1. Content and code keep site paths (`/art/books/ruth/hero.webp`), so the
+   schema, the hero's book-art check and the AI-art filter in `globals.css`
+   read them as before. The host goes on only where a file is fetched.
+2. Pictures still go through Vercel's resizer (`/_next/image`): it fetches
+   the original from R2 once, then serves the same AVIF and WebP sizes as
+   before, so page speed is unchanged. The originals never leave Vercel's
+   edge again; only the small resized copies do.
+3. Audio players (`sound-bed.ts`, `read-along.tsx`, `stop-narrator.tsx`,
+   `mini-reader.tsx`, `quote-block.tsx`, `say-name.tsx`, `sound-library.tsx`,
+   the narrators picker) and the few plain `<img>`s call `mediaUrl`. Sound
+   beds run through Web Audio (`crossOrigin = "anonymous"`), so the bucket
+   needs CORS rules: `npm run media:sync -- --setup` sets them.
+4. Anything missed (an old cached page, a link from another site) asks
+   Vercel for `/art/...` and is redirected, so Vercel serves no media bytes.
+5. File names aren't content-hashed (an art pass overwrites in place), so
+   objects carry `Cache-Control: public, max-age=86400,
+   stale-while-revalidate=604800`, and the sync purges each replaced file's
+   URL.
+
+## Turning it on
+
+Secrets go in `.env` in the main checkout (git ignores it): `R2_ACCOUNT_ID`,
+`R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, and for the purge
+`CF_ZONE_ID`, `CF_API_TOKEN`. Then `npm run media:sync -- --setup` (the
+first upload, about 1 GB), check a file at the host, set
+`NEXT_PUBLIC_MEDIA_BASE=https://media.myrtlebible.org` in `.env.production`,
+and release as usual. `build:main` refuses to go on if the host is set and
+the keys are missing.
+
+## Changing it
+
+- A new player or plain `<img>` for our own media: pass its src through
+  `mediaUrl`. A new hand-written `/_next/image?url=` URL in CSS would skip
+  the host: build it with `artBg` and set it as a variable, as the shelf's
+  spines do (`bookshelf.tsx` SPINE_ART).
+- A new kind of file under `public/art` or `public/audio` needs its type in
+  `TYPES` in `sync-r2.mjs`, or the sync skips it with a warning.
+- To check locally, serve the main checkout's `public/` on
+  `http://127.0.0.1:<port>` with CORS and start dev with
+  `NEXT_PUBLIC_MEDIA_BASE` set to it (http is allowed for 127.0.0.1 only).
+- Tests: `src/lib/media.test.ts`, `scripts/media/r2.test.ts` (signing
+  against AWS's published example), `scripts/media/sync-r2.test.ts`.

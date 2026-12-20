@@ -24,6 +24,7 @@ import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
+import { mediaUrl } from "@/lib/media";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -167,7 +168,7 @@ export function StopNarrator({
     // file here (the effect then seeks it), and every stop after reuses it
     const p = parts[part];
     if (p && p.kind !== "pause") {
-      const src = new URL(p.src, location.href).href;
+      const src = new URL(mediaUrl(p.src), location.href).href;
       if (el.src !== src) el.src = src;
       void el.play().catch(() => {});
     }
@@ -253,7 +254,7 @@ export function StopNarrator({
       return () => window.clearInterval(id);
     }
     const el = voice();
-    const src = new URL(p.src, location.href).href;
+    const src = new URL(mediaUrl(p.src), location.href).href;
     const at = ((p.kind === "verses" ? p.start : 0) + from) / 1000;
     const stopAt = p.kind === "verses" ? p.end / 1000 : Infinity;
     if (el.src !== src) el.src = src;

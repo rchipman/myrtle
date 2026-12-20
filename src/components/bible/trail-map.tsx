@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { bordersUrl } from "@/lib/borders";
 import type { EraId } from "@/lib/story";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { mapStyle, NO_ROUTE, themeColors } from "@/components/atlas/map-style";
 import { Portrait } from "@/components/myrtle/portrait";
 import { PANEL_FLOATING, PANEL_RAISED } from "@/lib/ui";

@@ -12,6 +12,7 @@ import {
   Waves,
 } from "lucide-react";
 import { cn } from "@/lib/cn";
+import { mediaUrl } from "@/lib/media";
 
 /**
  * The picks on /tfl/design-system/sound-beds: swaps per stretch, chapters heard and
@@ -199,7 +200,7 @@ function start(clip: BoardClip) {
     }
   }
   void ctx?.resume();
-  audio.src = clip.src;
+  audio.src = mediaUrl(clip.src);
   audio.onended = () => {
     playing = null;
     emitPlay();
@@ -694,7 +695,9 @@ function SceneRows({
                 <span className="text-ink-muted tabular-nums">{at}</span>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={`/art/atlas/band-${now && now !== was ? `${now}-1` : sc.band}.webp`}
+                  src={mediaUrl(
+                    `/art/atlas/band-${now && now !== was ? `${now}-1` : sc.band}.webp`,
+                  )}
                   alt={label(now || was)}
                   loading="lazy"
                   className={cn(

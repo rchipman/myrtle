@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { mediaUrl } from "@/lib/media";
 
 export type Sample = {
   id: string;
@@ -65,7 +66,7 @@ export function NarratorPicker({ books }: { books: BookSamples[] }) {
       setPlaying(null);
       return;
     }
-    a.src = s.src;
+    a.src = mediaUrl(s.src);
     a.currentTime = s.at;
     a.dataset.stop = String(s.at + CLIP);
     void a.play().catch(() => setPlaying(null));

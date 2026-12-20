@@ -6,7 +6,7 @@ import Link from "@/components/myrtle/link";
 import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useNearView } from "@/lib/use-near-view";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ArrowRight, MapPin, Maximize2, X } from "lucide-react";
 import {
   addPatterns,

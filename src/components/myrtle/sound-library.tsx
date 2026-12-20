@@ -15,6 +15,7 @@ import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_RAISED } from "@/lib/ui";
 import { SectionHeading } from "@/components/myrtle/section-heading";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { mediaUrl } from "@/lib/media";
 
 export type LibraryClip = {
   id: string;
@@ -53,7 +54,7 @@ export function SoundLibrary({
   function start(clip: LibraryClip, onStation: boolean) {
     const el = (audio.current ??= new Audio());
     el.volume = VOLUME;
-    el.src = clip.src;
+    el.src = mediaUrl(clip.src);
     el.currentTime = 0;
     void el.play().catch(() => {});
     setNow(clip.id);

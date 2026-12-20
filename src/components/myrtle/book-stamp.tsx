@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { useId } from "react";
 import type { CSSProperties } from "react";
 import { Flower, SprigPaths } from "@/components/myrtle/brand";

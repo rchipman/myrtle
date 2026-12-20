@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import type { CSSProperties } from "react";
 import { Flower } from "@/components/myrtle/brand";
 import { Sprig } from "@/components/myrtle/ornament";

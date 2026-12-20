@@ -19,6 +19,8 @@ next-env.d.ts
 .claude/
 scratchpad-cards/
 .env*
+# Public build settings only, never a secret (media-to-r2)
+!.env.production
 
 # Python caches
 __pycache__/

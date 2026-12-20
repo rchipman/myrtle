@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 import { accountsOrigin } from "./src/lib/account/flag";
+import { MEDIA_BASE, MEDIA_DIRS } from "./src/lib/media";
 
 /**
  * What a page may load. Scripts and styles allow inline because Next.js
@@ -11,14 +12,16 @@ import { accountsOrigin } from "./src/lib/account/flag";
  * Supabase project; off, its host is not in the policy at all.
  */
 const SUPABASE = accountsOrigin();
+// Art and Myrtle's own audio from the media host when one is set (media-to-r2).
+const MEDIA = MEDIA_BASE ? ` ${MEDIA_BASE}` : "";
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  `img-src 'self' data: blob:${MEDIA}`,
   "font-src 'self' data:",
   // Narration: Bob Souer's BSB from openbible.com, the KJV from archive.org.
-  "media-src 'self' blob: https://openbible.com https://archive.org https://*.archive.org",
+  `media-src 'self' blob: https://openbible.com https://archive.org https://*.archive.org${MEDIA}`,
   `connect-src 'self' https://tiles.openfreemap.org https://elevation-tiles-prod.s3.amazonaws.com${SUPABASE ? ` ${SUPABASE}` : ""}`,
   "worker-src 'self' blob:",
   "object-src 'none'",
@@ -89,6 +92,17 @@ const config = (phase: string): NextConfig => ({
   // through the Bible, walked step by step.
   redirects() {
     return [
+      // With a media host set (media-to-r2), a request for art or audio that
+      // still reaches Vercel (an old cached page, a link from elsewhere, a
+      // path no code wraps) is sent there, so Vercel serves none of it.
+      // Temporary, so turning the host off later needs no browser to forget.
+      ...(MEDIA_BASE
+        ? MEDIA_DIRS.map((d) => ({
+            source: `/${d}/:path*`,
+            destination: `${MEDIA_BASE}/${d}/:path*`,
+            permanent: false,
+          }))
+        : []),
       { source: "/threads", destination: "/paths", permanent: true },
       // One sources page (Rob, 2026-12-08).
       { source: "/about/sources", destination: "/sources", permanent: true },
@@ -140,6 +154,16 @@ const config = (phase: string): NextConfig => ({
     // AVIF first, WebP fallback (the hero scenes keep their transparent edges in both).
     formats: ["image/avif", "image/webp"],
     qualities: [75],
+    // With a media host (media-to-r2), MediaImage hands the resizer its art
+    // there: the resizer fetches each original from R2 once and serves the
+    // same sizes and formats as before, so page speed is unchanged.
+    ...(MEDIA_BASE
+      ? {
+          remotePatterns: [new URL(`${MEDIA_BASE}/art/**`)],
+          // a stand-in host on this Mac, for checking the switch locally
+          dangerouslyAllowLocalIP: MEDIA_BASE.startsWith("http://"),
+        }
+      : {}),
   },
   turbopack: {
     // A builder's worktree links node_modules to the main checkout's, which

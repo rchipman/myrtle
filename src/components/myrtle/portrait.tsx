@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { createElement } from "react";
 import { getPortrait, portraitSrc, speakingPose, standIn } from "@/lib/art";
 import { PLACEHOLDER_KINDS } from "@/lib/content/enums";

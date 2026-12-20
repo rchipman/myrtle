@@ -7,6 +7,7 @@ import { WelcomeCard, type FirstVisitArt } from "@/components/path/first-visit";
 import { eraSketchSrc } from "@/components/myrtle/era-sketch";
 import { ERAS, type EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
+import { mediaUrl } from "@/lib/media";
 
 type Shown =
   { kind: "welcome"; n: number } | { kind: "toast"; moment: Moment; n: number };
@@ -82,7 +83,9 @@ export function ToastDemo({
                 <span
                   aria-hidden
                   className="block h-12 bg-cover bg-center"
-                  style={{ backgroundImage: `url(${eraSketchSrc(e.id)})` }}
+                  style={{
+                    backgroundImage: `url(${mediaUrl(eraSketchSrc(e.id))})`,
+                  }}
                 />
                 <span className="block px-2 py-1">{e.label}</span>
               </span>

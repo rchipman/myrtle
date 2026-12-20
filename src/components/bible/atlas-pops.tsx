@@ -9,7 +9,7 @@
  * fades in and closes it as it fades out, so the others glide rather than
  * jump, and notes that come together arrive one after another.
  */
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { cn } from "@/lib/cn";

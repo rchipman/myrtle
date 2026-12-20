@@ -6,7 +6,7 @@
  * the reading carries on. What the verse being read names is lit, and shown
  * first under "Now".
  */
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import {
   Compass,

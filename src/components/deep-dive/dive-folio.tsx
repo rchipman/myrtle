@@ -12,7 +12,7 @@
  *
  * Where the reader stands comes from folioStanding (lib/progress/folio.ts).
  */
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { useId } from "react";
 import type { FolioView } from "@/lib/content/dive-folio";
 import { useProgress } from "@/lib/progress/hooks";

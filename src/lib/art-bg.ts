@@ -1,4 +1,4 @@
-import { getImageProps } from "next/image";
+import { getImageProps } from "@/components/myrtle/media-image";
 
 /**
  * A CSS background-image for art under public/art, sent through the image

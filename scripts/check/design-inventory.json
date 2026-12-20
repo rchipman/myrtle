@@ -8,7 +8,8 @@
     "ViewRecorder": "records a view; renders nothing",
     "LastChapterRecorder": "records the last chapter read; renders nothing",
     "CameFromRecorder": "records followed links; renders nothing",
-    "ReadTracker": "wraps a key idea's text to credit the read; adds nothing visible"
+    "ReadTracker": "wraps a key idea's text to credit the read; adds nothing visible",
+    "MediaImage": "next/image with the media host's URL; looks exactly like next/image"
   },
   "backlog": []
 }

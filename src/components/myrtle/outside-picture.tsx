@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import type { BookArtImage } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";

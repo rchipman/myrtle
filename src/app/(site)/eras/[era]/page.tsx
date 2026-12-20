@@ -12,7 +12,7 @@ import { EraAtlas } from "@/components/eras/era-atlas";
 import { atlasStill, placesKey } from "@/lib/trail-stills";
 import { Rolodex } from "@/components/myrtle/rolodex";
 import { rolodexEras } from "@/lib/content/rolodex";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { Bookshelf } from "@/components/myrtle/bookshelf";
 import { EraDecks } from "@/components/eras/era-decks";

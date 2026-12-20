@@ -9,7 +9,7 @@
  * fades from one scene to the next. The waves menu turns either off
  * (lib/scene-look.ts); the art switch off hides the painted scenes too.
  */
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { artBg } from "@/lib/art-bg";
 import { setAiArt, useAiArt } from "@/lib/prefs";

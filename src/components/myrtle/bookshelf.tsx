@@ -30,11 +30,27 @@ import { chaptersRead } from "@/lib/progress/rules";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS } from "@/lib/bible/books";
 import { spineArt } from "@/lib/spine-sketch";
+import { artBg } from "@/lib/art-bg";
 import { cn } from "@/lib/cn";
 import { Jump, Meter, pickUp } from "./book-progress";
 import { PANEL_FLOATING } from "@/lib/ui";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
+
+/**
+ * The six spine sketches through the image resizer, as variables globals.css
+ * picks from by data-sketch: 64 CSS pixels gives the 128-wide file, still
+ * twice the widest spine on a 2x screen. Built here, not written into the
+ * CSS, so they come from the media host when one is set (media-to-r2).
+ */
+const SPINE_ART = Object.fromEntries(
+  ["dark", "pale"].flatMap((t) =>
+    [1, 2, 3].map((n) => [
+      `--spine-art-${t}-${n}`,
+      artBg(`/art/covers/sketch/spines/${t}-${n}.webp`, 64),
+    ]),
+  ),
+) as React.CSSProperties;
 
 /* Each spine's sketched binding is lib/spine-sketch.ts's; globals.css draws
    it, mirrored on every other book. */
@@ -175,6 +191,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
         <div
           ref={shelf}
           className="bookshelf -mx-6 overflow-x-auto px-6 pt-8 sm:mx-0 sm:px-0"
+          style={SPINE_ART}
           role="group"
           aria-label="The books of the Bible"
         >

@@ -10,7 +10,7 @@
  * the reader hides artworks with nudity (components/myrtle/art-swap.tsx).
  */
 import { useRef } from "react";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { Maximize2, X } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { MODAL_BACKDROP } from "@/components/progress/modal-chrome";

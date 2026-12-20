@@ -7,7 +7,7 @@ import {
   ideaTitle,
 } from "@/lib/seo";
 import { contentDates } from "@/lib/content-dates";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import { DidYouKnowCard } from "@/components/home/did-you-know-card";

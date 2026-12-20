@@ -8,7 +8,7 @@ import {
 } from "@/components/path/go-on";
 import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { SourcesSheet } from "@/components/myrtle/sources-sheet";
 import { notFound } from "next/navigation";
 import { CertaintyBadge } from "@/components/myrtle/certainty-badge";

@@ -11,7 +11,7 @@ import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
 import { notFound } from "next/navigation";
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ArrowRight, BookOpen, MapPin } from "lucide-react";
 import { SheetRail, type RailGroup } from "@/components/myrtle/sheet-rail";
 import { verseLink } from "@/lib/bible/verse-link";

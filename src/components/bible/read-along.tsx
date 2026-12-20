@@ -81,6 +81,7 @@ import {
 import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
+import { mediaUrl } from "@/lib/media";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -1032,7 +1033,11 @@ export function ReadAlong({
               if (i === part.current) player.current = el;
             }}
             // a windowed file starts at the chapter, past its spoken intro
-            src={p.start ? `${p.src}#t=${p.start / 1000}` : p.src}
+            src={
+              p.start
+                ? `${mediaUrl(p.src)}#t=${p.start / 1000}`
+                : mediaUrl(p.src)
+            }
             preload="none"
             onPlay={(e) => {
               if (!mine(e)) return;

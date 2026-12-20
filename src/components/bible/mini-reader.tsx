@@ -58,6 +58,7 @@ import { MiniContextPanel } from "./mini-context";
 import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { mediaUrl } from "@/lib/media";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -148,7 +149,7 @@ export function MiniReader() {
       ps.findLastIndex((p) => p.at <= at),
     );
     part.current = k;
-    const src = new URL(ps[k].src, location.href).href;
+    const src = new URL(mediaUrl(ps[k].src), location.href).href;
     if (a.src !== src) a.src = src;
     a.volume = soundCtl.level("voice");
     a.playbackRate = rate;

@@ -119,6 +119,7 @@ import {
 import { PANEL_FLOATING } from "@/lib/ui";
 import { CloseButton } from "@/components/myrtle/close-button";
 import { creditLine } from "@/lib/credit";
+import { mediaUrl } from "@/lib/media";
 
 type Pinned = AtlasPlaceLite & { at: NonNullable<AtlasPlaceLite["at"]> };
 /** Anything framed on the map: a place's pin or a world event's. */
@@ -2443,7 +2444,7 @@ function EventPin({
                 {(pic, paired) => (
                   // eslint-disable-next-line @next/next/no-img-element -- a small, fixed thumbnail
                   <img
-                    src={pic.src}
+                    src={mediaUrl(pic.src)}
                     alt=""
                     width={44}
                     height={44}

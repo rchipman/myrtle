@@ -17,6 +17,7 @@
  */
 import { createContext, useEffect, useRef, useState } from "react";
 import { audioContext, setLayer, useSound } from "@/lib/sound/controller";
+import { mediaUrl } from "@/lib/media";
 
 export type BedKind = "music" | "sound";
 export type BedClip = {
@@ -140,7 +141,8 @@ function track(clip: BedClip) {
   el.crossOrigin = "anonymous";
   el.loop = true;
   el.preload = "auto";
-  el.src = clip.src;
+  // read through Web Audio, so the media host must send CORS headers
+  el.src = mediaUrl(clip.src);
   let gain: GainNode | null = null;
   if (ctx) {
     gain = ctx.createGain();

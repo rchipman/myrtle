@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import { bookArt } from "@/lib/book-art";
 import type { BookArtSlotKey } from "@/lib/content/schema";

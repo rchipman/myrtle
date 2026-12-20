@@ -15,6 +15,7 @@ import { speechLegend, SpeechText, type VerseNumber } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
 import { TextNoteMark } from "./text-note";
+import { mediaUrl } from "@/lib/media";
 
 export type QuoteView = {
   ref: string;
@@ -364,8 +365,9 @@ export function ListenButton({
       a.currentTime = from;
       void a.play().catch(stop);
     };
-    if (!a.src.startsWith(listen.src)) {
-      a.src = `${listen.src}#t=${from},${to}`;
+    const file = new URL(mediaUrl(listen.src), location.href).href;
+    if (!a.src.startsWith(file)) {
+      a.src = `${file}#t=${from},${to}`;
       a.addEventListener("loadedmetadata", go, { once: true });
       a.load();
     } else go();

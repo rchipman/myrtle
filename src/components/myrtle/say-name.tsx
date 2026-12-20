@@ -17,6 +17,7 @@ import { Volume2 } from "lucide-react";
 import { useSyncExternalStore } from "react";
 import type { OriginalName as Original, Say } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import { mediaUrl } from "@/lib/media";
 
 const canSpeak = () =>
   typeof window !== "undefined" && "speechSynthesis" in window;
@@ -46,9 +47,10 @@ function playClip(h: NonNullable<Say["heard"]>, fallback: () => void) {
   const a = player;
   clearTimeout(stopAt);
   a.pause();
-  if (a.src !== h.src) {
+  const src = new URL(mediaUrl(h.src), location.href).href;
+  if (a.src !== src) {
     a.preload = "auto";
-    a.src = h.src;
+    a.src = src;
   }
   const go = () => {
     a.currentTime = h.start / 1000;
