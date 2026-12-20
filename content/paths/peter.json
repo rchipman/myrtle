@@ -4,6 +4,11 @@
   "summary": "Ten stops with Simon Peter, the Galilean fisherman who said the boldest things and failed the loudest, was restored by a charcoal fire and opened the door to the Gentiles.",
   "kind": "entity",
   "follows": "person",
+  "structure": {
+    "name": "Called twice",
+    "why": "John's last chapter echoes Luke's first call: an empty night, a full net, and a call to follow once more. The stops before lead down to the fire in the courtyard; the stops after follow Peter through Acts."
+  },
+  "lesson": "In the Gospels, Peter's failures do not end his place among Jesus' followers. He says the boldest things: he steps onto the water and sinks, calls Jesus the Christ and then rebukes him, vows to die with him and denies him by a fire. In John's last chapter Jesus meets him again by the same lake, with another full net and another call to follow. In Acts the man who sank speaks about Jesus to a crowd, a council and a Roman officer's household.",
   "scene": "scene-sermon-mount",
   "status": "draft",
   "sessions": [
@@ -26,6 +31,9 @@
       },
       "quizzes": ["deep-water-quiz", "follow-me-quiz"],
       "reflect": "Simon let down his nets because Jesus said so, though he had caught nothing all night. What would it look like to try again on someone else's word?",
+      "bridge": {
+        "after": "A little later, Luke tells how Jesus prays all night on a mountain, then chooses twelve of his followers and names them apostles. Simon is named first."
+      },
       "stamp": {
         "place": "LAKE GENNESARET"
       },
@@ -94,6 +102,10 @@
       },
       "quizzes": ["take-courage-it-is-i-quiz"],
       "reflect": "Peter sank when he looked at the wind instead of at Jesus. What wind are you watching right now?",
+      "bridge": {
+        "before": "Mark says the twelve have been sent out in pairs to preach and heal, and have come back to tell Jesus all they did. He tried to take them somewhere quiet, but the crowds followed.",
+        "after": "When Jesus climbs into the boat the wind dies down, and Matthew says those in the boat worship him as the Son of God. Peter will soon put that into words of his own."
+      },
       "stamp": {
         "place": "SEA OF GALILEE"
       },
@@ -156,6 +168,10 @@
       },
       "quizzes": ["upon-this-rock-quiz"],
       "reflect": "Jesus asked, Who do you say I am? If he asked you today, what would you answer?",
+      "bridge": {
+        "before": "Crossing the lake again, the disciples forget to bring bread, and they take Jesus' warning about the Pharisees' yeast to be about loaves. Matthew says he has to remind them of the baskets left over.",
+        "after": "Jesus goes on to tell them that following him means putting their own lives second. In Matthew, Peter has called Jesus the Christ; what that will cost is still to be learned."
+      },
       "stamp": {
         "place": "CAESAREA PHILIPPI"
       },
@@ -213,6 +229,10 @@
       },
       "quizzes": ["on-the-mountain-quiz"],
       "reflect": "Peter talked because he did not know what to say, and the voice said, Listen to him. When do you find it hardest to stop and listen?",
+      "bridge": {
+        "before": "Jesus has told them that some of those standing there will see God's kingdom arrive in power before they die. Three of them are about to see something of it.",
+        "after": "Coming down, Jesus tells the three to keep quiet about what they saw until after he is raised. Mark says they keep it to themselves, though they cannot work out what he means by being raised."
+      },
       "stamp": {
         "place": "THE HIGH MOUNTAIN"
       },
@@ -296,6 +316,10 @@
       },
       "quizzes": ["the-lord-turned-and-looked-quiz"],
       "reflect": "Luke says the Lord turned and looked at Peter. What do you imagine was in that look?",
+      "bridge": {
+        "before": "Jesus has come to Jerusalem for the Passover. In the garden, John says, Peter drew a sword and struck the high priest's servant, and Jesus told him to put it away.",
+        "after": "Jesus is crucified, and the last thing Peter said of him was that he did not know him. Early on the first day of the week, John says, Peter and another disciple run to the tomb, and Peter finds only the linen cloths."
+      },
       "stamp": {
         "place": "THE HIGH PRIEST'S HOUSE"
       },
@@ -370,6 +394,10 @@
       },
       "quizzes": ["feed-my-sheep-quiz"],
       "reflect": "Jesus answered Peter's failure with a question and a task, not a lecture. Is there a failure you need to hear answered that way?",
+      "bridge": {
+        "before": "So far no Gospel tells of any word between Jesus and Peter about the night in the courtyard. That is still waiting to be said.",
+        "after": "Jesus tells Peter that his own road will end in a death he would not choose. When Peter asks what will happen to the disciple Jesus loved, Jesus answers that this is not Peter's concern: he is to follow."
+      },
       "stamp": {
         "place": "SEA OF TIBERIAS"
       },
@@ -444,6 +472,10 @@
       },
       "quizzes": ["the-day-of-pentecost-quiz"],
       "reflect": "The man who denied Jesus to a servant girl now spoke to thousands. Where have you seen fear turn into courage?",
+      "bridge": {
+        "before": "In Acts, while they wait, Peter speaks up, and the believers, about a hundred and twenty of them, cast lots. Matthias takes Judas's place among the twelve.",
+        "after": "Those baptized that day keep meeting to hear the apostles teach, to eat together and to pray, and they share what they own. Acts says their number keeps growing."
+      },
       "stamp": {
         "place": "JERUSALEM"
       },
@@ -506,6 +538,10 @@
       },
       "quizzes": ["silver-or-gold-quiz"],
       "reflect": "Peter had no money, but he gave what he had. What do you have to give that is worth more than money?",
+      "bridge": {
+        "before": "Luke says Peter and John were the two sent ahead to prepare the Passover meal. In Acts they go about together, and the believers meet every day in the temple courts.",
+        "after": "The council forbids them to speak of Jesus, and they answer that they cannot keep quiet about what they have witnessed. Back with the believers they ask God for boldness, and Acts says the room shakes."
+      },
       "stamp": {
         "place": "THE BEAUTIFUL GATE"
       },
@@ -592,6 +628,10 @@
       },
       "quizzes": ["peter-and-cornelius-quiz"],
       "reflect": "Peter had to unlearn something he was sure was right. Is there a line you draw around people that God might ask you to cross?",
+      "bridge": {
+        "before": "Persecution scatters the believers beyond Jerusalem, and when Samaria welcomes the good news, Peter and John are sent there. At Joppa, Acts says, Peter prays over a disciple named Tabitha who has died, and she is raised.",
+        "after": "Back in Jerusalem, some believers criticize Peter for eating with Gentiles. He tells them step by step what happened, and they have no more objections; they praise God for giving the Gentiles life too. How far that reaches is a question Acts comes back to."
+      },
       "stamp": {
         "place": "JOPPA"
       },
@@ -667,6 +707,10 @@
       },
       "quizzes": ["the-angel-and-the-king-quiz", "living-stones-quiz"],
       "reflect": "Peter was told to feed sheep and later urged others to do the same. Who has God put in your care?",
+      "bridge": {
+        "before": "In Antioch, Gentiles are coming to believe, and the disciples there are given a new name. Back in Jerusalem, the believers are about to face a king.",
+        "after": "At the house of Mary, John Mark's mother, a servant girl named Rhoda is so glad to hear Peter's voice that she runs to tell the others and leaves him at the door. He keeps knocking until they let him in. Acts shows him once more, at the meeting in Jerusalem, speaking up for the Gentiles."
+      },
       "stamp": {
         "place": "THE IRON GATE"
       },
