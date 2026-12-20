@@ -1,7 +1,8 @@
 /**
  * Reader progress: what's been read, quiz answers, spaced review, streaks,
  * XP, stations and awards. Stored in this browser only (localStorage,
- * `myrtle-progress`), as timestamped records ready to sync later.
+ * `myrtle-progress-2`), as records ready to sync: see
+ * docs/plans/sync-design.md.
  *
  * Writing (client only):
  *   recordIdeaRead(idea, book)        credit a read (useReadCredit calls it)

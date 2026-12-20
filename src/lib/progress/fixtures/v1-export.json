@@ -1,0 +1,202 @@
+{
+  "kind": "myrtle-progress",
+  "exportedAt": "2026-12-18T09:00:00.000Z",
+  "progress": {
+    "v": 1,
+    "reads": [
+      {
+        "idea": "loyal",
+        "book": "ruth",
+        "at": 1796914800000,
+        "day": "2026-12-10"
+      },
+      {
+        "idea": "glean",
+        "book": "ruth",
+        "at": 1796915100000,
+        "day": "2026-12-10"
+      },
+      {
+        "idea": "loyal",
+        "book": "ruth",
+        "at": 1796979600000,
+        "day": "2026-12-11"
+      },
+      {
+        "idea": "made-in-the-image",
+        "book": "genesis",
+        "session": "in-the-beginning",
+        "at": 1797098400000,
+        "day": "2026-12-12"
+      }
+    ],
+    "answers": [
+      {
+        "quiz": "ruth-loyal",
+        "q": "q1",
+        "book": "ruth",
+        "idea": "loyal",
+        "choice": 1,
+        "correct": false,
+        "at": 1796914860000,
+        "day": "2026-12-10"
+      },
+      {
+        "quiz": "ruth-loyal",
+        "q": "q1",
+        "book": "ruth",
+        "idea": "loyal",
+        "choice": 2,
+        "correct": true,
+        "at": 1796914920000,
+        "day": "2026-12-10"
+      },
+      {
+        "quiz": "abraham-dive",
+        "q": "q3",
+        "dive": "abraham",
+        "choice": 0,
+        "correct": true,
+        "at": 1797192000000,
+        "day": "2026-12-13"
+      },
+      {
+        "quiz": "genesis-image",
+        "q": "q1",
+        "book": "genesis",
+        "idea": "made-in-the-image",
+        "session": "in-the-beginning",
+        "choice": 3,
+        "correct": true,
+        "at": 1797098640000,
+        "day": "2026-12-12"
+      }
+    ],
+    "milestones": [
+      {
+        "milestone": "cards:10",
+        "right": 8,
+        "total": 10,
+        "shown": ["loyal", "glean"],
+        "missed": ["glean"],
+        "at": 1797235200000,
+        "day": "2026-12-14"
+      }
+    ],
+    "reflections": [
+      {
+        "session": "in-the-beginning",
+        "text": "Made to reflect someone.",
+        "at": 1797099000000,
+        "day": "2026-12-12",
+        "prompt": "What stayed with you?"
+      },
+      {
+        "session": "book-ruth",
+        "text": "Kindness that costs something.",
+        "at": 1797368400000,
+        "day": "2026-12-15"
+      }
+    ],
+    "chapters": [
+      {
+        "book": "ruth",
+        "chapter": 1,
+        "read": true,
+        "how": ["listened", "read"],
+        "at": 1796911200000,
+        "day": "2026-12-10"
+      },
+      {
+        "book": "ruth",
+        "chapter": 2,
+        "read": false,
+        "at": 1796983200000,
+        "day": "2026-12-11"
+      }
+    ],
+    "marks": [
+      {
+        "id": "k3m9q2x7ab1c",
+        "book": "genesis",
+        "chapter": 1,
+        "from": 3,
+        "to": 5,
+        "tone": "sage",
+        "note": "Light first, before the sun.",
+        "at": 1797102000000,
+        "day": "2026-12-12"
+      },
+      {
+        "id": "p0z8r4t6w2yd",
+        "book": "ruth",
+        "chapter": 1,
+        "from": 16,
+        "to": 16,
+        "gone": true,
+        "at": 1797145200000,
+        "day": "2026-12-13"
+      }
+    ],
+    "takes": [
+      {
+        "idea": "glean",
+        "at": 1796915160000,
+        "day": "2026-12-10"
+      }
+    ],
+    "echoes": [
+      {
+        "book": "genesis",
+        "other": "romans",
+        "link": "Genesis 3:15 > Romans 16:20",
+        "chapter": 3,
+        "note": "The serpent crushed",
+        "at": 1797418800000,
+        "day": "2026-12-16"
+      }
+    ],
+    "uses": [
+      {
+        "kind": "listen",
+        "secs": 1840,
+        "at": 1796913000000,
+        "day": "2026-12-10"
+      },
+      {
+        "kind": "watch",
+        "secs": 300,
+        "at": 1797508800000,
+        "day": "2026-12-17"
+      },
+      {
+        "kind": "glossary",
+        "key": "person-boaz",
+        "at": 1796914980000,
+        "day": "2026-12-10"
+      },
+      {
+        "kind": "atlas",
+        "key": "bethlehem",
+        "at": 1796979900000,
+        "day": "2026-12-11"
+      }
+    ],
+    "lastViewed": {
+      "kind": "idea",
+      "id": "ruth/glean",
+      "title": "Gleaning",
+      "href": "/read/ruth/glean",
+      "at": 1797509100000
+    },
+    "mode": {
+      "mode": "scholar",
+      "at": 1796907600000
+    },
+    "seen": {
+      "station:ur": 1796915400000,
+      "opened:ruth:1": 1796911200000,
+      "award:seven-days": 1797509160000
+    }
+  }
+}

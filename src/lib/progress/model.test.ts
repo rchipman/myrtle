@@ -34,7 +34,26 @@ import {
   saveReflection,
 } from "./store";
 
-const READ = { idea: "loyal", book: "ruth", at: 1000, day: "2026-12-01" };
+/**
+ * A value with the sync fields left out (a record's generated id, its seq and
+ * generation, the clock), to compare with fixtures written without them.
+ * Marks keep their own ids.
+ */
+function bare<T>(x: T): T {
+  return JSON.parse(
+    JSON.stringify(x, (k, v) =>
+      k === "seq" || k === "g" || k === "clock" || k === "dev"
+        ? undefined
+        : k === "id" && typeof v === "string" && /^[a-z0-9]{11,12}$/.test(v)
+          ? undefined
+          : v,
+    ),
+  );
+}
+
+const utcDay = (at: number) => new Date(at).toISOString().slice(0, 10);
+
+const READ = { idea: "loyal", book: "ruth", at: 1000, day: "1970-01-01" };
 const ANSWER = {
   quiz: "loyal-quiz",
   q: "q1",
@@ -43,20 +62,20 @@ const ANSWER = {
   choice: 2,
   correct: true,
   at: 2000,
-  day: "2026-12-01",
+  day: "1970-01-01",
 };
 const NOTE = {
   session: "in-the-beginning",
   text: "Made to reflect someone.",
   at: 2500,
-  day: "2026-12-01",
+  day: "1970-01-01",
 };
 const CHAPTER = {
   book: "ruth",
   chapter: 4,
   read: true,
   at: 2600,
-  day: "2026-12-01",
+  day: "1970-01-01",
 };
 const ECHO = {
   book: "genesis",
@@ -65,10 +84,10 @@ const ECHO = {
   chapter: 3,
   note: "The serpent crushed",
   at: 2700,
-  day: "2026-12-01",
+  day: "1970-01-01",
 };
 const GOOD: ProgressState = {
-  v: 1,
+  v: 2,
   reads: [READ],
   answers: [ANSWER],
   milestones: [],
@@ -91,10 +110,10 @@ const GOOD: ProgressState = {
 
 describe("stored progress", () => {
   it("round-trips", () => {
-    expect(parseStored(serialize(GOOD))).toEqual({
-      state: GOOD,
-      corrupt: false,
-    });
+    const back = parseStored(serialize(GOOD));
+    expect(back.corrupt).toBe(false);
+    expect(bare(back.state)).toEqual(GOOD);
+    expect(parseStored(serialize(back.state)).state).toEqual(back.state);
   });
   it("starts fresh on missing, unreadable or unknown-version data", () => {
     expect(parseStored(null)).toEqual({
@@ -103,7 +122,13 @@ describe("stored progress", () => {
     });
     expect(parseStored("{not json").corrupt).toBe(true);
     expect(parseStored("[]").corrupt).toBe(true);
-    expect(parseStored(JSON.stringify({ ...GOOD, v: 99 })).corrupt).toBe(true);
+    expect(parseStored(JSON.stringify({ ...GOOD, v: 0 })).corrupt).toBe(true);
+    // A newer build's value is read as far as it goes, and flagged so the
+    // store never writes over it.
+    const newer = parseStored(JSON.stringify({ ...GOOD, v: 99 }));
+    expect(newer.corrupt).toBe(false);
+    expect(newer.newer).toBe(true);
+    expect(bare(newer.state.reads)).toEqual([READ]);
   });
   it("drops single bad records and keeps the rest", () => {
     const raw = JSON.stringify({
@@ -115,8 +140,8 @@ describe("stored progress", () => {
     });
     const { state, corrupt } = parseStored(raw);
     expect(corrupt).toBe(false);
-    expect(state.reads).toEqual([READ]);
-    expect(state.answers).toEqual([ANSWER]);
+    expect(bare(state.reads)).toEqual([READ]);
+    expect(bare(state.answers)).toEqual([ANSWER]);
     expect(state.lastViewed).toBeNull();
     expect(state.seen).toEqual({});
   });
@@ -146,12 +171,12 @@ describe("merge", () => {
     expect(ab.answers).toHaveLength(2);
     expect(ab.lastViewed?.href).toBe("/read/ruth");
     expect(ab.seen).toEqual({ "station:ur": 100, "award:seven-days": 200 });
-    expect(mergeProgress(GOOD, GOOD)).toEqual(GOOD);
+    expect(bare(mergeProgress(GOOD, GOOD))).toEqual(GOOD);
   });
 });
 
 describe("Explorer card takes", () => {
-  const TAKE = { idea: "glean", at: 3000, day: "2026-12-01" };
+  const TAKE = { idea: "glean", at: 3000, day: "1970-01-01" };
   it("reads older values that have none", () => {
     const old: Record<string, unknown> = { ...GOOD };
     delete old.takes;
@@ -167,7 +192,7 @@ describe("Explorer card takes", () => {
     };
     const ab = mergeProgress({ ...GOOD, takes: [TAKE] }, other);
     expect(ab).toEqual(mergeProgress(other, { ...GOOD, takes: [TAKE] }));
-    expect(ab.takes).toEqual([
+    expect(bare(ab.takes)).toEqual([
       { ...TAKE, at: 2000 },
       { ...TAKE, idea: "redeemer" },
     ]);
@@ -188,7 +213,7 @@ describe("reflections", () => {
       ...GOOD,
       reflections: [NOTE, { ...NOTE, session: "x", text: "a".repeat(2001) }],
     });
-    expect(parseStored(raw).state.reflections).toEqual([NOTE]);
+    expect(bare(parseStored(raw).state.reflections)).toEqual([NOTE]);
   });
   it("keeps the latest note per session, and merges by union", () => {
     const later = { ...NOTE, text: "Second thoughts.", at: 9000 };
@@ -209,7 +234,7 @@ describe("reflections", () => {
       ...NOTE,
       text: "Read it again.",
       at: NOTE.at + 86_400_000,
-      day: "2026-12-02",
+      day: "1970-01-02",
       prompt: "What stayed with you?",
     };
     const ab = mergeProgress(GOOD, {
@@ -224,16 +249,16 @@ describe("reflections", () => {
   });
   it("travels in export and import", () => {
     const r = parseImportFile(toExportFile(GOOD, 0));
-    expect(r.ok && r.state.reflections).toEqual([NOTE]);
+    expect(r.ok && bare(r.state.reflections)).toEqual([NOTE]);
   });
 });
 
 describe("import", () => {
   it("accepts an exported file", () => {
     const r = parseImportFile(toExportFile(GOOD, Date.UTC(2026, 11, 5)));
+    expect(r.ok && bare(r.state)).toEqual(GOOD);
     expect(r).toMatchObject({
       ok: true,
-      state: GOOD,
       exportedAt: "2026-12-05T00:00:00.000Z",
       counts: { reads: 1, answers: 1 },
     });
@@ -247,7 +272,7 @@ describe("import", () => {
     expect(bad("hello")).toMatch(/isn't readable JSON/);
     expect(bad(JSON.stringify(GOOD))).toMatch(/doesn't look like/);
     expect(
-      bad(JSON.stringify({ kind: "myrtle-progress", progress: { v: 2 } })),
+      bad(JSON.stringify({ kind: "myrtle-progress", progress: { v: 3 } })),
     ).toMatch(/version/);
     expect(
       bad(
@@ -275,7 +300,7 @@ describe("chapters", () => {
         { ...CHAPTER, book: "X" },
       ],
     });
-    expect(parseStored(raw).state.chapters).toEqual([CHAPTER]);
+    expect(bare(parseStored(raw).state.chapters)).toEqual([CHAPTER]);
   });
   it("keeps the latest mark per chapter, order-independent", () => {
     const unmark = { ...CHAPTER, read: false, at: 9000 };
@@ -296,7 +321,7 @@ describe("chapters", () => {
   });
   it("travels in export and import", () => {
     const r = parseImportFile(toExportFile(GOOD, 0));
-    expect(r.ok && r.state.chapters).toEqual([CHAPTER]);
+    expect(r.ok && bare(r.state.chapters)).toEqual([CHAPTER]);
   });
 });
 
@@ -309,7 +334,7 @@ const MARK = {
   tone: "sage" as const,
   note: "Light first, before the sun.",
   at: 2700,
-  day: "2026-12-01",
+  day: "1970-01-01",
 };
 
 describe("marks", () => {
@@ -348,7 +373,7 @@ describe("marks", () => {
   });
   it("travels in export and import", () => {
     const r = parseImportFile(toExportFile({ ...GOOD, marks: [MARK] }, 0));
-    expect(r.ok && r.state.marks).toEqual([MARK]);
+    expect(r.ok && bare(r.state.marks)).toEqual([MARK]);
   });
 });
 
@@ -417,8 +442,11 @@ describe("store", () => {
   it("keeps the latest mode, in a merge too", () => {
     setMode("scholar", 5000);
     const here = getProgress();
-    expect(here.mode).toEqual({ mode: "scholar", at: 5000 });
-    const there = { ...here, mode: { mode: "explorer" as const, at: 6000 } };
+    expect(here.mode).toEqual({ mode: "scholar", at: 5000, seq: 1 });
+    const there = {
+      ...here,
+      mode: { mode: "explorer" as const, at: 6000, seq: 2 },
+    };
     expect(mergeProgress(here, there).mode?.mode).toBe("explorer");
     expect(mergeProgress(there, here).mode?.mode).toBe("explorer");
   });
@@ -460,7 +488,7 @@ describe("saved echoes", () => {
     const edited = { ...ECHO, note: "Later thought", at: 2800 };
     const gone = { ...ECHO, note: undefined, gone: true as const, at: 2800 };
     const a = { ...GOOD, echoes: [ECHO, edited] };
-    expect(normalize(a).echoes).toEqual([edited]);
+    expect(bare(normalize(a).echoes)).toEqual([edited]);
     const b = mergeProgress(
       { ...GOOD, echoes: [edited] },
       { ...GOOD, echoes: [gone] },
@@ -520,7 +548,10 @@ describe("import hardening (2026-12-18 security review)", () => {
       parseImportFile(file({ seen: { "station:ur": ahead } }), NOW).ok,
     ).toBe(false);
     expect(
-      parseImportFile(file({ reads: [{ ...READ, at: NOW + 1000 }] }), NOW).ok,
+      parseImportFile(
+        file({ reads: [{ ...READ, at: NOW + 1000, day: utcDay(NOW) }] }),
+        NOW,
+      ).ok,
     ).toBe(true);
   });
   it("brings a stored record from a wrong clock back to now", () => {

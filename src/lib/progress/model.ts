@@ -1,18 +1,25 @@
 /**
  * The progress model: what the browser remembers about a reader, stored as one
- * versioned JSON value under `myrtle-progress`.
+ * versioned JSON value under `myrtle-progress-2` (version 1 lived under
+ * `myrtle-progress` and is merged in on load).
  *
  * It holds timestamped records, never counters. XP, stations, streaks, review
  * schedules and awards are all derived from the records (see rules.ts), so
  * nothing can be counted twice and the rules can change without a migration.
- * Records are append-only and keyed, so two copies (this browser and a future
- * cloud copy, or an imported file) merge by union: see `mergeProgress`.
+ * Two copies (this browser and a cloud copy, or an imported file) merge by
+ * the union of their records by id: see `mergeProgress` and
+ * docs/plans/sync-design.md, which sets the rule. In short: every record has
+ * an `id`; which edit wins goes by a Lamport counter (`seq`), never the
+ * device's clock alone; a reset generation (`g`, `reset`) keeps a Start over
+ * done; and fields this build doesn't know are carried through, not dropped.
  */
 import { z } from "zod/mini";
 import { DAY_RE, localDay } from "./dates";
 
-export const PROGRESS_KEY = "myrtle-progress";
-export const PROGRESS_VERSION = 1;
+export const PROGRESS_KEY = "myrtle-progress-2";
+/** Where version 1 lived. Left for a tab still open on an older build. */
+export const PROGRESS_V1_KEY = "myrtle-progress";
+export const PROGRESS_VERSION = 2;
 /** The `kind` written into exported files, so an import can recognise one. */
 export const EXPORT_KIND = "myrtle-progress";
 
@@ -22,8 +29,22 @@ const At = z.int().check(z.nonnegative());
 const Count = At;
 const opt = z.optional;
 
-/** An idea read with enough time on the card to earn credit. At most one per idea per day. */
+/** A record's id: lower-case letters and digits. */
+export const ID_RE = /^[a-z0-9]{6,24}$/;
+const Id = z.string().check(z.regex(ID_RE));
+
+/**
+ * What every record carries for sync: an `id` (given on load to records from
+ * before ids, hashed from their old key), the Lamport `seq` it was made at
+ * (0 or absent before), and the reset generation `g` it was made in (absent
+ * is 0).
+ */
+const meta = { id: opt(Id), seq: opt(Count), g: opt(Count) };
+export type Meta = { id?: string; seq?: number; g?: number };
+
+/** An idea read with enough time on the card to earn credit. At most one per idea per day on a device. */
 export const ReadRecord = z.object({
+  ...meta,
   idea: Slug,
   book: Slug,
   /** Read inside a Path session: counts for that session, not for the book. */
@@ -35,6 +56,7 @@ export type ReadRecord = z.infer<typeof ReadRecord>;
 
 /** One answer to one quiz question. Every answer is kept; rules.ts decides what counts. */
 export const AnswerRecord = z.object({
+  ...meta,
   quiz: Slug,
   /** Question id, unique within its quiz. */
   q: Slug,
@@ -45,7 +67,7 @@ export const AnswerRecord = z.object({
   /** Answered inside a Path session: counts for that session, not for the
    * book's quizzes (the card and reviews count either way). */
   session: opt(Slug),
-  choice: Count,
+  choice: Count.check(z.maximum(50)),
   correct: z.boolean(),
   at: At,
   day: Day,
@@ -54,6 +76,8 @@ export type AnswerRecord = z.infer<typeof AnswerRecord>;
 
 /** The last thing the reader opened, for the Continue pill. Only site-internal links. */
 export const ViewRecord = z.object({
+  seq: opt(Count),
+  g: opt(Count),
   kind: z.enum(["idea", "book", "page"]),
   id: z.string().check(z.minLength(1), z.maxLength(120)),
   title: z.string().check(z.minLength(1), z.maxLength(200)),
@@ -78,26 +102,32 @@ export function isSiteHref(href: string, origin: string): boolean {
  * Kept for every sitting, passed or not: the latest pass opens the way on,
  * and `shown`/`missed` drive each card's strength and "practice" mark.
  */
-export const MilestoneRecord = z.object({
-  milestone: z.string().check(z.regex(/^[a-z]+:[a-z0-9-]+$/), z.maxLength(80)),
-  right: Count,
-  total: z.int().check(z.positive()),
-  /** Ideas whose cards were in this sitting. */
-  shown: z.array(Slug).check(z.maxLength(40)),
-  /** Ideas with at least one item answered wrong. */
-  missed: z.array(Slug).check(z.maxLength(40)),
-  at: At,
-  day: Day,
-});
+export const MilestoneRecord = z
+  .object({
+    ...meta,
+    milestone: z
+      .string()
+      .check(z.regex(/^[a-z]+:[a-z0-9-]+$/), z.maxLength(80)),
+    right: Count,
+    total: z.int().check(z.positive()),
+    /** Ideas whose cards were in this sitting. */
+    shown: z.array(Slug).check(z.maxLength(40)),
+    /** Ideas with at least one item answered wrong. */
+    missed: z.array(Slug).check(z.maxLength(40)),
+    at: At,
+    day: Day,
+  })
+  .check(z.refine((m) => m.right <= m.total, "more right than asked"));
 export type MilestoneRecord = z.infer<typeof MilestoneRecord>;
 
 /**
  * A private note written in a Path session's Reflect step, or at the end of a
  * book of the Bible (session "book-<slug>"). It never leaves the browser
- * except in an export the reader makes. Only the latest note for each
- * session is kept; an empty note means the reader cleared it.
+ * except in an export the reader makes. One note per session and day on a
+ * device (saving again edits it); an empty note means the reader cleared it.
  */
 export const ReflectionRecord = z.object({
+  ...meta,
   session: Slug,
   text: z.string().check(z.maxLength(2000)),
   at: At,
@@ -113,6 +143,7 @@ export type ReflectionRecord = z.infer<typeof ReflectionRecord>;
  * copies still merge by keeping the later mark.
  */
 export const ChapterRecord = z.object({
+  ...meta,
   /** The book's slug: "genesis", "1-samuel", "song-of-songs". */
   book: Slug,
   chapter: z.int().check(z.minimum(1), z.maximum(150)),
@@ -134,7 +165,11 @@ export type ChapterWay = NonNullable<ChapterRecord["how"]>[number];
  */
 export const READER_MODES = ["explorer", "scholar"] as const;
 export type ReaderMode = (typeof READER_MODES)[number];
-export const ModeRecord = z.object({ mode: z.enum(READER_MODES), at: At });
+export const ModeRecord = z.object({
+  seq: opt(Count),
+  mode: z.enum(READER_MODES),
+  at: At,
+});
 export type ModeRecord = z.infer<typeof ModeRecord>;
 
 /** The tones a verse can be highlighted in (tokens.css, --mark-*). */
@@ -151,7 +186,8 @@ export type MarkTone = (typeof MARK_TONES)[number];
  */
 export const MarkRecord = z
   .object({
-    id: z.string().check(z.regex(/^[a-z0-9]{6,24}$/)),
+    ...meta,
+    id: Id,
     /** The book's slug: "genesis", "1-samuel". */
     book: Slug,
     chapter: z.int().check(z.minimum(1), z.maximum(150)),
@@ -174,6 +210,7 @@ export type MarkRecord = z.infer<typeof MarkRecord>;
  * edit counts and a removed one is kept as `gone`, as marks are.
  */
 export const EchoRecord = z.object({
+  ...meta,
   /** The page's own book and the other book: "genesis", "romans". */
   book: Slug,
   other: Slug,
@@ -194,27 +231,33 @@ export const echoId = (e: Pick<EchoRecord, "book" | "other" | "link">) =>
  * questions, once the idea was read. Only the first take of an idea counts;
  * answering every question later turns it into an answered card.
  */
-export const TakeRecord = z.object({ idea: Slug, at: At, day: Day });
+export const TakeRecord = z.object({ ...meta, idea: Slug, at: At, day: Day });
 export type TakeRecord = z.infer<typeof TakeRecord>;
 
 /**
  * Using Myrtle, for its usage awards (Rob, 2026-12-12): time spent hearing a
- * reading or in the Atlas's Watch mode, kept as seconds a day; and the first
- * opening of each glossary entry and each Atlas place. Two copies of the same
- * day keep the longer time, so a merge never counts a day twice.
+ * reading or in the Atlas's Watch mode, kept as seconds a day on each device
+ * (`dev`) and summed when counted; and the first opening of each glossary
+ * entry and each Atlas place.
  */
 export const TIME_USES = ["listen", "watch"] as const;
 export const OPEN_USES = ["glossary", "atlas"] as const;
 export type TimeUse = (typeof TIME_USES)[number];
 export type OpenUse = (typeof OPEN_USES)[number];
+/** Most seconds a day can count, whatever the devices add up to. */
+export const DAY_SECS = 86_400;
 export const UseRecord = z.union([
   z.object({
+    ...meta,
     kind: z.enum(TIME_USES),
-    secs: z.int().check(z.minimum(0), z.maximum(86_400)),
+    secs: z.int().check(z.minimum(0), z.maximum(DAY_SECS)),
+    /** The device that spent the time (absent before devices were told apart). */
+    dev: opt(Id),
     at: At,
     day: Day,
   }),
   z.object({
+    ...meta,
     kind: z.enum(OPEN_USES),
     /** The glossary key ("person-abraham") or the place's id. */
     key: z.string().check(z.regex(/^[a-z0-9][a-z0-9-]{0,80}$/)),
@@ -225,49 +268,89 @@ export const UseRecord = z.union([
 export type UseRecord = z.infer<typeof UseRecord>;
 
 /**
+ * How many times the reader has started over (Start over, or Replace on
+ * import). A merge keeps the higher generation and drops what was made in a
+ * lower one, so a union can't bring old progress back.
+ */
+export const ResetRecord = z.object({
+  gen: z.int().check(z.positive()),
+  id: Id,
+  at: At,
+});
+export type ResetRecord = z.infer<typeof ResetRecord>;
+
+/**
  * A celebration key is always "kind:id" ("station:ur", "seal:ruth:gold",
  * "opened:ruth:2"), so no key can be a name every object inherits
  * ("constructor", "__proto__"), which would break the merge.
  */
 export const SEEN_KEY_RE = /^[a-z]+(?::[a-z0-9][a-z0-9_.-]*)+$/;
 const SeenKey = z.string().check(z.maxLength(80), z.regex(SEEN_KEY_RE));
-const Seen = z.record(SeenKey, At);
 
 /** The entries of a stored `seen` map that are valid, the rest dropped. */
-function keepValidSeen(v: unknown): Record<string, number> {
-  if (!isObject(v)) return {};
-  const out: Record<string, number> = {};
+function keepValidSeen(v: unknown): {
+  seen: Record<string, number>;
+  dropped: boolean;
+} {
+  if (!isObject(v)) return { seen: {}, dropped: v !== undefined };
+  const seen: Record<string, number> = {};
+  let dropped = false;
   for (const [k, at] of Object.entries(v))
     if (SeenKey.safeParse(k).success && At.safeParse(at).success)
-      out[k] = at as number;
-  return out;
+      seen[k] = at as number;
+    else dropped = true;
+  return { seen, dropped };
 }
 
-export const ProgressState = z.object({
-  v: z.literal(PROGRESS_VERSION),
-  reads: z.array(ReadRecord),
-  answers: z.array(AnswerRecord),
-  /** Added after v1 shipped as drafts; optional so earlier files still read. */
-  milestones: z._default(z.array(MilestoneRecord), []),
-  /** Added with the Path engine; optional so earlier files still read. */
-  reflections: z._default(z.array(ReflectionRecord), []),
-  /** Added with book awards; optional so earlier files still read. */
-  chapters: z._default(z.array(ChapterRecord), []),
-  /** Added with highlights and notes; optional so earlier files still read. */
-  marks: z._default(z.array(MarkRecord), []),
-  /** Added with Explorer cards; optional so earlier files still read. */
-  takes: z._default(z.array(TakeRecord), []),
-  /** Added with saved echoes; optional so earlier files still read. */
-  echoes: z._default(z.array(EchoRecord), []),
-  /** Added with the usage awards; optional so earlier files still read. */
-  uses: z._default(z.array(UseRecord), []),
-  lastViewed: z.nullable(ViewRecord),
-  /** Added with Explorer and Scholar; optional so earlier files still read. */
-  mode: z._default(z.nullable(ModeRecord), null),
+export type ProgressState = {
+  v: typeof PROGRESS_VERSION;
+  reads: ReadRecord[];
+  answers: AnswerRecord[];
+  milestones: MilestoneRecord[];
+  reflections: ReflectionRecord[];
+  chapters: ChapterRecord[];
+  marks: MarkRecord[];
+  takes: TakeRecord[];
+  echoes: EchoRecord[];
+  uses: UseRecord[];
+  lastViewed: ViewRecord | null;
+  mode: ModeRecord | null;
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
-  seen: Seen,
-});
-export type ProgressState = z.infer<typeof ProgressState>;
+  seen: Record<string, number>;
+  /** The highest `seq` this copy has seen (the Lamport clock). */
+  clock?: number;
+  /** The latest Start over or Replace, or none. */
+  reset?: ResetRecord | null;
+  /**
+   * Values a newer build wrote that this one doesn't know (a future list, or
+   * the reserved `settings`): carried through untouched.
+   */
+  extra?: Record<string, unknown>;
+};
+
+/** The record lists, by name, with the schema of one record. */
+const LISTS = {
+  reads: ReadRecord,
+  answers: AnswerRecord,
+  milestones: MilestoneRecord,
+  reflections: ReflectionRecord,
+  chapters: ChapterRecord,
+  marks: MarkRecord,
+  takes: TakeRecord,
+  echoes: EchoRecord,
+  uses: UseRecord,
+} as const;
+type ListName = keyof typeof LISTS;
+const LIST_NAMES = Object.keys(LISTS) as ListName[];
+const KNOWN_KEYS = new Set<string>([
+  "v",
+  ...LIST_NAMES,
+  "lastViewed",
+  "mode",
+  "seen",
+  "clock",
+  "reset",
+]);
 
 // ---------- the book's records and a session's ----------
 
@@ -324,19 +407,163 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
 const isObject = (v: unknown): v is Record<string, unknown> =>
   typeof v === "object" && v !== null && !Array.isArray(v);
 
-function keepValid<T>(schema: z.ZodMiniType<T>, list: unknown): T[] {
-  if (!Array.isArray(list)) return [];
-  return list.flatMap((item) => {
-    const r = schema.safeParse(item);
-    return r.success ? [r.data] : [];
-  });
+// ---------- ids and order ----------
+
+/** A fresh id: 12 random lower-case letters and digits, without modulo bias. */
+export function newId(length = 12): string {
+  let out = "";
+  while (out.length < length) {
+    for (const b of crypto.getRandomValues(new Uint8Array(length * 2))) {
+      // 252 = 7 × 36: bytes above it would favour the first few characters.
+      if (b < 252 && out.length < length) out += (b % 36).toString(36);
+    }
+  }
+  return out;
+}
+
+/** A 53-bit string hash (cyrb53), as base 36: an id for a record from before ids. */
+function hashId(key: string): string {
+  let h1 = 0xdeadbeef;
+  let h2 = 0x41c6ce57;
+  for (let i = 0; i < key.length; i++) {
+    const c = key.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 2654435761);
+    h2 = Math.imul(h2 ^ c, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507);
+  h1 ^= Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507);
+  h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  const n = 4294967296 * (2097151 & h2) + (h1 >>> 0);
+  return n.toString(36).padStart(11, "0");
+}
+
+/** The key a record had before ids: what its id is hashed from. */
+const naturalKey: { [K in ListName]: (r: ProgressState[K][number]) => string } =
+  {
+    reads: (r) => `read|${r.idea}|${r.session ?? ""}|${r.day}`,
+    answers: (a) => `answer|${a.quiz}|${a.q}|${a.at}`,
+    milestones: (m) => `milestone|${m.milestone}|${m.at}`,
+    reflections: (r) => `reflection|${r.session}|${r.day}`,
+    chapters: (c) => `chapter|${c.book}|${c.chapter}|${c.at}|${c.read}`,
+    marks: (m) => `mark|${m.id}`,
+    takes: (t) => `take|${t.idea}`,
+    echoes: (e) => `echo|${echoId(e)}|${e.at}|${e.gone ?? ""}`,
+    uses: (u) =>
+      "secs" in u ? `use|${u.kind}|${u.day}` : `use|${u.kind}|${u.key}`,
+  };
+
+type Ordered = { seq?: number; at: number; id?: string };
+
+/**
+ * Which of two edits came later: the Lamport counter first, then the device's
+ * clock only between equal counters, then the id, so the answer never
+ * depends on which copy was read first. Negative when `a` is earlier.
+ */
+export function compareOrder(a: Ordered, b: Ordered): number {
+  return (
+    (a.seq ?? 0) - (b.seq ?? 0) ||
+    a.at - b.at ||
+    (a.id ?? "").localeCompare(b.id ?? "")
+  );
+}
+
+/** The last to lose every tie: a stable order for otherwise equal records. */
+const byJson = (a: unknown, b: unknown) => {
+  const x = JSON.stringify(a);
+  const y = JSON.stringify(b);
+  return x < y ? -1 : x > y ? 1 : 0;
+};
+
+/** The highest `seq` in a state, or its clock if that is higher. */
+function highestSeq(s: ProgressState): number {
+  let max = s.clock ?? 0;
+  for (const name of LIST_NAMES)
+    for (const r of s[name] as Meta[]) max = Math.max(max, r.seq ?? 0);
+  max = Math.max(max, s.lastViewed?.seq ?? 0, s.mode?.seq ?? 0);
+  return max;
+}
+
+const genOf = (s: ProgressState) => s.reset?.gen ?? 0;
+
+// ---------- reading a stored or imported value ----------
+
+/** A record that passed its schema, with the fields this build doesn't know kept. */
+function keepFields<T>(raw: unknown, data: T): T {
+  return isObject(raw) ? ({ ...raw, ...data } as T) : data;
+}
+
+type Parsed = { state: ProgressState; dropped: boolean; ok: boolean };
+
+/**
+ * Reads a progress value of version 1 or 2 (or a newer one, as far as it
+ * goes). `strict` fails the whole value on any bad record; otherwise a bad
+ * record is dropped and `dropped` says so. Unknown fields on records and
+ * unknown top-level values are carried through.
+ */
+function readValue(v: Record<string, unknown>, strict: boolean): Parsed {
+  let dropped = false;
+  let ok = true;
+  const list = <T>(schema: z.ZodMiniType<T>, items: unknown): T[] => {
+    if (items === undefined) return [];
+    if (!Array.isArray(items)) {
+      dropped = true;
+      ok = false;
+      return [];
+    }
+    return items.flatMap((item) => {
+      const r = schema.safeParse(item);
+      if (r.success) return [keepFields(item, r.data)];
+      dropped = true;
+      ok = false;
+      return [];
+    });
+  };
+  const one = <T>(schema: z.ZodMiniType<T>, raw: unknown): T | null => {
+    if (raw === undefined || raw === null) return null;
+    const r = schema.safeParse(raw);
+    if (r.success) return keepFields(raw, r.data);
+    dropped = true;
+    ok = false;
+    return null;
+  };
+  const lists = Object.fromEntries(
+    LIST_NAMES.map((name) => [
+      name,
+      list(LISTS[name] as z.ZodMiniType<unknown>, v[name]),
+    ]),
+  ) as unknown as Pick<ProgressState, ListName>;
+  const seen = keepValidSeen(v.seen);
+  if (seen.dropped) {
+    dropped = true;
+    ok = false;
+  }
+  if (strict && !isObject(v.seen)) ok = false;
+  const clock = Count.safeParse(v.clock);
+  const extra = Object.fromEntries(
+    Object.entries(v).filter(([k]) => !KNOWN_KEYS.has(k)),
+  );
+  const state: ProgressState = {
+    v: PROGRESS_VERSION,
+    ...lists,
+    lastViewed: one(ViewRecord, v.lastViewed),
+    mode: one(ModeRecord, v.mode),
+    seen: seen.seen,
+    ...(clock.success && clock.data > 0 && { clock: clock.data }),
+    ...(isObject(v.reset) && { reset: one(ResetRecord, v.reset) }),
+    ...(Object.keys(extra).length > 0 && { extra }),
+  };
+  return { state: normalize(state), dropped, ok };
 }
 
 /**
- * Reads the stored value. Never throws: unreadable JSON or an unknown version
- * is a fresh start (`corrupt: true`), and a single bad record is dropped
- * rather than losing the rest: a bad celebration key drops that key alone,
- * and anything dated more than a day after `now` is brought back to `now`.
+ * Reads the stored value. Never throws: unreadable JSON or a value that isn't
+ * progress is a fresh start (`corrupt: true`); a single bad record is dropped
+ * rather than losing the rest (`dropped: true`, so the store keeps a copy of
+ * the raw value before writing over it); a value from a newer version is read
+ * as far as this build can (`newer: true`, so the store never writes over
+ * it); and anything dated more than a day after `now` is brought back to
+ * `now`.
  */
 export function parseStored(
   raw: string | null | undefined,
@@ -344,6 +571,8 @@ export function parseStored(
 ): {
   state: ProgressState;
   corrupt: boolean;
+  dropped?: boolean;
+  newer?: boolean;
 } {
   if (!raw) return { state: EMPTY_PROGRESS, corrupt: false };
   let v: unknown;
@@ -352,30 +581,14 @@ export function parseStored(
   } catch {
     return { state: EMPTY_PROGRESS, corrupt: true };
   }
-  if (!isObject(v) || v.v !== PROGRESS_VERSION)
+  if (!isObject(v) || !Number.isInteger(v.v) || (v.v as number) < 1)
     return { state: EMPTY_PROGRESS, corrupt: true };
-  const lastViewed = ViewRecord.safeParse(v.lastViewed);
-  const mode = ModeRecord.safeParse(v.mode);
+  const { state, dropped } = readValue(v, false);
   return {
-    state: clampFuture(
-      normalize({
-        v: PROGRESS_VERSION,
-        reads: keepValid(ReadRecord, v.reads),
-        answers: keepValid(AnswerRecord, v.answers),
-        milestones: keepValid(MilestoneRecord, v.milestones),
-        reflections: keepValid(ReflectionRecord, v.reflections),
-        chapters: keepValid(ChapterRecord, v.chapters),
-        marks: keepValid(MarkRecord, v.marks),
-        takes: keepValid(TakeRecord, v.takes),
-        echoes: keepValid(EchoRecord, v.echoes),
-        uses: keepValid(UseRecord, v.uses),
-        lastViewed: lastViewed.success ? lastViewed.data : null,
-        mode: mode.success ? mode.data : null,
-        seen: keepValidSeen(v.seen),
-      }),
-      now,
-    ),
+    state: clampFuture(state, now),
     corrupt: false,
+    ...(dropped && { dropped }),
+    ...((v.v as number) > PROGRESS_VERSION && { newer: true }),
   };
 }
 
@@ -386,17 +599,7 @@ export const MAX_AHEAD_MS = 86_400_000;
 function recordLists(
   s: ProgressState,
 ): Array<Array<{ at: number; day?: string }>> {
-  return [
-    s.reads,
-    s.answers,
-    s.milestones,
-    s.reflections,
-    s.chapters,
-    s.marks,
-    s.takes,
-    s.echoes,
-    s.uses,
-  ];
+  return LIST_NAMES.map((name) => s[name]);
 }
 
 /** Every `at` in a state: its records, celebrations, last view and mode. */
@@ -428,11 +631,23 @@ function hasFuture(s: ProgressState, now: number): boolean {
   );
 }
 
+const HOUR = 3_600_000;
+const utcDay = (at: number) => new Date(at).toISOString().slice(0, 10);
+
+/**
+ * True when a record's calendar day could be its time's day somewhere: from
+ * UTC minus 12 hours to plus 14. A day that fits no time zone is a hand-made
+ * file (finding 8 of the 2026-12-18 review).
+ */
+export function dayFits(day: string, at: number): boolean {
+  return day >= utcDay(at - 12 * HOUR) && day <= utcDay(at + 14 * HOUR);
+}
+
 /**
  * Brings anything dated more than a day ahead back to now, so a record from a
- * wrong clock can't outrank every later edit for good ("latest wins"), nor
- * keep a review waiting for a day years off. Future times keep their order a
- * millisecond apart, so two answers to one question stay two answers.
+ * wrong clock can't keep a review waiting for a day years off. Future times
+ * keep their order a millisecond apart, so two answers to one question stay
+ * two answers.
  */
 function clampFuture(s: ProgressState, now: number): ProgressState {
   if (!hasFuture(s, now)) return s;
@@ -448,17 +663,12 @@ function clampFuture(s: ProgressState, now: number): ProgressState {
     const day = r.day !== undefined && r.day > last ? localDay(at) : r.day;
     return at === r.at && day === r.day ? r : { ...r, at, day };
   };
+  const lists = Object.fromEntries(
+    LIST_NAMES.map((name) => [name, (s[name] as Ordered[]).map(fix)]),
+  ) as Pick<ProgressState, ListName>;
   return normalize({
     ...s,
-    reads: s.reads.map(fix),
-    answers: s.answers.map(fix),
-    milestones: s.milestones.map(fix),
-    reflections: s.reflections.map(fix),
-    chapters: s.chapters.map(fix),
-    marks: s.marks.map(fix),
-    takes: s.takes.map(fix),
-    echoes: s.echoes.map(fix),
-    uses: s.uses.map(fix),
+    ...lists,
     lastViewed: s.lastViewed && fix(s.lastViewed),
     mode: s.mode && fix(s.mode),
     seen: Object.fromEntries(
@@ -467,149 +677,229 @@ function clampFuture(s: ProgressState, now: number): ProgressState {
   });
 }
 
+/** The stored form: unknown values go back to the top level, as they came. */
 export function serialize(state: ProgressState): string {
-  return JSON.stringify(state);
+  const { extra, ...rest } = state;
+  return JSON.stringify({ ...extra, ...rest });
 }
 
-/** Sorted by time and de-duplicated by record key, so equal states serialize equally. */
+// ---------- normalize and merge ----------
+
+/** One record per key: `wins(r, prev)` says whether `r` replaces the one kept. */
+function keepOne<T>(
+  list: T[],
+  key: (r: T) => string,
+  wins: (r: T, prev: T) => boolean,
+): T[] {
+  const out = new Map<string, T>();
+  for (const r of list) {
+    const k = key(r);
+    const prev = out.get(k);
+    if (!prev || wins(r, prev)) out.set(k, r);
+  }
+  return [...out.values()];
+}
+
+const earlier = <T extends Ordered>(r: T, prev: T) =>
+  (compareOrder(r, prev) || byJson(r, prev)) < 0;
+const idOf = (r: Meta) => r.id!;
+
+/**
+ * Gives every record an id (hashed from its old key when it has none), drops
+ * what a Start over left behind, keeps one record per key, and sorts by time,
+ * so equal states serialize equally. The winners are set in
+ * docs/plans/sync-design.md.
+ */
 export function normalize(s: ProgressState): ProgressState {
-  const reads = new Map<string, ReadRecord>();
-  for (const r of s.reads) {
-    const key = `${r.idea}|${r.session ?? ""}|${r.day}`;
-    const prev = reads.get(key);
-    if (!prev || r.at < prev.at) reads.set(key, r);
-  }
-  const answers = new Map<string, AnswerRecord>();
-  for (const a of s.answers) answers.set(`${a.quiz}|${a.q}|${a.at}`, a);
-  const milestones = new Map<string, MilestoneRecord>();
-  for (const m of s.milestones ?? [])
-    milestones.set(`${m.milestone}|${m.at}`, m);
-  // The latest note per session and day: a later day's answer stacks above the
-  // earlier ones (Rob, 2026-12-13), while saving again the same day replaces
-  // (ties: the longer text, so merging is order-independent).
-  const reflections = new Map<string, ReflectionRecord>();
-  for (const r of s.reflections ?? []) {
-    const key = `${r.session}|${r.day}`;
-    const prev = reflections.get(key);
-    if (
-      !prev ||
-      r.at > prev.at ||
-      (r.at === prev.at && r.text.length > prev.text.length) ||
-      (r.at === prev.at &&
-        r.text.length === prev.text.length &&
-        r.text > prev.text)
-    )
-      reflections.set(key, r);
-  }
-  // The latest mark per chapter (ties: "read" wins, so merging is
-  // order-independent). While it stays read, the ways it was finished add up.
-  const chapters = new Map<string, ChapterRecord>();
-  const inTime = [...(s.chapters ?? [])].sort(
-    (a, b) => a.at - b.at || Number(a.read) - Number(b.read),
+  const gen = genOf(s);
+  const ready = <K extends ListName>(name: K): ProgressState[K] => {
+    const key = naturalKey[name] as (r: ProgressState[K][number]) => string;
+    return ((s[name] ?? []) as ProgressState[K])
+      .filter((r) => (r.g ?? 0) >= gen)
+      .map((r) =>
+        r.id ? r : { ...r, id: hashId(key(r)) },
+      ) as ProgressState[K];
+  };
+  // Events: every one kept, one copy of each.
+  const reads = keepOne(ready("reads"), idOf, earlier);
+  const answers = keepOne(ready("answers"), idOf, earlier);
+  const milestones = keepOne(ready("milestones"), idOf, earlier);
+  // A note per session and day on a device: the last edit (ties: the longer
+  // text, so merging is order-independent).
+  const reflections = keepOne(
+    ready("reflections"),
+    idOf,
+    (r, p) =>
+      (compareOrder(r, p) || r.text.length - p.text.length || byJson(r, p)) > 0,
   );
-  for (const c of inTime) {
+  // The latest mark per chapter (ties: "read" wins). While it stays read, the
+  // ways it was finished add up.
+  const chapterMap = new Map<string, ChapterRecord>();
+  const inOrder = ready("chapters").sort(
+    (a, b) =>
+      compareOrder({ ...a, id: undefined }, { ...b, id: undefined }) ||
+      Number(a.read) - Number(b.read) ||
+      byJson(a, b),
+  );
+  for (const c of inOrder) {
     const key = `${c.book}|${c.chapter}`;
-    const prev = chapters.get(key);
+    const prev = chapterMap.get(key);
     const how = [
       ...new Set([...(prev?.read ? (prev.how ?? []) : []), ...(c.how ?? [])]),
-    ].sort();
-    chapters.set(key, c.read && how.length ? { ...c, how } : c);
+    ].sort() as ChapterWay[];
+    chapterMap.set(key, c.read && how.length ? { ...c, how } : c);
   }
-  // The latest edit per mark (ties: removed wins, then the fuller record,
-  // so merging is order-independent).
-  const marks = new Map<string, MarkRecord>();
-  const later = (m: MarkRecord, p: MarkRecord) =>
-    m.at !== p.at
-      ? m.at > p.at
-      : !!m.gone !== !!p.gone
-        ? !!m.gone
-        : JSON.stringify(m) > JSON.stringify(p);
-  for (const m of s.marks ?? []) {
-    const prev = marks.get(m.id);
-    if (!prev || later(m, prev)) marks.set(m.id, m);
-  }
-  // The latest edit per echo, by the same rules as marks.
-  const echoes = new Map<string, EchoRecord>();
-  const laterEcho = (e: EchoRecord, p: EchoRecord) =>
-    e.at !== p.at
-      ? e.at > p.at
-      : !!e.gone !== !!p.gone
-        ? !!e.gone
-        : JSON.stringify(e) > JSON.stringify(p);
-  for (const e of s.echoes ?? []) {
-    const prev = echoes.get(echoId(e));
-    if (!prev || laterEcho(e, prev)) echoes.set(echoId(e), e);
-  }
+  // The latest edit per mark and per echo (ties: removed wins).
+  const goneFirst = <T extends Ordered & { gone?: true }>(r: T, p: T) =>
+    (compareOrder({ ...r, id: undefined }, { ...p, id: undefined }) ||
+      Number(!!r.gone) - Number(!!p.gone) ||
+      byJson(r, p)) > 0;
+  const marks = keepOne(ready("marks"), (m) => m.id, goneFirst);
+  const echoes = keepOne(ready("echoes"), echoId, goneFirst);
   // The first take of each idea.
-  const takes = new Map<string, TakeRecord>();
-  for (const t of s.takes ?? []) {
-    const prev = takes.get(t.idea);
-    if (!prev || t.at < prev.at) takes.set(t.idea, t);
-  }
-  // A day's time: the longest copy. An opening: the first.
-  const uses = new Map<string, UseRecord>();
-  for (const u of s.uses ?? []) {
-    const key = "secs" in u ? `${u.kind}|${u.day}` : `${u.kind}|${u.key}`;
-    const prev = uses.get(key);
-    if (
-      !prev ||
-      ("secs" in u && "secs" in prev
-        ? u.secs > prev.secs || (u.secs === prev.secs && u.at < prev.at)
-        : u.at < prev.at)
-    )
-      uses.set(key, u);
-  }
-  const byTime = <T extends { at: number }>(a: T, b: T) => a.at - b.at;
-  return {
+  const takes = keepOne(ready("takes"), (t) => t.idea, earlier);
+  // A day's time on a device: the larger count. An opening: the first.
+  const uses = keepOne(
+    ready("uses"),
+    (u) => ("secs" in u ? `t|${u.id}` : `o|${u.kind}|${u.key}`),
+    (u, p) =>
+      "secs" in u && "secs" in p
+        ? u.secs !== p.secs
+          ? u.secs > p.secs
+          : earlier(u, p)
+        : earlier(u, p),
+  );
+  const byTime = <T extends Ordered>(a: T, b: T) =>
+    a.at - b.at || compareOrder(a, b);
+  const out: ProgressState = {
+    ...s,
     v: PROGRESS_VERSION,
-    reads: [...reads.values()].sort(byTime),
-    answers: [...answers.values()].sort(byTime),
-    milestones: [...milestones.values()].sort(byTime),
-    reflections: [...reflections.values()].sort(byTime),
-    chapters: [...chapters.values()].sort(byTime),
-    marks: [...marks.values()].sort(byTime),
-    takes: [...takes.values()].sort(byTime),
-    echoes: [...echoes.values()].sort(byTime),
-    uses: [...uses.values()].sort(byTime),
-    lastViewed: s.lastViewed,
+    reads: reads.sort(byTime),
+    answers: answers.sort(byTime),
+    milestones: milestones.sort(byTime),
+    reflections: reflections.sort(byTime),
+    chapters: [...chapterMap.values()].sort(byTime),
+    marks: marks.sort(byTime),
+    takes: takes.sort(byTime),
+    echoes: echoes.sort(byTime),
+    uses: uses.sort(byTime),
+    lastViewed:
+      s.lastViewed && (s.lastViewed.g ?? 0) >= gen ? s.lastViewed : null,
     mode: s.mode ?? null,
     seen: s.seen,
   };
+  const clock = highestSeq(out);
+  if (clock > 0) out.clock = clock;
+  else delete out.clock;
+  if (!out.reset) delete out.reset;
+  if (!out.extra || Object.keys(out.extra).length === 0) delete out.extra;
+  return out;
+}
+
+/** The later of two single values (last view, mode), by order. */
+function laterOf<T extends Ordered>(a: T | null, b: T | null): T | null {
+  if (!a || !b) return a ?? b;
+  return (compareOrder(a, b) || byJson(a, b)) >= 0 ? a : b;
 }
 
 /**
- * Combines two copies of a reader's progress: the union of their records,
- * the later "last viewed", and the earlier time each celebration was seen.
- * Merging is order-independent and merging a copy with itself changes nothing.
+ * Combines two copies of a reader's progress: the union of their records by
+ * id, each kind's winner picked as `normalize` says, the later "last viewed"
+ * and mode, the earlier time each celebration was seen, and the higher clock.
+ * The higher reset generation wins, and what the other copy made before it is
+ * dropped. Values a newer build wrote are kept. Merging is order-independent,
+ * merging a copy with itself changes nothing, and three copies merge to the
+ * same state in any grouping.
  */
 export function mergeProgress(
   a: ProgressState,
   b: ProgressState,
 ): ProgressState {
-  const seen: Record<string, number> = { ...a.seen };
-  for (const [k, at] of Object.entries(b.seen))
-    seen[k] = Object.hasOwn(seen, k) ? Math.min(seen[k], at) : at;
-  const lastViewed =
-    !a.lastViewed || (b.lastViewed && b.lastViewed.at > a.lastViewed.at)
-      ? b.lastViewed
-      : a.lastViewed;
-  const mode = !a.mode || (b.mode && b.mode.at > a.mode.at) ? b.mode : a.mode;
+  const gen = Math.max(genOf(a), genOf(b));
+  const reset =
+    genOf(a) !== genOf(b)
+      ? genOf(a) > genOf(b)
+        ? a.reset
+        : b.reset
+      : a.reset && b.reset && b.reset.id > a.reset.id
+        ? b.reset
+        : (a.reset ?? b.reset);
+  // Celebrations and the last view belong to a generation: an older copy's
+  // don't come back after a Start over.
+  const current = [a, b].filter((s) => genOf(s) === gen);
+  const seen: Record<string, number> = {};
+  for (const s of current)
+    for (const [k, at] of Object.entries(s.seen))
+      seen[k] = Object.hasOwn(seen, k) ? Math.min(seen[k], at) : at;
+  const lastViewed = current
+    .map((s) => s.lastViewed)
+    .reduce((x, y) => laterOf(x, y), null as ViewRecord | null);
+  const extra: Record<string, unknown> = {};
+  for (const [k, val] of [
+    ...Object.entries(a.extra ?? {}),
+    ...Object.entries(b.extra ?? {}),
+  ])
+    if (!Object.hasOwn(extra, k) || byJson(val, extra[k]) > 0) extra[k] = val;
+  const lists = Object.fromEntries(
+    LIST_NAMES.map((name) => [
+      name,
+      [...((a[name] ?? []) as Meta[]), ...((b[name] ?? []) as Meta[])],
+    ]),
+  ) as Pick<ProgressState, ListName>;
   return normalize({
     v: PROGRESS_VERSION,
-    reads: [...a.reads, ...b.reads],
-    answers: [...a.answers, ...b.answers],
-    milestones: [...a.milestones, ...b.milestones],
-    reflections: [...a.reflections, ...b.reflections],
-    chapters: [...a.chapters, ...b.chapters],
-    marks: [...a.marks, ...b.marks],
-    takes: [...a.takes, ...b.takes],
-    echoes: [...(a.echoes ?? []), ...(b.echoes ?? [])],
-    uses: [...(a.uses ?? []), ...(b.uses ?? [])],
+    ...lists,
     lastViewed,
-    mode,
+    mode: laterOf(a.mode ?? null, b.mode ?? null),
     seen,
+    clock: Math.max(a.clock ?? 0, b.clock ?? 0),
+    ...(reset && { reset }),
+    ...(Object.keys(extra).length > 0 && { extra }),
   });
 }
+
+/**
+ * The state after Replace: the incoming copy, made in a new generation above
+ * both, so a later merge with anything this browser or the file held before
+ * can't bring it back.
+ */
+export function replacedBy(
+  here: ProgressState,
+  incoming: ProgressState,
+  now: number,
+): ProgressState {
+  const gen = Math.max(genOf(here), genOf(incoming)) + 1;
+  const lists = Object.fromEntries(
+    LIST_NAMES.map((name) => [
+      name,
+      (incoming[name] as Meta[]).map((r) => ({ ...r, g: gen })),
+    ]),
+  ) as Pick<ProgressState, ListName>;
+  return normalize({
+    ...incoming,
+    ...lists,
+    lastViewed: incoming.lastViewed && { ...incoming.lastViewed, g: gen },
+    clock: Math.max(here.clock ?? 0, incoming.clock ?? 0),
+    reset: { gen, id: newId(), at: now },
+  });
+}
+
+/**
+ * Start over: every record, celebration and last view gone, in a new
+ * generation, so no merge brings them back. The mode and the clock stay, and
+ * so do values a newer build wrote.
+ */
+export function startedOver(here: ProgressState, now: number): ProgressState {
+  return normalize({
+    ...EMPTY_PROGRESS,
+    mode: here.mode,
+    clock: here.clock,
+    reset: { gen: genOf(here) + 1, id: newId(), at: now },
+    ...(here.extra && { extra: here.extra }),
+  });
+}
+
+// ---------- export and import ----------
 
 /** The file a reader downloads: the state wrapped with what it is and when it was made. */
 export function toExportFile(state: ProgressState, now: number): string {
@@ -617,7 +907,7 @@ export function toExportFile(state: ProgressState, now: number): string {
     {
       kind: EXPORT_KIND,
       exportedAt: new Date(now).toISOString(),
-      progress: state,
+      progress: JSON.parse(serialize(state)),
     },
     null,
     2,
@@ -643,8 +933,8 @@ export type ImportResult =
 
 /**
  * Checks a file before import. Unlike `parseStored`, it is strict: the whole
- * file must be a valid Myrtle progress file, or nothing is imported. The
- * error is plain English for the reader.
+ * file must be a valid Myrtle progress file (version 1 or 2), or nothing is
+ * imported. The error is plain English for the reader.
  */
 export function parseImportFile(
   text: string,
@@ -666,42 +956,42 @@ export function parseImportFile(
       ok: false,
       error: "This doesn't look like a Myrtle progress file.",
     };
-  if (v.progress.v !== PROGRESS_VERSION)
+  const p = v.progress;
+  if (p.v !== 1 && p.v !== PROGRESS_VERSION)
     return {
       ok: false,
       error: "This progress file is from a version of Myrtle we can't read.",
     };
-  const p = v.progress;
-  const lists = [
-    "reads",
-    "answers",
-    "milestones",
-    "reflections",
-    "chapters",
-    "marks",
-    "takes",
-    "echoes",
-    "uses",
-  ];
   if (
-    lists.some((k) => Array.isArray(p[k]) && p[k].length > MAX_RECORDS) ||
+    LIST_NAMES.some((k) => Array.isArray(p[k]) && p[k].length > MAX_RECORDS) ||
     (isObject(p.seen) && Object.keys(p.seen).length > MAX_RECORDS)
   )
     return { ok: false, error: "This file has too many records." };
-  const r = ProgressState.safeParse(p);
-  if (!r.success)
-    return {
-      ok: false,
-      error:
-        "Some of the records in this file are damaged, so it wasn't imported.",
-    };
-  const state = normalize(r.data);
+  const damaged = {
+    ok: false as const,
+    error:
+      "Some of the records in this file are damaged, so it wasn't imported.",
+  };
+  if (
+    !Array.isArray(p.reads) ||
+    !Array.isArray(p.answers) ||
+    !("lastViewed" in p)
+  )
+    return damaged;
+  const { state, ok } = readValue(p, true);
+  if (!ok) return damaged;
   if (hasFuture(state, now))
     return {
       ok: false,
       error:
         "Some records in this file are dated in the future, so it wasn't imported. Check the date and time on the device that saved it.",
     };
+  if (
+    recordLists(state).some((l) =>
+      l.some((r) => r.day !== undefined && !dayFits(r.day, r.at)),
+    )
+  )
+    return damaged;
   return {
     ok: true,
     state,

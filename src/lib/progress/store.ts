@@ -1,36 +1,49 @@
 /**
  * The browser side of the progress store: one localStorage value under
- * `myrtle-progress`, every access guarded so private mode or blocked storage
+ * `myrtle-progress-2`, every access guarded so private mode or blocked storage
  * never breaks reading (progress then lasts for the page view only).
+ *
+ * Version 1 lived under `myrtle-progress`. It is left alone, because a tab
+ * still open on an older build would read version 2 as unreadable and
+ * overwrite it; instead each load merges it in (its records get ids hashed
+ * from their old keys, so merging it again adds nothing). See
+ * docs/plans/sync-design.md.
  *
  * Same shape as lib/reading-settings.ts: a referentially stable snapshot for
  * useSyncExternalStore, a change event for this tab and the storage event for
  * other tabs. Nothing here imports React; the hooks live in hooks.ts.
  *
- * If the stored value can't be read at all, the reader starts fresh and the
+ * If the stored value can't be read at all, or a record in it is dropped, the
  * old value is copied to `myrtle-progress-corrupt` before anything overwrites
- * it, so it can still be recovered by hand.
+ * it, so it can still be recovered by hand. A value from a newer build is
+ * never written over.
  */
 import { count, currentText } from "@/lib/analytics";
 import { localDay, type Day } from "./dates";
 import {
+  DAY_SECS,
   EMPTY_PROGRESS,
   echoId,
+  ID_RE,
   PROGRESS_KEY,
+  PROGRESS_V1_KEY,
   mergeProgress,
   isSiteHref,
+  newId,
   normalize,
   parseStored,
+  replacedBy,
   serialize,
+  startedOver,
   toExportFile,
   type AnswerRecord,
   type ChapterRecord,
   type ChapterWay,
   type EchoRecord,
   type MarkRecord,
+  type Meta,
   type MilestoneRecord,
   type ProgressState,
-  type ReadRecord,
   type ReaderMode,
   type ReflectionRecord,
   type OpenUse,
@@ -46,36 +59,65 @@ import {
 } from "./rules";
 
 export const CORRUPT_BACKUP_KEY = "myrtle-progress-corrupt";
+/** This browser's own id, for the time it spends (summed across devices). */
+export const DEVICE_KEY = "myrtle-device";
 const CHANGE_EVENT = "myrtle-progress-change";
 
 let memoryRaw: string | null = null;
+let memoryDevice: string | null = null;
 let storageBroken = false;
 /** The last write didn't fit: this page view's copy is newer than the store's. */
 let unsaved = false;
 let cachedRaw: string | null | undefined;
+let cachedV1: string | null | undefined;
 let cached: ProgressState = EMPTY_PROGRESS;
-let cachedCorrupt = false;
+/** The stored value lost something on reading: keep a copy before writing. */
+let cachedNeedsBackup = false;
+/** The stored value is from a newer build: never write over it. */
+let cachedNewer = false;
+/** The version 1 value read cleanly, so it is all in `cached` too. */
+let v1Merged = false;
+/** The version 1 value a successful write of this page view already held. */
+let v1Folded: string | null = null;
 
 const hasWindow = () => typeof window !== "undefined";
 
-function readRaw(): string | null {
-  if (storageBroken || unsaved || !hasWindow()) return memoryRaw;
+function readKey(key: string): string | null {
+  if (storageBroken || unsaved || !hasWindow()) return null;
   try {
-    return localStorage.getItem(PROGRESS_KEY);
+    return localStorage.getItem(key);
   } catch {
     storageBroken = true;
-    return memoryRaw;
+    return null;
   }
+}
+
+function readRaw(): string | null {
+  if (storageBroken || unsaved || !hasWindow()) return memoryRaw;
+  return readKey(PROGRESS_KEY) ?? (storageBroken ? memoryRaw : null);
 }
 
 /** The reader's progress. Referentially stable between changes. Empty on the server. */
 export function getProgress(): ProgressState {
   const raw = readRaw();
-  if (raw !== cachedRaw) {
+  const v1 = readKey(PROGRESS_V1_KEY);
+  if (raw !== cachedRaw || v1 !== cachedV1) {
     cachedRaw = raw;
+    cachedV1 = v1;
     const parsed = parseStored(raw);
-    cached = parsed.state;
-    cachedCorrupt = parsed.corrupt;
+    cachedNeedsBackup = parsed.corrupt || !!parsed.dropped;
+    // Once seen, held for the page view: the copy in memory reads as ours.
+    cachedNewer ||= !!parsed.newer;
+    // Once a write of this page view held the v1 value, the stored value
+    // has it all: no need to read and merge it again on every change.
+    const old = v1 && v1 !== v1Folded ? parseStored(v1) : null;
+    v1Merged =
+      (!!v1 && v1 === v1Folded) ||
+      (!!old && !old.corrupt && !old.dropped && !old.newer);
+    cached =
+      old && !old.corrupt && !cachedNewer
+        ? mergeProgress(parsed.state, old.state)
+        : parsed.state;
   }
   return cached;
 }
@@ -85,6 +127,18 @@ const isQuotaError = (e: unknown) =>
   e instanceof DOMException &&
   (e.name === "QuotaExceededError" || e.name === "NS_ERROR_DOM_QUOTA_REACHED");
 
+function setOrMakeRoom(raw: string) {
+  try {
+    localStorage.setItem(PROGRESS_KEY, raw);
+  } catch (e) {
+    // The version 1 copy is already in this one: let it go to make room.
+    if (!isQuotaError(e) || !v1Merged) throw e;
+    localStorage.removeItem(PROGRESS_V1_KEY);
+    v1Merged = false;
+    localStorage.setItem(PROGRESS_KEY, raw);
+  }
+}
+
 /** Saves `next`. False when the browser didn't keep it (it lasts for this page view). */
 function write(next: ProgressState): boolean {
   if (!hasWindow()) return false;
@@ -92,25 +146,58 @@ function write(next: ProgressState): boolean {
   const raw = serialize(next);
   memoryRaw = raw;
   let saved = false;
-  if (!storageBroken) {
+  if (!storageBroken && !cachedNewer) {
     try {
-      if (cachedCorrupt && cachedRaw) {
+      if (cachedNeedsBackup && cachedRaw) {
         if (localStorage.getItem(CORRUPT_BACKUP_KEY) === null)
           localStorage.setItem(CORRUPT_BACKUP_KEY, cachedRaw);
       }
-      localStorage.setItem(PROGRESS_KEY, raw);
+      setOrMakeRoom(raw);
       saved = true;
+      if (v1Merged) v1Folded = cachedV1 ?? null;
     } catch (e) {
       if (!isQuotaError(e)) storageBroken = true;
     }
-    unsaved = !saved;
   }
+  unsaved = !saved && !storageBroken;
   window.dispatchEvent(new Event(CHANGE_EVENT));
   return saved;
 }
 
-function update(fn: (s: ProgressState) => ProgressState) {
-  write(fn(getProgress()));
+/**
+ * What a writer is given to mark a new record: an id (unless it brings its
+ * own), the next Lamport `seq`, and the reset generation it is made in.
+ */
+type Stamp = <T extends object>(r: T) => T & Meta;
+
+function update(fn: (s: ProgressState, stamp: Stamp) => ProgressState) {
+  const p = getProgress();
+  let clock = p.clock ?? 0;
+  const g = p.reset?.gen ?? 0;
+  const stamp: Stamp = (r) => ({
+    ...r,
+    id: (r as Meta).id ?? newId(),
+    seq: ++clock,
+    ...(g > 0 && { g }),
+  });
+  write(normalize({ ...fn(p, stamp), clock }));
+}
+
+/** This browser's id, made on first use (for this page view only if storage is blocked). */
+export function deviceId(): string {
+  if (memoryDevice) return memoryDevice;
+  let id: string | null = null;
+  try {
+    id = localStorage.getItem(DEVICE_KEY);
+    if (!id || !ID_RE.test(id)) {
+      id = newId();
+      localStorage.setItem(DEVICE_KEY, id);
+    }
+  } catch {
+    id ??= newId();
+  }
+  memoryDevice = id;
+  return id;
 }
 
 /**
@@ -125,14 +212,15 @@ export function lastViewedOnSite(
   return isSiteHref(last.href, window.location.origin) ? last : null;
 }
 
-/** False once the browser has refused to store progress (private mode, blocked or full storage). */
+/** False once the browser has refused to store progress (private mode, blocked or full storage, or a newer build's copy). */
 export function progressIsSaved(): boolean {
-  return !storageBroken && !unsaved;
+  return !storageBroken && !unsaved && !cachedNewer;
 }
 
 export function subscribeProgress(onChange: () => void) {
   const onStorage = (e: StorageEvent) => {
-    if (e.key === null || e.key === PROGRESS_KEY) onChange();
+    if (e.key === null || e.key === PROGRESS_KEY || e.key === PROGRESS_V1_KEY)
+      onChange();
   };
   window.addEventListener(CHANGE_EVENT, onChange);
   window.addEventListener("storage", onStorage);
@@ -145,8 +233,8 @@ export function subscribeProgress(onChange: () => void) {
 /**
  * Credits a read of one key idea. Call it once the reader has spent the credit
  * time on the idea (`useReadCredit` does this). At most one record per idea
- * per local day is kept, so calling it again the same day changes nothing.
- * Returns true if this was the first credit for the idea ever.
+ * per local day is made here, so calling it again the same day changes
+ * nothing. Returns true if this was the first credit for the idea ever.
  */
 export function recordIdeaRead(
   idea: string,
@@ -157,39 +245,48 @@ export function recordIdeaRead(
 ): boolean {
   const day = localDay(at);
   const s = getProgress();
-  const same = (r: ReadRecord) => r.idea === idea && r.session === session;
+  const same = (r: { idea: string; session?: string }) =>
+    r.idea === idea && r.session === session;
   if (s.reads.some((r) => same(r) && r.day === day)) return false;
   const first = !s.reads.some(same);
-  update((p) => ({
+  update((p, stamp) => ({
     ...p,
-    reads: [...p.reads, { idea, book, ...(session && { session }), at, day }],
+    reads: [
+      ...p.reads,
+      stamp({ idea, book, ...(session && { session }), at, day }),
+    ],
   }));
   return first;
 }
 
 /** Records one answer to one quiz question. Every answer is kept. */
 export function recordQuizAnswer(
-  answer: Omit<AnswerRecord, "at" | "day"> & { at?: number },
+  answer: Omit<AnswerRecord, "at" | "day" | keyof Meta> & { at?: number },
 ) {
   const at = answer.at ?? Date.now();
-  const record: AnswerRecord = { ...answer, at, day: localDay(at) };
-  update((p) => ({ ...p, answers: [...p.answers, record] }));
+  update((p, stamp) => ({
+    ...p,
+    answers: [...p.answers, stamp({ ...answer, at, day: localDay(at) })],
+  }));
 }
 
 /** Records one sitting of a milestone review, passed or not. */
 export function recordMilestoneReview(
-  sitting: Omit<MilestoneRecord, "at" | "day"> & { at?: number },
+  sitting: Omit<MilestoneRecord, "at" | "day" | keyof Meta> & { at?: number },
 ) {
   const at = sitting.at ?? Date.now();
-  const record: MilestoneRecord = { ...sitting, at, day: localDay(at) };
-  update((p) => ({ ...p, milestones: [...p.milestones, record] }));
+  const record = { ...sitting, at, day: localDay(at) };
+  update((p, stamp) => ({
+    ...p,
+    milestones: [...p.milestones, stamp(record)],
+  }));
   if (record.milestone.startsWith("test:"))
     count("book_test_taken", { passed: isPass(record) });
 }
 
 /**
- * Saves the reader's private note for a Path session (the latest replaces the
- * last; at most 2000 characters, longer text is cut).
+ * Saves the reader's private note for a Path session (saving again the same
+ * day edits that day's note; at most 2000 characters, longer text is cut).
  */
 export function saveReflection(
   session: string,
@@ -197,14 +294,22 @@ export function saveReflection(
   at: number = Date.now(),
   prompt?: string,
 ) {
+  const day = localDay(at);
+  const today = getProgress().reflections.findLast(
+    (r) => r.session === session && r.day === day,
+  );
   const record: ReflectionRecord = {
+    ...(today?.id ? { id: today.id } : {}),
     session,
     text: text.slice(0, 2000),
     at,
-    day: localDay(at),
+    day,
     ...(prompt ? { prompt: prompt.slice(0, 500) } : {}),
   };
-  update((p) => normalize({ ...p, reflections: [...p.reflections, record] }));
+  update((p, stamp) => ({
+    ...p,
+    reflections: [...p.reflections, stamp(record)],
+  }));
 }
 
 /**
@@ -226,7 +331,7 @@ export function markChapter(
     day: localDay(at),
     ...(how && read ? { how: [how] } : {}),
   };
-  update((p) => normalize({ ...p, chapters: [...p.chapters, record] }));
+  update((p, stamp) => ({ ...p, chapters: [...p.chapters, stamp(record)] }));
   if (read)
     count("chapter_finished", { how: how ?? "marked", text: currentText() });
 }
@@ -237,12 +342,13 @@ export function markChapter(
  */
 export function takeCard(idea: string, at: number = Date.now()) {
   const record: TakeRecord = { idea, at, day: localDay(at) };
-  update((p) => normalize({ ...p, takes: [...p.takes, record] }));
+  update((p, stamp) => ({ ...p, takes: [...p.takes, stamp(record)] }));
 }
 
 /**
- * Adds time spent listening or in Watch mode to the day's total (the usage
- * awards). Called in small slices while it runs (`useTimeSpent`).
+ * Adds time spent listening or in Watch mode to this device's total for the
+ * day (the usage awards; devices are summed when counted). Called in small
+ * slices while it runs (`useTimeSpent`).
  */
 export function addUseTime(
   kind: TimeUse,
@@ -252,13 +358,32 @@ export function addUseTime(
   const whole = Math.round(secs);
   if (whole <= 0) return;
   const day = localDay(at);
-  update((p) => {
-    const prev = p.uses.find((u) => u.kind === kind && u.day === day);
+  const dev = deviceId();
+  update((p, stamp) => {
+    const gen = p.reset?.gen ?? 0;
+    const prev = p.uses.find(
+      (u) =>
+        u.kind === kind &&
+        u.day === day &&
+        "secs" in u &&
+        u.dev === dev &&
+        (u.g ?? 0) === gen,
+    );
     const had = prev && "secs" in prev ? prev.secs : 0;
     const rest = p.uses.filter((u) => u !== prev);
     return {
       ...p,
-      uses: [...rest, { kind, secs: Math.min(86_400, had + whole), at, day }],
+      uses: [
+        ...rest,
+        stamp({
+          ...(prev?.id ? { id: prev.id } : {}),
+          kind,
+          secs: Math.min(DAY_SECS, had + whole),
+          dev,
+          at,
+          day,
+        }),
+      ],
     };
   });
 }
@@ -273,29 +398,29 @@ export function recordOpen(
   const s = getProgress();
   if (s.uses.some((u) => u.kind === kind && "key" in u && u.key === key))
     return;
-  update((p) => ({
+  update((p, stamp) => ({
     ...p,
-    uses: [...p.uses, { kind, key, at, day: localDay(at) }],
+    uses: [...p.uses, stamp({ kind, key, at, day: localDay(at) })],
   }));
 }
 
 /** Explorer or Scholar, from now on (switching changes no records). */
 export function setMode(mode: ReaderMode, at: number = Date.now()) {
-  update((p) => normalize({ ...p, mode: { mode, at } }));
+  update((p, stamp) => {
+    const { seq } = stamp({ id: "mode" });
+    return { ...p, mode: { mode, at, seq } };
+  });
 }
 
 /** A fresh mark id: short, random, lower-case. */
-export const newMarkId = () =>
-  Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) =>
-    (b % 36).toString(36),
-  ).join("");
+export const newMarkId = () => newId();
 
 /**
  * Saves a highlight, note or saved verse (a new mark, or an edit of one by
  * its id). An empty note is left out.
  */
 export function saveMark(
-  mark: Omit<MarkRecord, "at" | "day" | "gone">,
+  mark: Omit<MarkRecord, "at" | "day" | "gone" | "seq" | "g">,
   at: number = Date.now(),
 ) {
   const note = mark.note?.trim().slice(0, 4000);
@@ -310,7 +435,7 @@ export function saveMark(
     at,
     day: localDay(at),
   };
-  update((p) => normalize({ ...p, marks: [...p.marks, record] }));
+  update((p, stamp) => ({ ...p, marks: [...p.marks, stamp(record)] }));
 }
 
 /** Removes a mark (kept as removed, so a merge can't bring it back). */
@@ -327,12 +452,12 @@ export function removeMark(id: string, at: number = Date.now()) {
     at,
     day: localDay(at),
   };
-  update((p) => normalize({ ...p, marks: [...p.marks, record] }));
+  update((p, stamp) => ({ ...p, marks: [...p.marks, stamp(record)] }));
 }
 
 /** Keeps an echo, or edits its note (an empty note is left out). */
 export function saveEcho(
-  echo: Omit<EchoRecord, "at" | "day" | "gone">,
+  echo: Omit<EchoRecord, "at" | "day" | "gone" | keyof Meta>,
   at: number = Date.now(),
 ) {
   const note = echo.note?.trim().slice(0, 4000);
@@ -345,12 +470,14 @@ export function saveEcho(
     at,
     day: localDay(at),
   };
-  const was = (getProgress().echoes ?? [])
-    .filter((e) => echoId(e) === echoId(record))
-    .sort((x, y) => x.at - y.at)
-    .at(-1);
+  const was = (getProgress().echoes ?? []).find(
+    (e) => echoId(e) === echoId(record),
+  );
   const kept = !!was && !was.gone;
-  update((p) => normalize({ ...p, echoes: [...(p.echoes ?? []), record] }));
+  update((p, stamp) => ({
+    ...p,
+    echoes: [...(p.echoes ?? []), stamp(record)],
+  }));
   // only a new echo counts, not an edit of its note
   if (!kept) count("echo_saved");
 }
@@ -369,15 +496,26 @@ export function removeEcho(
     at,
     day: localDay(at),
   };
-  update((p) => normalize({ ...p, echoes: [...(p.echoes ?? []), record] }));
+  update((p, stamp) => ({
+    ...p,
+    echoes: [...(p.echoes ?? []), stamp(record)],
+  }));
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */
-export function recordView(view: Omit<ViewRecord, "at"> & { at?: number }) {
+export function recordView(
+  view: Omit<ViewRecord, "at" | "seq" | "g"> & { at?: number },
+) {
   const at = view.at ?? Date.now();
   const prev = getProgress().lastViewed;
   if (prev && prev.href === view.href && at - prev.at < 60_000) return;
-  update((p) => ({ ...p, lastViewed: { ...view, at } }));
+  update((p, stamp) => {
+    const { seq, g } = stamp({ id: "view" });
+    return {
+      ...p,
+      lastViewed: { ...view, at, seq, ...(g !== undefined && { g }) },
+    };
+  });
 }
 
 /** The last page the reader opened, or null. */
@@ -405,12 +543,31 @@ export function markOpened(book: string, chapter: number, at = Date.now()) {
 /** Marks celebrations ("station:ur", "award:seven-days") as shown. */
 export function markSeen(keys: string[], at: number = Date.now()) {
   const s = getProgress();
-  const fresh = keys.filter((k) => !(k in s.seen));
+  const fresh = keys.filter((k) => !Object.hasOwn(s.seen, k));
   if (fresh.length === 0) return;
   update((p) => ({
     ...p,
     seen: { ...p.seen, ...Object.fromEntries(fresh.map((k) => [k, at])) },
   }));
+}
+
+/**
+ * Start over: every record, note, celebration and last view gone, in a new
+ * reset generation, so no merge (another device, the old version 1 copy, an
+ * import with Combine) brings them back. Nothing calls it yet: its button
+ * comes with accounts.
+ */
+export function startOver(now: number = Date.now()): boolean {
+  if (!hasWindow()) return false;
+  const saved = write(startedOver(getProgress(), now));
+  if (saved && v1Merged) {
+    try {
+      localStorage.removeItem(PROGRESS_V1_KEY);
+    } catch {
+      // The generation drops it on the next load anyway.
+    }
+  }
+  return saved;
 }
 
 /**
@@ -428,7 +585,7 @@ type ImportBackup = { before: string; after: string };
  * marks a new award seen the moment an import earns it.
  */
 const work = (p: ProgressState) =>
-  serialize({ ...p, seen: {}, lastViewed: null });
+  serialize({ ...p, seen: {}, lastViewed: null, clock: undefined });
 
 function readBackup(): ImportBackup | null {
   let raw = memoryBackup;
@@ -495,9 +652,12 @@ export function combineProgress(incoming: ProgressState): ImportOutcome {
   return out;
 }
 
-/** Replaces this browser's progress with an imported copy. */
+/**
+ * Replaces this browser's progress with an imported copy, in a new reset
+ * generation, so a later merge with what was here can't bring it back.
+ */
 export function replaceProgress(incoming: ProgressState): ImportOutcome {
-  const out = importWith(() => normalize(incoming));
+  const out = importWith((p) => replacedBy(p, incoming, Date.now()));
   if (out !== "no-room") count("progress_imported", { how: "replace" });
   return out;
 }
@@ -530,10 +690,15 @@ export function exportProgress(now: number = Date.now()): string {
 /** For tests only. */
 export function _resetStoreForTests() {
   memoryRaw = null;
+  memoryDevice = null;
   memoryBackup = null;
   storageBroken = false;
   unsaved = false;
   cachedRaw = undefined;
+  cachedV1 = undefined;
   cached = EMPTY_PROGRESS;
-  cachedCorrupt = false;
+  cachedNeedsBackup = false;
+  cachedNewer = false;
+  v1Merged = false;
+  v1Folded = null;
 }

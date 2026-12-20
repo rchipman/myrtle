@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import { AwardBadge, type BadgeTier } from "@/components/progress/award-badge";
 import { cn } from "@/lib/cn";
-import type { ProgressState } from "@/lib/progress/model";
+import { DAY_SECS, type ProgressState } from "@/lib/progress/model";
 import { markCounts } from "@/lib/progress/rules";
 import { PANEL_RAISED } from "@/lib/ui";
 
@@ -277,13 +277,16 @@ export function usageCounts(
   };
 }
 
-const hours = (p: ProgressState, kind: "listen" | "watch") =>
-  Math.floor(
-    p.uses.reduce(
-      (n, u) => n + (u.kind === kind && "secs" in u ? u.secs : 0),
-      0,
-    ) / 3600,
-  );
+/** Each device's seconds summed per day, at most a whole day each day. */
+const hours = (p: ProgressState, kind: "listen" | "watch") => {
+  const perDay = new Map<string, number>();
+  for (const u of p.uses)
+    if (u.kind === kind && "secs" in u)
+      perDay.set(u.day, (perDay.get(u.day) ?? 0) + u.secs);
+  let secs = 0;
+  for (const s of perDay.values()) secs += Math.min(DAY_SECS, s);
+  return Math.floor(secs / 3600);
+};
 const opened = (p: ProgressState, kind: "glossary" | "atlas") =>
   p.uses.filter((u) => u.kind === kind).length;
 
