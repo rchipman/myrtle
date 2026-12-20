@@ -24,6 +24,7 @@ describe("namedPeople", () => {
   it("passes a book cited by its name", () => {
     expect(ids("under Augustus (Luke 2:1)")).toEqual([]);
     expect(ids("and 1 Peter calls wives heirs")).toEqual([]);
+    expect(ids("and 1\u00a0Peter calls wives heirs")).toEqual([]);
     expect(ids("as the book of Luke says")).toEqual([]);
   });
 
