@@ -1,5 +1,5 @@
 {
-  "$comment": "check:db (tfl-kit-db, docs/plans/supabase-check.md). Every table in public is listed here with who may touch it, or the check fails: a new table can't ship without its rules. owner: the column holding the reader's id. reader: what a signed-in reader may do to their own rows directly (anything else, and anything on another reader's rows, must be refused). Functions in public run by a signed-in reader are listed in functions; a visitor (anon) may run none. isolation: steps run as reader a or b (or as the visitor) after both are made, each with the value it must return. queries: what the app runs, timed on a seeded load; plans: lookups that must use an index.",
+  "$comment": "check:db (tfl-kit-db, docs/plans/supabase-check.md). Every table in public is listed here with who may touch it, or the check fails: a new table can't ship without its rules. owner: the column holding the reader's id. reader: what a signed-in reader may do to their own rows directly (anything else, and anything on another reader's rows, must be refused). Functions in public run by a signed-in reader are listed in functions; a visitor (anon) may run none. isolation: steps run as reader a or b (or as the visitor) after both are made, each with the value it must return. queries: what the app runs, timed on a seeded load, none allowed a full scan of a table.",
   "tables": {
     "accounts": {
       "owner": "id",
@@ -58,9 +58,5 @@
     "load my progress": "select public.pull_progress()",
     "save my progress": "select public.push_progress((public.pull_progress()->>'rev')::bigint, public.pull_progress()->'doc', '{\"reflections/0\":\"a note\"}'::jsonb, '{}'::jsonb)",
     "delete my account": "select public.delete_my_account()"
-  },
-  "plans": {
-    "a reader's progress": "select * from public.progress where id = $1",
-    "a reader's account": "select * from public.accounts where id = $1"
   }
 }

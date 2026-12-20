@@ -15,9 +15,9 @@
  *      indexed. (Supabase's own advisors, and comparing the live schema
  *      with the migrations, wait for the live project.)
  *   3. The app's queries stay fast: seeded with db.json's readers, each
- *      query's slowest of 5 runs against scripts/check/db-baseline.json,
- *      failing at 1.5x and over 250 ms; each lookup in `plans` must use an
- *      index, never a full scan.
+ *      query's median of 9 runs against scripts/check/db-baseline.json,
+ *      failing at 1.5x (a baseline under 5 ms counted as 5: a busy Mac's noise) or
+ *      over 250 ms; none of those queries may scan a whole table.
  *
  *   npm run check:db              check, and log a line to db-log.jsonl
  *   npm run check:db -- --update  record today's times as the baseline
@@ -42,6 +42,8 @@ const CONFIG = join(import.meta.dirname, "db.json");
 const BASELINE = join(import.meta.dirname, "db-baseline.json");
 const SLOWER = 1.5;
 const LIMIT_MS = 250;
+/** Timer noise: a baseline under this counts as this, for the 1.5x. */
+const FLOOR_MS = 5;
 
 type Config = {
   tables: Record<string, { owner: string; reader: string[]; why: string }>;
@@ -49,7 +51,6 @@ type Config = {
   isolation: Array<{ as: "a" | "b" | "admin"; sql: string; expect: string }>;
   seed: { readers: number; sql: string };
   queries: Record<string, string>;
-  plans: Record<string, string>;
 };
 
 const cfg = JSON.parse(readFileSync(CONFIG, "utf8")) as Config;
@@ -61,15 +62,18 @@ const A = "00000000-0000-4000-8000-00000000000a";
 const B = "00000000-0000-4000-8000-00000000000b";
 const OPS = ["select", "insert", "update", "delete"] as const;
 
-/** Runs `fn` as a signed-in reader (or the visitor), then rolls back. */
+/** Runs `fn` as a signed-in reader (or the visitor), then rolls back. `prep`
+ * runs first as the admin, in the same transaction. */
 async function as<T>(
   db: PGlite,
   who: string | null,
   fn: (tx: Transaction) => Promise<T>,
   keep = false,
+  prep?: (tx: Transaction) => Promise<unknown>,
 ): Promise<T> {
   let out: T | undefined;
   const run = db.transaction(async (tx) => {
+    if (prep) await prep(tx);
     await tx.query(`set local role ${who ? "authenticated" : "anon"}`);
     if (who)
       await tx.query("select set_config('request.jwt.claim.sub', $1, true)", [
@@ -82,15 +86,22 @@ async function as<T>(
   return out as T;
 }
 
-/** Whether `sql` is refused (an error) or touches no row. */
+/**
+ * Whether `sql` is refused: a permission error (42501, which row-level
+ * security's own refusals use too) or no row touched. Any other error (a
+ * duplicate key, a missing column) proves nothing, so it fails the check.
+ */
 async function refused(tx: Transaction, sql: string, params: unknown[] = []) {
   try {
     await tx.query("savepoint probe");
     const r = await tx.query(sql, params);
     await tx.query("release savepoint probe");
     return (r.affectedRows ?? 0) === 0 && r.rows.length === 0;
-  } catch {
+  } catch (e) {
     await tx.query("rollback to savepoint probe");
+    const code = (e as { code?: string }).code;
+    if (code !== "42501")
+      fail(`probe inconclusive (${code}): ${sql}: ${(e as Error).message}`);
     return true;
   }
 }
@@ -157,36 +168,89 @@ async function readersApart(db: PGlite) {
 
   for (const [table, rule] of Object.entries(cfg.tables)) {
     if (!tables.some((t) => t.name === table)) continue;
+    // Column grants: even one column held for an operation db.json doesn't
+    // list lets a reader read or change through it.
+    for (const op of ["select", "insert", "update"] as const) {
+      const { rows } = await db.query<{ anon: boolean; authed: boolean }>(
+        `select has_any_column_privilege('anon', $1, $2) as anon,
+                has_any_column_privilege('authenticated', $1, $2) as authed`,
+        [`public.${table}`, op],
+      );
+      if (rows[0].anon) fail(`a visitor holds ${op} on columns of ${table}`);
+      if (rows[0].authed && !rule.reader.includes(op))
+        fail(
+          `readers hold ${op} on columns of ${table}, which db.json doesn't allow`,
+        );
+    }
     for (const op of OPS) {
       const sql = opSql(op, table, rule.owner);
-      await as(db, null, async (tx) => {
-        if (!(await refused(tx, sql, [A])))
-          fail(`a visitor can ${op} ${table}`);
-      });
-      await as(db, A, async (tx) => {
-        if (!(await refused(tx, sql, [B])))
-          fail(`reader a can ${op} reader b's ${table}`);
-        const own = !(await refused(tx, sql, [A]));
-        // An insert of one's own row already made fails on its key: allowed
-        // or not, it shows nothing; select, update and delete must match.
-        if (op !== "insert" && own !== rule.reader.includes(op))
-          fail(
-            own
-              ? `reader a can ${op} their own ${table}, which db.json doesn't allow`
-              : `reader a can't ${op} their own ${table}, which db.json allows`,
-          );
-      });
+      // An insert probe's target row is taken away first (as the admin,
+      // rolled back after), so it's refused for its rule, not a duplicate key.
+      const prep = (id: string) =>
+        op === "insert"
+          ? (tx: Transaction) =>
+              tx.query(`delete from public.${table} where ${rule.owner} = $1`, [
+                id,
+              ])
+          : undefined;
+      const probe = (
+        who: string | null,
+        target: string,
+        what: string,
+        allowed: boolean,
+      ) =>
+        as(
+          db,
+          who,
+          async (tx) => {
+            const got = !(await refused(tx, sql, [target]));
+            if (got !== allowed)
+              fail(
+                got
+                  ? `${what} can ${op} ${table}${allowed ? "" : ", which db.json doesn't allow"}`
+                  : `${what} can't ${op} ${table}, which db.json allows`,
+              );
+          },
+          false,
+          prep(target),
+        );
+      await probe(null, A, "a visitor", false);
+      await probe(A, B, "reader a (on reader b's rows)", false);
+      await probe(
+        A,
+        A,
+        "reader a (on their own rows)",
+        rule.reader.includes(op),
+      );
     }
   }
 
   await as(db, A, (tx) => tx.query("select public.delete_my_account()"), true);
   for (const [table, rule] of Object.entries(cfg.tables)) {
+    const count = async (id: string) =>
+      (
+        await db.query<{ n: number }>(
+          `select count(*)::int as n from public.${table} where ${rule.owner} = $1`,
+          [id],
+        )
+      ).rows[0]?.n ?? 0;
+    const left = await count(A);
+    if (left) fail(`Delete my account left ${left} of a's rows in ${table}`);
+    if (!(await count(B)))
+      fail(`reader a's Delete my account took reader b's ${table}`);
+  }
+  for (const [who, id, want] of [
+    ["a", A, 0],
+    ["b", B, 1],
+  ] as const) {
     const { rows } = await db.query<{ n: number }>(
-      `select count(*)::int as n from public.${table} where ${rule.owner} = $1`,
-      [A],
+      "select count(*)::int as n from auth.users where id = $1",
+      [id],
     );
-    if (rows[0]?.n)
-      fail(`Delete my account left ${rows[0].n} of a's rows in ${table}`);
+    if (rows[0]?.n !== want)
+      fail(
+        `after a's Delete my account, reader ${who}'s sign-in is ${want ? "gone" : "still there"}`,
+      );
   }
 }
 
@@ -251,27 +315,38 @@ async function speed(db: PGlite): Promise<Record<string, number>> {
   );
   const reader = rows[0].id;
 
-  for (const [name, sql] of Object.entries(cfg.plans)) {
-    const plan = await db.query<{ "QUERY PLAN": string }>(`explain ${sql}`, [
-      reader,
-    ]);
-    const text = plan.rows.map((r) => r["QUERY PLAN"]).join("\n");
-    if (/Seq Scan/.test(text)) fail(`${name}: a full table scan (${sql})`);
-  }
+  const scanned = new Set<string>();
 
   const times: Record<string, number> = {};
   for (const [name, sql] of Object.entries(cfg.queries)) {
-    let slowest = 0;
-    for (let i = 0; i < 5; i++) {
+    const runs: number[] = [];
+    for (let i = 0; i < 9; i++) {
       const ms = await as(db, reader, async (tx) => {
+        // The app's own query, not a stand-in: any full scan it makes of a
+        // table, in public or auth, fails.
+        const scans = async () =>
+          new Map(
+            (
+              await tx.query<{ name: string; n: number }>(
+                "select schemaname || '.' || relname as name, seq_scan::int as n from pg_stat_xact_user_tables where schemaname in ('public', 'auth')",
+              )
+            ).rows.map((r) => [r.name, r.n]),
+          );
+        const before = await scans();
         const t = performance.now();
         await tx.query(sql);
-        return performance.now() - t;
+        const took = performance.now() - t;
+        for (const [table, n] of await scans())
+          if (n > (before.get(table) ?? 0))
+            scanned.add(`${name}: a full scan of ${table}`);
+        return took;
       });
-      slowest = Math.max(slowest, ms);
+      runs.push(ms);
     }
-    times[name] = Math.round(slowest * 10) / 10;
+    runs.sort((x, y) => x - y);
+    times[name] = Math.round(runs[4] * 10) / 10;
   }
+  for (const s of scanned) fail(s);
   const base = existsSync(BASELINE)
     ? (JSON.parse(readFileSync(BASELINE, "utf8")) as Record<string, number>)
     : {};
@@ -280,11 +355,10 @@ async function speed(db: PGlite): Promise<Record<string, number>> {
     else if (
       !update &&
       base[name] &&
-      ms > base[name] * SLOWER &&
-      ms - base[name] > 5
+      ms > Math.max(base[name], FLOOR_MS) * SLOWER
     )
       fail(
-        `${name}: ${ms} ms, over ${SLOWER}x the baseline's ${base[name]} ms`,
+        `${name}: ${ms} ms, over ${SLOWER}x the baseline's ${base[name]} ms (a baseline under ${FLOOR_MS} ms counts as ${FLOOR_MS})`,
       );
     else if (!update && !base[name])
       fail(
