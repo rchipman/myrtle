@@ -398,8 +398,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   const read = (k: (typeof ideas)[number]) =>
     bodySources(k, `${session.id}-${k.id}-read`);
   // The world paragraph's sources: those of the stop's claims that back it.
-  const worldIds = claimSourceIds(
-    session.claims.filter((c) => c.section === "world"),
+  const worldClaims = session.claims.filter((c) => c.section === "world");
+  const worldIds = claimSourceIds(worldClaims);
+  // and its passages, for a world fact the Bible itself tells (ClaimLine's way)
+  const worldRefs = [...new Set(worldClaims.flatMap((c) => c.refs))].map((r) =>
+    isValidRef(r) ? formatRef(r) : r,
   );
   const worldSources = sourcesById(worldIds);
   const world = {
@@ -484,6 +487,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   />
                 </p>
               </div>
+              {worldRefs.length > 0 && (
+                <p className="mt-(--space-2) type-ui-caption text-ink-muted">
+                  In Scripture: {worldRefs.join("; ")}
+                </p>
+              )}
               {world.sources.length > 0 && (
                 <div className="mt-(--space-4)">
                   <SourcesList
