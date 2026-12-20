@@ -105,6 +105,7 @@ function placesAround(
     .flatMap((x) =>
       x.kind === "place" &&
       !powers.has(x.id) &&
+      x.sheet?.type !== "power" &&
       x.location &&
       x.location.confidence !== "uncertain" &&
       near(x.location) &&
@@ -339,6 +340,7 @@ export function EventSheetPage({ sheetKey }: { sheetKey: string }) {
         spot.lon,
         [
           sheet.what,
+          sheet.where,
           sheet.who,
           sheet.why,
           ...SECTIONS.flatMap(({ key }) => sheet.sections[key]),
