@@ -20,7 +20,12 @@ export const INVITE_KEY = "myrtle-invite";
 export const INVITE_PARAM = "invite";
 
 export type InviteStatus = "open" | "used-up" | "expired" | "unknown";
-export type Invite = { code: string; status: InviteStatus; claimed?: boolean };
+export type Invite = {
+  code: string;
+  status: InviteStatus;
+  /** A dead link, but the reader says they already have an account. */
+  returning?: boolean;
+};
 
 const STATUSES: InviteStatus[] = ["open", "used-up", "expired", "unknown"];
 const CHANGED = "myrtle-invite-changed";
@@ -35,7 +40,7 @@ export function parseInvite(raw: string | null): Invite | null {
     return {
       code: v.code,
       status: v.status as InviteStatus,
-      claimed: v.claimed === true,
+      returning: v.returning === true,
     };
   } catch {
     return null;
@@ -80,7 +85,8 @@ function hasSession(): boolean {
 export function signInHere(): boolean {
   if (!ACCOUNTS) return false;
   if (accountsOpen) return true;
-  return readInvite()?.status === "open" || hasSession();
+  const kept = readInvite();
+  return kept?.status === "open" || kept?.returning === true || hasSession();
 }
 
 function subscribe(fn: () => void) {
@@ -131,48 +137,67 @@ async function rpc(fn: string, body: object, token?: string) {
 
 /**
  * A /join link's code, taken from the address on any page: checked, kept,
- * and taken out of the address. A code already open here isn't asked again.
+ * and taken out of the address once the service has answered. Unreachable,
+ * it stays there, so opening the page again tries again.
  */
 export async function takeInviteFromUrl(): Promise<void> {
   if (!ACCOUNTS || accountsOpen) return;
-  const url = new URL(window.location.href);
-  const raw = url.searchParams.get(INVITE_PARAM);
+  const raw = new URL(window.location.href).searchParams.get(INVITE_PARAM);
   if (raw === null) return;
+  if ((await tryInviteCode(raw)) === null) return;
+  const url = new URL(window.location.href);
   url.searchParams.delete(INVITE_PARAM);
   history.replaceState(history.state, "", url);
-  await tryInviteCode(raw);
 }
 
 /**
  * A code from a link or typed in the Account section: checked and kept.
- * Returns what the service said, or null when it couldn't be reached.
+ * Returns what the service said, or null when it couldn't be reached. An
+ * open invite already kept here is never swapped for a dead or malformed one.
  */
 export async function tryInviteCode(raw: string): Promise<InviteStatus | null> {
-  const code = cleanCode(raw);
-  if (!code) {
-    writeInvite({ code: raw.trim().slice(0, 32), status: "unknown" });
-    return "unknown";
-  }
   const kept = readInvite();
-  if (kept?.code === code && kept.status === "open") return "open";
-  try {
-    const status = (await rpc("check_invite", { code })) ?? "unknown";
-    // An open invite already kept here isn't swapped for a dead one.
-    if (status !== "open" && kept?.status === "open") return status;
-    writeInvite({ code, status });
-    return status;
-  } catch {
-    // Unreachable service: nothing kept, so the link can be opened again.
-    return null;
-  }
+  const code = cleanCode(raw);
+  let status: InviteStatus;
+  if (!code) status = "unknown";
+  else if (kept?.code === code && kept.status === "open") return "open";
+  else
+    try {
+      status = (await rpc("check_invite", { code })) ?? "unknown";
+    } catch {
+      return null;
+    }
+  if (status !== "open" && kept?.status === "open") return status;
+  writeInvite({ code: code ?? raw.trim().slice(0, 32), status });
+  return status;
 }
 
-/** Once signed in, the account takes its place under the code, once. */
-export async function claimInvite(token: string): Promise<void> {
+/** The returning reader's way past a dead link: sign-in shows anyway. */
+export function signInToCheck() {
   const kept = readInvite();
-  if (!kept || kept.status !== "open" || kept.claimed) return;
-  const status = await rpc("claim_invite", { code: kept.code }, token).catch(
-    () => null,
-  );
-  if (status === "open") writeInvite({ ...kept, claimed: true });
+  if (kept) writeInvite({ ...kept, returning: true });
+}
+
+/**
+ * Whether this signed-in account may use sync while sign-in is
+ * invite-only: its account claims the invite kept here (claim_invite counts
+ * one place, once per account), or already holds one. An account with
+ * neither is signed out on this browser, and the Account section says why.
+ * Open to all, or with the service unreachable, it may.
+ */
+export async function inviteLetsIn(token: string): Promise<boolean> {
+  if (accountsOpen) return true;
+  const kept = readInvite();
+  const status = await rpc(
+    "claim_invite",
+    { code: kept?.code ?? "" },
+    token,
+  ).catch(() => "unreachable" as const);
+  if (status === "unreachable") return true;
+  if (status === "open") {
+    if (kept) writeInvite({ code: kept.code, status: "open" });
+    return true;
+  }
+  writeInvite({ code: kept?.code ?? "", status: status ?? "unknown" });
+  return false;
 }

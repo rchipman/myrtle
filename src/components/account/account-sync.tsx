@@ -8,8 +8,8 @@
  */
 import { useEffect } from "react";
 import { SESSION_KEY } from "@/lib/account/client";
-import { accountsOn } from "@/lib/account/flag";
-import { claimInvite, takeInviteFromUrl } from "@/lib/account/invite";
+import { accountsOn, accountsOpen } from "@/lib/account/flag";
+import { inviteLetsIn, takeInviteFromUrl } from "@/lib/account/invite";
 
 function signedInHere(): boolean {
   try {
@@ -31,17 +31,25 @@ export function AccountSync() {
     const start = () => {
       if (started) return;
       started = true;
-      void import("@/lib/account/sync").then((m) => {
+      void (async () => {
+        // Invite-only: the account must hold an invite before it syncs; one
+        // that can't claim a place is signed out here (account-invite-codes).
+        if (!accountsOpen) {
+          const sb = await import("@/lib/account/client").then((m) =>
+            m.supabase(),
+          );
+          const { data } = await sb.auth.getSession();
+          if (
+            data.session &&
+            !(await inviteLetsIn(data.session.access_token))
+          ) {
+            await sb.auth.signOut({ scope: "local" });
+            return;
+          }
+        }
+        const m = await import("@/lib/account/sync");
         if (live) stop = m.startSync();
-      });
-      // Signed in with an invite kept here: the account claims its place.
-      void import("@/lib/account/client")
-        .then((m) => m.supabase())
-        .then((sb) => sb.auth.getSession())
-        .then(({ data }) => {
-          if (data.session) return claimInvite(data.session.access_token);
-        })
-        .catch(() => undefined);
+      })().catch(() => undefined);
     };
     // Signed in from another tab (an email link opened there): start here too.
     const onStorage = (e: StorageEvent) => {

@@ -181,7 +181,9 @@ export function JourneyView({
   useEffect(() => {
     if (!settled || !location.hash) return;
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  }, [settled]);
+    // Again once an invite link's Account section appears (it waits on the
+    // service's answer).
+  }, [settled, showAccount]);
 
   const title = section
     ? SECTION_TITLE[section]

@@ -16,10 +16,10 @@ describe("invite codes in the browser", () => {
     expect(parseInvite('{"code":"ABCD","status":"open"}')).toEqual({
       code: "ABCD",
       status: "open",
-      claimed: false,
+      returning: false,
     });
     expect(
-      parseInvite('{"code":"ABCD","status":"used-up","claimed":true}'),
-    ).toEqual({ code: "ABCD", status: "used-up", claimed: true });
+      parseInvite('{"code":"ABCD","status":"used-up","returning":true}'),
+    ).toEqual({ code: "ABCD", status: "used-up", returning: true });
   });
 });

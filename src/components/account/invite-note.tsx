@@ -12,7 +12,11 @@ import { Ticket } from "lucide-react";
 import { Button } from "@/components/myrtle/button";
 import { PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
-import { tryInviteCode, type InviteStatus } from "@/lib/account/invite";
+import {
+  signInToCheck,
+  tryInviteCode,
+  type InviteStatus,
+} from "@/lib/account/invite";
 
 type Closed = Exclude<InviteStatus, "open">;
 
@@ -113,6 +117,19 @@ export function InviteClosedNote({ status }: { status: Closed }) {
       </form>
       <p role="status" className="mt-2 text-sm">
         {message}
+      </p>
+      {/* A reader whose account already holds an invite (a second device
+          after the last place went): sign-in checks it, and signs out an
+          account that holds none. */}
+      <p className="mt-2 text-sm text-ink-muted">
+        Already have an account?{" "}
+        <button
+          type="button"
+          onClick={signInToCheck}
+          className="link-underline cursor-pointer text-ink"
+        >
+          Sign in
+        </button>
       </p>
     </>
   );

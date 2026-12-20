@@ -130,11 +130,11 @@ export function AccountPanel() {
               )
             }
           />
-        ) : invite && invite.status !== "open" ? (
+        ) : invite && invite.status !== "open" && !invite.returning ? (
           <InviteClosedNote status={invite.status} />
         ) : (
           <>
-            {invite && <InviteOpenNote />}
+            {invite?.status === "open" && <InviteOpenNote />}
             <SignedOut
               busy={busy}
               onGoogle={() => void run(signInWithGoogle)}
