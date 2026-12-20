@@ -250,8 +250,9 @@ function SignedOut({
       </form>
       <p className="mt-4 text-sm text-ink-muted">
         An account keeps your email address and when you signed in, and your
-        name if you use Google, Facebook or Apple, which then know that you use
-        Myrtle. Your progress stays in this browser.{" "}
+        name if you use Google or Facebook. Whichever of Google, Facebook or
+        Apple you use learns that you use Myrtle. Your progress stays in this
+        browser.{" "}
         <Link href="/privacy" className="link-underline text-ink">
           How we look after it
         </Link>

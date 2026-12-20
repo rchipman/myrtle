@@ -56,13 +56,14 @@ export type AccountError = { error: string };
 export type Provider = "google" | "facebook" | "apple";
 
 /**
- * What each asks for: Facebook only the public profile and email; Apple the
- * name and email, which the reader may hide behind Apple's private relay.
+ * What each asks for: Facebook only the public profile and email; Apple only
+ * the email, which the reader may hide behind Apple's private relay (Apple
+ * sends no name through this redirect flow, so none is asked for).
  */
 const SCOPES: Record<Provider, string | undefined> = {
   google: undefined,
   facebook: "public_profile email",
-  apple: "name email",
+  apple: "email",
 };
 
 /** Leaves for the service; the page comes back signed in. */
