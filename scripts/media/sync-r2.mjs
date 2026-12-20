@@ -34,6 +34,7 @@ import {
   mkdirSync,
   readdirSync,
   readFileSync,
+  renameSync,
   statSync,
   writeFileSync,
 } from "node:fs";
@@ -131,20 +132,25 @@ async function pool(items, n, fn) {
   );
 }
 
-/** Purges still owed from an earlier run: keys, kept beside the source art. */
-const PENDING = join(artRoot(), "media-purge-pending.json");
+/**
+ * Purges still owed from an earlier run: keys, kept beside the source art.
+ * Resolved after the settings load, since MYRTLE_DATA may be set in .env.
+ */
+const pendingFile = () => join(artRoot(), "media-purge-pending.json");
 
+/** The owed keys; none when there is no file, and a damaged file stops the run. */
 function readPending() {
-  try {
-    return JSON.parse(readFileSync(PENDING, "utf8"));
-  } catch {
-    return [];
-  }
+  const f = pendingFile();
+  if (!existsSync(f)) return [];
+  return JSON.parse(readFileSync(f, "utf8"));
 }
 
+/** Written whole to a temporary file, then renamed, so a stop never truncates it. */
 function writePending(keys) {
+  const f = pendingFile();
   mkdirSync(artRoot(), { recursive: true });
-  writeFileSync(PENDING, JSON.stringify([...new Set(keys)].sort(), null, 1));
+  writeFileSync(`${f}.tmp`, JSON.stringify([...new Set(keys)].sort(), null, 1));
+  renameSync(`${f}.tmp`, f);
 }
 
 /**
@@ -253,8 +259,9 @@ async function main() {
   }
   // Owed before a replacement lands, so a run that stops part way still
   // purges it next time, when its ETag already matches.
-  const owed = base && !newOnly ? [...readPending(), ...changed] : [];
-  if (owed.length) writePending(owed);
+  // With the host still off (--setup) they wait until it is on.
+  const owed = newOnly ? [] : [...new Set([...readPending(), ...changed])];
+  if (changed.length && !newOnly) writePending(owed);
   let done = 0;
   await pool(todo, 8, async (key) => {
     const f = files.get(key);
@@ -264,10 +271,10 @@ async function main() {
     });
     if (++done % 250 === 0) console.log(`  ${done} of ${todo.length}`);
   });
-  const keys = [...new Set(owed)];
-  if (keys.length && (await purge(base, keys))) writePending([]);
+  const purged = owed.length > 0 && !!base && (await purge(base, owed));
+  if (purged) writePending([]);
   console.log(
-    `media:sync: uploaded ${todo.length}${keys.length ? `, purged ${keys.length}` : ""}`,
+    `media:sync: uploaded ${todo.length}${purged ? `, purged ${owed.length}` : ""}${owed.length && !purged ? `, ${owed.length} purges still owed` : ""}`,
   );
 }
 
