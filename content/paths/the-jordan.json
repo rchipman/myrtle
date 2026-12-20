@@ -4,6 +4,11 @@
   "summary": "One river, eight crossings: Lot's green plain, Jacob alone at the Jabbok, Israel on dry ground, a deadly password, a king coming home, Elijah's cloak, Naaman's seven dips and the baptism of Jesus.",
   "kind": "entity",
   "follows": "place",
+  "structure": {
+    "name": "Crossings across time",
+    "why": "The path stays at one river while generations pass. Each stop is a crossing, or a choice made in sight of the water. Some mark a beginning: a new land, a new name, a king restored, a prophet's work handed on. One marks a dividing line."
+  },
+  "lesson": "Read in order, these stories return to the Jordan as a place of choices, crossings and dividing lines, and often of fresh starts. Lot chooses its plain by sight. Jacob is renamed at the Jabbok. Israel crosses into the land behind the ark. The river becomes a line where Gilead kills Ephraimites, and a ford where David comes home and spares an enemy. Elisha takes up Elijah's work at its edge, and a foreign general goes home clean. The Gospels tell of Jesus being baptized in its water.",
   "scene": "scene-red-sea",
   "sessions": [
     {
@@ -25,6 +30,9 @@
       },
       "quizzes": ["lot-chooses-the-plain-quiz"],
       "reflect": "Lot chose what looked best to him. When you face a choice, what do you look at first?",
+      "bridge": {
+        "after": "Abram moves his tent to the oaks of Mamre at Hebron. Then an alliance of kings defeats the kings of Sodom and Gomorrah and carries Lot off, and Abram goes after him."
+      },
       "stamp": {
         "place": "PLAIN OF THE JORDAN"
       },
@@ -129,6 +137,10 @@
       },
       "quizzes": ["wrestling-at-the-jabbok-quiz"],
       "reflect": "Jacob once crossed with nothing but a staff. Looking back, what have you been given since your own first crossing?",
+      "bridge": {
+        "before": "Sodom is destroyed, and Lot flees the plain with his daughters. Abraham's son Isaac grows up, and Isaac's son Jacob takes the blessing meant for his brother.",
+        "after": "Esau goes back to Seir. Jacob, who said he would follow, stops instead at Succoth and builds a house, then comes safely to Shechem, in the land, and sets up an altar there."
+      },
       "stamp": {
         "place": "THE JABBOK"
       },
@@ -197,6 +209,10 @@
       },
       "quizzes": ["stones-from-the-jordan-quiz"],
       "reflect": "The stones were set up so children would ask what they meant. What reminds you of a time you were carried across?",
+      "bridge": {
+        "before": "Jacob's sons go down to Egypt in a famine and stay for generations. God brings Israel out under Moses, and they wander forty years in the wilderness. Now Joshua sends two spies over the river to Jericho, and Rahab hides them on her roof.",
+        "after": "At Gilgal, near the river, the men born in the wilderness are circumcised. Once the people eat the land's own grain, the manna stops."
+      },
       "stamp": {
         "place": "OPPOSITE JERICHO"
       },
@@ -289,6 +305,10 @@
       },
       "quizzes": ["shibboleth-quiz"],
       "reflect": "One word decided who belonged. Are there lines you draw that leave people on the far bank?",
+      "bridge": {
+        "before": "Twice already in Judges, Israel has held the Jordan's fords against an enemy: Ehud's men against Moab, and Ephraim's, at Gideon's call, against Midian.",
+        "after": "Judges 12 ends with a run of judges, one of them from Bethlehem. The book of Ruth is set in the same days: Naomi, widowed in Moab, comes home to Bethlehem with Ruth, who will be David's great-grandmother."
+      },
       "stamp": {
         "place": "FORDS OF THE JORDAN"
       },
@@ -369,6 +389,10 @@
       },
       "quizzes": ["the-king-crosses-back-quiz"],
       "reflect": "David spared the man who cursed him on the very day he came home. Is there someone you could let off today?",
+      "bridge": {
+        "before": "David becomes king, first at Hebron and then in Jerusalem. Years later his son Absalom wins the people's hearts at the city gate.",
+        "after": "Beyond the ford, the men of Israel and the men of Judah quarrel over which of them has the better claim on the king, and a new revolt breaks out under a man named Sheba."
+      },
       "stamp": {
         "place": "GILGAL"
       },
@@ -461,6 +485,10 @@
       },
       "quizzes": ["chariot-of-fire-quiz"],
       "reflect": "Elisha asked, Where now is the God of Elijah? Whose faith have you been handed to carry on?",
+      "bridge": {
+        "before": "Solomon's kingdom splits after him. In the north, Elijah stands against King Ahab and Queen Jezebel, and God sends him to choose Elisha to follow after him.",
+        "after": "At Jericho, Elisha heals a bad spring with a bowl of salt. More stories of him follow, among them a dead boy raised at Shunem."
+      },
       "stamp": {
         "place": "THE FAR BANK"
       },
@@ -538,6 +566,10 @@
       },
       "quizzes": ["naaman-is-healed-quiz"],
       "reflect": "Naaman wanted something grand and was asked to do something plain. Is there a plain step you have been putting off?",
+      "bridge": {
+        "before": "In a time of famine, Elisha has a hundred men fed from twenty loaves of barley bread, and there is some left over.",
+        "after": "Gehazi's leprosy ends the story. In the next chapter Elisha still lives among the prophets' followers, whose home has grown too small for them."
+      },
       "stamp": {
         "place": "THE JORDAN"
       },
@@ -612,6 +644,10 @@
       },
       "quizzes": ["baptized-and-named-quiz"],
       "reflect": "People came to the Jordan to begin again. Where would you go, or what would you do, to make a fresh start?",
+      "bridge": {
+        "before": "Israel and then Judah are carried into exile, and many from Judah come home. Malachi says God will send the prophet Elijah before the great day of the LORD. Luke's Gospel says John will do Elijah's work, turning hearts back.",
+        "after": "After John is arrested, Mark says, Jesus goes into Galilee announcing that the kingdom of God is near, and by the lake he calls his first fishermen."
+      },
       "stamp": {
         "place": "BETHANY BEYOND JORDAN"
       },
