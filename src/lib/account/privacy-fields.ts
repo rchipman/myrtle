@@ -1,0 +1,38 @@
+/**
+ * What an account stores, in the privacy page's words (account-privacy-text).
+ *
+ * One line for every column of every table in public that the migrations in
+ * supabase/migrations make, so the page names each one. privacy-fields.test.ts
+ * reads the migrations and fails when a column has no line here, or a line
+ * names a column that is gone: a new column can't ship without the page
+ * saying what it holds.
+ *
+ * Supabase's own sign-in tables (auth.*) aren't ours to change; what they
+ * keep is AUTH_STORES, said by hand.
+ */
+export const STORED: Record<string, string> = {
+  "accounts.id": "a random number that stands for your account",
+  "accounts.created_at": "when you first signed in",
+  "progress.id": "the same number, tying your progress to your account",
+  "progress.doc":
+    "your progress: what you read, heard and marked, your highlights, saved echoes, cards, stamps and awards",
+  "progress.journal":
+    "your notes and reflections, encrypted before they are stored with a key kept apart from them",
+  "progress.settings":
+    "your settings: pictures, translation, theme, reading settings and chosen narrators (never the name Myrtle greets you by, which stays on your device)",
+  "progress.rev":
+    "a count of saves, so two devices saving at once don't overwrite each other",
+  "progress.bytes": "how big your copy is, to hold it under the cap",
+  "progress.updated_at": "when it last changed",
+  "progress.window_at": "when your latest few minutes of saves began",
+  "progress.window_writes":
+    "how many saves came in those minutes, so a runaway device can't flood it",
+};
+
+/** What Supabase's sign-in keeps beside our tables. */
+export const AUTH_STORES =
+  "your email address, when you signed in, and which way you signed in (an email link, Google, Facebook or Apple), with the name or id that service gave us";
+
+/** The caps on one account, from progress_caps() in the migrations. */
+export const CAPS_TEXT =
+  "A reflection holds up to 2,000 characters and a note up to 4,000; an account holds up to 6 MB, far more than a year of daily reading needs.";

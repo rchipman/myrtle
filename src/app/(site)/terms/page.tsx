@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
+import { signInAvailable } from "@/lib/account/flag";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
 
 export const metadata: Metadata = {
@@ -17,13 +18,39 @@ const L = (href: string, text: string) => (
   </Link>
 );
 
+// With sign-in off the page reads as it always has (account-privacy-text).
+const ON = signInAvailable();
+
+const MAIL = (
+  <a href={`mailto:${FEEDBACK_EMAIL}`} className={LEGAL_LINK}>
+    {FEEDBACK_EMAIL}
+  </a>
+);
+
 const SECTIONS: LegalSection[] = [
   {
     heading: "Using Myrtle",
     body: [
-      "Myrtle is free for everyone, with no account. Please use it for reading, study and teaching, and don't try to break it, overload it or use it to harm others.",
+      `Myrtle is free for everyone, ${ON ? "with no account needed" : "with no account"}. Please use it for reading, study and teaching, and don't try to break it, overload it or use it to harm others.`,
     ],
   },
+  ...(ON
+    ? [
+        {
+          heading: "Accounts",
+          body: [
+            "An account is optional and free, and it is for readers 13 and over. It carries your progress, notes, reflections and settings between your devices; the Privacy page says exactly what it keeps and who handles it.",
+            "Keep the email address or the account you sign in with safe: whoever can use it can open your Myrtle account. One account per person, please, and don't use it to store anything other than your reading.",
+            "You can delete your account at any time from Settings, under Account, and everything it keeps goes with it. An account unused for 3 years is deleted after a warning email. We may close an account that is used to break or overload Myrtle.",
+            <>
+              Sign-in is new and we may change or end it; if we end it, we will
+              tell you first so you can download your progress. Questions go to{" "}
+              {MAIL}.
+            </>,
+          ],
+        },
+      ]
+    : []),
   {
     heading: "What you may reuse",
     body: [
@@ -57,7 +84,9 @@ const SECTIONS: LegalSection[] = [
     heading: "No promises",
     body: [
       "Myrtle is offered as it is, without warranties of any kind. Features may change or stop, and the site may sometimes be unavailable.",
-      "Your progress lives in your own browser, so we cannot restore it if it is lost. Save it to a file from your Journey page if it matters to you.",
+      ON
+        ? "Unless you sign in, your progress lives in your own browser, so we cannot restore it if it is lost. Save it to a file from your Journey page if it matters to you; an account keeps a copy, but is no backup we promise to restore."
+        : "Your progress lives in your own browser, so we cannot restore it if it is lost. Save it to a file from your Journey page if it matters to you.",
       "As far as the law allows, Myrtle and the people who make it are not liable for any loss that comes from using it or from relying on what it says.",
     ],
   },
@@ -73,11 +102,7 @@ const SECTIONS: LegalSection[] = [
       <>
         We may update these terms; the date above shows the latest version. How
         we handle your information is on the {L("/privacy", "Privacy")} page.
-        Questions go to{" "}
-        <a href={`mailto:${FEEDBACK_EMAIL}`} className={LEGAL_LINK}>
-          {FEEDBACK_EMAIL}
-        </a>
-        .
+        Questions go to {MAIL}.
       </>,
     ],
   },
@@ -89,7 +114,7 @@ export default function Page() {
     <LegalPage
       title="Terms"
       intro="Myrtle is free to use and built in good faith. These are the plain terms that come with it."
-      updated="14 December 2026"
+      updated={ON ? "20 December 2026" : "14 December 2026"}
       sections={SECTIONS}
     />
   );

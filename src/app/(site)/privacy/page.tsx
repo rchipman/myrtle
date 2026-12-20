@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
-import { accountsOn } from "@/lib/account/flag";
+import { signInAvailable } from "@/lib/account/flag";
+import { AUTH_STORES, CAPS_TEXT, STORED } from "@/lib/account/privacy-fields";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
 
 export const metadata: Metadata = {
@@ -18,12 +19,18 @@ const MAIL = (
   </a>
 );
 
+// Every privacy line that changes with accounts reads this (account-privacy-text):
+// with sign-in off the page reads as it always has.
+const ON = signInAvailable();
+
 const SECTIONS: LegalSection[] = [
   {
     heading: "Your reading stays on your device",
     body: [
-      `${accountsOn ? "You never need an account." : "Myrtle has no accounts."} Your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them.`,
-      "Because they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. From Settings, under Your progress file, you can download them to a file and import it on another device. The file is plain text that anyone who opens it can read, notes and reflections included, so keep it as you would a private journal. Your settings are not in the file.",
+      ON
+        ? "You never need an account. Unless you choose to sign in, your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them."
+        : "Myrtle has no accounts. Your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them.",
+      `${ON ? "Without an account, because" : "Because"} they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. From Settings, under Your progress file, you can download them to a file and import it on another device. The file is plain text that anyone who opens it can read, notes and reflections included, so keep it as you would a private journal. Your settings are not in the file.`,
     ],
   },
   {
@@ -53,15 +60,24 @@ const SECTIONS: LegalSection[] = [
       </>,
     ],
   },
-  // Only while accounts are on (account-signin); account-privacy-text
-  // writes the whole of what accounts store before they open.
-  ...(accountsOn
+  // Only while sign-in is open (account-signin, account-privacy-text). Each
+  // field comes from STORED, which privacy-fields.test.ts holds to the
+  // migrations, so a new column can't ship without its line here.
+  ...(ON
     ? [
         {
           heading: "If you choose to sign in",
           body: [
-            "Signing in is never needed. If you choose to, Myrtle keeps your account with Supabase, which stores your email address and when you signed in. Signing in with Google tells Google that you use Myrtle and gives us your name and email address from it. Signing in with Facebook does the same with Meta: Meta learns that you use Myrtle and gives us what you allow, your public profile (your name, profile picture and a number that identifies you to Myrtle alone) and your email address, which Supabase keeps with your account. We ask for nothing else, and no Facebook or Meta code runs on Myrtle's pages. Signing in with Apple tells Apple that you use Myrtle and gives us an email address and an id for you that only Myrtle sees, not your name; if you choose Hide My Email, Apple gives us a private address that forwards to yours, and we never see your own. No Apple code runs on Myrtle's pages either. A sign-in link by email is sent through Resend, which sees your email address to deliver it.",
-            "Delete my account, in Settings under Account, removes your account and everything it keeps at once. Signing out leaves your progress in this browser as it is.",
+            "Signing in is never needed, and accounts are for readers 13 and over. If you sign in, your progress, notes, reflections and settings are kept with your account, so they follow you to every device you sign in on.",
+            `Supabase holds accounts for us, on servers it runs with Amazon Web Services. With yours it keeps ${AUTH_STORES}. In Myrtle's own tables it keeps ${Object.values(STORED).join("; ")}. Supabase also encrypts everything it stores, on disk and in its backups. ${CAPS_TEXT}`,
+            "Signing in with Google tells Google that you use Myrtle and gives us your name and email address from it. Signing in with Facebook does the same with Meta: Meta learns that you use Myrtle and gives us what you allow, your public profile (your name, profile picture and a number that identifies you to Myrtle alone) and your email address, which Supabase keeps with your account. We ask for nothing else, and no Facebook or Meta code runs on Myrtle's pages. Signing in with Apple tells Apple that you use Myrtle and gives us an email address and an id for you that only Myrtle sees, not your name; if you choose Hide My Email, Apple gives us a private address that forwards to yours, and we never see your own. No Apple code runs on Myrtle's pages either. A sign-in link by email is sent through Resend, which sees your email address to deliver it.",
+            "You can download your progress, notes and reflections to a file at any time from Settings, under Your progress file. Delete my account, in Settings under Account, removes your account and everything it keeps at once. Signing out leaves your progress in this browser as it is.",
+            "We keep your account until you delete it. If you don't sign in for 3 years, we email you a warning, and 30 days later we delete the account and everything it keeps, unless you sign in before then.",
+            <>
+              We don&rsquo;t knowingly keep an account for anyone under 13. If
+              you are a parent and find that your child has one, write to {MAIL}{" "}
+              and we will delete it.
+            </>,
           ],
         },
       ]
@@ -79,8 +95,12 @@ const SECTIONS: LegalSection[] = [
   {
     heading: "What we never do",
     body: [
-      "No advertising, no selling or sharing your data, no tracking cookies and no profiles of readers. We never collect your notes, highlights or anything else you write in Myrtle.",
-      "Myrtle does not knowingly collect personal information from anyone, children included, so families can use it freely.",
+      ON
+        ? "No advertising, no selling or sharing your data, no tracking cookies and no profiles of readers. Unless you sign in, we never collect your notes, highlights or anything else you write in Myrtle; if you do, we keep them only to carry them between your devices, and never read them."
+        : "No advertising, no selling or sharing your data, no tracking cookies and no profiles of readers. We never collect your notes, highlights or anything else you write in Myrtle.",
+      ON
+        ? "Without an account Myrtle collects no personal information from anyone, children included, so families can use it freely."
+        : "Myrtle does not knowingly collect personal information from anyone, children included, so families can use it freely.",
     ],
   },
   {
@@ -88,8 +108,10 @@ const SECTIONS: LegalSection[] = [
     body: [
       <>
         You can delete everything Myrtle keeps at any time by clearing this
-        site&rsquo;s data in your browser. For any question about privacy, or to
-        ask about something you sent us, write to {MAIL}.
+        site&rsquo;s data in your browser
+        {ON ? " and, if you signed in, with Delete my account" : ""}. For any
+        question about privacy, or to ask about something you sent us, write to{" "}
+        {MAIL}.
       </>,
       <>
         If this page changes, the date above changes with it. See also the{" "}
@@ -107,8 +129,12 @@ export default function Page() {
   return (
     <LegalPage
       title="Privacy"
-      intro="Myrtle is built to know as little about you as possible. Your reading stays on your device; we only see how many people visit."
-      updated="14 December 2026"
+      intro={
+        ON
+          ? "Myrtle is built to know as little about you as possible. Unless you sign in, your reading stays on your device; we only see how many people visit."
+          : "Myrtle is built to know as little about you as possible. Your reading stays on your device; we only see how many people visit."
+      }
+      updated={ON ? "20 December 2026" : "14 December 2026"}
       sections={SECTIONS}
     />
   );
