@@ -14,6 +14,7 @@ import {
   EMPTY_PROGRESS,
   PROGRESS_KEY,
   PROGRESS_V1_KEY,
+  combinedWith,
   mergeProgress,
   normalize,
   parseImportFile,
@@ -35,6 +36,7 @@ import {
   saveMark,
   saveReflection,
   startOver,
+  syncProgress,
 } from "./store";
 
 const V1_EXPORT = readFileSync(
@@ -78,8 +80,8 @@ function on<T>(d: Device, fn: () => T): T {
 function sync(a: Device, b: Device) {
   const pa = on(a, getProgress);
   const pb = on(b, getProgress);
-  on(a, () => combineProgress(pb));
-  on(b, () => combineProgress(pa));
+  on(a, () => syncProgress(pb));
+  on(b, () => syncProgress(pa));
 }
 
 beforeEach(() => {
@@ -375,7 +377,7 @@ describe("an export from the release before ids", () => {
     expect(serialize(on(d, getProgress))).toBe(serialize(once));
   });
 
-  it("after Replace, can't come back through Combine on another device", () => {
+  it("after Replace, can't come back through a sync with another device", () => {
     const a = device("Europe/London");
     const b = device("Europe/London");
     const r = parseImportFile(V1_EXPORT, NOW);
@@ -386,5 +388,135 @@ describe("an export from the release before ids", () => {
     sync(a, b);
     expect(on(b, getProgress).reads).toEqual([]);
     expect(on(b, getProgress).reset?.gen).toBe(1);
+  });
+});
+
+describe("Codex on 233793c9", () => {
+  it("puts the v1 copy back when even without it the store is full", () => {
+    const d = device("Europe/London");
+    d.data.set(PROGRESS_V1_KEY, JSON.stringify(V1));
+    const full = () => {
+      throw new DOMException("full", "QuotaExceededError");
+    };
+    const g = globalThis as Record<string, unknown>;
+    const plain = g.localStorage as Storage;
+    g.localStorage = {
+      ...plain,
+      getItem: plain.getItem,
+      removeItem: plain.removeItem,
+      setItem: (k: string, v: string) =>
+        k === PROGRESS_KEY ? full() : plain.setItem(k, v),
+    };
+    on(d, () => recordIdeaRead("redeemer", "ruth", T));
+    expect(d.data.get(PROGRESS_V1_KEY)).toBe(JSON.stringify(V1));
+    expect(d.data.has(PROGRESS_KEY)).toBe(false);
+  });
+
+  it("Combine keeps everything from both, whatever either started over from", () => {
+    const d = device("Europe/London");
+    on(d, () => recordIdeaRead("loyal", "ruth", T));
+    on(d, () => saveReflection("book-ruth", "Mine.", T));
+    // A file from a browser that had Replaced (generation 1).
+    const other = device("Europe/London");
+    on(other, () => replaceProgress(normalize({ ...EMPTY_PROGRESS })));
+    on(other, () => recordIdeaRead("glean", "ruth", T + 1));
+    const file = on(other, getProgress);
+    on(d, () => combineProgress(file));
+    const s = on(d, getProgress);
+    expect(s.reads.map((r) => r.idea)).toEqual(["loyal", "glean"]);
+    expect(s.reflections).toHaveLength(1);
+    // And the other way: a lower generation's records are kept too.
+    on(other, () =>
+      combineProgress(
+        normalize({
+          ...EMPTY_PROGRESS,
+          reads: [{ idea: "redeemer", book: "ruth", at: T, day: "2026-12-20" }],
+        }),
+      ),
+    );
+    expect(
+      on(other, getProgress)
+        .reads.map((r) => r.idea)
+        .sort(),
+    ).toEqual(["glean", "redeemer"]);
+    expect(serialize(combinedWith(file, file))).toBe(serialize(file));
+  });
+
+  it("merges a chapter the same in any grouping", () => {
+    const ch = { book: "ruth", chapter: 1, day: "2026-12-20" };
+    const listened = normalize({
+      ...EMPTY_PROGRESS,
+      chapters: [
+        {
+          ...ch,
+          id: "chap000001",
+          seq: 1,
+          read: true,
+          how: ["listened"],
+          at: T,
+        },
+      ],
+    });
+    const unmarked = normalize({
+      ...EMPTY_PROGRESS,
+      chapters: [{ ...ch, id: "chap000002", seq: 2, read: false, at: T + 1 }],
+    });
+    const reread = normalize({
+      ...EMPTY_PROGRESS,
+      chapters: [{ ...ch, id: "chap000003", seq: 3, read: true, at: T + 2 }],
+    });
+    const left = mergeProgress(mergeProgress(listened, unmarked), reread);
+    const right = mergeProgress(listened, mergeProgress(unmarked, reread));
+    expect(serialize(left)).toBe(serialize(right));
+    expect(left.chapters[0].how).toBeUndefined();
+  });
+
+  it("keeps a chapter's latest opening and a celebration's first showing", () => {
+    const a = normalize({
+      ...EMPTY_PROGRESS,
+      seen: { "opened:ruth:1": 100, "station:ur": 100 },
+    });
+    const b = normalize({
+      ...EMPTY_PROGRESS,
+      seen: { "opened:ruth:1": 900, "station:ur": 900 },
+    });
+    expect(mergeProgress(a, b).seen).toEqual({
+      "opened:ruth:1": 900,
+      "station:ur": 100,
+    });
+    expect(mergeProgress(b, a).seen).toEqual({
+      "opened:ruth:1": 900,
+      "station:ur": 100,
+    });
+  });
+
+  it("joins a newer build's lists from both copies", () => {
+    const a = normalize({
+      ...EMPTY_PROGRESS,
+      extra: { prayers: [{ id: "p1", text: "A" }] },
+    });
+    const b = normalize({
+      ...EMPTY_PROGRESS,
+      extra: { prayers: [{ id: "p2", text: "B" }] },
+    });
+    const ab = mergeProgress(a, b);
+    expect(ab.extra?.prayers).toEqual([
+      { id: "p1", text: "A" },
+      { id: "p2", text: "B" },
+    ]);
+    expect(serialize(ab)).toBe(serialize(mergeProgress(b, a)));
+  });
+
+  it("won't let a record claim a generation its copy hasn't reached", () => {
+    const forged = normalize({
+      ...EMPTY_PROGRESS,
+      reads: [{ idea: "loyal", book: "ruth", at: T, day: "2026-12-20", g: 2 }],
+    });
+    expect(forged.reads[0].g).toBeUndefined();
+    const d = device("Europe/London");
+    on(d, () => combineProgress(forged));
+    on(d, () => startOver(T + HOUR));
+    on(d, () => syncProgress(forged));
+    expect(on(d, getProgress).reads).toEqual([]);
   });
 });

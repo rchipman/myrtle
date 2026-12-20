@@ -486,6 +486,39 @@ function highestSeq(s: ProgressState): number {
 
 const genOf = (s: ProgressState) => s.reset?.gen ?? 0;
 
+/** A record (or last view) put in generation `gen`; 0 is left out. */
+function withGen<T extends { g?: number }>(r: T, gen: number): T {
+  const { g: _g, ...rest } = r;
+  return (gen > 0 ? { ...rest, g: gen } : rest) as T;
+}
+
+/**
+ * Celebration keys keep the first time they were shown; a chapter's opening
+ * (`opened:...`) keeps the latest, as markOpened writes it.
+ */
+const keepsLatest = (key: string) => key.startsWith("opened:");
+
+/**
+ * Two copies of a value this build doesn't know: lists are joined (one entry
+ * per id, or per value when entries have no id), anything else keeps one of
+ * the two the same way whichever copy came first.
+ */
+function mergeUnknown(x: unknown, y: unknown): unknown {
+  if (!Array.isArray(x) || !Array.isArray(y)) return byJson(x, y) >= 0 ? x : y;
+  const key = (e: unknown) =>
+    isObject(e) && typeof e.id === "string"
+      ? `id:${e.id}`
+      : `json:${JSON.stringify(e)}`;
+  const out = new Map<string, unknown>();
+  for (const e of [...x, ...y]) {
+    const k = key(e);
+    if (!out.has(k) || byJson(e, out.get(k)) > 0) out.set(k, e);
+  }
+  return [...out.entries()]
+    .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+    .map(([, e]) => e);
+}
+
 // ---------- reading a stored or imported value ----------
 
 /** A record that passed its schema, with the fields this build doesn't know kept. */
@@ -716,9 +749,11 @@ export function normalize(s: ProgressState): ProgressState {
     const key = naturalKey[name] as (r: ProgressState[K][number]) => string;
     return ((s[name] ?? []) as ProgressState[K])
       .filter((r) => (r.g ?? 0) >= gen)
-      .map((r) =>
-        r.id ? r : { ...r, id: hashId(key(r)) },
-      ) as ProgressState[K];
+      .map((r) => {
+        // A record can't belong to a generation its copy hasn't reached.
+        const own = (r.g ?? 0) > gen ? withGen(r, gen) : r;
+        return own.id ? own : { ...own, id: hashId(key(own)) };
+      }) as ProgressState[K];
   };
   // Events: every one kept, one copy of each.
   const reads = keepOne(ready("reads"), idOf, earlier);
@@ -732,23 +767,17 @@ export function normalize(s: ProgressState): ProgressState {
     (r, p) =>
       (compareOrder(r, p) || r.text.length - p.text.length || byJson(r, p)) > 0,
   );
-  // The latest mark per chapter (ties: "read" wins). While it stays read, the
-  // ways it was finished add up.
-  const chapterMap = new Map<string, ChapterRecord>();
-  const inOrder = ready("chapters").sort(
-    (a, b) =>
-      compareOrder({ ...a, id: undefined }, { ...b, id: undefined }) ||
-      Number(a.read) - Number(b.read) ||
-      byJson(a, b),
+  // The latest mark per chapter (ties: "read" wins). The ways it was finished
+  // add up when the mark is made (store.ts markChapter), not here, so the
+  // merge stays the same in any grouping.
+  const chapters = keepOne(
+    ready("chapters"),
+    (c) => `${c.book}|${c.chapter}`,
+    (c, p) =>
+      (compareOrder({ ...c, id: undefined }, { ...p, id: undefined }) ||
+        Number(c.read) - Number(p.read) ||
+        byJson(c, p)) > 0,
   );
-  for (const c of inOrder) {
-    const key = `${c.book}|${c.chapter}`;
-    const prev = chapterMap.get(key);
-    const how = [
-      ...new Set([...(prev?.read ? (prev.how ?? []) : []), ...(c.how ?? [])]),
-    ].sort() as ChapterWay[];
-    chapterMap.set(key, c.read && how.length ? { ...c, how } : c);
-  }
   // The latest edit per mark and per echo (ties: removed wins).
   const goneFirst = <T extends Ordered & { gone?: true }>(r: T, p: T) =>
     (compareOrder({ ...r, id: undefined }, { ...p, id: undefined }) ||
@@ -778,7 +807,7 @@ export function normalize(s: ProgressState): ProgressState {
     answers: answers.sort(byTime),
     milestones: milestones.sort(byTime),
     reflections: reflections.sort(byTime),
-    chapters: [...chapterMap.values()].sort(byTime),
+    chapters: chapters.sort(byTime),
     marks: marks.sort(byTime),
     takes: takes.sort(byTime),
     echoes: echoes.sort(byTime),
@@ -830,7 +859,11 @@ export function mergeProgress(
   const seen: Record<string, number> = {};
   for (const s of current)
     for (const [k, at] of Object.entries(s.seen))
-      seen[k] = Object.hasOwn(seen, k) ? Math.min(seen[k], at) : at;
+      seen[k] = !Object.hasOwn(seen, k)
+        ? at
+        : keepsLatest(k)
+          ? Math.max(seen[k], at)
+          : Math.min(seen[k], at);
   const lastViewed = current
     .map((s) => s.lastViewed)
     .reduce((x, y) => laterOf(x, y), null as ViewRecord | null);
@@ -839,7 +872,7 @@ export function mergeProgress(
     ...Object.entries(a.extra ?? {}),
     ...Object.entries(b.extra ?? {}),
   ])
-    if (!Object.hasOwn(extra, k) || byJson(val, extra[k]) > 0) extra[k] = val;
+    extra[k] = Object.hasOwn(extra, k) ? mergeUnknown(extra[k], val) : val;
   const lists = Object.fromEntries(
     LIST_NAMES.map((name) => [
       name,
@@ -856,6 +889,35 @@ export function mergeProgress(
     ...(reset && { reset }),
     ...(Object.keys(extra).length > 0 && { extra }),
   });
+}
+
+/**
+ * Combine on import, which the reader chose: everything from both copies is
+ * kept, whatever either had started over from. Both are lifted to the higher
+ * generation first, so `mergeProgress` drops nothing. (A sync uses
+ * `mergeProgress` itself, so a Start over stays done.)
+ */
+export function combinedWith(
+  here: ProgressState,
+  incoming: ProgressState,
+): ProgressState {
+  const gen = Math.max(genOf(here), genOf(incoming));
+  const lift = (s: ProgressState): ProgressState => {
+    if (genOf(s) === gen) return s;
+    const lists = Object.fromEntries(
+      LIST_NAMES.map((name) => [
+        name,
+        (s[name] as Meta[]).map((r) => withGen(r, gen)),
+      ]),
+    ) as Pick<ProgressState, ListName>;
+    return {
+      ...s,
+      ...lists,
+      lastViewed: s.lastViewed && withGen(s.lastViewed, gen),
+      reset: genOf(here) >= genOf(incoming) ? here.reset : incoming.reset,
+    };
+  };
+  return mergeProgress(lift(here), lift(incoming));
 }
 
 /**

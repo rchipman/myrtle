@@ -27,6 +27,7 @@ import {
   ID_RE,
   PROGRESS_KEY,
   PROGRESS_V1_KEY,
+  combinedWith,
   mergeProgress,
   isSiteHref,
   newId,
@@ -131,11 +132,18 @@ function setOrMakeRoom(raw: string) {
   try {
     localStorage.setItem(PROGRESS_KEY, raw);
   } catch (e) {
-    // The version 1 copy is already in this one: let it go to make room.
-    if (!isQuotaError(e) || !v1Merged) throw e;
+    // The version 1 copy is already in this one: let it go to make room,
+    // and put it back if this still doesn't fit, so nothing is lost.
+    const v1 = v1Merged ? localStorage.getItem(PROGRESS_V1_KEY) : null;
+    if (!isQuotaError(e) || v1 === null) throw e;
     localStorage.removeItem(PROGRESS_V1_KEY);
+    try {
+      localStorage.setItem(PROGRESS_KEY, raw);
+    } catch (again) {
+      localStorage.setItem(PROGRESS_V1_KEY, v1);
+      throw again;
+    }
     v1Merged = false;
-    localStorage.setItem(PROGRESS_KEY, raw);
   }
 }
 
@@ -323,13 +331,24 @@ export function markChapter(
   at: number = Date.now(),
   how?: ChapterWay,
 ) {
+  // While a chapter stays read, the ways it was finished add up. Done here,
+  // when the mark is made, so a merge only has to keep the latest mark.
+  const prev = getProgress().chapters.find(
+    (c) => c.book === book && c.chapter === chapter,
+  );
+  const ways = [
+    ...new Set([
+      ...(read && prev?.read ? (prev.how ?? []) : []),
+      ...(how && read ? [how] : []),
+    ]),
+  ].sort() as ChapterWay[];
   const record: ChapterRecord = {
     book,
     chapter,
     read,
     at,
     day: localDay(at),
-    ...(how && read ? { how: [how] } : {}),
+    ...(ways.length ? { how: ways } : {}),
   };
   update((p, stamp) => ({ ...p, chapters: [...p.chapters, stamp(record)] }));
   if (read)
@@ -645,9 +664,12 @@ function importWith(next: (p: ProgressState) => ProgressState): ImportOutcome {
   return write(imported) ? "saved" : "not-saved";
 }
 
-/** Adds an imported copy to what's here (records are combined, nothing is lost). */
+/**
+ * Adds an imported copy to what's here: everything from both is kept, whatever
+ * either had started over from (a Combine the reader chose, unlike a sync).
+ */
 export function combineProgress(incoming: ProgressState): ImportOutcome {
-  const out = importWith((p) => mergeProgress(p, incoming));
+  const out = importWith((p) => combinedWith(p, incoming));
   if (out !== "no-room") count("progress_imported", { how: "combine" });
   return out;
 }
@@ -660,6 +682,15 @@ export function replaceProgress(incoming: ProgressState): ImportOutcome {
   const out = importWith((p) => replacedBy(p, incoming, Date.now()));
   if (out !== "no-room") count("progress_imported", { how: "replace" });
   return out;
+}
+
+/**
+ * Takes in another device's copy, as account sync will: a merge by the sync
+ * rule, so a Start over on either side stays done (docs/plans/sync-design.md).
+ */
+export function syncProgress(incoming: ProgressState): boolean {
+  if (!hasWindow()) return false;
+  return write(mergeProgress(getProgress(), incoming));
 }
 
 /**

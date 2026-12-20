@@ -48,15 +48,22 @@ can't tell old work from new without the generation.
 | --- | --- | --- |
 | reads, answers, milestones | id | (all kept; rules count each idea, question and sitting once) |
 | reflections | id (one per session per day on a device) | last in order |
-| chapters | book and chapter | last in order; ways finished add up while read |
+| chapters | book and chapter | last in order (the ways it was finished add up when a mark is made, not in the merge) |
 | marks, echoes | id; book, other and link | last in order; a tie goes to removed |
 | takes | idea | first in order |
 | time uses | id (one per kind, day and device) | the larger seconds |
 | open uses | kind and key | first in order |
 | `lastViewed`, `mode` | the copy | last in order |
-| `seen` | key | the earlier time |
+| `seen` | key | the earlier time; a chapter's `opened:` the later |
+| values a newer build wrote | name | lists joined by id; anything else one of the two, the same either way |
 
 Merging is commutative, associative and idempotent: the tests check all three.
+
+**Sync and Combine differ.** A sync (`syncProgress`, for account-sync) is the
+merge above, so a Start over on either side stays done. Combine on import is
+the reader's own choice to keep everything from both files: both are lifted
+to the higher generation first, so nothing is dropped. A record can't claim a
+generation its copy hasn't reached: it is brought down to the copy's.
 
 ## Findings and their fixes
 

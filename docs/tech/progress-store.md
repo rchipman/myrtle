@@ -65,18 +65,26 @@ wrong clock can't decide which edit wins. The keys and tie-breaks:
 
 - reads, answers, milestones: one per id; all kept.
 - reflections: the last edit per id; a tie keeps the longer text.
-- chapters: the last mark per chapter; a tie goes to "read". While a chapter
-  stays read, the ways it was finished (`listened`, `read`) add up.
+- chapters: the last mark per chapter; a tie goes to "read". The ways it was
+  finished (`listened`, `read`) add up in `markChapter` while it stays read,
+  not in the merge, so the merge is the same in any grouping.
 - marks (by id) and echoes (by book, other and link): the last edit; a tie
   goes to the removed one. A removed record stays as `gone: true`, so a merge
   cannot bring it back.
 - takes: the first take of each idea.
 - uses: a device's day of time keeps the larger count; an opening keeps the
   first.
-- `lastViewed` and `mode`: the later one. `seen`: the earlier time.
+- `lastViewed` and `mode`: the later one. `seen`: the earlier time, but a
+  chapter's `opened:` key keeps the later.
 - `reset`: the higher generation; the other copy's records, celebrations and
   last view from before it are dropped. `clock`: the higher.
-- Fields and top-level values this build doesn't know are kept.
+- Fields and top-level values this build doesn't know are kept; a list of
+  them from both copies is joined by id. A record can't claim a generation
+  its copy hasn't reached.
+
+That merge is a sync (`syncProgress`, for account-sync). Combine on import is
+the reader's choice to keep everything from both files, so `combinedWith`
+lifts both to the higher generation first and drops nothing.
 
 ## The browser copy
 
