@@ -130,6 +130,54 @@ describe("idle accounts", () => {
     );
     expect((await sweepIdleAccounts(env())).deleted).toBe(0);
     expect(await exists(NEW)).toBe(true);
+    // Signing out deletes the session; its last use stays on the account.
+    await db.query("delete from auth.sessions where user_id = $1", [NEW]);
+    expect((await sweepIdleAccounts(env())).deleted).toBe(0);
+    expect(await exists(NEW)).toBe(true);
+  });
+
+  const call = (fn: string, args: object) =>
+    fetch(`${URL_}/rest/v1/rpc/${fn}`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${STANDIN_SECRET}` },
+      body: JSON.stringify(args),
+    }).then((r) => r.json() as Promise<unknown>);
+
+  it("records nothing for a reader who came back mid-batch", async () => {
+    const C = "00000000-0000-4000-8000-0000000000a6";
+    await user(C, "c@example.com", "3 years 1 day");
+    expect(await call("idle_accounts_to_warn", { max_count: 5 })).toEqual([
+      { id: C, email: "c@example.com" },
+    ]);
+    await db.query(
+      "update auth.users set last_sign_in_at = now() where id = $1",
+      [C],
+    );
+    expect(await call("mark_idle_warned", { account: C, sent: true })).toBe(
+      false,
+    );
+    const { rows } = await db.query<{ w: string | null }>(
+      "select idle_warned_at as w from public.accounts where id = $1",
+      [C],
+    );
+    expect(rows[0].w).toBeNull();
+  });
+
+  it("puts a failed send behind the others", async () => {
+    const D = "00000000-0000-4000-8000-0000000000a7";
+    const E = "00000000-0000-4000-8000-0000000000a8";
+    await user(D, "d@example.com", "6 years");
+    await user(E, "e@example.com", "3 years 1 day");
+    expect(await call("idle_accounts_to_warn", { max_count: 1 })).toEqual([
+      { id: D, email: "d@example.com" },
+    ]);
+    expect(await call("mark_idle_warned", { account: D, sent: false })).toBe(
+      true,
+    );
+    expect(await call("idle_accounts_to_warn", { max_count: 2 })).toEqual([
+      { id: E, email: "e@example.com" },
+      { id: D, email: "d@example.com" },
+    ]);
   });
 
   it("refuses readers and visitors", async () => {

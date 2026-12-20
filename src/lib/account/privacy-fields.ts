@@ -17,6 +17,10 @@ export const STORED: Record<string, string> = {
     "the invite code your account was opened with, if you had one",
   "accounts.idle_warned_at":
     "when we emailed you that your account had gone unused for 3 years, if we ever have",
+  "accounts.idle_warn_tried_at":
+    "when we last tried to send that email, so one that failed is tried again later",
+  "accounts.last_session_at":
+    "when you last used Myrtle signed in, kept after you sign out so the account isn't taken for unused",
   "progress.id": "the same number, tying your progress to your account",
   "progress.doc":
     "your progress: what you read, heard and marked, your highlights, saved echoes, cards, stamps and awards",

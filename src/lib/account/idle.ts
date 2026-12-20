@@ -6,8 +6,9 @@
  * Run once a day by Vercel's cron (src/app/api/account/idle/route.ts). It
  * first deletes the accounts warned 30 or more days ago and not used since
  * (delete_idle_accounts), then warns the next accounts that have gone idle
- * (idle_accounts_to_warn), marking each only once Resend has taken its email,
- * so a failed send is tried again the next day. The SQL is in
+ * (idle_accounts_to_warn), marking each warned only once Resend has taken its
+ * email; a failed send goes to the back of the queue and is tried again on a
+ * later day. The SQL is in
  * supabase/migrations/20261223000000_idle_accounts.sql.
  */
 import { SITE_URL } from "@/lib/site";
@@ -54,10 +55,10 @@ export async function sweepIdleAccounts(env: IdleEnv): Promise<IdleResult> {
   let warned = 0;
   let failed = 0;
   for (const a of due) {
-    if (await env.send(a.email, a.id).catch(() => false)) {
-      await rpc(env, "mark_idle_warned", { account: a.id });
-      warned++;
-    } else failed++;
+    const sent = await env.send(a.email, a.id).catch(() => false);
+    await rpc(env, "mark_idle_warned", { account: a.id, sent });
+    if (sent) warned++;
+    else failed++;
   }
   return { deleted, warned, failed };
 }
