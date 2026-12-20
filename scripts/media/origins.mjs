@@ -11,6 +11,7 @@ export const SITE_ORIGINS = [
   "http://127.0.0.1:3000",
 ];
 
+/** @param {Record<string, string | undefined>} [env] */
 export function mediaOrigins(env = process.env) {
   const extra = (env.MEDIA_EXTRA_ORIGINS ?? "")
     .split(",")
