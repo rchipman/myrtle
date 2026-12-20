@@ -16,11 +16,13 @@
  * Only loaded while accounts are on and a session is stored (AccountSync).
  */
 import {
+  EMPTY_PROGRESS,
   getProgress,
   parseStored,
   serialize,
   subscribeProgress,
   syncProgress,
+  takeAccountCopy,
 } from "@/lib/progress";
 import {
   applyToDocument,
@@ -34,13 +36,18 @@ import {
   canonical,
   joinJournal,
   localSettings,
-  mergeSettings,
+  noteEdits,
+  OTHER_ACCOUNT_KEY,
   readSettingsMap,
   REFUSAL_MESSAGE,
   refusalOf,
   sameSettings,
+  SETTINGS_EDITED_KEY,
   SETTINGS_SYNCED_KEY,
   splitJournal,
+  SYNC_OWNER_KEY,
+  SYNCED_SETTINGS,
+  syncedSettings,
   withLocalName,
   type Journal,
   type SettingsMap,
@@ -48,8 +55,11 @@ import {
 
 import { setStatus } from "./sync-status";
 
-/** Wait after a change before saving, so a burst of reading is one write. */
-const DEBOUNCE_MS = 8_000;
+/**
+ * Wait after a change before saving, so a burst of reading is one write: at
+ * most 20 writes in the server's 5 minute window of 30.
+ */
+const DEBOUNCE_MS = 15_000;
 /** After the server says too often: its window, in ms. */
 const BACK_OFF_MS = 5 * 60_000;
 
@@ -57,6 +67,15 @@ let running: Promise<void> | null = null;
 let again = false;
 let applying = false;
 let restUntil = 0;
+let retry: ReturnType<typeof setTimeout> | undefined;
+
+/** Each synced setting's own change event, in this tab. */
+const SETTINGS_EVENTS = [
+  "myrtle-prefs-change",
+  "myrtle-translation-change",
+  "myrtle-theme-change",
+  "myrtle-reading-change",
+];
 
 type Pulled = {
   rev: number;
@@ -73,15 +92,35 @@ function readLocal(key: string): string | null {
   }
 }
 
-/** The settings as this device last synced them; null before its first sync. */
-function lastSynced(): SettingsMap | null {
-  const raw = readLocal(SETTINGS_SYNCED_KEY);
+function writeLocal(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {}
+}
+
+/** A stored settings map; null when there is none. */
+function readMap(key: string): SettingsMap | null {
+  const raw = readLocal(key);
   if (raw === null) return null;
   try {
     return readSettingsMap(JSON.parse(raw));
   } catch {
     return {};
   }
+}
+
+/** The settings as this device last synced them; null before its first sync. */
+const lastSynced = () => readMap(SETTINGS_SYNCED_KEY);
+
+/** Stamps a setting changed on this page with the time it changed. */
+function noteSettingsEdit() {
+  const edited = noteEdits(
+    readLocal,
+    lastSynced(),
+    readMap(SETTINGS_EDITED_KEY) ?? {},
+    Date.now(),
+  );
+  writeLocal(SETTINGS_EDITED_KEY, JSON.stringify(edited));
 }
 
 /** Puts a synced setting into force on this page, as its own control would. */
@@ -117,9 +156,7 @@ function applySettings(merged: SettingsMap, mine: SettingsMap) {
       new StorageEvent("storage", { key, oldValue: local, newValue: value }),
     );
   }
-  try {
-    localStorage.setItem(SETTINGS_SYNCED_KEY, JSON.stringify(merged));
-  } catch {}
+  writeLocal(SETTINGS_SYNCED_KEY, JSON.stringify(merged));
 }
 
 /** One pull, merge and write back; again from the pull when it lost a race. */
@@ -128,35 +165,61 @@ async function syncOnce(): Promise<void> {
   const sb = await supabase();
   const { data: s } = await sb.auth.getSession();
   if (!s.session) return setStatus({ state: "off" });
+  const me = s.session.user.id;
   setStatus({ state: "syncing" });
   for (let attempt = 0; attempt < 4; attempt++) {
     const pulled = await sb.rpc("pull_progress");
     if (pulled.error) return failed(pulled.error.message);
     const remote = pulled.data as Pulled;
 
+    // This browser's progress last went to another account (that reader
+    // signed out, this one signed in): it isn't theirs to merge. Keep a copy,
+    // take the account's as it is, and let the account's settings win.
+    const owner = readLocal(SYNC_OWNER_KEY);
+    const switched = owner !== null && owner !== me;
+
     // Progress: merge the account's copy into this browser's.
     let remoteRaw: string | null = null;
+    let remoteState = EMPTY_PROGRESS;
     if (remote.doc) {
-      remoteRaw = JSON.stringify(joinJournal(remote.doc, remote.journal ?? {}));
-      const parsed = parseStored(remoteRaw);
+      const parsed = parseStored(
+        JSON.stringify(joinJournal(remote.doc, remote.journal ?? {})),
+      );
       if (parsed.newer)
         return setStatus({ state: "refused", message: REFUSAL_MESSAGE.newer });
       if (!parsed.corrupt) {
-        applying = true;
-        try {
-          syncProgress(parsed.state);
-        } finally {
-          applying = false;
-        }
+        remoteState = parsed.state;
         remoteRaw = canonical(JSON.parse(serialize(parsed.state)));
       }
     }
+    applying = true;
+    try {
+      if (switched) {
+        writeLocal(OTHER_ACCOUNT_KEY, serialize(getProgress()));
+        takeAccountCopy(remoteState);
+      } else if (remote.doc) syncProgress(remoteState);
+    } finally {
+      applying = false;
+    }
+    writeLocal(SYNC_OWNER_KEY, me);
 
-    // Settings: the later change, key by key.
-    const mine = localSettings(readLocal, lastSynced(), Date.now());
+    // Settings: the later change, key by key; the account's on a first sync.
+    const last = switched ? null : lastSynced();
+    const mine = localSettings(
+      readLocal,
+      last,
+      Date.now(),
+      readMap(SETTINGS_EDITED_KEY) ?? {},
+    );
     const theirs = readSettingsMap(remote.settings);
-    const merged = mergeSettings(mine, theirs);
-    applySettings(merged, mine);
+    const merged = syncedSettings(mine, theirs, last === null);
+    applying = true;
+    try {
+      applySettings(merged, mine);
+    } finally {
+      applying = false;
+    }
+    writeLocal(SETTINGS_EDITED_KEY, "{}");
 
     const here = serialize(getProgress());
     if (
@@ -178,6 +241,9 @@ async function syncOnce(): Promise<void> {
     }
     if (pushed.data === -1) {
       restUntil = Date.now() + BACK_OFF_MS;
+      // Try again when the window has passed, whatever happens meanwhile.
+      clearTimeout(retry);
+      retry = setTimeout(() => void syncNow(), BACK_OFF_MS + 1_000);
       return setStatus({
         state: "refused",
         message: REFUSAL_MESSAGE["too-often"],
@@ -227,10 +293,15 @@ export function syncNow(): Promise<void> {
  */
 export function startSync(): () => void {
   let timer: ReturnType<typeof setTimeout> | undefined;
+  // A save already waiting isn't pushed back: a page that writes progress
+  // every few seconds (listening time) would otherwise never save. It reads
+  // what's here when it runs, so later changes go with it.
   const later = () => {
-    if (applying) return;
-    clearTimeout(timer);
-    timer = setTimeout(() => void syncNow(), DEBOUNCE_MS);
+    if (applying || timer !== undefined) return;
+    timer = setTimeout(() => {
+      timer = undefined;
+      void syncNow();
+    }, DEBOUNCE_MS);
   };
   const onVisibility = () => {
     if (document.visibilityState === "hidden") {
@@ -242,13 +313,28 @@ export function startSync(): () => void {
     } else void syncNow();
   };
   const onOnline = () => void syncNow();
+  // A setting changed here (or, by the storage event, in another tab):
+  // stamp it now, so it carries the time it was made, then save.
+  const onSetting = () => {
+    if (applying) return;
+    noteSettingsEdit();
+    later();
+  };
+  const onStorage = (e: StorageEvent) => {
+    if (e.key && (SYNCED_SETTINGS as readonly string[]).includes(e.key))
+      onSetting();
+  };
   const unsubscribe = subscribeProgress(later);
   document.addEventListener("visibilitychange", onVisibility);
   window.addEventListener("online", onOnline);
+  window.addEventListener("storage", onStorage);
+  for (const e of SETTINGS_EVENTS) window.addEventListener(e, onSetting);
   let stopAuth = () => {};
   void supabase().then((sb) => {
     const { data } = sb.auth.onAuthStateChange((event) => {
-      if (event === "SIGNED_IN") void syncNow();
+      // Out of the callback: supabase-js holds its auth lock while it runs,
+      // and the sync's getSession would wait on it for ever.
+      if (event === "SIGNED_IN") setTimeout(() => void syncNow(), 0);
       if (event === "SIGNED_OUT") setStatus({ state: "off" });
     });
     stopAuth = () => data.subscription.unsubscribe();
@@ -256,9 +342,12 @@ export function startSync(): () => void {
   void syncNow();
   return () => {
     clearTimeout(timer);
+    clearTimeout(retry);
     unsubscribe();
     document.removeEventListener("visibilitychange", onVisibility);
     window.removeEventListener("online", onOnline);
+    window.removeEventListener("storage", onStorage);
+    for (const e of SETTINGS_EVENTS) window.removeEventListener(e, onSetting);
     stopAuth();
   };
 }

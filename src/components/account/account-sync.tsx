@@ -21,14 +21,26 @@ function signedInHere(): boolean {
 
 export function AccountSync() {
   useEffect(() => {
-    if (!accountsOn || !signedInHere()) return;
+    if (!accountsOn) return;
     let stop: (() => void) | undefined;
     let live = true;
-    void import("@/lib/account/sync").then((m) => {
-      if (live) stop = m.startSync();
-    });
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      void import("@/lib/account/sync").then((m) => {
+        if (live) stop = m.startSync();
+      });
+    };
+    // Signed in from another tab (an email link opened there): start here too.
+    const onStorage = (e: StorageEvent) => {
+      if (e.key === SESSION_KEY && e.newValue !== null) start();
+    };
+    if (signedInHere()) start();
+    else window.addEventListener("storage", onStorage);
     return () => {
       live = false;
+      window.removeEventListener("storage", onStorage);
       stop?.();
     };
   }, []);

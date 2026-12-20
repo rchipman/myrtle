@@ -4,6 +4,8 @@ import {
   joinJournal,
   localSettings,
   mergeSettings,
+  noteEdits,
+  syncedSettings,
   readSettingsMap,
   refusalOf,
   splitJournal,
@@ -103,6 +105,40 @@ describe("settings", () => {
     expect(here).toEqual({ "myrtle-theme": { v: "parchment", at: 0 } });
     const account = { "myrtle-theme": { v: "ink", at: 3 } };
     expect(mergeSettings(here, account)).toEqual(account);
+  });
+
+  it("lets the account win outright on a first sync, even at the same time", () => {
+    const here = { "myrtle-theme": { v: "parchment", at: 0 } };
+    const account = { "myrtle-theme": { v: "ink", at: 0 } };
+    expect(syncedSettings(here, account, true)).toEqual(account);
+    expect(
+      syncedSettings({ "myrtle-reading": { v: "{}", at: 0 } }, {}, true),
+    ).toEqual({
+      "myrtle-reading": { v: "{}", at: 0 },
+    });
+  });
+
+  it("keeps the time a setting was changed, through an offline stretch", () => {
+    const last = { "myrtle-theme": { v: "parchment", at: 1 } };
+    let value = "ink";
+    const read = (k: string) => (k === "myrtle-theme" ? value : null);
+    // Changed at 10, offline; noted again at 20 with no new change.
+    let edited = noteEdits(read, last, {}, 10);
+    edited = noteEdits(read, last, edited, 20);
+    expect(edited).toEqual({ "myrtle-theme": { v: "ink", at: 10 } });
+    // Back online at 50: the change still says 10, so another device's
+    // change at 30 wins.
+    const mine = localSettings(read, last, 50, edited);
+    expect(mine["myrtle-theme"]).toEqual({ v: "ink", at: 10 });
+    expect(
+      syncedSettings(
+        mine,
+        { "myrtle-theme": { v: "parchment", at: 30 } },
+        false,
+      )["myrtle-theme"].v,
+    ).toBe("parchment");
+    value = "parchment";
+    expect(noteEdits(read, last, edited, 60)).toEqual({});
   });
 
   it("merges key by key, the later change winning, in either order", () => {

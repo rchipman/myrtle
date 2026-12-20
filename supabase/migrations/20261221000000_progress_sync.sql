@@ -198,7 +198,7 @@ begin
      and (cur.doc->>'v')::numeric > (doc->>'v')::numeric then
     raise exception 'myrtle:newer' using errcode = 'P0001';
   end if;
-  if cur.rev <> base_rev then
+  if base_rev is null or cur.rev is distinct from base_rev then
     raise exception 'myrtle:stale' using errcode = 'P0001';
   end if;
 

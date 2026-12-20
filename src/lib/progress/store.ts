@@ -691,15 +691,31 @@ export function syncProgress(incoming: ProgressState): boolean {
  */
 export type UndoOutcome = "undone" | "none" | "changed" | "not-saved";
 
-/** Puts back the progress from before the last import. */
+/**
+ * Puts back the progress from before the last import, in a new reset
+ * generation (as Replace does), so a sync that already carried the import to
+ * the reader's account can't merge it back in (account-sync).
+ */
 export function undoImport(): UndoOutcome {
   if (!hasWindow()) return "none";
   const backup = readBackup();
   if (!backup) return "none";
-  if (work(getProgress()) !== backup.after) return "changed";
-  if (!write(parseStored(backup.before).state)) return "not-saved";
+  const here = getProgress();
+  if (work(here) !== backup.after) return "changed";
+  const before = parseStored(backup.before).state;
+  if (!write(replacedBy(here, before, Date.now()))) return "not-saved";
   clearBackup();
   return "undone";
+}
+
+/**
+ * Takes the account's copy as this browser's progress, merging nothing in:
+ * for when another account signs in on a browser whose progress belonged to
+ * the last one (account-sync), which keeps a copy of it first.
+ */
+export function takeAccountCopy(incoming: ProgressState): boolean {
+  if (!hasWindow()) return false;
+  return write(normalize(incoming));
 }
 
 /** Everything this browser has stored, as a downloadable JSON file's text. */

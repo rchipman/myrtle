@@ -92,7 +92,14 @@ export function AccountPanel() {
             busy={busy}
             sync={sync}
             onSignOut={() =>
-              void run(signOut, "You're signed out on this browser.")
+              void run(async () => {
+                // Save what's here to the account first, so nothing waits
+                // on this browser for a reader who signs in next.
+                await import("@/lib/account/sync")
+                  .then((m) => m.syncNow())
+                  .catch(() => {});
+                return signOut();
+              }, "You're signed out on this browser.")
             }
             onDelete={() =>
               run(

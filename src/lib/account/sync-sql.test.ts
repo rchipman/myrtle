@@ -210,6 +210,21 @@ describe("the progress table", () => {
     expect(all.rows[0].t).not.toMatch(/Whither|oath/);
   });
 
+  it("refuses a write that names no revision", async () => {
+    await sync(A, withReflection(EMPTY_PROGRESS, "aaaaaaaaaaaa", 1, "kept"));
+    const doc = JSON.parse(serialize(EMPTY_PROGRESS));
+    expect(
+      await refusal(
+        as(
+          A,
+          "select public.push_progress(null, $1::jsonb, '{}'::jsonb, '{}'::jsonb) as out",
+          [JSON.stringify(doc)],
+        ),
+      ),
+    ).toBe("stale");
+    expect((await pull(A)).journal).toEqual({ "reflections/0": "kept" });
+  });
+
   it("refuses a doc that still carries journal text", async () => {
     const s = withReflection(EMPTY_PROGRESS, "aaaaaaaaaaaa", 1, "in the clear");
     expect(await refusal(push(A, 0, JSON.parse(serialize(s))))).toBe("bad");

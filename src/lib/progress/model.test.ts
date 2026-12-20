@@ -23,6 +23,7 @@ import {
   progressIsSaved,
   replaceProgress,
   undoImport,
+  syncProgress,
   getProgress,
   markChapter,
   markSeen,
@@ -651,9 +652,23 @@ describe("import, undo and a full store", () => {
     expect(getProgress().answers).toHaveLength(0);
     expect(data.has(IMPORT_BACKUP_KEY)).toBe(true);
     expect(undoImport()).toBe("undone");
-    expect(getProgress()).toEqual(before);
+    const after = getProgress();
+    expect(after.answers.map((a) => a.id)).toEqual(
+      before.answers.map((a) => a.id),
+    );
+    expect(after.reads).toHaveLength(0);
     expect(data.has(IMPORT_BACKUP_KEY)).toBe(false);
     expect(undoImport()).toBe("none");
+  });
+  it("Undo import outranks a copy that already carried the import (account-sync)", () => {
+    recordQuizAnswer({ ...ANSWER, at: 5000 });
+    combineProgress({ ...EMPTY_PROGRESS, reads: [READ] });
+    // The account now holds the combined copy, as a sync would leave it.
+    const synced = getProgress();
+    expect(undoImport()).toBe("undone");
+    syncProgress(synced);
+    expect(getProgress().reads).toHaveLength(0);
+    expect(getProgress().answers).toHaveLength(1);
   });
   it("still undoes after an award the import earned is marked seen", () => {
     replaceProgress({ ...EMPTY_PROGRESS, reads: [READ] });

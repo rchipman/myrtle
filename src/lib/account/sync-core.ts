@@ -100,6 +100,15 @@ export const SYNCED_SETTINGS = [
 
 /** Where this device keeps the settings as it last synced them. */
 export const SETTINGS_SYNCED_KEY = "myrtle-settings-synced";
+/** When each setting last changed here, until it reaches the account. */
+export const SETTINGS_EDITED_KEY = "myrtle-settings-edited";
+/** Whose account this browser's progress was last synced with. */
+export const SYNC_OWNER_KEY = "myrtle-sync-owner";
+/**
+ * The progress this browser held when another account signed in: kept, not
+ * merged into the new account, so it can be recovered by hand.
+ */
+export const OTHER_ACCOUNT_KEY = "myrtle-progress-other-account";
 
 export type SettingsMap = Record<string, { v: string; at: number }>;
 
@@ -166,6 +175,7 @@ export function localSettings(
   read: (key: string) => string | null,
   last: SettingsMap | null,
   now: number,
+  edited: SettingsMap = {},
 ): SettingsMap {
   const out: SettingsMap = {};
   const at = last ? now : 0;
@@ -174,9 +184,50 @@ export function localSettings(
     const before = last?.[key];
     if (raw === null && !before) continue;
     const v = raw === null ? "" : forSync(key, raw);
-    out[key] = before?.v === v ? before : { v, at };
+    // When it changed here, if this page saw it change (noteEdits); a change
+    // made offline keeps its own time, not the time it reached the account.
+    out[key] =
+      before?.v === v
+        ? before
+        : last && edited[key]?.v === v
+          ? edited[key]
+          : { v, at };
   }
   return out;
+}
+
+/**
+ * The edit times this device has seen, with every setting that now differs
+ * from both the last sync and the last noted edit stamped `now`. Kept until
+ * the next sync, so an edit made offline keeps the time it was made.
+ */
+export function noteEdits(
+  read: (key: string) => string | null,
+  last: SettingsMap | null,
+  edited: SettingsMap,
+  now: number,
+): SettingsMap {
+  const out: SettingsMap = {};
+  for (const key of SYNCED_SETTINGS) {
+    const raw = read(key);
+    const v = raw === null ? "" : forSync(key, raw);
+    if (last?.[key]?.v === v || (raw === null && !last?.[key])) continue;
+    out[key] = edited[key]?.v === v ? edited[key] : { v, at: now };
+  }
+  return out;
+}
+
+/**
+ * The settings after a sync. On this device's first sync the account's win
+ * outright and only what it lacks comes from here, so a new device's
+ * defaults never replace the reader's choices; after that, `mergeSettings`.
+ */
+export function syncedSettings(
+  mine: SettingsMap,
+  theirs: SettingsMap,
+  first: boolean,
+): SettingsMap {
+  return first ? { ...mine, ...theirs } : mergeSettings(mine, theirs);
 }
 
 /** Key by key, the later change; a tie goes to the larger value, so either order agrees. */

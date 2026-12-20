@@ -130,7 +130,11 @@ characters, 100,000 records per list, nothing dated more than a day ahead, a
 record's day within the time zones of its time, an answer's choice at most 50
 and a review's right at most its total. The caller then chooses
 `combineProgress` (merge, nothing lost) or `replaceProgress` (this browser
-becomes the file, in a new generation).
+becomes the file, in a new generation). `undoImport` puts the copy from
+before back in a new generation too, so a sync that already carried the
+import to the account cannot merge it back. `takeAccountCopy` writes the
+account's copy as it is, for account sync when another reader signs in on
+this browser (`src/lib/account/sync.ts`).
 
 ## Tests
 
