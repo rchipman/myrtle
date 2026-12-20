@@ -580,6 +580,15 @@ function readValue(v: Record<string, unknown>, strict: boolean): Parsed {
       list(LISTS[name] as z.ZodMiniType<unknown>, v[name]),
     ]),
   ) as unknown as Pick<ProgressState, ListName>;
+  if (
+    strict &&
+    lists.chapters.some((c) =>
+      [...Object.values(c.ways ?? {}), ...(c.cut ? [c.cut] : [])].some(
+        (at) => afterStamp(at as Stamp, stampOf(c)) > 0,
+      ),
+    )
+  )
+    ok = false;
   const seen = keepValidSeen(v.seen);
   if (seen.dropped) {
     dropped = true;
@@ -796,23 +805,27 @@ export function normalize(s: ProgressState): ProgressState {
   >();
   for (const c of ready("chapters")) {
     const t = trail.get(chapterKey(c)) ?? { ways: {} };
+    // A record's history can't be later than the record itself (a forged
+    // file, or a parent brought back from a wrong clock): held to its stamp.
+    const self = stampOf(c);
+    const held = (at: Stamp) => (afterStamp(at, self) > 0 ? self : at);
     const own =
       c.ways ??
-      (c.read
-        ? Object.fromEntries((c.how ?? []).map((w) => [w, stampOf(c)]))
-        : {});
+      (c.read ? Object.fromEntries((c.how ?? []).map((w) => [w, self])) : {});
     for (const [w, at] of Object.entries(own) as [ChapterWay, Stamp][])
-      t.ways[w] = laterStamp(t.ways[w], at);
-    t.cut = laterStamp(t.cut, c.read ? c.cut : laterStamp(c.cut, stampOf(c)));
+      t.ways[w] = laterStamp(t.ways[w], held(at));
+    const cut = c.cut && held(c.cut);
+    t.cut = laterStamp(t.cut, c.read ? cut : laterStamp(cut, self));
     trail.set(chapterKey(c), t);
   }
   const chapters = keepOne(ready("chapters"), chapterKey, chapterWins).map(
     (c) => {
       const { ways, cut } = trail.get(chapterKey(c))!;
+      // Keys in a fixed order, so equal states serialize equally.
       const live = Object.fromEntries(
-        Object.entries(ways).filter(
-          ([, at]) => !cut || afterStamp(at, cut) > 0,
-        ),
+        Object.entries(ways)
+          .filter(([, at]) => !cut || afterStamp(at, cut) > 0)
+          .sort(([x], [y]) => (x < y ? -1 : 1)),
       ) as Partial<Record<ChapterWay, Stamp>>;
       const how = (Object.keys(live) as ChapterWay[]).sort();
       const { how: _how, ways: _ways, cut: _cut, ...rest } = c;

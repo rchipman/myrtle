@@ -542,4 +542,61 @@ describe("Codex on 233793c9", () => {
     const a = normalize({ ...EMPTY_PROGRESS, extra: { prayers: list } });
     expect(mergeProgress(a, a).extra?.prayers).toEqual(list);
   });
+
+  it("writes a chapter's ways the same whichever copy came first", () => {
+    const ch = { book: "ruth", chapter: 3, day: "2026-12-20", read: true };
+    const a = normalize({
+      ...EMPTY_PROGRESS,
+      chapters: [{ ...ch, id: "chapread01", seq: 1, how: ["read"], at: T }],
+    });
+    const b = normalize({
+      ...EMPTY_PROGRESS,
+      chapters: [
+        { ...ch, id: "chaplisten", seq: 2, how: ["listened"], at: T + 1 },
+      ],
+    });
+    const ab = mergeProgress(a, b);
+    expect(serialize(ab)).toBe(serialize(mergeProgress(b, a)));
+    expect(serialize(parseStored(serialize(ab)).state)).toBe(serialize(ab));
+    expect(ab.chapters[0].how).toEqual(["listened", "read"]);
+  });
+
+  it("won't let a chapter's history run ahead of the chapter", () => {
+    const ch = { book: "ruth", chapter: 4, day: "2026-12-20" };
+    const forged = {
+      ...ch,
+      id: "chapforged",
+      seq: 1,
+      read: false,
+      at: T,
+      cut: [1_000_000, 0],
+    };
+    const file = JSON.stringify({
+      kind: "myrtle-progress",
+      progress: { ...normalize({ ...EMPTY_PROGRESS }), chapters: [forged] },
+    });
+    expect(parseImportFile(file, T).ok).toBe(false);
+    // Read from storage, the cut is held to the chapter's own stamp, so a
+    // later read still counts its way.
+    const stored = parseStored(
+      JSON.stringify({
+        ...normalize({ ...EMPTY_PROGRESS }),
+        chapters: [forged],
+      }),
+    ).state;
+    const later = normalize({
+      ...EMPTY_PROGRESS,
+      chapters: [
+        {
+          ...ch,
+          id: "chaplater1",
+          seq: 2,
+          read: true,
+          how: ["listened"],
+          at: T + 1,
+        },
+      ],
+    });
+    expect(mergeProgress(stored, later).chapters[0].how).toEqual(["listened"]);
+  });
 });
