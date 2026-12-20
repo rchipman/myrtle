@@ -61,9 +61,10 @@ function Row({
     <div className="py-1.5">
       {/* A label never wraps beside its control: when both can't fit on
           one line, the control moves under the label, still on the right
-          (settings-phone-tidy). */}
+          (settings-phone-tidy). A label wider than the whole row (a very
+          large text size) still wraps on its own line. */}
       <div className="flex min-h-11 flex-wrap items-center justify-between gap-x-3 gap-y-1">
-        <span id={`${id}-l`} className="whitespace-nowrap">
+        <span id={`${id}-l`} className="max-w-full basis-[max-content]">
           {label}
         </span>
         <div className="ml-auto flex shrink-0">{children}</div>
