@@ -315,6 +315,12 @@ export function StopNarrator({
     startNow.current = start;
   });
 
+  // the step's end reads the page as it is then: a checkpoint's questions
+  // are known only once its step shows
+  const nextStepRef = useRef(() => {});
+  useEffect(() => {
+    nextStepRef.current = nextStep;
+  });
   function nextStep() {
     const id = stepIds[index];
     // the Scholar answers the questions before going on
@@ -331,7 +337,7 @@ export function StopNarrator({
     if (!playing) return;
     const p = parts[part];
     if (!p) {
-      const t = window.setTimeout(nextStep, GAP_MS);
+      const t = window.setTimeout(() => nextStepRef.current(), GAP_MS);
       return () => window.clearTimeout(t);
     }
     const from = intoRef.current;
@@ -413,12 +419,15 @@ export function StopNarrator({
   // quiz taken again): the voice stops at the step's end, and Play goes on
   // from there once it is earned again
   const shownParts = parts.length;
+  const shownBefore = useRef(shownParts);
   useEffect(() => {
-    if (part <= shownParts) return;
-    /* eslint-disable react-hooks/set-state-in-effect -- following the page */
+    const was = shownBefore.current;
+    shownBefore.current = shownParts;
+    // fewer parts than before, and the player was among those gone
+    if (shownParts >= was || part < shownParts) return;
     setPlaying(false);
     setPart(shownParts);
-    /* eslint-enable react-hooks/set-state-in-effect */
+    setInto(0);
     intoRef.current = 0;
     // only when the parts shown change under it
     // eslint-disable-next-line react-hooks/exhaustive-deps
