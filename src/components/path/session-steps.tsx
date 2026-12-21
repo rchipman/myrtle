@@ -301,6 +301,14 @@ export function SessionSteps({
     );
   }
   const list = { parts, index, at: slideAt, pick };
+  /** The first step at its first slide: a Play from the board starts the
+   * stop over, even on a page kept from an earlier visit. */
+  function toTop() {
+    if (index !== 0) go(0);
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => sendFlowTo(sections.current[0], 0)),
+    );
+  }
 
   // the last part of the step shown: one count a visit
   const counted = useRef(false);
@@ -440,6 +448,7 @@ export function SessionSteps({
                     stepIds={steps.map((st) => st.id)}
                     index={index}
                     go={go}
+                    toTop={toTop}
                     flow={flow}
                     turn={turn}
                     seek={seek}

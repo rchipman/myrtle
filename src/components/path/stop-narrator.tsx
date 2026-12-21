@@ -63,6 +63,7 @@ export function StopNarrator({
   stepIds,
   index,
   go,
+  toTop,
   flow,
   turn,
   seek,
@@ -79,6 +80,8 @@ export function StopNarrator({
   stepIds: string[];
   index: number;
   go: (i: number) => void;
+  /** To the first step's first slide (a Play from the board). */
+  toTop: () => void;
   /** The sequence inside the step showing (an idea's cards). */
   flow: FlowSnapshot | null;
   turn: (dir: 1 | -1) => void;
@@ -239,6 +242,7 @@ export function StopNarrator({
   // even on a page Next kept from an earlier visit, left mid-way.
   // (kept until it plays: a development double-run must not lose it)
   const listening = useRef(false);
+  const seekDone = useRef<number | undefined>(undefined);
   useEffect(() => {
     if (!listening.current && takeListen(session)) {
       listening.current = true;
@@ -247,7 +251,9 @@ export function StopNarrator({
       setPart(0);
       setInto(0);
       intoRef.current = 0;
-      if (index !== 0) go(0);
+      toTop();
+      // a part picked from the list on the earlier visit is done with
+      seekDone.current = seek?.n;
     }
     if (!listening.current) return;
     const t = window.setTimeout(
@@ -615,7 +621,7 @@ export function StopNarrator({
   // (a reading's lead-in, else the step's start), so it never reads a slide
   // left behind
   useEffect(() => {
-    if (!seek) return;
+    if (!seek || seek.n === seekDone.current) return;
     const at = seek.name
       ? partsOf(seek.step).findIndex(
           (p) =>
