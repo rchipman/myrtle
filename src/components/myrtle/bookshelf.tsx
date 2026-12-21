@@ -252,7 +252,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
             ))}
           </div>
         </div>
-        <div className="pointer-events-none absolute inset-y-0 -right-2 hidden items-center sm:flex">
+        <div className="pointer-events-none absolute inset-y-0 -right-2 z-10 hidden items-center sm:flex">
           {!edges.end && (
             <button
               type="button"
@@ -264,7 +264,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
             </button>
           )}
         </div>
-        <div className="pointer-events-none absolute inset-y-0 -left-2 hidden items-center sm:flex">
+        <div className="pointer-events-none absolute inset-y-0 -left-2 z-10 hidden items-center sm:flex">
           {!edges.start && (
             <button
               type="button"
