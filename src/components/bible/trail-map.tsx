@@ -519,14 +519,15 @@ export function TrailMap({
     });
   }, [step, full]);
   const chain = (
-    <ol
-      ref={list}
-      className="relative space-y-(--space-4) px-4 py-4 before:absolute before:top-8 before:bottom-8 before:left-[39px] before:w-0.5 before:bg-gilt/40"
-    >
+    <ol ref={list} className="space-y-(--space-4) px-4 py-4">
       {stops.map((t, i) => {
         const on = i === step;
         return (
-          <li key={`${t.key}-${t.from}`} data-step={i} className="relative">
+          <li
+            key={`${t.key}-${t.from}`}
+            data-step={i}
+            className="relative not-last:before:absolute not-last:before:top-12 not-last:before:-bottom-(--space-4) not-last:before:left-[23px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
+          >
             <button
               type="button"
               onClick={() => go(i)}

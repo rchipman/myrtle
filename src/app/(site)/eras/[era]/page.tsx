@@ -321,9 +321,12 @@ export default async function EraDoorPage({
               <SectionHeading id="story-title" title="How it unfolds" />
               {/* A medallion timeline, as "How the Bible came to be" on
                   the Read page (Rob, 2026-12-08). */}
-              <ol className="relative mt-(--space-4) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[27px] before:w-0.5 before:bg-gilt/40">
+              <ol className="mt-(--space-4) space-y-(--space-5)">
                 {door.story.map((s) => (
-                  <li key={s.id} className="relative flex gap-(--space-4)">
+                  <li
+                    key={s.id}
+                    className="relative flex gap-(--space-4) not-last:before:absolute not-last:before:top-14 not-last:before:-bottom-(--space-5) not-last:before:left-[27px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
+                  >
                     <RoundPic
                       src={s.image?.src}
                       focus={s.image?.focus}

@@ -396,14 +396,14 @@ export default async function BookOverviewPage({
                   <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium">
                     {part.title}
                   </h3>
-                  <ol className="relative mt-(--space-4) space-y-(--space-4) before:absolute before:top-2 before:bottom-2 before:left-[23px] before:w-0.5 before:bg-gilt/40">
+                  <ol className="mt-(--space-4) space-y-(--space-4)">
                     {part.stories.map((s) => {
                       const pic = pictureOf(s.id);
                       return (
                         <li
                           key={s.id}
                           id={`idea-${s.id}`}
-                          className="relative flex scroll-mt-28 gap-(--space-4)"
+                          className="relative flex scroll-mt-28 gap-(--space-4) not-last:before:absolute not-last:before:top-12 not-last:before:-bottom-(--space-4) not-last:before:left-[23px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
                         >
                           <RoundPic
                             src={pic?.src}
