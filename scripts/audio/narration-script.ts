@@ -43,11 +43,11 @@ const stepName = (id: string) =>
     (_, a, b, n) => `${a.toUpperCase()}${b} ${n}`,
   );
 
-/** Steps in the order the stop shows them: where, see it, each read and
- * its check, reflect. */
+/** Steps in the order the stop shows them (path/[session]/page.tsx): where,
+ * each read and its check, see it, reflect. */
 const rank = (id: string) => {
   if (id === "where") return 0;
-  if (id === "see-it") return 1;
+  if (id === "see-it") return 999;
   const m = /^(read|check)-(\d+)$/.exec(id);
   if (m) return 2 + Number(m[2]) * 2 + (m[1] === "check" ? 1 : 0);
   return id === "reflect" ? 1000 : 1001;
@@ -112,7 +112,14 @@ road.forEach((session, i) => {
       "",
       side ? `# Side stop: ${s.title}` : `# Stop ${n}: ${s.title}`,
     );
-    if (!script) {
+    // a partial manifest still gives every stop a script (Reflect's
+    // pause), so a stop counts as voiced only with a clip in it
+    if (
+      !script ||
+      !Object.values(script)
+        .flat()
+        .some((p) => p.kind === "clip")
+    ) {
       out.push("", "(no narration voiced yet)");
       missing++;
       continue;
