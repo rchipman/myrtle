@@ -90,12 +90,15 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         `[popovertarget="${pop.id}"]`,
       );
       if (!btn) return;
+      // where the opener and the room above it were at the last fit
+      let spot = "";
       const fit = () => {
         pop.style.maxHeight = "";
         // the popover's own cap (its max-h class), and its height uncapped by the screen
         const cap = parseFloat(getComputedStyle(pop).maxHeight) || Infinity;
         const b = btn.getBoundingClientRect();
-        room = clearOf(b, clear, side, gap);
+        const room = clearOf(b, clear, side, gap);
+        spot = `${b.left} ${b.top} ${room}`;
         const at = placeBeside(b, pop.offsetWidth, pop.offsetHeight, {
           side,
           align,
@@ -113,13 +116,14 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       // and as what it keeps clear of comes, goes, rises in or grows (a
       // caption mounting, sliding up, a longer one), which no observer sees
       // when it moves by transform: looked at each frame while open, refit
-      // only when the room it leaves changes (a refit resets the scroll)
+      // only when the room it leaves or the opener moves (a refit resets the
+      // scroll)
       let raf = 0;
-      let room: number | undefined;
       const track = () => {
         raf = requestAnimationFrame(track);
-        const now = clearOf(btn.getBoundingClientRect(), clear, side, gap);
-        if (now !== room) fit();
+        const b = btn.getBoundingClientRect();
+        const now = `${b.left} ${b.top} ${clearOf(b, clear, side, gap)}`;
+        if (now !== spot) fit();
       };
       fit();
       if (clear) raf = requestAnimationFrame(track);
