@@ -167,6 +167,20 @@ function PartsList({
 export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
   const [open, setOpen] = useState(true);
   const listId = useId();
+  // a fade at the foot only while more of the list lies below
+  const scroll = useRef<HTMLDivElement>(null);
+  const [more, setMore] = useState(false);
+  const measure = () => {
+    const el = scroll.current;
+    if (el) setMore(el.scrollTop + el.clientHeight < el.scrollHeight - 4);
+  };
+  useEffect(() => {
+    const el = scroll.current;
+    if (!el) return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [open]);
   useEffect(() => {
     try {
       // eslint-disable-next-line react-hooks/set-state-in-effect -- the reader's choice, kept for the visit
@@ -215,9 +229,12 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
         </button>
       </div>
       <div
+        ref={scroll}
+        onScroll={measure}
+        data-more={more || undefined}
         id={listId}
         hidden={!open}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain mask-b-from-90% px-3 pt-2 pb-6"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain data-more:mask-b-from-90% px-3 pt-2 pb-6"
       >
         <PartsList {...props} />
       </div>
