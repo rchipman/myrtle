@@ -167,6 +167,8 @@ describe("several words past a cut clip's end", () => {
 describe("every voicing download goes through voicedClip", () => {
   // a script that asks Gemini for speech (a speechConfig, or a TTS model)
   const voices = /speechConfig|-tts\b/;
+  // the ledger names the model of past runs but voices nothing
+  const notVoicing = new Set(["scripts/audio/voicing-ledger.mjs"]);
   const scripts = (dir: string): string[] =>
     readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
       e.isDirectory()
@@ -179,8 +181,8 @@ describe("every voicing download goes through voicedClip", () => {
     );
 
   it("so no clip is kept with the model's static still on it", () => {
-    const voicing = scripts("scripts").filter((f) =>
-      voices.test(readFileSync(f, "utf8")),
+    const voicing = scripts("scripts").filter(
+      (f) => !notVoicing.has(f) && voices.test(readFileSync(f, "utf8")),
     );
     // narrate.mjs voices the paths; a new voicing script joins this list
     expect(voicing).toContain("scripts/audio/narrate.mjs");
@@ -188,6 +190,16 @@ describe("every voicing download goes through voicedClip", () => {
       (f) => !/\bvoicedClip\(/.test(readFileSync(f, "utf8")),
     );
     expect(skips).toEqual([]);
+  });
+
+  it("and adds its run to the voicing ledger (voicing-usage-ledger)", () => {
+    const voicing = scripts("scripts").filter(
+      (f) => !notVoicing.has(f) && voices.test(readFileSync(f, "utf8")),
+    );
+    const unledgered = voicing.filter(
+      (f) => !/\bappendRun\(/.test(readFileSync(f, "utf8")),
+    );
+    expect(unledgered).toEqual([]);
   });
 
   it.skipIf(!hasFfmpeg())("shapes, cuts the static and encodes", () => {

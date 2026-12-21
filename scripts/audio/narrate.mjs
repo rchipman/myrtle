@@ -13,7 +13,10 @@
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
 //   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>]
-//   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID> [--only <key prefix>]
+//   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID> --for <item> [--only <key prefix>] [--why "reason"]
+//   (--for names the status item the run is for; --why says why clips with
+//   unchanged words are voiced again. Each fetch adds its line to
+//   data/audio/voicing-ledger.jsonl: npm run audio:ledger)
 //   then: <venv>/bin/python -I scripts/audio/align-narration.py <path>
 //   (trims the spoken lead off each clip and times every word)
 //
@@ -35,6 +38,13 @@ import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { tooLong, voicedClip } from "./narration-clip.mjs";
+import {
+  AUDIO_TOKENS_PER_SEC,
+  USD_PER_SEC,
+  appendRun,
+  replacedWhy,
+  runLine,
+} from "./voicing-ledger.mjs";
 import { misread, spoken } from "./spoken.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
@@ -48,12 +58,10 @@ const VOICE = "Sulafat";
 // is spoken too, under a second and then a pause, so scripts/audio/
 // align-narration.py trims every clip just before its first word.
 const LEAD = "Say warmly: ";
-// ~2.5 words a second spoken (for the cost; narration-clip.mjs judges each
-// clip at 2.6); 25 audio tokens a second; Batch at $4.50/M (half the $9/M
-// list price through 2026-12-31).
+// ~2.5 words a second spoken (for the estimate; narration-clip.mjs judges
+// each clip at 2.6); the price is the ledger's (voicing-ledger.mjs).
 const WORDS_PER_SEC = 2.5;
 const CHUNK = 40;
-const USD_PER_SEC = (25 * 4.5) / 1e6;
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const [cmd, pathId, ...rest] = process.argv.slice(2);
@@ -200,25 +208,60 @@ async function submit() {
     `${names.length} batches, ${ls.length} clips, ~${e.minutes} min, ~$${e.usd.toFixed(2)}`,
   );
   console.log(
-    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${names.join(" ")}`,
+    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${names.join(" ")} --for <item>`,
   );
 }
 
-async function fetchBatches() {
-  const at = rest.indexOf("--only");
-  const only = at < 0 ? null : rest[at + 1];
-  if (
-    at >= 0 &&
-    (!only || only.startsWith("--") || only.startsWith("batches/"))
-  )
-    throw new Error("--only needs a key prefix, e.g. --only at-sinai/welcome");
-  const names = rest.filter((x, i) => at < 0 || (i !== at && i !== at + 1));
-  if (!names.length)
-    throw new Error("fetch needs the batch names submit printed");
-  for (const name of names) await fetchBatch(name, only);
+/** A flag's value (`--for x`), and the args without the flag and its value. */
+function flag(args, name) {
+  const at = args.indexOf(name);
+  if (at < 0) return [null, args];
+  const v = args[at + 1];
+  if (!v || v.startsWith("--") || v.startsWith("batches/"))
+    throw new Error(`${name} needs a value`);
+  return [v, args.filter((x, i) => i !== at && i !== at + 1)];
 }
 
-async function fetchBatch(name, only) {
+async function fetchBatches() {
+  let args = rest;
+  let only, item, why;
+  [only, args] = flag(args, "--only");
+  [item, args] = flag(args, "--for");
+  [why, args] = flag(args, "--why");
+  // every run's cost is kept (voicing-usage-ledger): name what it was for
+  if (!item)
+    throw new Error("fetch needs --for <item>, the status item it voices for");
+  const names = args;
+  if (!names.length)
+    throw new Error("fetch needs the batch names submit printed");
+  const run = { asked: 0, clips: [], replaced: [], inTokens: 0 };
+  try {
+    for (const name of names) await fetchBatch(name, only, why, run);
+  } finally {
+    // written even when a later batch fails: what came back was paid for
+    if (run.clips.length) {
+      const line = appendRun(
+        runLine({
+          item,
+          path: pathId,
+          model: MODEL,
+          voice: VOICE,
+          batches: names,
+          asked: run.asked,
+          clips: run.clips,
+          replaced: run.replaced,
+          inTokens: run.inTokens || null,
+          source: "narrate.mjs",
+        }),
+      );
+      console.log(
+        `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, $${line.usd.toFixed(2)}`,
+      );
+    }
+  }
+}
+
+async function fetchBatch(name, only, because, run) {
   let job;
   for (;;) {
     const res = await fetch(`${API}/${name}`, { headers });
@@ -245,6 +288,7 @@ async function fetchBatch(name, only) {
     const k = r.metadata?.key;
     // --only: take just those clips from the batch again (a clip cut wrong)
     if (only && !k?.startsWith(only)) continue;
+    run.asked++;
     const part = r.response?.candidates?.[0]?.content?.parts?.find(
       (p) => p.inlineData ?? p.inline_data,
     );
@@ -254,11 +298,25 @@ async function fetchBatch(name, only) {
         `${k}: no audio`,
         JSON.stringify(r.error ?? r).slice(0, 200),
       );
+      run.clips.push({ key: k ?? "?", sec: 0, keptSec: null, noAudio: true });
       continue;
     }
     const rate = Number(/rate=(\d+)/.exec(data.mimeType ?? "")?.[1] ?? 24000);
     const pcm = path.join(tmp, "clip.pcm");
-    writeFileSync(pcm, Buffer.from(data.data, "base64"));
+    const raw = Buffer.from(data.data, "base64");
+    writeFileSync(pcm, raw);
+    // what was paid for: the audio tokens Gemini counts, else the PCM's length
+    const usage = r.response?.usageMetadata ?? {};
+    run.inTokens += usage.promptTokenCount ?? 0;
+    const clip = {
+      key: k,
+      sec: usage.candidatesTokenCount
+        ? usage.candidatesTokenCount / AUDIO_TOKENS_PER_SEC
+        : raw.length / 2 / rate,
+      keptSec: null,
+      refused: null,
+    };
+    run.clips.push(clip);
     const file = `${dir}/${k.replace("/", "--")}.mp3`;
     // encoded beside the pcm and judged there: a refused clip never
     // replaces the published one
@@ -290,8 +348,17 @@ async function fetchBatch(name, only) {
       // never saved: it spoke something it wasn't given (its instructions)
       console.error(`${k}: refused, ${why}`);
       refused.push(k);
+      clip.refused = why;
       continue;
     }
+    // the clip it saves over is thrown away (voicing-usage-ledger)
+    if (m[k])
+      run.replaced.push({
+        key: k,
+        sec: m[k].ms / 1000,
+        why: replacedWhy(m[k].text, text, because ?? undefined),
+      });
+    clip.keptSec = ms / 1000;
     mkdirSync(path.dirname(file), { recursive: true });
     copyFileSync(made, file);
     m[k] = {

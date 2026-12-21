@@ -1,0 +1,121 @@
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import {
+  LEDGER,
+  USD_PER_SEC,
+  manifestDiff,
+  readLedger,
+  replacedWhy,
+  runLine,
+  totals,
+  writeReport,
+} from "./voicing-ledger.mjs";
+
+const run = (item: string, over: Record<string, unknown>) =>
+  runLine({
+    date: "2026-12-21T00:00:00Z",
+    item,
+    path: "p",
+    model: "m",
+    voice: "v",
+    batches: [],
+    asked: 0,
+    clips: [],
+    source: "test",
+    ...over,
+  });
+
+describe("voicing ledger", () => {
+  it("records what a run kept, refused and paid for", () => {
+    const l = run("a", {
+      asked: 3,
+      clips: [
+        { key: "s/one", sec: 10, keptSec: 9, refused: null },
+        { key: "s/two", sec: 30, keptSec: null, refused: "too long" },
+        { key: "s/three", sec: 0, keptSec: null, noAudio: true },
+      ],
+    });
+    expect(l).toMatchObject({
+      returned: 2,
+      saved: 1,
+      keys: ["s/one"],
+      refused: [{ key: "s/two", why: "too long" }],
+      noAudio: ["s/three"],
+      audioSec: 40,
+      keptSec: 9,
+      refusedSec: 30,
+    });
+    expect(l.usd).toBeCloseTo(40 * USD_PER_SEC, 6);
+  });
+
+  it("charges a replaced clip to the item that made it", () => {
+    const first = run("a", {
+      clips: [
+        { key: "x", sec: 11, keptSec: 10 },
+        { key: "y", sec: 11, keptSec: 10 },
+      ],
+    });
+    const second = run("b", {
+      clips: [{ key: "x", sec: 11, keptSec: 10 }],
+      replaced: [{ key: "x", sec: 10, why: "rewrite" }],
+    });
+    const t = totals([first, second]);
+    expect(t.byItem.a).toMatchObject({ replaced: 1, replacedSec: 10 });
+    expect(t.byItem.a.keptSec).toBe(10);
+    expect(t.byItem.b).toMatchObject({ replaced: 0, keptSec: 10 });
+    // overall: 33 s paid for, 3 trimmed, 10 thrown, 20 kept
+    expect(t.all).toMatchObject({
+      spentSec: 33,
+      trimmedSec: 3,
+      thrownSec: 10,
+      keptSec: 20,
+    });
+    expect(t.all.keptShare).toBeCloseTo(20 / 33, 3);
+  });
+
+  it("finds voicings in a manifest change: new or re-hashed, not re-cut", () => {
+    const before = {
+      a: { hash: "1", ms: 1000, text: "A" },
+      b: { hash: "2", ms: 2000, text: "B" },
+      c: { hash: "3", ms: 3000, text: "C" },
+    };
+    const after = {
+      a: { hash: "1", ms: 900, text: "A" }, // tail cut: no voicing
+      b: { hash: "9", ms: 2100, text: "B" }, // same words voiced again
+      c: { hash: "8", ms: 3100, text: "C, new" }, // a rewrite
+      d: { hash: "4", ms: 4000, text: "D" }, // new
+    };
+    const d = manifestDiff(before, after);
+    expect(d.voiced.map((v) => v.key)).toEqual(["b", "c", "d"]);
+    expect(d.replaced).toEqual([
+      { key: "b", sec: 2, why: "re-voiced, same words" },
+      { key: "c", sec: 3, why: "rewrite" },
+    ]);
+    expect(replacedWhy("A", "A", "a name")).toBe("a name");
+  });
+
+  it("keeps the report's other words when it writes its section", () => {
+    const dir = mkdtempSync(path.join(os.tmpdir(), "ledger-"));
+    const f = path.join(dir, "r.md");
+    writeFileSync(f, "# Mine\n\nRob's notes.\n");
+    writeReport("first", f);
+    writeReport("second", f);
+    const text = readFileSync(f, "utf8");
+    expect(text).toContain("Rob's notes.");
+    expect(text).toContain("second");
+    expect(text).not.toContain("first");
+    rmSync(dir, { recursive: true, force: true });
+  });
+
+  it("the ledger in git adds up", () => {
+    const lines = readLedger(LEDGER);
+    expect(lines.length).toBeGreaterThan(0);
+    const t = totals(lines);
+    const spent = lines.reduce((a, l) => a + l.usd, 0);
+    expect(t.all.spentUsd).toBeCloseTo(spent, 1);
+    expect(t.all.saved).toBe(lines.reduce((a, l) => a + l.saved, 0));
+    for (const l of lines) expect(l.keys.length).toBe(l.saved);
+  });
+});
