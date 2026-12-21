@@ -63,7 +63,7 @@ export function readLedger(file = LEDGER) {
 /**
  * A run's line, from what the voicing script saw. `clips` is one entry a
  * clip it got back: { key, sec (audio returned), keptSec (null when not
- * kept), refused (why, or null), noAudio }. `replaced` is each published
+ * kept), hash (of what was kept), refused (why, or null), noAudio }. `replaced` is each published
  * clip it saved over: { key, sec, why }.
  */
 export function runLine({
@@ -99,8 +99,12 @@ export function runLine({
       kept.reduce((a, c) => a + c.keptSec, 0),
       1,
     ),
-    // which clips it kept, so a later run's replacing one is charged to it
-    keys: kept.map((c) => c.key),
+    // each clip it kept, its length then and its hash: a later run that
+    // replaces one is charged to this run, and the totals read a clip's
+    // length now (after align-narration.py cut its lead) while it is live
+    kept: Object.fromEntries(
+      kept.map((c) => [c.key, [round(c.keptSec, 2), c.hash ?? null]]),
+    ),
     refusedSec: round(
       refused.reduce((a, c) => a + (c.sec ?? 0), 0),
       1,
@@ -129,10 +133,13 @@ export const replacedWhy = (oldText, newText, because) =>
  * Totals over the ledger, overall, by path and by item. Spent is every
  * second of audio paid for; thrown away is what was refused, plus every
  * kept clip a later run replaced, charged to the item that made it; kept is
- * what is left. Trimmed is the part of a kept clip's audio cut off before it
- * was saved (the spoken lead, the silences, the static).
+ * what is left. Trimmed is the part of a kept clip's audio cut before it
+ * was published (the spoken lead, the silences, the static). `live(path,
+ * key, hash)` gives a clip's length as published now, or null when that
+ * clip is gone (liveSec reads the manifests); a replaced clip's length is
+ * the one its replacing run saw.
  */
-export function totals(lines) {
+export function totals(lines, live = () => null) {
   const blank = () => ({
     runs: 0,
     clips: 0,
@@ -142,14 +149,16 @@ export function totals(lines) {
     spentSec: 0,
     refusedSec: 0,
     replacedSec: 0,
-    trimmedSec: 0,
+    madeSec: 0,
     spentUsd: 0,
     estimates: 0,
   });
   const all = blank();
   const byPath = {};
   const byItem = {};
-  const maker = new Map();
+  // every clip kept: its groups and its length as published
+  const made = [];
+  const current = new Map();
   for (const l of lines) {
     const groups = [
       all,
@@ -163,42 +172,69 @@ export function totals(lines) {
       g.refused += l.refused.length;
       g.spentSec += l.audioSec;
       g.refusedSec += l.refusedSec;
-      g.trimmedSec += l.audioSec - l.refusedSec - l.keptSec;
       g.spentUsd += l.usd;
       if (l.estimate) g.estimates++;
     }
     // a replaced clip was paid for by the run that made it: it counts
     // against that run's item (and the path, the same as this run's)
     for (const r of l.replaced) {
-      const made = maker.get(`${l.path}|${r.key}`) ?? "before the ledger";
-      for (const g of [all, byPath[l.path], (byItem[made] ??= blank())]) {
+      const was = current.get(`${l.path}|${r.key}`);
+      if (was) was.sec = r.sec;
+      const owner = was?.item ?? "before the ledger";
+      for (const g of [all, byPath[l.path], (byItem[owner] ??= blank())]) {
         g.replaced++;
         g.replacedSec += r.sec;
       }
     }
-    for (const k of l.keys ?? []) maker.set(`${l.path}|${k}`, l.item);
+    for (const [key, [sec, hash]] of Object.entries(l.kept ?? {})) {
+      const clip = {
+        item: l.item,
+        groups,
+        sec: live(l.path, key, hash) ?? sec,
+      };
+      made.push(clip);
+      current.set(`${l.path}|${key}`, clip);
+    }
   }
-  const finish = (g) => {
+  for (const c of made) for (const g of c.groups) g.madeSec += c.sec;
+  const finish = ({ madeSec, ...g }) => {
     const thrownSec = g.refusedSec + g.replacedSec;
+    const keptSec = madeSec - g.replacedSec;
     return {
       ...g,
       spentSec: round(g.spentSec, 1),
       refusedSec: round(g.refusedSec, 1),
       replacedSec: round(g.replacedSec, 1),
-      trimmedSec: round(g.trimmedSec, 1),
+      trimmedSec: round(g.spentSec - g.refusedSec - madeSec, 1),
       spentUsd: round(g.spentUsd, 2),
       thrownSec: round(thrownSec, 1),
       thrownUsd: round(usd(thrownSec), 2),
-      keptSec: round(g.spentSec - g.trimmedSec - thrownSec, 1),
-      keptShare: g.spentSec
-        ? round((g.spentSec - g.trimmedSec - thrownSec) / g.spentSec, 3)
-        : 0,
+      keptSec: round(keptSec, 1),
+      keptShare: g.spentSec ? round(keptSec / g.spentSec, 3) : 0,
     };
   };
   const map = (o) =>
     Object.fromEntries(Object.entries(o).map(([k, g]) => [k, finish(g)]));
   return { all: finish(all), byPath: map(byPath), byItem: map(byItem) };
 }
+
+/**
+ * A clip's length as published now, from its manifest, or null when the
+ * clip with that hash is gone. The names (`_names`) have no hash.
+ */
+export function liveSec(pathId, key, hash) {
+  const file =
+    pathId === "_names"
+      ? "data/names/voiced.json"
+      : `data/audio/narration/${pathId}.json`;
+  if (!existsSync(file)) return null;
+  const m = (manifests[file] ??= JSON.parse(readFileSync(file, "utf8")));
+  const c = m[key];
+  if (!c) return null;
+  if (pathId === "_names") return (c.end - c.start) / 1000;
+  return c.hash === hash ? c.ms / 1000 : null;
+}
+const manifests = {};
 
 /*
  * Backfill. Every manifest change of a clip's hash is a voicing: a key that
@@ -214,7 +250,7 @@ export function manifestDiff(before, after) {
   for (const [key, now] of Object.entries(after)) {
     const was = before[key];
     if (was && was.hash === now.hash) continue;
-    voiced.push({ key, keptSec: now.ms / 1000 });
+    voiced.push({ key, keptSec: now.ms / 1000, hash: now.hash });
     if (was)
       replaced.push({
         key,
@@ -246,13 +282,20 @@ const itemOf = (sha, subject) =>
   /\(([a-z0-9]+(?:-[a-z0-9]+)+)[,):]/.exec(subject)?.[1] ??
   "unknown";
 
-/** A line for each past voicing, from git history, oldest first. */
+/**
+ * The commit the ledger began with: every voicing after it writes its own
+ * line, so the backfill reads only the history up to it.
+ */
+export const LEDGER_FROM = "9a92ca6ea";
+
+/** A line for each voicing before the ledger, from git history, oldest first. */
 export function backfillLines() {
   const out = [];
   const log = git([
     "log",
     "--reverse",
     "--format=%H%x09%aI%x09%s",
+    LEDGER_FROM,
     "--",
     "data/audio/narration",
     "data/names/voiced.json",
@@ -310,7 +353,10 @@ export function backfillLines() {
   return out;
 }
 
-/** The ledger with its estimated lines rebuilt and its real ones kept. */
+/**
+ * The ledger with its estimated lines rebuilt (the history before
+ * LEDGER_FROM, so never a run that wrote its own line) and its real ones kept.
+ */
 export function backfill(file = LEDGER) {
   const real = readLedger(file).filter((l) => !l.estimate);
   const lines = [...backfillLines(), ...real].sort((a, b) =>
@@ -380,7 +426,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     );
   }
   const lines = readLedger();
-  const text = section(lines);
+  const text = section(lines, totals(lines, liveSec));
   console.log(text);
   if (existsSync(path.dirname(REPORT))) {
     writeReport(text);

@@ -40,7 +40,7 @@ describe("voicing ledger", () => {
     expect(l).toMatchObject({
       returned: 2,
       saved: 1,
-      keys: ["s/one"],
+      kept: { "s/one": [9, null] },
       refused: [{ key: "s/two", why: "too long" }],
       noAudio: ["s/three"],
       audioSec: 40,
@@ -73,6 +73,26 @@ describe("voicing ledger", () => {
       keptSec: 20,
     });
     expect(t.all.keptShare).toBeCloseTo(20 / 33, 3);
+  });
+
+  it("counts a live clip at its published length, after its lead is cut", () => {
+    const first = run("a", {
+      clips: [
+        { key: "x", sec: 12, keptSec: 11, hash: "h1" },
+        { key: "y", sec: 12, keptSec: 11, hash: "h2" },
+      ],
+    });
+    // x was aligned to 10 s, then replaced; y is live at 10 s
+    const second = run("b", {
+      clips: [{ key: "x", sec: 12, keptSec: 11, hash: "h3" }],
+      replaced: [{ key: "x", sec: 10, why: "rewrite" }],
+    });
+    const live = (_p: string, k: string, h: string) =>
+      h === "h2" || h === "h3" ? 10 : null;
+    const t = totals([first, second], live);
+    expect(t.byItem.a).toMatchObject({ keptSec: 10, replacedSec: 10 });
+    expect(t.byItem.a.trimmedSec).toBe(4);
+    expect(t.all).toMatchObject({ spentSec: 36, keptSec: 20, trimmedSec: 6 });
   });
 
   it("finds voicings in a manifest change: new or re-hashed, not re-cut", () => {
@@ -116,6 +136,6 @@ describe("voicing ledger", () => {
     const spent = lines.reduce((a, l) => a + l.usd, 0);
     expect(t.all.spentUsd).toBeCloseTo(spent, 1);
     expect(t.all.saved).toBe(lines.reduce((a, l) => a + l.saved, 0));
-    for (const l of lines) expect(l.keys.length).toBe(l.saved);
+    for (const l of lines) expect(Object.keys(l.kept).length).toBe(l.saved);
   });
 });

@@ -42,6 +42,7 @@ import {
   AUDIO_TOKENS_PER_SEC,
   USD_PER_SEC,
   appendRun,
+  readLedger,
   replacedWhy,
   runLine,
 } from "./voicing-ledger.mjs";
@@ -234,11 +235,24 @@ async function fetchBatches() {
   const names = args;
   if (!names.length)
     throw new Error("fetch needs the batch names submit printed");
-  const run = { asked: 0, clips: [], replaced: [], inTokens: 0 };
+  // a batch already in the ledger was paid for once: fetched again (--only,
+  // a retry) its clips are re-cut, never counted or thrown away again
+  const logged = new Set(readLedger().flatMap((l) => l.batches ?? []));
+  const run = {
+    asked: 0,
+    clips: [],
+    replaced: [],
+    inTokens: 0,
+    batches: [],
+    refetched: 0,
+  };
   try {
-    for (const name of names) await fetchBatch(name, only, why, run);
+    for (const name of names)
+      await fetchBatch(name, only, why, run, logged.has(name));
   } finally {
     // written even when a later batch fails: what came back was paid for
+    if (run.refetched)
+      console.log(`ledger: ${run.refetched} clips re-cut from a logged batch`);
     if (run.clips.length) {
       const line = appendRun(
         runLine({
@@ -246,7 +260,7 @@ async function fetchBatches() {
           path: pathId,
           model: MODEL,
           voice: VOICE,
-          batches: names,
+          batches: run.batches,
           asked: run.asked,
           clips: run.clips,
           replaced: run.replaced,
@@ -261,7 +275,7 @@ async function fetchBatches() {
   }
 }
 
-async function fetchBatch(name, only, because, run) {
+async function fetchBatch(name, only, because, run, paidBefore) {
   let job;
   for (;;) {
     const res = await fetch(`${API}/${name}`, { headers });
@@ -278,6 +292,40 @@ async function fetchBatch(name, only, because, run) {
   const out = job.response ?? job.metadata?.output ?? {};
   let list = out.inlinedResponses ?? [];
   if (!Array.isArray(list)) list = list.inlinedResponses ?? [];
+  // every response is paid for once the batch is done: each is counted
+  // before any is shaped, so a fetch that stops part way still logs them all
+  // (a clip never shaped stays refused: "not processed")
+  const clips = new Map();
+  if (!paidBefore) {
+    run.batches.push(name);
+    for (const r of list) {
+      const k = r.metadata?.key;
+      if (only && !k?.startsWith(only)) continue;
+      run.asked++;
+      const usage = r.response?.usageMetadata ?? {};
+      run.inTokens += usage.promptTokenCount ?? 0;
+      const part = r.response?.candidates?.[0]?.content?.parts?.find(
+        (p) => p.inlineData ?? p.inline_data,
+      );
+      const data = part && (part.inlineData ?? part.inline_data);
+      const rate = Number(
+        /rate=(\d+)/.exec(data?.mimeType ?? "")?.[1] ?? 24000,
+      );
+      // what was paid for: the audio tokens Gemini counts, else the PCM's
+      // length (base64: 3 bytes in 4 characters, 2 bytes a sample)
+      const sec = usage.candidatesTokenCount
+        ? usage.candidatesTokenCount / AUDIO_TOKENS_PER_SEC
+        : data
+          ? (data.data.length * 0.75) / 2 / rate
+          : 0;
+      const clip =
+        k && data
+          ? { key: k, sec, keptSec: null, refused: "not processed" }
+          : { key: k ?? "?", sec, keptSec: null, noAudio: true };
+      run.clips.push(clip);
+      if (k && data) clips.set(r, clip);
+    }
+  }
   const byKey = new Map(lines().map((l) => [l.key, l]));
   const m = manifest();
   const tmp = mkdtempSync(path.join(os.tmpdir(), "narrate-"));
@@ -288,7 +336,6 @@ async function fetchBatch(name, only, because, run) {
     const k = r.metadata?.key;
     // --only: take just those clips from the batch again (a clip cut wrong)
     if (only && !k?.startsWith(only)) continue;
-    run.asked++;
     const part = r.response?.candidates?.[0]?.content?.parts?.find(
       (p) => p.inlineData ?? p.inline_data,
     );
@@ -298,25 +345,14 @@ async function fetchBatch(name, only, because, run) {
         `${k}: no audio`,
         JSON.stringify(r.error ?? r).slice(0, 200),
       );
-      run.clips.push({ key: k ?? "?", sec: 0, keptSec: null, noAudio: true });
       continue;
     }
     const rate = Number(/rate=(\d+)/.exec(data.mimeType ?? "")?.[1] ?? 24000);
     const pcm = path.join(tmp, "clip.pcm");
-    const raw = Buffer.from(data.data, "base64");
-    writeFileSync(pcm, raw);
-    // what was paid for: the audio tokens Gemini counts, else the PCM's length
-    const usage = r.response?.usageMetadata ?? {};
-    run.inTokens += usage.promptTokenCount ?? 0;
-    const clip = {
-      key: k,
-      sec: usage.candidatesTokenCount
-        ? usage.candidatesTokenCount / AUDIO_TOKENS_PER_SEC
-        : raw.length / 2 / rate,
-      keptSec: null,
-      refused: null,
-    };
-    run.clips.push(clip);
+    writeFileSync(pcm, Buffer.from(data.data, "base64"));
+    // its ledger entry; a re-cut from a logged batch has none
+    const clip = clips.get(r) ?? {};
+    if (paidBefore) run.refetched++;
     const file = `${dir}/${k.replace("/", "--")}.mp3`;
     // encoded beside the pcm and judged there: a refused clip never
     // replaces the published one
@@ -351,14 +387,17 @@ async function fetchBatch(name, only, because, run) {
       clip.refused = why;
       continue;
     }
-    // the clip it saves over is thrown away (voicing-usage-ledger)
-    if (m[k])
+    // the clip it saves over is thrown away (voicing-usage-ledger), unless
+    // it came from this same paid batch (a re-cut)
+    if (m[k] && !paidBefore)
       run.replaced.push({
         key: k,
         sec: m[k].ms / 1000,
         why: replacedWhy(m[k].text, text, because ?? undefined),
       });
     clip.keptSec = ms / 1000;
+    clip.refused = null;
+    clip.hash = sent.hash ?? hash(text);
     mkdirSync(path.dirname(file), { recursive: true });
     copyFileSync(made, file);
     m[k] = {
