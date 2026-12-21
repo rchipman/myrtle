@@ -32,7 +32,7 @@ import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
 import { useFollowAlong } from "@/lib/prefs";
-import { litAt, litKey, type Lit } from "@/lib/path-follow";
+import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -358,6 +358,8 @@ export function StopNarrator({
   const spotRef = useRef<HTMLElement>(null);
   const handsOff = useRef(0);
   const litRef = useRef<Lit | null>(null);
+  // the words of what is marked, found on the page once per marked part
+  const wordsOn = useRef<{ on: string; at: WordRanges } | null>(null);
   useEffect(() => {
     litRef.current = lit;
   });
@@ -431,6 +433,7 @@ export function StopNarrator({
       spot ??= verses.find((v) => v.getClientRects().length) ?? block;
     }
     spotRef.current = spot ?? null;
+    wordsOn.current = { on: litOn, at: wordRanges(parts[part], now, blocks) };
     // in a deck: turn to its card; an idea's words, card by card
     const card = blocks.length === 1 ? cardOf(blocks[0]) : -1;
     const sizes = blocks.map((b) => b.textContent?.length ?? 0);
@@ -448,6 +451,45 @@ export function StopNarrator({
     // marks follow what is read; a pause keeps them, a new step or part moves them
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [litOn]);
+  // word by word (path-narration-word-light): the word being said, lit on
+  // each frame from the voice's own clock, as the reader lights its words;
+  // paused, the word stays lit
+  useEffect(() => {
+    if (!playing || !following || !heard) return;
+    const p = parts[part];
+    if (!p || p.kind === "pause") return;
+    const el = voice();
+    let shown: Range | undefined;
+    let line = -1;
+    let id = 0;
+    const frame = () => {
+      id = requestAnimationFrame(frame);
+      const map = wordsOn.current;
+      if (map?.on !== litOn) return;
+      const ms = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
+      const now = litAt(p, ms);
+      // only the word of what is marked (the voice may not have moved on yet)
+      const range =
+        now && litKey(now) === litKey(litRef.current) && now.word !== undefined
+          ? map.at(now.word)
+          : undefined;
+      if (range === shown) return;
+      shown = range;
+      lightWord(range);
+      // keep the word in view as its line moves, unless the reader scrolls
+      if (!range || Date.now() <= handsOff.current) return;
+      const r = range.getBoundingClientRect();
+      const top = Math.round(r.top + window.scrollY);
+      if (Math.abs(top - line) <= r.height / 2) return;
+      line = top;
+      const host = range.startContainer.parentElement;
+      if (host) keepInView(host, r);
+    };
+    id = requestAnimationFrame(frame);
+    return () => cancelAnimationFrame(id);
+    // the part being played and what it marks; the parts list is this render's
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [playing, following, heard, index, part, take, litOn]);
   // off, or leaving the stop: no marks left behind
   useEffect(
     () => () => {
@@ -532,7 +574,161 @@ function unmark() {
     "[data-said][data-now], [data-said] [data-v][data-now]",
   ))
     el.removeAttribute("data-now");
-  if ("highlights" in CSS) CSS.highlights.delete(WORDS);
+  if ("highlights" in CSS) {
+    CSS.highlights.delete(WORDS);
+    CSS.highlights.delete(WORD);
+  }
+}
+
+/** The highlight on the word being said (globals.css, the reader's look). */
+const WORD = "follow-word";
+
+/** Lights one word, or none. Where the browser can't paint highlights the
+ * block's wash stands alone. */
+function lightWord(range: Range | undefined) {
+  if (!paints()) return;
+  if (!range) return void CSS.highlights.delete(WORD);
+  const h = new Highlight(range);
+  h.priority = 1;
+  CSS.highlights.set(WORD, h);
+}
+
+const paints = () =>
+  "highlights" in CSS && !/CriOS|FxiOS|EdgiOS/.test(navigator.userAgent);
+
+/** A said word's place on the page, by its index in the part's words. */
+type WordRanges = (word: number) => Range | undefined;
+
+/** Text inside a block that is not its words (as the reader skips them). */
+const NOT_TEXT =
+  'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
+
+function textNodes(roots: HTMLElement[]) {
+  const nodes: Text[] = [];
+  for (const root of roots) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => {
+        const skip = n.parentElement?.closest(NOT_TEXT);
+        return skip && root.contains(skip)
+          ? NodeFilter.FILTER_REJECT
+          : NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    for (let n = walker.nextNode(); n; n = walker.nextNode())
+      nodes.push(n as Text);
+  }
+  return nodes;
+}
+
+/**
+ * Where each word of the marked part sits on the page. A clip's words are
+ * found among the block's own words in order (alignWords: the clip is the
+ * block as spoken, so a ref or note it leaves out is passed over); a
+ * verse's, by their offsets in the verse's BSB text, as the reader finds
+ * them. Nothing where the part has no timings: the block's mark stands.
+ */
+function wordRanges(
+  p: NarrationPart | undefined,
+  now: Lit,
+  blocks: HTMLElement[],
+): WordRanges {
+  const none: WordRanges = () => undefined;
+  if (!p || p.kind === "pause" || !paints()) return none;
+  if (p.kind === "clip") {
+    if (!p.words?.length) return none;
+    // a block's words across its text nodes, so a word split by markup (a
+    // drop cap's first letter) is still one word
+    const shown: Array<{ range: () => Range; text: string }> = [];
+    for (const block of blocks) {
+      const nodes = textNodes([block]);
+      const starts: number[] = [];
+      let all = "";
+      for (const n of nodes) {
+        starts.push(all.length);
+        all += n.data;
+      }
+      const spot = (at: number): [Text, number] => {
+        let i = starts.length - 1;
+        while (i > 0 && starts[i] > at) i--;
+        return [nodes[i], at - starts[i]];
+      };
+      for (const m of all.matchAll(/[\p{L}\p{N}'’]+/gu)) {
+        const from = m.index;
+        const to = from + m[0].length;
+        shown.push({
+          text: m[0],
+          range: () => {
+            const r = document.createRange();
+            r.setStart(...spot(from));
+            // the end falls in the node holding its last letter
+            const [node, at] = spot(to - 1);
+            r.setEnd(node, at + 1);
+            return r;
+          },
+        });
+      }
+    }
+    const made: Range[] = [];
+    const map = alignWords(
+      p.words.map(([from, to]) => p.text.slice(from, to)),
+      shown.map((w) => w.text),
+    );
+    return (word) => {
+      const k = map[word] ?? -1;
+      // one range per word, so the frame loop sees the same word unchanged
+      return k < 0 ? undefined : (made[k] ??= shown[k].range());
+    };
+  }
+  const words = p.times?.find((t) => t.v === now.verse)?.words;
+  if (!words?.length || now.verse === undefined) return none;
+  // the verse in the BSB as shown (the other translation's is hidden, and
+  // the reading's offsets are the BSB's)
+  const bsb = (el: HTMLElement) => {
+    const tr = el.closest<HTMLElement>("[data-tr]")?.dataset.tr;
+    return (!tr || tr === "BSB") && el.getClientRects().length > 0;
+  };
+  // found when first lit, not when marked: the quote's card may still be
+  // turning into view, and a translation switched mid-verse is followed
+  const verseNodes = () => {
+    let spans = blocks
+      .flatMap((b) => [
+        ...b.querySelectorAll<HTMLElement>(`[data-v="${now.verse}"]`),
+      ])
+      .filter(bsb);
+    // a quote of one verse has no verse marks: its passage is the verse
+    if (!spans.length)
+      spans = blocks
+        .flatMap((b) => [...b.querySelectorAll<HTMLElement>("blockquote")])
+        .filter((q) => bsb(q) && !q.querySelector("[data-v]"));
+    return textNodes(spans);
+  };
+  const made = new Map<number, Range>();
+  return (word) => {
+    let r = made.get(word);
+    if (!r && (r = verseWord(word))) made.set(word, r);
+    return r;
+  };
+  function verseWord(word: number) {
+    const w = words![word];
+    if (!w) return undefined;
+    const [from, to] = w;
+    const range = document.createRange();
+    let at = 0;
+    let started = false;
+    for (const n of verseNodes()) {
+      const len = n.data.length;
+      if (!started && from < at + len) {
+        range.setStart(n, from - at);
+        started = true;
+      }
+      if (started && to <= at + len) {
+        range.setEnd(n, to - at);
+        return range;
+      }
+      at += len;
+    }
+    return undefined;
+  }
 }
 
 /** The highlight under an idea's words in a deck (globals.css). */
@@ -571,7 +767,7 @@ function cardOf(el: HTMLElement) {
  * only when it has left it, as the reader keeps its voice in view; up and
  * down only, so a deck's track never slides. Reduced motion: no glide.
  */
-function keepInView(el: HTMLElement) {
+function keepInView(el: HTMLElement, rect?: DOMRect) {
   let box: HTMLElement | null = el.parentElement;
   while (box) {
     const y = getComputedStyle(box).overflowY;
@@ -586,7 +782,7 @@ function keepInView(el: HTMLElement) {
   // clear of the top controls and the foot bar
   const top = frame.top + (box ? 24 : 96);
   const bottom = frame.bottom - (box ? 24 : 120);
-  const r = el.getBoundingClientRect();
+  const r = rect ?? el.getBoundingClientRect();
   if (r.top >= top && (r.bottom <= bottom || r.height > bottom - top)) return;
   const by = r.top - (top + (bottom - top) * 0.25);
   const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches

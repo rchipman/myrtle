@@ -4,10 +4,33 @@
  * it reads (its `at`, the block's `data-said`); a verse window lights its
  * quote and, inside it, the verse being read, from the reading's per-verse
  * times. A pause, or a part the page shows nothing for, lights nothing.
+ *
+ * Word by word (path-narration-word-light): a clip with word timings, and a
+ * verse with the reading's own, also name the word being said, as the Bible
+ * reader's Listen and read along lights it.
  */
-import type { NarrationPart, Said } from "@/lib/content/stop-narration";
+import type { NarrationPart, Said, Timed } from "@/lib/content/stop-narration";
 
-export type Lit = { at: Said; verse?: number };
+export type Lit = {
+  at: Said;
+  verse?: number;
+  /** The word being said: its index in the clip's words, or in the verse's. */
+  word?: number;
+};
+
+/** The last word begun by `t` (ms), or -1 before the first. A gap between
+ * words keeps the word just said, as the reader does. */
+export function wordAt(words: readonly Timed[], t: number) {
+  if (!words.length || t < words[0][2]) return -1;
+  let lo = 0;
+  let hi = words.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi + 1) >> 1;
+    if (words[mid][2] <= t) lo = mid;
+    else hi = mid - 1;
+  }
+  return lo;
+}
 
 /** What is lit `into` ms into a part (for a verse window, ms past its start). */
 export function litAt(
@@ -15,8 +38,11 @@ export function litAt(
   into: number,
 ): Lit | null {
   if (!part || part.kind === "pause" || !part.at) return null;
-  if (part.kind === "clip" || !part.times?.length) return { at: part.at };
-  // the last verse begun by now; before the first, the first
+  if (part.kind === "clip") {
+    const word = part.words ? wordAt(part.words, into) : -1;
+    return word >= 0 ? { at: part.at, word } : { at: part.at };
+  }
+  if (!part.times?.length) return { at: part.at };
   // the last verse begun by now (before the first, the first), on the quote
   // that shows it
   const now = part.start + Math.max(0, into);
@@ -24,9 +50,57 @@ export function litAt(
   for (const t of part.times) if (t.start <= now) at = t;
   // a verse no quote on the page shows lights nothing
   if (at.at === null) return null;
-  return { at: at.at ?? part.at, verse: at.v };
+  const word = at.words ? wordAt(at.words, now) : -1;
+  return {
+    at: at.at ?? part.at,
+    verse: at.v,
+    ...(word >= 0 && { word }),
+  };
 }
 
-/** The same lit part, as one string, to tell when it changes. */
+/** The same lit part, as one string, to tell when it changes (the word
+ * left out: it moves many times a second and is lit apart). */
 export const litKey = (lit: Lit | null) =>
   lit ? `${lit.at}#${lit.verse ?? ""}` : "";
+
+/** A word as compared between what is said and what is shown: lower case,
+ * letters and digits only (curly and straight apostrophes alike dropped). */
+export const plain = (w: string) =>
+  w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+
+/**
+ * Which shown word each said word is: its index in `shown`, or -1 where the
+ * page doesn't show it. The clip's text is the page's text as spoken (a title
+ * read first, markdown, refs and notes left out), so the two are matched as
+ * the longest run of words they share in order: a title read out ("A new
+ * heaven…") that the text then repeats is passed over, not caught early.
+ */
+export function alignWords(said: readonly string[], shown: readonly string[]) {
+  const a = said.map(plain);
+  const b = shown.map(plain);
+  const n = a.length;
+  const m = b.length;
+  const w = m + 1;
+  // best[i * w + j]: the most words a[i..] and b[j..] share in order
+  const best = new Int32Array((n + 1) * w);
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--)
+      best[i * w + j] =
+        a[i] && a[i] === b[j]
+          ? best[(i + 1) * w + j + 1] + 1
+          : Math.max(best[(i + 1) * w + j], best[i * w + j + 1]);
+  const out = new Array<number>(n).fill(-1);
+  let i = 0;
+  let j = 0;
+  while (i < n && j < m) {
+    if (
+      a[i] &&
+      a[i] === b[j] &&
+      best[i * w + j] === best[(i + 1) * w + j + 1] + 1
+    ) {
+      out[i++] = j++;
+    } else if (best[(i + 1) * w + j] >= best[i * w + j + 1]) i++;
+    else j++;
+  }
+  return out;
+}

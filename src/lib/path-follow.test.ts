@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { litAt, litKey } from "./path-follow";
+import { alignWords, litAt, litKey, wordAt } from "./path-follow";
 import type { NarrationPart } from "@/lib/content/stop-narration";
 
 const clip: NarrationPart = {
@@ -79,5 +79,95 @@ describe("litAt", () => {
     expect(litKey(litAt(window, 100))).toBe(litKey(litAt(window, 4000)));
     expect(litKey(litAt(window, 100))).not.toBe(litKey(litAt(window, 6000)));
     expect(litKey(null)).toBe("");
+  });
+});
+
+// "Let there be light." said as four timed words, a gap after "be"
+const spoken: NarrationPart = {
+  ...clip,
+  text: "Let there be light.",
+  words: [
+    [0, 3, 200, 400],
+    [4, 9, 420, 700],
+    [10, 12, 720, 900],
+    [13, 18, 1500, 1900],
+  ],
+};
+
+describe("the word being said (path-narration-word-light)", () => {
+  it("names a clip's word as it is heard", () => {
+    expect(litAt(spoken, 0)).toEqual({ at: "verse:Gen 1:1-3" });
+    expect(litAt(spoken, 200)?.word).toBe(0);
+    expect(litAt(spoken, 500)?.word).toBe(1);
+  });
+
+  it("keeps the word just said through a pause between words", () => {
+    expect(litAt(spoken, 1000)?.word).toBe(2);
+    expect(litAt(spoken, 1499)?.word).toBe(2);
+  });
+
+  it("holds the last word to the clip's end and past it", () => {
+    expect(litAt(spoken, 1500)?.word).toBe(3);
+    expect(litAt(spoken, 9000)?.word).toBe(3);
+  });
+
+  it("names the word within the verse being read", () => {
+    const timed = {
+      ...window,
+      times: window.times!.map((t) =>
+        t.v === 2
+          ? {
+              ...t,
+              words: [
+                [0, 3, 15_100, 15_400],
+                [4, 9, 15_500, 15_900],
+              ] as Array<[number, number, number, number]>,
+            }
+          : t,
+      ),
+    };
+    expect(litAt(timed, 2000)).toEqual({ at: "verse:Gen 1:1-3", verse: 1 });
+    expect(litAt(timed, 5000)).toEqual({ at: "verse:Gen 1:1-3", verse: 2 });
+    expect(litAt(timed, 5100)?.word).toBe(0);
+    expect(litAt(timed, 5600)?.word).toBe(1);
+  });
+
+  it("finds the last word begun with a binary search", () => {
+    const w = spoken.kind === "clip" ? spoken.words! : [];
+    expect(wordAt(w, 199)).toBe(-1);
+    expect(wordAt(w, 720)).toBe(2);
+    expect(wordAt([], 500)).toBe(-1);
+  });
+
+  it("keys the same while only the word moves", () => {
+    expect(litKey(litAt(spoken, 200))).toBe(litKey(litAt(spoken, 1600)));
+  });
+});
+
+describe("alignWords", () => {
+  it("maps said words onto the page's, skipping what the page leaves out", () => {
+    // the clip reads the title first, and the page shows a ref it doesn't say
+    const said = "A new heaven. John sees a new heaven and a new earth".split(
+      " ",
+    );
+    const shown = "John sees a new heaven ( Rev 21:1 ) and a new earth".split(
+      " ",
+    );
+    const map = alignWords(said, shown);
+    // the title's "A new heaven." is not caught on the page's "a new heaven"
+    expect(map.slice(0, 3)).toEqual([-1, -1, -1]);
+    expect(map.slice(3)).toEqual([0, 1, 2, 3, 4, 9, 10, 11, 12]);
+  });
+
+  it("matches across case, curly quotes and punctuation", () => {
+    expect(alignWords(["God's", "“Behold,"], ["God’s", "Behold"])).toEqual([
+      0, 1,
+    ]);
+  });
+
+  it("never goes back, and passes over a word the page lacks", () => {
+    expect(
+      alignWords(["one", "twelve", "gates"], ["one", "12", "gates"]),
+    ).toEqual([0, -1, 2]);
   });
 });

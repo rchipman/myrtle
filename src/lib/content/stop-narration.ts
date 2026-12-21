@@ -37,6 +37,10 @@ export type Said =
   | "reflect"
   | `verse:${string}`;
 
+/** A word as heard: [from, to) in its text, and its start and end in ms
+ * (align-narration.py for a clip, align.py for a reading). */
+export type Timed = [from: number, to: number, start: number, end: number];
+
 export type NarrationPart =
   | {
       kind: "clip";
@@ -45,6 +49,8 @@ export type NarrationPart =
       text: string;
       /** The block it reads, if the page shows one. */
       at?: Said;
+      /** Each word's time in the clip, where the page shows the block. */
+      words?: Timed[];
       /** Only when the reader arrives fresh, not from the stop before. */
       welcome?: true;
       /** Only in this reader mode. */
@@ -67,6 +73,8 @@ export type NarrationPart =
         start: number;
         end: number;
         at?: Said | null;
+        /** The verse's words in the reading (offsets in the verse's text). */
+        words?: Timed[];
       }>;
     }
   | { kind: "pause"; ms: number };
@@ -143,6 +151,9 @@ export function stopScript({
 }): StopScript | undefined {
   const m = readJson<Manifest>(`data/audio/narration/${path}.json`);
   if (!m) return undefined;
+  const timed = readJson<Record<string, Timed[]>>(
+    `data/audio/narration/${path}.words.json`,
+  );
   // the refs the narrator leads into
   const leadIns = Object.keys(
     readJson<Narration>(`content/paths/narration/${path}.json`)?.stops?.[stop]
@@ -153,8 +164,21 @@ export function stopScript({
     extra: Partial<Extract<NarrationPart, { kind: "clip" }>> = {},
   ): NarrationPart[] => {
     const c = m[key];
+    // word timings only for a clip whose own words the page shows (a
+    // lead-in's are not the verse it leads into)
+    const words =
+      extra.at && !extra.at.startsWith("verse:") ? timed?.[key] : undefined;
     return c
-      ? [{ kind: "clip", src: c.src, ms: c.ms, text: c.text, ...extra }]
+      ? [
+          {
+            kind: "clip",
+            src: c.src,
+            ms: c.ms,
+            text: c.text,
+            ...extra,
+            ...(words?.length && { words }),
+          },
+        ]
       : [];
   };
   const say = (part: string, extra?: Parameters<typeof clip>[1]) =>
@@ -302,12 +326,13 @@ function verseTimes(ref: string, quotes: string[]) {
     );
   return chapterAudio(r.start.book, r.start.chapter, "BSB")
     ?.verses.filter((v) => v.v >= r.start.verse && v.v <= r.end.verse)
-    .map(({ v, start, end }) => {
+    .map(({ v, start, end, words }) => {
       const q = quotes.find((q) => holds(q, v));
       return {
         v,
         start,
         end,
+        ...(q && words.length && { words }),
         ...(!q
           ? { at: null }
           : q !== quotes[0] && { at: `verse:${q}` as Said }),

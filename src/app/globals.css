@@ -2530,6 +2530,11 @@ html[data-ai-art="off"] .atlas-sketches {
 ::highlight(follow-words) {
   background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
 }
+/* ...and the word being said lit as the reader lights it (read-word), over
+ * the wash (stop-narrator.tsx, lightWord; path-narration-word-light). */
+::highlight(follow-word) {
+  background-color: color-mix(in oklab, var(--speech) 30%, transparent);
+}
 [data-said] [data-v][data-now] {
   background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
   box-decoration-break: clone;
