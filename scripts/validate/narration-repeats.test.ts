@@ -24,11 +24,48 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
       "Back on the plain in Shinar, God comes down.",
       "The plain in Shinar again? No.",
     ]);
-    expect(found).toEqual([{ phrase: "on the plain in shinar", times: 4 }]);
+    expect(found).toEqual([{ phrase: "on the plain in shinar", times: 3 }]);
     // twice is not a repeat
     expect(
       repeatedPhrases(["the plain in Shinar", "the plain in Shinar", "no"]),
     ).toEqual([]);
+  });
+
+  it("grows a phrase only while the whole of it is said in three clips", () => {
+    // Codex on 0c0aa8b8: the two halves are each in three clips, the whole
+    // in one
+    const found = repeatedPhrases([
+      "We stand on the plain in Shinar today.",
+      "So on the plain in time, a city.",
+      "Look on the plain in spring.",
+      "Then the plain in Shinar empties.",
+      "And the plain in Shinar is quiet.",
+    ]);
+    expect(found).toEqual([
+      { phrase: "on the plain in", times: 3 },
+      { phrase: "the plain in shinar", times: 3 },
+    ]);
+  });
+
+  it("counts a name or number toward a shared opening's four words", () => {
+    const picture = (text: string) => [{ kind: "picture", text }];
+    expect(
+      sharedEnds([
+        picture("Our sketch shows Babel."),
+        picture("Our sketch shows Sinai rising."),
+        picture("A road through water."),
+        picture("Night over Egypt."),
+        picture("Bread from the sky."),
+        picture("Walls fall down."),
+      ]),
+    ).toEqual([
+      {
+        kind: "picture",
+        end: "opens",
+        phrase: "our sketch shows ‹name›",
+        stops: 2,
+      },
+    ]);
   });
 
   it("leaves out a Bible reference said as it is read", () => {

@@ -94,7 +94,8 @@ failures):
   two lead-ins of a stop read the same verse; no phrase of 4 or more words in
   3 or more clips of one stop (a reference said as it is read aside); no
   phrase of 4 or more words opening or closing one kind of clip in more than
-  a fifth of the path's stops, names and numbers counting as any.
+  a fifth of the path's stops (2 at least), a name or number standing for any
+  and counting as a word, with two words of its own.
 
 ## Changing a schema
 

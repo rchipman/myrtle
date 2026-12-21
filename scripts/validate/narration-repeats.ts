@@ -8,9 +8,10 @@
  *   Bible reference said as it is read aside): "the plain in Shinar" five
  *   times in A flood and a tower.
  * - No phrase of 4 or more words opens or closes clips of the same kind in
- *   more than a fifth of a path's stops, names and numbers aside (so every
- *   lead-in ending "Listen to Genesis chapter 11, verses 1 to 9." counts as
- *   one phrase): the hand-over to a reading is said in varied words.
+ *   more than a fifth of a path's stops, a name or number standing for any
+ *   (so every lead-in ending "Listen to Genesis chapter 11, verses 1 to 9."
+ *   is one phrase, and so is "Our sketch shows Babel"), with at least two
+ *   words of its own: the hand-over to a reading is said in varied words.
  *
  * Warnings for the review agent: the Whole Story's words are rewritten as
  * one script in whole-story-one-script, the other paths in
@@ -117,7 +118,12 @@ export function repeatedPhrases(texts: string[]) {
   const often = new Set(
     [...where].filter(([, at]) => at.size > STOP_CLIPS).map(([g]) => g),
   );
-  // each run of repeated four-word phrases read as one phrase, as first said
+  // how many clips say a phrase, word for word
+  const lines = said.map((ws) => ` ${ws.join(" ")} `);
+  const clipsSaying = (ws: string[]) =>
+    lines.filter((l) => l.includes(` ${ws.join(" ")} `)).length;
+  // a repeated four-word phrase grows while the whole of it is still said
+  // in as many clips, as first said
   const phrases = new Map<string, number>();
   const counted = new Set<string>();
   said.forEach((ws) => {
@@ -129,19 +135,13 @@ export function repeatedPhrases(texts: string[]) {
         continue;
       }
       let end = i + MIN_WORDS;
-      while (
-        end < ws.length &&
-        often.has(ws.slice(end - MIN_WORDS + 1, end + 1).join(" "))
-      )
+      while (end < ws.length && clipsSaying(ws.slice(i, end + 1)) > STOP_CLIPS)
         end++;
-      let times = 0;
-      for (let k = i; k + MIN_WORDS <= end; k++) {
-        const part = ws.slice(k, k + MIN_WORDS).join(" ");
-        counted.add(part);
-        times = Math.max(times, where.get(part)!.size);
-      }
-      phrases.set(ws.slice(i, end).join(" "), times);
-      i = end;
+      for (let k = i; k + MIN_WORDS <= end; k++)
+        counted.add(ws.slice(k, k + MIN_WORDS).join(" "));
+      phrases.set(ws.slice(i, end).join(" "), clipsSaying(ws.slice(i, end)));
+      // a phrase that runs on past this one is judged from where it starts
+      i = end - MIN_WORDS + 1;
     }
   });
   return [...phrases].map(([phrase, times]) => ({ phrase, times }));
@@ -168,21 +168,26 @@ export function sharedEnds(
       for (const c of cs) {
         let ws = shapeWords(c.text);
         if (end === "closes") ws = ws.reverse();
+        // a name or number holds its place, but a phrase is more than them
         let n = 0;
         for (let i = 0; i < ws.length; i++) {
           if (real(ws[i])) n++;
-          if (n < MIN_WORDS) continue;
+          if (i + 1 < MIN_WORDS || n < 2) continue;
           const p = `${c.kind}\u0000${ws.slice(0, i + 1).join(" ")}`;
           if (!at.has(p)) at.set(p, new Set());
           at.get(p)!.add(s);
         }
       }
     });
-    const over = [...at].filter(([, ss]) => ss.size > limit);
-    // one for each opening (or closing): its shortest form, said the most
+    const over = [...at].filter(([, ss]) => ss.size >= 2 && ss.size > limit);
+    // one for each opening (or closing): from its shortest form, the longest
+    // said in as many stops
     for (const [p, ss] of over) {
       if (over.some(([q]) => q !== p && p.startsWith(`${q} `))) continue;
-      const [kind, said] = p.split("\u0000");
+      const longest = over
+        .filter(([q, qs]) => q.startsWith(p) && qs.size === ss.size)
+        .reduce((a, b) => (b[0].length > a[0].length ? b : a))[0];
+      const [kind, said] = longest.split("\u0000");
       const ws = said.split(" ");
       found.push({
         kind,
