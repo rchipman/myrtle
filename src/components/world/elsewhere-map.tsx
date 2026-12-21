@@ -384,8 +384,14 @@ export function ElsewhereMap({
             data-kinds={kindOf(e)}
             className="flex scroll-mt-28 items-center gap-3 rounded-md p-2 transition-colors"
           >
-            <Mark e={e} size="md" />
-            <Thumb e={e} />
+            {/* the map's mark rides the picture's corner in its own circle,
+                as the gilt donut does on the little deck (Rob, 2026-12-20) */}
+            <span className="relative shrink-0">
+              <Thumb e={e} />
+              <span className="absolute -right-1 -bottom-1 grid size-7 place-items-center rounded-full bg-surface-raised shadow-[0_1px_3px_rgb(40_25_10_/_0.45)] ring-2 ring-surface-raised">
+                <Mark e={e} size="xs" />
+              </span>
+            </span>
             <div className="min-w-0">
               <p className="type-kicker text-ink tabular-nums">{e.when}</p>
               <p className="font-read text-read--1 leading-snug font-medium text-balance text-ink">
