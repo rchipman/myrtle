@@ -34,7 +34,8 @@ export function NarrationCaption({
   caption: Caption | null;
   shown: boolean;
   playing: boolean;
-  /** How far into the clip the voice is, in ms. */
+  /** How far into the clip the voice is, in ms (paused, the player's own
+   * place in the part: a Back or On while paused hasn't moved the voice). */
   clock: () => number;
 }) {
   const lines = useRef<HTMLParagraphElement>(null);
@@ -42,11 +43,13 @@ export function NarrationCaption({
   const id = caption?.id;
 
   // the word being said, lit from the voice's own clock; paused, it stays
+  // (hidden, it holds its last look and reads nothing)
   useEffect(() => {
     const box = lines.current;
-    if (!box || !words?.length) return;
-    const spans = box.querySelectorAll<HTMLElement>("[data-w]");
-    let lit = -2;
+    if (!box || !words?.length || !shown) return;
+    const spans = [...box.querySelectorAll<HTMLElement>("[data-w]")];
+    // the word an earlier run lit, so only one is ever lit
+    let lit = spans.findIndex((s) => s.hasAttribute("data-now"));
     let raf = 0;
     const show = () => {
       const at = wordAt(words, clock());
@@ -76,9 +79,9 @@ export function NarrationCaption({
     };
     raf = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(raf);
-    // the clock is the voice's, read on each frame
+    // the clock is read on each frame, not a reason to start again
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, words, playing]);
+  }, [id, words, playing, shown]);
 
   if (!caption) return null;
   return (

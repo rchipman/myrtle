@@ -550,7 +550,7 @@ export function StopNarrator({
         caption={caption}
         shown={captionOn}
         playing={playing}
-        clock={() => voice().currentTime * 1000}
+        clock={() => (playing ? voice().currentTime * 1000 : intoRef.current)}
       />
       <span
         className="flex items-center gap-1 font-ui"
