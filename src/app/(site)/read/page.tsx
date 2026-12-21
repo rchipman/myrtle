@@ -347,9 +347,14 @@ export default function Page() {
               over more than a thousand years, in Hebrew, Aramaic and Greek.
               Here is how it reached you.
             </p>
-            <ol className="relative mt-(--space-5) space-y-(--space-5) before:absolute before:top-2 before:bottom-2 before:left-[27px] before:w-0.5 before:bg-gilt/40">
+            {/* the line runs medallion to medallion and stops at the last
+                (Rob, 2026-12-20: "the last ... should not extend the line") */}
+            <ol className="mt-(--space-5) space-y-(--space-5)">
               {CAME_TO_BE.map((step, i) => (
-                <li key={step.title} className="relative flex gap-(--space-4)">
+                <li
+                  key={step.title}
+                  className="relative flex gap-(--space-4) not-last:before:absolute not-last:before:top-14 not-last:before:-bottom-(--space-5) not-last:before:left-[27px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
+                >
                   <StepMedallion step={step} />
                   <div className="min-w-0 pt-0.5 font-ui text-sm">
                     <p className="type-kicker text-ink">{step.when}</p>
