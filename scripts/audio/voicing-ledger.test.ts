@@ -87,7 +87,7 @@ describe("voicing ledger", () => {
       clips: [{ key: "x", sec: 12, keptSec: 11, hash: "h3" }],
       replaced: [{ key: "x", sec: 10, why: "rewrite" }],
     });
-    const live = (_p: string, k: string, h: string) =>
+    const live = (_p: string, _k: string, h: string | null) =>
       h === "h2" || h === "h3" ? 10 : null;
     const t = totals([first, second], live);
     expect(t.byItem.a).toMatchObject({ keptSec: 10, replacedSec: 10 });

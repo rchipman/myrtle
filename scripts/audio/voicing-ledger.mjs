@@ -139,6 +139,10 @@ export const replacedWhy = (oldText, newText, because) =>
  * clip is gone (liveSec reads the manifests); a replaced clip's length is
  * the one its replacing run saw.
  */
+/**
+ * @param {any[]} lines
+ * @param {(path: string, key: string, hash: string | null) => number | null} [live]
+ */
 export function totals(lines, live = () => null) {
   const blank = () => ({
     runs: 0,
@@ -197,7 +201,9 @@ export function totals(lines, live = () => null) {
     }
   }
   for (const c of made) for (const g of c.groups) g.madeSec += c.sec;
-  const finish = ({ madeSec, ...g }) => {
+  /** @param {ReturnType<typeof blank>} group */
+  const finish = (group) => {
+    const { madeSec, ...g } = group;
     const thrownSec = g.refusedSec + g.replacedSec;
     const keptSec = madeSec - g.replacedSec;
     return {
