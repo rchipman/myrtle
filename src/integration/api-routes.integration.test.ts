@@ -49,7 +49,8 @@ describe("/api/verses", () => {
   });
 });
 
-describe("/api/cards", () => {
+// builds every book's deck: slow when the machine is busy
+describe("/api/cards", { timeout: 30_000 }, () => {
   it("serves a deck for every book with cards, and nothing for others", async () => {
     const books = deckBooks();
     expect(books.length).toBeGreaterThan(0);

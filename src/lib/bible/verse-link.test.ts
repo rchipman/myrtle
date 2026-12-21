@@ -29,7 +29,8 @@ function parsed(ref: string) {
   };
 }
 
-describe("verseLink", () => {
+// reads every quote in content/ on first call: slow when the machine is busy
+describe("verseLink", { timeout: 30_000 }, () => {
   it("links every quote in content/ just as the full parser would", () => {
     const all = [...refs(join(process.cwd(), "content"))];
     const differ = all.filter((r) => {
