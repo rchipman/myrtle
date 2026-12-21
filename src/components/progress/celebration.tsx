@@ -2,7 +2,7 @@
 import Link from "@/components/myrtle/link";
 import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
-import { Award, MonitorSmartphone, UserRound } from "lucide-react";
+import { Award, Check, MonitorSmartphone, UserRound } from "lucide-react";
 import {
   useCallback,
   useEffect,
@@ -16,7 +16,6 @@ import {
 import { Button } from "@/components/myrtle/button";
 import { BookAward } from "@/components/myrtle/book-stamp";
 import { Portrait } from "@/components/myrtle/portrait";
-import { Flower } from "@/components/myrtle/brand";
 import { Medallion } from "@/components/myrtle/theme-medallion";
 import { EraSketch } from "@/components/myrtle/era-sketch";
 import { usePath, usePathProgress } from "@/components/path/path-context";
@@ -351,9 +350,9 @@ const OUT_MS = 200;
  * card or focus inside it pauses the timer.
  */
 /**
- * An earned medallion (Rob, 2026-12-08): the gold border, with the myrtle
- * flower set on top of it for mastery. The flower blooms in just after the
- * card rises.
+ * An earned medallion (Rob, 2026-12-08): the gold border, with a check in
+ * its corner (Rob, 2026-12-20, in place of the myrtle flower). The check
+ * pops in just after the card rises.
  */
 function MasterySeal({
   shown,
@@ -367,17 +366,18 @@ function MasterySeal({
     // like polished metal catching the light from the top left
     <span className="relative grid place-items-center rounded-full bg-[conic-gradient(from_210deg,color-mix(in_oklab,var(--gilt)_85%,black),var(--gilt)_25%,color-mix(in_oklab,var(--gilt)_78%,white)_45%,var(--gilt)_65%,color-mix(in_oklab,var(--gilt)_85%,black))] p-[2.5px] leading-none shadow-raised">
       {children}
-      <svg
+      {/* a check, as a stamped stop wears on the Path map, in place of the
+          gold flower (Rob, 2026-12-20: "we should remove that and put a
+          check instead") */}
+      <span
         aria-hidden
-        viewBox="-27 -27 54 54"
         className={cn(
-          "absolute -top-3 left-1/2 size-7 -translate-x-1/2 transition-[scale,rotate] delay-300 duration-500 ease-out motion-reduce:transition-none",
-          shown ? "scale-100 rotate-0" : "scale-0 -rotate-45",
+          "absolute -top-1 -right-1 grid size-6 place-items-center rounded-full border-2 border-surface-raised bg-ink text-on-ink transition-[scale] delay-300 duration-500 ease-out motion-reduce:transition-none",
+          shown ? "scale-100" : "scale-0",
         )}
       >
-        <circle r={25} fill="var(--surface-raised)" />
-        <Flower />
-      </svg>
+        <Check className="size-3.5" strokeWidth={3} />
+      </span>
     </span>
   );
 }
