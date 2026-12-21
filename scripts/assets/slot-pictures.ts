@@ -16,6 +16,7 @@
  *
  * Usage: npx tsx scripts/assets/slot-pictures.ts <picks.json> [--dry]
  */
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import prettier from "prettier";
@@ -29,7 +30,7 @@ type Image = {
   title: string;
   credit: string;
   sourceUrl: string;
-  focus: [number, number];
+  focus?: [number, number];
   status: "draft" | "approved";
 };
 type Fetch = {
@@ -79,7 +80,10 @@ function where(p: Pick) {
   return "chapter" in p ? p.chapter : `${p.idea} (${p.brief})`;
 }
 
-/** "File:Gustave Doré - Lot (1866).jpg" → "gustave-dore-lot-1866". */
+/**
+ * "File:Gustave Doré - Lot (1866).jpg" → "gustave-dore-lot-1866-3f2a9c", the
+ * hash of the whole name keeping two files that read alike apart.
+ */
 const slug = (file: string) =>
   file
     .replace(/^File:/, "")
@@ -89,13 +93,15 @@ const slug = (file: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "")
-    .slice(0, 60);
+    .slice(0, 60) +
+  "-" +
+  createHash("sha1").update(file).digest("hex").slice(0, 6);
 
 async function picture(p: Pick, src: string): Promise<Image> {
   if ("reuse" in p) {
     const img = credited.get(p.reuse);
     if (!img) throw new Error(`${where(p)}: no credited picture ${p.reuse}`);
-    return { ...img, focus: [...img.focus] as [number, number] };
+    return structuredClone(img);
   }
   const out = path.join(root, "public", src);
   if (!dry && !existsSync(out)) {
@@ -132,15 +138,16 @@ for (const p of picks) {
         path.join(root, "content/books", book, "ideas", `${id}.json`),
       );
       if (!ideas.ideas[p.idea] && !known) throw new Error("no such idea");
-      const list = (ideas.ideas[p.idea] ??= []);
-      let slot = list.find((s) => s.brief === p.brief);
+      let slot = ideas.ideas[p.idea]?.find((s) => s.brief === p.brief);
       if (slot?.image) {
         console.log(`${where(p)}: has a picture, left alone`);
         continue;
       }
       const src = "file" in p ? `/art/ideas/${book}/${slug(p.file)}.webp` : "";
+      // the idea's entry is made only once its picture is in hand: a failed
+      // fetch leaves no empty list, which the manifest refuses
       const image = await picture(p, src);
-      if (!slot) list.push((slot = { brief: p.brief }));
+      if (!slot) (ideas.ideas[p.idea] ??= []).push((slot = { brief: p.brief }));
       slot.image = image;
       console.log(`${where(p)}: ${image.src}`);
     }

@@ -23,17 +23,28 @@ const opt = (k, d) => {
 };
 const base = opt("--base", "http://127.0.0.1:3000").replace(/\/$/, "");
 const json = opt("--json");
-const KINDS = ["pages", "books", "ideas", "chapters", "sheets", "reference"];
-const MORE = ["dives", "paths"];
+/** The <loc>s of a sitemap file on the server; a missing or empty one fails the check. */
+async function locs(file) {
+  const res = await fetch(`${base}/${file}`);
+  const xml = await res.text();
+  const found = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
+    (m) => new URL(m[1]).pathname,
+  );
+  if (!res.ok || !found.length) {
+    console.error(`${file}: ${res.status}, ${found.length} entries`);
+    process.exit(1);
+  }
+  return found;
+}
 
+// every sitemap the index lists, so a new kind is swept without a change here
 const urls = [];
-for (const kind of [...KINDS, ...MORE]) {
-  const xml = await (await fetch(`${base}/sitemap-${kind}.xml`)).text();
-  for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
-    const path = new URL(m[1]).pathname;
+for (const file of await locs("sitemap.xml")) {
+  for (const path of await locs(file.slice(1))) {
     urls.push(path);
     // an idea's open page (the reader, page by page) is not in the sitemap
-    const idea = kind === "ideas" && path.match(/^\/read\/([^/]+)\/([^/]+)$/);
+    const idea =
+      file === "/sitemap-ideas.xml" && path.match(/^\/read\/([^/]+)\/([^/]+)$/);
     if (idea) urls.push(`/read/${idea[1]}/open/${idea[2]}`);
   }
 }
