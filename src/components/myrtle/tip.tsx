@@ -112,12 +112,37 @@ export function TipLayer() {
       role="tooltip"
       className={cn(
         "pointer-events-none fixed z-[100] max-w-64 transition-opacity duration-100",
+        tip.text.split("\n").length > 8 && "max-w-96",
         TIP_TONES[tip.tone],
         at ? "opacity-100" : "opacity-0",
       )}
       style={{ left: at?.left ?? 0, top: at?.top ?? 0 }}
     >
-      <span className="block tabular-nums">{tip.text}</span>
+      {/* one line per line of the text; a long list sits in two columns
+          (Rob, 2026-12-20, on a Path's decks: "this could be laid out better") */}
+      {tip.text.includes("\n") ? (
+        <span
+          className={cn(
+            "grid tabular-nums",
+            tip.text.split("\n").length > 8 && "w-max grid-flow-col gap-x-4",
+          )}
+          style={
+            tip.text.split("\n").length > 8
+              ? {
+                  gridTemplateRows: `repeat(${Math.ceil(tip.text.split("\n").length / 2)}, auto)`,
+                }
+              : undefined
+          }
+        >
+          {tip.text.split("\n").map((line, i) => (
+            <span key={i} className="block">
+              {line}
+            </span>
+          ))}
+        </span>
+      ) : (
+        <span className="block tabular-nums">{tip.text}</span>
+      )}
       {tip.note && (
         <span className={cn("mt-0.5 block", NOTE[tip.tone])}>{tip.note}</span>
       )}
