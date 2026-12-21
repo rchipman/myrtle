@@ -537,31 +537,36 @@ export default async function EchoesPage({
               *
             </a>
           </p>
-          <div className="flex w-full min-w-0 items-center gap-2">
-            {chapters.length > 1 && (
-              <ChapterJumps
-                label={`${book.title} chapters`}
-                chapters={
-                  shownChapters.size > 0
-                    ? chapters.filter((c) => shownChapters.has(c))
-                    : chapters
-                }
+          {/* on a phone, two rows: the chapter jumps and the way up, then the two switches (Rob, 2026-12-20: "a bit cramped") */}
+          <div className="flex w-full min-w-0 flex-wrap items-center gap-2">
+            <div className="flex min-w-0 basis-full items-center gap-2 sm:flex-1 sm:basis-auto">
+              {chapters.length > 1 && (
+                <ChapterJumps
+                  label={`${book.title} chapters`}
+                  chapters={
+                    shownChapters.size > 0
+                      ? chapters.filter((c) => shownChapters.has(c))
+                      : chapters
+                  }
+                />
+              )}
+              <a
+                href="#"
+                data-tip="Back to the top"
+                className="grid size-7 shrink-0 place-items-center rounded-full border border-rule bg-surface-raised text-ink hover:border-gilt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+              >
+                <ArrowUp aria-hidden className="size-3.5" />
+                <span className="sr-only">Back to the top</span>
+              </a>
+            </div>
+            <div className="flex shrink-0 items-center gap-2 sm:ml-auto">
+              <EchoReach className="shrink-0" />
+              <SiteTranslationSwitch
+                small
+                label="Bible text for every passage"
+                className="shrink-0"
               />
-            )}
-            <a
-              href="#"
-              data-tip="Back to the top"
-              className="grid size-7 shrink-0 place-items-center rounded-full border border-rule bg-surface-raised text-ink hover:border-gilt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-            >
-              <ArrowUp aria-hidden className="size-3.5" />
-              <span className="sr-only">Back to the top</span>
-            </a>
-            <EchoReach className="ml-auto shrink-0" />
-            <SiteTranslationSwitch
-              small
-              label="Bible text for every passage"
-              className="shrink-0"
-            />
+            </div>
           </div>
         </div>
       </div>
