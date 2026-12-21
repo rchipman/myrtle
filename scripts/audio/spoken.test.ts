@@ -28,6 +28,11 @@ describe("spoken: page text for the narrator's ear", () => {
       "In Second Kings chapter 17, verse 6 and Amos chapter 5, verses 24 to 27.",
     );
   });
+  it("says a range across chapters", () => {
+    expect(spoken("John 7:53-8:11")).toBe(
+      "John chapter 7, verse 53 to chapter 8, verse 11",
+    );
+  });
   it("expands Jr. and St.", () => {
     expect(spoken("Martin Luther King Jr. and St. Paul")).toBe(
       "Martin Luther King Junior and Saint Paul",

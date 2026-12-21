@@ -17,8 +17,12 @@ export function spoken(text) {
       NUMBERED_BOOK,
       (_, n, book) => `${["First", "Second", "Third"][n - 1]} ${book}`,
     )
-    .replace(BARE_REF, (_, c, v, to) =>
-      to ? `chapter ${c}, verses ${v} to ${to}` : `chapter ${c}, verse ${v}`,
+    .replace(BARE_REF, (_, c, v, c2, v2) =>
+      c2
+        ? `chapter ${c}, verse ${v} to chapter ${c2}, verse ${v2}`
+        : v2
+          ? `chapter ${c}, verses ${v} to ${v2}`
+          : `chapter ${c}, verse ${v}`,
     )
     .replace(/\bJr\./g, "Junior")
     .replace(/\bSt\. (?=[A-Z])/g, "Saint ")
@@ -42,7 +46,8 @@ const REGNAL =
   /\b([A-Z][a-z]+) (VIII|VII|VI|IV|III|II\b|(?:I|V)(?=,\s+(?:who|king|son)\b|\s+(?:of|ruled)\b|\)))/g;
 const NUMBERED_BOOK =
   /\b([123]) (Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras)\b/g;
-const BARE_REF = /\b(\d+):(\d+)(?:[-–](\d+))?\b/g;
+// 5:24, 5:24-27, or across chapters 7:53-8:11
+const BARE_REF = /\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
 
 /**
  * What the voice may still say wrong once `spoken` has done its part, as
