@@ -7,7 +7,8 @@
  *
  * - Where we are: the welcome (left out when the reader comes straight on
  *   from the stop before), the arc's opening, the picture, the opening
- *   paragraph itself, the bridge in, the world around the story.
+ *   paragraph itself, the bridge in, the world around the story (led into
+ *   by a line saying what it is).
  * - Read: the idea itself, then each verse it leads into, lead-in first.
  * - Checkpoint: the Explorer hears the recap and plays on; the Scholar hears
  *   the quiz's opening and the player waits for the answers.
@@ -195,6 +196,21 @@ export function stopScript({
   const say = (part: string, extra?: Parameters<typeof clip>[1]) =>
     clip(`${stop}/${part}`, extra);
 
+  // an aside set apart under its own kicker (the world around the story) is
+  // led into by a line saying what it is: the path's wordings for its kind
+  // in turn, by the stop's place, so no two stops in a row say the same
+  // (path-narration-aside-leadins)
+  const place = pathStopIds(path).indexOf(stop);
+  const aside = (kind: string, parts: NarrationPart[]): NarrationPart[] => {
+    if (!parts.length) return parts;
+    const wordings = Object.keys(m)
+      .filter((k) => k.startsWith(`_path/aside-${kind}-`))
+      .sort((a, b) => wordingNo(a) - wordingNo(b));
+    return wordings.length
+      ? [...clip(wordings[Math.max(0, place) % wordings.length]), ...parts]
+      : parts;
+  };
+
   // each lead-in goes to the idea whose verses it reads, else the one whose
   // passage holds it; the place's verse goes to See it
   const placed = new Map<string, string>();
@@ -259,7 +275,7 @@ export function stopScript({
       ...say("recap", { at: "opening" }),
       ...say("bridge-before", { at: "bridge-before" }),
       // the world around the story, under the bridge on the page
-      ...say("world", { at: "world" }),
+      ...aside("world", say("world", { at: "world" })),
       ...leadInto("where"),
     ],
     "see-it": leadInto("see-it"),
@@ -287,6 +303,18 @@ export function stopScript({
       i === 0 ? say("quizintro", { mode: "scholar" }) : [];
   });
   return script;
+}
+
+/** A wording's number in its key (`_path/aside-world-3`). */
+const wordingNo = (key: string) => Number(key.split("-").pop()) || 0;
+
+/** A path's stops in order, road then side, as its file lists them. */
+function pathStopIds(path: string) {
+  const p = readJson<{
+    sessions?: Array<{ id: string }>;
+    sideStops?: Array<{ id: string }>;
+  }>(`content/paths/${path}.json`);
+  return [...(p?.sessions ?? []), ...(p?.sideStops ?? [])].map((s) => s.id);
 }
 
 /** Clips whose words the stop's page shows as they are said: the idea, the

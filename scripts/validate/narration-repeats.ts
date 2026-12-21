@@ -16,6 +16,9 @@
  * - The welcome doesn't retell the stop's recap, read word for word after it
  *   (path-narration-opening-read): no run of 6 or more words from it.
  *
+ * - A path whose stops have a world around the story has 4 to 6 lines to
+ *   lead into it (asides.world), taken in turn (path-narration-aside-leadins).
+ *
  * Warnings for the review agent: the Whole Story's words are rewritten as
  * one script in whole-story-one-script, the other paths in
  * narration-polish-rollout.
@@ -238,19 +241,26 @@ function readJson(f: string): unknown {
   }
 }
 
-/** Each stop's recap, road and side, from the path itself. */
-function recaps(root: string, path: string) {
-  const out = new Map<string, string>();
+/** Each stop's recap, road and side, from the path itself, and whether any
+ * stop has a world around the story. */
+function pathText(root: string, path: string) {
+  const recap = new Map<string, string>();
+  let world = false;
   const p = readJson(join(root, `content/paths/${path}.json`)) as {
     sessions?: unknown;
     sideStops?: unknown;
   } | null;
   for (const list of [p?.sessions, p?.sideStops])
-    for (const s of Array.isArray(list) ? list : [])
+    for (const s of Array.isArray(list) ? list : []) {
       if (typeof s?.id === "string" && typeof s.recap === "string")
-        out.set(s.id, s.recap);
-  return out;
+        recap.set(s.id, s.recap);
+      if (typeof s?.world === "string") world = true;
+    }
+  return { recap, world };
 }
+
+/** How many wordings a kind of aside's lead-in has, to take in turn. */
+const WORDINGS = [4, 6] as const;
 
 export function checkNarrationRepeats(root = process.cwd()): Issue[] {
   const dir = join(root, "content/paths/narration");
@@ -273,7 +283,22 @@ export function checkNarrationRepeats(root = process.cwd()): Issue[] {
     const stops = Object.entries(n.stops ?? {}).filter(
       (e): e is [string, Stop] => !!e[1] && typeof e[1] === "object",
     );
-    const recap = recaps(root, name.replace(/\.json$/, ""));
+    const { recap, world } = pathText(root, name.replace(/\.json$/, ""));
+    // the lines that lead into an aside (path-narration-aside-leadins)
+    const asides = (n as { asides?: Record<string, unknown> }).asides ?? {};
+    if (world && !("world" in asides))
+      warn(
+        "asides",
+        `the path's stops have a world around the story, but no asides.world lines to lead into it: write ${WORDINGS.join(" to ")} (path-narration-aside-leadins)`,
+      );
+    for (const [kind, list] of Object.entries(asides)) {
+      const k = Array.isArray(list) ? list.length : 0;
+      if (k < WORDINGS[0] || k > WORDINGS[1])
+        warn(
+          `asides.${kind}`,
+          `${k} wordings: ${WORDINGS.join(" to ")}, so stops in a row never say the same (path-narration-aside-leadins)`,
+        );
+    }
     for (const [id, stop] of stops) {
       const run =
         typeof stop.welcome === "string" && recap.has(id)

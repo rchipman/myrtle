@@ -107,6 +107,10 @@ function lines() {
   add("_path/award", n.award);
   for (const [arc, t] of Object.entries(n.arcAwards ?? {}))
     add(`_path/arc-${arc}`, t);
+  // the lines that lead into an aside, a few wordings a kind, shared by the
+  // path's stops in turn (path-narration-aside-leadins)
+  for (const [kind, list] of Object.entries(n.asides ?? {}))
+    (list ?? []).forEach((t, i) => add(`_path/aside-${kind}-${i + 1}`, t));
   add("_path/lesson", p.lesson);
   const stops = [...p.sessions, ...(p.sideStops ?? [])];
   const ideas = new Set();

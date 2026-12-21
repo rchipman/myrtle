@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
@@ -11,6 +12,24 @@ vi.mock("node:fs", async (real) => {
       file,
       ...rest,
     );
+    // the asides' lead-ins (path-narration-aside-leadins) are voiced in
+    // whole-story-one-script's run: until then, four wordings and their
+    // words are made here
+    const asides = [1, 2, 3, 4].map((n) => ({
+      key: `_path/aside-world-${n}`,
+      text: `Around the story, wording ${n}.`,
+    }));
+    if (String(file).endsWith("data/audio/narration/whole-story.words.json")) {
+      const w = JSON.parse(text);
+      for (const { key, text: t } of asides)
+        w[key] ??= [...t.matchAll(/[\p{L}\p{N}]+/gu)].map((x, i) => [
+          x.index,
+          x.index + x[0].length,
+          i * 300,
+          i * 300 + 250,
+        ]);
+      return JSON.stringify(w);
+    }
     if (!String(file).endsWith("data/audio/narration/whole-story.json"))
       return text;
     const m = JSON.parse(text);
@@ -20,6 +39,13 @@ vi.mock("node:fs", async (real) => {
         hash: "x",
         ms: 20000,
         text: "The world around the story.",
+      };
+    for (const { key, text: t } of asides)
+      m[key] ??= {
+        src: `/audio/paths/whole-story/${key.replace("/", "--")}.mp3`,
+        hash: "x",
+        ms: 3000,
+        text: t,
       };
     // the recap is voiced in whole-story-one-script's run
     m["abrahams-call/recap"] ??= {
@@ -145,6 +171,36 @@ describe("follow along targets (path-narration-follow-along)", () => {
       where.findIndex((p) => p.kind === "clip" && p.src.endsWith(name));
     expect(recap).toBeGreaterThan(after("--picture.mp3"));
     expect(recap).toBeLessThan(after("--bridge-before.mp3"));
+  });
+
+  it("leads into every world around the story with a line, never the same at two stops in a row (path-narration-aside-leadins)", () => {
+    const road = JSON.parse(
+      readFileSync("content/paths/whole-story.json", "utf8"),
+    ) as { sessions: Array<{ id: string }> };
+    let before = "";
+    let led = 0;
+    for (const { id } of road.sessions) {
+      const where =
+        stopScript({
+          path: "whole-story",
+          stop: id,
+          arcEnds: false,
+          last: false,
+          ideas: [],
+        })?.where ?? [];
+      const world = where.findIndex(
+        (p) => p.kind === "clip" && p.at === "world",
+      );
+      if (world < 0) continue;
+      const lead = where[world - 1];
+      expect(lead?.kind === "clip" && lead.src).toMatch(/aside-world-\d\.mp3$/);
+      expect(lead).toMatchObject({ caption: true });
+      const src = lead.kind === "clip" ? lead.src : "";
+      expect(src).not.toBe(before);
+      before = src;
+      led++;
+    }
+    expect(led).toBe(road.sessions.length);
   });
 
   it("names the opening, the bridges and the question", () => {

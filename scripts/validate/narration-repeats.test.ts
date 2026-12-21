@@ -191,4 +191,26 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
       },
     ]);
   });
+
+  it("asks for 4 to 6 lines to lead into a path's world around the story (path-narration-aside-leadins)", () => {
+    const root = mkdtempSync(join(tmpdir(), "narration-asides-"));
+    mkdirSync(join(root, "content/paths/narration"), { recursive: true });
+    const path = { sessions: [{ id: "a", recap: "A.", world: "Ur." }] };
+    writeFileSync(join(root, "content/paths/p.json"), JSON.stringify(path));
+    writeFileSync(join(root, "content/paths/q.json"), JSON.stringify(path));
+    writeFileSync(
+      join(root, "content/paths/narration/p.json"),
+      JSON.stringify({ stops: {} }),
+    );
+    writeFileSync(
+      join(root, "content/paths/narration/q.json"),
+      JSON.stringify({ stops: {}, asides: { world: ["One.", "Two."] } }),
+    );
+    expect(
+      checkNarrationRepeats(root).map((i) => `${i.file} ${i.path}`),
+    ).toEqual([
+      "content/paths/narration/p.json asides",
+      "content/paths/narration/q.json asides.world",
+    ]);
+  });
 });

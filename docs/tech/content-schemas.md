@@ -96,7 +96,9 @@ failures):
   phrase of 4 or more words opening or closing one kind of clip in more than
   a fifth of the path's stops (2 at least), a name or number standing for any
   and counting as a word, with two words of its own; no welcome sharing 6 or
-  more words in a row with the stop's recap, which is read after it.
+  more words in a row with the stop's recap, which is read after it; and a
+  path with world paragraphs has 4 to 6 `asides.world` lines to lead into
+  them, taken in turn.
 
 ## Changing a schema
 
