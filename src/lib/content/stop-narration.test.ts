@@ -211,7 +211,8 @@ describe("follow along targets (path-narration-follow-along)", () => {
 
   it("takes only the wordings the file holds now, and none until two are voiced", () => {
     // Codex on 9cfa67ed: a retired wording, or one voiced alone
-    const voiced = (keys: string[]) => (k: string) => keys.includes(k);
+    const voiced = (keys: string[]) => (k: string) =>
+      keys.includes(k) ? `Wording ${k.at(-1)}.` : undefined;
     const six = [1, 2, 3, 4, 5, 6].map((n) => `_path/aside-world-${n}`);
     const four = ["a", "b", "c", "d"];
     expect(
@@ -227,6 +228,14 @@ describe("follow along targets (path-narration-follow-along)", () => {
         asideWording("world", four, voiced([six[0], six[3]]), at),
       ),
     ).toEqual([six[0], six[3], six[0]]);
+    // Codex on 0e860be1: two takes that say the same are one wording
+    const same = (k: string) =>
+      k === six[0]
+        ? "Around us, the world."
+        : k === six[1]
+          ? "Around us: the world!"
+          : undefined;
+    expect(asideWording("world", four, same, 0)).toBeUndefined();
   });
 
   it("names the opening, the bridges and the question", () => {

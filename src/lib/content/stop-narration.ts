@@ -206,7 +206,7 @@ export function stopScript({
     const key = asideWording(
       kind,
       narration?.asides?.[kind],
-      (k) => !!m[k],
+      (k) => m[k]?.text,
       place,
     );
     return key ? [...clip(key), ...parts] : parts;
@@ -311,17 +311,30 @@ export function stopScript({
  * this place (path-narration-aside-leadins): the wordings the narration file
  * holds now (`list`), as voiced, taken in turn. A wording it no longer holds
  * is not played, though its clip stays in the manifest; one alone would be
- * said at every stop, so none until two are voiced.
+ * said at every stop, so none until two different ones are voiced. (Like
+ * every clip, a wording plays its last voiced take until narrate.mjs voices
+ * its new words.)
  */
 export function asideWording(
   kind: string,
   list: unknown,
-  voiced: (key: string) => boolean,
+  /** A key's words as voiced, or undefined while it isn't. */
+  voiced: (key: string) => string | undefined,
   place: number,
 ) {
+  // two takes that say the same are one wording
+  const said = new Set<string>();
   const keys = (Array.isArray(list) ? list : [])
     .map((_, i) => `_path/aside-${kind}-${i + 1}`)
-    .filter(voiced);
+    .filter((k) => {
+      const words = voiced(k)
+        ?.toLowerCase()
+        .replace(/[^\p{L}\p{N}]+/gu, " ")
+        .trim();
+      if (!words || said.has(words)) return false;
+      said.add(words);
+      return true;
+    });
   return keys.length > 1 ? keys[Math.max(0, place) % keys.length] : undefined;
 }
 
