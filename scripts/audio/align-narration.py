@@ -257,7 +257,7 @@ def main():
     only = args[args.index("--only") + 1].split(",") if "--only" in args else None
     only = list(cuts) if cuts else only
     out = json.load(open(wfile)) if only and os.path.exists(wfile) else {}
-    trimmed, still = [], []
+    trimmed, still, changed = [], [], False
     for i, (k, v) in enumerate(sorted(manifest.items())):
         if only and k not in only:
             continue
@@ -265,15 +265,19 @@ def main():
         # trim only a clip the model hears the lead in: on a clean clip the
         # lead, aligned anyway, can push the first word late and cut it
         if k in cuts:
-            ws = [[0, 0, cuts[k] + 150, 0]]
+            cut = cuts[k]  # asked for: cut where told, however early
         elif heard_lead(mp3, v["text"]):
             ws = align(mp3, v["text"], LEAD)
+            cut = ws[0][2] - 150 if ws and ws[0][2] > LATE_MS else None
         else:
-            ws = None
-        if ws and ws[0][2] > LATE_MS:
-            trim(mp3, max(0, ws[0][2] - 150))
-            v["ms"] = duration_ms(mp3)
+            cut = None
+        if cut is not None:
+            trim(mp3, max(0, cut))
             trimmed.append(k)
+        # measured every time, so a run stopped after a trim heals on the next
+        ms = duration_ms(mp3)
+        if v["ms"] != ms:
+            v["ms"], changed = ms, True
         out[k] = align(mp3, v["text"])
         if heard_lead(mp3, v["text"]):
             still.append(k)
@@ -282,7 +286,7 @@ def main():
     with open(wfile, "w") as f:
         json.dump(out, f, separators=(",", ":"))
         f.write("\n")
-    if trimmed:
+    if changed:
         with open(mfile, "w") as f:
             json.dump(manifest, f, indent=1, ensure_ascii=False)
             f.write("\n")

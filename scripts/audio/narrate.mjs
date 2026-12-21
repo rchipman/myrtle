@@ -24,7 +24,13 @@
 // refused, never saved.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs";
 import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -206,6 +212,11 @@ async function submit() {
 async function fetchBatches() {
   const at = rest.indexOf("--only");
   const only = at < 0 ? null : rest[at + 1];
+  if (
+    at >= 0 &&
+    (!only || only.startsWith("--") || only.startsWith("batches/"))
+  )
+    throw new Error("--only needs a key prefix, e.g. --only at-sinai/welcome");
   const names = rest.filter((x, i) => at < 0 || (i !== at && i !== at + 1));
   if (!names.length)
     throw new Error("fetch needs the batch names submit printed");
@@ -254,7 +265,9 @@ async function fetchBatch(name, only) {
     const pcm = path.join(tmp, "clip.pcm");
     writeFileSync(pcm, Buffer.from(data.data, "base64"));
     const file = `${dir}/${k.replace("/", "--")}.mp3`;
-    mkdirSync(path.dirname(file), { recursive: true });
+    // encoded beside the pcm and judged there: a refused clip never
+    // replaces the published one
+    const made = path.join(tmp, "clip.mp3");
     execFileSync("ffmpeg", [
       "-y",
       "-loglevel",
@@ -275,7 +288,7 @@ async function fetchBatch(name, only) {
       "1",
       "-b:a",
       "48k",
-      file,
+      made,
     ]);
     const ms = Math.round(
       Number(
@@ -288,7 +301,7 @@ async function fetchBatch(name, only) {
             "format=duration",
             "-of",
             "csv=p=0",
-            file,
+            made,
           ],
           { encoding: "utf8" },
         ),
@@ -301,9 +314,10 @@ async function fetchBatch(name, only) {
       // never saved: it spoke something it wasn't given (its instructions)
       console.error(`${k}: refused, ${why}`);
       refused.push(k);
-      rmSync(file, { force: true });
       continue;
     }
+    mkdirSync(path.dirname(file), { recursive: true });
+    copyFileSync(made, file);
     m[k] = {
       src: `/${file.replace(/^public\//, "")}`,
       hash: sent.hash ?? hash(text),
