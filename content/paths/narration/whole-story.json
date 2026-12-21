@@ -11,626 +11,798 @@
     "to-the-ends-of-the-earth": "You have finished To the Ends of the Earth. You watched the Spirit come, the door open to every nation, and the good news travel all the way to Rome.",
     "all-things-new-arc": "You have finished All Things New. The garden door that closed in Genesis stands open again, with the tree of life by the river, and God at home with His people."
   },
+  "check": "A few questions on that one. Answer them, then press play to go on.",
+  "checkExplorer": "If you'd like to test yourself, the questions are here. For now, let's keep going.",
+  "review": "Before we go on, a quick look back. These questions come from earlier stops. Answer them, then press play.",
+  "reflectStop": "Take a moment with that question. When you're ready, press play.",
+  "asides": {
+    "world": [
+      "Let's step back and look at the wider world while this was happening.",
+      "Now a look beyond the story, at the world around it.",
+      "Here is what the world around them was like.",
+      "Before we go on, a glance at the world these people lived in.",
+      "Meanwhile, beyond the pages of the Bible, the world looked like this."
+    ],
+    "spotlight": [
+      "Let's pause here for a closer look.",
+      "One more thing worth knowing from this part of the story.",
+      "Now, a spotlight on something from this stop.",
+      "Before we go on, a closer look at one part of the story.",
+      "Here's something to keep in mind as the story goes on."
+    ]
+  },
+  "further": {
+    "good-world": "Go further sets out the main ways readers take the six days, and how the second telling in chapter 2 and an old Babylonian poem sit beside them. Press play whenever you'd like to move on.",
+    "garden-and-the-choice": "There's more on this story in Go further: what Catholic, Orthodox, Protestant and Jewish readers each take from it, and how Paul reads it in Romans chapter 5. Have a look, then press play to continue.",
+    "flood-and-covenant": "In Go further you'll find the different ways readers take the flood, the older flood stories from Mesopotamia, and the covenants that come after Noah's. Press play to go on to Babel.",
+    "babel": "The Go further card explains the name Babel, the great temple tower some scholars link to it, and why many Christians connect this story with Pentecost. Press play once you've had a look.",
+    "leave-your-country": "Go further looks at how Jews, Christians and Muslims each honor Abraham, and at the debate over when he lived. Press play when you'd like to keep going.",
+    "binding-of-isaac": "There's more in Go further: how Jewish readers keep this story as the Akedah, how Christians read it as faith, and how the Qur'an tells it differently. Take your time there, and press play to carry on.",
+    "birthright-and-blessing": "In Go further, Esau's line is traced to the people of Edom, and you can see how often Genesis favors the younger son. Press play when you're set to go on.",
+    "wrestling-at-the-jabbok": "The Go further card weighs who the wrestler might be, and tells of a custom Israel kept in memory of that night. When you've seen it, press play for the rest of the stop.",
+    "coat-and-the-pit": "The Go further card turns to how the Joseph story is told, and to Judah's part in it. Press play once you're ready to follow Joseph into Egypt.",
+    "meant-for-good": "There's more in Go further on providence, the belief that God works even through bad choices, and on how Joseph's bones travel on into Exodus. Press play to finish the stop.",
+    "a-new-king": "Go further asks which Pharaoh this was, and shares an old Jewish tradition about who the two midwives really were. Take a look, then press play when you're ready.",
+    "burning-bush": "There's more in Go further: why many Bibles print the name as LORD, an echo of I AM in John's Gospel, and how some Christians saw Mary in the bush. Play carries you on whenever you choose.",
+    "passover-lamb": "Go further looks at the last supper as a Passover meal, and at how the New Testament writers read that night in Egypt. Press play when you'd like to carry on.",
+    "through-the-sea": "In Go further you'll find the Sea of Reeds, the Song of the Sea in Jewish prayer, and Paul's picture of the crossing as baptism. Whenever you're ready, play takes us onward.",
+    "ten-words": "Go further explains why traditions count the ten differently, and why Deuteronomy gives the Sabbath another reason. When you've seen enough, press play for the next part of the story.",
+    "golden-calf": "Go further follows the calf forward, to a later king who set up two more, and to how Jewish and Christian writers remembered it. Whenever you like, press play and we'll carry on.",
+    "goodness-passes-by": "In Go further: where else in the Bible these words return, the thirteen attributes of mercy, and why artists gave Moses horns. Play is there when you're done looking.",
+    "twelve-spies": "Go further holds the Jewish fast day tied to that night of weeping, and the story of how Joshua got his name. Press play whenever you're ready for the next part.",
+    "hear-o-israel": "Its Go further tells how Jews pray these words today, and what a mezuzah and tefillin are. When you'd like to go on, press play.",
+    "the-walls-of-jericho": "Its Go further has Joshua's curse on anyone who rebuilds Jericho, how old the town really is, and the spiritual Joshua Fit the Battle of Jericho. Have a look, and press play when you'd like to continue.",
+    "as-for-me-and-my-house": "In Go further: Joseph's bones laid to rest at last, what standing stones meant, and who tradition says wrote the book. Whenever you're ready, play will take us on.",
+    "the-cycle-of-the-judges": "Go further explains what a judge really was, where a judge's authority came from, and how the cycle breaks down as the book goes on. Take a look, then press play to keep going.",
+    "gideon-in-the-winepress": "Its Go further covers why a winepress was an odd place to thresh, what the name Jerubbaal may first have meant, and an old jug that seems to carry that name. Play is yours whenever you want to move on.",
+    "give-us-a-king": "Its Go further asks why Samuel minds so much when Deuteronomy already allows a king, and recalls Gideon's own answer to a crown. Have a look, and then press play.",
+    "david-and-goliath": "Go further holds the copies that disagree on Goliath's height, how deadly a sling could be, and a find at Gath with names like his. Play is waiting when you want to continue.",
+    "davids-son": "Go further follows the promise from Solomon to the prophets' long hope for a king from David's line, a hope Jews and Christians share and read differently. When you've had a look, press play to carry on.",
+    "you-are-that-man": "Go further stays with Psalm 51: its place in Jewish, Catholic and Orthodox prayer, a famous setting of it from the sixteen hundreds, and the old law behind David's verdict on the rich man. Press play whenever you're ready.",
+    "an-understanding-heart": "Go further gathers what Rashi and Matthew Henry made of Solomon's request, what the Hebrew behind his words really says, and one small word of warning in verse 3. Press play once you've finished.",
+    "building-the-temple": "In Go further, the temples archaeologists compare with Solomon's, why the rabbis prized a building site with no iron tools, and what Augustine saw in the temple. Then press play and we'll go on.",
+    "to-your-tents-o-israel": "Go further weighs how the Bible blames Rehoboam's pride and also calls the split the Lord's doing, where that cry of revolt was heard before, and what historians debate about the kingdom before the split. When you're ready for Carmel, press play.",
+    "fire-on-mount-carmel": "In Go further: what Rashi and Matthew Henry made of the people's wavering, which Baal Jezebel's prophets may have served, and the Carmelite friars who look to Elijah. Then press play to finish the stop.",
+    "does-job-fear-god-for-nothing": "In Go further: how ha-satan became the devil in Greek, what the rabbis said about him, and a small Hebrew word, hinnam, that does a lot of work. When you've had a look, press play to go on.",
+    "out-of-the-whirlwind": "Waiting in Go further: William Blake's engraving of the morning stars, an ancient sky disc from Germany, and a note on how God's speech leans toward wonder. Play will take you on whenever you like.",
+    "appointed-feasts": "Go further shows how Jews keep Sukkot today, and how Christians hear Passover, firstfruits and Pentecost in the gospel story. Press play to go on once you're ready.",
+    "day-of-atonement": "Go further digs into the word scapegoat and how Yom Kippur is kept today. Once you've had a look, play will carry you on.",
+    "where-you-go": "Go further looks at hesed, the Hebrew word for loyal love, and at why a Moabite's welcome stood out. When you're ready, press play and we'll carry on.",
+    "line-to-david": "In Go further, readers weigh why Matthew names these women, and the Talmud asks whether David's Moabite roots mattered. Press play once you've had a look.",
+    "the-lord-is-my-shepherd": "Go further has more on the shepherd as a picture of kings, on Jesus calling himself the good shepherd, and on Psalm 23 sung at funerals and in a well known Scottish hymn. Have a look, then press play to move on.",
+    "how-long-o-lord": "In Go further: how common laments really are, the lament Jesus prayed on the cross, and where Psalm 88 is still prayed today. Play takes us on when you're done.",
+    "the-beginning-of-knowledge": "Go further explains where the name Proverbs comes from, links its key line to Job and Psalm 111, and says who the simple are. Read what you like, and press play to continue.",
+    "a-time-for-everything": "There's a little more in Go further: where the Teacher comes back to time, a timely word from Proverbs, and what Pete Seeger said he added to the song. Press play whenever it suits you.",
+    "the-fall-of-samaria": "In Go further: where the Samaritans say they come from, a commentator's thought on the tribute Israel paid first, and the legend of the Ten Lost Tribes. Press play when you want to see Jerusalem's turn.",
+    "jerusalem-falls": "Its Go further holds Babylonian tablets that seem to name Jehoiachin, the fasts that still remember Gedaliah and the burned temple, and where the story picks up next. Once you've looked, press play.",
+    "even-if-he-does-not": "Go further has the prayer and hymn that Greek versions add to this chapter, still sung today, and the Talmud's answer to where Daniel was. Press play for Ezekiel's valley.",
+    "dry-bones": "In Go further: one Hebrew word for breath, wind and spirit, whether the valley speaks of the nation or of resurrection, and the song Dem Bones. Take your time there, then press play.",
+    "the-lord-stirred-cyrus": "Go further shows Isaiah naming Cyrus, Chronicles breaking off mid-sentence where Ezra begins, and how a modern ruler of Iran used an ancient clay barrel. Press play when you'd like to go on to the Water Gate.",
+    "the-joy-of-the-lord": "Its Go further asks whether Ezra and Nehemiah were really in Jerusalem at the same time, and shows how Jewish families still build booths each autumn. Press play to keep going.",
+    "the-word-became-flesh": "Go further traces John's echoes of Genesis and of the tabernacle tent, and what the Greek word logos meant to his first readers. Press play once you're ready to go on.",
+    "shepherds-and-angels": "Go further links the shepherds to David, sets the angel's good news beside the emperor Augustus, and follows the angels' song into church worship. Whenever you're ready, play takes us on.",
+    "baptized-and-named": "In Go further, meet John as the historian Josephus saw him, and weigh the old question of why Jesus was baptized at all. Press play once you've had your fill.",
+    "follow-me": "Go further follows the disciples' stumbles through Mark, and a dig at Capernaum that may or may not have found Peter's house. Play will take us on when you are ready.",
+    "but-i-tell-you": "Go further traces the sermon's name back to Augustine, shows how Christians from Luther to the Anabaptists have tried to live it, and sets the golden rule beside a saying of the Jewish teacher Hillel. When you'd like to hear the stories of the lost, press play.",
+    "lost-and-found": "In Go further: the three stories as a set, the Sundays when churches read this one, and a Jewish story of a king who meets his son partway. Press play once you've had a look.",
+    "who-do-you-say": "Go further follows the debate over Mark's messianic secret since William Wrede named it, and how Catholic, Orthodox and Protestant Christians read Peter's place in the church. Press play when you're ready for Bethany.",
+    "lazarus-come-out": "In Go further: why this sign leads straight to the council's plot, and what Bethany and Lazarus Saturday look like today. When you've seen enough, play on.",
+    "he-washed-their-feet": "Go further explains how Maundy Thursday got its name, and which churches still wash feet, some of them several times a year. Press play when you're ready to go on to the cross.",
+    "it-is-finished": "In Go further: the single Greek word behind those last words, the seven sayings from the cross, and the Passover lamb John has in mind. Read what you like there, then play on to Golgotha.",
+    "he-has-risen": "Go further sets Mark's account beside Luke's, and lays out what historians on both sides make of the empty tomb. When you're ready, play on to Galilee.",
+    "go-and-make-disciples": "In Go further: how Matthew's Gospel opens and closes on God with us, and where the name Great Commission comes from. Have a look, then press play to finish the stop.",
+    "the-day-of-pentecost": "Go further hears the echoes of Mount Sinai and of Babel in Pentecost, and looks at how Peter reads Psalms 16 and 110. Press play when you'd like to meet Stephen.",
+    "stephen-full-of-grace": "In Go further: the seven chosen to serve, often called the first deacons, the words of Jesus that Stephen's prayers echo, and the feast of Stephen from the carol Good King Wenceslas. Play on whenever you're ready.",
+    "the-damascus-road": "Go further sets the three tellings of Saul's turn side by side, says where the name Christian came from, and finds the basket escape in Paul's own words. Press play once you've read it.",
+    "peter-and-cornelius": "In Go further: the tanner Peter stayed with, Jonah's old port of Joppa, and the Roman unit Cornelius may have served in. Come back to play when you've finished.",
+    "without-hindrance": "Go further follows a Scottish yachtsman who checked the voyage against Malta's winds and coast, the island's feast of the shipwreck, and what early Christians remembered of Paul's death. Press play and we'll turn to his last letter.",
+    "i-have-finished-the-race": "In Go further, why a man facing death asks for his cloak and books, the question of one Roman imprisonment or two, and where tradition says Paul was buried. Play carries on to Rome once you've finished.",
+    "john-on-patmos": "Go further traces the picture of Jesus back to Daniel, explains the Lord's day, tells what Eusebius said about John's exile, and what kind of book Revelation is. Press play when you've seen what's there.",
+    "the-scroll-and-the-lamb": "In Go further, where the elder's titles for Jesus come from, how often Revelation calls Jesus the Lamb, Ezekiel's scroll, and the ending of Handel's Messiah. Come back to play once you've explored.",
+    "a-new-heaven-and-a-new-earth": "Go further hears the promises of Isaiah and Ezekiel behind this city, what its size and shape may mean, and why the sea is gone. Press play to go on to the river.",
+    "the-tree-of-life": "In Go further, the garden and the city side by side, Ezekiel's river, and the long road Revelation took to be accepted, Martin Luther's doubts included. Then press play to see where the tree first grew.",
+    "running-from-god": "Its Go further follows Jonah going lower and lower, finds the other mention of him in Second Kings, and asks where Tarshish really was. Press play once you've looked around.",
+    "should-i-not-care": "Go further traces Jonah's complaint back to words God spoke at Sinai, counts the things God appoints, and tells how Jews read this book on the Day of Atonement. When you're finished there, press play and we'll go back to the harbor where it began.",
+    "let-justice-roll-down": "Go further has a Talmud passage that rests the whole Law on one line of Amos, Stephen quoting Amos in Acts, and an early use of the phrase the Day of the Lord. Press play to move on to Isaiah.",
+    "suffering-servant": "There's more in Go further: the long Jewish reading of the servant as Israel, and a word in the Dead Sea scroll of Isaiah that the traditional Hebrew text lacks. When you've read enough, press play.",
+    "for-such-a-time-as-this": "Go further looks at where Jewish readers find God hidden in this story, the prayers the Greek version adds, and the Fast of Esther still kept today. Have a look, then press play to go on.",
+    "sorrow-turned-to-joy": "In Go further you'll find how Purim is kept now, the debate over where the feast began, and a shrine in Iran honored as Esther's tomb. Take your time with it; play will carry us on.",
+    "my-messenger": "Go further sets out who the Gospels and Jewish teachers think the messenger is, and how Handel set these lines to music. When you've read it, press play.",
+    "elijah-before-the-day": "In Go further, see how the Gospels find Elijah in John the Baptist, why a cup waits for Elijah at the Passover table, and a carol that borrows Malachi's sunrise. Play carries on whenever you like.",
+    "gabriel-and-mary": "Go further explains the name Annunciation and the sign Gabriel gives about Elizabeth. Press play when you'd like to move on.",
+    "wise-men-and-a-star": "Go further sorts what Matthew says about the Magi from what came later, and weighs what the star may have been. Read as much as you like, then play.",
+    "righteousness-through-faith": "Go further sets out how Lutherans, Catholics and the Orthodox speak about being made right with God, the agreement signed in nineteen ninety-nine, and why translations differ in verse 25. When you've read your fill, play is waiting.",
+    "love-is-patient": "In Go further, the King James Bible's word charity, how this chapter found its way to weddings, and what Christians think when the perfect comes means. Press play to go on to Corinth itself."
+  },
   "stops": {
     "in-the-beginning": {
-      "welcome": "Hello, and welcome to the start of the whole story. We are at the very beginning, before any date or map. Genesis opens with a good world and people made in God's image. Then it narrows to one garden, one man, one woman, and a choice that changes everything.",
-      "arcIntro": "Our first arc is called In the Beginning. It runs from the very first words of Genesis to a family settling in Egypt. Along the way we meet a good world, a broken garden, a flood, a scattered city, and one family God chooses to bless the whole earth. Every big theme of the Bible starts right here.",
-      "picture": "Our sketch shows the garden in Eden, the place Genesis says God planted in the east. Rivers run through it, trees grow thick and green, and somewhere in the middle stands the tree of life.",
+      "welcome": "Welcome to the Whole Story. We'll walk through the Bible from its opening lines to its closing vision, one stop at a time, and you can take it at your own pace.",
+      "arcIntro": "The first part of the journey is called In the Beginning. It runs through the book of Genesis, from its opening words to one family making a new home in Egypt. Nearly every theme the Bible comes back to is planted here.",
+      "picture": "Here is the garden in Eden. Rivers run through it, the trees grow thick and green, and somewhere near the middle stands the tree of life.",
       "leadIns": {
-        "Gen 2:8": "In Genesis chapter 2, the Lord God forms the first man from the dust and breathes life into him. Then He plants a garden in Eden, a place to be his home. Listen to Genesis chapter 2, verse 8.",
-        "Gen 1:1-3": "Before anything else, God creates the heavens and the earth. All is formless, empty and dark, and the Spirit of God hovers over the waters. Then God speaks. Listen to Genesis chapter 1, verses 1 to 3.",
-        "Gen 1:26-27": "On the sixth day, after the land animals, God makes people in His own image, male and female, and trusts them with the care of the earth. Listen to Genesis chapter 1, verses 26 to 27.",
-        "Gen 1:31": "At the end of the sixth day, God looks at everything He has made, people included, and gives His verdict on all of it. Listen to Genesis chapter 1, verse 31.",
-        "Gen 2:16-17": "In Eden, God gives the man a garden full of trees to enjoy, and just one limit: the tree of the knowledge of good and evil. Listen to Genesis chapter 2, verses 16 to 17.",
-        "Gen 3:8-9": "After the man and woman eat the forbidden fruit, they hear the Lord God walking in the garden, and they hide among the trees. God calls out to them. Listen to Genesis chapter 3, verses 8 to 9.",
-        "Gen 3:23-24": "God clothes Adam and Eve in skins, then sends them out of Eden. Cherubim and a flaming sword now guard the way back to the tree of life. Listen to Genesis chapter 3, verses 23 to 24."
+        "Gen 1:1-3": "Here are the Bible's opening lines, Genesis chapter 1, verses 1 to 3. Before the world has any shape, there is darkness, deep water, and a voice.",
+        "Gen 1:26-27": "When it comes to people, the wording changes. In Genesis chapter 1, verses 26 and 27, God says what he is about to do before he does it.",
+        "Gen 1:31": "Now God steps back and takes in all of it at once. Genesis chapter 1, verse 31, closes the sixth day with a stronger word than before.",
+        "Gen 2:16-17": "Genesis chapter 2, verses 16 and 17, gives the first words God speaks to the man in the garden: a gift and a warning in one breath.",
+        "Gen 3:8-9": "The fruit has been eaten. In Genesis chapter 3, verses 8 and 9, there is a sound in the breeze, and then a question.",
+        "Gen 3:23-24": "The man was made from the soil, and in Genesis chapter 3, verses 23 and 24, he is sent out to work it.",
+        "Gen 2:8": "Here is the verse that places it, Genesis chapter 2, verse 8. Notice that God plants the garden himself, like a gardener."
       },
-      "quizIntro": "Let's see what stuck from the garden and the good world.",
-      "explorerRecap": "So here is the heart of it. Genesis begins with one God who makes an ordered world and calls it good, even very good. People come last, made in God's image and trusted with the earth, not as slaves of the gods but on purpose. Then comes the garden, one limit, and a choice. The man and woman eat, hide in shame and pass the blame. They leave Eden, yet God clothes them first. Christians and Jews read what that means in different ways.",
-      "handoff": "Outside the garden, the story grows darker fast. Next, a flood covers the earth, and a city tries to build its way to the heavens."
+      "quizIntro": "Here come a few questions on the opening chapter.",
+      "explorerRecap": "Two chapters in, and the Bible's starting point is set. The world is good and made on purpose, and every person in it bears God's image. Then trust breaks, and the people God made lose their place in the garden. Hold on to both halves, the goodness and the loss: the rest of the story needs them both.",
+      "spotlight": "This theme was planted in the verses about the sixth day. Every human being bears God's likeness, women and men alike. It is said of everyone, not of kings alone, and it comes with a task: caring for the earth.",
+      "reflectStop": "Take a moment with that one, and press play when you're ready.",
+      "handoff": "The next stop moves fast, from two people to a crowded earth. It brings a flood, a promise, and a tower meant to reach the sky."
     },
     "flood-and-tower": {
-      "welcome": "Good to have you here. Last time, the first people left the garden. Many generations later the earth is full of violence, and the story narrows to one man, Noah, and his family. After the flood, their children spread out and begin to build on a plain called Shinar.",
-      "picture": "Our sketch shows the tower of Babel rising from the plain. Genesis says its builders used brick instead of stone. Towers like it, called ziggurats, stood in the cities of Mesopotamia, huge and stepped.",
+      "welcome": "Good to have you with us. This is the second stop on the Whole Story, still in the early chapters of Genesis.",
+      "picture": "The tower of Babel is going up on the plain, stepped and built of brick.",
       "leadIns": {
-        "Gen 11:1-9": "After the flood, all people speak one language. They settle on a plain in Shinar and start a city and a tower, to make a name for themselves. Here is what happens. Listen to Genesis chapter 11, verses 1 to 9.",
-        "Gen 6:5-6": "Generations after Eden, the Lord looks at the earth and sees hearts set on evil all the time. It grieves Him that He made people at all. Listen to Genesis chapter 6, verses 5 to 6.",
-        "Gen 9:13-15": "When the flood is over, God makes a covenant with Noah, his family and every living creature: never again will a flood destroy the earth. He sets a sign in the clouds. Listen to Genesis chapter 9, verses 13 to 15.",
-        "Gen 9:13": "After the flood, God makes a promise to Noah and to every living creature. Here is the sign He chooses for it, set in the clouds. Listen to Genesis chapter 9, verse 13.",
-        "Gen 11:3-4": "On the plain of Shinar, people who all speak one language make bricks and lay out their plan: a city, and a tower reaching to the heavens. Listen to Genesis chapter 11, verses 3 to 4.",
-        "Gen 11:8-9": "The builders wanted a name for themselves. Instead the Lord confuses their speech and scatters them, and the city gets a name of its own. Listen to Genesis chapter 11, verses 8 to 9.",
-        "Gen 11:4": "Here, on the plain in Shinar, the builders say out loud why they want their city and its tower. Listen for the reason. Listen to Genesis chapter 11, verse 4."
+        "Gen 6:5-6": "Genesis chapter 6, verses 5 and 6, comes before any rain falls. First the story tells us what God sees, and what he feels.",
+        "Gen 9:13-15": "In Genesis chapter 9, verses 13 to 15, the rainbow is a reminder. Listen for who it is meant to remind.",
+        "Gen 10:32": "Chapter 10 traces the nations that came from Noah's sons, one name after another. Its closing line, Genesis chapter 10, verse 32, shows where all those families end up.",
+        "Gen 11:1-9": "Here is the whole of it, Genesis chapter 11, verses 1 to 9. It takes less than a minute, so listen for how often the word scattered comes back."
       },
-      "quizIntro": "Ready? A few questions about Noah and the tower.",
-      "explorerRecap": "Here is what to carry with you. The world fills with violence, and it grieves God. Yet He saves Noah, his family and the animals, and afterward He makes a covenant with every living creature, with the rainbow as its sign. Later, people on the plain of Shinar build a city and a tower to make a name for themselves. God confuses their language and scatters them. And right after that, Genesis turns its eyes to one man, Abram.",
-      "handoff": "Out of all those scattered peoples, God now calls one man to pack up and go. Next comes Abraham's call."
+      "quizIntro": "Now a few questions on Noah and the first covenant.",
+      "explorerRecap": "Put the two stories side by side. In one, the earth is full of violence. In the other, people build to make a name for themselves. God judges both, yet after the flood he ties himself to every living creature with a promise that still stands.",
+      "spotlight": "It's a clay tablet from Nineveh, written in the seventh century before Christ. It tells of a man who builds a boat to survive a flood, sends out birds, and offers a sacrifice. George Smith of the British Museum read it in eighteen seventy-two, and scholars are still comparing it with Genesis.",
+      "reflectStop": "Stay with that question as long as you like, then press play.",
+      "handoff": "Next, God speaks to a man who is asked to leave nearly everything behind. This is Abraham's call."
     },
     "abrahams-call": {
-      "welcome": "Come on in. Last time, the builders of Babel were scattered. About ten generations later, the story settles on one family from the city of Ur. Abram's father moves them to Haran, and there God speaks to Abram, the man we later know as Abraham.",
-      "picture": "Our sketch shows Abram setting out from Haran with everything he owns. He leaves city life behind for flocks and tents, heading for a land he has not yet seen.",
+      "welcome": "Hello, and welcome to the third stop on the Whole Story. From here, Genesis slows down and stays with one man for a long while.",
+      "picture": "Abram is setting out from Haran with his household and everything he owns, toward a land he has not yet seen.",
       "leadIns": {
-        "Gen 12:5-6": "Abram is seventy-five when he leaves Haran with his wife Sarai, his nephew Lot and all they own. At last they reach Canaan, the land God promised to show him. Listen to Genesis chapter 12, verses 5 to 6.",
-        "Gen 12:1-3": "In Haran, the Lord tells Abram to leave his country and his family for a land He will show him. Then comes a promise that reaches every family on earth. Listen to Genesis chapter 12, verses 1 to 3.",
-        "Gen 22:1-2": "Years later, God tests Abraham. He tells him to take his only son Isaac to the land of Moriah and offer him there. Listen to Genesis chapter 22, verses 1 to 2.",
-        "Gen 22:11-12": "On the mountain, Abraham builds an altar, binds Isaac and lifts the knife. Then the angel of the Lord calls out from heaven. Listen to Genesis chapter 22, verses 11 to 12.",
-        "Gen 22:12": "At the last moment on Mount Moriah, the angel of the Lord stops Abraham's hand. A ram caught in a thicket will be offered instead. Hear what the angel says. Listen to Genesis chapter 22, verse 12."
+        "Gen 12:1-3": "In Genesis chapter 12, verses 1 to 3, count the times God says I will.",
+        "Gen 22:1-2": "Genesis chapter 22, verses 1 and 2. Listen to how carefully God names the son, one phrase at a time.",
+        "Gen 22:7-8": "On the way up the mountain, father and son talk just once. In Genesis chapter 22, verses 7 and 8, the son asks, and the father answers.",
+        "Gen 22:11-12": "Genesis chapter 22, verses 11 and 12, comes at the very last moment, with a voice from heaven.",
+        "Gen 12:5-6": "Back to the first journey now, and the arrival. Genesis chapter 12, verses 5 and 6, names the first place Abram stops in the land."
       },
-      "quizIntro": "Let's see what you remember about Abraham.",
-      "explorerRecap": "Let's gather it up. God calls Abram out of Haran to a land he will be shown, and promises that all the families of the earth will be blessed through him. Abram goes, and reaches Canaan. Later comes the hardest test. God tells Abraham to offer his son Isaac on Moriah, and at the last moment an angel stops him. A ram is offered instead, and the promise is renewed. Some readers set this against the region's practice of offering children to gods.",
-      "handoff": "The promise passes down to Abraham's grandson, a twin with a gift for trickery. Next, Jacob becomes Israel."
+      "quizIntro": "Let's check in on Abram's call before the story moves on.",
+      "explorerRecap": "This stop holds the promise at its widest and at its hardest. Abram is told to leave, and he goes, carrying a promise meant for the whole world. Years later that trust is tested to the limit on Moriah, and Isaac is spared. Both times, Abraham goes before he understands.",
+      "spotlight": "Abraham was called to leave his country for Canaan and was promised many descendants. He is a patriarch, one of Israel's founding fathers. Jews, Christians and Muslims all honor him, each in their own way.",
+      "reflectStop": "There's no hurry. Press play whenever you want to go on.",
+      "handoff": "The promise now passes down a generation, and then another, to a grandson who is quick, clever and not always honest. Jacob is next."
     },
     "jacob-becomes-israel": {
-      "welcome": "There you are. Last time, Abraham trusted God on Mount Moriah. Now his son Isaac has twin boys, Esau and Jacob. Our story follows Jacob, the younger one, who wants what belongs to his brother. Before this stop is over, he will flee, fall in love, and wrestle through a night.",
-      "picture": "Our sketch shows Jacob wrestling at the river Jabbok in the dark. He is alone, his family sent across the water, and he will not let go of the stranger until he is blessed.",
+      "welcome": "Glad you're here. This is the fourth stop on the Whole Story, deep in Genesis, where a quarrel between brothers grows into the story of a people.",
+      "picture": "In this sketch Jacob is at the river Jabbok in the dark, gripping a stranger. His family has gone across the water, and he will not let go until he is blessed.",
       "leadIns": {
-        "Gen 29:9-10": "Jacob has fled from Esau to his uncle Laban near Haran. At a well, Laban's daughter Rachel arrives with her father's sheep, and Jacob rolls the stone away for her. Listen to Genesis chapter 29, verses 9 to 10.",
-        "Gen 25:23": "Isaac's wife Rebekah is carrying twins, and they struggle inside her. She asks the Lord why, and He tells her what the struggle means. Listen to Genesis chapter 25, verse 23.",
-        "Gen 25:33-34": "Esau, the hunter, comes in from the fields starving. His quiet brother Jacob is cooking red stew, and he names a price for a bowl of it. Listen to Genesis chapter 25, verses 33 to 34.",
-        "Gen 27:35-36": "Jacob has tricked his blind father into blessing him instead of Esau. Now Esau comes home from the hunt, and Isaac must tell him what has happened. Listen to Genesis chapter 27, verses 35 to 36.",
-        "Gen 32:26-28": "Twenty years later, on his way home, Jacob is alone by the river Jabbok at night. A man wrestles with him until dawn, and Jacob will not let go. Listen to Genesis chapter 32, verses 26 to 28.",
-        "Gen 33:4": "The next day Jacob sees Esau coming with four hundred men. He goes ahead and bows seven times, afraid of what his brother will do. Listen to Genesis chapter 33, verse 4."
+        "Gen 25:23": "Before the twins are born, Rebekah asks the Lord why they struggle inside her. Genesis chapter 25, verse 23, gives his answer.",
+        "Gen 25:33-34": "Genesis chapter 25, verses 33 and 34. A hungry hunter, a pot of stew, and a deal struck in a moment. Listen to the last line, where the text gives its own verdict.",
+        "Gen 27:35-36": "Jump ahead to the stolen blessing. Esau comes in from the hunt too late, and in Genesis chapter 27, verses 35 and 36, he makes a bitter joke about his brother's name.",
+        "Gen 32:26-28": "Genesis chapter 32, verses 26 to 28. Day is about to break, and the stranger asks Jacob the simplest question there is.",
+        "Gen 33:4": "Twenty years of fear come down to one morning. Genesis chapter 33, verse 4, tells what Esau does when he sees his brother.",
+        "Gen 29:9-10": "Between running away and coming home, there were twenty years in Haran. Genesis chapter 29, verses 9 and 10, shows how they began."
       },
-      "quizIntro": "Time to wrestle with a few questions of our own.",
-      "explorerRecap": "Here is the shape of Jacob's story. Before the twins are born, God says the older will serve the younger. Jacob buys Esau's birthright for a bowl of stew, then tricks their father into giving him the blessing too, and the family breaks apart. Jacob runs to Haran and works seven years for Rachel. Coming home, he wrestles a mysterious man all night and holds on for a blessing. He is renamed Israel, and the next morning Esau runs to embrace him.",
-      "handoff": "Israel now has twelve sons, and he loves one far more than the rest. Next, a favorite son, a pit, and Egypt."
+      "quizIntro": "Time for a few questions on the twins.",
+      "explorerRecap": "Jacob's story is not a tidy one. He grabs, schemes and runs, and still the promise goes with him. By the end he has a limp and a new name, and the brother he wronged welcomes him home.",
+      "spotlight": "Jacob is Isaac's younger son, and after his night at the Jabbok he carries a second name, Israel. His twelve sons become the ancestors of Israel's tribes, so one man's new name ends up belonging to a whole people.",
+      "reflectStop": "Give it as long as it needs, then press play to carry on.",
+      "handoff": "The next stop belongs to one of those sons, a dreamer his brothers cannot stand. It's called Meant for good."
     },
     "meant-for-good": {
-      "welcome": "Welcome in. Last time, Jacob came home with a new name, Israel. Now he has twelve sons, and his favorite is Joseph. Joseph's brothers sell him, and he is carried down to Egypt, where he rises high. Years later, famine strikes Canaan, and the brothers come to Egypt for grain.",
-      "picture": "Our sketch shows Joseph making himself known to his brothers. The ruler they have been bowing to in Egypt is the brother they sold, and now he tells them who he is.",
+      "welcome": "Welcome in. This is the last stop of In the Beginning, and it takes us through the closing chapters of Genesis.",
+      "picture": "This sketch catches Joseph revealing himself to his brothers. The powerful man they have been bowing to in Egypt turns out to be the brother they sold.",
       "leadIns": {
-        "Gen 46:5-7": "God has told Jacob, now called Israel, not to fear going down to Egypt. So the whole family sets out from Beersheba with everything they own. Listen to Genesis chapter 46, verses 5 to 7.",
-        "Gen 37:3-4": "In Canaan, Jacob loves his seventeen year old son Joseph more than all his other sons, and he gives him a richly colored robe. His brothers notice. Listen to Genesis chapter 37, verses 3 to 4.",
-        "Gen 37:26-28": "At Dothan, Joseph's brothers plot to kill him. Reuben gets them to throw him into a dry pit instead. Then traders on their way to Egypt come by, and Judah has an idea. Listen to Genesis chapter 37, verses 26 to 28.",
-        "Gen 46:3-4": "At Beersheba, on the road to Egypt, God speaks to Israel in a vision at night, with words about where he is going and how he will come back. Listen to Genesis chapter 46, verses 3 to 4.",
-        "Gen 50:19-20": "Their father Jacob has died, and Joseph's brothers are afraid he will finally pay them back. They beg forgiveness. Joseph weeps, and answers them. Listen to Genesis chapter 50, verses 19 to 20.",
-        "Gen 50:24-25": "Joseph lives in Egypt to the age of one hundred and ten. Before he dies, he gathers his family and makes them a promise, and asks for one of their own. Listen to Genesis chapter 50, verses 24 to 25."
+        "Gen 37:3-4": "Genesis chapter 37, verses 3 and 4. One gift from a father is enough to set the brothers against Joseph.",
+        "Gen 37:26-28": "Out in the fields, the brothers have Joseph in a pit and at their mercy. In Genesis chapter 37, verses 26 to 28, it is Judah who speaks up.",
+        "Gen 46:3-4": "Jacob is old now, and Egypt is a long way from the land he was promised. Genesis chapter 46, verses 3 and 4, finds him at Beersheba, where God speaks to him in the night.",
+        "Gen 50:19-20": "Their father is gone, and the brothers expect a reckoning. In Genesis chapter 50, verses 19 and 20, Joseph answers them with the words God once spoke to Jacob.",
+        "Gen 50:24-25": "Near the very end of Genesis, in chapter 50, verses 24 and 25, Joseph speaks for the last time.",
+        "Gen 46:5-7": "Genesis chapter 46, verses 5 to 7, goes back to the journey south, wagons and all."
       },
-      "quizIntro": "Let's see how much of Joseph's story stayed with you.",
-      "explorerRecap": "Here is the heart of it. Jacob favors Joseph, and his jealous brothers throw him in a pit and sell him to traders bound for Egypt. Favoritism and envy tear the family apart. In Egypt Joseph rises high, and when famine comes, his brothers arrive to buy grain. In the end the whole family moves down to Egypt. Genesis closes there, with Joseph forgiving his frightened brothers: what they meant for evil, God meant for good, to save many lives.",
-      "handoff": "Genesis ends with a family safe in Egypt. Many years pass, and things change. Next, slaves, and a fire that does not burn."
+      "quizIntro": "Before Egypt, a few questions on Joseph and his brothers.",
+      "explorerRecap": "Genesis opened in a garden and closes far from home, in Egypt, but not without hope. Through jealousy, slavery and famine, the family has been kept alive. And Joseph's last request points forward, to a land they have yet to reach.",
+      "spotlight": "Joseph is Jacob's favorite son. In Egypt he rises to rule under Pharaoh, and when famine comes, he feeds the very brothers who wanted him gone. The one they tried to be rid of becomes their rescuer.",
+      "reflectStop": "Sit with it a while, and press play when you'd like to continue.",
+      "handoff": "Before Exodus picks up the family's story, a short detour. Next we visit Job, and his question of why a good man suffers."
     },
     "slaves-and-a-fire": {
-      "welcome": "Hello, and welcome to Egypt. Last time, Jacob's family settled here. Exodus counts four hundred and thirty years passing. The family is now a people, and a new Pharaoh who never knew Joseph has made them slaves. Our story follows one baby boy, hidden in a basket by the Nile, who grows up to be Moses.",
-      "arcIntro": "Our second arc is called Out of Egypt. Jacob's family has grown into a whole people, and now they are slaves. In this arc God hears their cry, sends Moses, splits the sea, gives His law at a mountain, and leads them through forty years in the desert to the edge of a promised land.",
-      "picture": "There is no sketch for this step yet, so picture Midian instead. Moses fled here from Pharaoh and sat down beside a well, then hid for years among its shepherds, far from the palace where he grew up.",
+      "welcome": "Hello, and welcome. We are at the start of the book of Exodus, and of a new part of the whole story.",
+      "arcIntro": "This arc is called Out of Egypt. It runs from the brick kilns of Egypt, across the sea and the desert, to the edge of the land God promised, and along the way a family of slaves becomes God's own people.",
+      "picture": "A bush blazes on a mountainside in this sketch, yet it is not burned up. A shepherd has turned aside to look.",
       "leadIns": {
-        "Exod 2:15": "Moses has grown up in Egypt. One day he sees an Egyptian beating a Hebrew, and he kills the Egyptian. Soon the deed is known, and Pharaoh hears of it. Listen to Exodus chapter 2, verse 15.",
-        "Exod 1:17": "Pharaoh orders the Hebrew midwives, Shiphrah and Puah, to kill every baby boy at birth. But these two women fear God more than they fear the king. Listen to Exodus chapter 1, verse 17.",
-        "Exod 1:8": "Generations after Joseph, the people of Israel have grown many in Egypt. Then a new king comes to power, and everything changes for them. Listen to Exodus chapter 1, verse 8.",
-        "Exod 3:14": "At the burning bush, Moses asks God a question. When the people ask who sent him, what name should he give? God answers him. Listen to Exodus chapter 3, verse 14.",
-        "Exod 3:7": "Moses is keeping sheep near Horeb when he sees a bush that burns but does not burn up. From the bush, the Lord speaks about His people in Egypt. Listen to Exodus chapter 3, verse 7."
+        "Exod 1:8": "Exodus chapter 1, verse 8, is a single sentence, and it turns everything over.",
+        "Exod 1:17": "Two women stand in Pharaoh's way. Exodus chapter 1, verse 17, says what they do, and why.",
+        "Exod 3:7": "Exodus chapter 3, verse 7: before God says a word about Moses, he speaks about the people.",
+        "Exod 3:14": "Then Moses asks for a name to carry back to Egypt, and Exodus chapter 3, verse 14, gives God's reply.",
+        "Exod 2:15": "Moses was raised in Egypt. As a grown man he killed an Egyptian who was beating a Hebrew slave, and word of it spread. Exodus chapter 2, verse 15, tells what Pharaoh did next."
       },
-      "quizIntro": "Let's see what you remember from Egypt and the bush.",
-      "explorerRecap": "Here is what matters most. A new Pharaoh, afraid of how many Israelites there are, makes them slaves and orders their baby boys killed. Two brave midwives, Shiphrah and Puah, fear God and let the boys live. Moses survives, grows up, and flees to Midian. There God speaks to him from a bush that burns but is not consumed. He tells Moses His name, I am who I am, and sends him back to Pharaoh, promising to be with him.",
-      "handoff": "Moses goes back to Egypt, and Pharaoh says no. Next come the plagues, a meal eaten in haste, and a road through the sea."
+      "quizIntro": "First, some questions on Pharaoh and the midwives.",
+      "explorerRecap": "Step back, and this stop is a contest of power. A king who is counted as a god tries to crush a people, and two midwives quietly refuse him. Then, at a bush in the desert, the God of their fathers says he has heard, gives his name, and sends a reluctant shepherd back to face the king.",
+      "spotlight": "Moses is the leader who brought Israel out of Egypt and received the law at Mount Sinai. Here we meet him at the very start, a shepherd in hiding who insists he is no speaker. For the rest of this arc, the road runs behind him.",
+      "reflectStop": "Take your time remembering one, then press play.",
+      "handoff": "Moses heads back toward Egypt with Aaron at his side. Next, the man who asked who am I walks into Pharaoh's court."
     },
     "a-road-through-the-sea": {
-      "welcome": "Glad you are here. Last time, God sent Moses back to Egypt with his brother Aaron. Pharaoh refused them, and plague followed plague. On one last night every household of Israel ate a lamb in a hurry. Now the people have left, and they stand at the edge of the sea with Pharaoh's army behind them.",
-      "picture": "There is no sketch for this step yet, so picture the sea itself. An east wind blows all night long, the water is driven back, and Israel crosses on dry ground. Just where they crossed is still debated.",
+      "welcome": "Welcome back to Exodus. This stop takes us from a meal eaten at night to a road through the water.",
+      "picture": "Here the people of Israel are crossing the sea on dry ground, the moment this stop is heading for.",
       "leadIns": {
-        "Exod 14:21-22": "Pharaoh's army is closing in, and the pillar of cloud moves behind Israel to hold them back. Then Moses stretches out his hand over the sea. Listen to Exodus chapter 14, verses 21 to 22.",
-        "Exod 12:13": "On the night before they leave Egypt, each Israelite household kills a lamb, puts its blood on the doorframe and eats in haste. The Lord explains what the blood is for. Listen to Exodus chapter 12, verse 13.",
-        "1Cor 5:7": "Centuries later, Paul writes to the church in Corinth. He is warning them about how a little yeast spreads through the dough, and he reaches back to the Passover. Listen to First Corinthians chapter 5, verse 7.",
-        "Exod 14:13-14": "Trapped between Pharaoh's army and the sea, the terrified Israelites blame Moses for leading them out to die. Moses answers them. Listen to Exodus chapter 14, verses 13 to 14.",
-        "Exod 15:21": "Safe on the far shore, Miriam the prophetess, Aaron's sister, takes up a tambourine. The women follow her, dancing, and she sings. Listen to Exodus chapter 15, verse 21."
+        "1Cor 5:7": "Paul's line comes from First Corinthians chapter 5, verse 7, in a letter to the church in Corinth, where he is talking about yeast and bread.",
+        "Exod 12:13": "Now back to the night itself. In Exodus chapter 12, verse 13, the Lord speaks about the blood.",
+        "Exod 14:13-14": "With the army in sight, the people turn on Moses. His answer, in Exodus chapter 14, verses 13 and 14, asks them to do nothing at all.",
+        "Exod 15:21": "Moses has led the people in song, and in Exodus chapter 15, verse 21, Miriam sings back to them.",
+        "Exod 14:21-22": "Exodus chapter 14, verses 21 and 22, tell the crossing itself in just two sentences."
       },
-      "quizIntro": "Before we march on, a few questions about the crossing.",
-      "explorerRecap": "Here is what to hold on to. On the last night in Egypt, the blood of a lamb marks each Israelite house, and God passes over those homes. That night became the Passover, and the New Testament later calls Jesus our Passover lamb. Then Israel leaves and finds itself trapped between Pharaoh's army and the sea. God drives the water back with a strong east wind, and the people cross on dry ground. On the other side, Miriam leads the women in a song of victory.",
-      "handoff": "Free at last, the people walk into the desert. Next, they reach a mountain where God will speak."
+      "quizIntro": "Some questions now about that first Passover night.",
+      "explorerRecap": "Both halves of this stop turn on a rescue Israel could not bring about itself: a household sheltered behind a lamb's blood, and a road opened where there was only water. Then come the songs, first Moses' and then Miriam's. Freedom, in Exodus, begins with singing.",
+      "spotlight": "Passover is the spring festival that remembers Israel's escape from Egypt. It began as the meal in this stop, eaten in a hurry behind marked doors. Mark's Gospel places Jesus' last meal with his disciples at Passover, so this one night reaches all the way into the story of Jesus.",
+      "reflectStop": "Think it over for a while. Play is waiting when you are.",
+      "handoff": "Ahead lies the desert, and beyond it a mountain where God will speak to the whole people at once."
     },
     "at-sinai": {
-      "welcome": "It is good to see you. Last time, Israel crossed the sea and sang. Since then they have walked into the desert, grumbled about thirst and hunger, and eaten the manna God sends each morning. In the third month after Egypt, they camp in front of Mount Sinai, and Moses climbs the mountain.",
-      "picture": "There is no sketch for this step yet, so picture the Wilderness of Sinai. A whole people camps out on the plain in front of the mountain, waiting while Moses goes up to meet with God.",
+      "welcome": "Welcome. We are deep in the desert now, at the mountain where Israel's story turns from rescue to covenant.",
+      "picture": "A vast camp spreads over the plain in this sketch, and above it rises a mountain wrapped in smoke.",
       "leadIns": {
-        "Exod 19:1-2": "It is the third month since Israel left Egypt. The people have come through the desert, and now they set up camp in a new place. Listen to Exodus chapter 19, verses 1 to 2.",
-        "Exod 20:2-3": "From Mount Sinai, God speaks to the whole people. Before He gives a single command, He tells them who He is and what He has done. Listen to Exodus chapter 20, verses 2 to 3.",
-        "Exod 20:12": "After the commands about God Himself, the Ten Commandments turn to life with other people. They begin at home. Listen to Exodus chapter 20, verse 12.",
-        "Exod 32:4": "Moses has been on the mountain a long time. Down below, the people grow restless and ask Aaron to make them gods. He collects their gold earrings. Listen to Exodus chapter 32, verse 4.",
-        "Exod 32:31-32": "The day after the golden calf, Moses climbs back up to the Lord. He has come to ask forgiveness for the people, and he offers something of his own. Listen to Exodus chapter 32, verses 31 to 32.",
-        "Exod 33:19": "After the calf, Moses will not lead the people on unless God goes with them. Then he asks for more: to see God's glory. Listen to Exodus chapter 33, verse 19.",
-        "Exod 34:6-7": "Moses stands in a cleft of the rock with two new tablets, and God passes by. These are the words the rest of the Bible keeps coming back to. Listen to Exodus chapter 34, verses 6 to 7."
+        "Exod 20:2-3": "Exodus chapter 20, verses 2 and 3: the opening of the ten words, as the people heard them from the mountain.",
+        "Exod 20:12": "Of the commands about neighbors, Exodus chapter 20, verse 12, comes first. It is about the home, and it carries a promise.",
+        "Exod 32:4": "Exodus chapter 32, verse 4. Down below, Aaron gives the people what they asked for.",
+        "Exod 32:31-32": "The next day Moses climbs back up. In Exodus chapter 32, verses 31 and 32, what he offers God is himself.",
+        "Exod 33:19": "Moses asks to see God's glory. God's answer, in Exodus chapter 33, verse 19, gives him something else: his goodness, and his name.",
+        "Exod 34:6-7": "Then comes the moment itself, in Exodus chapter 34, verses 6 and 7. These are words you will meet again in Numbers, the Psalms and Jonah.",
+        "Exod 19:1-2": "Exodus chapter 19, verses 1 and 2, mark the day they arrived, counted from the day they left Egypt."
       },
-      "quizIntro": "Let's see what you took away from the mountain.",
-      "explorerRecap": "Here is the heart of Sinai. God gives Israel ten words, the Ten Commandments. Four are about loving God and six are about loving neighbors, and they begin with what God has already done: I brought you out of Egypt. Many scholars note that this covenant follows the shape of ancient treaties between kings. Then, while Moses is on the mountain, the people make a golden calf and worship it. Moses breaks the tablets, then pleads with God to forgive them. God passes by him and says who He is: compassionate and gracious, slow to anger, abounding in loving devotion.",
-      "handoff": "About a year later the cloud lifts, and the people march toward Canaan. Next, twelve spies, and forty long years."
+      "quizIntro": "Questions now on the ten words, before the story goes on.",
+      "explorerRecap": "These few chapters hold a whole relationship. God rescues, then gives his words. The people break them almost at once, and Moses pleads for them. God answers by telling Moses who he is. The covenant survives its first failure.",
+      "spotlight": "No one knows for sure where Mount Sinai is. Christians have honored Jebel Musa, in the south of the Sinai Peninsula, since at least the sixth century, when Saint Catherine's Monastery was built at its foot. Others point to Midian in Arabia, where Moses met Jethro, or to peaks in northern Sinai, the Negev or Edom. The question is still open.",
+      "reflectStop": "Take a moment with it, and go on by pressing play whenever you're ready.",
+      "handoff": "Next, a short side stop on the holy days God gives Israel here at Sinai, and then the road leads on toward the promised land."
     },
     "forty-years-wandering": {
-      "welcome": "Welcome along. Last time, Israel received the law at Sinai. A year later the people march north to Kadesh, at the edge of Canaan, and twelve spies go in to look. Ten come back afraid. The people refuse to enter, and a whole generation wanders for forty years before their children reach the plains of Moab.",
-      "picture": "There is no sketch for this step yet, so picture Kadesh in the Wilderness of Paran. Here the spies came back with fruit from the land and a report that would decide the next forty years.",
+      "welcome": "Welcome. You've joined the Whole Story near the end of the road out of Egypt, where a short march turns into forty years.",
+      "picture": "This sketch shows a bronze serpent raised on a pole, a scene from Israel's long years in the wilderness.",
       "leadIns": {
-        "Num 13:26": "After forty days scouting the land of Canaan, the twelve spies come back to the camp at Kadesh, carrying fruit to show everyone. Listen to Numbers chapter 13, verse 26.",
-        "Num 13:33": "Caleb urges the people to go up and take the land. But the other scouts spread a bad report about the people who live there. Listen to Numbers chapter 13, verse 33.",
-        "Num 14:8-9": "At Kadesh, the people weep all night and talk of choosing a leader to take them back to Egypt. Joshua and Caleb plead with them. Listen to Numbers chapter 14, verses 8 to 9.",
-        "Deut 6:4-5": "Forty years on, on the plains of Moab, Moses speaks to Israel's children. Here are the words later known as the Shema, which Jews say morning and evening. Listen to Deuteronomy chapter 6, verses 4 to 5.",
-        "Deut 6:6-7": "Moses has just told Israel to love the Lord with all their heart, soul and strength. Now he tells them what to do with those words at home. Listen to Deuteronomy chapter 6, verses 6 to 7.",
-        "Mark 12:29-30": "Many centuries later, a scribe asks Jesus which commandment matters most. Jesus reaches back to Moses for His answer. Listen to Mark chapter 12, verses 29 to 30."
+        "Num 13:33": "Numbers chapter 13, verse 33, gives the ten scouts in their own words. Notice how they measure themselves.",
+        "Num 14:8-9": "After a night of weeping, the crowd wants a new leader to take them back to Egypt. In Numbers chapter 14, verses 8 and 9, two men stand against them.",
+        "Deut 6:4-5": "Forty years pass, and the children of those who refused now stand at the edge of the land. In Deuteronomy chapter 6, verses 4 and 5, Moses speaks to them.",
+        "Deut 6:6-7": "Moses goes straight on, in Deuteronomy chapter 6, verses 6 and 7, from the heart to the home: the table, the road, the bedside.",
+        "Mark 12:29-30": "In Mark chapter 12, verses 29 and 30, a scribe asks Jesus which command comes first. Jesus reaches back to Moses for his answer.",
+        "Num 13:26": "The spies' first news was good news. Numbers chapter 13, verse 26, has them back at camp with the fruit of the land."
       },
-      "quizIntro": "A few questions now about the spies and the Shema.",
-      "explorerRecap": "Here is what this step is about. Twelve spies see the same rich land, flowing with milk and honey. Ten see giants and feel like grasshoppers. Only Caleb and Joshua see a God who is with them. The people side with the ten, so a generation wanders forty years in the desert. At the end, Moses gives their children the Shema: the Lord is One, so love Him with heart, soul and strength. Jesus called this the greatest commandment.",
-      "handoff": "Moses' time is almost over, and a new leader steps up. Next, Joshua leads the people across the Jordan and into the land."
+      "quizIntro": "A few questions now about the spies at Kadesh.",
+      "explorerRecap": "So the same land drew two answers. Ten men measured the giants, two measured God's promise, and a whole generation followed the ten into the desert. Their children got what their parents missed, along with a call to love God with everything, the call Jesus would name first of all.",
+      "spotlight": "Caleb came from the tribe of Judah. When ten spies said no, he said Israel could take the land. He and Joshua outlived the whole generation that died in the desert.",
+      "reflectStop": "Hold that question a while. Play will take you on.",
+      "handoff": "Moses will not cross with them. Next comes a new leader, a river to cross, and a city with walls."
     },
     "into-the-land": {
-      "welcome": "Welcome back to the road. On the plains of Moab, Moses sent the new generation on without him. He climbed Mount Nebo, saw the land from far off, and died there. Now Joshua leads. The people cross the Jordan into Canaan, and the walled city of Jericho stands in their way.",
-      "arcIntro": "Our third arc is called A Land and a King. Israel finally crosses into Canaan. In this arc we watch walls fall, judges rise and fail, and a people ask for a king like the nations. The arc ends with David, a shepherd who becomes king, and a promise that his throne will last forever.",
-      "picture": "Our sketch shows the walls of Jericho. The people have marched around the city for seven days, the rams' horns have sounded, and with one great shout the wall comes down. When it fell is still debated.",
+      "welcome": "Glad you're here. The long wait at the edge of the land is over, and Israel finally crosses over.",
+      "arcIntro": "A new arc begins here, called A Land and a King. It runs from the crossing of the Jordan, through the judges and Israel's first kings, to David and a promise that his throne will last forever.",
+      "picture": "The sketch shows the walls of Jericho coming down, with the horns raised and the people shouting. When that fall happened is still argued, as we'll hear.",
       "leadIns": {
-        "Josh 6:20": "On the seventh day, Israel circles Jericho seven times. Joshua orders that only Rahab's household be spared. Then the horns sound, and the city is taken and its people put to death. Listen to Joshua chapter 6, verse 20.",
-        "Josh 6:16": "It is the seventh day at Jericho, and Israel has just finished the seventh lap around the walls. The priests blow the horns, and Joshua gives the word. Listen to Joshua chapter 6, verse 16.",
-        "Josh 6:2": "Jericho is shut up tight against Israel. Before a single march begins, the Lord speaks to Joshua about the city and its king. Listen to Joshua chapter 6, verse 2.",
-        "Josh 24:15": "Joshua is old now. At Shechem, he gathers every tribe of Israel and sets a choice before them, then tells them his own answer. Listen to Joshua chapter 24, verse 15.",
-        "Josh 24:26-27": "At Shechem, the people promise to serve the Lord. So Joshua makes a covenant with them, writes it down, and sets up a large stone under an oak. Listen to Joshua chapter 24, verses 26 to 27.",
-        "Josh 24:13": "At Shechem, near the end of his life, Joshua retells Israel's story in God's own voice: Abraham, Egypt, the sea. Then God speaks of the land itself. Listen to Joshua chapter 24, verse 13."
+        "Josh 6:2": "Before anyone takes a step, in Joshua chapter 6, verse 2, God speaks as if it is already done.",
+        "Josh 6:16": "Joshua chapter 6, verse 16, takes us to the last lap of the seventh day, and the word everyone has been waiting for.",
+        "Josh 24:13": "At Shechem, in Joshua chapter 24, verse 13, God's own voice reminds them where everything they have came from.",
+        "Josh 24:15": "Then comes the choice, and in Joshua chapter 24, verse 15, Joshua answers before anyone else does.",
+        "Josh 24:26-27": "Joshua chapter 24, verses 26 and 27, closes the day. Joshua writes the covenant down and gives it a witness that cannot forget.",
+        "Josh 6:20": "The verse behind this scene is Joshua chapter 6, verse 20, the moment the shout goes up."
       },
-      "quizIntro": "Let's see what you remember about Jericho and Shechem.",
-      "explorerRecap": "Here is the story in short. Israel marches around Jericho once a day for six days, then seven times on the seventh. The horns sound, the people shout, and the wall falls. Archaeologists still argue about when, and many scholars read the account as theology more than a battle report. Years later, an old Joshua gathers the tribes at Shechem and sets a choice before them. As for me and my house, he says, we will serve the Lord. The people choose the Lord too.",
-      "handoff": "Joshua's generation passes, and a new one grows up that does not know the Lord. Next, the time when the judges ruled."
+      "quizIntro": "Now, a few questions on Jericho.",
+      "explorerRecap": "Put together, this stop holds a gift and a question. The land comes as something given, its first walls falling to a shout rather than a siege. Then Joshua asks what they will do with it, and they promise to serve the Lord.",
+      "spotlight": "Joshua came from the tribe of Ephraim and served as Moses' assistant. Forty years earlier he was one of the two spies who trusted God at Kadesh. Now that same man leads Israel across the Jordan and into the land he once explored.",
+      "reflectStop": "No need to hurry. Play is there when you want it.",
+      "handoff": "After Joshua, things come apart quickly. Next, the days when judges ruled Israel."
     },
     "when-the-judges-ruled": {
-      "welcome": "Hello again. Joshua and his generation have died, and a new one has grown up that does not know the Lord. This stop covers about one hundred and fifty years in a few scenes. Israel drifts, raiders come, the people cry out, and God raises up a judge. Then it all starts over.",
-      "picture": "Our sketch shows Gideon in the winepress at Ophrah. He is threshing wheat down where no one can see, hiding his grain from the raiders of Midian, when an angel finds him.",
+      "welcome": "Hello, and welcome. Israel is in the land at last, and these are its most unsettled years.",
+      "picture": "The sketch shows Gideon crouched over his wheat at Ophrah, hiding the harvest from raiders, at the moment an angel finds him.",
       "leadIns": {
-        "Judg 6:11": "The raiders of Midian sweep in at harvest time. So at Ophrah, a farmer named Gideon threshes his wheat in a winepress, out of sight. Then a visitor arrives. Listen to Judges chapter 6, verse 11.",
-        "Judg 2:16": "After Joshua's generation dies, Israel turns to other gods, and enemies plunder them. The book of Judges sums up what the Lord does next. Listen to Judges chapter 2, verse 16.",
-        "Judg 2:19": "Judges describes the pattern that shapes the whole book. A judge rescues Israel, but listen to what happens each time that judge dies. Listen to Judges chapter 2, verse 19.",
-        "Judg 3:9": "Israel serves the Baals and Asherahs, and falls under a foreign king for eight years. Then the people cry out to the Lord, and the first judge appears: Othniel, Caleb's nephew. Listen to Judges chapter 3, verse 9.",
-        "Judg 6:12": "Gideon is hiding in the winepress, threshing wheat in secret. The angel of the Lord appears to him, and greets him in a surprising way. Listen to Judges chapter 6, verse 12.",
-        "Judg 6:14": "Gideon has asked the angel why all this trouble has come on Israel. Now the Lord turns to him and gives him a job. Listen to Judges chapter 6, verse 14.",
-        "Judg 6:24": "Gideon asks for a sign, and fire leaps up and burns his offering. Afraid and amazed, he builds an altar at Ophrah and gives it a name. Listen to Judges chapter 6, verse 24."
+        "Judg 2:16": "Judges chapter 2 sums up a whole era in a handful of verses. Verse 16 is the first turn of the wheel.",
+        "Judg 2:19": "Three verses on, in verse 19, the wheel comes round again.",
+        "Judg 3:9": "Now the pattern with a name on it. Judges chapter 3, verse 9, brings the first rescuer, a relative of Caleb, the faithful spy.",
+        "Judg 6:12": "Judges chapter 6, verse 12. Listen to how the angel addresses a man hiding from his enemies.",
+        "Judg 6:14": "God does not answer Gideon's complaint. In Judges chapter 6, verse 14, he gives him a task instead.",
+        "Judg 6:24": "After the fire from the rock, in Judges chapter 6, verse 24, Gideon builds an altar and gives it a name that outlasted him.",
+        "Judg 6:11": "This is where Gideon's story began, in Judges chapter 6, verse 11, with a visitor sitting under an oak."
       },
-      "quizIntro": "Ready for a few questions about the judges?",
-      "explorerRecap": "Here is the shape of this time. Over and over, Israel forgets the Lord and falls to its enemies. The people cry out, God raises up a judge to rescue them, and then they turn away again, often worse than before. Othniel shows the pattern first. Then comes Gideon, a frightened farmer hiding his wheat from raiders, whom an angel greets as a mighty man of valor. Gideon does tear down Baal's altar, though only at night.",
-      "handoff": "The judges are not enough, and the people want something more. Next, Israel asks for a king."
+      "quizIntro": "Let's test the cycle with a few questions.",
+      "explorerRecap": "What these scenes add up to is patience. Israel forgets again and again, and each time God sends help, even through a man as unsure as Gideon. But the help never outlives the helper.",
+      "spotlight": "Gideon was a farmer from Ophrah, the man the angel found hiding his wheat. Later, with only three hundred men, he routed the camp of Midian. When the people offered him a crown, he turned it down.",
+      "reflectStop": "Give that question some room before you press play.",
+      "handoff": "Before the road goes on, a quieter story waits off to the side. It begins with one family leaving Bethlehem."
     },
     "a-king-like-the-nations": {
-      "welcome": "So good to see you. After the judges, Samuel led Israel as prophet and judge. When he grew old, the elders came to him at Ramah wanting a king. Samuel anointed Saul, but Saul did not obey. So Samuel quietly anointed a shepherd boy in Bethlehem named David.",
-      "picture": "Our sketch shows David facing Goliath. On one side stands the giant champion of Gath in his armor. On the other, a young shepherd with nothing but a staff, a sling and five smooth stones.",
+      "welcome": "Good to have you here. Israel stands at a turning point, from judges to kings.",
+      "picture": "The sketch shows David facing Goliath: the champion of Gath in his armor on one side, and on the other a young shepherd with a staff, a sling and a handful of stones.",
       "leadIns": {
-        "1 Sam 17:2": "Israel's first king, Saul, leads his army out against the Philistines. Two armies face each other across a valley, and the stage is set for a famous fight. Listen to First Samuel chapter 17, verse 2.",
-        "1Sam 8:5": "Samuel is old, and his sons, who judge after him, take bribes. So the elders of Israel come to Samuel at Ramah with a request. Listen to First Samuel chapter 8, verse 5.",
-        "1Sam 8:7": "Samuel is upset by the elders' demand for a king, and he prays. The Lord answers him with words that point to who is really being turned away. Listen to First Samuel chapter 8, verse 7.",
-        "1Sam 8:19-20": "Samuel warns the elders what a king will take: their sons, their daughters, and a tenth of their harvests. The people hear him out, and answer. Listen to First Samuel chapter 8, verses 19 to 20.",
-        "1Sam 17:45": "In the Valley of Elah, Goliath mocks the young man walking out to meet him. David answers the giant. Listen to First Samuel chapter 17, verse 45.",
-        "1Sam 17:47": "David is still speaking to Goliath, in front of both armies. He tells everyone watching why this fight will not be won by swords. Listen to First Samuel chapter 17, verse 47.",
-        "1Sam 17:40": "David has told Saul he will fight Goliath. Saul dresses him in his own armor, but David cannot even walk in it, so he takes it off. Listen to First Samuel chapter 17, verse 40."
+        "1Sam 8:5": "Here are the elders' own words, in First Samuel chapter 8, verse 5. Listen for the last phrase.",
+        "1Sam 8:7": "Samuel takes it as a rejection of himself. In First Samuel chapter 8, verse 7, God sees it differently.",
+        "1Sam 8:19-20": "Samuel has warned them what a king will cost. First Samuel chapter 8, verses 19 and 20, is their reply.",
+        "1Sam 17:40": "With Saul's armor set aside, in First Samuel chapter 17, verse 40, David arms himself like a shepherd.",
+        "1Sam 17:45": "Goliath has laughed at him. David's reply is in First Samuel chapter 17, verse 45, and it names the one Goliath has really defied.",
+        "1Sam 17:47": "David is not finished. In First Samuel chapter 17, verse 47, he speaks past the giant to both armies.",
+        "1 Sam 17:2": "To set the scene, First Samuel chapter 17, verse 2: two armies, one valley, and a long wait."
       },
-      "quizIntro": "A few questions about Saul, Samuel and David.",
-      "explorerRecap": "Here is what this step shows. Israel's elders demand a king so they can be like the other nations. God tells Samuel they are rejecting God, not Samuel, and Samuel warns them what a king will take. They still insist, and Saul becomes king. Later, a shepherd boy named David walks out to face Goliath, the giant champion of Gath, with a sling and five stones. The battle is the Lord's, David says, and Goliath falls.",
-      "handoff": "David has won a battle, but not yet a throne. Next, a king after God's heart, and a prophet who will not stay silent."
+      "quizIntro": "Over to you for a few questions on the request for a king.",
+      "explorerRecap": "Taken together, the two scenes make a contrast. Israel wants a king who fights its battles the way other nations do. Then a shepherd boy walks out alone and says the battle belongs to the Lord.",
+      "spotlight": "Samuel was Hannah's son, raised at Shiloh. He was a prophet and the last of Israel's judges, standing between two eras. His hands anointed both of Israel's first kings, Saul and then David.",
+      "reflectStop": "Let that one settle before you press play.",
+      "handoff": "Goliath is down, but Saul still sits on the throne, and David's road to it will be long. Next, the shepherd becomes king."
     },
     "king-after-gods-heart": {
-      "welcome": "Come and sit with us. For years Saul hunted David, and David lived on the run. Then Saul and Jonathan fell in battle on Mount Gilboa. David became king at Hebron, took Jerusalem, and made it his capital. God made him a great promise. But David also did a great wrong.",
-      "picture": "There is no sketch for this step yet, so picture Jerusalem, then a small hilltop stronghold of the Jebusites. David captures it, and the stronghold of Zion becomes the City of David.",
+      "welcome": "You've arrived at a good moment. We're nearly halfway along the road, in the age of Israel's kings, and this stop belongs to the best remembered of them.",
+      "picture": "Here David dances before the ark of God, on the road that brings it up to Jerusalem.",
       "leadIns": {
-        "2 Sam 5:7": "David is now king over all Israel. He marches on Jerusalem, a hilltop stronghold held by the Jebusites, who are sure he cannot get in. Listen to Second Samuel chapter 5, verse 7.",
-        "2Sam 7:16": "David wants to build a house for God. But that night, the Lord gives the prophet Nathan a message for David that turns the idea around. Listen to Second Samuel chapter 7, verse 16.",
-        "Luke 1:32-33": "About a thousand years after David, the angel Gabriel visits Mary, a young woman in Nazareth. He tells her she will have a son named Jesus, and says who he will be. Listen to Luke chapter 1, verses 32 to 33.",
-        "2Sam 12:7": "David has taken Bathsheba, another man's wife, and had her husband Uriah killed. The prophet Nathan tells him a story about a stolen lamb, and David is furious. Then Nathan speaks. Listen to Second Samuel chapter 12, verse 7.",
-        "2Sam 12:13": "Nathan has named David's sin to his face. David does not argue or silence the prophet. He answers. Listen to Second Samuel chapter 12, verse 13.",
-        "Ps 51:10": "This psalm is linked with David's prayer after Nathan's rebuke. Broken over what he has done, he asks God for something only God can make. Listen to Psalm 51, verse 10."
+        "Luke 1:32-33": "We start far ahead, about a thousand years after David. In Luke chapter 1, verses 32 and 33, the angel Gabriel is telling Mary, a young woman in Nazareth, about the son she will have.",
+        "2Sam 7:16": "Now back to where those words come from. In Second Samuel chapter 7, verse 16, God speaks to David through Nathan about a house made of people rather than cedar.",
+        "2Sam 12:7": "Second Samuel chapter 12, verse 7. David has just passed sentence on the rich man in Nathan's story, and the prophet turns the story on him.",
+        "2Sam 12:13": "David has the power to answer however he likes. In verse 13 of the same chapter he answers in one short sentence, and Nathan replies at once.",
+        "Ps 51:10": "The heading of Psalm 51 ties it to this very day. Its tenth verse asks for something David cannot make for himself.",
+        "2 Sam 5:7": "Second Samuel chapter 5, verse 7, goes back years before Nathan's visit, to when David was newly king over all the tribes and the Jebusites were sure he could never get in."
       },
-      "quizIntro": "Let's see what stuck from David's story.",
-      "explorerRecap": "Here is the heart of it. God promises David a house that is not made of stone: a family line whose throne will last forever. Centuries later, the angel Gabriel tells Mary her son will have the throne of his father David. But David also falls. He takes another man's wife and has him killed. The prophet Nathan tells him a story, then says, you are that man. David confesses, and is forgiven, but at a cost.",
-      "handoff": "David's son Solomon takes the throne, and builds what David could not. Next, wisdom and a temple."
+      "quizIntro": "Here come the questions on God's promise to David.",
+      "explorerRecap": "Two things stand side by side in this stop. God promises David a house that will outlast him, and David, with a king's power behind him, takes what is not his. When Nathan names it, David confesses, and the promise stands. But the cost falls on his family.",
+      "spotlight": "Nathan served as a prophet at David's court. He carried two messages to the same king: first the promise of a lasting house, then the charge over Bathsheba and Uriah. The voice that brought the good news also brought the hard one.",
+      "reflectStop": "Answer it in your own time, and press play once you have a name in mind.",
+      "handoff": "Before the road moves on to David's son, we turn aside to hear what Israel sang, in the Psalms."
     },
     "wisdom-and-a-temple": {
-      "welcome": "Welcome, friend. David has died, and his son Solomon sits on the throne. At Gibeon, God comes to the young king in a dream and tells him to ask for anything at all. Then Solomon builds what his father longed to build, a temple for the Lord in Jerusalem.",
-      "arcIntro": "Our fourth arc is called Kingdoms Fall and Rise. It opens at the height of Israel's glory, with a wise king and a golden temple. Then the kingdom splits in two, prophets warn, and both halves fall to great empires. But the arc does not end in the rubble. It ends with exiles coming home to build again.",
-      "picture": "Our sketch shows Solomon dedicating the temple. The house of cedar and stone is finished at last, built with timber from Lebanon, and the king stands before it to give it to the Lord.",
+      "welcome": "You've joined us just as a new king comes to power in Jerusalem.",
+      "arcIntro": "This stop opens the fourth arc of the road, Kingdoms Fall and Rise. It runs from Israel's richest days, through a kingdom torn in two and the prophets who warned it, to the fall of both halves to great empires. It ends with exiles going home to build again.",
+      "picture": "Our sketch shows Solomon dedicating the temple. The house of stone and cedar is finished at last, and the king stands before it to give it to the Lord.",
       "leadIns": {
-        "1 Kgs 3:5": "Young King Solomon has gone to Gibeon, a great place of worship, to offer sacrifices. That night, as he sleeps, something happens. Listen to First Kings chapter 3, verse 5.",
-        "1Kgs 3:5": "Early in his reign, Solomon offers a thousand burnt offerings at Gibeon. That night the Lord appears to him in a dream and makes him an offer. Listen to First Kings chapter 3, verse 5.",
-        "1Kgs 3:9": "God has told Solomon to ask for whatever he wants. Solomon could ask for riches or a long life. Here is what he asks for. Listen to First Kings chapter 3, verse 9.",
-        "1Kgs 3:12": "God is pleased with what Solomon has asked for. So God answers him. Listen to First Kings chapter 3, verse 12.",
-        "1Kgs 5:5": "Hiram, king of Tyre and an old friend of David, sends envoys to Solomon. Solomon sends back word about what he plans to build. Listen to First Kings chapter 5, verse 5.",
-        "1Kgs 6:7": "In the fourth year of his reign, Solomon begins building the house of the Lord in Jerusalem. Listen for something unusual about the building site. Listen to First Kings chapter 6, verse 7.",
-        "1Kgs 6:12-13": "While the temple is going up, the word of the Lord comes to Solomon. It is a promise, with a condition. Listen to First Kings chapter 6, verses 12 to 13."
+        "1Kgs 3:9": "A young king could ask for safety, or money, or a long reign. First Kings chapter 3, verse 9, is what Solomon chose instead.",
+        "1Kgs 3:12": "God's reply comes in verse 12, and it is anything but grudging.",
+        "1Kgs 5:5": "In First Kings chapter 5, verse 5, Solomon's message to Hiram, king of Tyre, explains why the work falls to him and not to his father.",
+        "1Kgs 6:7": "Chapter 6, verse 7, records a small detail of the building site that the writer took care over.",
+        "1Kgs 6:12-13": "While the walls are going up, in First Kings chapter 6, verses 12 and 13, God speaks to Solomon. The promise has an if attached, and it is worth remembering for what comes later.",
+        "1 Kgs 3:5": "We heard Solomon's answer earlier. First Kings chapter 3, verse 5, is the offer that came first."
       },
-      "quizIntro": "Let's see how much wisdom we picked up.",
-      "explorerRecap": "Here is what to remember. At Gibeon, God tells the young King Solomon to ask for anything. Solomon asks for an understanding heart to judge the people well, and God gives him wisdom, and riches and honor besides. Then, with cedar from Lebanon and skilled workers from Tyre, Solomon builds a house for the Lord's Name in seven years. How large and rich his kingdom really was is debated, and many scholars think it was smaller than the Bible describes.",
-      "handoff": "Solomon's glory comes at a price, and after him it cracks. Next, a kingdom splits in two, and a prophet calls down fire."
+      "quizIntro": "Let's look back at Solomon's dream with a few questions.",
+      "explorerRecap": "Solomon begins as well as any king in the story. Offered anything, he asks for the wisdom to judge his people, and he gives God the house David longed to build. Yet the promise spoken over the building site came with a condition, and the stops ahead show what became of it.",
+      "spotlight": "Solomon was born to David and Bathsheba after the loss of their first child, and he became the third king of Israel. He is remembered above all for two things: the wisdom he asked God for, and the temple he built in Jerusalem.",
+      "reflectStop": "Think it over. The play button will wait for you.",
+      "handoff": "Solomon's name is tied to wisdom, so before the story moves on we stop a while among Israel's wise sayings, in the side stop called Wisdom."
     },
     "a-kingdom-splits": {
-      "welcome": "Hello again. As Solomon grew old, his wives turned his heart to other gods. After he died, his son Rehoboam answered his people harshly, and ten tribes broke away. Now there are two kingdoms, Israel in the north and Judah in the south. Seventy years later, King Ahab and Queen Jezebel lead Israel to worship Baal.",
-      "picture": "Our sketch shows Elijah on Mount Carmel. One prophet stands against the many prophets of Baal, beside an altar soaked with water, waiting to see which god answers by fire.",
+      "welcome": "You join the story at a breaking point, with Israel about to become two kingdoms. Welcome.",
+      "picture": "Our sketch shows Elijah on Mount Carmel, arms raised beside a stone altar standing in a trench of water, as fire blazes up and the people fall to the ground.",
       "leadIns": {
-        "1 Kgs 18:38": "On Mount Carmel, Baal's prophets have cried out all day with no answer. Elijah has soaked his altar with water, three times over. Now he prays. Listen to First Kings chapter 18, verse 38.",
-        "1Kgs 12:4": "Solomon is dead, and his son Rehoboam goes to Shechem to be made king. Jeroboam and the people of Israel come to him with a request. Listen to First Kings chapter 12, verse 4.",
-        "1Kgs 12:7": "Rehoboam asks the old men who served his father how to answer the people. Here is their advice, which he will not take. Listen to First Kings chapter 12, verse 7.",
-        "1Kgs 12:16": "Rehoboam has followed his young friends and promised the people a heavier load. The northern tribes give their answer. Listen to First Kings chapter 12, verse 16.",
-        "1Kgs 18:21": "On Mount Carmel, the prophet Elijah stands before all the people of Israel. They have been worshiping both the Lord and Baal. Elijah challenges them. Listen to First Kings chapter 18, verse 21.",
-        "1Kgs 18:24": "Elijah lays out the contest on Mount Carmel. Each side will prepare an offering, but no one will light the fire. Listen to First Kings chapter 18, verse 24.",
-        "1Kgs 18:39": "Fire from the Lord has fallen and burned up the offering, the stones and the water. The people see it, and fall on their faces. Listen to First Kings chapter 18, verse 39."
+        "1Kgs 12:4": "At Shechem, the crowd puts its request to the new king, in First Kings chapter 12, verse 4. Listen for the word yoke, the wooden beam laid across an ox's neck.",
+        "1Kgs 12:7": "Rehoboam asks for advice twice. In verse 7, the first answer comes from the elders who had served his father, and it has an unusual idea of what makes a king.",
+        "1Kgs 12:16": "The north gives its reply in verse 16. Notice whose family it turns its back on.",
+        "1Kgs 18:21": "On Mount Carmel, Elijah's question to the crowd comes in First Kings chapter 18, verse 21, and so does their silence.",
+        "1Kgs 18:24": "Then he sets the terms, in verse 24. This time the people do answer.",
+        "1Kgs 18:39": "Skip to the end of the contest. Baal has given no reply all day, and when the Lord answers, verse 39 is what the people cry out.",
+        "1 Kgs 18:38": "First Kings chapter 18, verse 38, lists everything the fire takes, down to the dust."
       },
-      "quizIntro": "A few questions now about the split and the fire.",
-      "explorerRecap": "Here is the story in short. After Solomon dies, the people ask his son Rehoboam for a lighter load. He ignores the old men's advice and promises a heavier one instead, so ten tribes walk away and make Jeroboam their king. Two kingdoms now stand side by side, Israel and Judah. Years later, the prophet Elijah challenges the prophets of Baal on Mount Carmel: the God who answers by fire is God. The fire falls, and then, at last, the rain.",
-      "handoff": "Prophets keep warning, but kings keep turning away, and empires are rising. Next, both kingdoms fall."
+      "quizIntro": "Over to you: some questions on how the kingdom broke.",
+      "explorerRecap": "A king who would not listen lost most of his kingdom, and the north went its own way. By Ahab's time, Israel was trying to worship the Lord and Baal at once. On Carmel, Elijah made them choose, and when the fire fell, the drought broke too.",
+      "spotlight": "Elijah was a prophet in Israel in the days of King Ahab. The Bible says he did not die but went up to heaven in a whirlwind. Centuries later, in Mark's Gospel, people wonder whether Jesus is Elijah.",
+      "reflectStop": "Be honest with yourself on that one. Then press play.",
+      "handoff": "Before the road goes on, we turn aside to follow Jonah, a prophet who went the wrong way first."
     },
     "both-kingdoms-fall": {
-      "welcome": "Come in and sit down. This stop covers nearly three hundred years, from Elijah's day to the fall of Jerusalem. Kings rise and fall in both kingdoms while prophets warn them again and again. Meanwhile Assyria grows into an empire, and after it comes Babylon.",
-      "picture": "Our sketch shows the people of Judah being led into exile. Families walk away from Jerusalem toward Babylon, leaving behind a burned temple and broken walls.",
+      "welcome": "Welcome. This is one of the hardest stretches of the road, where the story of Israel's kings comes to its end.",
+      "picture": "A long line of captives walks out of Jerusalem in our sketch, guarded by soldiers, with the city burning behind them.",
       "leadIns": {
-        "2 Kgs 17:6": "Hoshea, the last king of Israel, has turned against Assyria. So the Assyrian army besieges Samaria, Israel's capital, for three years. Listen to Second Kings chapter 17, verse 6.",
-        "2Kgs 17:6": "It is the ninth year of Hoshea, Israel's last king. After a three year siege, Samaria falls to Assyria, about seven hundred and twenty two years before Christ. Listen to Second Kings chapter 17, verse 6.",
-        "2Kgs 17:23": "Second Kings pauses to explain why the northern kingdom fell. Israel worshiped other gods and ignored the prophets God sent to warn them. Listen to Second Kings chapter 17, verse 23.",
-        "2Kgs 17:24": "With Israel carried away, the king of Assyria brings in people from Babylon, Cuthah and other lands to live in Samaria's empty towns. Listen to Second Kings chapter 17, verse 24.",
-        "2Kgs 25:27": "Judah's King Jehoiachin has been a prisoner in Babylon for thirty seven years. Then a new king takes Babylon's throne. Listen to Second Kings chapter 25, verse 27.",
-        "2Kgs 25:9": "Babylon's army has broken into Jerusalem. Nebuzaradan, captain of the guard, arrives in the city and carries out his orders. Listen to Second Kings chapter 25, verse 9.",
-        "2Kgs 25:29": "The new king of Babylon has released Jehoiachin from prison and spoken kindly to him. Second Kings ends with what that kindness looks like. Listen to Second Kings chapter 25, verse 29."
+        "2Kgs 17:23": "Second Kings chapter 17, verse 23, gives the writer's own verdict on why the north was lost. Notice who, he says, had warned them.",
+        "2Kgs 17:24": "In verse 24 the empty towns fill up again, with strangers.",
+        "2Kgs 25:9": "Chapter 25, verse 9, tells the end of Jerusalem in one plain sentence.",
+        "2Kgs 25:27": "Verse 27 jumps ahead thirty-seven years, to Babylon, and a prisoner who is still alive.",
+        "2Kgs 25:29": "Two verses later, in verse 29, the book nears its end on a small mercy.",
+        "2 Kgs 17:6": "Here the writer goes back to Samaria's fall, in Second Kings chapter 17, verse 6, and names the far places where the exiles were settled."
       },
-      "quizIntro": "Let's see what you remember from these hard years.",
-      "explorerRecap": "Here is what happened. Around seven hundred and twenty two years before Christ, Assyria takes Samaria and carries the northern kingdom away. Second Kings stops to explain why: Israel worshiped other gods and ignored the prophets. Judah holds on longer, but in the end Babylon burns Jerusalem and the temple, and Judah goes into exile. Yet the book does not end in ashes. Its last scene shows a captive king of David's line given a seat at the king's table.",
-      "handoff": "Far from home, by the rivers of Babylon, faith is put to the test. Next, life in exile."
+      "quizIntro": "Before Babylon, some questions on Samaria's fall.",
+      "explorerRecap": "Two capitals fall, years apart, and the Bible tells both as the end of a long warning ignored. The northern kingdom never comes back as it was. Judah's story ends in exile too, but with one thread left: a king of David's line, alive and eating at Babylon's table.",
+      "spotlight": "In nineteen thirty five, diggers at Lachish found letters written in ink on pieces of pottery, probably just before Babylon took the city. In one, an officer tells his commander that his men are watching for the fire signals of Lachish, because they can no longer see Azekah. Jeremiah names those two as the last walled cities left in Judah.",
+      "reflectStop": "Answer it for yourself, not only for them. Press play when you've thought it through.",
+      "handoff": "Jerusalem is in ruins, but its people are not gone. Next, we follow them into exile in Babylon."
     },
     "exiles-in-babylon": {
-      "welcome": "Hello, and welcome to Babylon. Years before Jerusalem's final fall, Babylon marched Judah's leaders, craftsmen and young nobles away. Among them, the book of Daniel says, were Daniel and three friends, trained to serve the king. A priest named Ezekiel lived among the exiles by the river Chebar.",
-      "picture": "Our sketch shows the three friends who would not bow. A huge golden statue towers over the plain, everyone else is kneeling, and three young men from Judah are still standing.",
+      "welcome": "Welcome. The kingdoms have fallen, and this stop finds God's people far from home, in the great city of their conquerors.",
+      "picture": "Our sketch shows a huge golden statue over a crowded plain. Everyone kneels except three young men from Judah, still on their feet.",
       "leadIns": {
-        "Ezek 1:1": "Ezekiel is a priest, carried off to Babylonia with Judah's exiles. In the fifth year of King Jehoiachin's exile, he is by the Kebar River when something happens. Listen to Ezekiel chapter 1, verse 1.",
-        "Dan 3:17-18": "Shadrach, Meshach and Abednego will not bow to King Nebuchadnezzar's golden statue. The king gives them one more chance, with the furnace waiting. They answer him. Listen to Daniel chapter 3, verses 17 to 18.",
-        "Dan 3:25": "The three friends have been thrown into the blazing furnace. Then King Nebuchadnezzar looks in, and cannot believe what he sees. Listen to Daniel chapter 3, verse 25.",
-        "Dan 3:28": "Nebuchadnezzar calls the three friends out of the furnace. Not a hair on their heads is singed. The king speaks. Listen to Daniel chapter 3, verse 28.",
-        "Ezek 37:3": "The Spirit of the Lord carries Ezekiel to a valley full of bones, very many and very dry. God asks him a question. Listen to Ezekiel chapter 37, verse 3.",
-        "Ezek 37:11": "The dry bones have come together, and breath has made them stand up, a vast army. Now God tells Ezekiel what the vision means. Listen to Ezekiel chapter 37, verse 11.",
-        "Ezek 37:14": "God has told Ezekiel that the bones are the people of Israel, who say their hope is gone. He ends with a promise. Listen to Ezekiel chapter 37, verse 14."
+        "Dan 3:17-18": "Their answer to the king, in Daniel chapter 3, verses 17 and 18, does not depend on being rescued.",
+        "Dan 3:25": "In verse 25, Nebuchadnezzar looks into the fire and counts.",
+        "Dan 3:28": "Verse 28 belongs to the king. Listen for what he says the three were willing to give up.",
+        "Ezek 37:3": "In Ezekiel chapter 37, verse 3, God asks the prophet a question no one could answer, and Ezekiel hands it back.",
+        "Ezek 37:11": "Then God explains the vision, in verse 11, and he quotes the exiles back to themselves.",
+        "Ezek 37:14": "Verse 14 is God's last word on the vision, and it is a promise.",
+        "Ezek 1:1": "Ezekiel chapter 1, verse 1, is how his book begins, in his own words and far from the temple."
       },
-      "quizIntro": "A few questions about the furnace and the bones.",
-      "explorerRecap": "Here is the heart of this step. In Babylon, three young Jews refuse to bow to the king's golden statue. God can save us, they say, but even if He does not, we will not bow. In the furnace, the king sees a fourth figure walking with them. Meanwhile Ezekiel sees a valley of dry bones. Bone joins bone, breath blows in, and a great army stands. Israel's hope is not dead. Many scholars date Daniel much later than its story, while others hold to Daniel's own time.",
-      "handoff": "Empires rise and fall, and Babylon's turn comes too. Next, a Persian king, and the long road home."
+      "quizIntro": "Some questions now from the plain of Dura.",
+      "explorerRecap": "The exiles wondered if God had been left behind. For the three friends, the answer came in the fire, and for Ezekiel in a valley of bones that stood up and breathed. Neither story promises an easy way out. Both say God has not let go of his people.",
+      "spotlight": "Clay tablets dug up in Babylon list the oil handed out to captives at the king's court. One names Ya'u-kinu, king of the land of Yahudu, along with five royal sons. Most identify him as Jehoiachin, the king of Judah we last saw given a seat at the king's table in Babylon.",
+      "reflectStop": "Stay with that one a while. Play will be here.",
+      "handoff": "Ezekiel heard a promise of home, and the next stop sees it begin. Next, a Persian king opens the road back to Jerusalem."
     },
     "coming-home": {
-      "welcome": "So glad you came back. About fifty years after Jerusalem fell, Persia conquered Babylon. Its king, Cyrus, let the exiles go home and rebuild the temple. Almost a century later, Nehemiah, cupbearer to the Persian king, heard that Jerusalem's walls still lay in ruins, and he went to rebuild them.",
-      "picture": "There is no sketch for this step yet, so picture the square before the Water Gate in Jerusalem. All the people gather there, and from a wooden platform Ezra reads the Law aloud.",
+      "welcome": "Welcome. This stop brings the exiles home and carries the Old Testament story close to its end.",
+      "picture": "Here the sketch shows Ezra up on a wooden platform with the scroll open, and below him a crowd, some with hands raised and some in tears.",
       "leadIns": {
-        "Neh 8:1": "Jerusalem's wall is finally finished. On the first day of the seventh month, the people gather in the square before the Water Gate and ask Ezra for something. Listen to Nehemiah chapter 8, verse 1.",
-        "Ezra 1:1": "Persia has conquered Babylon. In the first year of Cyrus, king of Persia, something happens that the prophet Jeremiah had spoken of. Listen to Ezra chapter 1, verse 1.",
-        "Ezra 1:2": "Cyrus, king of Persia, sends out a written proclamation across his whole kingdom. Here is how it begins. Listen to Ezra chapter 1, verse 2.",
-        "Ezra 1:5": "Cyrus has said that God's people may go home and rebuild the temple. Family heads from Judah and Benjamin, with priests and Levites, get ready. Listen to Ezra chapter 1, verse 5.",
-        "Neh 8:3": "At the Water Gate, Ezra stands on a wooden platform with the Law of Moses in his hands. Everyone who can understand is listening. Listen to Nehemiah chapter 8, verse 3.",
-        "Neh 8:8": "As Ezra reads the Law in the square, the Levites move among the people. Listen to how they help everyone understand. Listen to Nehemiah chapter 8, verse 8.",
-        "Neh 8:10": "Hearing the Law read aloud, the people begin to weep. Nehemiah the governor, with Ezra and the Levites, tells them what to do instead. Listen to Nehemiah chapter 8, verse 10."
+        "Ezra 1:2": "The decree begins in Ezra chapter 1, verse 2, and it is a Persian king who speaks of the God of heaven.",
+        "Ezra 1:5": "In verse 5, the first families get ready to set out.",
+        "Neh 8:3": "Nehemiah chapter 8, verse 3. Picture a whole morning of listening, from first light until midday.",
+        "Neh 8:8": "Hearing was not enough; the people needed to understand. Nehemiah chapter 8, verse 8, says how they were helped.",
+        "Neh 8:10": "The crowd is in tears. Nehemiah's answer, in chapter 8, verse 10, is to send them to a feast.",
+        "Neh 8:1": "This is where the scene began, in Nehemiah chapter 8, verse 1. Notice who asks for the book: the people themselves."
       },
-      "quizIntro": "Let's see what you took home from this step.",
-      "explorerRecap": "Here is what to keep. Cyrus, king of Persia, lets the exiles go home to rebuild the house of the Lord, and the book of Ezra says God stirred his spirit to do it. Some return to a ruined land and slowly build again. Almost a century later, Nehemiah rebuilds Jerusalem's walls. Then Ezra reads the Law aloud from dawn to noon, and the people weep. Nehemiah tells them to feast instead, because the joy of the Lord is their strength.",
-      "handoff": "The Old Testament story closes, and four quiet centuries pass. Next, in Bethlehem, the Word becomes flesh."
+      "quizIntro": "Questions next, on Cyrus and the journey home.",
+      "explorerRecap": "Home again, the people find they need more than walls and a temple. They need to hear God's word and understand it, and when they do, their tears turn into a feast. A foreign king, ordinary families and a scribe with a scroll each play a part.",
+      "spotlight": "The Cyrus Cylinder was found at Babylon in eighteen seventy nine and is now in the British Museum. It is shaped like a small barrel and covered in tiny wedge-shaped writing, and on it Cyrus says he restored the shrines of the peoples he sent home. It is a real voice from Cyrus's reign, even if it does not settle what happened in Judah.",
+      "reflectStop": "There's no wrong answer here. Press play once you've given it some thought.",
+      "handoff": "Next on the road, the New Testament opens, with John's poem and a birth in Bethlehem. Before that, if you'd like, two side stops: a Jewish queen in Persia's royal city, and the quiet centuries between the Testaments."
     },
     "word-became-flesh": {
-      "welcome": "Welcome, and come close. About four hundred years have passed since Nehemiah. Persia fell to Alexander the Great, the Maccabees won Judea back for a time, and then Rome took over and made Herod king. Now, in Herod's days, an angel visits a young woman in Nazareth named Mary.",
-      "arcIntro": "Our fifth arc is called The King Has Come. After four hundred quiet years, the promises start coming true. In this arc a baby is born in Bethlehem, a teacher calls fishermen, a hillside hears about an upside-down kingdom, and a friend asks, who do you say I am? It ends at a cross, and an empty tomb.",
-      "picture": "There is no sketch for this step yet, so picture the road to Bethlehem, the town of David. Joseph travels up from Nazareth with Mary, who is expecting her child, to be counted there.",
+      "welcome": "Welcome. Here the story turns its biggest corner, from the Old Testament into the New.",
+      "arcIntro": "This is the start of the fifth arc, The King Has Come. It follows Jesus from his birth, through his teaching and his questions to his friends, and ends at a cross and an empty tomb. In the Gospels' telling, promises made long ago begin to come true.",
+      "picture": "The sketch shows Bethlehem at night under the stars, and below the village, in a glowing cave, Mary and Joseph with the newborn child.",
       "leadIns": {
-        "Luke 2:4": "Caesar Augustus has ordered a census, and everyone must go to their own town to be registered. Joseph belongs to the family of David. Listen to Luke chapter 2, verse 4.",
-        "John 1:14": "John's Gospel has been speaking of the Word, who was with God from the beginning. Now comes the most surprising line of all. Listen to John chapter 1, verse 14.",
-        "John 1:1": "John does not begin his Gospel in Bethlehem. He reaches back further, before creation itself, with words that echo the first verse of Genesis. Listen to John chapter 1, verse 1.",
-        "John 1:5": "John has said that in the Word was life, and that life was the light of all people. Now he says what the darkness could not do. Listen to John chapter 1, verse 5.",
-        "Luke 2:14": "An angel has just told shepherds near Bethlehem that a Savior is born. Suddenly the sky is full of angels, praising God. Listen to Luke chapter 2, verse 14.",
-        "Luke 2:10-11": "That night, shepherds are keeping watch over their flocks near Bethlehem. An angel appears, and they are terrified. The angel speaks. Listen to Luke chapter 2, verses 10 to 11.",
-        "Luke 2:19": "The shepherds have found the baby, just as the angel said, and they spread the news everywhere. Everyone is amazed. But Mary does something quieter. Listen to Luke chapter 2, verse 19."
+        "John 1:1": "We start where John starts, in the Gospel of John, chapter 1, verse 1. Listen for the first three words of Genesis.",
+        "John 1:5": "John chapter 1, verse 5 is a single line about light and dark. Notice the tense: the light still shines.",
+        "John 1:14": "The whole poem builds toward verse 14, and toward one word in it: flesh.",
+        "Luke 2:10-11": "Out in the fields, in Luke chapter 2, verses 10 and 11, the angel gives the child three titles at once.",
+        "Luke 2:14": "Then, in verse 14, one angel becomes a great company of them.",
+        "Luke 2:19": "Amid all the excitement, verse 19 turns to one quiet person.",
+        "Luke 2:4": "Why Bethlehem, and not Nazareth? Luke chapter 2, verse 4, gives his answer."
       },
-      "quizIntro": "Let's see what stayed with you from that first night.",
-      "explorerRecap": "Here is what matters most. John's Gospel reaches back before Bethlehem, to the very beginning. The Word who was with God, and was God, became flesh and lived among us, full of grace and truth. Luke tells the same moment from the ground. A census brings Joseph and Mary to Bethlehem, where Jesus is born and laid in a manger. Angels announce the birth to shepherds in the fields by night, people looked down on in that time, and the sky fills with praise.",
-      "handoff": "The baby grows up in Nazareth, and about thirty years later He walks to the river. Next, Jesus says, follow me."
+      "quizIntro": "Here are a few questions on John's opening poem.",
+      "explorerRecap": "Two Gospels, two ways into one birth. John looks from before creation, at the Word through whom all things were made coming to live among us. Luke looks from a dark field, where the news reaches shepherds first. Christians have long read the two side by side.",
+      "spotlight": "Mary was a young woman of Nazareth, pledged to marry Joseph, when the angel Gabriel told her she would bear a son named Jesus. Luke tells much of his account through her eyes.",
+      "reflectStop": "There's no hurry. Press play whenever you've had time to think.",
+      "handoff": "Next, if you like, a side trip with more of the Christmas story: an angel's visit to Nazareth, and travelers following a star."
     },
     "follow-me": {
-      "welcome": "Hello again. About thirty years have passed, and Jesus has grown up in Nazareth. His relative John is baptizing crowds in the Jordan River and calling them to turn back to God. Jesus comes to be baptized too. Then He heads north to Galilee, where fishermen work the lake.",
-      "picture": "Our sketch shows Jesus calling the fishermen. Simon and Andrew are casting their nets into the Sea of Galilee when a teacher on the shore calls out to them, and they leave their nets behind.",
+      "welcome": "Hello, and welcome. From here the road follows Jesus as a grown man, as he begins the work the Gospels are about.",
+      "picture": "On a stony lakeshore, a teacher speaks to two fishermen hauling in a net, while two more mend nets in a boat beyond.",
       "leadIns": {
-        "Mark 1:16": "John the Baptist has been arrested, and Jesus has come into Galilee, announcing that the kingdom of God is near. He walks along the shore of the lake. Listen to Mark chapter 1, verse 16.",
-        "Mark 1:9-11": "In those days, Jesus comes down from Nazareth in Galilee to the Jordan River, where John is baptizing the crowds. Listen to Mark chapter 1, verses 9 to 11.",
-        "Mark 1:10-11": "Jesus has just been baptized by John in the Jordan. As He comes up out of the water, something happens above Him. Listen to Mark chapter 1, verses 10 to 11.",
-        "Mark 1:16-18": "Walking beside the Sea of Galilee, Jesus sees two brothers, Simon and Andrew, fishing. He calls out an invitation. Listen to Mark chapter 1, verses 16 to 18.",
-        "Mark 1:17-18": "By the lake, Jesus sees Simon and Andrew casting their nets. He tells them what kind of fishing He has in mind, and they answer at once. Listen to Mark chapter 1, verses 17 to 18."
+        "Mark 1:9-11": "Mark tells the baptism in three verses: chapter 1, verses 9 to 11. Listen for what Jesus sees, and what he hears.",
+        "Mark 1:17-18": "Mark chapter 1, verses 17 and 18. Notice how little time passes between the call and the answer.",
+        "Mark 1:19-20": "A few steps on, in verses 19 and 20, it happens again with two more brothers.",
+        "Mark 1:16": "This is the moment just before the call, in Mark chapter 1, verse 16: two brothers at an ordinary day's work."
       },
-      "quizIntro": "A few questions from the river and the shore.",
-      "explorerRecap": "Here is the heart of it. Mark's Gospel begins at the river Jordan, where John baptizes Jesus. The Spirit comes down like a dove, and a voice from heaven calls Him God's beloved Son. Then Jesus is tested in the wilderness. After that, beside the Sea of Galilee, He calls fishermen to follow Him, and they leave their nets at once. In those days a disciple did more than learn lessons. He copied his teacher's whole way of life, and in Mark it costs a settled life.",
-      "handoff": "The fishermen have left their nets, and crowds are gathering. Next, Jesus climbs a hillside and turns the world upside down."
+      "quizIntro": "Over to you for a few questions about the river.",
+      "explorerRecap": "In a handful of verses, Mark sets out his whole story. Heaven names Jesus as God's Son, and then working men stake their livelihoods on following him. Who he is, and what it costs to follow, are the two threads to hold on to from here.",
+      "spotlight": "John preached in the Judean wilderness and baptized people in the Jordan, calling them to repent. Mark's Gospel opens with him, before Jesus says a word. Josephus wrote about him too, so John was known well beyond the Gospels.",
+      "reflectStop": "Give it a moment's honest thought, and press play when you're done.",
+      "handoff": "Next, the crowds follow Jesus to a lakeside town, and on a hillside he describes a kingdom where the blessed are not who you'd expect."
     },
     "upside-down-kingdom": {
-      "welcome": "Come and find a spot on the grass. Jesus has made Capernaum, a fishing town on the lake, His home base, and crowds come from all over Galilee and beyond. On a hillside He teaches what God's kingdom looks like. Later, when leaders grumble that He eats with sinners, He tells stories about things that were lost.",
-      "picture": "Our sketch shows the Sermon on the Mount. Seeing the crowds, Jesus goes up on a mountain in Galilee and sits down to teach, and His disciples gather close around Him.",
+      "welcome": "Welcome to Galilee. Jesus is now a teacher with a following, and this stop is about what he teaches and who he welcomes.",
+      "picture": "The sketch has Jesus seated on a rock above the lake, with men, women and children gathered on the grass around him.",
       "leadIns": {
-        "Matt 5:1": "Crowds have followed Jesus from all over Galilee and beyond. He sees them, and finds a place to teach. Listen to Matthew chapter 5, verse 1.",
-        "Matt 5:3": "Jesus has gone up on the mountain and sat down. He opens His teaching with a list of blessings, and the very first one is a surprise. Listen to Matthew chapter 5, verse 3.",
-        "Matt 5:43-44": "On the mountain, Jesus keeps saying, you have heard it said, but I tell you. Now He turns to how we treat our enemies. Listen to Matthew chapter 5, verses 43 to 44.",
-        "Matt 5:17": "On the mountain, Jesus speaks about the Law of Moses and the words of the prophets, and why He has come. Listen to Matthew chapter 5, verse 17.",
-        "Luke 15:20": "Jesus tells a story about a younger son who wastes his inheritance far away and comes home in need. Listen to what his father does. Listen to Luke chapter 15, verse 20.",
-        "Luke 15:24": "The runaway son is home, and his father calls for the best robe, a ring and a feast. He tells everyone why. Listen to Luke chapter 15, verse 24.",
-        "Luke 15:31-32": "The older brother is angry and will not come in to the party. His father goes out to plead with him. Listen to Luke chapter 15, verses 31 to 32."
+        "Matt 5:3": "Matthew chapter 5, verse 3: the sermon's first word is blessed, and it lands on people no one would have picked.",
+        "Matt 5:17": "In verse 17, before anything new about the commandments, Jesus says where he stands on the old ones.",
+        "Matt 5:43-44": "The last of those sayings, in verses 43 and 44, is the hardest one to hear.",
+        "Luke 15:20": "Now to Luke's Gospel, chapter 15. The younger son has his speech ready and is walking home, hoping only to be hired. Verse 20 is about his father.",
+        "Luke 15:24": "The father never lets him finish. In verse 24 he gives the whole household his reason for a party.",
+        "Luke 15:31-32": "Last, the brother who never left home stands outside with his complaint. The father's answer comes in verses 31 and 32, and the story stops there.",
+        "Matt 5:1": "Back to the start of Matthew chapter 5, where verse 1 sets the scene in a few plain words."
       },
-      "quizIntro": "Let's see what you heard on the hillside.",
-      "explorerRecap": "Here is what the kingdom looks like. On a mountain, Jesus blesses the poor in spirit, says He came to fulfill the Law, not to abolish it, and calls His followers to love even their enemies. Later, when leaders grumble that He eats with tax collectors and sinners, He tells three stories. A shepherd finds his lost sheep, a woman finds her lost coin, and a father runs to welcome the son who wasted everything. Each lost thing found is a reason to celebrate.",
-      "handoff": "People are amazed, and they are asking who this man really is. Next, Jesus puts that question to His friends."
+      "quizIntro": "Time for a few questions on the sermon.",
+      "explorerRecap": "Put together, the sermon and the stories say one thing two ways. The kingdom Jesus describes turns the usual order over, so the poor are blessed and enemies are prayed for. And the God in his stories is the one who goes looking for what is lost, and throws a party when it is found.",
+      "spotlight": "Capernaum was a lakeside village of fishermen, and in Mark's Gospel it is the base for much of Jesus' early work. Its ruins can still be walked today, though the synagogue standing there was built in a later time.",
+      "reflectStop": "Take a quiet moment with that. Press play whenever you're ready.",
+      "handoff": "The crowds keep asking who this teacher is. Next, far to the north, Jesus turns that question on his own friends."
     },
     "who-do-you-say": {
-      "welcome": "Hello, and welcome north. Far from the lake, near the town of Caesarea Philippi, Jesus asks His disciples who people say He is. Some say John the Baptist, others Elijah. Then He asks what they think. Later, near Jerusalem, His friend Lazarus dies, and Jesus comes to the tomb.",
-      "picture": "Our sketch shows Peter's answer at Caesarea Philippi. In a place full of shrines to other gods and to Caesar, a fisherman tells Jesus who He believes Him to be.",
+      "welcome": "Welcome. Jesus has been teaching and healing for some time now, and in this stop he asks his friends for a verdict.",
+      "picture": "Below a red cliff carved with niches, where a spring runs out of a cave, Peter puts a hand on his chest and answers Jesus, the other disciples around them.",
       "leadIns": {
-        "Mark 8:27": "Jesus and His disciples are walking to the villages around Caesarea Philippi, far north of the lake. On the road, He asks them a question. Listen to Mark chapter 8, verse 27.",
-        "Mark 8:27-29": "On the road near Caesarea Philippi, Jesus asks His disciples what people are saying about Him. Then He makes it personal. Listen to Mark chapter 8, verses 27 to 29.",
-        "Mark 8:29": "The disciples have told Jesus that people call Him John the Baptist, or Elijah, or a prophet. Now He asks them, and Peter speaks up. Listen to Mark chapter 8, verse 29.",
-        "John 11:25-26": "Jesus arrives in Bethany, near Jerusalem, where His friend Lazarus has been in the tomb four days. Lazarus's sister Martha comes out to meet Him. Listen to John chapter 11, verses 25 to 26.",
-        "John 11:35": "Lazarus's sister Mary falls at Jesus' feet, weeping, and the mourners with her are weeping too. Listen to John chapter 11, verse 35.",
-        "John 11:43-44": "At the tomb in Bethany, the stone has been rolled away. Jesus thanks the Father for hearing Him. Then He calls out in a loud voice. Listen to John chapter 11, verses 43 to 44."
+        "Mark 8:28-29": "Mark chapter 8, verses 28 and 29: first the guesses people are making, then the question Jesus really means.",
+        "John 11:25-26": "Now to John's Gospel, chapter 11. Martha meets Jesus on the road, grieving and still hoping, and verses 25 and 26 are his reply.",
+        "John 11:35": "Then Mary comes, weeping, with the mourners behind her. Verse 35 is just two words long.",
+        "John 11:43-44": "The stone is gone and the prayer is said. Verses 43 and 44 are what happens next.",
+        "Mark 8:27": "Back to Mark chapter 8, verse 27, for the moment on the road when Jesus first asks."
       },
-      "quizIntro": "Now it's your turn to answer some questions.",
-      "explorerRecap": "Here is the heart of this step. Near Caesarea Philippi, a place full of other gods and of Caesar, Jesus asks His disciples who they say He is. Peter answers, you are the Christ, the long awaited anointed king. Jesus tells them to tell no one, and begins to teach that He must suffer, be killed and rise again. Then, in Bethany, His friend Lazarus has been dead four days. Jesus weeps at the tomb, tells Martha He is the resurrection and the life, and calls Lazarus out.",
-      "handoff": "Jesus turns toward Jerusalem, where pilgrims are gathering for Passover. Next, His last night, and the cross."
+      "quizIntro": "Your turn to answer a few questions.",
+      "explorerRecap": "Two scenes, one question. Peter names Jesus as the Christ, the promised king, and is told to keep it quiet. At Lazarus's tomb Jesus weeps with his friends and then calls a dead man out, and from that day the leaders plot to kill him.",
+      "spotlight": "Lazarus lived in Bethany with his sisters, Martha and Mary, and John says Jesus loved him. He had been four days in his tomb when Jesus called him out. He is the friend whose death brought Jesus to tears.",
+      "reflectStop": "There's no rush with this one. Press play when you're ready.",
+      "handoff": "From Bethany it is a short walk to Jerusalem, and the Passover crowds are arriving. Next, a last meal and a cross."
     },
     "the-cross": {
-      "welcome": "Come in quietly. Jesus has come to Jerusalem for the Passover, the feast that remembers the escape from Egypt, and crowds of pilgrims fill the city. On His last night He shares a meal with His disciples. That night He is arrested, and by morning everything has changed.",
-      "picture": "There is no sketch for this step yet, so picture the road out of Jerusalem to the Place of the Skull, called Golgotha. Jesus walks it carrying His own cross.",
+      "welcome": "Welcome. You have come to the stop Christians count as the center of the whole story, and the hardest one to hear.",
+      "picture": "Our sketch keeps its distance: a few women, seen from behind, watch three crosses on a far hill outside the city walls.",
       "leadIns": {
-        "John 19:17": "Pontius Pilate, the Roman governor, has handed Jesus over to be crucified. He is led out of Jerusalem. Listen to John chapter 19, verse 17.",
-        "John 13:14": "Jesus has just washed His disciples' feet, the job of a servant. He puts His robe back on, sits down again, and explains. Listen to John chapter 13, verse 14.",
-        "John 13:34": "Judas has gone out into the night. Jesus speaks to the friends who remain, and gives them something new. Listen to John chapter 13, verse 34.",
-        "John 13:5": "It is just before Passover, and Jesus is at the evening meal with His disciples. He gets up from the table and wraps a towel around His waist. Listen to John chapter 13, verse 5.",
-        "John 19:30": "Jesus has been crucified. Knowing His work is done, He says He is thirsty, and is given sour wine to drink. Then He speaks for the last time. Listen to John chapter 19, verse 30.",
-        "John 19:26-27": "Near the cross stand His mother and the disciple He loves. Jesus sees them, and speaks to each of them. Listen to John chapter 19, verses 26 to 27.",
-        "John 19:19": "Jesus is crucified between two others. Pilate has a sign written and fastened to the cross. Listen to John chapter 19, verse 19."
+        "John 13:5": "John chapter 13, verse 5: no servant does this job tonight. The host does it himself.",
+        "John 13:14": "Peter has refused, then asked for more. When it is done, verse 14 spells out what it means for them all.",
+        "John 13:34": "After Judas leaves, in verse 34, Jesus gives the rest a command he calls new.",
+        "John 19:19": "John chapter 19, verse 19, gives the words everyone passing could read above the cross.",
+        "John 19:26-27": "Even here, in verses 26 and 27, Jesus looks after the people he loves.",
+        "John 19:30": "Verse 30 holds the last words John records.",
+        "John 19:17": "John gives the walk itself one verse, chapter 19, verse 17, and no more."
       },
-      "quizIntro": "Let's gently go back over what happened.",
-      "explorerRecap": "Here is what to hold on to. At His last supper, Jesus kneels with a towel and a basin and washes His disciples' feet, a servant's job. Then He gives them a new command: love one another as I have loved you. That night He is arrested, and the Roman governor, Pontius Pilate, hands Him over to be crucified outside the city. On the cross, Jesus gives His mother into His friend's care. Then He says, it is finished, and gives up His spirit.",
-      "handoff": "Jesus is laid in a tomb cut into rock, and a stone is rolled across the door. But the story is not over. Next, Sunday morning."
+      "quizIntro": "A few questions now about that last night.",
+      "explorerRecap": "What holds this stop together is love that serves. At the table Jesus does a servant's work and asks his friends to love the same way. On the cross he still provides for his mother, and then he says his work is done.",
+      "spotlight": "Pontius Pilate was the Roman prefect of Judea, and the one who handed Jesus over. Outside the Gospels, both a Roman historian and Josephus name him, alongside that stone from Caesarea.",
+      "reflectStop": "Stay with that as long as you like, and press play to go on.",
+      "handoff": "The body lies in a garden tomb, and the Sabbath begins. Then comes the first day of the week."
     },
     "he-is-risen": {
-      "welcome": "Hello, and welcome to the brightest morning of the story. Jesus was buried before the Sabbath in a new tomb, with a large stone across the door. Now it is early on Sunday. Women who followed Him from Galilee are walking to the tomb with spices.",
-      "picture": "There is no sketch for this step yet, so picture a garden tomb near Jerusalem at dawn. The women arrive with the spices they prepared, and find the great stone already rolled away.",
+      "welcome": "Welcome. You join the story at dawn on the third day after the cross.",
+      "picture": "In the sketch, the round stone stands rolled aside from an empty tomb, and in the garden a woman holding a jar stands face to face with Jesus. Behind them, more women are coming up the path.",
       "leadIns": {
-        "Luke 24:1": "Jesus was buried on Friday, and the women rested on the Sabbath. Now it is the first day of the week, very early. Listen to Luke chapter 24, verse 1.",
-        "Luke 24:5-6": "The women find the tomb empty. As they stand wondering, two men in shining clothes appear beside them, and the women bow down, frightened. Listen to Luke chapter 24, verses 5 to 6.",
-        "Luke 24:10-11": "The women hurry back from the empty tomb to tell the apostles everything. Listen to who they were, and how their news is received. Listen to Luke chapter 24, verses 10 to 11.",
-        "Matt 28:6": "At dawn, Mary Magdalene and the other Mary go to see the tomb. An angel has rolled back the stone, and he speaks to them. Listen to Matthew chapter 28, verse 6.",
-        "Matt 28:19-20": "The eleven disciples go to the mountain in Galilee where Jesus told them to meet Him. When they see Him, they worship, though some still doubt. He gives them their task. Listen to Matthew chapter 28, verses 19 to 20."
+        "Luke 24:5-6": "Luke chapter 24, verses 5 and 6: the women stand puzzled in the empty tomb, and two strangers answer with a question.",
+        "Luke 24:10-11": "In verses 10 and 11, Luke names the women who carried the news, and tells how the apostles took it.",
+        "Matt 28:6": "Matthew chapter 28, verse 6, gives the angel's words to the two Marys, close to Luke's but not the same.",
+        "Matt 28:19-20": "On the mountain in Galilee, in verses 19 and 20, Matthew's Gospel ends with a charge and a promise.",
+        "Luke 24:1": "Luke chapter 24 begins at first light, in verse 1, before anyone knows what they will find."
       },
-      "quizIntro": "Let's see what you remember from Easter morning.",
-      "explorerRecap": "Here is the news of this step. At dawn, women who followed Jesus come to the tomb and find it open and empty. Two men in shining clothes ask why they look for the living among the dead. He is not here, they say. He has risen. The women are the first witnesses in every Gospel. Christians believe Jesus rose, while historians differ on the empty tomb. On a mountain in Galilee, Jesus sends His disciples to all nations and promises to be with them always.",
-      "handoff": "Jesus has sent His friends to the nations, but first they must wait. Next, the Spirit comes."
+      "quizIntro": "Now some questions about that morning.",
+      "explorerRecap": "Put simply: the tomb is empty, the women are the first to know, and the men they tell think it is nonsense. Then the risen Jesus sends his followers to every nation and promises to stay with them. For Christians, everything else rests on this morning.",
+      "spotlight": "Mary Magdalene followed Jesus and was there when he was crucified and when he was buried. On Sunday she came back to the tomb. When Mark lists the women who found it, her name comes first.",
+      "reflectStop": "That's a big question. Give it the time it deserves, then press play.",
+      "handoff": "His followers have been sent to the nations, but they don't set out yet. The next part of the story begins with them still in Jerusalem."
     },
     "the-spirit-comes": {
-      "welcome": "Hello, and welcome to Jerusalem, just after the empty tomb. For forty days the risen Jesus appeared to His friends. Then He was taken up from the Mount of Olives and told them to wait in the city. Fifty days after Passover comes the feast of Pentecost, and the city is full of pilgrims.",
-      "arcIntro": "Our sixth arc is called To the Ends of the Earth. Jesus has risen and sent His friends to all nations. In this arc the Spirit comes like wind and fire, a fierce enemy of the church meets Jesus on a road, a door opens to people who are not Jewish, and the good news travels all the way to Rome.",
-      "picture": "Our sketch shows the day of Pentecost. The believers are gathered together in a house in Jerusalem when a sound like rushing wind fills the room, and tongues like fire rest on each of them.",
+      "welcome": "Welcome. Jesus' followers are about to become a church, and this is where it starts.",
+      "arcIntro": "This is the start of our sixth arc, To the Ends of the Earth. It follows Jesus' followers outward from Jerusalem: an enemy of the church meets Jesus on a road, a door opens to people who are not Jewish, and the good news travels all the way to Rome.",
+      "picture": "In the sketch, Peter stands on the steps of a house in Jerusalem, a small flame over his head and over each disciple behind him, speaking to a crowd from many lands.",
       "leadIns": {
-        "Acts 2:5": "It is the feast of Pentecost, and Jerusalem is crowded with Jewish pilgrims from all over the world. A strange sound draws a crowd. Listen to Acts chapter 2, verse 5.",
-        "Acts 2:2-4": "On the day of Pentecost, the believers are all together in one place in Jerusalem, waiting as Jesus told them to. Suddenly, it happens. Listen to Acts chapter 2, verses 2 to 4.",
-        "Acts 2:17": "Some in the crowd say the believers must be drunk. Peter stands up with the other eleven apostles and explains, quoting the prophet Joel. Listen to Acts chapter 2, verse 17.",
-        "Acts 2:38": "Peter has told the crowd that God raised the crucified Jesus and made Him Lord and Christ. Cut to the heart, they ask what they should do. Listen to Acts chapter 2, verse 38.",
-        "Acts 6:15": "Stephen, one of seven men chosen to serve the widows, does great wonders. His opponents bring false witnesses against him before the council. Everyone turns to look at him. Listen to Acts chapter 6, verse 15.",
-        "Acts 7:56": "Stephen has told Israel's whole story to the council, and they are furious. But Stephen, full of the Holy Spirit, looks up to heaven. Listen to Acts chapter 7, verse 56.",
-        "Acts 7:59-60": "The council drags Stephen out of the city and stones him. The witnesses lay their cloaks at the feet of a young man named Saul. Stephen prays. Listen to Acts chapter 7, verses 59 to 60."
+        "Acts 2:2-4": "In the book of Acts, chapter 2, the believers are still waiting, all in one house. What comes, in verses 2 to 4, is something to hear and to see.",
+        "Acts 2:17": "The crowd's guesses run from wonder to mockery. Peter stands up with the other apostles, and in verse 17 he answers with words from the prophet Joel.",
+        "Acts 2:38": "By the end of Peter's speech, his listeners are asking what they should do. Verse 38 is his answer.",
+        "Acts 6:15": "Skip ahead to Acts chapter 6. Stephen stands before the council, accused by false witnesses, and verse 15 tells what they see when they look at him.",
+        "Acts 7:56": "His long answer ends with the council in a rage. Stephen looks up, and in Acts chapter 7, verse 56, says what he sees.",
+        "Acts 7:59-60": "In verses 59 and 60, outside the city, as they kill him, Stephen prays twice.",
+        "Acts 2:5": "Back to the morning of Pentecost, before the crowd has gathered: Acts chapter 2, verse 5, sets the scene."
       },
-      "quizIntro": "Let's see what you remember from Pentecost and Stephen.",
-      "explorerRecap": "Here is the heart of this step. At Pentecost, the feast of the wheat harvest, the Spirit comes with the sound of wind, tongues like fire, and many languages. Pilgrims from every nation hear God's wonders in their own tongue. Peter preaches, and about three thousand are baptized in one day. The church keeps growing. Stephen, chosen to serve the widows, tells Israel's story to the council. They stone him, and he dies praying for the very people who kill him.",
-      "handoff": "Stephen's death sets off a storm, and the believers scatter. Next, a man named Saul, and a door that opens wide."
+      "quizIntro": "Let's try some questions on Pentecost.",
+      "explorerRecap": "The promise Jesus left has arrived, and it sends ordinary people out to speak. In one day the believers grow by thousands. Not long after, one of them, Stephen, is put to death, while a young man named Saul looks on.",
+      "spotlight": "Peter was a fisherman from Galilee and the first of the Twelve. He called Jesus the Christ, and later denied him three times. Here he stands up in front of a crowd, and in time he led the church in Jerusalem.",
+      "reflectStop": "That's no small thing to ask. Take your time, and press play to go on.",
+      "handoff": "Stephen's death is not the end of the trouble in Jerusalem. Next, the believers scatter, and Saul is the one chasing them."
     },
     "the-door-opens": {
-      "welcome": "Come on in. Right after Stephen's death, a hard persecution breaks out, and the believers scatter through Judea and Samaria, telling the news as they go. A young Pharisee named Saul drags them off to prison. Then, on the road to Damascus, Saul meets the risen Jesus. A few years later, God sends Peter to a Roman soldier's house.",
-      "picture": "Our sketch shows Peter at the house of Cornelius in Caesarea. A Jewish apostle steps into the home of a Roman officer, where relatives and close friends are waiting to hear him.",
+      "welcome": "Welcome. We are in the first years of the church in Jerusalem, and two meetings on this stop change who the good news is for.",
+      "picture": "Peter is speaking in the sketch, in a house with columns at Caesarea. Roman soldiers and Cornelius's household sit around him, and ships ride in the harbor beyond.",
       "leadIns": {
-        "Acts 10:24": "Peter has traveled up the coast from Joppa to Caesarea, the Roman city built by Herod. He arrives at the house of a centurion named Cornelius. Listen to Acts chapter 10, verse 24.",
-        "Acts 9:3-5": "Saul sets out with letters from the high priest, to arrest followers of Jesus in Damascus. As he nears the city, something stops him in his tracks. Listen to Acts chapter 9, verses 3 to 5.",
-        "Acts 9:18": "Saul has been led into Damascus, blind. The Lord sends a frightened disciple named Ananias to find him and lay hands on him. Listen to Acts chapter 9, verse 18.",
-        "Acts 9:31": "Saul, now a believer, preaches boldly until some try to kill him, and the believers send him off to his hometown of Tarsus. Then the church enters a new season. Listen to Acts chapter 9, verse 31.",
-        "Acts 10:15": "At noon, on a rooftop in Joppa, Peter falls into a trance. He sees a great sheet full of animals his law calls unclean, and hears a voice tell him to eat. Listen to Acts chapter 10, verse 15.",
-        "Acts 10:34-35": "In Cornelius's house in Caesarea, Peter hears how an angel told this Roman officer to send for him. Peter begins to speak. Listen to Acts chapter 10, verses 34 to 35.",
-        "Acts 11:18": "Back in Jerusalem, some believers criticize Peter for eating with Gentiles. He tells them about the vision and the Spirit falling on Cornelius's household. They respond. Listen to Acts chapter 11, verse 18."
+        "Acts 9:3-5": "Acts chapter 9, verses 3 to 5. Saul is nearly at Damascus, the high priest's letters in hand, when his journey ends in a way he never planned.",
+        "Acts 9:18": "Ananias goes, though he has every reason to stay away, and lays his hands on the man who came to arrest him. Verse 18 tells what follows.",
+        "Acts 9:31": "For a while, the danger passes. One verse, verse 31, sums up the church's new season.",
+        "Acts 10:15": "On the rooftop, Peter has just refused, as the law he keeps tells him to. In Acts chapter 10, verse 15, the voice answers him.",
+        "Acts 10:34-35": "Chapter 10, verses 34 and 35, are Peter's first words inside Cornelius's house, and they start with something he has only just learned.",
+        "Acts 11:18": "In Jerusalem, some believers are not pleased that Peter ate with Gentiles. He tells them everything, and Acts chapter 11, verse 18, gives their answer.",
+        "Acts 10:24": "Acts chapter 10 has Peter walk up the coast from Joppa, and when he arrives, the room is already full."
       },
-      "quizIntro": "A few questions about Saul and Peter.",
-      "explorerRecap": "Here is what this step shows. Saul is on his way to arrest believers in Damascus when a light from heaven stops him and the voice of Jesus speaks. He is blinded, then healed and baptized, and the hunter becomes a follower. Then Peter has a vision on a rooftop that sends him into a Roman officer's house, something his law forbade. While he speaks, the Spirit falls on these Gentiles too. God shows no favoritism, Peter says, and the church in Jerusalem praises God.",
-      "handoff": "The door is open, and Saul, now called Paul, is about to walk through it. Next, the long road to Rome."
+      "quizIntro": "On to the questions, starting with Saul's turn on the road.",
+      "explorerRecap": "So the church's fiercest enemy becomes its messenger to the nations, and its leading apostle learns that no one God has made clean is outside the door. Both men had to be stopped first: Saul by a light on the road, Peter by a vision on a roof. From here the circle keeps widening.",
+      "spotlight": "Cornelius was a Roman officer stationed in Caesarea. He was not a Jew, yet he feared God, prayed and gave generously to the poor. While Peter was still speaking in his house, the Spirit fell on all who were there. Many count him the first Gentile believer, though some give that place to the Ethiopian official of Acts chapter 8.",
+      "reflectStop": "However long that takes is fine. Play is here when you are.",
+      "handoff": "Before Saul, soon called Paul, sets out across the empire, a side stop turns aside, if you like, to the letters he and other believers sent to the young churches. The road itself goes on with Paul to Rome."
     },
     "to-rome": {
-      "welcome": "Hello again, traveler. About ten years pass. The church at Antioch sends Saul, now called Paul, and Barnabas out to the nations. Paul plants churches across what is now Turkey and Greece. Years later he is seized in the temple, held two years at Caesarea, and as a Roman citizen, appeals to Caesar.",
-      "picture": "There is no sketch for this step yet, so picture the city of Rome at last. Here Paul is allowed to live on his own, with a soldier to guard him, and he welcomes everyone who visits.",
+      "welcome": "Welcome. The book of Acts is nearing its end, and its last chapters belong almost entirely to one traveler.",
+      "picture": "In the sketch, Paul stands at a table of scrolls in a room in Rome, a chain on his wrist and a soldier sitting by, while visitors listen and one young man writes.",
       "leadIns": {
-        "Acts 28:16": "After a long and dangerous voyage, Paul and his companions finally arrive in Rome, the capital of the empire. He is still a prisoner, waiting for his case to be heard. Listen to Acts chapter 28, verse 16.",
-        "Acts 27:23-24": "The ship carrying Paul to Rome has been tossed by a storm for days, and no one has eaten. Paul stands up among the crew and passengers. Listen to Acts chapter 27, verses 23 to 24.",
-        "Acts 28:5": "Shipwrecked on the island of Malta, the travelers warm themselves at a fire. As Paul adds sticks to it, a viper fastens on his hand. Listen to Acts chapter 28, verse 5.",
-        "Acts 28:30-31": "In Rome, Paul meets with the Jewish leaders and explains why he is in chains. Acts ends by telling how he spent the next two years. Listen to Acts chapter 28, verses 30 to 31.",
-        "2Tim 4:7": "Writing to Timothy from Rome, Paul expects to die soon. He looks back over his whole life of faith and sums it up. Listen to Second Timothy chapter 4, verse 7.",
-        "2Tim 4:6": "In what may be his last letter, Paul writes to his young friend Timothy. He uses a picture from worship to say his time has come. Listen to Second Timothy chapter 4, verse 6.",
-        "2Tim 4:17": "Paul tells Timothy about his first hearing in a Roman court, when no one stood with him. But he was not completely alone. Listen to Second Timothy chapter 4, verse 17."
+        "Acts 27:23-24": "For many days there has been no sun and no stars, and no one aboard has eaten. In Acts chapter 27, verses 23 and 24, Paul speaks into that fear.",
+        "Acts 28:5": "On Malta, in chapter 28, the islanders are sure the snake bite is a sign of guilt. Verse 5 is what they see instead.",
+        "Acts 28:30-31": "Acts does not end with a verdict or a death. Its last two verses, chapter 28, verses 30 and 31, leave the door open.",
+        "2Tim 4:6-7": "Second Timothy chapter 4, verses 6 and 7. A man who expects to die soon looks back over his life, with one picture from the altar and another from the racetrack.",
+        "2Tim 4:17": "At his first hearing, the letter says, everyone deserted him. Verse 17 is the turn.",
+        "Acts 28:16": "Listen for the word we in Acts chapter 28, verse 16. The writer speaks as one of the travelers."
       },
-      "quizIntro": "Let's see what you remember from Paul's journey.",
-      "explorerRecap": "Here is the heart of Paul's road. He sails toward Rome to stand before Caesar. A storm, a shipwreck and a snake bite cannot stop him, and at last he reaches the capital. Acts ends with Paul under guard, still teaching about Jesus without hindrance. In a letter to Timothy, facing death, Paul says he has fought the good fight, finished the race and kept the faith. He asks Timothy to come before winter and bring his cloak and books. By tradition he died in Rome.",
-      "handoff": "The good news has reached the heart of the empire. Next, on a small island, John sees a vision of heaven."
+      "quizIntro": "Before the letter to Timothy, some questions on the voyage.",
+      "explorerRecap": "Storm, shipwreck and snake could not stop the message on its way to Rome, and Acts leaves Paul there, under guard but free to speak. The letter to Timothy shows the other side: a man near the end, nearly alone, sure that the Lord stood by him. Many scholars think someone else wrote that letter in Paul's name.",
+      "spotlight": "Paul, also called Saul, was a Pharisee from Tarsus who first appears in Acts as an enemy of the church. After he met the risen Jesus, he spent the rest of his life carrying that news across the Roman world. He wrote to the believers in Rome before he ever reached their city, and arrived there at last as a prisoner.",
+      "reflectStop": "Take it slowly. Play will be here when you've found an answer.",
+      "handoff": "Acts ends here, but the story does not. Next comes the Bible's last book, where John sees a door standing open in heaven."
     },
     "the-lamb-on-the-throne": {
-      "welcome": "Welcome, and thank you for coming this far. About thirty years have passed. By tradition, Peter and Paul have both died in Rome under Nero, and Roman armies have destroyed the temple in Jerusalem. On the small island of Patmos, a believer named John sees a vision of heaven.",
-      "arcIntro": "Our last arc is called All Things New. The Bible's final book lifts the curtain on heaven itself. In this arc we stand with John on a small island, watch a slain Lamb take a sealed scroll, and see a new heaven and a new earth, where the garden we lost at the very beginning is open once again.",
-      "picture": "Our sketch shows John on Patmos. Sent to this small island because of his testimony about Jesus, he hears a voice like a trumpet behind him, and turns to see who is speaking.",
+      "welcome": "Welcome. We have reached the last book of the Bible, and one of its strangest.",
+      "arcIntro": "This stop begins the last arc, All Things New. It belongs to the book of Revelation, in two stops: first heaven's throne room, then a city where the story comes back to the tree of life.",
+      "picture": "Our sketch shows John on a rocky ledge above the sea, writing on a scroll, with seven small lamps burning beside him.",
       "leadIns": {
-        "Rev 1:9": "John has been sent to Patmos, a small island, because of his faith. He writes to seven churches on the mainland, and tells them who he is. Listen to Revelation chapter 1, verse 9.",
-        "Rev 1:8": "John begins his book like a letter to seven churches. He greets them from God and from Jesus. Then the Lord God Himself speaks. Listen to Revelation chapter 1, verse 8.",
-        "Rev 1:17-18": "On the Lord's day, John turns and sees the risen Jesus blazing with glory among seven golden lampstands. John falls at His feet as though dead. Listen to Revelation chapter 1, verses 17 to 18.",
-        "Rev 5:5": "In heaven's throne room, God holds a scroll sealed with seven seals, and no one can open it. John weeps and weeps. Then one of the elders speaks to him. Listen to Revelation chapter 5, verse 5.",
-        "Rev 5:12": "The Lamb has taken the scroll. Elders and living creatures sing a new song, and then countless angels join in, with a loud voice. Listen to Revelation chapter 5, verse 12.",
-        "Rev 5:9": "The Lamb who was slain takes the scroll from the One on the throne. The living creatures and elders fall down before Him and sing a new song. Listen to Revelation chapter 5, verse 9."
+        "Rev 1:8": "In Revelation chapter 1, verse 8, before any vision, God speaks, and names himself by the first and last letters of the Greek alphabet.",
+        "Rev 1:17-18": "Faced with that blazing figure, John falls down. Verses 17 and 18 are what the risen Jesus says to him.",
+        "Rev 5:5": "In Revelation chapter 5, no one can open the sealed scroll, and John is in tears. Then, in verse 5, one of the elders speaks to him.",
+        "Rev 5:9": "As the Lamb takes the scroll, in verse 9, the creatures and elders begin a new song.",
+        "Rev 5:12": "Then the circle grows. In verse 12, angels beyond counting take up the song.",
+        "Rev 1:9": "Here John introduces himself to his first readers, in Revelation chapter 1, verse 9. Notice what he calls them."
       },
-      "quizIntro": "Let's see what you saw with John.",
-      "explorerRecap": "Here is what John sees. Exiled on the island of Patmos, he sees the risen Jesus among seven golden lampstands, and is told to write to seven churches in Asia. Then he is shown heaven's throne room. No one can open God's sealed scroll, until a Lamb who was slain steps forward and takes it, and all heaven and earth sing that He is worthy. Many read the book as a call not to blend into Roman life. How to read it, and when it was written, are debated.",
-      "handoff": "The vision is not finished. John is about to see the ending of the whole story. Next, all things new."
+      "quizIntro": "Let's pause on Patmos for a few questions.",
+      "explorerRecap": "Revelation is a book of pictures, and these two chapters hold its central one. The risen Jesus walks among his churches, and in heaven only the slain Lamb is worthy to open God's scroll. Many readers take everything else in the book from that one picture.",
+      "spotlight": "The kingdom of God means God's rule. In Mark's Gospel, Jesus begins his preaching by announcing that it has come near. Christians see it as present already in some way, and still to come in full. Revelation's throne room is a picture of that rule, shared with the Lamb.",
+      "reflectStop": "There's no right answer to find. Press play when you've turned it over.",
+      "handoff": "John's vision has one more scene, and it reaches back to the Bible's first pages. On to the last stop."
     },
     "all-things-new": {
-      "welcome": "Welcome to the last stop on the road. Think back to the very start, when God walked with people in a garden and the tree of life grew there. Then the door closed behind them. John's vision goes on, past the fall of Babylon, to a new heaven and a new earth.",
-      "picture": "Our sketch shows the new Jerusalem. Its gates are never shut, because there is no night there, and a river runs down its street, with the tree of life growing on either bank.",
+      "welcome": "Welcome to the last stop of the Whole Story. The long road that began in Genesis arrives here, at the Bible's final pages.",
+      "picture": "Our sketch shows the new Jerusalem, its gates open and a river flowing out from it, fruit trees on either bank and people walking beside the water.",
       "leadIns": {
-        "Gen 2:9": "Let's go all the way back to the garden in Eden. The Lord God has planted it, and He makes all kinds of trees grow there. Two are named. Listen to Genesis chapter 2, verse 9.",
-        "Rev 21:1": "John has seen the fall of Babylon, the great power of his day. Now his vision opens onto something brand new. Listen to Revelation chapter 21, verse 1.",
-        "Rev 21:4": "A loud voice from the throne tells John that God's home is now with His people. Then it says what He will do for them. Listen to Revelation chapter 21, verse 4.",
-        "Rev 21:22": "An angel shows John the new Jerusalem, shining with God's glory. John looks for something every holy city once had, and does not find it. Listen to Revelation chapter 21, verse 22.",
-        "Rev 22:1": "The angel shows John one more thing in the city, running down the middle of its great street. Listen to Revelation chapter 22, verse 1.",
-        "Rev 22:13": "Near the very end of the Bible, Jesus says He is coming soon, and tells John who He is. Listen for the echo of Revelation's first chapter. Listen to Revelation chapter 22, verse 13.",
-        "Rev 22:20": "The Spirit and the bride say, come. Then Jesus gives the last promise in the Bible, and John answers with the Bible's last prayer. Listen to Revelation chapter 22, verse 20."
+        "Rev 21:1": "Babylon has fallen, and in Revelation chapter 21, verse 1, the vision opens wide.",
+        "Rev 21:4": "In verse 4, God's home among people is spelled out by what it takes away. Isaiah heard a promise like it long before.",
+        "Rev 21:22": "From a high mountain, John is shown the city. One thing every holy city had is missing, and verse 22 says why.",
+        "Rev 22:1": "Chapter 22, the Bible's last, opens in verse 1 with water.",
+        "Rev 22:13": "Near the end, in verse 13, Jesus names himself, and the words take us back to John's first vision on Patmos.",
+        "Rev 22:20": "And here, in verse 20, are the Bible's last promise and its last prayer.",
+        "Gen 2:9": "To finish, Genesis chapter 2, verse 9, takes us back to where it all began."
       },
-      "quizIntro": "One last quiz on the road. Let's see what stuck.",
-      "explorerRecap": "Here is how the whole story ends. John sees a new heaven and a new earth, and the new Jerusalem coming down like a bride. God makes His home with His people and wipes away every tear. A river of life flows from God's throne past the tree of life, the same tree that grew in Eden. The door that closed in Genesis is open again. Jesus says, I am coming soon, and the book ends with a prayer: come, Lord Jesus.",
-      "handoff": "You have walked the whole road. Scholars, the path test is waiting for you. Explorers, open your passport, now full, and look back."
+      "quizIntro": "One last checkpoint, on the city John sees.",
+      "explorerRecap": "The Bible ends where it began, with God and people together, only now in a city instead of a garden, and with the curse gone. Every arc of the road has been heading here. The promise to Abraham, the covenant at Sinai and David's throne all meet in this last picture: a home with open gates, and a prayer that it would come soon.",
+      "spotlight": "Creation is where the Bible starts: God made the heavens and the earth, and he called what he made good. Many readers see the last pages not as an escape from that world but as its making new, with the same tree at its heart.",
+      "reflectStop": "This is the last question on the road. Stay with it as long as you like, and when you're done, press play one last time."
     },
     "job-and-the-whirlwind": {
-      "welcome": "We are stepping off the road for a while. This side stop visits Job, a good man in the land of Uz who loses his children, his wealth and his health, and asks God why. His story is set in a time like the patriarchs, though many place its writing much later.",
-      "picture": "There is no sketch here yet, so picture the land of Uz, among the people of the East. Here Job lived, blameless and upright, counting his wealth in thousands of animals.",
+      "welcome": "Welcome. This is a side stop, a short walk away from the main road, into a book that sits with one of life's hardest questions.",
+      "picture": "Imagine grazing land with flocks and herds as far as you can see, and one household richer than any other in the East.",
       "leadIns": {
-        "Job 1:1": "The book opens in the land of Uz with a man named Job. He has ten children and great flocks, and he is the greatest man of the East. When the book was written is debated. Listen to Job chapter 1, verse 1.",
-        "Job 1:9": "In the heavenly court, the Lord points to Job as a man like no other. Then Satan, the accuser, asks a sharp question about why Job is faithful. Listen to Job chapter 1, verse 9.",
-        "Job 1:8": "In the heavenly court, the angels gather before the Lord, and the accuser is among them. The Lord brings up one man on earth by name. Listen to Job chapter 1, verse 8.",
-        "Job 1:12": "Satan says Job will curse God if he loses everything. So the Lord gives him leave to touch all that Job has, with one limit: he must not touch Job himself. Listen to Job chapter 1, verse 12.",
-        "Job 38:4": "Job has asked for God to answer him, and at last the Lord does, out of a whirlwind. He does not explain the test in heaven. He asks questions, starting with this one. Listen to Job chapter 38, verse 4.",
-        "Job 38:7": "Still speaking from the whirlwind, the Lord asks Job where he was when the earth was made. Listen for who was singing that day. Listen to Job chapter 38, verse 7.",
-        "Job 38:31": "The Lord keeps asking. Has Job entered the storehouses of snow, cut channels for the rain, or sent the lightning? Now He turns Job's eyes to the stars. Listen to Job chapter 38, verse 31."
+        "Job 1:8": "Job chapter 1, verse 8. It is the Lord, not the accuser, who first brings up Job's name.",
+        "Job 1:9": "Satan does not argue with the praise. He questions the motive behind it, in verse 9 of the same chapter.",
+        "Job 1:12": "The Lord gives his answer in Job chapter 1, verse 12, and with it a boundary.",
+        "Job 38:4": "Long chapters of argument between Job and his friends come next. Job chapter 38, verse 4, is where God speaks at last.",
+        "Job 38:7": "The question runs on into verse 7, and the scene fills with music.",
+        "Job 38:31": "From there the questions climb to the night sky. Two of the stars named in Job chapter 38, verse 31, you may know by sight.",
+        "Job 1:1": "Job chapter 1, verse 1, is how the book itself begins: very simply, with a man and his character."
       },
-      "quizIntro": "A few questions before we head back to the road.",
-      "explorerRecap": "Here is what Job is about. In God's court, the accuser asks whether Job fears God for nothing. Take away his blessings, he says, and Job will curse God. So Job loses nearly everything. His friends come and sit with him on the ground for seven days without a word. The reader knows why Job suffers, but Job never learns it. At last God answers Job out of a whirlwind, not with reasons but with questions about stars, seas and wild animals.",
-      "handoff": "Back to the road, and on to Egypt, where Joseph's family has grown into a people, and slaves meet a burning bush."
+      "quizIntro": "Here are a few questions on that first scene in heaven.",
+      "explorerRecap": "So where does that leave Job? He never learns about the test in heaven, and no one gives him a reason for his pain. What he receives instead is God himself, speaking out of the storm, and a world far wider than his own trouble. The book lets that answer stand.",
+      "spotlight": "Job is the man this whole book circles around, blameless by its own account. He loses everyone and everything he has, and his health with it. He argues with his friends, then with God, and never pretends to be at peace. When the answer comes, it comes from the whirlwind.",
+      "reflectStop": "There's no need to rush an answer. Press play when you're ready.",
+      "handoff": "Now we return to the road, and to Egypt, where Joseph's people are about to learn how quickly a welcome can turn."
     },
     "feasts-and-holy-days": {
-      "welcome": "Let's step off the road for a little while, right at the foot of Sinai. While Israel camps by the mountain, God gives Moses a calendar of holy days: the weekly Sabbath, the yearly feasts, and one solemn day for dealing with sin, when the high priest goes where no one else can.",
-      "picture": "There is no sketch here yet, so picture Mount Sinai once more. At its foot, Moses received the commands of Leviticus for Israel, including the calendar of feasts this stop explores.",
+      "welcome": "Hello. We are pausing beside the road for a stop about time itself: how Israel's year was meant to run.",
+      "picture": "Imagine a family sitting down to eat in a shelter made of branches, as Israel would for one week every fall.",
       "leadIns": {
-        "Lev 27:34": "Leviticus ends with rules about giving a tenth of crops and animals to the Lord. Then it closes by naming where all these commands were given. Listen to Leviticus chapter 27, verse 34.",
-        "Lev 23:2": "At Sinai, the Lord tells Moses to announce His appointed feasts to Israel. The very first one on the list comes every week. Listen to Leviticus chapter 23, verse 2.",
-        "Lev 23:43": "The Feast of Booths comes in the seventh month, after the harvest. For seven days Israel lives in shelters. Here is why. Listen to Leviticus chapter 23, verse 43.",
-        "Lev 16:21": "On the Day of Atonement, Aaron the high priest takes a live goat. He lays both hands on its head and speaks over it. Listen to Leviticus chapter 16, verse 21.",
-        "Heb 9:12": "The letter to the Hebrews looks back at the Day of Atonement, when the high priest carried blood into the Most Holy Place, and says something new about Christ. Listen to Hebrews chapter 9, verse 12."
+        "Lev 23:2": "The list begins in Leviticus chapter 23, verse 2, and God calls these days his own.",
+        "Lev 23:43": "Leviticus chapter 23, verse 43, gives one feast, the Feast of Booths, a reason all its own.",
+        "Heb 9:12": "Hebrews chapter 9, verse 12, comes first. It was written long after, and it looks back at this day.",
+        "Lev 16:21": "Now to Leviticus itself, chapter 16, verse 21, and the second goat.",
+        "Lev 27:34": "Leviticus chapter 27, verse 34, closes the book with a single line."
       },
-      "quizIntro": "Let's see how the calendar settled in.",
-      "explorerRecap": "Here is the shape of Israel's year. Leviticus chapter 23 sets out the appointed feasts, starting with the weekly Sabbath. The feasts follow the farming year, from the first barley at Passover to the wheat harvest and the fall gathering. At the Feast of Booths the people live in shelters to remember the road out of Egypt. Once a year, on the Day of Atonement, the high priest carries blood into the Most Holy Place. Hebrews says Jesus went in once, for all.",
-      "handoff": "Back to the road, and on toward Kadesh, where twelve spies are about to look at the promised land."
+      "quizIntro": "Time for a few questions on Israel's calendar.",
+      "explorerRecap": "Israel's year was a story told again and again. There was rest every seventh day, thanks at each harvest, and memory of the road out of Egypt. Once a year came a day to set things right with God, and Hebrews reads that day as pointing to Jesus.",
+      "reflectStop": "Give that some thought, and press play when you have.",
+      "handoff": "Back now to the road. The camp at Sinai is about to pack up and move north, toward the land."
     },
     "ruth-in-bethlehem": {
-      "welcome": "Time for a short detour off the road, into a family story, set in the days of the judges. Famine drove Naomi's family from Bethlehem to Moab, and her husband and sons died there. Her daughter-in-law Ruth, a Moabite, would not leave her, and came home with her to Bethlehem.",
-      "picture": "There is no sketch here yet, so picture the barley fields of Bethlehem at harvest. Ruth walks behind the reapers, gathering the grain they leave, in the field that belongs to Boaz.",
+      "welcome": "Welcome to a side trip off the main road. It is a small story about two widows, told in the rough years of the judges.",
+      "picture": "Imagine two widows on the long road from Moab to Bethlehem, one old and one young, walking it together.",
       "leadIns": {
-        "Ruth 2:3": "Back in Bethlehem at barley harvest, Ruth asks Naomi's leave to glean leftover grain behind the harvesters. She happens to come to a certain field. Listen to Ruth chapter 2, verse 3.",
-        "Ruth 1:16": "On the road out of Moab, Naomi tells Ruth to go home to her own people and her own gods, as her sister-in-law Orpah has. Ruth refuses. Listen to Ruth chapter 1, verse 16.",
-        "Ruth 4:21-22": "The book of Ruth closes with a family line, running ten generations from Judah's son Perez. Listen for who it leads to. Listen to Ruth chapter 4, verses 21 to 22.",
-        "Matt 1:5": "Matthew opens his Gospel with Jesus's family record, from Abraham through King David. A few names in, a woman from Moab appears. Listen to Matthew chapter 1, verse 5."
+        "Ruth 1:16": "Orpah has kissed Naomi and turned back. In Ruth chapter 1, verse 16, Ruth stays, and says why.",
+        "Matt 1:5": "Matthew chapter 1, verse 5, comes from the family record that opens his Gospel. Listen for two women from outside Israel in a single line.",
+        "Ruth 4:21-22": "Ruth chapter 4, verses 21 and 22, takes us back to Ruth's own book, and its last words.",
+        "Ruth 2:3": "Ruth chapter 2, verse 3. The book says she happened on this field, and many readers hear more than luck in that word."
       },
-      "quizIntro": "A few questions about Ruth before we go back.",
-      "explorerRecap": "Here is what Ruth gives us. Ruth is a Moabite widow with every reason to go home. Instead she binds herself to her mother-in-law Naomi, to Naomi's people and to Naomi's God, though she gains nothing by it. In Bethlehem she gleans in the fields of Boaz, a relative who can redeem the family. They marry, and their son Obed becomes King David's grandfather. Centuries later, Matthew's Gospel names Ruth among the ancestors of Jesus.",
-      "handoff": "Back to the road, and on to Samuel's old age, when Israel's elders come asking for a king."
+      "quizIntro": "Here come a few questions on Ruth's choice.",
+      "explorerRecap": "Step back, and the small story turns out to be a large one. A foreign widow chooses loyalty with nothing to gain. That choice runs straight into Israel's royal family and, in Matthew's telling, on to Jesus.",
+      "spotlight": "Ruth came from Moab, so in Bethlehem she was a foreigner as well as a widow. What her book remembers is her loyalty: she stayed with Naomi when she could have gone home. And the outsider ends up near the root of Israel's royal line.",
+      "reflectStop": "Think of them for a moment. Play is here whenever you are.",
+      "handoff": "Now back to the main road. The judges are giving way, and an old prophet is about to hear Israel ask for a king."
     },
     "israels-songbook": {
-      "welcome": "Here we leave the road for a little while and open Israel's songbook. David, shepherd and king, is the name most tied to the Psalms, so his reign is a good place to pause. The one hundred and fifty psalms hold praise, thanks, grief and even anger, all spoken straight to God.",
-      "picture": "There is no sketch here yet, so picture pilgrims on the road up to Jerusalem. Many scholars think they sang the Songs of Ascents, Psalms 120 to 134, as they climbed.",
+      "welcome": "Here the story pauses, and the songs take over. This is a side stop, a place to rest beside the road for a while.",
+      "picture": "Imagine a crowd of pilgrims climbing the road up to Jerusalem, singing as they go.",
       "leadIns": {
-        "Ps 23:1": "Psalm 23 carries David's name. A shepherd himself, he pictures the Lord as his shepherd. Here is how it begins. Listen to Psalm 23, verse 1.",
-        "Ps 23:4": "Psalm 23 has led us through green pastures and beside quiet waters. Now the path goes somewhere darker. Listen to Psalm 23, verse 4.",
-        "Ps 91:1": "Psalm 91 has no heading and no name on it. It speaks to anyone who takes shelter in God, and opens with a picture of a safe place. Listen to Psalm 91, verse 1.",
-        "Ps 13:1": "In Psalm 13, David feels forgotten by the Lord and pressed by an enemy. He opens with a question he will ask four times. Listen to Psalm 13, verse 1.",
-        "Ps 13:5": "After crying how long, again and again, David reaches the end of his lament. Listen to where he lands. Listen to Psalm 13, verse 5.",
-        "Ps 88:18": "Psalm 88 is a prayer of Heman the Ezrahite, near death and cut off from friends. He cries to God day and night. Listen to how the psalm ends. Listen to Psalm 88, verse 18."
+        "Ps 23:1": "Psalm 23, verse 1. The heading names David, and the line after it is one many people know by heart.",
+        "Ps 23:4": "Three verses on, the green fields are behind us. In Psalm 23, verse 4, the shadow falls, and the poem turns from speaking about God to speaking to him.",
+        "Ps 91:1": "Psalm 91 carries no name at all. Its first verse gives God two names instead, Most High and Almighty.",
+        "Ps 13:1": "Here is a lament at its rawest. Psalm 13, verse 1, asks how long twice before the line is even over.",
+        "Ps 13:5": "Skip to verse 5 of the same psalm, and notice the small word it opens with.",
+        "Ps 88:18": "Psalm 88 belongs to Heman, and it never finds that turn. Its last verse, verse 18, is where he leaves it."
       },
-      "quizIntro": "Let's see which songs stayed with you.",
-      "explorerRecap": "Here is what the Psalms teach us about prayer. Some are songs of trust. Psalm 23 does not pretend there is no dark valley; it trusts the shepherd who walks through it with us. Psalm 91 shelters under God's wings. But the most common psalm is a complaint: how long, O Lord? Most laments turn to trust before they end. Psalm 88 never does, and it is still a prayer. Both kinds belong in the book.",
-      "handoff": "Back to the road, and on to David's son Solomon, his wisdom, and the temple he builds."
+      "quizIntro": "Questions now on the songs of trust.",
+      "explorerRecap": "So the Psalms hold trust and complaint, sometimes in the same song. The trust psalms don't pretend the valley is bright, and the laments don't pretend God has answered when he hasn't. Even Psalm 88, which ends in darkness, made it into Israel's book of prayer.",
+      "spotlight": "Asaph was a Levite singer. David put him in charge of the music before the ark, and twelve psalms carry his name. His family kept on singing long after him, even past the exile.",
+      "reflectStop": "Whatever it is, it can be said here. Press play when you've said it.",
+      "handoff": "Time to rejoin the road. David's son is about to take the throne, and he will be remembered for one request."
     },
     "the-wisdom-books": {
-      "welcome": "Let's step off the road and sit for a while with Israel's wise sayings, close to Solomon's day. Solomon was famous for wisdom, and Proverbs carries his name. Its short sayings teach how to live well. Ecclesiastes asks harder questions about time, work and death.",
-      "picture": "There is no sketch here yet, so picture a king's court, where scribes and secretaries kept the records. The headings in Proverbs name Solomon, Hezekiah's men and others, gathered over a long time.",
+      "welcome": "Pull up a chair. This side stop is a quiet room just off the road, with two books that teach rather than tell a story.",
+      "picture": "Picture a teacher sitting with a young student, passing on sayings worth keeping.",
       "leadIns": {
-        "Prov 1:7": "The book of Proverbs opens as the sayings of Solomon, son of David, written to give wisdom to the simple and the young. Then comes the line the whole book hangs on. Listen to Proverbs chapter 1, verse 7.",
-        "Prov 9:10": "Near the end of its opening chapters, Proverbs has been talking about correction: a wise person loves it and grows wiser. Then it comes back to where it began. Listen to Proverbs chapter 9, verse 10.",
-        "Prov 1:5": "At the start of Proverbs, the book says who it is for. It is for the young and the simple, but listen to who else it invites. Listen to Proverbs chapter 1, verse 5.",
-        "Eccl 3:1": "The Teacher of Ecclesiastes has been asking what all our work and worry really gain us. Then he opens one of the Bible's best known poems. Listen to Ecclesiastes chapter 3, verse 1.",
-        "Eccl 3:2": "The Teacher's poem about seasons begins at the very edges of life, and then moves into the garden. Listen to Ecclesiastes chapter 3, verse 2.",
-        "Eccl 3:4": "The Teacher's poem keeps pairing opposites, one time against another. Here are two pairs about the heart. Listen to Ecclesiastes chapter 3, verse 4."
+        "Prov 1:5": "Proverbs chapter 1, verse 5. The book is written for the young, yet it makes room for one more kind of reader.",
+        "Prov 1:7": "Two verses on, chapter 1, verse 7, gives the sentence everything else in Proverbs rests on.",
+        "Prov 9:10": "Eight chapters later, at Proverbs chapter 9, verse 10, the same thought returns with a word changed.",
+        "Eccl 3:1": "Now to Ecclesiastes, and a speaker the book calls the Teacher. Chapter 3, verse 1, is the line the rest of his poem unfolds.",
+        "Eccl 3:2": "The pairs begin at once. Verse 2 opens with birth and death, then turns to the farmer's year.",
+        "Eccl 3:4": "We pass over verse 3 to verse 4, where the pairs turn to the heart."
       },
-      "quizIntro": "A few wise questions before we head back.",
-      "explorerRecap": "Here is what the wisdom books offer. Proverbs opens with the line the whole book hangs on: the fear of the Lord is the beginning of knowledge. From there its short sayings teach how to live well with words, money, work and friends. Ecclesiastes goes deeper into hard questions about time and death. Its famous poem names fourteen pairs of times, from birth and death to war and peace. To everything, it says, there is a season.",
-      "handoff": "Back to the road, and on to Solomon's son, when one kingdom splits into two."
+      "quizIntro": "A few questions on Proverbs now.",
+      "explorerRecap": "Proverbs and Ecclesiastes come at wisdom from two sides. Proverbs says it starts with standing rightly before God and reaches into every part of daily life. Ecclesiastes is more honest about the hard parts: weeping and dying have their times too.",
+      "spotlight": "Agur son of Jakeh is the voice behind Proverbs chapter 30. He admits how little he knows of God, and he prays to be given neither poverty nor riches. He likes to teach in numbered lists.",
+      "reflectStop": "Name the season if you can, and press play when it feels right.",
+      "handoff": "Back to the road. Solomon's reign is nearing its end, and the kingdom he leaves behind will not hold together."
     },
     "jonah-runs": {
-      "welcome": "Off the road we go, to follow a prophet who ran the other way. Second Kings places Jonah about a century after Elijah. God sent him to Nineveh, a great city of Assyria, Israel's enemy. Jonah took a ship going the opposite direction instead.",
-      "picture": "There is no sketch here yet, so picture the port of Joppa on Israel's coast. Jonah goes down to the harbor and finds a ship bound for Tarshish, far away to the west.",
+      "welcome": "Welcome. This side stop opens one of the shortest books in the Bible, from the years when Israel and Judah were two kingdoms.",
+      "picture": "Imagine a busy harbor on the coast, and one passenger paying his fare for the longest voyage he can find.",
       "leadIns": {
-        "Jonah 1:3": "The Lord has told Jonah to go to Nineveh and preach against its wickedness. Jonah gets up, but not to go east. Listen to Jonah chapter 1, verse 3.",
-        "Jonah 1:2": "The word of the Lord comes to the prophet Jonah, son of Amittai. God has a job for him, in the capital of Israel's enemy. Listen to Jonah chapter 1, verse 2.",
-        "Jonah 1:9": "A great storm is battering Jonah's ship. The sailors cast lots to find out who is to blame, and the lot falls on Jonah. They ask who he is. Listen to Jonah chapter 1, verse 9.",
-        "Jonah 1:16": "Jonah tells the sailors to throw him overboard. They row hard and fail, then pray, and finally throw him into the sea. It grows calm. Listen to Jonah chapter 1, verse 16.",
-        "Jonah 4:2": "Jonah has preached, and Nineveh has turned from its evil, so God spares the city. Jonah is furious, and he tells God why he ran in the first place. Listen to Jonah chapter 4, verse 2.",
-        "Jonah 4:4": "Jonah has just poured out his anger to God and asked to die. God answers him with a single question. Listen to Jonah chapter 4, verse 4.",
-        "Jonah 4:11": "Outside Nineveh, a plant gave Jonah shade, then a worm killed it, and Jonah is angry about the plant. God gives His final word. Listen to Jonah chapter 4, verse 11."
+        "Jonah 1:2": "The call comes in a single breath in Jonah chapter 1, verse 2, and it points straight at the enemy's city.",
+        "Jonah 1:9": "Woken in the storm and found out by the lots, Jonah tells the sailors who he is, in verse 9. Notice what he says about the sea he is running across.",
+        "Jonah 1:16": "The sea goes still, and verse 16 stays a moment longer with the sailors, not the prophet.",
+        "Jonah 4:2": "Jonah chapter 4, verse 2, is a prayer, and an angry one. He turns God's kindness into a complaint.",
+        "Jonah 4:4": "God's reply, in verse 4, is short enough to miss.",
+        "Jonah 4:11": "Verse 11 is the book's last, and God speaks it. Even the cattle are counted.",
+        "Jonah 1:3": "Back to the start, in Jonah chapter 1, verse 3. Twice it says what he was running from, not only where he was going."
       },
-      "quizIntro": "Let's see what you caught from Jonah's story.",
-      "explorerRecap": "Here is the heart of Jonah. Sent to Nineveh, the capital of Israel's enemy, Jonah sails the other way. A storm stops him, and the foreign sailors end up worshiping the Lord. After the great fish, Jonah goes and preaches, and Nineveh turns from its evil. Then Jonah is angry that God forgave them. With a plant and a worm, God asks him whether mercy for a whole city is wrong. Many scholars read Jonah as a teaching story, while others take it as history.",
-      "handoff": "Back to the road, and on to the days when Assyria comes, and both kingdoms fall."
+      "quizIntro": "How much of the voyage stayed with you? The questions are here.",
+      "explorerRecap": "So the one who resists God in this book is his own prophet. Pagan sailors pray, a great city turns from its evil, and even a plant, a worm and the wind do as they are told. Jonah knows God is merciful. His trouble is that God is merciful to Nineveh.",
+      "spotlight": "Jonah son of Amittai came from Gath-hepher. He ran from God's call to Nineveh, spent three days inside a great fish, and sulked when the city was spared. His name means dove in Hebrew, though in his own story he is restless and angry far more often than calm.",
+      "reflectStop": "Be honest with yourself there. Play will wait for you.",
+      "handoff": "From here we head back to the road, where Assyria, the empire Nineveh belonged to, is about to take the northern kingdom."
     },
     "the-prophets-speak": {
-      "welcome": "Let's step off the road to hear the prophets who spoke while both kingdoms still stood. Amos, a shepherd from Tekoa, went north to Israel in a time of wealth and told the rich that God wanted justice. In Judah, Isaiah saw the Lord high and lifted up.",
-      "picture": "There is no sketch here yet, so picture the hills of Tekoa in Judah. Amos is out among the sheepherders there when he receives his visions about the kingdom of Israel to the north.",
+      "welcome": "Welcome. This side stop is a pause to listen to two of the voices that warned Israel and Judah before the end came.",
+      "picture": "Picture open hill country in Judah, flocks grazing, and one shepherd about to be sent north with a hard message.",
       "leadIns": {
-        "Amos 1:1": "The book of Amos begins by telling us who he was and when he spoke, back when Uzziah ruled Judah and Jeroboam ruled Israel. Listen to Amos chapter 1, verse 1.",
-        "Amos 5:24": "Amos tells the people of Israel that God hates their feasts and their songs. They are covering up injustice. Then he says what God wants instead. Listen to Amos chapter 5, verse 24.",
-        "Amos 5:4": "Amos sings a funeral song over Israel, as if it had already fallen. Then the Lord makes an offer. Listen to Amos chapter 5, verse 4.",
-        "Amos 5:18": "Some in Israel long for the Day of the Lord, sure it will mean victory for them. Amos has a warning about that day. Listen to Amos chapter 5, verse 18.",
-        "Isa 53:5": "In one of Isaiah's songs, a group looks at a suffering servant they once despised. Slowly they come to see why he suffered. Listen to Isaiah chapter 53, verse 5.",
-        "Isa 52:13": "Isaiah's servant song begins with the Lord Himself speaking about His servant, and what will happen to him. Listen to Isaiah chapter 52, verse 13.",
-        "Acts 8:34-35": "Centuries after Isaiah, Philip meets an official from Ethiopia on the desert road to Gaza. The man is reading the servant song in his chariot, and he has a question. Listen to Acts chapter 8, verses 34 to 35."
+        "Amos 5:4": "After the funeral song comes a way out, in Amos chapter 5, verse 4, short enough to remember.",
+        "Amos 5:18": "Verse 18 opens with woe, said to the very people who can hardly wait for that day.",
+        "Amos 5:24": "God has turned away their feasts and their harps. What he wants instead is verse 24, and it moves like water.",
+        "Acts 8:34-35": "Centuries later, on a desert road, an official from Ethiopia is reading this same song in his chariot. Acts chapter 8, verses 34 and 35, give his question and Philip's answer.",
+        "Isa 52:13": "Isaiah chapter 52, verse 13, starts the song at the end of the servant's story, with him raised up high.",
+        "Isa 53:5": "In chapter 53, verse 5, the voices in the song realize whose pain it was, and why.",
+        "Amos 1:1": "Amos chapter 1, verse 1, the book's first, dates his words by two kings and an earthquake."
       },
-      "quizIntro": "Let's see what the prophets left with you.",
-      "explorerRecap": "Here is what the prophets said. Amos tells a wealthy Israel that God hates feasts and songs that cover up injustice. What God wants is justice rolling on like a river, words Martin Luther King Junior made famous again. In Judah, Isaiah sings of a servant who is pierced for the sins of others and then lifted up. Christians read that song as pointing to Jesus, and in Acts, Philip tells the good news about Jesus starting from it.",
-      "handoff": "Back to the road, where the prophets' warnings come true, and both kingdoms fall."
+      "quizIntro": "Let's check what you took from Amos before we turn to Isaiah.",
+      "explorerRecap": "Two prophets, two kingdoms, and one thread between them. Amos says worship means little to God when justice is missing. Isaiah's song shows a servant who suffers for others and is then lifted up, a figure Jews and Christians have read in different ways.",
+      "spotlight": "Digging in the royal palace at Samaria, archaeologists found about five hundred pieces of carved ivory. They show animals, plants, creatures from old stories, and the gods of other nations. First Kings speaks of an ivory palace built by King Ahab, and some scholars connect these finds with it, and with Amos's warning to the rich.",
+      "reflectStop": "There may be a small answer as well as a large one. Press play once you've found yours.",
+      "handoff": "That ends our time off the road. Back on it, the warnings run out: next, both kingdoms fall."
     },
     "esther-in-susa": {
-      "welcome": "For this side stop we leave the road and go back a little in time, before Nehemiah. Many Jews still live across the Persian Empire. In the royal city of Susa, a young Jewish woman named Esther becomes queen. When an official named Haman plots to destroy her people, her cousin Mordecai urges her to speak up.",
-      "picture": "There is no sketch here yet, so picture the great palace at Susa. The king loves Esther more than all the others, and here he sets the royal crown on her head.",
+      "welcome": "Hello, and welcome. This side trip goes east, to the court of a Persian king, for a story of palace plots and a queen's courage.",
+      "picture": "Picture the great palace at Susa, and a young Jewish woman brought inside it, soon to be queen.",
       "leadIns": {
-        "Esth 2:17": "Esther has been taken into the palace at Susa and, on Mordecai's advice, she hides that she is Jewish. At last she is brought to King Xerxes. Listen to Esther chapter 2, verse 17.",
-        "Esth 4:14": "Haman has a law passed to destroy the Jews. Esther is afraid to go to the king without being called. Mordecai sends her a message. Listen to Esther chapter 4, verse 14.",
-        "Esth 4:16": "Mordecai has told Esther that perhaps she became queen for such a time as this. Esther sends back her answer. Listen to Esther chapter 4, verse 16.",
-        "Esth 9:22": "The day meant for the Jews' destruction has turned around. Mordecai writes to Jews in every province of the king, setting up a yearly feast. Listen to Esther chapter 9, verse 22.",
-        "Esth 9:28": "The new feast is called Purim, from Haman's pur, or lot, which he cast. The book says how long it should be kept. Listen to Esther chapter 9, verse 28.",
-        "Esth 10:3": "The book of Esther ends with Mordecai, the cousin who raised her. Listen for where he ends up, and what he does there. Listen to Esther chapter 10, verse 3."
+        "Esth 4:14": "Here is Mordecai's message itself, in Esther chapter 4, verse 14. This book never once names God. Listen for the words where many readers hear him anyway.",
+        "Esth 4:16": "Esther chapter 4, verse 16. The young queen who has been taking orders now gives them.",
+        "Esth 9:22": "Skip ahead past the danger: the plot has failed. In Esther chapter 9, verse 22, Mordecai writes down what those days should mean from now on.",
+        "Esth 9:28": "Six verses on, in verse 28, comes a promise not to forget, made for children not yet born.",
+        "Esth 10:3": "The book's very last verse, chapter 10, verse 3, belongs to Mordecai.",
+        "Esth 2:17": "Years before the decree, in chapter 2, verse 17, a king makes a choice that will matter more than he knows."
       },
-      "quizIntro": "A few questions about Esther and Mordecai.",
-      "explorerRecap": "Here is what Esther shows us. Haman plots to destroy the Jews of the Persian Empire. Mordecai urges his cousin, Queen Esther, to plead for her people: perhaps she became queen for such a time as this. She fasts, and risks her life to go to the king unasked. The plot is undone, and a day of sorrow turns to joy. Mordecai and Esther set up Purim, a yearly feast of joy and gifts to the poor. Whether the book is history is debated.",
-      "handoff": "Back to the road, and on to Bethlehem, where the Word becomes flesh."
+      "quizIntro": "Now, some questions on Mordecai's warning and Esther's answer.",
+      "explorerRecap": "So the turning point rests on one woman's choice. Esther could have stayed quiet and safe in the palace. Instead she risked her life, and a day set for her people's ruin became a feast they still keep.",
+      "spotlight": "Mordecai was Esther's cousin, and he had brought her up as her guardian. He refused to bow to Haman. When the threat came, he was the one who pressed Esther to plead for their people, and by the end of the book he holds the highest place after the king.",
+      "reflectStop": "Take a moment over that before you press play.",
+      "handoff": "From Susa we head back to the road. After four quiet centuries, the next stop opens the New Testament."
     },
     "between-the-testaments": {
-      "welcome": "Let's step off the road to cross the long quiet between the Old and New Testaments. Malachi, the last of the prophets, spoke around Nehemiah's time. Then, in the Protestant and Jewish Bibles, no new prophet spoke for about four hundred years. A lot changed in the world while heaven seemed quiet.",
-      "picture": "There is no sketch here yet, so picture the temple courts in Jerusalem in winter. Centuries later, at the Feast of Dedication, which remembers the Maccabees, Jesus walks here.",
+      "welcome": "Welcome. This side trip covers the gap between the last of the prophets and the first pages of the Gospels, the longest stretch of any stop.",
+      "picture": "Imagine Jerusalem in Nehemiah's day: the temple rebuilt, the province small, and people asking aloud why cheats do so well.",
       "leadIns": {
-        "John 10:22-23": "Long after Malachi, the Maccabees rededicated the temple, and Jews kept a winter feast to remember it. Here, in the Gospel of John, Jesus is in Jerusalem for that feast. Listen to John chapter 10, verses 22 to 23.",
-        "Mal 2:17": "Malachi speaks to people who are tired of waiting for God to set things right. He tells them how they have worn God out. Listen to Malachi chapter 2, verse 17.",
-        "Mal 3:1": "People in Malachi's day ask, where is the God of justice? The Lord answers them with a promise about someone He will send. Listen to Malachi chapter 3, verse 1.",
-        "Mal 3:2": "Malachi has promised that the Lord will come suddenly to His temple. Now he asks who will be able to stand when He does. Listen to Malachi chapter 3, verse 2.",
-        "Mal 3:16": "Some in Judah say that serving God is useless, since the proud seem to prosper. But not everyone agrees. Listen to what the faithful do. Listen to Malachi chapter 3, verse 16.",
-        "Mal 4:2": "Malachi warns of a day that will burn like a furnace for the arrogant. But for those who fear the Lord, he paints a different picture. Listen to Malachi chapter 4, verse 2.",
-        "Mal 4:5-6": "These are Malachi's last words, and in Christian Bibles, the last words of the Old Testament. God makes one final promise. Listen to Malachi chapter 4, verses 5 to 6."
+        "Mal 2:17": "First, the complaint Malachi was answering. In Malachi chapter 2, verse 17, God quotes the people's own words back to them.",
+        "Mal 3:1": "God's reply comes in Malachi chapter 3, verse 1. Listen for two figures: one who goes ahead, and the Lord who follows.",
+        "Mal 3:2": "Then a hard question, in Malachi chapter 3, verse 2. The coming they longed for would not be a comfortable one.",
+        "Mal 3:16": "Malachi chapter 3, verse 16 turns to the ones who kept faith while others gave up. God, it says, was listening.",
+        "Mal 4:2": "After the furnace comes a sunrise, in chapter 4, verse 2. Listen for what the people do when it rises.",
+        "Mal 4:5-6": "Verses 5 and 6 close the book on a name to watch for.",
+        "John 10:22-23": "John's Gospel, chapter 10, verses 22 and 23, shows the feast the Maccabees began still being kept, with Jesus there for it."
       },
-      "quizIntro": "A few questions before we close the gap.",
-      "explorerRecap": "Here is what the quiet years hold. To people asking where the God of justice is, Malachi promises a messenger to prepare the way, and a Lord who comes like a refiner's fire. Those who fear God are written in a scroll of remembrance, and before the great day, God will send Elijah to turn hearts. Then come four hundred years. Alexander's Greek ways spread, the Maccabees rededicate the temple, Pharisees and Sadducees grow strong, and Rome takes charge.",
-      "handoff": "Back to the road, and to Bethlehem, where the long silence finally breaks. Next, the Word becomes flesh."
+      "quizIntro": "Time for a few questions on Malachi's promise.",
+      "explorerRecap": "Malachi leaves the people with an answer and a hope. God has heard them asking where justice is, and says he is coming, with someone sent ahead. Then the long wait begins, as Greece and then Rome rule over a people still watching for Elijah.",
+      "spotlight": "Malachi gives his name to the last Old Testament book in Christian Bibles. The name means my messenger, which suits a book that promises one. Beyond his words, little about the man himself is known for sure.",
+      "reflectStop": "Take whatever time this one needs, then press play.",
+      "handoff": "Back to the road now. The long quiet is about to break, in a small town called Bethlehem."
     },
     "the-first-christmas": {
-      "welcome": "Let's step off the road to hear more of the Christmas story. The angel Gabriel comes to Mary in Nazareth. Mary is pledged to marry Joseph, and the angel brings her news that will change her life. Later, wise men from the east follow a star.",
-      "picture": "There is no sketch here yet, so picture Nazareth, a small town in Galilee. God sends the angel Gabriel there, to a young woman named Mary.",
+      "welcome": "Welcome. This side trip fills in two scenes around the birth of Jesus, one before it in Nazareth and one after it in Bethlehem.",
+      "picture": "Start in a small town in Galilee, far from the temple, where a young woman is pledged to be married.",
       "leadIns": {
-        "Luke 1:26": "Six months later, God sends the angel Gabriel on an errand to a young woman. Listen to Luke chapter 1, verse 26.",
-        "Luke 1:30-31": "Gabriel has greeted Mary in Nazareth, and she is deeply troubled by his words. He tells her not to be afraid. Listen to Luke chapter 1, verses 30 to 31.",
-        "Luke 1:38": "Gabriel has told Mary she will bear a son by the Holy Spirit, and that nothing is impossible with God. Now Mary answers. Listen to Luke chapter 1, verse 38.",
-        "Matt 2:2": "Jesus has been born in Bethlehem, in the days of King Herod. Magi from the east arrive in Jerusalem with a question. Listen to Matthew chapter 2, verse 2.",
-        "Matt 2:11": "The star leads the Magi on to Bethlehem, and stops over the house where the child is. They go inside. Listen to Matthew chapter 2, verse 11."
+        "Luke 1:30-31": "Mary is troubled by the angel's greeting. In Luke chapter 1, verses 30 and 31, he calms her, then gives his news.",
+        "Luke 1:38": "Mary's answer, in verse 38, fits in two short sentences.",
+        "Matt 2:2": "Now Matthew's Gospel, and travelers far from home. In Matthew chapter 2, verse 2, they arrive in Jerusalem with a question that alarms a king.",
+        "Matt 2:11": "Matthew chapter 2, verse 11. Notice where they find him: in a house, with his mother.",
+        "Luke 1:26": "Back to where this stop began, in Luke chapter 1, verse 26. Listen for how Luke dates the visit."
       },
-      "quizIntro": "A few questions about the first Christmas.",
-      "explorerRecap": "Here is the story in short. In Nazareth, the angel Gabriel tells Mary she will bear a son named Jesus, who will reign on David's throne. Mary answers, may it happen to me according to your word. After Jesus is born in Bethlehem, Magi from the east follow a star to find Him. They worship the child and bring gold, frankincense and myrrh, while ruthless King Herod plots. Matthew never says they were kings.",
-      "handoff": "Back to the road, and on to the river Jordan, where Jesus, now grown, says, follow me."
+      "quizIntro": "First, some questions on Gabriel's visit.",
+      "explorerRecap": "Both scenes turn on how people answer God's news. A young woman says yes before she knows how. Strangers from far away come to worship, while the king in Jerusalem schemes.",
+      "spotlight": "Herod the Great ruled Judea as king under Rome. He was a great builder and rebuilt the temple in Jerusalem, but he was merciless with anyone he saw as a rival. He died about four years before the year one on our calendar.",
+      "reflectStop": "No need to rush. Play will carry on when you choose.",
+      "handoff": "Now back to the road, where Jesus is grown and a voice is calling out by a river."
     },
     "the-letters": {
-      "welcome": "This is a side stop, so we leave the road for a while. Alongside the story in Acts, the first believers wrote letters to each other. Paul's name is on most of them, sent to young churches he had started or hoped to visit. This side stop opens two of his letters, to the believers in Rome and in Corinth.",
-      "picture": "There is no sketch here yet, so picture Corinth, a busy port city. Paul stayed here a year and a half, teaching, and later wrote the church some of his best known words.",
+      "welcome": "Welcome to a side stop. Here the first believers speak in their own words, through two of the most loved letters ever written.",
+      "picture": "Picture a room full of believers in someone's home, listening as a letter from Paul is read out.",
       "leadIns": {
-        "Acts 18:11": "In Corinth, Paul works as a tentmaker with Aquila and Priscilla. When he meets opposition in the synagogue, the Lord tells him in a vision to keep on speaking. Listen to Acts chapter 18, verse 11.",
-        "Rom 3:21-22": "In his letter to Rome, Paul has spent chapters showing that no one is made right with God by keeping the law. Then comes his great turn. Listen to Romans chapter 3, verses 21 to 22.",
-        "Rom 3:23-24": "Paul has just said God's righteousness comes through faith to all who believe, with no difference between people. Here is why. Listen to Romans chapter 3, verses 23 to 24.",
-        "Rom 3:25-26": "Paul explains how God can forgive and still be just. He points to the death of Jesus. Listen to Romans chapter 3, verses 25 to 26.",
-        "1Cor 13:4-5": "The church in Corinth is torn by rivalry and pride. In the middle of his letter, Paul describes what love looks like. Listen to First Corinthians chapter 13, verses 4 to 5.",
-        "1Cor 13:12-13": "Paul tells the Corinthians that our knowledge now is only partial, like a child's thinking, or a dim reflection in a mirror. Then he looks ahead. Listen to First Corinthians chapter 13, verses 12 to 13.",
-        "1Cor 13:1": "The Corinthians prize the most impressive spiritual gifts. Paul begins his famous chapter by testing those gifts against one thing. Listen to First Corinthians chapter 13, verse 1."
+        "Rom 3:21-22": "In Romans chapter 3, verses 21 and 22, Paul's argument turns. Up to here, he has been showing that Jew and Gentile alike fall short.",
+        "Rom 3:23-24": "The next two verses, 23 and 24, give the reason there is no difference between people, and then the gift.",
+        "Rom 3:25-26": "How can a just judge let the guilty go free? In verses 25 and 26, Paul's answer points to the cross.",
+        "1Cor 13:1": "First Corinthians chapter 13 is Paul's most famous chapter, and verse 1 starts by weighing the gifts this church was so proud of.",
+        "1Cor 13:4-5": "Next comes a portrait drawn line by line, in verses 4 and 5. As you hear it, picture a quarreling church listening to it read aloud.",
+        "1Cor 13:12-13": "Paul ends by looking past this life, to a day when what is partial gives way. Verses 12 and 13 close the chapter.",
+        "Acts 18:11": "In Acts chapter 18, the Lord tells Paul in a vision to keep on speaking in Corinth, and not to be afraid."
       },
-      "quizIntro": "A few questions from the letters before we go.",
-      "explorerRecap": "Here is what the letters give us. To the church in Rome, Paul announces that God's righteousness comes through faith in Jesus Christ to all who believe, as a free gift of grace. All have sinned, and all may be made right. Christian traditions explain this in different ways. To the quarreling church in Corinth, Paul writes his famous chapter on love. Without love even the greatest gifts are just noise. Of faith, hope and love, he says, the greatest is love.",
-      "handoff": "Back to the road, and on with Paul, from Antioch all the way to Rome."
+      "quizIntro": "First, a short quiz on what Paul wrote to Rome.",
+      "explorerRecap": "Two letters, two very different churches, and one thread between them. To Rome, Paul says that being put right with God is a gift for everyone who trusts Jesus, and Christians have long differed on how to describe that gift. To Corinth, he says that without love even the grandest gifts count for nothing.",
+      "spotlight": "Near the end of Romans, before his long list of greetings, Paul commends a woman named Phoebe and asks the church in Rome to help her. Many readers think she carried the letter to them. The text never says so, so it remains a guess.",
+      "reflectStop": "Choose your line, say it to yourself if you like, and press play when you're done.",
+      "handoff": "That's the letters. Back on the road now, where Paul is about to set out on journeys that end in Rome."
     }
   }
 }

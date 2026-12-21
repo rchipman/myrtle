@@ -5,12 +5,14 @@
 //
 // What is spoken, per stop: the narration file's lines (content/paths/
 // narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
-// explorerRecap, spotlight, handoff), plus, read straight from the path so
+// explorerRecap, spotlight, reflectStop, handoff), plus, read straight from the path so
 // they never drift from the page: the stop's opening paragraph (its recap),
 // the bridge before and after, the world around the story, See it's
 // caption, the Reflect question, and each idea's deck text (its body). Per
-// path: the award, arc awards, the closing lesson, and the lines for a
-// checkpoint (check, checkExplorer) and a Review due (review).
+// path: the award, arc awards, the closing lesson, the lines for a
+// checkpoint (check, checkExplorer), a Review due (review) and the reflect
+// stop where a stop has none (reflectStop), and each idea's invitation into
+// its Go further (further, by idea id).
 //
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
@@ -118,6 +120,12 @@ function lines() {
   add("_path/check", n.check);
   add("_path/check-explorer", n.checkExplorer);
   add("_path/review", n.review);
+  // the stop after Reflect's question where a stop has none of its own
+  // (path-narration-pauses), and each idea's invitation into its Go further
+  // (path-narration-go-further-pause)
+  add("_path/reflect-stop", n.reflectStop);
+  for (const [id, t] of Object.entries(n.further ?? {}))
+    add(`_further/${id}`, t);
   const stops = [...p.sessions, ...(p.sideStops ?? [])];
   const ideas = new Set();
   for (const s of stops) {
@@ -141,6 +149,7 @@ function lines() {
     add(`${s.id}/spotlight`, say.spotlight);
     add(`${s.id}/bridge-after`, s.bridge?.after);
     add(`${s.id}/reflect`, s.reflect);
+    add(`${s.id}/reflect-stop`, say.reflectStop);
     add(`${s.id}/handoff`, say.handoff);
     for (const id of s.ideas ?? []) ideas.add(id);
   }
@@ -453,6 +462,8 @@ if (cmd === "lines") {
   );
   if (rest.includes("--list"))
     for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));
+  // every line as spoken, for a draft of the script before it is voiced
+  if (rest.includes("--json")) console.log(JSON.stringify(all));
   const odd = all.flatMap((l) =>
     misread(l.text).map((w) => `  ${l.key}: ${w}`),
   );

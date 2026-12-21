@@ -353,7 +353,9 @@ export function stopScript({
       ...leadInto("where"),
     ],
     "see-it": [...say("see-it", { at: "see-it" }), ...leadInto("see-it")],
-    spotlight: say("spotlight"),
+    // led into as the world is: a line saying what it is
+    // (path-narration-aside-leadins)
+    spotlight: aside("spotlight", say("spotlight")),
     // played only when the step shows (a review due); the player then
     // waits for the answers (StopNarrator)
     review: clip("_path/review"),

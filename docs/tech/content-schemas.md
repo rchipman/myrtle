@@ -99,6 +99,14 @@ failures):
   more words in a row with the stop's recap, which is read after it; and a
   path with world paragraphs has 4 to 6 `asides.world` lines to lead into
   them, taken in turn.
+- A path's narration file holds the narrator's own lines; `scripts/audio/narrate.mjs`
+  voices them with the page text it reads straight from the path. Per stop:
+  `welcome`, `arcIntro`, `picture`, `leadIns` (by ref), `quizIntro`,
+  `explorerRecap`, `spotlight`, `reflectStop`, `handoff`. Per path: `award`,
+  `arcAwards`, `asides` (`world`, `spotlight`: wordings taken in turn),
+  `check`, `checkExplorer`, `review`, `reflectStop` (where a stop has none)
+  and `further` (each idea's invitation into its Go further, by idea id).
+  `src/lib/content/stop-narration.ts` says where each is heard.
 
 ## Changing a schema
 
