@@ -35,6 +35,7 @@ import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { CLIP_FILTER, tooLong } from "./narration-clip.mjs";
+import { misread, spoken } from "./spoken.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
@@ -61,36 +62,30 @@ if (!cmd || !pathId) {
   process.exit(1);
 }
 
-/** Markdown and reference shorthand out, for the ear. */
-export function spoken(text) {
-  return text
-    .replace(/\*\*(.+?)\*\*/g, "$1")
-    .replace(/\*(.+?)\*/g, "$1")
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-    .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
 const slug = (s) =>
   s
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+// A path's ideas are a book's or, on a topic path like How We Got the
+// Bible, Beyond's (content/beyond/<topic>/ideas).
 function ideaFile(id) {
-  for (const book of readdirBooks()) {
-    const f = `content/books/${book}/ideas/${id}.json`;
+  for (const dir of ideaDirs()) {
+    const f = `${dir}/${id}.json`;
     if (existsSync(f)) return f;
   }
   return null;
 }
-let books;
-function readdirBooks() {
-  books ??= execFileSync("ls", ["content/books"], { encoding: "utf8" })
-    .split("\n")
-    .filter(Boolean);
-  return books;
+let dirs;
+function ideaDirs() {
+  const ls = (d) =>
+    execFileSync("ls", [d], { encoding: "utf8" }).split("\n").filter(Boolean);
+  dirs ??= [
+    ...ls("content/books").map((b) => `content/books/${b}/ideas`),
+    ...ls("content/beyond").map((t) => `content/beyond/${t}/ideas`),
+  ];
+  return dirs;
 }
 
 /** Every line the path speaks, keyed `<stop>/<part>`, `_path/<part>`, `_idea/<id>`. */
@@ -348,6 +343,13 @@ if (cmd === "lines") {
   );
   if (rest.includes("--list"))
     for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));
+  const odd = all.flatMap((l) =>
+    misread(l.text).map((w) => `  ${l.key}: ${w}`),
+  );
+  if (odd.length)
+    console.log(
+      `${odd.length} spots the narrator may misread (spell them out):\n${odd.join("\n")}`,
+    );
 } else if (!key) {
   console.error("Set GEMINI_API_KEY (node --env-file=.env). Never commit it.");
   process.exit(1);
