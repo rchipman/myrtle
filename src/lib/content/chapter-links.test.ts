@@ -47,7 +47,8 @@ describe("chapterLinks", { timeout: 30_000 }, () => {
     expect(g22.media?.src).toBe("/art/chapters/gen-22.webp");
     expect(g22.media?.credit).toBeTruthy();
     expect(g22.media?.sourceUrl).toMatch(/^https:\/\//);
-    expect(chapterLinks("Gen", 23).media).toBeUndefined();
+    // a chapter the sweep left without a picture (its laws have no scene)
+    expect(chapterLinks("Lev", 18).media).toBeUndefined();
   });
 
   it("lists the measures, hours and roles a chapter uses, in order", () => {

@@ -20,7 +20,6 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import prettier from "prettier";
 import { fetchCommons, sleep } from "./commons";
 
 const WIDTH = 1200;
@@ -166,15 +165,14 @@ for (const p of picks) {
 }
 
 if (!dry) {
+  // content/art is outside prettier: keep each file's own layout (two-space
+  // JSON, with or without its last newline), so a run's diff is its picks
   for (const [file, data] of [
     [chaptersFile, chapters],
     [ideasFile, ideas],
   ] as const) {
-    const text = await prettier.format(JSON.stringify(data), {
-      ...(await prettier.resolveConfig(file)),
-      filepath: file,
-    });
-    writeFileSync(file, text);
+    const end = readFileSync(file, "utf8").endsWith("\n") ? "\n" : "";
+    writeFileSync(file, JSON.stringify(data, null, 2) + end);
   }
 }
 if (failed) {
