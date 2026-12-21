@@ -1,3 +1,5 @@
+import { execFileSync } from "node:child_process";
+
 // What every narration clip must be, apart from its words
 // (narration-reads-prompt): how its edges are shaped, and how long it may be.
 
@@ -233,4 +235,39 @@ export function fitWords(timed, lengthMs) {
     t[3] = Math.round(from + (k + 1) * step);
   });
   return timed;
+}
+
+/**
+ * The one step every Gemini voicing download goes through before it is kept
+ * (narration-clip-tail-static, Rob 2026-12-21: "a clean up script to the
+ * gemini voicing downloads to remove that static as a matter of course"):
+ * the model's raw audio (16-bit mono PCM at `rate`) shaped by CLIP_FILTER,
+ * its tail burst cut (shapeTail), and encoded as every clip is (24 kHz mono,
+ * 48 kbps) to `file`. narration-clip.test.ts fails on a script that writes
+ * voiced audio without it.
+ */
+export function voicedClip(pcm, rate, file) {
+  const shaped = execFileSync(
+    "ffmpeg",
+    ["-loglevel", "error", "-f", "s16le", "-ar", String(rate), "-ac", "1"]
+      .concat(["-i", "-", "-af", CLIP_FILTER, "-ar", String(CLIP_RATE)])
+      .concat(["-ac", "1", "-f", "s16le", "-"]),
+    { input: pcm, maxBuffer: 1 << 28 },
+  );
+  const tail = shapeTail(
+    new Int16Array(shaped.buffer, shaped.byteOffset, shaped.length >> 1),
+  );
+  execFileSync(
+    "ffmpeg",
+    [
+      "-y",
+      "-loglevel",
+      "error",
+      "-f",
+      "s16le",
+      "-ar",
+      String(CLIP_RATE),
+    ].concat(["-ac", "1", "-i", "-", "-b:a", "48k", file]),
+    { input: Buffer.from(tail.buffer, tail.byteOffset, tail.byteLength) },
+  );
 }

@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { readdirSync, readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import {
   expectedMs,
   fitWords,
@@ -8,6 +11,7 @@ import {
   staticTail,
   tailBurst,
   tooLong,
+  voicedClip,
   windows,
 } from "./narration-clip.mjs";
 
@@ -159,3 +163,77 @@ describe("several words past a cut clip's end", () => {
     expect(timed.every((t) => t[2] < t[3] && t[3] <= 880)).toBe(true);
   });
 });
+
+describe("every voicing download goes through voicedClip", () => {
+  // a script that asks Gemini for speech (a speechConfig, or a TTS model)
+  const voices = /speechConfig|-tts\b/;
+  const scripts = (dir: string): string[] =>
+    readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+      e.isDirectory()
+        ? e.name === "node_modules"
+          ? []
+          : scripts(`${dir}/${e.name}`)
+        : /\.(m?js|ts|py)$/.test(e.name) && !/\.test\.ts$/.test(e.name)
+          ? [`${dir}/${e.name}`]
+          : [],
+    );
+
+  it("so no clip is kept with the model's static still on it", () => {
+    const voicing = scripts("scripts").filter((f) =>
+      voices.test(readFileSync(f, "utf8")),
+    );
+    // narrate.mjs voices the paths; a new voicing script joins this list
+    expect(voicing).toContain("scripts/audio/narrate.mjs");
+    const skips = voicing.filter(
+      (f) => !/\bvoicedClip\(/.test(readFileSync(f, "utf8")),
+    );
+    expect(skips).toEqual([]);
+  });
+
+  it.skipIf(!hasFfmpeg())("shapes, cuts the static and encodes", () => {
+    const RATE = 24000;
+    const samples: number[] = [];
+    for (let i = 0; i < RATE * 0.8; i++)
+      samples.push(6000 * Math.sin((2 * Math.PI * 180 * i) / RATE));
+    for (let i = 0; i < RATE * 0.02; i++) samples.push(0);
+    for (let i = 0; i < RATE * 0.2; i++)
+      samples.push((((i * 7919) % 1000) / 1000 - 0.5) * 30000);
+    const pcm = Buffer.from(Int16Array.from(samples).buffer);
+    const dir = mkdtempSync(join(tmpdir(), "voiced-"));
+    try {
+      const file = join(dir, "clip.mp3");
+      voicedClip(pcm, RATE, file);
+      const out = execFileSync(
+        "ffmpeg",
+        [
+          "-v",
+          "error",
+          "-i",
+          file,
+          "-f",
+          "s16le",
+          "-ac",
+          "1",
+          "-ar",
+          "24000",
+          "-",
+        ],
+        { maxBuffer: 1 << 26 },
+      );
+      expect(
+        staticTail(new Int16Array(out.buffer, out.byteOffset, out.length >> 1)),
+      ).toBe(false);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+});
+
+function hasFfmpeg() {
+  try {
+    execFileSync("ffmpeg", ["-version"], { stdio: "ignore" });
+    return true;
+  } catch {
+    return false;
+  }
+}
