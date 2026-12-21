@@ -13,24 +13,37 @@
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
 //   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>]
-//   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID>
+//   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID> [--only <key prefix>]
+//   then: <venv>/bin/python -I scripts/audio/align-narration.py <path>
+//   (trims the spoken lead off each clip and times every word)
 //
 // Output: public/audio/paths/<path>/<key>.mp3 and the manifest
 // data/audio/narration/<path>.json ({ key: { src, hash, ms, text } }).
+// Each clip fades in over 30 ms and out over 80 ms with 120 ms of silence
+// at each end (narration-clip.mjs), and one far longer than its words is
+// refused, never saved.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { CLIP_FILTER, tooLong } from "./narration-clip.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
 const VOICE = "Sulafat";
-const STYLE =
-  "Read this aloud as the narrator of a Bible story path: warm and unhurried, between a grandmother telling a story and a lively teacher. Plain and clear, never preachy.";
-// ~2.5 words a second spoken; 25 audio tokens a second; Batch at $4.50/M
-// (half the $9/M list price through 2026-12-31).
+// The direction, as short as it can be (narration-reads-prompt). This TTS
+// model speaks whatever it is sent: the old style note ("Read this aloud as
+// the narrator of a Bible story path: warm and unhurried, ...") was read out
+// at the head of every clip, 11 to 13 s, sent as a lead or as a part of its
+// own, and a system instruction is refused (invalid argument). "Say warmly:"
+// is spoken too, under a second and then a pause, so scripts/audio/
+// align-narration.py trims every clip just before its first word.
+const LEAD = "Say warmly: ";
+// ~2.5 words a second spoken (for the cost; narration-clip.mjs judges each
+// clip at 2.6); 25 audio tokens a second; Batch at $4.50/M (half the $9/M
+// list price through 2026-12-31).
 const WORDS_PER_SEC = 2.5;
 const CHUNK = 40;
 const USD_PER_SEC = (25 * 4.5) / 1e6;
@@ -114,7 +127,7 @@ function lines() {
 
 const hash = (t) =>
   createHash("sha256")
-    .update(`${MODEL}|${VOICE}|${STYLE}|${t}`)
+    .update(`${MODEL}|${VOICE}|${LEAD}|${t}`)
     .digest("hex")
     .slice(0, 16);
 const manifestFile = `data/audio/narration/${pathId}.json`;
@@ -150,7 +163,7 @@ async function submit() {
   if (/pro/i.test(MODEL)) throw new Error("Myrtle voices on Flash only.");
   const requests = ls.map((l) => ({
     request: {
-      contents: [{ parts: [{ text: `${STYLE}\n\n${l.text}` }] }],
+      contents: [{ parts: [{ text: `${LEAD}${l.text}` }] }],
       generationConfig: {
         responseModalities: ["AUDIO"],
         speechConfig: {
@@ -191,12 +204,15 @@ async function submit() {
 }
 
 async function fetchBatches() {
-  if (!rest.length)
+  const at = rest.indexOf("--only");
+  const only = at < 0 ? null : rest[at + 1];
+  const names = rest.filter((x, i) => at < 0 || (i !== at && i !== at + 1));
+  if (!names.length)
     throw new Error("fetch needs the batch names submit printed");
-  for (const name of rest) await fetchBatch(name);
+  for (const name of names) await fetchBatch(name, only);
 }
 
-async function fetchBatch(name) {
+async function fetchBatch(name, only) {
   let job;
   for (;;) {
     const res = await fetch(`${API}/${name}`, { headers });
@@ -218,8 +234,11 @@ async function fetchBatch(name) {
   const tmp = mkdtempSync(path.join(os.tmpdir(), "narrate-"));
   const dir = `public/audio/paths/${pathId}`;
   let saved = 0;
+  const refused = [];
   for (const r of list) {
     const k = r.metadata?.key;
+    // --only: take just those clips from the batch again (a clip cut wrong)
+    if (only && !k?.startsWith(only)) continue;
     const part = r.response?.candidates?.[0]?.content?.parts?.find(
       (p) => p.inlineData ?? p.inline_data,
     );
@@ -249,7 +268,7 @@ async function fetchBatch(name) {
       "-i",
       pcm,
       "-af",
-      "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-16:TP=-1.5",
+      CLIP_FILTER,
       "-ar",
       "24000",
       "-ac",
@@ -277,6 +296,14 @@ async function fetchBatch(name) {
     );
     const sent = r.metadata ?? {};
     const text = sent.text ?? byKey.get(k)?.text ?? "";
+    const why = tooLong(ms, text);
+    if (why) {
+      // never saved: it spoke something it wasn't given (its instructions)
+      console.error(`${k}: refused, ${why}`);
+      refused.push(k);
+      rmSync(file, { force: true });
+      continue;
+    }
     m[k] = {
       src: `/${file.replace(/^public\//, "")}`,
       hash: sent.hash ?? hash(text),
@@ -292,6 +319,10 @@ async function fetchBatch(name) {
   mkdirSync(path.dirname(manifestFile), { recursive: true });
   writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
   console.log(`saved ${saved} of ${list.length} clips; ${manifestFile}`);
+  if (refused.length)
+    console.log(
+      `${refused.length} refused as too long; voice them again: ${refused.join(" ")}`,
+    );
 }
 
 if (cmd === "lines") {
