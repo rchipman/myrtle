@@ -280,6 +280,25 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Some readers, among them Rav Kook and Irving Greenberg, take the binding of Isaac as God's rejection of child sacrifice, which was common in the world of the time; the story ends with a ram offered in Isaac's place.",
+          "certainty": "debated",
+          "refs": ["Gen 22:1-13"],
+          "sources": ["wikipedia-binding-of-isaac"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "A turn from child sacrifice",
+              "text": "Some, among them Rav Kook and Irving Greenberg, read the story as God's rejection of the child sacrifice found in the world around Abraham.",
+              "sources": ["wikipedia-binding-of-isaac"]
+            },
+            {
+              "label": "A test of faith",
+              "text": "Many Jewish and Christian readers see it first as a test of Abraham's faith and obedience, ended by God's provision of the ram.",
+              "sources": ["wikipedia-binding-of-isaac"]
+            }
+          ]
         }
       ],
       "minutes": 10,
@@ -466,7 +485,7 @@
       "arc": "out-of-egypt",
       "when": "1400s or 1200s BC (debated)",
       "recap": "Last time, Jacob's family settled in Egypt. About four hundred years pass; Exodus counts 430. The family has grown into a people, and a new Pharaoh who never knew Joseph makes them slaves. The story narrows to one baby boy, hidden in a basket by the Nile, who grows up to be Moses.",
-      "world": "Exodus tells how the slaves made bricks with straw, and then had to gather the straw themselves. Pharaoh was treated as divine, the go-between of gods and people, so Moses' demands challenge a king who was counted as a god. When Moses runs, he hides among the shepherds of Midian for years. No Egyptian record mentions the Exodus, and its date is debated; many who see a real event behind it place it in the 1200s BC.",
+      "world": "Exodus tells how the slaves made bricks with straw, and then had to gather the straw themselves. Pharaoh was treated as divine, the go-between of gods and people, so Moses' demands challenge a king who was counted as a god. When Moses runs, he hides among the shepherds of Midian for years. No Egyptian record mentions the Exodus, and its date is debated; those who see a real event behind it place it in the 1400s or the 1200s BC.",
       "ideas": ["a-new-king", "burning-bush"],
       "seeIt": {
         "place": "midian",
@@ -1072,7 +1091,7 @@
       "arc": "a-land-and-a-king",
       "when": "About 1050 to 1010 BC",
       "recap": "After the judges, Samuel led Israel as prophet and judge. When he grew old, the elders came to him at Ramah and asked for a king, to be like the other nations. God let them have one. Samuel anointed Saul, tall and gifted, but Saul did not obey. So Samuel went quietly to Bethlehem and anointed a shepherd boy, David. This stop follows David from the sheepfold to the Valley of Elah, where he faces the giant Goliath.",
-      "world": "The Philistines held the coast, and most scholars trace them to the Aegean world around Greece. The Bible says they kept Israel from having smiths, so farmers went to them to sharpen tools. This may have been a local ban rather than control of all iron. Kings were set apart by pouring oil on the head. Goliath's height differs between copies: the main Hebrew text says six cubits, while the Dead Sea Scrolls and the Greek say four.",
+      "world": "The Philistines held the coast, and most scholars trace them to the Aegean world around Greece. The Bible says they kept Israel from having smiths, so farmers went to them to sharpen tools. This may have been a local ban rather than control of all iron. Kings were set apart by pouring oil on the head. Goliath's height differs between copies: the main Hebrew text says six cubits and a span, while the Dead Sea Scrolls and the Greek say four and a span.",
       "ideas": ["give-us-a-king", "david-and-goliath"],
       "seeIt": {
         "place": "elah-valley",
@@ -1277,6 +1296,12 @@
               ]
             }
           ],
+          "section": "world"
+        },
+        {
+          "text": "David takes the stronghold of Zion from the Jebusites who live in Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["2 Sam 5:6-7"],
           "section": "world"
         }
       ],
@@ -1489,7 +1514,7 @@
       "arc": "kingdoms-fall-and-rise",
       "when": "722 BC, then 587 or 586 BC",
       "recap": "This stop covers nearly three hundred years, from Elijah's day to the fall of Jerusalem. Kings rose and fell in both kingdoms, and prophets warned them again and again. Meanwhile Assyria grew into an empire. Its army took Samaria and carried Israel away, and the northern kingdom was gone. Judah held on, and King Hezekiah trusted God when Assyria came to his walls. But later kings turned away. This stop follows Judah to its last king, Zedekiah, when Babylon burned Jerusalem and its temple.",
-      "world": "Assyria moved whole peoples from land to land. Its kings wrote down their wins: Sargon II claimed he took Samaria, and Sennacherib said he shut Hezekiah up in Jerusalem like a bird in a cage. Carvings from his palace show the siege of Lachish. Hezekiah's water tunnel under Jerusalem survives, with its builders' own note cut into the rock. Letters on broken pottery from Lachish show a fort waiting as Babylon closed in.",
+      "world": "Assyria moved whole peoples from land to land. Its kings wrote down their wins: Sargon the Second claimed he took Samaria, and Sennacherib said he shut Hezekiah up in Jerusalem like a bird in a cage. Carvings from his palace show the siege of Lachish. Hezekiah's water tunnel under Jerusalem survives, with its builders' own note cut into the rock. Letters on broken pottery from Lachish show a fort waiting as Babylon closed in.",
       "ideas": ["the-fall-of-samaria", "jerusalem-falls"],
       "seeIt": {
         "place": "samaria",
@@ -2377,6 +2402,17 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "In all four Gospels women are the first to find the tomb empty.",
+          "certainty": "scripture",
+          "refs": [
+            "Matt 28:1-10",
+            "Mark 16:1-8",
+            "Luke 24:1-11",
+            "John 20:1-18"
+          ],
+          "section": "world"
         }
       ],
       "status": "draft",
@@ -2407,7 +2443,7 @@
       "arc": "to-the-ends-of-the-earth",
       "when": "About AD 30 to 36",
       "recap": "Jerusalem, just after the empty tomb. For forty days the risen Jesus appears to his friends. Then he is taken up from the Mount of Olives and tells them to wait in the city. Fifty days after Passover comes the feast of Pentecost, and with it the Holy Spirit. Over the next few years the believers grow from about 120 to thousands. This stop follows Peter as he speaks to the crowd, and then Stephen, the first to die for the name of Jesus.",
-      "world": "Pentecost was the Greek name for the Feast of Weeks, a harvest feast held fifty days after Passover. It was one of three feasts when Jewish men came up to Jerusalem, so the city was full of pilgrims from across the empire. Many of them spoke Greek, while people from Galilee and Judea spoke Aramaic. Acts says the Greek-speaking widows felt left out at the daily meal, and Stephen was one of seven chosen to fix it.",
+      "world": "Pentecost was the Greek name for the Feast of Weeks, a harvest feast held fifty days after Passover. It was one of three feasts when Jewish men came up to Jerusalem, so the city was full of pilgrims from many lands. Many of them spoke Greek, while people from Galilee and Judea spoke Aramaic. Acts says the Greek-speaking widows felt left out at the daily meal, and Stephen was one of seven chosen to fix it.",
       "ideas": ["the-day-of-pentecost", "stephen-full-of-grace"],
       "seeIt": {
         "place": "jerusalem",
@@ -2612,7 +2648,7 @@
       "arc": "to-the-ends-of-the-earth",
       "when": "About AD 45 to 65",
       "recap": "About ten years pass. The church at Antioch sends Saul, now called Paul, and Barnabas out to the nations. Paul plants churches across what is now Turkey and Greece. In Jerusalem the leaders agree that Gentiles need not be circumcised to follow Jesus. Years later Paul is seized in the temple, held two years at Caesarea, and appeals to Caesar. This stop follows Paul from Antioch to the end of Acts in Rome.",
-      "world": "Paul traveled on Roman roads and on ships, and he could be understood almost everywhere because Greek was the common language. Sailing was most dangerous from about November to March, which is why the voyage was risky after the Fast. As a Roman citizen Paul had the right to appeal his case. Acts ends with him in Rome under guard, still teaching. It does not tell of his death; by tradition he was killed in Rome under Nero.",
+      "world": "Paul traveled on Roman roads and on ships, and he could be understood almost everywhere because Greek was the common language. Sailing was most dangerous from about November to March, which is why the voyage was risky so late in the year, after the Fast. As a Roman citizen Paul had the right to appeal his case. Acts ends with him in Rome under guard, still teaching. It does not tell of his death; by tradition he was killed in Rome under Nero.",
       "ideas": ["without-hindrance", "i-have-finished-the-race"],
       "seeIt": {
         "place": "rome",
@@ -2671,9 +2707,9 @@
           "section": "world"
         },
         {
-          "text": "Luke says sailing had become dangerous because it was after the Fast.",
+          "text": "Luke says much time had passed and sailing had become dangerous because it was after the Fast, with winter close.",
           "certainty": "scripture",
-          "refs": ["Acts 27:9"],
+          "refs": ["Acts 27:9", "Acts 27:12"],
           "section": "world"
         },
         {
@@ -2881,6 +2917,27 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "When Revelation was written is debated: it is commonly dated to about AD 95, under Domitian, while some date it before AD 70, under Nero.",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-revelation", "wikipedia-preterism"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "About 95, under Domitian",
+              "text": "The earliest church writers date it to the reign of Domitian, AD 81 to 96, and it is commonly dated to about 95.",
+              "sources": [
+                "wikipedia-book-of-revelation",
+                "eusebius-church-history-3"
+              ]
+            },
+            {
+              "label": "The late 60s, under Nero",
+              "text": "Some date it to the late 60s, after Nero's persecution and before the temple fell in AD 70.",
+              "sources": ["wikipedia-preterism"]
+            }
+          ]
         }
       ],
       "status": "draft",
@@ -3203,7 +3260,7 @@
       "after": "king-after-gods-heart",
       "when": "About 1000 to 450 BC",
       "recap": "This stop steps off the road into Israel's songbook. David, shepherd and king, is the name most tied to the Psalms, so his reign is a good place to pause and listen. The 150 psalms hold praise, thanks, grief, and even anger, all spoken to God. Some sing of a shepherd who leads through the darkest valley. Others cry out and ask how long God will wait. Both kinds of prayer belong here.",
-      "world": "The psalms were written over at least five centuries, from about David's time to after the exile. Seventy-three carry David's name in their headings. Whether he wrote them is debated: modern scholars doubt it, while Jewish and Christian tradition has long said he did. Chronicles says David set Levites to sing with harps, lyres, and cymbals. Psalms 120 to 134, the Songs of Ascents, were likely sung by pilgrims going up to Jerusalem.",
+      "world": "The psalms were written over at least five centuries, from about David's time to after the exile. Seventy-three carry David's name in their headings. Whether he wrote them is debated: most modern scholars doubt it, while Jewish and Christian tradition has long said he did. Chronicles says David set Levites to sing with harps, lyres, and cymbals. Psalms 120 to 134, the Songs of Ascents, were likely sung by pilgrims going up to Jerusalem.",
       "ideas": ["the-lord-is-my-shepherd", "how-long-o-lord"],
       "spotlight": {
         "kind": "person",
@@ -3537,7 +3594,7 @@
       "after": "coming-home",
       "when": "About 480 BC",
       "recap": "This stop steps back in time, to a few decades after the first exiles went home and before Nehemiah. Many Jews still lived across the Persian Empire. In the royal city of Susa, a young Jewish woman named Esther became queen. When the official Haman plotted to destroy her people, her cousin Mordecai urged her to speak. Esther risked her life to go to the king unasked, and a day of sorrow turned to joy.",
-      "world": "The king is usually identified as Xerxes I, who ruled Persia from 486 to 465 BC. Susa was one of his capitals, with a great palace. The book shows Persian ways: long feasts, royal riders carrying the king's orders, and laws that could not be changed. Whether Esther is history is debated: many scholars read it as a novella, while others defend it as history. Jews keep the feast of Purim from it.",
+      "world": "The king is usually identified as Xerxes the First, who ruled Persia from 486 to 465 BC. Susa was one of his capitals, with a great palace. The book shows Persian ways: long feasts, royal riders carrying the king's orders, and laws that could not be changed. Whether Esther is history is debated: many scholars read it as a novella, while others defend it as history. Jews keep the feast of Purim from it.",
       "ideas": ["for-such-a-time-as-this", "sorrow-turned-to-joy"],
       "seeIt": {
         "place": "susa",
@@ -3608,6 +3665,13 @@
           "certainty": "consensus",
           "sources": ["wikipedia-purim"],
           "section": "world"
+        },
+        {
+          "text": "The king Ahasuerus of Esther is usually identified as Xerxes I, who ruled Persia from 486 to 465 BC.",
+          "certainty": "consensus",
+          "refs": ["Esth 1:1"],
+          "sources": ["wikipedia-xerxes-i", "wikipedia-book-of-esther"],
+          "section": "world"
         }
       ],
       "status": "draft"
@@ -3620,7 +3684,7 @@
       "after": "coming-home",
       "when": "About 430 BC to Jesus' birth",
       "recap": "This stop steps off the road to cross the long quiet between the Old and New Testaments. Malachi, the last of the prophets, spoke around Nehemiah's time. He promised that God would send his messenger to prepare the way, and Elijah before the great day of the Lord. Then, in the Protestant and Jewish Bibles, no new prophet spoke for about four hundred years, until a voice cried out in the wilderness.",
-      "world": "Alexander the Great conquered Persia in the 330s BC, and Greek ways spread through the east. Later the Greek king Antiochus IV banned Jewish worship. The Maccabees led a revolt and rededicated the temple about 164 BC, and Jews still remember it at Hanukkah. In these years groups such as the Pharisees and Sadducees grew strong. By the time Jesus was born, Rome ruled, with Herod as king of Judea.",
+      "world": "Alexander the Great conquered Persia in the 330s BC, and Greek ways spread through the east. Later the Greek king Antiochus the Fourth banned Jewish worship. The Maccabees led a revolt and rededicated the temple about 164 BC, and Jews still remember it at Hanukkah. In these years groups such as the Pharisees and Sadducees grew strong. By the time Jesus was born, Rome ruled, with Herod as king of Judea.",
       "ideas": ["my-messenger", "elijah-before-the-day"],
       "seeIt": {
         "place": "jerusalem-temple",
@@ -3860,6 +3924,12 @@
           "text": "At Corinth some went hungry at the Lord's Supper while others had plenty; the church held slave and free.",
           "certainty": "scripture",
           "refs": ["1 Cor 11:20-22", "1 Cor 12:13"],
+          "section": "world"
+        },
+        {
+          "text": "Paul closes several letters with a greeting in his own hand, which shows a helper wrote the rest.",
+          "certainty": "scripture",
+          "refs": ["1 Cor 16:21", "Gal 6:11", "Col 4:18", "2 Thess 3:17"],
           "section": "world"
         }
       ],
