@@ -41,6 +41,21 @@ describe("the move between Path stops", () => {
     expect(takeListen("b")).toBe(false);
   });
 
+  it("keeps Play's request in memory when storage is blocked", () => {
+    vi.stubGlobal("sessionStorage", {
+      getItem: () => {
+        throw new Error("blocked");
+      },
+      setItem: () => {
+        throw new Error("blocked");
+      },
+      removeItem: () => {},
+    });
+    markListen("b");
+    expect(takeListen("b")).toBe(true);
+    expect(takeListen("b")).toBe(false);
+  });
+
   it("ignores a flag left over from long ago", () => {
     vi.useFakeTimers();
     vi.setSystemTime(0);

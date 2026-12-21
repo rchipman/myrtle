@@ -235,11 +235,20 @@ export function StopNarrator({
   }, []);
 
   // Play pressed on the board (path-narration-play-from-stepper): the stop
-  // starts from its first step, welcome and all, once the deck has slid up.
+  // starts from its first step, welcome and all, once the deck has slid up,
+  // even on a page Next kept from an earlier visit, left mid-way.
   // (kept until it plays: a development double-run must not lose it)
   const listening = useRef(false);
   useEffect(() => {
-    listening.current ||= takeListen(session);
+    if (!listening.current && takeListen(session)) {
+      listening.current = true;
+      setPlaying(false);
+      setOnward(false);
+      setPart(0);
+      setInto(0);
+      intoRef.current = 0;
+      if (index !== 0) go(0);
+    }
     if (!listening.current) return;
     const t = window.setTimeout(
       () => {

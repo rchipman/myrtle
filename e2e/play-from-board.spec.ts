@@ -95,3 +95,33 @@ test("reduced motion: a plain cut, then the narrator reads", async ({
     page.locator('[data-listen] button[aria-label="Pause"]'),
   ).toBeVisible();
 });
+
+test("a stop kept from an earlier visit starts again from its top", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await track(page);
+  await page.goto("/path");
+  await page.getByRole("link", { name: /Walk the path/ }).click();
+  await page.waitForURL(/\/path\/in-the-beginning/);
+  // into the next step, then back to the board the way a reader goes
+  const head = page.locator(".focus-card-head");
+  await expect(head).toContainText("Slide 1 of");
+  // the keys answer once the deck has hydrated
+  await page.waitForTimeout(1500);
+  for (let i = 0; i < 4; i++) {
+    await page.keyboard.press("ArrowRight");
+    await page.waitForTimeout(300);
+  }
+  await expect(head).not.toContainText("Slide 1 of");
+  await page.locator('a[href="/path"]').first().click();
+  await page.waitForURL(/\/path$/);
+  await page
+    .getByRole("button", { name: "Listen to In the beginning" })
+    .click();
+  await page.waitForURL(/\/path\/in-the-beginning/);
+  await expect
+    .poll(() => voicePlaying(page), { timeout: 10_000 })
+    .not.toEqual([]);
+  await expect(head).toContainText("Slide 1 of");
+});

@@ -81,7 +81,7 @@ import { Tip } from "@/components/myrtle/tip";
 import { StepStamp } from "./step-stamp";
 import { usePathProgress } from "./path-context";
 import { useBoardSound } from "./board-sound";
-import { useLook, useSound } from "@/lib/sound/controller";
+import { audioContext, useLook, useSound } from "@/lib/sound/controller";
 import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
@@ -372,11 +372,13 @@ export function PathJourney({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Play on the stop's card: open the narrator's voice inside this tap (an
-  // iPhone's rule), then open the stop as the move does, deck sliding up,
+  // Play on the stop's card: open the narrator's voice and the beds inside
+  // this tap (an iPhone's rule), then open the stop as the move does, deck sliding up,
   // and the stop's narrator starts as it lands.
   const listen = (id: string) => {
     openVoice();
+    // and the beds' context, which the stop's music and scene play through
+    audioContext();
     markListen(id);
     markDeckUp(id);
     router.push(`/path/${id}`);
@@ -657,6 +659,8 @@ export function PathJourney({
                 : "translate 220ms cubic-bezier(.55,0,.85,.35)",
           }}
           aria-live="polite"
+          // off the road it keeps the last stop's words: never its Play
+          inert={!isFanned}
         >
           {/* On paper, so it reads over the painted scene. The paper is
               light in both themes, so its words take the parchment colours

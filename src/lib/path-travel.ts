@@ -49,10 +49,18 @@ export const takeDeckUp = (session: string) =>
 const LISTEN_KEY = "myrtle-path-listen";
 /** Play pressed on the board: the stop `to` starts its narration as its
  * deck lands (path-narration-play-from-stepper). */
-export const markListen = (to: string) => put(LISTEN_KEY, { to });
+/** Storage blocked: held in memory, which the move within the app keeps. */
+let listenHeld: { to: string; at: number } | null = null;
+export const markListen = (to: string) => {
+  listenHeld = put(LISTEN_KEY, { to }) ? null : { to, at: Date.now() };
+};
 /** The stop's narrator reads it once, as it opens. */
-export const takeListen = (session: string) =>
-  take<{ to: string }>(LISTEN_KEY)?.to === session;
+export const takeListen = (session: string) => {
+  const held = listenHeld;
+  listenHeld = null;
+  if (held) return held.to === session && Date.now() - held.at < FRESH_MS;
+  return take<{ to: string }>(LISTEN_KEY)?.to === session;
+};
 
 export const reducedMotion = () =>
   typeof window !== "undefined" &&
