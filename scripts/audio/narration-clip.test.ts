@@ -1,5 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { expectedMs, tooLong } from "./narration-clip.mjs";
+import { readdirSync, readFileSync } from "node:fs";
+import {
+  expectedMs,
+  PAD_MS,
+  shapeTail,
+  staticTail,
+  tailBurst,
+  tooLong,
+  windows,
+} from "./narration-clip.mjs";
 
 const line =
   "David has won a battle, but not yet a throne. Next, a king after God's heart, and a prophet who will not stay silent.";
@@ -29,5 +38,81 @@ describe("narration clip guard", () => {
     expect(tooLong(71200, words)).toBeNull();
     // but not with the old style note read out first
     expect(tooLong(62000 + 13000, words)).not.toBeNull();
+  });
+});
+
+describe("the voice model's tail burst (narration-clip-tail-static)", () => {
+  const RATE = 24000;
+  const ms = (n: number) => Math.round((n * RATE) / 1000);
+  // a seeded noise, so the test is the same every run
+  let seed = 7;
+  const noise = () => {
+    seed = (seed * 16807) % 2147483647;
+    return seed / 2147483647 - 0.5;
+  };
+  /** A word (a voiced tone), a gap, a burst of static with its dip, a pad. */
+  function clip({ burst = true, gap = 200 } = {}) {
+    const parts: number[] = [];
+    for (let i = 0; i < ms(800); i++)
+      parts.push(6000 * Math.sin((2 * Math.PI * 180 * i) / RATE));
+    for (let i = 0; i < ms(gap); i++) parts.push(noise() * 40);
+    if (burst)
+      for (let i = 0; i < ms(200); i++) {
+        // loud, a dip about 70 ms in, then a second hump fading out
+        const t = i / ms(200);
+        const level = t > 0.3 && t < 0.4 ? 1500 : 20000 * (1 - t * 0.6);
+        parts.push(noise() * level);
+      }
+    for (let i = 0; i < ms(120); i++) parts.push(0);
+    return Int16Array.from(parts);
+  }
+
+  it("cuts the burst and the gap, and ends on the word, faded and padded", () => {
+    const before = clip();
+    expect(staticTail(before)).toBe(true);
+    const after = shapeTail(before);
+    expect(staticTail(after)).toBe(false);
+    // the word (800 ms) and the pad (120 ms) are kept, the rest is gone
+    expect(after.length).toBeGreaterThan(ms(780 + 120));
+    expect(after.length).toBeLessThan(ms(820 + 120));
+    // the pad is silence, and the word fades into it
+    expect(Math.max(...after.subarray(after.length - ms(120)))).toBe(0);
+    expect(Math.abs(after[after.length - ms(121)])).toBeLessThan(200);
+  });
+
+  it("starts the cut at the burst's first onset, not after its dip", () => {
+    // right on the word, as about a third are: one quiet window between
+    const after = shapeTail(clip({ gap: 20 }));
+    expect(after.length).toBeLessThan(ms(820 + 120));
+  });
+
+  it("leaves a clip with no burst as it was", () => {
+    const plain = clip({ burst: false });
+    expect(shapeTail(plain)).toBe(plain);
+    expect(staticTail(plain)).toBe(false);
+  });
+
+  it("finds a burst only in the noisy stretch before the pad", () => {
+    expect(tailBurst(windows(clip({ burst: false })))).toBeNull();
+    expect(tailBurst(windows(clip()))).not.toBeNull();
+  });
+});
+
+describe("word timings stay inside their clips", () => {
+  it("no word ends past its clip's last sound, on any path", () => {
+    const dir = "data/audio/narration";
+    const late: string[] = [];
+    for (const f of readdirSync(dir).filter((f) => f.endsWith(".words.json"))) {
+      const id = f.replace(".words.json", "");
+      const manifest = JSON.parse(readFileSync(`${dir}/${id}.json`, "utf8"));
+      const words = JSON.parse(readFileSync(`${dir}/${f}`, "utf8"));
+      for (const [key, timed] of Object.entries<number[][]>(words)) {
+        const length = manifest[key]?.ms;
+        if (!length) continue;
+        const last = timed.at(-1);
+        if (last && last[3] > length - PAD_MS) late.push(`${id} ${key}`);
+      }
+    }
+    expect(late).toEqual([]);
   });
 });

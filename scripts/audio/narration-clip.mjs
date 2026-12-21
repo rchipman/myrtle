@@ -51,3 +51,156 @@ export const CLIP_FILTER = [
   `adelay=${PAD_MS}:all=1`,
   `apad=pad_dur=${PAD_MS / 1000}`,
 ].join(",");
+
+/*
+ * The voice model's tail (narration-clip-tail-static): every clip it makes
+ * ends in about 200 ms of broadband noise, a burst of static, sometimes after
+ * a short gap past the last word and sometimes right on it. The silence trim
+ * above stops at the burst, so CLIP_FILTER alone keeps it. shapeTail finds it
+ * and cuts it off, so a clip ends on its last word, faded and padded as
+ * CLIP_FILTER ends one. Both new clips (narrate.mjs) and published ones
+ * (clip-tails.mjs) go through it.
+ */
+
+/** Samples a second the clips are made and judged at. */
+export const CLIP_RATE = 24000;
+/** A window of 20 ms, the unit every measure below is taken in. */
+const WIN = CLIP_RATE / 50;
+const FFT = 512;
+/** Below this a sample is silence (-50 dB of full scale, as CLIP_FILTER). */
+const QUIET = 32768 * 10 ** (-50 / 20);
+
+function fft(re, im) {
+  const n = re.length;
+  for (let i = 1, j = 0; i < n; i++) {
+    let bit = n >> 1;
+    for (; j & bit; bit >>= 1) j ^= bit;
+    j ^= bit;
+    if (i < j) {
+      [re[i], re[j]] = [re[j], re[i]];
+      [im[i], im[j]] = [im[j], im[i]];
+    }
+  }
+  for (let len = 2; len <= n; len <<= 1) {
+    const a = (-2 * Math.PI) / len;
+    for (let i = 0; i < n; i += len)
+      for (let k = 0; k < len / 2; k++) {
+        const c = Math.cos(a * k);
+        const s = Math.sin(a * k);
+        const p = i + k + len / 2;
+        const xr = re[p] * c - im[p] * s;
+        const xi = re[p] * s + im[p] * c;
+        re[p] = re[i + k] - xr;
+        im[p] = im[i + k] - xi;
+        re[i + k] += xr;
+        im[i + k] += xi;
+      }
+  }
+}
+
+/**
+ * Each 20 ms window's loudness (RMS, in 16-bit steps) and spectral flatness
+ * (0 a pure tone, near 0.56 white noise; plain, unwindowed, so a burst of
+ * static reads 0.25 to 0.55 and a voiced word under 0.1).
+ */
+export function windows(samples, first = 0) {
+  const out = [];
+  for (let from = first * WIN; from + WIN <= samples.length; from += WIN) {
+    const re = new Float64Array(FFT);
+    const im = new Float64Array(FFT);
+    let sq = 0;
+    for (let i = 0; i < WIN; i++) {
+      const v = samples[from + i];
+      sq += v * v;
+      re[i] = v;
+    }
+    fft(re, im);
+    let logs = 0;
+    let sum = 0;
+    for (let k = 1; k < FFT / 2; k++) {
+      const p = re[k] * re[k] + im[k] * im[k] + 1e-9;
+      logs += Math.log(p);
+      sum += p;
+    }
+    const n = FFT / 2 - 1;
+    out.push({
+      rms: Math.sqrt(sq / WIN),
+      flat: Math.exp(logs / n) / (sum / n),
+    });
+  }
+  return out;
+}
+
+/** The first of the last 64 windows: the tail, all the measures below need. */
+const tailFrom = (samples) =>
+  Math.max(0, Math.floor(samples.length / WIN) - 64);
+
+/** Where the pad of true silence at the end begins, in windows. */
+function padStart(w) {
+  let i = w.length;
+  while (i > 0 && w[i - 1].rms < QUIET / 4) i--;
+  return i;
+}
+
+/**
+ * The burst at the end, as [first window, pad's first window), or null
+ * where there is none. It is the last stretch before the pad: about ten
+ * windows, opening with a sharp jump in loudness, noisy on the whole (mean
+ * flatness over 0.2, where the last word is under 0.1).
+ */
+export function tailBurst(w) {
+  const end = padStart(w);
+  // the onset: the first sharp jump 7 to 13 windows before the pad from
+  // which on it is noisy (the burst dips once in its middle, so the jump
+  // after the dip is not its start)
+  for (let k = Math.max(1, end - 13); k <= end - 7; k++) {
+    const rise = w[k].rms / Math.max(w[k - 1].rms, QUIET);
+    if (w[k].rms <= 800 || rise < 2.5) continue;
+    const run = w.slice(k, end);
+    const flat = run.reduce((a, x) => a + x.flat, 0) / run.length;
+    if (flat > 0.2) return [k, end];
+  }
+  return null;
+}
+
+/**
+ * A clip's samples with its tail burst cut off: then the quiet before it,
+ * an 80 ms fade on the last word and PAD_MS of silence, as CLIP_FILTER ends
+ * a clip. A clip with no burst comes back as it was.
+ */
+export function shapeTail(samples) {
+  const first = tailFrom(samples);
+  const w = windows(samples, first);
+  const burst = tailBurst(w);
+  if (!burst) return samples;
+  // the gap before it: its quiet windows, then down to the last sample
+  // over the silence line
+  let k = burst[0];
+  while (k > 0 && w[k - 1].rms < QUIET) k--;
+  let end = (first + k) * WIN;
+  while (end > 0 && Math.abs(samples[end - 1]) < QUIET) end--;
+  const fade = Math.min(end, Math.round(CLIP_RATE * 0.08));
+  const pad = Math.round((CLIP_RATE * PAD_MS) / 1000);
+  const out = new Int16Array(end + pad);
+  out.set(samples.subarray(0, end));
+  for (let i = 0; i < fade; i++)
+    out[end - fade + i] = Math.round(
+      out[end - fade + i] * (1 - (i + 1) / fade),
+    );
+  return out;
+}
+
+/**
+ * Whether a clip still ends in static, as check:clip-tails judges it: in
+ * the 400 ms before its pad, 3 or more windows louder than RMS 1500 and
+ * flatter than 0.3 (every clip before the fix: 3391 of 3391).
+ */
+export function staticTail(samples) {
+  const w = windows(samples, tailFrom(samples));
+  const end = padStart(w);
+  return (
+    w
+      .slice(Math.max(0, end - 20), end)
+      .filter((x) => x.rms > 1500 && x.flat > 0.3).length >= 3
+  );
+}

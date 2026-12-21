@@ -34,7 +34,12 @@ import {
 import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { CLIP_FILTER, tooLong } from "./narration-clip.mjs";
+import {
+  CLIP_FILTER,
+  CLIP_RATE,
+  shapeTail,
+  tooLong,
+} from "./narration-clip.mjs";
 import { misread, spoken } from "./spoken.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
@@ -263,6 +268,40 @@ async function fetchBatch(name, only) {
     // encoded beside the pcm and judged there: a refused clip never
     // replaces the published one
     const made = path.join(tmp, "clip.mp3");
+    // shaped by CLIP_FILTER, then the model's burst of static cut off the
+    // end (shapeTail, narration-clip-tail-static), then encoded
+    const shaped = execFileSync(
+      "ffmpeg",
+      [
+        "-loglevel",
+        "error",
+        "-f",
+        "s16le",
+        "-ar",
+        String(rate),
+        "-ac",
+        "1",
+        "-i",
+        pcm,
+        "-af",
+        CLIP_FILTER,
+        "-ar",
+        String(CLIP_RATE),
+        "-ac",
+        "1",
+        "-f",
+        "s16le",
+        "-",
+      ],
+      { maxBuffer: 1 << 28 },
+    );
+    const tail = shapeTail(
+      new Int16Array(shaped.buffer, shaped.byteOffset, shaped.length >> 1),
+    );
+    writeFileSync(
+      pcm,
+      Buffer.from(tail.buffer, tail.byteOffset, tail.byteLength),
+    );
     execFileSync("ffmpeg", [
       "-y",
       "-loglevel",
@@ -270,17 +309,11 @@ async function fetchBatch(name, only) {
       "-f",
       "s16le",
       "-ar",
-      String(rate),
+      String(CLIP_RATE),
       "-ac",
       "1",
       "-i",
       pcm,
-      "-af",
-      CLIP_FILTER,
-      "-ar",
-      "24000",
-      "-ac",
-      "1",
       "-b:a",
       "48k",
       made,

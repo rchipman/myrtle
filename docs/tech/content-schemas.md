@@ -83,6 +83,12 @@ failures):
   that exists and has none.
 - Original prose passes the style lint (`src/lib/content/style.ts`, from
   `docs/STYLE_GUIDE.md`).
+- No narrator clip under `public/audio/paths` or `public/audio/names` ends
+  in the voice model's burst of static (`scripts/validate/clip-tails.ts`,
+  judged by `staticTail` in `scripts/audio/narration-clip.mjs`). Verdicts
+  are kept by each clip's content hash in `node_modules/.cache/myrtle/`, so
+  a run decodes only new or changed clips; the first run on a machine decodes
+  them all, a few minutes. `npm run audio:clip-tails -- <path id>` fixes one.
 
 ## Changing a schema
 

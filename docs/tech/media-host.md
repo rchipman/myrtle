@@ -144,6 +144,9 @@ If the host is down, blocked or capped, pages keep working
   spines do (`bookshelf.tsx` SPINE_ART).
 - A new kind of file under `public/art` or `public/audio` needs its type in
   `TYPES` in `sync-r2.mjs`, or the sync skips it with a warning.
+- Narrator clips re-shaped in place (`npm run audio:clip-tails`, which cut
+  the voice model's static off every clip on 2026-12-21) are replaced files:
+  once the host is on, the sync uploads and purges them like any other.
 - The sync reads its settings in Next.js's order (`ENV_FILES`: the
   environment, `.env.production.local`, `.env.local`, `.env.production`,
   `.env`), so it agrees with the build about whether the host is on.
