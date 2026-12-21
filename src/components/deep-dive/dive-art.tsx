@@ -60,8 +60,15 @@ export function DiveArtFigure({
         >
           <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
         </div>
+        {/* the hero's caption clears the portrait rising into its foot,
+            as the credit does below */}
         {shape !== "card" && (
-          <figcaption className="pt-2 type-ui-caption text-ink-muted">
+          <figcaption
+            className={cn(
+              "pt-2 type-ui-caption text-ink-muted",
+              shape === "hero" && "pl-40 text-right",
+            )}
+          >
             <span className="text-ink">Picture to come.</span> {art.brief}
           </figcaption>
         )}

@@ -120,9 +120,12 @@ export function DiveSection({
 
         {s.art && <DiveArtFigure art={s.art} shape="banner" className="mt-6" />}
 
-        <div className="mt-5 max-w-(--read-measure) font-read text-read-1 leading-read">
+        {/* floats are held by the whole body, not each paragraph, so a
+            margin note sits beside the paragraphs after it and leaves no gap
+            (Rob, 2026-12-20: "weird gap here in the text") */}
+        <div className="mt-5 flow-root max-w-(--read-measure) font-read text-read-1 leading-read">
           {[...Array(body.length + 1).keys()].map((n) => (
-            <div key={n} className="flow-root pt-4 first:pt-0">
+            <div key={n} className="pt-4 first:pt-0">
               {s.inserts
                 .filter((x) => x.after === n)
                 .map((x, j) => (
