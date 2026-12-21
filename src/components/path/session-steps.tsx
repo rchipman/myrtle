@@ -36,6 +36,7 @@ import { dueQuestionKeys } from "@/lib/progress/rules";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { useBoardSound } from "./board-sound";
+import * as soundCtl from "@/lib/sound/controller";
 import { SoundMix } from "@/components/bible/sound-mix";
 import { MusicNote } from "@/components/bible/music-note";
 import { BedsHosted } from "@/components/bible/sound-bed";
@@ -231,7 +232,9 @@ export function SessionSteps({
     headings.current[index]?.focus({ preventScroll: true });
   }, [index]);
 
-  useEffect(() => {
+  // read before paint, so the bar and the count never show the last step's
+  // place in the new one
+  useLayoutEffect(() => {
     const sec = sections.current[index];
     const read = () => setFlow(readFlow(sec));
     read();
@@ -267,10 +270,28 @@ export function SessionSteps({
     .slice(0, index)
     .reduce((n, p) => n + slideCount(p), 0);
   const slideTotal = parts.reduce((n, p) => n + slideCount(p), 0);
+  // a part picked from the list: the narrator goes there too
+  const [seek, setSeek] = useState<{
+    step: number;
+    name?: string;
+    n: number;
+  }>();
   /** From the parts list: to a step, and in its deck to a slide. */
   function pick(step: number, slide: number) {
     if (step !== index) go(step);
-    if (!parts[step]?.names) return;
+    setSeek((s) => ({
+      step,
+      name: parts[step]?.names?.[slide],
+      n: (s?.n ?? 0) + 1,
+    }));
+    // while the narrator reads, the voice leads: it goes to the part and the
+    // deck follows it there, so two never turn the deck at once
+    const now = soundCtl.getSound().now;
+    if (
+      !parts[step]?.names ||
+      (narration && now?.source === "path" && now.playing)
+    )
+      return;
     // once the step shows, its deck can turn
     requestAnimationFrame(() =>
       requestAnimationFrame(() => sendFlowTo(sections.current[step], slide)),
@@ -413,6 +434,7 @@ export function SessionSteps({
                     go={go}
                     flow={flow}
                     turn={turn}
+                    seek={seek}
                     session={session}
                     label={title}
                   />

@@ -67,11 +67,15 @@ export function StopNarrator({
   go,
   flow,
   turn,
+  seek,
   beds,
   session,
   label,
   road,
 }: {
+  /** A part picked from the stop's parts list: the step, its slide's name
+   * (a reading's ref) and a count that changes with each pick. */
+  seek?: { step: number; name?: string; n: number };
   script: StopScript;
   /** The steps shown, in order (a skipped Review is not among them). */
   stepIds: string[];
@@ -578,6 +582,26 @@ export function StopNarrator({
     document.addEventListener("toggle", onToggle, true);
     return () => document.removeEventListener("toggle", onToggle, true);
   }, []);
+
+  // a part picked from the list: the voice starts at what reads that slide
+  // (a reading's lead-in, else the step's start), so it never reads a slide
+  // left behind
+  useEffect(() => {
+    if (!seek) return;
+    const at = seek.name
+      ? partsOf(seek.step).findIndex(
+          (p) =>
+            p.kind !== "pause" &&
+            (p.at === `lead:${seek.name}` || p.at === `verse:${seek.name}`),
+        )
+      : -1;
+    rewound.current = true;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- a pick from the list moves the voice
+    setRewind((n) => n + 1);
+    restart(Math.max(0, at));
+    // each pick once; the parts are this render's
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [seek?.n]);
 
   function restart(to: number) {
     intoRef.current = 0;

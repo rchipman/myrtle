@@ -411,8 +411,9 @@ export function pathNarrated(path: PathStops & { id: string }) {
 export function stepReadings(parts: NarrationPart[] | undefined) {
   const refs: string[] = [];
   for (const p of parts ?? [])
-    if (p.kind !== "pause" && p.at?.startsWith("verse:")) {
-      const ref = p.at.slice("verse:".length);
+    if (p.kind !== "pause" && /^(verse|lead):/.test(p.at ?? "")) {
+      // a voiced lead-in keeps its slide even where its verses can't play
+      const ref = p.at!.replace(/^(verse|lead):/, "");
       if (!refs.includes(ref)) refs.push(ref);
     }
   return refs;

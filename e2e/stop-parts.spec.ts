@@ -96,3 +96,22 @@ for (const width of [1280, 390]) {
     expect(litVerses).toBeGreaterThan(0);
   });
 }
+
+test("a part picked while the narrator reads moves the voice there, 1280", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(STOP);
+  await page.locator('[data-listen] button[aria-label="Play"]').click();
+  await page.waitForTimeout(2000);
+  await page
+    .locator("[data-stop-list]")
+    .getByRole("button", { name: "Genesis 9:13–15" })
+    .click();
+  await expect.poll(async () => (await slide(page))[0]).toBe(6);
+  // the voice reads that slide's lead-in, not Read 1's paragraphs
+  await expect(
+    page.locator('[data-said="lead:Gen 9:13-15"][data-now]'),
+  ).toBeVisible({ timeout: 10_000 });
+  expect(await slide(page)).toEqual([6, expect.any(Number)]);
+});
