@@ -7,27 +7,34 @@
  * chapter and verse not in brackets (Amos 5:24), Jr. and St.
  */
 export function spoken(text) {
-  return text
-    .replace(/\*\*(.+?)\*\*/g, "$1")
-    .replace(/\*(.+?)\*/g, "$1")
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-    .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
-    .replace(REGNAL, (_, name, n) => `${name} the ${ORDINAL[n]}`)
-    .replace(
-      NUMBERED_BOOK,
-      (_, n, book) => `${["First", "Second", "Third"][n - 1]} ${book}`,
-    )
-    .replace(BARE_REF, (_, c, v, c2, v2) =>
-      c2
-        ? `chapter ${c}, verse ${v} to chapter ${c2}, verse ${v2}`
-        : v2
-          ? `chapter ${c}, verses ${v} to ${v2}`
-          : `chapter ${c}, verse ${v}`,
-    )
-    .replace(/\bJr\./g, "Junior")
-    .replace(/\bSt\. (?=[A-Z])/g, "Saint ")
-    .replace(/\s+/g, " ")
-    .trim();
+  return (
+    text
+      .replace(/\*\*(.+?)\*\*/g, "$1")
+      .replace(/\*(.+?)\*/g, "$1")
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+      .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
+      .replace(REGNAL, (_, name, n) => `${name} the ${ORDINAL[n]}`)
+      .replace(
+        NUMBERED_BOOK,
+        (_, n, book) => `${["First", "Second", "Third"][n - 1]} ${book}`,
+      )
+      .replace(BARE_REF, (_, psalm, c, v, c2, v2) => {
+        // a psalm is said by its number, not as a chapter (Psalm 76, verse 2)
+        const at = psalm ? `${psalm}${c}` : `chapter ${c}`;
+        return c2
+          ? `${at}, verse ${v} to ${psalm ? "Psalm " : "chapter "}${c2}, verse ${v2}`
+          : v2
+            ? `${at}, verses ${v} to ${v2}`
+            : `${at}, verse ${v}`;
+      })
+      // a distance the world paragraphs write short (narration-entity-
+      // scripts): 30 km, 21 km (13 mi), 705 ft
+      .replace(UNIT, (_, n, u) => `${n} ${UNITS[u]}`)
+      .replace(/\bJr\./g, "Junior")
+      .replace(/\bSt\.? (?=[A-Z])/g, "Saint ")
+      .replace(/\s+/g, " ")
+      .trim()
+  );
 }
 
 const ORDINAL = {
@@ -43,11 +50,13 @@ const ORDINAL = {
 // II and up are never words; I and V only where no word could be (Then I
 // went, but Xerxes I, who)
 const REGNAL =
-  /\b([A-Z][a-z]+) (VIII|VII|VI|IV|III|II\b|(?:I|V)(?=,\s+(?:who|king|son)\b|\s+(?:of|ruled)\b|\)))/g;
+  /\b([A-Z][a-z]+) (VIII|VII|VI|IV|III|II\b|(?:I|V)(?=,\s+(?:an?\s+|the\s+)?(?:who|king|son|grandson|daughter)\b|\s+(?:of|ruled)\b|\)))/g;
 const NUMBERED_BOOK =
   /\b([123]) (Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras)\b/g;
+const UNITS = { km: "kilometres", mi: "miles", m: "metres", ft: "feet" };
+const UNIT = /(\d) (km|mi|m|ft)\b(?!')/g;
 // 5:24, 5:24-27, or across chapters 7:53-8:11
-const BARE_REF = /\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
+const BARE_REF = /(Psalms? )?\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
 
 /**
  * What the voice may still say wrong once `spoken` has done its part, as

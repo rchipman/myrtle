@@ -33,6 +33,22 @@ describe("spoken: page text for the narrator's ear", () => {
       "John chapter 7, verse 53 to chapter 8, verse 11",
     );
   });
+  it("says a psalm by its number, Agrippa I and St with no stop", () => {
+    expect(spoken("as Psalm 76:2 calls it")).toBe(
+      "as Psalm 76, verse 2 calls it",
+    );
+    expect(spoken("Psalm 2:7-9")).toBe("Psalm 2, verses 7 to 9");
+    expect(spoken("Herod Agrippa I, a grandson of Herod")).toBe(
+      "Herod Agrippa the First, a grandson of Herod",
+    );
+    expect(spoken("St Peter in Gallicantu")).toBe("Saint Peter in Gallicantu");
+  });
+  it("says a short distance in words", () => {
+    expect(spoken("about 21 km (13 mi) long, 705 ft below, 215 m high")).toBe(
+      "about 21 kilometres (13 miles) long, 705 feet below, 215 metres high",
+    );
+    expect(spoken("in 2 more")).toBe("in 2 more");
+  });
   it("expands Jr. and St.", () => {
     expect(spoken("Martin Luther King Jr. and St. Paul")).toBe(
       "Martin Luther King Junior and Saint Paul",
