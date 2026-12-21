@@ -11,16 +11,28 @@
  *   by a line saying what it is).
  * - Read: the idea itself, then each verse it leads into, lead-in first.
  * - Checkpoint: the Explorer hears the recap and plays on; the Scholar hears
- *   the quiz's opening and the player waits for the answers. Then, where
+ *   the quiz's opening and the player waits for the answers. A checkpoint
+ *   without the stop's own opening for the reader's mode (every Explorer's,
+ *   the Scholar's after the first) has the path's line for it. Then, where
  *   the idea has a Go further and its invitation is voiced, the narrator
  *   says what the passage holds and waits for Play
  *   (path-narration-go-further-pause); the player says it only while that
  *   Go further is on screen (the card earned).
- * - See it: the place's verse, when a lead-in names it.
+ * - See it: the caption under the place, then the place's verse, when a
+ *   lead-in names it.
+ * - Spotlight: the narrator's own words on the person, place, theme or fact
+ *   the slide shows (path-narration-every-slide).
+ * - Review, when it is due: a short line, then the player waits for the
+ *   answers, in both reader modes, as at the Scholar's checkpoints.
  * - Reflect: the bridge out, the path's lesson at its end, the question and
  *   a moment to think, an arc's award where the arc ends, the hand-off.
  *   Where the reflect stop is voiced, the narrator asks the reader to take
  *   their time and the player waits for Play in place of the moment.
+ *   On a side stop the hand-off is said on its Next step, back to the road.
+ *
+ * Every step a stop shows has a part (path-narration-every-slide): each
+ * slot is filled once its clip is voiced (whole-story-one-script writes the
+ * words), and is passed over until then.
  *
  * The stop breathes (path-narration-pauses): a short pause between one
  * clip and the next, a longer one after each Bible reading so the Word
@@ -49,6 +61,8 @@ export type Said =
   | "bridge-after"
   | "lesson"
   | "reflect"
+  /** See it's caption, under the place. */
+  | "see-it"
   /** An idea's Go further, on its checkpoint once the card is earned. */
   | "further"
   | `verse:${string}`
@@ -188,6 +202,7 @@ export function stopScript({
   arc,
   arcEnds,
   last,
+  side = false,
   ideas,
   seeRef,
 }: {
@@ -198,6 +213,8 @@ export function stopScript({
   arcEnds: boolean;
   /** The path's last stop on the road. */
   last: boolean;
+  /** A side stop: its Next step goes back to the road. */
+  side?: boolean;
   ideas: Array<{
     id: string;
     verses?: string[];
@@ -335,7 +352,11 @@ export function stopScript({
       ...aside("world", say("world", { at: "world" })),
       ...leadInto("where"),
     ],
-    "see-it": leadInto("see-it"),
+    "see-it": [...say("see-it", { at: "see-it" }), ...leadInto("see-it")],
+    spotlight: say("spotlight"),
+    // played only when the step shows (a review due); the player then
+    // waits for the answers (StopNarrator)
+    review: clip("_path/review"),
     reflect: [
       ...say("bridge-after", { at: "bridge-after" }),
       ...(last ? clip("_path/lesson", { at: "lesson" }) : []),
@@ -347,8 +368,10 @@ export function stopScript({
           ]
         : [{ kind: "pause" as const, ms: THINK_MS }]),
       ...(arcEnds && arc ? clip(`_path/arc-${arc}`) : []),
-      ...(last ? clip("_path/award") : say("handoff")),
+      ...(last ? clip("_path/award") : side ? [] : say("handoff")),
     ],
+    // a side stop's way back to the road
+    ...(side && { next: say("handoff") }),
   };
   ideas.forEach((k, i) => {
     script[`read-${i + 1}`] = [
@@ -365,8 +388,12 @@ export function stopScript({
     const further = k.further
       ? clip(`_further/${k.id}`, { at: "further", further: k.id })
       : [];
+    // a checkpoint the stop's own opening doesn't open, for either mode:
+    // the path's line for it
+    const opening = i === 0 ? say("quizintro", { mode: "scholar" }) : [];
     script[`check-${i + 1}`] = [
-      ...(i === 0 ? say("quizintro", { mode: "scholar" }) : []),
+      ...(opening.length ? opening : clip("_path/check", { mode: "scholar" })),
+      ...clip("_path/check-explorer", { mode: "explorer" }),
       ...further,
       ...(further.length
         ? [{ kind: "pause" as const, ms: 0, wait: true as const }]
@@ -428,13 +455,15 @@ const SHOWN = new Set([
   "bridge-after",
   "reflect",
   "lesson",
+  "see-it",
 ]);
 
 /**
  * Whether a clip (its manifest key, `<stop>/<part>` or `_path/…`, `_idea/…`)
  * is the narrator's frame, said with nothing on the slide to read along:
  * the welcome, the arc's opening, the picture, each lead-in, the Explorer's
- * recap, the quiz's opening, an arc's close, the award and the hand-off.
+ * recap, the quiz's opening, a checkpoint's and Review's line, the
+ * spotlight, an arc's close, the award and the hand-off.
  */
 export function isCaption(key: string) {
   const [owner, part = ""] = key.split("/");

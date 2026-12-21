@@ -5,11 +5,12 @@
 //
 // What is spoken, per stop: the narration file's lines (content/paths/
 // narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
-// explorerRecap, handoff), plus, read straight from the path so they never
-// drift from the page: the stop's opening paragraph (its recap), the bridge
-// before and after, the world around the story, the Reflect question, and
-// each idea's deck text (its body). Per
-// path: the award, arc awards and the closing lesson.
+// explorerRecap, spotlight, handoff), plus, read straight from the path so
+// they never drift from the page: the stop's opening paragraph (its recap),
+// the bridge before and after, the world around the story, See it's
+// caption, the Reflect question, and each idea's deck text (its body). Per
+// path: the award, arc awards, the closing lesson, and the lines for a
+// checkpoint (check, checkExplorer) and a Review due (review).
 //
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
@@ -112,6 +113,11 @@ function lines() {
   for (const [kind, list] of Object.entries(n.asides ?? {}))
     (list ?? []).forEach((t, i) => add(`_path/aside-${kind}-${i + 1}`, t));
   add("_path/lesson", p.lesson);
+  // a checkpoint's line where the stop has no opening of its own for the
+  // reader's mode, and Review's when it is due (path-narration-every-slide)
+  add("_path/check", n.check);
+  add("_path/check-explorer", n.checkExplorer);
+  add("_path/review", n.review);
   const stops = [...p.sessions, ...(p.sideStops ?? [])];
   const ideas = new Set();
   for (const s of stops) {
@@ -129,6 +135,10 @@ function lines() {
       add(`${s.id}/lead-in-${slug(ref)}`, t);
     for (const part of ["quizIntro", "explorerRecap"])
       add(`${s.id}/${slug(part)}`, say[part]);
+    // See it's caption, as written, and the narrator's own words on the
+    // spotlight (path-narration-every-slide)
+    add(`${s.id}/see-it`, s.seeIt?.caption);
+    add(`${s.id}/spotlight`, say.spotlight);
     add(`${s.id}/bridge-after`, s.bridge?.after);
     add(`${s.id}/reflect`, s.reflect);
     add(`${s.id}/handoff`, say.handoff);

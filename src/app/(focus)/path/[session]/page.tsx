@@ -440,6 +440,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     arc: session.arc,
     arcEnds: !side && !!session.arc && arcAfter !== session.arc,
     last: !side && n === path.sessions.length,
+    side,
     ideas: ideas.map((k) => ({
       id: k.id,
       verses: k.verses,
@@ -661,7 +662,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             title: "Where it happened",
             content: (
               <div className="space-y-(--space-4)">
-                <p className="font-reading text-lg leading-relaxed">
+                {/* said first (path-narration-every-slide) */}
+                <p
+                  className="now-verse font-reading text-lg leading-relaxed"
+                  data-said="see-it"
+                >
                   {seeIt.caption}
                 </p>
                 {(seeIt.placeView || seeIt.ref) && (

@@ -20,6 +20,28 @@ vi.mock("node:fs", async (real) => {
       key: `_path/aside-world-${n}`,
       text: `Around the story, wording ${n}.`,
     }));
+    // so are every stop's See it caption and spotlight, the checkpoints'
+    // lines and Review's (path-narration-every-slide): made here
+    const story = JSON.parse(
+      (fs.readFileSync as (...a: unknown[]) => string)(
+        "content/paths/whole-story.json",
+        "utf8",
+      ),
+    ) as {
+      sessions: Array<{ id: string; seeIt?: unknown; spotlight?: unknown }>;
+      sideStops?: Array<{ id: string; seeIt?: unknown; spotlight?: unknown }>;
+    };
+    const slots = [
+      ...[...story.sessions, ...(story.sideStops ?? [])].flatMap((s) => [
+        ...(s.seeIt ? [{ key: `${s.id}/see-it`, text: "The place." }] : []),
+        ...(s.spotlight
+          ? [{ key: `${s.id}/spotlight`, text: "Someone to know." }]
+          : []),
+      ]),
+      { key: "_path/check", text: "A few questions on that." },
+      { key: "_path/check-explorer", text: "Questions, if you like." },
+      { key: "_path/review", text: "Before we go on, a quick look back." },
+    ];
     if (String(file).endsWith("content/paths/narration/whole-story.json")) {
       const n = JSON.parse(text);
       n.asides ??= { world: asides.map((a) => a.text) };
@@ -29,6 +51,7 @@ vi.mock("node:fs", async (real) => {
       const w = JSON.parse(text);
       for (const { key, text: t } of [
         ...asides,
+        ...slots,
         {
           key: "abrahams-call/reflect-stop",
           text: "Take a moment with that. When you're ready, press play.",
@@ -56,7 +79,7 @@ vi.mock("node:fs", async (real) => {
         ms: 20000,
         text: "The world around the story.",
       };
-    for (const { key, text: t } of asides)
+    for (const { key, text: t } of [...asides, ...slots])
       m[key] ??= {
         src: `/audio/paths/whole-story/${key.replace("/", "--")}.mp3`,
         hash: "x",
@@ -545,5 +568,104 @@ describe("the invitation into Go further (path-narration-go-further-pause)", () 
           (p.kind === "clip" && p.further) || (p.kind === "pause" && p.wait),
       ),
     ).toBe(false);
+  });
+});
+
+describe("every slide a stop shows is narrated (path-narration-every-slide)", () => {
+  type Stop = {
+    id: string;
+    arc?: string;
+    ideas: string[];
+    seeIt?: { ref?: string };
+    spotlight?: unknown;
+  };
+  // the parts a reader in this mode hears in a step, as StopNarrator takes
+  // them, Go further's invitation left out (said only once it is earned)
+  const heard = (parts: NarrationPart[], mode: "explorer" | "scholar") =>
+    parts.filter(
+      (p) =>
+        p.kind !== "pause" &&
+        !(p.kind === "clip" && (p.further || (p.mode && p.mode !== mode))),
+    );
+
+  it("in every stop of the Whole Story, side stops too, for both readers", async () => {
+    const { default: path } =
+      (await import("../../../content/paths/whole-story.json")) as unknown as {
+        default: { sessions: Stop[]; sideStops?: Stop[] };
+      };
+    const road = path.sessions.map((s) => ({ s, side: false }));
+    const side = (path.sideStops ?? []).map((s) => ({ s, side: true }));
+    let steps = 0;
+    for (const [i, { s, side: isSide }] of [...road, ...side].entries()) {
+      const script = stopScript({
+        path: "whole-story",
+        stop: s.id,
+        arc: s.arc,
+        arcEnds: false,
+        last: !isSide && i === path.sessions.length - 1,
+        side: isSide,
+        ideas: s.ideas.map((id) => ({ id })),
+        seeRef: s.seeIt?.ref,
+      })!;
+      // every step the page can show: a checkpoint for each idea, Review
+      // as if due, Next on a side stop
+      const shown = [
+        "where",
+        ...s.ideas.flatMap((_, k) => [`read-${k + 1}`, `check-${k + 1}`]),
+        ...(s.seeIt ? ["see-it"] : []),
+        ...(s.spotlight ? ["spotlight"] : []),
+        "review",
+        "reflect",
+        ...(isSide ? ["next"] : []),
+      ];
+      for (const step of shown)
+        for (const mode of ["explorer", "scholar"] as const) {
+          steps++;
+          expect(
+            heard(script[step] ?? [], mode).length,
+            `${s.id} ${step} (${mode})`,
+          ).toBeGreaterThan(0);
+        }
+      // the spotlight in the narrator's words, as a caption; See it's
+      // caption read where it shows
+      if (s.spotlight)
+        expect(script.spotlight[0]).toMatchObject({ caption: true });
+      if (s.seeIt) expect(script["see-it"][0]).toMatchObject({ at: "see-it" });
+    }
+    expect(steps).toBeGreaterThan(40 * 6 * 2);
+  });
+
+  it("says the hand-off on a side stop's Next, not at Reflect", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "ruth-in-bethlehem",
+      arcEnds: false,
+      last: false,
+      side: true,
+      ideas: [],
+    })!;
+    const handoff = (parts: NarrationPart[]) =>
+      parts.some((p) => p.kind === "clip" && p.src.endsWith("--handoff.mp3"));
+    expect(handoff(script.next)).toBe(true);
+    expect(handoff(script.reflect)).toBe(false);
+  });
+
+  it("gives each checkpoint one line for each reader: the stop's own opening first", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "abrahams-call",
+      arcEnds: false,
+      last: false,
+      ideas: [{ id: "leave-your-country" }, { id: "binding-of-isaac" }],
+    })!;
+    const lines = (step: string, mode: "explorer" | "scholar") =>
+      heard(script[step], mode).map((p) => (p.kind === "clip" ? p.text : ""));
+    expect(lines("check-1", "scholar")).toHaveLength(1);
+    expect(lines("check-1", "scholar")[0]).not.toBe("A few questions on that.");
+    expect(lines("check-2", "scholar")).toEqual(["A few questions on that."]);
+    expect(lines("check-1", "explorer")).toEqual(["Questions, if you like."]);
+    expect(lines("review", "explorer")).toEqual([
+      "Before we go on, a quick look back.",
+    ]);
   });
 });
