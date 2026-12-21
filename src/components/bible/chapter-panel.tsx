@@ -1,4 +1,4 @@
-import { ImageIcon, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
 import Link from "@/components/myrtle/link";
 import type { ReactNode } from "react";
@@ -483,18 +483,14 @@ export function ChapterPanel({
           className="mb-6"
         />
       ) : (
-        <figure
-          className="mb-6"
-          data-standin="hatched"
+        // No painting yet: nothing shows, not a hatched stand-in (Rob,
+        // 2026-12-21: hide it for release 2, fill the chapters in release 3).
+        // The marker stays so check:standins still counts what's left to fill.
+        <span
+          hidden
+          data-standin="missing"
           data-standin-for={`chapter: ${at.book} ${at.chapter}`}
-        >
-          <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">
-            <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
-          </div>
-          <figcaption className="pt-2 type-ui-caption text-ink-muted">
-            A painting of this chapter is to come.
-          </figcaption>
-        </figure>
+        />
       )}
       <MyMarks {...at} heading="Your notes" className="mb-6" />
       {here.length > 0 && (
