@@ -87,9 +87,15 @@ function onFurther(f: () => void) {
   return () => void furtherSubs.delete(f);
 }
 
-/** Whether this idea's Go further ("<session>/<idea>") is on screen now:
- * the narrator invites the reader into it only then. */
-export const isFurtherOpen = (id: string) => furtherOpen.has(id);
+/** The Go furthers on screen now ("<session>/<idea>", one a line): the
+ * narrator invites the reader into one only while it is shown. */
+export function useFurtherOpen() {
+  return useSyncExternalStore(
+    onFurther,
+    () => [...furtherOpen].sort().join("\n"),
+    () => "",
+  );
+}
 
 /** Marks this idea's Go further as on screen while it is mounted. */
 function FurtherShown({ id }: { id: string }) {

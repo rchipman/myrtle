@@ -36,7 +36,7 @@ import { useFollowAlong } from "@/lib/prefs";
 import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
 import { voice, voiceIfMade } from "./narrator-voice";
-import { isFurtherOpen } from "./session-parts";
+import { useFurtherOpen } from "./session-parts";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
 
 /** The next stop to start by itself, kept for the move along the board. */
@@ -123,15 +123,25 @@ export function StopNarrator({
   const [heard, setHeard] = useState(false);
   const following = useFollowAlong();
 
-  const partsOf = (i: number) =>
-    unbreathed(
-      (script[stepIds[i]] ?? []).filter(
-        (p) =>
-          p.kind !== "clip" ||
-          ((!p.welcome || !onward) &&
-            (!p.mode || p.mode === (scholar ? "scholar" : "explorer"))),
-      ),
+  // the invitation into an idea's Go further, and its stop, only while that
+  // Go further is on screen (the card earned): until then the step ends
+  // before it, so nothing says it over the quiz (path-narration-go-further-pause)
+  const furtherOpen = useFurtherOpen().split("\n");
+  const partsOf = (i: number) => {
+    const all = (script[stepIds[i]] ?? []).filter(
+      (p) =>
+        p.kind !== "clip" ||
+        ((!p.welcome || !onward) &&
+          (!p.mode || p.mode === (scholar ? "scholar" : "explorer"))),
     );
+    const hidden = all.findIndex(
+      (p) =>
+        p.kind === "clip" &&
+        !!p.further &&
+        !furtherOpen.includes(`${session}/${p.further}`),
+    );
+    return unbreathed(hidden < 0 ? all : all.slice(0, hidden));
+  };
   const parts = partsOf(index);
 
   // a new step starts at its first part
@@ -336,28 +346,8 @@ export function StopNarrator({
     };
     // a stop for the reader (the reflect stop): the player waits for Play,
     // which goes on from the part after it
-    // the invitation into Go further, only while it is on screen (the card
-    // earned): a Scholar still answering is held here, and Play once the
-    // card is earned says it; else it and its stop are passed over
-    if (
-      p.kind === "clip" &&
-      p.further &&
-      !isFurtherOpen(`${session}/${p.further}`)
-    ) {
-      /* eslint-disable react-hooks/set-state-in-effect -- the page says whether it is shown */
-      if (scholar && flow?.wait) {
-        setPlaying(false);
-        return;
-      }
-      let k = part + 1;
-      while (parts[k]?.kind === "pause") k++;
-      intoRef.current = 0;
-      setInto(0);
-      setPart(k);
-      /* eslint-enable react-hooks/set-state-in-effect */
-      return;
-    }
     if (p.kind === "pause" && p.wait) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- the script says wait
       setPlaying(false);
       return;
     }
@@ -418,6 +408,21 @@ export function StopNarrator({
     const voiceEl = voiceIfMade();
     if (voiceEl) voiceEl.volume = Math.min(1, voiceLevel);
   }, [voiceLevel]);
+
+  // a Go further gone from the screen while its invitation was said (the
+  // quiz taken again): the voice stops at the step's end, and Play goes on
+  // from there once it is earned again
+  const shownParts = parts.length;
+  useEffect(() => {
+    if (part <= shownParts) return;
+    /* eslint-disable react-hooks/set-state-in-effect -- following the page */
+    setPlaying(false);
+    setPart(shownParts);
+    /* eslint-enable react-hooks/set-state-in-effect */
+    intoRef.current = 0;
+    // only when the parts shown change under it
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [shownParts]);
 
   // an idea's cards turn as its clip goes: card k for its share of the step
   const stepDone = lengths[index]
@@ -675,6 +680,14 @@ export function StopNarrator({
     return () => document.removeEventListener("toggle", onToggle, true);
   }, []);
 
+  /** To a part of this step, from its top. */
+  function restart(to: number) {
+    intoRef.current = 0;
+    setInto(0);
+    setPart(to);
+    setTake((n) => n + 1);
+  }
+
   // a part picked from the list: the voice starts at what reads that slide
   // (a reading's lead-in, else the step's start), so it never reads a slide
   // left behind
@@ -699,12 +712,6 @@ export function StopNarrator({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seek?.n]);
 
-  function restart(to: number) {
-    intoRef.current = 0;
-    setInto(0);
-    setPart(to);
-    setTake((n) => n + 1);
-  }
   // Back and On go by the parts that speak, never to a breath or a stop
   const said = (k: number) => !!parts[k] && parts[k].kind !== "pause";
   const saidBefore = (i: number) => {
