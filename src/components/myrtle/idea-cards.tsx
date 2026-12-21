@@ -264,26 +264,31 @@ export function IdeaCards({
             {picture}
             {/* flow-root: the quote and its divider sit beside the
                 medallion, never under it. */}
-            {/* on the Path's deck, marked while one of its passages is
-                read aloud (follow along: its refs, one per line) */}
-            <div
-              className={cn("mt-5 flow-root", paired && "now-verse")}
-              data-said={
-                paired
-                  ? [card.index, ...(card.also ?? [])]
-                      .map(
-                        (i) =>
-                          `verse:${(idea.quotes[i] as { ref: string }).ref}`,
-                      )
-                      .join("\n")
-                  : undefined
-              }
-            >
-              <QuoteStack
-                className="flow-root max-w-(--read-measure)"
-                quotes={[card.index, ...(card.also ?? [])].map(view)}
-              />
-            </div>
+            {(() => {
+              const shown = [card.index, ...(card.also ?? [])];
+              // on the Path's deck, each passage is marked while it is read
+              // aloud (follow along); a lone one on its block
+              const said = paired
+                ? shown.map(
+                    (i) => `verse:${(idea.quotes[i] as { ref: string }).ref}`,
+                  )
+                : undefined;
+              return (
+                <div
+                  className={cn(
+                    "mt-5 flow-root",
+                    said?.length === 1 && "now-verse",
+                  )}
+                  data-said={said?.length === 1 ? said[0] : undefined}
+                >
+                  <QuoteStack
+                    className="flow-root max-w-(--read-measure)"
+                    quotes={shown.map(view)}
+                    said={said && said.length > 1 ? said : undefined}
+                  />
+                </div>
+              );
+            })()}
           </>
         );
       }

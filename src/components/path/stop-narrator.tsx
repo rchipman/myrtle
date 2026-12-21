@@ -354,6 +354,10 @@ export function StopNarrator({
   // what is being read, and until when the reader's own scrolling holds still
   const spotRef = useRef<HTMLElement>(null);
   const handsOff = useRef(0);
+  const litRef = useRef<Lit | null>(null);
+  useEffect(() => {
+    litRef.current = lit;
+  });
   const target = useRef<{ step: number; want: number; reached: boolean }>(null);
   useEffect(() => {
     if (!playing || !stepIds[index]?.startsWith("read-")) return;
@@ -368,9 +372,18 @@ export function StopNarrator({
     else {
       aim.reached = true;
       // the card is fitted now: bring what is read into view
+      // (the lit block on this card, for an idea read across its cards)
       const spot = spotRef.current;
-      if (spot && Date.now() > handsOff.current)
-        requestAnimationFrame(() => keepInView(spot));
+      const onCard =
+        spot && cardOf(spot) !== flow.at
+          ? [
+              ...document.querySelectorAll<HTMLElement>(
+                "[data-said][data-now]",
+              ),
+            ].find((el) => cardOf(el) === flow.at)
+          : spot;
+      if (litRef.current && onCard && Date.now() > handsOff.current)
+        requestAnimationFrame(() => keepInView(onCard));
     }
   }, [playing, index, stepIds, flow, want, turn]);
 
@@ -387,19 +400,15 @@ export function StopNarrator({
       window.removeEventListener("keydown", hold);
     };
   }, []);
-  const litRef = useRef<Lit | null>(null);
-  useEffect(() => {
-    litRef.current = lit;
-  });
   useEffect(() => {
     unmark();
+    spotRef.current = null;
     const now = litRef.current;
     const step = document.getElementById(stepIds[index] ?? "");
     if (!now || !step) return;
-    // a block may stand for several passages, one per line
     const blocks = [
       ...step.querySelectorAll<HTMLElement>("[data-said]"),
-    ].filter((el) => el.dataset.said!.split("\n").includes(now.at));
+    ].filter((el) => el.dataset.said === now.at);
     let spot: HTMLElement | undefined;
     for (const block of blocks) {
       const verses =

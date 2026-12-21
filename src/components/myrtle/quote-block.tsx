@@ -176,8 +176,12 @@ export function QuoteStack({
   quotes,
   open = false,
   className,
+  said,
 }: {
   quotes: QuoteView[];
+  /** Each passage's follow-along target on a Path stop read aloud
+   * (data-said, stop-narrator.tsx), in the order of `quotes`. */
+  said?: string[];
   /** No closing rule: whatever holds it draws that line (a Disclosure). */
   open?: boolean;
   className?: string;
@@ -196,7 +200,9 @@ export function QuoteStack({
       {quotes.map((q, i) => (
         <div key={q.ref + i}>
           {i > 0 && <QuoteDivider />}
-          <Passage quote={q} />
+          <div className={said ? "now-verse" : undefined} data-said={said?.[i]}>
+            <Passage quote={q} />
+          </div>
         </div>
       ))}
     </figure>

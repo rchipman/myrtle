@@ -48,6 +48,19 @@ describe("follow along targets (path-narration-follow-along)", () => {
     expect(ats).toContain("verse:1Cor 5:7");
   });
 
+  it("targets only the quotes the deck shows: an idea's verses, not its quotes", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "in-the-beginning",
+      arcEnds: false,
+      last: false,
+      ideas: [{ id: "good-world", verses: ["Gen 1:1"], quotes: ["Gen 1:1-3"] }],
+    });
+    const window = verses(script?.["read-1"], "Gen 1:1-3");
+    expect(window?.at).toBe("verse:Gen 1:1");
+    expect(window?.times?.every((t) => t.at === undefined)).toBe(true);
+  });
+
   it("names the opening, the bridges and the question", () => {
     const script = stopScript({
       path: "whole-story",

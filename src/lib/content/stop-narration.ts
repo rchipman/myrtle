@@ -166,8 +166,9 @@ export function stopScript({
       shown.set(ref, [seeRef]);
       continue;
     }
+    // as the deck shows them: an idea's own verses, else its quote cards
     const quoted = (k: (typeof ideas)[number]) =>
-      [...(k.verses ?? []), ...(k.quotes ?? [])].filter((v) =>
+      (k.verses?.length ? k.verses : (k.quotes ?? [])).filter((v) =>
         ranges([v]).some((x) => overlaps(r, x)),
       );
     const i = ideas.findIndex((k) => quoted(k).length > 0);
