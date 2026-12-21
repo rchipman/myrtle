@@ -146,7 +146,7 @@ function Painting({
       <OutsidePicture
         img={img}
         sizes={SIZES(shape)}
-        aspect={cn(ASPECT[shape], "rounded-lg")}
+        aspect={cn(ASPECT[shape], "rounded-lg bg-surface-sunken")}
         preload={preload}
       />
     );
@@ -181,9 +181,8 @@ function Painting({
 export function DiveArtCredit({ art }: { art: DiveArt }) {
   if (!art.image) return null;
   const credit = <PictureCredit img={art.image} />;
-  return art.scene || art.sketch ? (
-    <span data-ai-art-alt>{credit}</span>
-  ) : (
-    credit
-  );
+  // the same test as DiveArtFigure: a scene not (or no longer) approved
+  // leaves the painting showing, credited
+  const mine = (art.scene && getScene(art.scene)) || art.sketch;
+  return mine ? <span data-ai-art-alt>{credit}</span> : credit;
 }
