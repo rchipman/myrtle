@@ -419,19 +419,20 @@ export function StopNarrator({
   // quiz taken again): the voice stops at the step's end, and Play goes on
   // from there once it is earned again
   const shownParts = parts.length;
-  const shownBefore = useRef(shownParts);
+  const shownBefore = useRef({ index, n: shownParts });
   useEffect(() => {
     const was = shownBefore.current;
-    shownBefore.current = shownParts;
-    // fewer parts than before, and the player was among those gone
-    if (shownParts >= was || part < shownParts) return;
+    shownBefore.current = { index, n: shownParts };
+    // fewer parts than before in this same step, and the player was among
+    // those gone (a new step's count is no loss)
+    if (was.index !== index || shownParts >= was.n || part < shownParts) return;
     setPlaying(false);
     setPart(shownParts);
     setInto(0);
     intoRef.current = 0;
     // only when the parts shown change under it
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shownParts]);
+  }, [shownParts, index]);
 
   // an idea's cards turn as its clip goes: card k for its share of the step
   const stepDone = lengths[index]

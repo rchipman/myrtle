@@ -55,3 +55,39 @@ test("a breath between the narrator's clips, 390", async ({ page }) => {
   expect(gap).toBeGreaterThanOrEqual(550);
   expect(gap).toBeLessThan(1200);
 });
+
+test("an Explorer is read on through a checkpoint not yet answered", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.addInitScript(() => {
+    const heard: string[] = [];
+    (window as unknown as { __heard: string[] }).__heard = heard;
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      // every voice fast, the readings too
+      this.playbackRate = 16;
+      this.addEventListener("playing", () => {
+        this.playbackRate = 16;
+        heard.push(this.src.split("/").pop()!);
+      });
+      return play.call(this);
+    };
+  });
+  await page.goto("/path/in-the-beginning#read-1");
+  await page.waitForTimeout(1500);
+  await page.locator('[data-listen] button[aria-label="Play"]').click();
+  // the second idea's clip: past Check 1 without a tap
+  await expect
+    .poll(
+      () =>
+        page.evaluate(() =>
+          (window as unknown as { __heard: string[] }).__heard.some((f) =>
+            f.includes("garden-and-the-choice"),
+          ),
+        ),
+      { timeout: 90_000 },
+    )
+    .toBe(true);
+  expect(new URL(page.url()).hash).toBe("#read-2");
+});
