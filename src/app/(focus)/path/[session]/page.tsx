@@ -43,6 +43,7 @@ import {
 import { SceneVignette } from "@/components/myrtle/scene";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { isWorkQuote } from "@/lib/content/schema";
 import { ideaCardArt } from "@/lib/card-art";
 import { cardVerse, ideaCheckItems, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
@@ -788,6 +789,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       id: k.id,
       verses: k.verses,
       whereToRead: k.whereToRead,
+      quotes: k.quotes.flatMap((q) =>
+        !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
+      ),
     })),
     seeRef: session.seeIt?.ref,
   });

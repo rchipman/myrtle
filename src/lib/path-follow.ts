@@ -17,10 +17,12 @@ export function litAt(
   if (!part || part.kind === "pause" || !part.at) return null;
   if (part.kind === "clip" || !part.times?.length) return { at: part.at };
   // the last verse begun by now; before the first, the first
+  // the last verse begun by now (before the first, the first), on the quote
+  // that shows it
   const now = part.start + Math.max(0, into);
-  let verse = part.times[0].v;
-  for (const t of part.times) if (t.start <= now) verse = t.v;
-  return { at: part.at, verse };
+  let at = part.times[0];
+  for (const t of part.times) if (t.start <= now) at = t;
+  return { at: at.at ?? part.at, verse: at.v };
 }
 
 /** The same lit part, as one string, to tell when it changes. */

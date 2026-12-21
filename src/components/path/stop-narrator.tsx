@@ -323,15 +323,37 @@ export function StopNarrator({
   const lit = following && heard ? litAt(parts[part], into) : null;
   const litOn = lit ? `${index}|${litKey(lit)}` : "";
   const litBlock = lit ? `${index}|${lit.at}` : "";
-  const [litCard, setLitCard] = useState<{ on: string; card: number }>();
+  // where the lit block sits in the deck: its card, or for the idea read
+  // across its cards, each card's share of the clip by its words
+  const [place, setPlace] = useState<{
+    on: string;
+    card: number;
+    shares?: Array<{ card: number; upTo: number }>;
+  }>();
+  const here = place?.on === litBlock ? place : undefined;
+  const p = parts[part];
+  const byTime = Math.min(cards - 1, Math.floor(stepDone * cards));
   const want =
     cards < 2
       ? -1
-      : lit?.at.startsWith("verse:")
-        ? litCard?.on === litBlock
-          ? Math.min(cards - 1, litCard.card)
-          : -1
-        : Math.min(cards - 1, Math.floor(stepDone * cards));
+      : !lit
+        ? byTime
+        : !here
+          ? -1
+          : here.shares && p?.kind === "clip"
+            ? Math.min(
+                cards - 1,
+                (
+                  here.shares.find((s) => into / p.ms < s.upTo) ??
+                  here.shares.at(-1)!
+                ).card,
+              )
+            : here.card >= 0
+              ? Math.min(cards - 1, here.card)
+              : byTime;
+  // what is being read, and until when the reader's own scrolling holds still
+  const spotRef = useRef<HTMLElement>(null);
+  const handsOff = useRef(0);
   const target = useRef<{ step: number; want: number; reached: boolean }>(null);
   useEffect(() => {
     if (!playing || !stepIds[index]?.startsWith("read-")) return;
@@ -343,11 +365,16 @@ export function StopNarrator({
     if (aim.reached) return;
     if (flow.at < want && flow.more) turn(1);
     else if (flow.at > want && flow.back) turn(-1);
-    else aim.reached = true;
+    else {
+      aim.reached = true;
+      // the card is fitted now: bring what is read into view
+      const spot = spotRef.current;
+      if (spot && Date.now() > handsOff.current)
+        requestAnimationFrame(() => keepInView(spot));
+    }
   }, [playing, index, stepIds, flow, want, turn]);
 
   // follow along: mark what is being read, and keep it in view
-  const handsOff = useRef(0);
   useEffect(() => {
     const hold = () => (handsOff.current = Date.now() + HANDS_OFF_MS);
     const opts = { passive: true } as const;
@@ -369,11 +396,10 @@ export function StopNarrator({
     const now = litRef.current;
     const step = document.getElementById(stepIds[index] ?? "");
     if (!now || !step) return;
+    // a block may stand for several passages, one per line
     const blocks = [
-      ...step.querySelectorAll<HTMLElement>(
-        `[data-said="${CSS.escape(now.at)}"]`,
-      ),
-    ];
+      ...step.querySelectorAll<HTMLElement>("[data-said]"),
+    ].filter((el) => el.dataset.said!.split("\n").includes(now.at));
     let spot: HTMLElement | undefined;
     for (const block of blocks) {
       const verses =
@@ -389,17 +415,35 @@ export function StopNarrator({
       // a passage folded away opens to show it
       const fold = block.querySelector("details");
       if (fold && !fold.open) fold.open = true;
-      spot ??= verses[0] ?? block;
+      // the verse shown (the other translation's is hidden)
+      spot ??= verses.find((v) => v.getClientRects().length) ?? block;
     }
-    // one block, in a deck: turn to its card
+    spotRef.current = spot ?? null;
+    // in a deck: turn to its card; an idea's words, card by card
     const card = blocks.length === 1 ? cardOf(blocks[0]) : -1;
-    setLitCard({ on: litBlock, card });
+    const sizes = blocks.map((b) => b.textContent?.length ?? 0);
+    const total = sizes.reduce((a, b) => a + b, 0);
+    let upTo = 0;
+    const shares =
+      blocks.length > 1 && total && blocks.every((b) => cardOf(b) >= 0)
+        ? blocks.map((b, i) => ({
+            card: cardOf(b),
+            upTo: (upTo += sizes[i] / total),
+          }))
+        : undefined;
+    setPlace({ on: litBlock, card, shares });
     if (spot && playing && Date.now() > handsOff.current) keepInView(spot);
     // marks follow what is read; a pause keeps them, a new step or part moves them
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [litOn]);
   // off, or leaving the stop: no marks left behind
-  useEffect(() => () => unmark(), []);
+  useEffect(
+    () => () => {
+      spotRef.current = null;
+      unmark();
+    },
+    [],
+  );
 
   function restart(to: number) {
     intoRef.current = 0;
@@ -489,7 +533,7 @@ const WORDS = "follow-words";
  */
 function inlineWash(block: HTMLElement) {
   if (
-    !block.closest(".idea-card") ||
+    !block.matches(".idea-card .prose-myrtle") ||
     !("highlights" in CSS) ||
     /CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)
   )

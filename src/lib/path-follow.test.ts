@@ -49,6 +49,17 @@ describe("litAt", () => {
     });
   });
 
+  it("moves to the next card's quote for a window read across two", () => {
+    const split = {
+      ...window,
+      times: window.times!.map((t) =>
+        t.v > 1 ? { ...t, at: "verse:Gen 1:2-3" as const } : t,
+      ),
+    };
+    expect(litAt(split, 0)).toEqual({ at: "verse:Gen 1:1-3", verse: 1 });
+    expect(litAt(split, 6000)).toEqual({ at: "verse:Gen 1:2-3", verse: 2 });
+  });
+
   it("lights nothing for a pause, a part with no block, or no part", () => {
     expect(litAt({ kind: "pause", ms: 4000 }, 100)).toBeNull();
     expect(litAt({ ...clip, at: undefined }, 100)).toBeNull();
