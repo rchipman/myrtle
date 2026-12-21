@@ -64,7 +64,9 @@ export function readLedger(file = LEDGER) {
  * A run's line, from what the voicing script saw. `clips` is one entry a
  * clip it got back: { key, sec (audio returned), keptSec (null when not
  * kept), hash (of what was kept), refused (why, or null), noAudio }. `replaced` is each published
- * clip it saved over: { key, sec, why }.
+ * clip it saved over: { key, sec, why }. `recut` is each clip a fetch of a
+ * batch already in the ledger saved again, paid for by that batch's line:
+ * { key, keptSec, hash }.
  */
 export function runLine({
   date = new Date().toISOString(),
@@ -76,6 +78,7 @@ export function runLine({
   asked,
   clips,
   replaced = [],
+  recut = [],
   inTokens = null,
   source,
 }) {
@@ -92,7 +95,11 @@ export function runLine({
     asked,
     returned: clips.filter((c) => !c.noAudio).length,
     saved: kept.length,
-    refused: refused.map((c) => ({ key: c.key, why: c.refused })),
+    refused: refused.map((c) => ({
+      key: c.key,
+      why: c.refused,
+      sec: round(c.sec ?? 0, 2),
+    })),
     noAudio: clips.filter((c) => c.noAudio).map((c) => c.key),
     audioSec: round(audioSec, 1),
     keptSec: round(
@@ -112,6 +119,11 @@ export function runLine({
     inTokens,
     usd: usd(audioSec),
     replaced: replaced.map((r) => ({ ...r, sec: round(r.sec, 1) })),
+    ...(recut.length && {
+      recut: Object.fromEntries(
+        recut.map((c) => [c.key, [round(c.keptSec, 2), c.hash ?? null]]),
+      ),
+    }),
     source,
   };
 }
@@ -137,7 +149,9 @@ export const replacedWhy = (oldText, newText, because) =>
  * was published (the spoken lead, the silences, the static). `live(path,
  * key, hash)` gives a clip's length as published now, or null when that
  * clip is gone (liveSec reads the manifests); a replaced clip's length is
- * the one its replacing run saw.
+ * the one its replacing run saw. A re-cut (a batch fetched again) costs
+ * nothing: it gives the clip it re-saved its new length, or, where the
+ * first fetch refused or never shaped it, moves it from refused to kept.
  */
 /**
  * @param {any[]} lines
@@ -163,6 +177,8 @@ export function totals(lines, live = () => null) {
   // every clip kept: its groups and its length as published
   const made = [];
   const current = new Map();
+  // refused clips, by path and key, so a re-cut can take one back
+  const refusedNow = new Map();
   for (const l of lines) {
     const groups = [
       all,
@@ -170,7 +186,8 @@ export function totals(lines, live = () => null) {
       (byItem[l.item] ??= blank()),
     ];
     for (const g of groups) {
-      g.runs++;
+      // a re-cut alone is not a run: nothing was voiced
+      if (l.returned || !l.recut) g.runs++;
       g.clips += l.returned;
       g.saved += l.saved;
       g.refused += l.refused.length;
@@ -190,7 +207,30 @@ export function totals(lines, live = () => null) {
         g.replacedSec += r.sec;
       }
     }
+    for (const [key, [sec, hash]] of Object.entries(l.recut ?? {})) {
+      const id = `${l.path}|${key}`;
+      const now = live(l.path, key, hash) ?? sec;
+      const was = refusedNow.get(id);
+      if (was) {
+        refusedNow.delete(id);
+        for (const g of was.groups) {
+          g.refused--;
+          g.refusedSec -= was.sec;
+          g.saved++;
+        }
+        const clip = { item: was.item, groups: was.groups, sec: now };
+        made.push(clip);
+        current.set(id, clip);
+      } else if (current.has(id)) current.get(id).sec = now;
+    }
+    for (const r of l.refused)
+      refusedNow.set(`${l.path}|${r.key}`, {
+        item: l.item,
+        groups,
+        sec: r.sec ?? 0,
+      });
     for (const [key, [sec, hash]] of Object.entries(l.kept ?? {})) {
+      refusedNow.delete(`${l.path}|${key}`);
       const clip = {
         item: l.item,
         groups,
@@ -390,7 +430,7 @@ export function section(lines, t = totals(lines)) {
   return [
     `Updated ${new Date().toISOString().slice(0, 10)} from ${LEDGER} (${lines.length} runs, ${a.estimates} of them estimated from git history).`,
     "",
-    `**Spent ${money(a.spentUsd)}** on ${min(a.spentSec)} of audio. Kept ${min(a.keptSec)} (${pct(a.keptShare)}); thrown away ${min(a.thrownSec)} (${money(a.thrownUsd)}): ${a.refused} clips refused as too long (${min(a.refusedSec)}) and ${a.replaced} replaced by a later voicing (${min(a.replacedSec)}); trimmed off kept clips (the spoken lead, silences, the static) ${min(a.trimmedSec)}.`,
+    `**Spent ${money(a.spentUsd)}** on ${min(a.spentSec)} of audio. Kept ${min(a.keptSec)} (${pct(a.keptShare)}); thrown away ${min(a.thrownSec)} (${money(a.thrownUsd)}): ${a.refused} clips refused (too long, or never shaped: ${min(a.refusedSec)}) and ${a.replaced} replaced by a later voicing (${min(a.replacedSec)}); trimmed off kept clips (the spoken lead, silences, the static) ${min(a.trimmedSec)}.`,
     "",
     "Estimated runs (from before the ledger) assume each clip ran a second longer than kept, for its spoken lead, and record no refusals, which were never written down.",
     "",
