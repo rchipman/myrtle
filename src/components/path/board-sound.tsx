@@ -151,6 +151,9 @@ export function useBoardSound(
   // held, a board not yet begun is still the widget's to play
   const claimed = !deck && !!label && (started || held);
   const hasBeds = !!(sound?.music || sound?.scene);
+  // under a hold it claims paused: a board shown again still `started`
+  // (its hold effect's setStarted(false) not yet in) never ends the hold
+  const on = started && !held;
   useEffect(() => {
     if (!claimed && !player.current) return;
     if (!player.current) {
@@ -164,11 +167,11 @@ export function useBoardSound(
         },
       };
       player.current = p;
-      soundCtl.claimBeds(p, started);
+      soundCtl.claimBeds(p, on);
     }
     player.current.label = label ?? "";
-    soundCtl.bedsPlaying(player.current, started && hasBeds);
-  }, [claimed, label, started, hasBeds]);
+    soundCtl.bedsPlaying(player.current, on && hasBeds);
+  }, [claimed, label, on, hasBeds]);
   // Next keeps a board it leaves mounted but hidden, running this cleanup
   // as it hides and the claim above again as it shows: the player is
   // forgotten here, so a board shown again claims the widget afresh

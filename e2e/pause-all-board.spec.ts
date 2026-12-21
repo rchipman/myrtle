@@ -33,12 +33,20 @@ const bedsPlaying = (page: Page) =>
   );
 
 for (const width of [1280, 390]) {
-  for (const way of ["back", "fresh"] as const) {
+  // back: to the board it came from, silent or playing; fresh: a new board
+  for (const way of ["back", "playing", "fresh"] as const) {
     test(`board after Pause all, ${way}, ${width}`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
       await track(page);
-      if (way === "back") {
+      if (way !== "fresh") {
         await page.goto("/path");
+        if (way === "playing") {
+          // a move along the road starts the board's beds
+          await page.getByRole("button", { name: "Next stop" }).click();
+          await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
+          // stop 2 is locked: back to stop 1, playing on
+          await page.getByRole("button", { name: "Previous stop" }).click();
+        }
         await page.getByRole("link", { name: /Walk the path/ }).click();
         await page.waitForURL(/\/path\/in-the-beginning/);
       } else {
@@ -60,6 +68,11 @@ for (const width of [1280, 390]) {
       await expect(play).toBeVisible();
       await page.waitForTimeout(1500);
       expect(await bedsPlaying(page)).toEqual([]);
+      // a move along the road leaves the hold alone
+      await page.getByRole("button", { name: "Next stop" }).click();
+      await page.waitForTimeout(1500);
+      expect(await bedsPlaying(page)).toEqual([]);
+      await expect(play).toBeVisible();
 
       await play.click();
       await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
