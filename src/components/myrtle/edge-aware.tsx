@@ -106,16 +106,38 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         // changes while open (ChapterSheet's book list) keeps growing
         pop.style.maxHeight = `${Math.min(cap, at.room)}px`;
       };
-      fit();
       // refit as the content changes, for a sheet opened upward
       const ro = new ResizeObserver(() => fit());
       ro.observe(pop);
+      // and as what it keeps clear of comes, goes, moves or grows (a caption
+      // rising in, a longer one)
+      const watch = () => {
+        fit();
+        if (clear)
+          for (const el of document.querySelectorAll<HTMLElement>(clear))
+            ro.observe(el);
+      };
+      const mo = new MutationObserver(watch);
+      if (clear)
+        mo.observe(document.body, {
+          subtree: true,
+          attributes: true,
+          attributeFilter: ["data-shown"],
+        });
+      watch();
       addEventListener("resize", fit);
       addEventListener("scroll", fit, true);
+      if (clear) {
+        addEventListener("animationend", watch, true);
+        addEventListener("transitionend", watch, true);
+      }
       live.set(pop, () => {
         ro.disconnect();
+        mo.disconnect();
         removeEventListener("resize", fit);
         removeEventListener("scroll", fit, true);
+        removeEventListener("animationend", watch, true);
+        removeEventListener("transitionend", watch, true);
       });
     };
     document.addEventListener("toggle", onToggle, true);

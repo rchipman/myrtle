@@ -503,17 +503,17 @@ export function StopNarrator({
   }, [litOn]);
   // word by word (path-narration-word-light): the word being said, lit on
   // each frame from the voice's own clock, as the reader lights its words;
-  // paused, the word stays lit
+  // paused, the word stays lit, and is lit once from where the voice stands
+  // when the marks are laid again (Follow along turned back on)
   useEffect(() => {
-    if (!playing || !following || !heard) return;
+    if (!following || !heard) return;
     const p = parts[part];
     if (!p || p.kind === "pause") return;
     const el = voice();
     let shown: Range | undefined;
     let line = -1;
     let id = 0;
-    const frame = () => {
-      id = requestAnimationFrame(frame);
+    const paint = () => {
       const map = wordsOn.current;
       if (map?.on !== litOn) return;
       const ms = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
@@ -527,7 +527,7 @@ export function StopNarrator({
       shown = range;
       lightWord(range);
       // keep the word in view as its line moves, unless the reader scrolls
-      if (!range || Date.now() <= handsOff.current) return;
+      if (!range || !playing || Date.now() <= handsOff.current) return;
       const r = range.getBoundingClientRect();
       const top = Math.round(r.top + window.scrollY);
       if (Math.abs(top - line) <= r.height / 2) return;
@@ -535,7 +535,11 @@ export function StopNarrator({
       const host = range.startContainer.parentElement;
       if (host) keepInView(host, r);
     };
-    id = requestAnimationFrame(frame);
+    const frame = () => {
+      id = requestAnimationFrame(frame);
+      paint();
+    };
+    id = requestAnimationFrame(playing ? frame : paint);
     return () => cancelAnimationFrame(id);
     // the part being played and what it marks; the parts list is this render's
     // eslint-disable-next-line react-hooks/exhaustive-deps
