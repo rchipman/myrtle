@@ -23,6 +23,7 @@ import { glossaryKey } from "@/lib/glossary";
 import {
   IdeaCards,
   IdeaFurther,
+  hasFurther,
   verseView,
 } from "@/components/myrtle/idea-cards";
 import { Fragment, type ReactNode } from "react";
@@ -446,6 +447,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       quotes: k.quotes.flatMap((q) =>
         !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
       ),
+      further: hasFurther(k),
     })),
     seeRef: session.seeIt?.ref,
   });

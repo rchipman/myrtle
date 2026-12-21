@@ -11,7 +11,11 @@
  *   by a line saying what it is).
  * - Read: the idea itself, then each verse it leads into, lead-in first.
  * - Checkpoint: the Explorer hears the recap and plays on; the Scholar hears
- *   the quiz's opening and the player waits for the answers.
+ *   the quiz's opening and the player waits for the answers. Then, where
+ *   the idea has a Go further and its invitation is voiced, the narrator
+ *   says what the passage holds and waits for Play
+ *   (path-narration-go-further-pause); the player says it only while that
+ *   Go further is on screen (the card earned).
  * - See it: the place's verse, when a lead-in names it.
  * - Reflect: the bridge out, the path's lesson at its end, the question and
  *   a moment to think, an arc's award where the arc ends, the hand-off.
@@ -45,6 +49,8 @@ export type Said =
   | "bridge-after"
   | "lesson"
   | "reflect"
+  /** An idea's Go further, on its checkpoint once the card is earned. */
+  | "further"
   | `verse:${string}`
   /** A reading's lead-in, printed on the reading's slide (mock B). */
   | `lead:${string}`;
@@ -71,6 +77,9 @@ export type NarrationPart =
       welcome?: true;
       /** Only in this reader mode. */
       mode?: "explorer" | "scholar";
+      /** The invitation into this idea's Go further: said only while it is
+       * on screen, then the player waits for Play. */
+      further?: string;
     }
   | {
       kind: "verses";
@@ -195,6 +204,8 @@ export function stopScript({
     whereToRead?: string[];
     /** The scripture its quote cards show. */
     quotes?: string[];
+    /** It has a Go further (hasFurther). */
+    further?: boolean;
   }>;
   seeRef?: string;
 }): StopScript | undefined {
@@ -350,8 +361,17 @@ export function stopScript({
     ];
     // the Scholar's opening at the first checkpoint, then the questions
     // wait for answers
-    script[`check-${i + 1}`] =
-      i === 0 ? say("quizintro", { mode: "scholar" }) : [];
+    // then the invitation into Go further, and a stop for the reader
+    const further = k.further
+      ? clip(`_further/${k.id}`, { at: "further", further: k.id })
+      : [];
+    script[`check-${i + 1}`] = [
+      ...(i === 0 ? say("quizintro", { mode: "scholar" }) : []),
+      ...further,
+      ...(further.length
+        ? [{ kind: "pause" as const, ms: 0, wait: true as const }]
+        : []),
+    ];
   });
   for (const step of Object.keys(script)) script[step] = breathe(script[step]);
   return script;

@@ -36,6 +36,7 @@ import { useFollowAlong } from "@/lib/prefs";
 import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
 import { voice, voiceIfMade } from "./narrator-voice";
+import { isFurtherOpen } from "./session-parts";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
 
 /** The next stop to start by itself, kept for the move along the board. */
@@ -335,8 +336,28 @@ export function StopNarrator({
     };
     // a stop for the reader (the reflect stop): the player waits for Play,
     // which goes on from the part after it
+    // the invitation into Go further, only while it is on screen (the card
+    // earned): a Scholar still answering is held here, and Play once the
+    // card is earned says it; else it and its stop are passed over
+    if (
+      p.kind === "clip" &&
+      p.further &&
+      !isFurtherOpen(`${session}/${p.further}`)
+    ) {
+      /* eslint-disable react-hooks/set-state-in-effect -- the page says whether it is shown */
+      if (scholar && flow?.wait) {
+        setPlaying(false);
+        return;
+      }
+      let k = part + 1;
+      while (parts[k]?.kind === "pause") k++;
+      intoRef.current = 0;
+      setInto(0);
+      setPart(k);
+      /* eslint-enable react-hooks/set-state-in-effect */
+      return;
+    }
     if (p.kind === "pause" && p.wait) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect -- the script says wait
       setPlaying(false);
       return;
     }

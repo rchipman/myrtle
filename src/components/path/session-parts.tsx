@@ -87,6 +87,10 @@ function onFurther(f: () => void) {
   return () => void furtherSubs.delete(f);
 }
 
+/** Whether this idea's Go further ("<session>/<idea>") is on screen now:
+ * the narrator invites the reader into it only then. */
+export const isFurtherOpen = (id: string) => furtherOpen.has(id);
+
 /** Marks this idea's Go further as on screen while it is mounted. */
 function FurtherShown({ id }: { id: string }) {
   useEffect(() => {
@@ -340,7 +344,12 @@ function CheckpointDone({
           <CollectibleCard face={face} collected={false} heading="h4" />
         )}
         {earned && <FurtherShown id={`${session}/${idea}`} />}
-        {earned && further && <div className="pt-(--space-4)">{further}</div>}
+        {earned && further && (
+          // the narrator's invitation reads here (path-narration-go-further-pause)
+          <div className="pt-(--space-4)" data-said="further">
+            {further}
+          </div>
+        )}
       </div>
     </>
   );

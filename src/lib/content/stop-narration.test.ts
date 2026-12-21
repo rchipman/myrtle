@@ -33,6 +33,10 @@ vi.mock("node:fs", async (real) => {
           key: "abrahams-call/reflect-stop",
           text: "Take a moment with that. When you're ready, press play.",
         },
+        {
+          key: "_further/leave-your-country",
+          text: "Go further here. Genesis 12 tells the whole call. Press play when you're ready.",
+        },
       ])
         w[key] ??= [...t.matchAll(/[\p{L}\p{N}]+/gu)].map((x, i) => [
           x.index,
@@ -65,6 +69,13 @@ vi.mock("node:fs", async (real) => {
       hash: "x",
       ms: 6000,
       text: "Take a moment with that. When you're ready, press play.",
+    };
+    // so is the invitation into an idea's Go further: one here
+    m["_further/leave-your-country"] ??= {
+      src: "/audio/paths/whole-story/_further--leave-your-country.mp3",
+      hash: "x",
+      ms: 9000,
+      text: "Go further here. Genesis 12 tells the whole call. Press play when you're ready.",
     };
     // the recap is voiced in whole-story-one-script's run
     m["abrahams-call/recap"] ??= {
@@ -491,5 +502,48 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
       kind: "clip",
       src: expect.stringMatching(/--handoff\.mp3$/),
     });
+  });
+});
+
+describe("the invitation into Go further (path-narration-go-further-pause)", () => {
+  const script = (further: boolean) =>
+    stopScript({
+      path: "whole-story",
+      stop: "abrahams-call",
+      arcEnds: false,
+      last: false,
+      ideas: [
+        { id: "leave-your-country", further },
+        { id: "binding-of-isaac", further: true },
+      ],
+    })!;
+
+  it("comes after the checkpoint, reads at Go further, then waits for Play", () => {
+    const check = script(true)["check-1"];
+    const at = check.findIndex((p) => p.kind === "clip" && p.further);
+    expect(at).toBeGreaterThan(0);
+    // the Scholar's opening of the quiz first, a breath between
+    expect(check.slice(0, at).some((p) => p.kind === "clip")).toBe(true);
+    expect(check[at]).toMatchObject({
+      kind: "clip",
+      further: "leave-your-country",
+      at: "further",
+      caption: true,
+    });
+    expect(check[at + 1]).toMatchObject({ kind: "pause", wait: true });
+    expect(check.at(-1)).toMatchObject({ kind: "pause", wait: true });
+  });
+
+  it("not for an idea with no Go further, nor one whose invitation isn't voiced", () => {
+    expect(
+      script(false)["check-1"].some((p) => p.kind === "clip" && p.further),
+    ).toBe(false);
+    // binding-of-isaac has a Go further but no voiced invitation yet
+    expect(
+      script(true)["check-2"].some(
+        (p) =>
+          (p.kind === "clip" && p.further) || (p.kind === "pause" && p.wait),
+      ),
+    ).toBe(false);
   });
 });
