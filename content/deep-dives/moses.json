@@ -64,7 +64,16 @@
       "question": "What do Egypt's records and the desert say, and what do they leave unsaid?",
       "bridge": "The evidence fixes a people called Israel in Canaan by about 1208 BC and leaves the rest disputed. The next sitting turns from what can be dug up to what Jews, Christians and Muslims have heard in the story.",
       "hero": {
-        "brief": "The granite Merneptah Stele standing in a museum gallery, rows of hieroglyphs under a curved top showing the king before the god Amun."
+        "brief": "The granite Merneptah Stele standing in a museum gallery, rows of hieroglyphs under a curved top showing the king before the god Amun.",
+        "image": {
+          "src": "/art/dives/moses/sittings-1-hero.webp",
+          "alt": "The curved top of the granite Merneptah Stele in a museum gallery, with the king shown before the god Amun above rows of hieroglyphs.",
+          "title": "Merneptah Stele (Israel Stele), top of the reverse side. Egyptian Museum, Cairo",
+          "credit": "Photo: Onceinawhile, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merneptah_Stele_2022_(reverse_side,_top).jpg",
+          "focus": [0.5, 0.4],
+          "status": "draft"
+        }
       },
       "sections": ["world-egypt", "world-dating", "world-sinai"]
     },
@@ -225,6 +234,24 @@
           "after": 4,
           "text": "I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’",
           "by": "God to Moses, Exodus 3:14"
+        },
+        {
+          "kind": "figure",
+          "after": 5,
+          "layout": "wide",
+          "caption": "Nicolas Froment painted Moses at the burning bush in 1475. In his version the bush holds Mary and the child, a Christian way of reading the scene from Exodus 3.",
+          "art": {
+            "brief": "A 15th-century altarpiece of Moses and the burning bush, with the Virgin and Child set in the flames.",
+            "image": {
+              "src": "/art/dives/moses/sections-0.webp",
+              "alt": "A 15th-century triptych in which Moses kneels before a bush burning with flame, tending his flock, with the Virgin and Child in the bush and figures on the side panels.",
+              "title": "Nicolas Froment, Triptych of the Burning Bush, 1475 to 1476. Cathedral of Saint-Sauveur, Aix-en-Provence",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicola_Froment,_Triptych_of_the_Burning_Bush,_1475,_Aix-en-Provence,_Church_Saint-Sauveur.jpg",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
+          }
         }
       ],
       "claims": [
@@ -497,6 +524,34 @@
           "by": "Israel at Sinai, Exodus 24:7"
         },
         {
+          "kind": "figure",
+          "after": 3,
+          "layout": "wide",
+          "caption": "Nicolas Poussin, 1630s. The camp dances round the calf Aaron made, while Moses is still on the mountain with the tablets. The story is in Exodus 32.",
+          "art": {
+            "brief": "Israelites dancing and bowing around the golden calf while Moses is still up the mountain.",
+            "image": {
+              "src": "/art/dives/moses/poussin-golden-calf.webp",
+              "alt": "Israelites dancing, feasting and kneeling around a golden calf on a pedestal in a rocky landscape, Moses and the mountain far behind.",
+              "title": "Nicolas Poussin, The Adoration of the Golden Calf, about 1633 to 1634. National Gallery, London",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L'Adoration_du_Veau_d'or.jpg",
+              "status": "draft",
+              "focus": [0.5, 0.5],
+              "nudity": true,
+              "swap": {
+                "src": "/art/dives/moses/poussin-golden-calf-swap.webp",
+                "alt": "Detail of Poussin's painting: Moses comes down the mountain holding up the tablets as the golden calf stands garlanded on its altar.",
+                "title": "Nicolas Poussin, The Adoration of the Golden Calf, about 1633 to 1634. National Gallery, London",
+                "credit": "Public domain",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L'Adoration_du_Veau_d'or.jpg",
+                "status": "draft",
+                "focus": [0.5, 0.5]
+              }
+            }
+          }
+        },
+        {
           "kind": "fact",
           "after": 4,
           "title": "Words that are quoted back",
@@ -641,6 +696,24 @@
             "maimonides-eight-chapters-4",
             "wikipedia-massah-and-meribah"
           ]
+        },
+        {
+          "kind": "figure",
+          "after": 6,
+          "layout": "wide",
+          "caption": "The view from Mount Nebo in Jordan, looking west over the Jordan Valley. Deuteronomy 34 puts Moses here, shown the whole land he would not enter.",
+          "art": {
+            "brief": "The view west from Mount Nebo over the Jordan Valley toward the hills of Canaan.",
+            "image": {
+              "src": "/art/dives/moses/sections-3.webp",
+              "alt": "A wide hazy view west from the ridge of Mount Nebo across the Jordan Valley and the hills beyond.",
+              "title": "View from Mount Nebo over the Jordan Valley, Jordan",
+              "credit": "Photo: Middle East Minorities, CC BY 4.0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Mount_Nebo_over_the_Jordan_Valley,_Jordan,_2018.jpg",
+              "focus": [0.5, 0.55],
+              "status": "draft"
+            }
+          }
         }
       ],
       "claims": [
@@ -781,7 +854,16 @@
           "after": 4,
           "layout": "wide",
           "art": {
-            "brief": "Photo or line drawing of the brickmaking scene from the tomb of Rekhmire at Thebes: foreign workers drawing water, molding mud bricks and carrying them, with an overseer holding a rod."
+            "brief": "Photo or line drawing of the brickmaking scene from the tomb of Rekhmire at Thebes: foreign workers drawing water, molding mud bricks and carrying them, with an overseer holding a rod.",
+            "image": {
+              "src": "/art/dives/moses/sections-4-inserts-1.webp",
+              "alt": "Painted scene of workers drawing water, shaping mud bricks and carrying them under the eye of an overseer.",
+              "title": "Nina de Garis Davies, facsimile of the brickmaking scene in the Tomb of Rekhmire (TT 100), Thebes, copy of a wall painting of about 1479 to 1425 BC. Metropolitan Museum of Art, New York",
+              "credit": "CC0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brickmakers,_Tomb_of_Rekhmire_MET_DT10882.jpg",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
           },
           "caption": "A wall painting in the tomb of the vizier Rekhmire at Thebes shows Syrian and Nubian workers making mud bricks under Egyptian overseers, for Amun's temple at Karnak. It dates from about 1450 to 1425 BC."
         }
@@ -945,6 +1027,24 @@
           ]
         },
         {
+          "kind": "figure",
+          "after": 3,
+          "layout": "side",
+          "caption": "Ramesses II, king of Egypt in the 13th century BC. Readers who hold the late date for the exodus set the story in his reign, partly because Exodus names the store city Rameses.",
+          "art": {
+            "brief": "A museum statue of Ramesses II, the king the late date of the exodus names.",
+            "image": {
+              "src": "/art/dives/moses/sections-5.webp",
+              "alt": "A seated granodiorite statue of Ramesses II in a museum, wearing the royal headcloth.",
+              "title": "Statue of Ramesses II, granodiorite, 19th Dynasty. Museo Egizio, Turin",
+              "credit": "CC0",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II,_granodiorite_-_Museo_Egizio_(Turin)_C_1380_p05.jpg",
+              "focus": [0.5, 0.3],
+              "status": "draft"
+            }
+          }
+        },
+        {
           "kind": "primary",
           "after": 4,
           "cite": "Merneptah Stele, closing lines",
@@ -1101,10 +1201,19 @@
           "kind": "figure",
           "after": 2,
           "layout": "wide",
+          "caption": "Jebel Musa in southern Sinai, the mountain Christian tradition has called Sinai for centuries, photographed for a British survey of the peninsula about 1869.",
           "art": {
-            "brief": "Map of the Nile Delta, the Sinai Peninsula, the Negev and northwest Arabia, marking Rameses, Kadesh-barnea, Jebel Musa, Har Karkom, Mount Sin Bishar and Jabal al-Lawz, with the coast road and a southern route drawn as dotted lines."
-          },
-          "caption": "Four of the mountains proposed as Sinai, and the two roads out of Egypt. None of the routes on any map of the exodus is certain."
+            "brief": "Jebel Musa, the traditional Mount Sinai, in an old photograph from the peak beside it.",
+            "image": {
+              "src": "/art/dives/moses/sections-6.webp",
+              "alt": "A valley of great granite boulders below the summit of Jebel Musa, a man in white seated on a rock for scale.",
+              "title": "James McDonald, Summit of Jebel Musa from Ras Sufsafeh, about 1869, for the Ordnance Survey of the Peninsula of Sinai. Rijksmuseum, Amsterdam",
+              "credit": "CC0, Rijksmuseum, via Wikimedia Commons",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berglandschap_in_Palestina_Summit_of_Jebel_M%C3%BAs%C3%A1_from_R%C3%A1s_Sufs%C3%A1feh_(titel_op_object),_RP-F-F80366.jpg",
+              "focus": [0.5, 0.42],
+              "status": "draft"
+            }
+          }
         },
         {
           "kind": "fact",
@@ -1257,6 +1366,24 @@
           "sources": ["sefaria-menachot-29b"]
         },
         {
+          "kind": "figure",
+          "after": 4,
+          "layout": "wide",
+          "caption": "A page from a Hebrew copy of Maimonides' Mishneh Torah, about 1400. The great jurist of the 12th century wrote that Moses' prophecy stands above all others.",
+          "art": {
+            "brief": "An illuminated page of Maimonides' law code, with a man embracing a Torah scroll in the opening panel.",
+            "image": {
+              "src": "/art/dives/moses/sections-7.webp",
+              "alt": "An illuminated Hebrew manuscript page with a decorated opening panel in which a man embraces a Torah scroll.",
+              "title": "Maimonides, Mishneh Torah, opening of the Book of Love, copied in Spain, illuminated in Perugia about 1400. National Library of Israel, Jerusalem",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_Mishneh_Torah_manuscript.jpg",
+              "focus": [0.5, 0.3],
+              "status": "draft"
+            }
+          }
+        },
+        {
           "kind": "fact",
           "after": 5,
           "title": "The angels object",
@@ -1384,6 +1511,24 @@
           "after": 3,
           "text": "For the law was given through Moses; grace and truth came through Jesus Christ.",
           "by": "John 1:17"
+        },
+        {
+          "kind": "figure",
+          "after": 4,
+          "layout": "side",
+          "caption": "Raphael, The Transfiguration. Moses and Elijah appear on either side of Jesus on the mountain, in a scene told in Matthew, Mark and Luke.",
+          "art": {
+            "brief": "Raphael's Transfiguration: Christ shining between Moses and Elijah on the mountain, the apostles below.",
+            "image": {
+              "src": "/art/dives/moses/sections-8.webp",
+              "alt": "Christ in white light above the mountain with Moses and Elijah floating beside him, while the apostles and a crowd with a sick boy gather below.",
+              "title": "Raphael, The Transfiguration, 1516 to 1520. Vatican Museums, Rome",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+              "focus": [0.5, 0.3],
+              "status": "draft"
+            }
+          }
         },
         {
           "kind": "fact",
@@ -1521,6 +1666,24 @@
           "text": "And when he reached it, he was called by name: O Moses! Lo! I, even I, am thy Lord, So take off thy shoes, for lo! thou art in the holy valley of Tuwa. And I have chosen thee, so hearken unto that which is inspired. Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
           "note": "Set this beside Exodus 3. The fire, the call by name and the sandals are shared. Where Exodus gives the name I AM and a mission to Pharaoh, the Qur'an gives first the oneness of God and the duty of prayer.",
           "sources": ["quran-pickthall"]
+        },
+        {
+          "kind": "figure",
+          "after": 5,
+          "layout": "side",
+          "caption": "A Persian miniature of 1580 shows Musa and Yusha visiting al-Khidr, the figure Surah 18 sends Musa to learn from. It comes from a book of stories of the prophets.",
+          "art": {
+            "brief": "A Persian miniature of Musa and his companion Yusha meeting the servant of God, al-Khidr.",
+            "image": {
+              "src": "/art/dives/moses/sections-9.webp",
+              "alt": "A Persian miniature painting of Musa and Yusha standing with the sage Khidr in a green landscape, the figures in turbans and long robes.",
+              "title": "Yusha and Musa visit Khidr, folio 101v of a Persian Qisas al-Anbiya (Tales of the Prophets), 1580. Spencer Collection, New York Public Library",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spencer_Coll._Persian_MS._46_101v_Yusha_and_Musa_visit_Khidr.jpg",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
+          }
         },
         {
           "kind": "fact",
@@ -1688,6 +1851,24 @@
             "wikipedia-code-of-hammurabi",
             "wikipedia-covenant-code"
           ]
+        },
+        {
+          "kind": "figure",
+          "after": 3,
+          "layout": "wide",
+          "caption": "The laws of Hammurabi, cut in stone in Babylon about 1754 BC, centuries before Moses' time or the Torah's writing down. Israel's laws share forms and topics with it.",
+          "art": {
+            "brief": "The black basalt stele of Hammurabi's laws, with the king before the sun god at the top.",
+            "image": {
+              "src": "/art/dives/moses/sections-10.webp",
+              "alt": "A tall black basalt stele covered in rows of cuneiform with a carved relief of the king before a seated god at the top.",
+              "title": "Stele of Hammurabi's laws, basalt, Babylon, about 1754 BC. Louvre Museum, Paris",
+              "credit": "Photo: Rama, CC BY-SA 3.0 FR",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi-Sb_8-IMG_7753-gradient.jpg",
+              "focus": [0.5, 0.4],
+              "status": "draft"
+            }
+          }
         }
       ],
       "claims": [
@@ -1813,7 +1994,16 @@
           "after": 3,
           "layout": "side",
           "art": {
-            "brief": "Photograph of Harriet Tubman standing, taken in the late 1860s, in a dark dress with a white collar, one hand resting on a chair back."
+            "brief": "Photograph of Harriet Tubman standing, taken in the late 1860s, in a dark dress with a white collar, one hand resting on a chair back.",
+            "image": {
+              "src": "/art/dives/moses/sections-11-inserts-1.webp",
+              "alt": "Harriet Tubman standing in a dark dress with a white collar, one hand resting on a chair back, in a studio portrait from the late 1860s.",
+              "title": "Benjamin F. Powelson, Harriet Tubman, carte de visite, Auburn, New York, about 1868 to 1869. Library of Congress",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harriet_Tubman_c1868-69.jpg",
+              "focus": [0.5, 0.25],
+              "status": "draft"
+            }
           },
           "caption": "Harriet Tubman, photographed a few years after the Civil War. People she led to freedom called her Moses."
         }
@@ -1929,42 +2119,90 @@
           "items": [
             {
               "art": {
-                "brief": "Photo of the Dura-Europos synagogue west wall panel of Moses and the burning bush: Moses standing in a pale robe, sandals removed, beside a small bush. Crop to the figure."
+                "brief": "Photo of the Dura-Europos synagogue west wall panel of Moses and the burning bush: Moses standing in a pale robe, sandals removed, beside a small bush. Crop to the figure.",
+                "image": {
+                  "src": "/art/dives/moses/sections-12-inserts-0-items-0.webp",
+                  "alt": "A wall painting of Moses in a pale robe beside the burning bush, in the flat frontal style of Roman Syria.",
+                  "title": "Moses and the burning bush, wall painting, about 244. Synagogue of Dura-Europos, now National Museum of Damascus",
+                  "credit": "Public domain",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moses_and_burning_bush.jpeg",
+                  "focus": [0.5, 0.5],
+                  "status": "draft"
+                }
               },
               "year": "About 244",
               "caption": "Dura-Europos, Syria. One of seven figures of Moses on the west wall of the synagogue, painted in a mix of Roman and Persian styles."
             },
             {
               "art": {
-                "brief": "Photo of the Moses figure on Claus Sluter's Well of Moses at the Chartreuse de Champmol, Dijon: a heavy bearded prophet with small horns, holding a scroll."
-              },
-              "year": "1395 to 1405",
-              "caption": "Claus Sluter, Well of Moses, Dijon. Moses is one of six prophets carved around the base of a crucifixion group, now mostly lost, and he gives the monument its name."
-            },
-            {
-              "art": {
-                "brief": "Botticelli's fresco The Trials of Moses in the Sistine Chapel: several episodes in one landscape, with Moses in a yellow robe and green cloak at the well with Jethro's daughters."
+                "brief": "Botticelli's fresco The Trials of Moses in the Sistine Chapel: several episodes in one landscape, with Moses in a yellow robe and green cloak at the well with Jethro's daughters.",
+                "image": {
+                  "src": "/art/dives/moses/sections-12-inserts-0-items-2.webp",
+                  "alt": "Botticelli's fresco of several scenes from Moses' life set in one landscape, with Moses in a yellow robe and green cloak at the well with Jethro's daughters.",
+                  "title": "Sandro Botticelli, The Trials of Moses, 1481 to 1482. Sistine Chapel, Vatican",
+                  "credit": "Public domain",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eventos_de_la_vida_de_Moisés_(Sandro_Botticelli).jpg",
+                  "focus": [0.5, 0.5],
+                  "status": "draft"
+                }
               },
               "year": "1481 to 1482",
               "caption": "Sandro Botticelli, The Trials of Moses, Sistine Chapel. The chapel's south wall tells the life of Moses, facing the life of Christ on the north wall."
             },
             {
               "art": {
-                "brief": "Michelangelo's marble Moses in San Pietro in Vincoli, Rome: seated, with a long beard, two short horns, the tablets under his right arm. Frontal view."
+                "brief": "Michelangelo's marble Moses in San Pietro in Vincoli, Rome: seated, with a long beard, two short horns, the tablets under his right arm. Frontal view.",
+                "image": {
+                  "src": "/art/dives/moses/sections-12-inserts-0-items-3.webp",
+                  "alt": "Michelangelo's marble Moses seated, with a long beard, two short horns and the tablets under his right arm.",
+                  "title": "Michelangelo, Moses, about 1513 to 1515. San Pietro in Vincoli, Rome",
+                  "credit": "Public domain",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Moses_-_San_Pietro_in_Vincoli.jpg",
+                  "focus": [0.5, 0.45],
+                  "status": "draft"
+                }
               },
               "year": "About 1513 to 1515",
               "caption": "Michelangelo, Moses, Rome. Carved for the tomb of Pope Julius II. The horns follow the wording of the Latin Vulgate at Exodus 34:29."
             },
             {
               "art": {
-                "brief": "Rembrandt's Moses with the Ten Commandments: an old bearded Moses holding two dark tablets with Hebrew lettering above his head, against a rocky brown ground."
+                "brief": "Rembrandt's Moses with the Ten Commandments: an old bearded Moses holding two dark tablets with Hebrew lettering above his head, against a rocky brown ground.",
+                "image": {
+                  "src": "/art/dives/moses/sections-12-inserts-0-items-4.webp",
+                  "alt": "An old bearded Moses in a dark robe holding up two tablets with Hebrew lettering, against a brown ground.",
+                  "title": "Rembrandt, Moses with the Ten Commandments, 1659. Gemäldegalerie, Berlin",
+                  "credit": "Public domain",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+                  "focus": [0.5, 0.3],
+                  "status": "draft"
+                }
               },
               "year": "1659",
               "caption": "Rembrandt, Moses with the Ten Commandments, Berlin. Moses holds the tablets high. The Berlin museum reads this as the moment before he breaks them."
             },
             {
               "art": {
-                "brief": "Lawrence Alma-Tadema's The Finding of Moses: Pharaoh's daughter carried in a chair by attendants, the baby in a basket decked with lotus flowers, the Nile and pyramids behind."
+                "brief": "Lawrence Alma-Tadema's The Finding of Moses: Pharaoh's daughter carried in a chair by attendants, the baby in a basket decked with lotus flowers, the Nile and pyramids behind.",
+                "image": {
+                  "src": "/art/dives/moses/sections-12-inserts-0-items-5.webp",
+                  "alt": "Pharaoh's daughter carried on a chair by attendants, the baby Moses in a basket among lotus flowers, with the Nile and pyramids behind.",
+                  "title": "Lawrence Alma-Tadema, The Finding of Moses, 1904. Private collection",
+                  "credit": "Public domain",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:1904_Lawrence_Alma-Tadema_-_The_Finding_of_Moses.jpg",
+                  "focus": [0.5, 0.5],
+                  "status": "draft",
+                  "nudity": true,
+                  "swap": {
+                    "src": "/art/dives/moses/alma-tadema-finding-of-moses-swap.webp",
+                    "alt": "Detail of Alma-Tadema's painting: shaven-headed bearers and a lute player walking beside the princess's chair on the Nile bank.",
+                    "title": "Lawrence Alma-Tadema, The Finding of Moses, 1904. Private collection",
+                    "credit": "Public domain",
+                    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1904_Lawrence_Alma-Tadema_-_The_Finding_of_Moses.jpg",
+                    "focus": [0.5, 0.4],
+                    "status": "draft"
+                  }
+                }
               },
               "year": "1904",
               "caption": "Lawrence Alma-Tadema, The Finding of Moses. A late Victorian painter fills the scene from Exodus 2 with details from Egyptian monuments and tomb paintings."
@@ -2046,6 +2284,24 @@
         }
       ],
       "inserts": [
+        {
+          "kind": "figure",
+          "after": 1,
+          "layout": "wide",
+          "caption": "The Four Questions, in the Sarajevo Haggadah of about 1350. The youngest child asks why this night is different, and the Seder answers with the story of the exodus.",
+          "art": {
+            "brief": "A spread of the Sarajevo Haggadah, a 14th-century illuminated manuscript, showing the Four Questions that open the child's part of the Seder.",
+            "image": {
+              "src": "/art/dives/moses/sections-13.webp",
+              "alt": "An illuminated Hebrew Haggadah spread open, with the first word of the Four Questions, Ma, large and decorated on the right-hand page.",
+              "title": "The Four Questions, page of the Sarajevo Haggadah, Spain, about 1350. National Museum of Bosnia and Herzegovina, Sarajevo",
+              "credit": "Public domain",
+              "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarajevo_Haggadah_Ma_Nishtana.jpg",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
+          }
+        },
         {
           "kind": "fact",
           "after": 2,

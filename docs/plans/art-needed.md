@@ -352,6 +352,8 @@ docs/plans/paths.md (trimmed 2026-12-06).
 
 ## Deep dive: Abraham
 
+**Done** (moses-dive-art, 2026-12-21): every slot below and every sitting, section and gallery slot of the dive has a picture: Myrtle sketches (new, or the Path stops' own) and credited Commons pictures. The Hebron section's banner was dropped (its two photos stay).
+
 | Slot | Brief (in content/deep-dives/abraham.json) |
 | --- | --- |
 | Section 1 | A caravan leaving Haran at dawn, heading southwest |
@@ -360,6 +362,8 @@ docs/plans/paths.md (trimmed 2026-12-06).
 | Section 8 | **Commons**: photo of the Cave of the Patriarchs. The Cave of the Patriarchs enclosure in Hebron (a photo may suit better) |
 
 ## Deep dive: Moses
+
+**Done** (moses-dive-art, 2026-12-21): every slot below has a picture, and each section without one got one. The Sinai map is the section's live Out of Egypt map: no Commons map marks the four candidate peaks (Jebel Musa, Har Karkom, Sin Bishar, Jabal al-Lawz), so a McDonald photograph of Jebel Musa sits in the text instead; Sluter's Well left the gallery (no usable photo of the Moses figure).
 
 No Moses scene exists yet (only `scene-red-sea`), so the dive's hero has no `scene`. Briefs are in content/deep-dives/moses.json; none generated.
 
