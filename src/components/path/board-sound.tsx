@@ -169,9 +169,14 @@ export function useBoardSound(
     player.current.label = label ?? "";
     soundCtl.bedsPlaying(player.current, started && hasBeds);
   }, [claimed, label, started, hasBeds]);
+  // Next keeps a board it leaves mounted but hidden, running this cleanup
+  // as it hides and the claim above again as it shows: the player is
+  // forgotten here, so a board shown again claims the widget afresh
+  // (pause-all-board-resume: held, it shows as a paused player with Play)
   useEffect(
     () => () => {
       if (player.current) soundCtl.releaseBeds(player.current);
+      player.current = null;
     },
     [],
   );
