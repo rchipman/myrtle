@@ -40,8 +40,8 @@ import { reducedMotion, takeListen } from "@/lib/path-travel";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
-/** A breath between one step and the next. */
-const GAP_MS = 700;
+/** A breath between one step and the next (path-narration-pauses). */
+const GAP_MS = 1200;
 /** How long the reader's own scrolling holds the page still. */
 const HANDS_OFF_MS = 5000;
 
@@ -309,18 +309,30 @@ export function StopNarrator({
       setInto(0);
       setPart((n) => n + 1);
     };
+    // a stop for the reader (the reflect stop): the player waits for Play,
+    // which goes on from the part after it
+    if (p.kind === "pause" && p.wait) {
+      intoRef.current = 0;
+      /* eslint-disable react-hooks/set-state-in-effect -- the script says wait */
+      setInto(0);
+      setPart((n) => n + 1);
+      setPlaying(false);
+      /* eslint-enable react-hooks/set-state-in-effect */
+      return;
+    }
     if (p.kind === "pause") {
       const began = performance.now() - from;
+      // the ring moves on a tick; the pause ends on time (a breath is short)
       const id = window.setInterval(() => {
         const t = performance.now() - began;
         intoRef.current = t;
         setInto(t);
-        if (t >= p.ms) {
-          window.clearInterval(id);
-          onEnd();
-        }
       }, 250);
-      return () => window.clearInterval(id);
+      const done = window.setTimeout(onEnd, Math.max(0, p.ms - from));
+      return () => {
+        window.clearInterval(id);
+        window.clearTimeout(done);
+      };
     }
     const el = voice();
     const src = new URL(mediaUrl(p.src), location.href).href;
@@ -376,10 +388,15 @@ export function StopNarrator({
   const cards = flow?.count ?? 0;
   // following, a quote's card is turned to (held still until the page says
   // which card that is); else the card for the voice's share of the step
-  const lit = following && heard ? litAt(parts[part], into) : null;
+  // a breath (path-narration-pauses) holds what was just said: its marks,
+  // its caption and the deck stay as they were at its last word
+  const held = part > 0 && parts[part]?.kind === "pause";
+  const saidAt = held ? part - 1 : part;
+  const saidInto = held ? length(parts[saidAt]) : into;
+  const lit = following && heard ? litAt(parts[saidAt], saidInto) : null;
   // the part too: clips read one after another from the same block (the
   // welcome, the arc's opening, the picture) each map their own words
-  const litOn = lit ? `${index}|${part}|${litKey(lit)}` : "";
+  const litOn = lit ? `${index}|${saidAt}|${litKey(lit)}` : "";
   const litBlock = lit ? `${index}|${lit.at}` : "";
   // where the lit block sits in the deck: its card, or for the idea read
   // across its cards, each card's share of the clip by its words
@@ -389,7 +406,7 @@ export function StopNarrator({
     shares?: Array<{ card: number; upTo: number }>;
   }>();
   const here = place?.on === litBlock ? place : undefined;
-  const p = parts[part];
+  const p = parts[saidAt];
   const byTime = Math.min(cards - 1, Math.floor(stepDone * cards));
   const want =
     cards < 2
@@ -405,7 +422,7 @@ export function StopNarrator({
             ? Math.min(
                 cards - 1,
                 (
-                  here.shares.find((s) => into / p.ms < s.upTo) ??
+                  here.shares.find((s) => saidInto / p.ms < s.upTo) ??
                   here.shares.at(-1)!
                 ).card,
               )
@@ -489,7 +506,7 @@ export function StopNarrator({
     let spot: HTMLElement | undefined;
     // a caption's words are in its band: the block it sits by is kept in
     // view, unmarked, so the slide stays plain (narration-captions, mock A)
-    const cur = parts[part];
+    const cur = parts[saidAt];
     const quiet = cur?.kind === "clip" && !!cur.caption;
     for (const block of blocks) {
       const verses =
@@ -600,7 +617,7 @@ export function StopNarrator({
   // it (narration-captions); the last one kept while the band sinks away
   const frameClip = p?.kind === "clip" && p.caption ? p : undefined;
   const captionOn = following && heard && !!frameClip;
-  const captionId = frameClip ? `${index}|${part}|${frameClip.src}` : "";
+  const captionId = frameClip ? `${index}|${saidAt}|${frameClip.src}` : "";
   const [caption, setCaption] = useState<Caption | null>(null);
   if (frameClip && captionOn && caption?.id !== captionId)
     setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });

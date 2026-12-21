@@ -1,4 +1,5 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
@@ -26,7 +27,13 @@ vi.mock("node:fs", async (real) => {
     }
     if (String(file).endsWith("data/audio/narration/whole-story.words.json")) {
       const w = JSON.parse(text);
-      for (const { key, text: t } of asides)
+      for (const { key, text: t } of [
+        ...asides,
+        {
+          key: "abrahams-call/reflect-stop",
+          text: "Take a moment with that. When you're ready, press play.",
+        },
+      ])
         w[key] ??= [...t.matchAll(/[\p{L}\p{N}]+/gu)].map((x, i) => [
           x.index,
           x.index + x[0].length,
@@ -52,6 +59,13 @@ vi.mock("node:fs", async (real) => {
         ms: 3000,
         text: t,
       };
+    // the reflect stop is voiced in whole-story-one-script's run: one here
+    m["abrahams-call/reflect-stop"] ??= {
+      src: "/audio/paths/whole-story/abrahams-call--reflect-stop.mp3",
+      hash: "x",
+      ms: 6000,
+      text: "Take a moment with that. When you're ready, press play.",
+    };
     // the recap is voiced in whole-story-one-script's run
     m["abrahams-call/recap"] ??= {
       src: "/audio/paths/whole-story/abrahams-call--recap.mp3",
@@ -65,7 +79,10 @@ vi.mock("node:fs", async (real) => {
 });
 
 import {
+  AFTER_READING_MS,
+  BREATH_MS,
   asideWording,
+  breathe,
   isCaption,
   pathNarrated,
   stepLeads,
@@ -156,7 +173,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
     const bridge = where!.indexOf("bridge-before.mp3");
     expect(bridge).toBeGreaterThanOrEqual(0);
     expect(world).toBeGreaterThan(bridge);
-    expect(script?.where[world]).toMatchObject({ kind: "clip", at: "world" });
+    expect(script?.where.filter((p) => p.kind === "clip")[world]).toMatchObject(
+      { kind: "clip", at: "world" },
+    );
   });
 
   it("reads the opening paragraph for every reader, after the welcome's frame (path-narration-opening-read)", () => {
@@ -203,10 +222,11 @@ describe("follow along targets (path-narration-follow-along)", () => {
         (p) => p.kind === "clip" && p.at === "world",
       );
       if (world < 0) continue;
-      const lead = where[world - 1];
+      // the line before it, past the breath between them
+      const lead = where.slice(0, world).findLast((p) => p.kind !== "pause");
       expect(lead?.kind === "clip" && lead.src).toMatch(/aside-world-\d\.mp3$/);
       expect(lead).toMatchObject({ caption: true });
-      const src = lead.kind === "clip" ? lead.src : "";
+      const src = lead?.kind === "clip" ? lead.src : "";
       expect(src).not.toBe(before);
       before = src;
       led++;
@@ -361,5 +381,115 @@ describe("the narrator's caption (narration-captions)", () => {
     // between two words, the word just said stays lit
     expect(said(10500)).toBe("world");
     expect(wordAt(welcome.words!, 0)).toBe(-1);
+  });
+});
+
+describe("a narrated stop breathes (path-narration-pauses)", () => {
+  const clip = (n: string): NarrationPart => ({
+    kind: "clip",
+    src: n,
+    ms: 1000,
+    text: n,
+  });
+  const reading: NarrationPart = {
+    kind: "verses",
+    src: "r",
+    start: 0,
+    end: 1000,
+    ref: "Gen 1:1",
+  };
+
+  it("breathes between clips, longer after a reading, never beside a pause", () => {
+    const think: NarrationPart = { kind: "pause", ms: 4000 };
+    expect(
+      breathe([clip("a"), clip("b"), reading, clip("c"), think, clip("d")]),
+    ).toEqual([
+      clip("a"),
+      { kind: "pause", ms: BREATH_MS },
+      clip("b"),
+      { kind: "pause", ms: BREATH_MS },
+      reading,
+      { kind: "pause", ms: AFTER_READING_MS },
+      clip("c"),
+      think,
+      clip("d"),
+    ]);
+    expect(breathe([])).toEqual([]);
+  });
+
+  it("in every stop of every narrated path, side stops too", () => {
+    const dir = "content/paths";
+    let paths = 0;
+    let readings = 0;
+    for (const file of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+      const path = JSON.parse(readFileSync(join(dir, file), "utf8")) as {
+        id: string;
+        sessions: Array<{ id: string; arc?: string; ideas: string[] }>;
+        sideStops?: Array<{ id: string; arc?: string; ideas: string[] }>;
+      };
+      if (!pathNarrated(path)) continue;
+      paths++;
+      const stops = [...path.sessions, ...(path.sideStops ?? [])];
+      for (const [i, st] of stops.entries()) {
+        const script = stopScript({
+          path: path.id,
+          stop: st.id,
+          arc: st.arc,
+          arcEnds: false,
+          last: i === path.sessions.length - 1,
+          ideas: st.ideas.map((id) => ({ id })),
+        })!;
+        for (const parts of Object.values(script))
+          parts.forEach((p, k) => {
+            const next = parts[k + 1];
+            if (!next || p.kind === "pause") return;
+            // no two parts that speak run back to back
+            expect(next.kind, `${path.id}/${st.id}`).toBe("pause");
+            if (p.kind === "verses") {
+              readings++;
+              if (next.kind === "pause" && !next.wait)
+                expect(next.ms).toBeGreaterThanOrEqual(AFTER_READING_MS);
+            }
+          });
+        // after the question: a moment to think, or a stop for Play
+        const reflect = script.reflect;
+        const q = reflect.findIndex(
+          (p) => p.kind === "clip" && p.at === "reflect",
+        );
+        expect(q, `${path.id}/${st.id}`).toBeGreaterThanOrEqual(0);
+        expect(
+          reflect
+            .slice(q + 1)
+            .some((p) => p.kind === "pause" && (p.wait || p.ms >= 4000)),
+        ).toBe(true);
+      }
+    }
+    expect(paths).toBe(18);
+    expect(readings).toBeGreaterThan(100);
+  });
+
+  it("stops after the Reflect question where the reflect stop is voiced, and waits for Play", () => {
+    const reflect = stopScript({
+      path: "whole-story",
+      stop: "abrahams-call",
+      arcEnds: false,
+      last: false,
+      ideas: [],
+    })!.reflect;
+    const q = reflect.findIndex((p) => p.kind === "clip" && p.at === "reflect");
+    expect(reflect.slice(q + 1, q + 4)).toMatchObject([
+      { kind: "pause", ms: BREATH_MS },
+      { kind: "clip", src: expect.stringMatching(/--reflect-stop\.mp3$/) },
+      { kind: "pause", wait: true },
+    ]);
+    // the stop stands in for the moment to think
+    expect(reflect.some((p) => p.kind === "pause" && p.ms === 4000)).toBe(
+      false,
+    );
+    // and the hand-off still follows
+    expect(reflect.at(-1)).toMatchObject({
+      kind: "clip",
+      src: expect.stringMatching(/--handoff\.mp3$/),
+    });
   });
 });

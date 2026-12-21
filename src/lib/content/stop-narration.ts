@@ -15,6 +15,13 @@
  * - See it: the place's verse, when a lead-in names it.
  * - Reflect: the bridge out, the path's lesson at its end, the question and
  *   a moment to think, an arc's award where the arc ends, the hand-off.
+ *   Where the reflect stop is voiced, the narrator asks the reader to take
+ *   their time and the player waits for Play in place of the moment.
+ *
+ * The stop breathes (path-narration-pauses): a short pause between one
+ * clip and the next, a longer one after each Bible reading so the Word
+ * lands, and the player's own gap between steps; the beds play on under
+ * them. Pauses are parts of the script, never baked into the clips.
  *
  * Follow along (path-narration-follow-along): a part's `at` names the block
  * on the stop's page it reads (the block's `data-said`), and a verse window
@@ -86,7 +93,12 @@ export type NarrationPart =
         words?: Timed[];
       }>;
     }
-  | { kind: "pause"; ms: number };
+  | {
+      kind: "pause";
+      ms: number;
+      /** A stop, not a breath: the player waits for the reader's Play. */
+      wait?: true;
+    };
 
 /** A stop's parts, by step id ("where", "read-1", "check-1"…). */
 export type StopScript = Record<string, NarrationPart[]>;
@@ -96,8 +108,31 @@ type Manifest = Record<
   { src: string; hash: string; ms: number; text: string }
 >;
 
-/** How long Reflect's question is left to think about. */
+/** How long Reflect's question is left to think about, where no reflect
+ * stop is voiced to wait for Play instead. */
 const THINK_MS = 4000;
+/** A breath between one clip and the next. */
+export const BREATH_MS = 600;
+/** After a Bible reading, before what follows: let the Word land. */
+export const AFTER_READING_MS = 1500;
+
+/**
+ * A step's parts with a breath between each two that speak: longer after a
+ * reading. A pause already there (a moment to think, a stop) stands alone.
+ */
+export function breathe(parts: NarrationPart[]): NarrationPart[] {
+  const out: NarrationPart[] = [];
+  for (const p of parts) {
+    const before = out.at(-1);
+    if (before && before.kind !== "pause" && p.kind !== "pause")
+      out.push({
+        kind: "pause",
+        ms: before.kind === "verses" ? AFTER_READING_MS : BREATH_MS,
+      });
+    out.push(p);
+  }
+  return out;
+}
 
 type Narration = {
   stops?: Record<string, { leadIns?: Record<string, string> }>;
@@ -269,6 +304,10 @@ export function stopScript({
         ];
       });
 
+  // the reflect stop: the stop's own words, else the path's
+  const stopHere = say("reflect-stop");
+  const reflectStop = stopHere.length ? stopHere : clip("_path/reflect-stop");
+
   const script: StopScript = {
     where: [
       ...say("welcome", { welcome: true, at: "opening" }),
@@ -287,7 +326,12 @@ export function stopScript({
       ...say("bridge-after", { at: "bridge-after" }),
       ...(last ? clip("_path/lesson", { at: "lesson" }) : []),
       ...say("reflect", { at: "reflect" }),
-      { kind: "pause", ms: THINK_MS },
+      ...(reflectStop.length
+        ? [
+            ...reflectStop,
+            { kind: "pause" as const, ms: 0, wait: true as const },
+          ]
+        : [{ kind: "pause" as const, ms: THINK_MS }]),
       ...(arcEnds && arc ? clip(`_path/arc-${arc}`) : []),
       ...(last ? clip("_path/award") : say("handoff")),
     ],
@@ -306,6 +350,7 @@ export function stopScript({
     script[`check-${i + 1}`] =
       i === 0 ? say("quizintro", { mode: "scholar" }) : [];
   });
+  for (const step of Object.keys(script)) script[step] = breathe(script[step]);
   return script;
 }
 
