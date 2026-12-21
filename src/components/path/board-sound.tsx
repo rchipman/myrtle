@@ -59,7 +59,11 @@ export function useBoardSound(
   deck = false,
   label?: string,
 ) {
-  const { mix, now, held } = soundCtl.useSound();
+  const sounds = soundCtl.useSound();
+  const { mix, now } = sounds;
+  // Pause all holds the deck's beds, which no player leads; the board's are
+  // its own player, which Pause all pauses itself
+  const held = deck && !!sounds.held;
   const [started, setStarted] = useState(false);
   const playing = useRef(false);
   /** The reader paused the beds in the widget: a move along the road
@@ -93,7 +97,6 @@ export function useBoardSound(
     kind: "music",
     beds: one(sound?.music),
     verse: 1,
-    // Pause all holds them where no player leads them (under the deck)
     playing: started && !held,
     level: mix.music,
     duck,
@@ -143,12 +146,11 @@ export function useBoardSound(
         },
       };
       player.current = p;
-      soundCtl.claimBeds(p, started && !held);
+      soundCtl.claimBeds(p, started);
     }
     player.current.label = label ?? "";
-    // what plays: held by Pause all, the beds wait, and say so
-    soundCtl.bedsPlaying(player.current, started && hasBeds && !held);
-  }, [claimed, label, started, hasBeds, held]);
+    soundCtl.bedsPlaying(player.current, started && hasBeds);
+  }, [claimed, label, started, hasBeds]);
   useEffect(
     () => () => {
       if (player.current) soundCtl.releaseBeds(player.current);
