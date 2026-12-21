@@ -34,6 +34,7 @@ import {
   visibleReference,
 } from "@/lib/content/site-content";
 import { chipParagraphs } from "@/lib/then-now";
+import { MarginNotes } from "@/components/deep-dive/margin-notes";
 import {
   DiveSection,
   KICKER_ROW,
@@ -420,6 +421,7 @@ export function DivePage({
             </div>
           )}
         </article>
+        <MarginNotes />
         {folio && overview && (
           <DiveFolioPanel
             sections={sectionRefs}

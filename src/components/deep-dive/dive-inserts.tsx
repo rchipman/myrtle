@@ -7,8 +7,8 @@ import { PANEL_RAISED } from "@/lib/ui";
 
 /**
  * One thing set among a section's paragraphs. Pictures run wide or sit beside
- * the text; a Did you know goes to the margin on desktop and inline on a
- * phone; a pull quote and a primary-source block interrupt the column.
+ * the text; a Did you know goes to the margin at 1280 and up (out of the flow)
+ * and inline below that; a pull quote and a primary-source block interrupt the column.
  */
 export function DiveInsertView({
   insert,
@@ -53,19 +53,28 @@ export function DiveInsertView({
         </blockquote>
       );
     case "fact":
+      // From 1280 (xl) the note sits in the margin out of the flow: a zero-height
+      // anchor where it was holds its place beside the paragraph after it,
+      // so a note longer than its text never makes the column taller and
+      // pushes what follows down (dive-quote-spacing, Rob 2026-12-21). It
+      // may run on beside what follows; MarginNotes keeps two from meeting.
+      // Narrower, inline (at 1024 the margin is too narrow: it ran off screen).
       return (
-        <aside
-          className={cn(
-            PANEL_RAISED,
-            "my-8 p-4 font-ui lg:float-right lg:mt-1 lg:mb-4 lg:-mr-56 lg:ml-6 lg:w-52",
-          )}
-        >
-          <p className="type-kicker text-ink">Did you know? {insert.title}</p>
-          <p className="mt-2 text-sm leading-relaxed">{insert.text}</p>
-          <p className="mt-2 border-t border-rule pt-2 text-xs text-ink-muted">
-            {titles(insert.sources)}
-          </p>
-        </aside>
+        <div className="xl:relative xl:h-0">
+          <aside
+            data-margin-note
+            className={cn(
+              PANEL_RAISED,
+              "my-8 p-4 font-ui xl:absolute xl:top-1 xl:left-full xl:my-0 xl:ml-8 xl:w-52",
+            )}
+          >
+            <p className="type-kicker text-ink">Did you know? {insert.title}</p>
+            <p className="mt-2 text-sm leading-relaxed">{insert.text}</p>
+            <p className="mt-2 border-t border-rule pt-2 text-xs text-ink-muted">
+              {titles(insert.sources)}
+            </p>
+          </aside>
+        </div>
       );
     case "primary":
       return (
