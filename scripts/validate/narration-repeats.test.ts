@@ -202,15 +202,23 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
       join(root, "content/paths/narration/p.json"),
       JSON.stringify({ stops: {} }),
     );
+    // four lines, but one empty and two alike: two distinct wordings
     writeFileSync(
       join(root, "content/paths/narration/q.json"),
-      JSON.stringify({ stops: {}, asides: { world: ["One.", "Two."] } }),
+      JSON.stringify({
+        stops: {},
+        asides: { world: ["One here.", "", "One here!", "Two."] },
+      }),
     );
     expect(
-      checkNarrationRepeats(root).map((i) => `${i.file} ${i.path}`),
+      checkNarrationRepeats(root).map(
+        (i) => `${i.file} ${i.path} ${i.message.split(":")[0]}`,
+      ),
     ).toEqual([
-      "content/paths/narration/p.json asides",
-      "content/paths/narration/q.json asides.world",
+      "content/paths/narration/p.json asides the path's stops have a world around the story, but no asides.world lines to lead into it",
+      "content/paths/narration/q.json asides.world a wording with no words",
+      "content/paths/narration/q.json asides.world two wordings say the same",
+      "content/paths/narration/q.json asides.world 2 distinct wordings",
     ]);
   });
 });

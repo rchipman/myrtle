@@ -19,6 +19,11 @@ vi.mock("node:fs", async (real) => {
       key: `_path/aside-world-${n}`,
       text: `Around the story, wording ${n}.`,
     }));
+    if (String(file).endsWith("content/paths/narration/whole-story.json")) {
+      const n = JSON.parse(text);
+      n.asides ??= { world: asides.map((a) => a.text) };
+      return JSON.stringify(n);
+    }
     if (String(file).endsWith("data/audio/narration/whole-story.words.json")) {
       const w = JSON.parse(text);
       for (const { key, text: t } of asides)
@@ -60,6 +65,7 @@ vi.mock("node:fs", async (real) => {
 });
 
 import {
+  asideWording,
   isCaption,
   pathNarrated,
   stepReadings,
@@ -201,6 +207,26 @@ describe("follow along targets (path-narration-follow-along)", () => {
       led++;
     }
     expect(led).toBe(road.sessions.length);
+  });
+
+  it("takes only the wordings the file holds now, and none until two are voiced", () => {
+    // Codex on 9cfa67ed: a retired wording, or one voiced alone
+    const voiced = (keys: string[]) => (k: string) => keys.includes(k);
+    const six = [1, 2, 3, 4, 5, 6].map((n) => `_path/aside-world-${n}`);
+    const four = ["a", "b", "c", "d"];
+    expect(
+      [0, 1, 2, 3, 4, 5].map((at) =>
+        asideWording("world", four, voiced(six), at),
+      ),
+    ).toEqual([six[0], six[1], six[2], six[3], six[0], six[1]]);
+    expect(asideWording("world", four, voiced([six[2]]), 0)).toBeUndefined();
+    expect(asideWording("world", undefined, voiced(six), 0)).toBeUndefined();
+    // two voiced of four: those two in turn
+    expect(
+      [0, 1, 2].map((at) =>
+        asideWording("world", four, voiced([six[0], six[3]]), at),
+      ),
+    ).toEqual([six[0], six[3], six[0]]);
   });
 
   it("names the opening, the bridges and the question", () => {

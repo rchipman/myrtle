@@ -292,11 +292,27 @@ export function checkNarrationRepeats(root = process.cwd()): Issue[] {
         `the path's stops have a world around the story, but no asides.world lines to lead into it: write ${WORDINGS.join(" to ")} (path-narration-aside-leadins)`,
       );
     for (const [kind, list] of Object.entries(asides)) {
-      const k = Array.isArray(list) ? list.length : 0;
+      // distinct lines with words in them: an empty one is never voiced,
+      // and two alike would say the same at two stops
+      const lines = Array.isArray(list) ? list : [];
+      const said = lines.filter(
+        (t): t is string => typeof t === "string" && words(t).length > 0,
+      );
+      if (said.length < lines.length)
+        warn(
+          `asides.${kind}`,
+          `a wording with no words: write it or take it out (path-narration-aside-leadins)`,
+        );
+      const k = new Set(said.map((t) => words(t).join(" "))).size;
+      if (k < said.length)
+        warn(
+          `asides.${kind}`,
+          `two wordings say the same: make each its own (path-narration-aside-leadins)`,
+        );
       if (k < WORDINGS[0] || k > WORDINGS[1])
         warn(
           `asides.${kind}`,
-          `${k} wordings: ${WORDINGS.join(" to ")}, so stops in a row never say the same (path-narration-aside-leadins)`,
+          `${k} distinct wordings: ${WORDINGS.join(" to ")}, so stops in a row never say the same (path-narration-aside-leadins)`,
         );
     }
     for (const [id, stop] of stops) {

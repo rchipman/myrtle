@@ -99,6 +99,8 @@ const THINK_MS = 4000;
 
 type Narration = {
   stops?: Record<string, { leadIns?: Record<string, string> }>;
+  /** The lines that lead into each kind of aside (path-narration-aside-leadins). */
+  asides?: Record<string, unknown>;
 };
 
 const files = new Map<string, unknown>();
@@ -162,10 +164,8 @@ export function stopScript({
     `data/audio/narration/${path}.words.json`,
   );
   // the refs the narrator leads into
-  const leadIns = Object.keys(
-    readJson<Narration>(`content/paths/narration/${path}.json`)?.stops?.[stop]
-      ?.leadIns ?? {},
-  );
+  const narration = readJson<Narration>(`content/paths/narration/${path}.json`);
+  const leadIns = Object.keys(narration?.stops?.[stop]?.leadIns ?? {});
   const clip = (
     key: string,
     extra: Partial<Extract<NarrationPart, { kind: "clip" }>> = {},
@@ -203,12 +203,13 @@ export function stopScript({
   const place = pathStopIds(path).indexOf(stop);
   const aside = (kind: string, parts: NarrationPart[]): NarrationPart[] => {
     if (!parts.length) return parts;
-    const wordings = Object.keys(m)
-      .filter((k) => k.startsWith(`_path/aside-${kind}-`))
-      .sort((a, b) => wordingNo(a) - wordingNo(b));
-    return wordings.length
-      ? [...clip(wordings[Math.max(0, place) % wordings.length]), ...parts]
-      : parts;
+    const key = asideWording(
+      kind,
+      narration?.asides?.[kind],
+      (k) => !!m[k],
+      place,
+    );
+    return key ? [...clip(key), ...parts] : parts;
   };
 
   // each lead-in goes to the idea whose verses it reads, else the one whose
@@ -305,8 +306,24 @@ export function stopScript({
   return script;
 }
 
-/** A wording's number in its key (`_path/aside-world-3`). */
-const wordingNo = (key: string) => Number(key.split("-").pop()) || 0;
+/**
+ * Which of a path's lines leads into an aside of this kind at the stop in
+ * this place (path-narration-aside-leadins): the wordings the narration file
+ * holds now (`list`), as voiced, taken in turn. A wording it no longer holds
+ * is not played, though its clip stays in the manifest; one alone would be
+ * said at every stop, so none until two are voiced.
+ */
+export function asideWording(
+  kind: string,
+  list: unknown,
+  voiced: (key: string) => boolean,
+  place: number,
+) {
+  const keys = (Array.isArray(list) ? list : [])
+    .map((_, i) => `_path/aside-${kind}-${i + 1}`)
+    .filter(voiced);
+  return keys.length > 1 ? keys[Math.max(0, place) % keys.length] : undefined;
+}
 
 /** A path's stops in order, road then side, as its file lists them. */
 function pathStopIds(path: string) {
