@@ -406,7 +406,7 @@ function Level({
       {choices && (
         <ul
           ref={row}
-          className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]"
+          className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:flex-wrap md:overflow-visible"
         >
           {choices.map((c) => (
             <li key={c.id}>
