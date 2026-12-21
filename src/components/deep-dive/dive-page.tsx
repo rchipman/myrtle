@@ -259,7 +259,7 @@ export function DivePage({
                       <li key={si.id}>
                         <Link
                           href={`${base}/${si.id}`}
-                          className="grid gap-4 rounded-lg border border-rule bg-surface p-3 hover:shadow-lift sm:grid-cols-[14rem_1fr]"
+                          className="group grid gap-4 rounded-lg border border-rule bg-surface p-3 hover:shadow-lift sm:grid-cols-[14rem_1fr]"
                         >
                           <DiveArtFigure
                             art={si.hero}
@@ -281,6 +281,16 @@ export function DivePage({
                             </span>
                             <span className="mt-1 block text-sm text-ink-muted">
                               {si.bridge}
+                            </span>
+                            {/* a clickable card ends with Open → (RULES) */}
+                            <span className="mt-3 block type-ui-label">
+                              Open{" "}
+                              <span
+                                aria-hidden
+                                className="inline-block transition-transform motion-safe:group-hover:translate-x-1"
+                              >
+                                →
+                              </span>
                             </span>
                           </span>
                         </Link>

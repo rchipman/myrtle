@@ -4,7 +4,10 @@ import type { BookArtImage, DiveArt } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
 import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
-import { OutsidePicture } from "@/components/myrtle/outside-picture";
+import {
+  OutsidePicture,
+  PictureCredit,
+} from "@/components/myrtle/outside-picture";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 
 type Shape = "hero" | "banner" | "card";
@@ -50,8 +53,9 @@ export function DiveArtFigure({
   const mine = scene
     ? { src: sceneSrc(scene.id), alt: scene.alt, focus: scene.focus }
     : art.sketch;
+  // the sunken fill shows until the picture arrives, never a blank frame
   const frame = cn(
-    "relative w-full overflow-hidden",
+    "relative w-full overflow-hidden bg-surface-sunken",
     ASPECT[shape],
     ROUND[shape],
   );
@@ -103,6 +107,9 @@ export function DiveArtFigure({
           sizes={SIZES(shape)}
           preload={preload}
           fetchPriority={preload ? "high" : undefined}
+          // a card is small and few to a page: load it at once, so a
+          // phone scrolling fast never meets an empty card
+          loading={shape === "card" && !preload ? "eager" : undefined}
           style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
           className="object-cover"
         />
@@ -154,7 +161,7 @@ function Painting({
               alt={pic.alt}
               fill
               sizes={SIZES(shape)}
-              loading={paired ? "lazy" : undefined}
+              loading={paired ? "lazy" : "eager"}
               style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
               className="object-cover"
             />
@@ -162,5 +169,21 @@ function Painting({
         }}
       </ArtSwap>
     </div>
+  );
+}
+
+/**
+ * The credit for a dive picture whose own caption replaces its figcaption (a
+ * figure insert, a gallery item): the outside picture's label, credit and
+ * source. Where Myrtle's own picture shows first, the credit goes with the
+ * painting, shown only when the reader turns AI art off.
+ */
+export function DiveArtCredit({ art }: { art: DiveArt }) {
+  if (!art.image) return null;
+  const credit = <PictureCredit img={art.image} />;
+  return art.scene || art.sketch ? (
+    <span data-ai-art-alt>{credit}</span>
+  ) : (
+    credit
   );
 }

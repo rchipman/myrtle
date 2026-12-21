@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { DiveInsert, Source } from "@/lib/content/schema";
-import { DiveArtFigure } from "@/components/deep-dive/dive-art";
+import { DiveArtCredit, DiveArtFigure } from "@/components/deep-dive/dive-art";
 import { DiveDating, DiveTree } from "@/components/deep-dive/dive-interactive";
 import { cn } from "@/lib/cn";
 import { PANEL_RAISED } from "@/lib/ui";
@@ -35,7 +35,7 @@ export function DiveInsertView({
             className="[&_figcaption]:hidden"
           />
           <figcaption className="pt-2 type-ui-caption text-ink-muted">
-            {insert.caption}
+            {insert.caption} <DiveArtCredit art={insert.art} />
           </figcaption>
         </figure>
       );
@@ -116,6 +116,11 @@ export function DiveInsertView({
                   {it.year}
                 </p>
                 <p className="text-sm leading-relaxed">{it.caption}</p>
+                {it.art.image && (
+                  <p className="mt-1 type-ui-caption text-ink-muted">
+                    <DiveArtCredit art={it.art} />
+                  </p>
+                )}
               </li>
             ))}
           </ul>

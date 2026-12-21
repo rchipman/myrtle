@@ -125,6 +125,9 @@ export function DiveFolio({
               data-ai-art-main={view.cover.ai ? "" : undefined}
               fill
               sizes={sizes}
+              // small, and at the foot of a phone's page: load it at once
+              // so the folio never shows its hatching to a fast scroll
+              loading="eager"
               style={{
                 objectPosition: `${view.cover.focus[0] * 100}% ${view.cover.focus[1] * 100}%`,
               }}
