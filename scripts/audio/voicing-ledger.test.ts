@@ -124,6 +124,26 @@ describe("voicing ledger", () => {
     expect(t.all).toMatchObject({ refusedSec: 0, keptSec: 21, replaced: 0 });
   });
 
+  it("a re-cut that displaces another batch's take throws that take away", () => {
+    const a = run("a", {
+      batches: ["batches/A"],
+      clips: [{ key: "x", sec: 12, keptSec: 10, hash: "h1" }],
+    });
+    // B skipped x (--only) the first time, then saved it on a re-fetch
+    const b = run("b", {
+      batches: ["batches/B"],
+      clips: [{ key: "x", sec: 12, keptSec: null, refused: "not processed" }],
+    });
+    const again = run("b", {
+      batches: ["batches/B"],
+      recut: [{ key: "x", keptSec: 10, hash: "h2" }],
+    });
+    const t = totals([a, b, again]);
+    expect(t.byItem.a).toMatchObject({ replaced: 1, keptSec: 0 });
+    expect(t.byItem.b).toMatchObject({ refused: 0, keptSec: 10, runs: 1 });
+    expect(t.all).toMatchObject({ runs: 2, keptSec: 10, thrownSec: 10 });
+  });
+
   it("finds voicings in a manifest change: new or re-hashed, not re-cut", () => {
     const before = {
       a: { hash: "1", ms: 1000, text: "A" },

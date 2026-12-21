@@ -358,30 +358,28 @@ async function fetchBatch(name, { only, because, item, paid }) {
         continue;
       }
       const h = sent.hash ?? hash(text);
-      if (paid) recut.push({ key: k, keptSec: ms / 1000, hash: h });
-      // the clip it saves over is thrown away, unless this same paid batch
-      // made it (a re-cut)
-      else if (m[k])
-        replaced.push({
-          key: k,
-          sec: m[k].ms / 1000,
-          why: replacedWhy(m[k].text, text, because ?? undefined),
-        });
-      Object.assign(clip, { keptSec: ms / 1000, refused: null, hash: h });
+      const was = m[k];
       mkdirSync(path.dirname(file), { recursive: true });
       copyFileSync(made, file);
       m[k] = { src: `/${file.replace(/^public\//, "")}`, hash: h, ms, text };
       saved++;
+      // in the ledger only once it is published: a re-cut is matched to its
+      // paid take by the totals (which also see the take it displaced); a
+      // new take throws away the clip it saved over
+      if (paid) recut.push({ key: k, keptSec: ms / 1000, hash: h });
+      else if (was)
+        replaced.push({
+          key: k,
+          sec: was.ms / 1000,
+          why: replacedWhy(was.text, text, because ?? undefined),
+        });
+      Object.assign(clip, { keptSec: ms / 1000, refused: null, hash: h });
     }
   } finally {
     rmSync(tmp, { recursive: true, force: true });
-    // the manifest and the ledger follow every clip saved, even when a
-    // later one stopped the fetch
-    const sorted = Object.fromEntries(
-      Object.entries(m).sort(([a], [b]) => a.localeCompare(b)),
-    );
-    mkdirSync(path.dirname(manifestFile), { recursive: true });
-    writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
+    // the ledger, then the manifest, follow every clip saved, even when a
+    // later one stopped the fetch (the ledger first: a paid batch is never
+    // lost to a manifest that can't be written)
     if (clips.length || recut.length) {
       const line = appendRun(
         runLine({
@@ -401,9 +399,14 @@ async function fetchBatch(name, { only, because, item, paid }) {
       console.log(
         paid
           ? `ledger: ${recut.length} clips re-cut from ${name}, logged before`
-          : `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, $${line.usd.toFixed(2)}`,
+          : `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, ${line.usd.toFixed(2)}`,
       );
     }
+    const sorted = Object.fromEntries(
+      Object.entries(m).sort(([a], [b]) => a.localeCompare(b)),
+    );
+    mkdirSync(path.dirname(manifestFile), { recursive: true });
+    writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
   }
   console.log(`saved ${saved} of ${list.length} clips; ${manifestFile}`);
   if (refused.length)

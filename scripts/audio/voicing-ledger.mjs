@@ -177,8 +177,8 @@ export function totals(lines, live = () => null) {
   // every clip kept: its groups and its length as published
   const made = [];
   const current = new Map();
-  // refused clips, by path and key, so a re-cut can take one back
-  const refusedNow = new Map();
+  // every take, refused or kept, by batch, path and key
+  const takes = new Map();
   for (const l of lines) {
     const groups = [
       all,
@@ -198,44 +198,53 @@ export function totals(lines, live = () => null) {
     }
     // a replaced clip was paid for by the run that made it: it counts
     // against that run's item (and the path, the same as this run's)
-    for (const r of l.replaced) {
-      const was = current.get(`${l.path}|${r.key}`);
-      if (was) was.sec = r.sec;
+    const replace = (was, sec) => {
+      if (was) was.sec = sec;
       const owner = was?.item ?? "before the ledger";
       for (const g of [all, byPath[l.path], (byItem[owner] ??= blank())]) {
         g.replaced++;
-        g.replacedSec += r.sec;
+        g.replacedSec += sec;
       }
-    }
+    };
+    for (const r of l.replaced)
+      replace(current.get(`${l.path}|${r.key}`), r.sec);
+    // each take is its batch's: a re-cut finds the one its batch paid for
+    const batch = l.batches?.[0] ?? l.source;
+    const take = (key) => `${batch}|${l.path}|${key}`;
     for (const [key, [sec, hash]] of Object.entries(l.recut ?? {})) {
-      const id = `${l.path}|${key}`;
-      const now = live(l.path, key, hash) ?? sec;
-      const was = refusedNow.get(id);
-      if (was) {
-        refusedNow.delete(id);
-        for (const g of was.groups) {
+      const t = takes.get(take(key));
+      if (!t) continue;
+      if (t.refused) {
+        // refused or never shaped the first time, kept now
+        t.refused = false;
+        for (const g of t.groups) {
           g.refused--;
-          g.refusedSec -= was.sec;
+          g.refusedSec -= t.sec;
           g.saved++;
         }
-        const clip = { item: was.item, groups: was.groups, sec: now };
-        made.push(clip);
-        current.set(id, clip);
-      } else if (current.has(id)) current.get(id).sec = now;
+        made.push(t);
+      }
+      t.sec = live(l.path, key, hash) ?? sec;
+      // saved over another take: that one is thrown away
+      const pub = current.get(`${l.path}|${key}`);
+      if (pub && pub !== t) replace(pub, pub.sec);
+      current.set(`${l.path}|${key}`, t);
     }
     for (const r of l.refused)
-      refusedNow.set(`${l.path}|${r.key}`, {
+      takes.set(take(r.key), {
         item: l.item,
         groups,
         sec: r.sec ?? 0,
+        refused: true,
       });
     for (const [key, [sec, hash]] of Object.entries(l.kept ?? {})) {
-      refusedNow.delete(`${l.path}|${key}`);
       const clip = {
         item: l.item,
         groups,
         sec: live(l.path, key, hash) ?? sec,
+        refused: false,
       };
+      takes.set(take(key), clip);
       made.push(clip);
       current.set(`${l.path}|${key}`, clip);
     }
@@ -428,7 +437,7 @@ export function section(lines, t = totals(lines)) {
   const sorted = (o) =>
     Object.entries(o).sort(([, x], [, y]) => y.spentUsd - x.spentUsd);
   return [
-    `Updated ${new Date().toISOString().slice(0, 10)} from ${LEDGER} (${lines.length} runs, ${a.estimates} of them estimated from git history).`,
+    `Updated ${new Date().toISOString().slice(0, 10)} from ${LEDGER} (${a.runs} runs, ${a.estimates} of them estimated from git history).`,
     "",
     `**Spent ${money(a.spentUsd)}** on ${min(a.spentSec)} of audio. Kept ${min(a.keptSec)} (${pct(a.keptShare)}); thrown away ${min(a.thrownSec)} (${money(a.thrownUsd)}): ${a.refused} clips refused (too long, or never shaped: ${min(a.refusedSec)}) and ${a.replaced} replaced by a later voicing (${min(a.replacedSec)}); trimmed off kept clips (the spoken lead, silences, the static) ${min(a.trimmedSec)}.`,
     "",
