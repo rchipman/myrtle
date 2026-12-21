@@ -12,11 +12,9 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { glossed } from "@/components/myrtle/glossed";
-import { ArtSwap } from "@/components/myrtle/art-swap";
 import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
-import Image from "@/components/myrtle/media-image";
 import { CoverFan } from "@/components/myrtle/cover-fan";
 import { BibleNumbers } from "@/components/bible/bible-numbers";
 import { bibleStats } from "@/lib/bible/stats";
@@ -32,10 +30,10 @@ import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOK_BY_OSIS, bookSlug, type BookInfo } from "@/lib/bible/books";
 import { DEBATED, storyArc } from "@/lib/content/arc";
 import { visiblePath } from "@/lib/content/paths";
-import { eraPlain } from "@/lib/era-art";
 import { shelfGroups, threads, type Thread } from "@/lib/content/shelf";
 import { journeyAwards, visibleBooks } from "@/lib/content/site-content";
-import { CARD } from "@/lib/ui";
+import { CARD, CARD_LINK } from "@/lib/ui";
+import { EraSketch } from "@/components/myrtle/era-sketch";
 import { canonGenre } from "@/lib/content/read";
 import type { EraId } from "@/lib/story";
 import { cn } from "@/lib/cn";
@@ -203,30 +201,22 @@ export default function Page() {
         </p>
         <ol className="grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
           {arc.map((era, i) => {
-            const pic = eraPlain(era.id);
             return (
               <li
                 key={era.id}
-                className={cn(CARD, "overflow-hidden p-0 font-ui text-sm")}
+                className={cn(
+                  CARD_LINK,
+                  "group relative overflow-hidden p-0 font-ui text-sm",
+                )}
               >
+                {/* each era card opens its era, with the era's own sketch
+                    behind the books (Rob, 2026-12-21: "these cards should
+                    link to the eras, and probably use the era sketches") */}
                 <div className="relative border-b border-rule bg-surface-sunken">
-                  {pic && (
-                    <ArtSwap img={pic}>
-                      {(p, paired) => (
-                        <Image
-                          src={p.src}
-                          alt=""
-                          fill
-                          sizes="(min-width: 64rem) 24rem, (min-width: 40rem) 50vw, 100vw"
-                          loading={paired ? "lazy" : undefined}
-                          className="object-cover opacity-35 blur-[2px]"
-                          style={{
-                            objectPosition: `${(p.focus?.[0] ?? 0.5) * 100}% ${(p.focus?.[1] ?? 0.4) * 100}%`,
-                          }}
-                        />
-                      )}
-                    </ArtSwap>
-                  )}
+                  <EraSketch
+                    era={era.id}
+                    className="h-full bg-cover opacity-45 mask-b-from-60% dark:opacity-25"
+                  />
                   <CoverFan books={fanOf(era.id, era.books, written)} />
                 </div>
                 <div className="p-(--space-5)">
@@ -234,8 +224,13 @@ export default function Page() {
                     {i + 1}
                     {era.when && <> · {era.when}</>}
                   </p>
-                  <h3 className="mt-1 font-reading text-xl font-medium">
-                    {era.label}
+                  <h3 className="mt-1 font-reading text-xl font-medium group-hover:underline">
+                    <Link
+                      href={`/eras/${era.id}`}
+                      className="outline-none after:absolute after:inset-0 after:z-1 after:content-['']"
+                    >
+                      {era.label}
+                    </Link>
                   </h3>
                   <p className="mt-(--space-2) leading-relaxed text-ink-muted">
                     {era.books.map((b, k) => {
@@ -246,7 +241,7 @@ export default function Page() {
                           <Link
                             href={id ? `/read/${id}` : bibleHref(b.osis, 1)}
                             className={cn(
-                              "hover:underline",
+                              "relative z-2 hover:underline",
                               id && "font-semibold text-ink",
                             )}
                           >
