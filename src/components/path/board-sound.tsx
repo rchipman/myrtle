@@ -76,11 +76,19 @@ export function useBoardSound(
   // a board under a hold (shown again, or new) is paused as the widget
   // pauses it: a move along the road doesn't start it, and a later hold's
   // end doesn't bring its old layers back over a soundscape picked since
+  const heldHere = useRef(false);
   useEffect(() => {
-    if (deck || !held) return;
-    paused.current = true;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- follows the controller's hold
-    setStarted(false);
+    if (deck) return;
+    if (held) {
+      heldHere.current = true;
+      paused.current = true;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- follows the controller's hold
+      setStarted(false);
+    } else if (heldHere.current) {
+      // the hold ended elsewhere (a stop's Play): the road may start it again
+      heldHere.current = false;
+      paused.current = false;
+    }
   }, [deck, held]);
 
   // Leaving for the board or the next stop with the beds on, they wait for
@@ -140,7 +148,8 @@ export function useBoardSound(
     startRef.current = start;
   });
   const player = useRef<soundCtl.BedsPlayer>(null);
-  const claimed = !deck && !!label && started;
+  // held, a board not yet begun is still the widget's to play
+  const claimed = !deck && !!label && (started || held);
   const hasBeds = !!(sound?.music || sound?.scene);
   useEffect(() => {
     if (!claimed && !player.current) return;
