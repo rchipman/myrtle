@@ -91,9 +91,10 @@ describe("follow along targets (path-narration-follow-along)", () => {
   });
 
   it("reads the world around the story where the page shows it: after the bridge in", () => {
+    // a stop with a bridge in, so the order against it is checked
     const script = stopScript({
       path: "whole-story",
-      stop: "in-the-beginning",
+      stop: "abrahams-call",
       arcEnds: false,
       last: false,
       ideas: [],
@@ -104,8 +105,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
     const world = where?.indexOf("world.mp3") ?? -1;
     expect(where?.indexOf("picture.mp3")).toBeGreaterThanOrEqual(0);
     expect(world).toBeGreaterThan(where!.indexOf("picture.mp3"));
-    const bridge = where?.indexOf("bridge-before.mp3") ?? -1;
-    if (bridge >= 0) expect(world).toBeGreaterThan(bridge);
+    const bridge = where!.indexOf("bridge-before.mp3");
+    expect(bridge).toBeGreaterThanOrEqual(0);
+    expect(world).toBeGreaterThan(bridge);
     expect(script?.where[world]).toMatchObject({ kind: "clip", at: "world" });
   });
 
