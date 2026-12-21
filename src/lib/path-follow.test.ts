@@ -159,6 +159,14 @@ describe("alignWords", () => {
     expect(map.slice(3)).toEqual([0, 1, 2, 3, 4, 9, 10, 11, 12]);
   });
 
+  it("passes over a title that opens with the text's first word", () => {
+    const said = "The valley of dry bones. The hand of the LORD".split(" ");
+    const shown = "The hand of the LORD".split(" ");
+    expect(alignWords(said, shown)).toEqual([
+      -1, -1, -1, -1, -1, 0, 1, 2, 3, 4,
+    ]);
+  });
+
   it("matches across case, curly quotes and punctuation", () => {
     expect(alignWords(["God's", "“Behold,"], ["God’s", "Behold"])).toEqual([
       0, 1,

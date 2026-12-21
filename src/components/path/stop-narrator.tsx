@@ -321,7 +321,9 @@ export function StopNarrator({
   // following, a quote's card is turned to (held still until the page says
   // which card that is); else the card for the voice's share of the step
   const lit = following && heard ? litAt(parts[part], into) : null;
-  const litOn = lit ? `${index}|${litKey(lit)}` : "";
+  // the part too: clips read one after another from the same block (the
+  // welcome, the arc's opening, the picture) each map their own words
+  const litOn = lit ? `${index}|${part}|${litKey(lit)}` : "";
   const litBlock = lit ? `${index}|${lit.at}` : "";
   // where the lit block sits in the deck: its card, or for the idea read
   // across its cards, each card's share of the clip by its words
@@ -433,17 +435,29 @@ export function StopNarrator({
       spot ??= verses.find((v) => v.getClientRects().length) ?? block;
     }
     spotRef.current = spot ?? null;
-    wordsOn.current = { on: litOn, at: wordRanges(parts[part], now, blocks) };
-    // in a deck: turn to its card; an idea's words, card by card
+    const heardHere = wordRanges(parts[part], now, blocks);
+    wordsOn.current = { on: litOn, at: heardHere.at };
+    // in a deck: turn to its card; an idea's words, card by card, each card
+    // when its first word is said (else by its share of the clip's letters)
     const card = blocks.length === 1 ? cardOf(blocks[0]) : -1;
     const sizes = blocks.map((b) => b.textContent?.length ?? 0);
     const total = sizes.reduce((a, b) => a + b, 0);
+    const p = parts[part];
+    const said = heardHere.blockStart;
+    const timed =
+      p?.kind === "clip" &&
+      said &&
+      blocks.every((_, i) => i === 0 || said[i] !== undefined);
     let upTo = 0;
     const shares =
       blocks.length > 1 && total && blocks.every((b) => cardOf(b) >= 0)
         ? blocks.map((b, i) => ({
             card: cardOf(b),
-            upTo: (upTo += sizes[i] / total),
+            upTo: timed
+              ? i === blocks.length - 1
+                ? 1
+                : said[i + 1]! / p.ms
+              : (upTo += sizes[i] / total),
           }))
         : undefined;
     setPlace({ on: litBlock, card, shares });
@@ -631,15 +645,16 @@ function wordRanges(
   p: NarrationPart | undefined,
   now: Lit,
   blocks: HTMLElement[],
-): WordRanges {
-  const none: WordRanges = () => undefined;
-  if (!p || p.kind === "pause" || !paints()) return none;
+): { at: WordRanges; blockStart?: Array<number | undefined> } {
+  const none = { at: (() => undefined) as WordRanges };
+  if (!p || p.kind === "pause") return none;
   if (p.kind === "clip") {
     if (!p.words?.length) return none;
     // a block's words across its text nodes, so a word split by markup (a
     // drop cap's first letter) is still one word
-    const shown: Array<{ range: () => Range; text: string }> = [];
-    for (const block of blocks) {
+    const shown: Array<{ range: () => Range; text: string; block: number }> =
+      [];
+    for (const [bi, block] of blocks.entries()) {
       const nodes = textNodes([block]);
       const starts: number[] = [];
       let all = "";
@@ -657,6 +672,7 @@ function wordRanges(
         const to = from + m[0].length;
         shown.push({
           text: m[0],
+          block: bi,
           range: () => {
             const r = document.createRange();
             r.setStart(...spot(from));
@@ -673,10 +689,19 @@ function wordRanges(
       p.words.map(([from, to]) => p.text.slice(from, to)),
       shown.map((w) => w.text),
     );
-    return (word) => {
-      const k = map[word] ?? -1;
-      // one range per word, so the frame loop sees the same word unchanged
-      return k < 0 ? undefined : (made[k] ??= shown[k].range());
+    // when each block's first word is said, in ms into the clip
+    const blockStart: Array<number | undefined> = [];
+    map.forEach((k, i) => {
+      const b = shown[k]?.block;
+      if (b !== undefined) blockStart[b] ??= p.words![i][2];
+    });
+    return {
+      blockStart,
+      at: (word) => {
+        const k = map[word] ?? -1;
+        // one range per word, so the frame loop sees the same word unchanged
+        return k < 0 ? undefined : (made[k] ??= shown[k].range());
+      },
     };
   }
   const words = p.times?.find((t) => t.v === now.verse)?.words;
@@ -703,10 +728,12 @@ function wordRanges(
     return textNodes(spans);
   };
   const made = new Map<number, Range>();
-  return (word) => {
-    let r = made.get(word);
-    if (!r && (r = verseWord(word))) made.set(word, r);
-    return r;
+  return {
+    at: (word) => {
+      let r = made.get(word);
+      if (!r && (r = verseWord(word))) made.set(word, r);
+      return r;
+    },
   };
   function verseWord(word: number) {
     const w = words![word];

@@ -73,7 +73,8 @@ export const plain = (w: string) =>
  * page doesn't show it. The clip's text is the page's text as spoken (a title
  * read first, markdown, refs and notes left out), so the two are matched as
  * the longest run of words they share in order: a title read out ("A new
- * heaven…") that the text then repeats is passed over, not caught early.
+ * heaven…", "The valley of dry bones. The hand…") is passed over, and the
+ * page's words light when the text itself reaches them.
  */
 export function alignWords(said: readonly string[], shown: readonly string[]) {
   const a = said.map(plain);
@@ -92,14 +93,12 @@ export function alignWords(said: readonly string[], shown: readonly string[]) {
   const out = new Array<number>(n).fill(-1);
   let i = 0;
   let j = 0;
+  // a said word is matched only when passing over it would lose a match:
+  // on a tie it is a word the page doesn't show here (a title read first
+  // that opens as the text does), and the page's word waits for its own
   while (i < n && j < m) {
-    if (
-      a[i] &&
-      a[i] === b[j] &&
-      best[i * w + j] === best[(i + 1) * w + j + 1] + 1
-    ) {
-      out[i++] = j++;
-    } else if (best[(i + 1) * w + j] >= best[i * w + j + 1]) i++;
+    if (best[(i + 1) * w + j] === best[i * w + j]) i++;
+    else if (a[i] && a[i] === b[j]) out[i++] = j++;
     else j++;
   }
   return out;
