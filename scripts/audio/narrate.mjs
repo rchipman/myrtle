@@ -399,7 +399,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
       console.log(
         paid
           ? `ledger: ${recut.length} clips re-cut from ${name}, logged before`
-          : `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, ${line.usd.toFixed(2)}`,
+          : `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, $${line.usd.toFixed(2)}`,
       );
     }
     const sorted = Object.fromEntries(
