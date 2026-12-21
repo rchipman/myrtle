@@ -55,8 +55,29 @@ for (const width of [390, 1280, 1680])
               return Math.abs(top - box.top - (box.bottom - end));
             });
             const offscreen = notes.filter((n) => n.right > innerWidth).length;
-            return { overhang, overlaps, quotes, offscreen };
+            // where each note sits: out of the flow beside the article (its
+            // anchor of no height) from 1280, in the column below that
+            const article = document
+              .querySelector("article")!
+              .getBoundingClientRect().right;
+            const placed = [
+              ...document.querySelectorAll<HTMLElement>("[data-margin-note]"),
+            ].map((n) => ({
+              position: getComputedStyle(n).position,
+              anchor: n.parentElement!.getBoundingClientRect().height,
+              clear: n.getBoundingClientRect().left - article,
+            }));
+            return { overhang, overlaps, quotes, offscreen, placed };
           });
+          // every sitting of both dives has sections and a Did you know?
+          expect(m.overhang.length).toBeGreaterThan(0);
+          expect(m.placed.length).toBeGreaterThan(0);
+          for (const p of m.placed)
+            if (width >= 1280) {
+              expect(p.position).toBe("absolute");
+              expect(p.anchor).toBe(0);
+              expect(p.clear).toBeGreaterThanOrEqual(8);
+            } else expect(p.position).toBe("static");
           // a block's own bottom margin (my-8) is the most a body may run on
           for (const h of m.overhang) expect(h).toBeLessThanOrEqual(41);
           expect(m.overlaps).toBe(0);

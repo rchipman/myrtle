@@ -4,6 +4,8 @@ import { useEffect } from "react";
 
 /** Space kept between two margin notes, in px. */
 const GAP = 16;
+/** Space kept between a note and the article's widest block, in px. */
+const CLEAR = 16;
 
 /**
  * Keeps a dive's margin notes (Did you know?, `data-margin-note`) from
@@ -20,10 +22,21 @@ export function MarginNotes() {
       const notes = [
         ...document.querySelectorAll<HTMLElement>("[data-margin-note]"),
       ];
-      for (const n of notes) n.style.translate = "";
+      for (const n of notes)
+        Object.assign(n.style, { translate: "", left: "", marginLeft: "" });
       if (!wide.matches) return;
       let floor = -Infinity;
       for (const n of notes) {
+        // clear of the article's widest block (quote stacks, views, the
+        // timeline run wider than the text, and a narrow reading measure
+        // makes the text narrower still), not only the paragraph
+        const article = n.closest("article")?.getBoundingClientRect();
+        const anchor = n.parentElement?.getBoundingClientRect();
+        if (article && anchor)
+          Object.assign(n.style, {
+            left: `${Math.ceil(article.right - anchor.left + CLEAR)}px`,
+            marginLeft: "0",
+          });
         const r = n.getBoundingClientRect();
         const push = Math.max(0, floor + GAP - r.top);
         if (push) n.style.translate = `0 ${Math.ceil(push)}px`;
