@@ -383,15 +383,22 @@ export function StopNarrator({
   useEffect(() => {
     litRef.current = lit;
   });
-  const target = useRef<{ step: number; want: number; reached: boolean }>(null);
-  // the reader took the voice back a part: the deck goes back with it
+  const target = useRef<{
+    step: number;
+    want: number;
+    rewind: number;
+    reached: boolean;
+  }>(null);
+  // the reader took the voice back a part: the deck goes back with it, even
+  // to the card it is aiming for already
   const rewound = useRef(false);
+  const [rewind, setRewind] = useState(0);
   useEffect(() => {
     if (!playing || !stepIds[index]?.startsWith("read-")) return;
     if (want < 0 || flow?.at === undefined) return;
     const t = target.current;
-    if (!t || t.step !== index || t.want !== want)
-      target.current = { step: index, want, reached: false };
+    if (!t || t.step !== index || t.want !== want || t.rewind !== rewind)
+      target.current = { step: index, want, rewind, reached: false };
     const aim = target.current!;
     if (aim.reached) return;
     // the deck is laid out as it is read (path-slides-follow-narration), so
@@ -416,7 +423,7 @@ export function StopNarrator({
       if (litRef.current && onCard && Date.now() > handsOff.current)
         requestAnimationFrame(() => keepInView(onCard));
     }
-  }, [playing, index, stepIds, flow, want, turn]);
+  }, [playing, index, stepIds, flow, want, turn, rewind]);
 
   // follow along: mark what is being read, and keep it in view
   useEffect(() => {
@@ -559,6 +566,7 @@ export function StopNarrator({
   }
   function back() {
     rewound.current = true;
+    setRewind((n) => n + 1);
     if (into > 2000 || part === 0) {
       if (part === 0 && into <= 2000 && index > 0) return go(index - 1);
       return restart(part);
