@@ -83,8 +83,11 @@ async function thumbUrl(file: string) {
   for (let tries = 0; !json; tries++) {
     const res = await fetch(api, { headers: { "User-Agent": AGENT } });
     const text = await res.text();
+    const busy = res.status === 429 || res.status >= 500 || res.ok;
     if (res.ok && text.startsWith("{")) json = JSON.parse(text) as Info;
-    else if (tries >= 5) throw new Error(`${file}: ${res.status} ${text}`);
+    // a refusal that won't change (400, 403, 404) fails at once
+    else if (!busy || tries >= 5)
+      throw new Error(`${file}: ${res.status} ${text.slice(0, 200)}`);
     else await sleep(10000 * (tries + 1));
   }
   const info = Object.values(json.query.pages)[0]?.imageinfo?.[0];

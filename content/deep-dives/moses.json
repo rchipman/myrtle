@@ -249,7 +249,17 @@
               "credit": "Public domain",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicola_Froment,_Triptych_of_the_Burning_Bush,_1475,_Aix-en-Provence,_Church_Saint-Sauveur.jpg",
               "focus": [0.5, 0.5],
-              "status": "draft"
+              "status": "draft",
+              "nudity": true,
+              "swap": {
+                "src": "/art/dives/moses/froment-burning-bush-swap.webp",
+                "alt": "Detail of Froment's triptych: Moses, barefoot in a red cloak, shields his eyes before an angel among his flock.",
+                "title": "Nicolas Froment, Triptych of the Burning Bush, 1475 to 1476. Cathedral of Saint-Sauveur, Aix-en-Provence (detail)",
+                "credit": "Public domain, cropped",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicola_Froment,_Triptych_of_the_Burning_Bush,_1475,_Aix-en-Provence,_Church_Saint-Sauveur.jpg",
+                "focus": [0.5, 0.5],
+                "status": "draft"
+              }
             }
           }
         }
@@ -542,8 +552,8 @@
               "swap": {
                 "src": "/art/dives/moses/poussin-golden-calf-swap.webp",
                 "alt": "Detail of Poussin's painting: Moses comes down the mountain holding up the tablets as the golden calf stands garlanded on its altar.",
-                "title": "Nicolas Poussin, The Adoration of the Golden Calf, about 1633 to 1634. National Gallery, London",
-                "credit": "Public domain",
+                "title": "Nicolas Poussin, The Adoration of the Golden Calf, about 1633 to 1634. National Gallery, London (detail)",
+                "credit": "Public domain, cropped",
                 "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L'Adoration_du_Veau_d'or.jpg",
                 "status": "draft",
                 "focus": [0.5, 0.5]
@@ -1030,13 +1040,13 @@
           "kind": "figure",
           "after": 3,
           "layout": "side",
-          "caption": "Ramesses II, king of Egypt in the 13th century BC. Readers who hold the late date for the exodus set the story in his reign, partly because Exodus names the store city Rameses.",
+          "caption": "The foot of a seated statue of Ramesses II in Turin, his queen small beside it. Readers who hold the late date set the exodus in his reign, partly for the store city Rameses.",
           "art": {
             "brief": "A museum statue of Ramesses II, the king the late date of the exodus names.",
             "image": {
               "src": "/art/dives/moses/sections-5.webp",
-              "alt": "A seated granodiorite statue of Ramesses II in a museum, wearing the royal headcloth.",
-              "title": "Statue of Ramesses II, granodiorite, 19th Dynasty. Museo Egizio, Turin",
+              "alt": "The foot and pleated kilt of a great seated granite statue of Ramesses II, with a small standing figure of a queen carved beside his leg.",
+              "title": "Statue of Ramesses II (detail: his foot and a small queen beside the throne), granodiorite, 19th Dynasty. Museo Egizio, Turin",
               "credit": "CC0",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Ramesses_II,_granodiorite_-_Museo_Egizio_(Turin)_C_1380_p05.jpg",
               "focus": [0.5, 0.3],
@@ -1997,7 +2007,7 @@
             "brief": "Photograph of Harriet Tubman standing, taken in the late 1860s, in a dark dress with a white collar, one hand resting on a chair back.",
             "image": {
               "src": "/art/dives/moses/sections-11-inserts-1.webp",
-              "alt": "Harriet Tubman standing in a dark dress with a white collar, one hand resting on a chair back, in a studio portrait from the late 1860s.",
+              "alt": "Harriet Tubman seated in a chair in a dark bodice and a light patterned skirt, one arm resting on the chair back.",
               "title": "Benjamin F. Powelson, Harriet Tubman, carte de visite, Auburn, New York, about 1868 to 1869. Library of Congress",
               "credit": "Public domain",
               "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harriet_Tubman_c1868-69.jpg",
@@ -2196,8 +2206,8 @@
                   "swap": {
                     "src": "/art/dives/moses/alma-tadema-finding-of-moses-swap.webp",
                     "alt": "Detail of Alma-Tadema's painting: shaven-headed bearers and a lute player walking beside the princess's chair on the Nile bank.",
-                    "title": "Lawrence Alma-Tadema, The Finding of Moses, 1904. Private collection",
-                    "credit": "Public domain",
+                    "title": "Lawrence Alma-Tadema, The Finding of Moses, 1904. Private collection (detail)",
+                    "credit": "Public domain, cropped",
                     "sourceUrl": "https://commons.wikimedia.org/wiki/File:1904_Lawrence_Alma-Tadema_-_The_Finding_of_Moses.jpg",
                     "focus": [0.5, 0.4],
                     "status": "draft"
