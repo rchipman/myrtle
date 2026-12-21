@@ -85,7 +85,10 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
       recap("A shepherd boy."),
       recap("Fire on the mountain."),
       recap("Rain at last."),
-    ]).map((f) => f.phrase);
+    ])
+      // the closings differ anyway: the openings are what is judged
+      .filter((f) => f.end === "opens")
+      .map((f) => f.phrase);
     expect(found).toContain("we see the king");
     expect(found).toContain("we see the kingdom");
   });
