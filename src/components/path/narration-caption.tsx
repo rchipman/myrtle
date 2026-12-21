@@ -29,7 +29,11 @@ export function NarrationCaption({
   shown,
   playing,
   clock,
+  moved,
 }: {
+  /** Changes when the player is moved by hand (Back, On, a restart), so a
+   * paused caption reads its clock again. */
+  moved?: number;
   /** The clip being said, or the last one while the band sinks. */
   caption: Caption | null;
   shown: boolean;
@@ -81,7 +85,7 @@ export function NarrationCaption({
     return () => cancelAnimationFrame(raf);
     // the clock is read on each frame, not a reason to start again
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, words, playing, shown]);
+  }, [id, words, playing, shown, moved]);
 
   if (!caption) return null;
   return (

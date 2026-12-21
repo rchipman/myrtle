@@ -722,6 +722,7 @@ export function StopNarrator({
         caption={caption}
         shown={captionOn}
         playing={playing}
+        moved={take}
         // paused in a breath or the reflect stop's wait: the last word said
         clock={() =>
           playing
