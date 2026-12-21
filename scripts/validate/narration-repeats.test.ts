@@ -1,5 +1,9 @@
+import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
+  checkNarrationRepeats,
   overlappingLeadIns,
   repeatedPhrases,
   retold,
@@ -163,5 +167,28 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
     expect(
       retold("Good to have you. The builders of Babel scattered.", recap),
     ).toBeUndefined();
+  });
+
+  it("reports a broken narration file and reads past a broken path file", () => {
+    // Codex on 557914b8: one bad file never stops the whole run
+    const root = mkdtempSync(join(tmpdir(), "narration-repeats-"));
+    mkdirSync(join(root, "content/paths/narration"), { recursive: true });
+    writeFileSync(join(root, "content/paths/narration/broken.json"), "{ not");
+    writeFileSync(
+      join(root, "content/paths/narration/odd.json"),
+      JSON.stringify({
+        stops: { a: { welcome: 3, leadIns: { "Gen 1:1": 7 } } },
+      }),
+    );
+    writeFileSync(join(root, "content/paths/odd.json"), "{ not");
+    const issues = checkNarrationRepeats(root);
+    expect(issues).toEqual([
+      {
+        file: "content/paths/narration/broken.json",
+        path: "",
+        message: "not valid JSON",
+        level: "error",
+      },
+    ]);
   });
 });

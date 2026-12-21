@@ -84,8 +84,9 @@ function clips(stop: Stop): Array<{ kind: string; key: string; text: string }> {
   for (const [field, v] of Object.entries(stop)) {
     if (typeof v === "string") out.push({ kind: field, key: field, text: v });
     else if (field === "leadIns" && v && typeof v === "object")
-      for (const [ref, text] of Object.entries(v as Record<string, string>))
-        out.push({ kind: "leadIn", key: `leadIns.${ref}`, text });
+      for (const [ref, text] of Object.entries(v as Record<string, unknown>))
+        if (typeof text === "string")
+          out.push({ kind: "leadIn", key: `leadIns.${ref}`, text });
   }
   return out;
 }
@@ -227,19 +228,28 @@ export function retold(welcome: string, recap: string) {
   return undefined;
 }
 
+/** A JSON file, or undefined when it can't be read (the loader reports a
+ * broken path file; a broken narration file is reported below). */
+function readJson(f: string): unknown {
+  try {
+    return JSON.parse(readFileSync(f, "utf8"));
+  } catch {
+    return undefined;
+  }
+}
+
 /** Each stop's recap, road and side, from the path itself. */
 function recaps(root: string, path: string) {
-  const f = join(root, `content/paths/${path}.json`);
-  if (!existsSync(f)) return new Map<string, string>();
-  const p = JSON.parse(readFileSync(f, "utf8")) as {
-    sessions?: Array<{ id: string; recap?: string }>;
-    sideStops?: Array<{ id: string; recap?: string }>;
-  };
-  return new Map(
-    [...(p.sessions ?? []), ...(p.sideStops ?? [])].flatMap((s) =>
-      s.recap ? [[s.id, s.recap] as const] : [],
-    ),
-  );
+  const out = new Map<string, string>();
+  const p = readJson(join(root, `content/paths/${path}.json`)) as {
+    sessions?: unknown;
+    sideStops?: unknown;
+  } | null;
+  for (const list of [p?.sessions, p?.sideStops])
+    for (const s of Array.isArray(list) ? list : [])
+      if (typeof s?.id === "string" && typeof s.recap === "string")
+        out.set(s.id, s.recap);
+  return out;
 }
 
 export function checkNarrationRepeats(root = process.cwd()): Issue[] {
@@ -250,8 +260,19 @@ export function checkNarrationRepeats(root = process.cwd()): Issue[] {
     const file = `content/paths/narration/${name}`;
     const warn = (path: string, message: string) =>
       issues.push({ file, path, message, level: "warning" });
-    const n = JSON.parse(readFileSync(join(dir, name), "utf8")) as Narration;
-    const stops = Object.entries(n.stops ?? {});
+    const n = readJson(join(dir, name)) as Narration | undefined;
+    if (!n || typeof n !== "object") {
+      issues.push({
+        file,
+        path: "",
+        message: "not valid JSON",
+        level: "error",
+      });
+      continue;
+    }
+    const stops = Object.entries(n.stops ?? {}).filter(
+      (e): e is [string, Stop] => !!e[1] && typeof e[1] === "object",
+    );
     const recap = recaps(root, name.replace(/\.json$/, ""));
     for (const [id, stop] of stops) {
       const run =
