@@ -229,8 +229,14 @@ export function IdeaCards({
           card.index === 0 ? idea.title : idea.heads?.[card.index - 1];
         return (
           <>
+            {/* the idea's clip opens with its title, so the title is part
+                of what is said and lit word by word (no wash: the body
+                alone wears now-verse); later cards' heads aren't read */}
             {paired && head && (
-              <h3 className="mb-(--space-4) type-headline-m text-balance">
+              <h3
+                className="mb-(--space-4) type-headline-m text-balance"
+                data-said={card.index === 0 ? "idea" : undefined}
+              >
                 {head}
               </h3>
             )}

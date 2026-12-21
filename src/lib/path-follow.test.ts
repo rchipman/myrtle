@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { alignWords, litAt, litKey, wordAt } from "./path-follow";
 import type { NarrationPart } from "@/lib/content/stop-narration";
 
@@ -177,5 +178,49 @@ describe("alignWords", () => {
     expect(
       alignWords(["one", "twelve", "gates"], ["one", "12", "gates"]),
     ).toEqual([0, -1, 2]);
+  });
+});
+
+describe("an idea's title, lit as its clip says it (narration-title-word-light)", () => {
+  // the Whole Story's idea clips as voiced, and each idea as the deck shows
+  // it: the title's h3 and the body paragraphs, both `data-said="idea"`
+  const manifest = JSON.parse(
+    readFileSync("data/audio/narration/whole-story.json", "utf8"),
+  ) as Record<string, { text: string }>;
+  const timings = JSON.parse(
+    readFileSync("data/audio/narration/whole-story.words.json", "utf8"),
+  ) as Record<string, Array<[number, number, number, number]>>;
+  const ideaDirs = [
+    ...readdirSync("content/books").map((b) => `content/books/${b}/ideas`),
+    ...readdirSync("content/beyond").map((t) => `content/beyond/${t}/ideas`),
+  ];
+  const idea = (id: string) => {
+    const dir = ideaDirs.find((d) => existsSync(`${d}/${id}.json`));
+    return JSON.parse(readFileSync(`${dir}/${id}.json`, "utf8")) as {
+      title: string;
+      body: string[];
+    };
+  };
+  const words = (t: string) => t.match(/[\p{L}\p{N}'’]+/gu) ?? [];
+  const keys = Object.keys(manifest).filter(
+    (k) => k.startsWith("_idea/") && timings[k]?.length,
+  );
+
+  it("covers the Whole Story's idea clips", () => {
+    expect(keys.length).toBeGreaterThan(50);
+  });
+
+  it.each(keys)("%s: every title word maps to the title, in order", (key) => {
+    const { title, body } = idea(key.slice("_idea/".length));
+    const { text } = manifest[key];
+    expect(text.startsWith(title)).toBe(true);
+    const said = timings[key].map(([from, to]) => text.slice(from, to));
+    const heading = words(title);
+    const map = alignWords(said, [...heading, ...words(body.join(" "))]);
+    // the title is the clip's first words: each lights its own word in the
+    // h3, then the body begins where the title ends, none skipped between
+    const titled = timings[key].filter(([from]) => from < title.length);
+    expect(map.slice(0, titled.length)).toEqual(heading.map((_, i) => i));
+    expect(map[titled.length]).toBe(heading.length);
   });
 });
