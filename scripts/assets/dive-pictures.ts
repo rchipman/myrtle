@@ -70,8 +70,7 @@ async function thumbUrl(file: string) {
     iiurlwidth: String(FETCH_WIDTH),
     format: "json",
   }).toString();
-  const res = await fetch(api, { headers: { "User-Agent": AGENT } });
-  const json = (await res.json()) as {
+  type Info = {
     query: {
       pages: Record<
         string,
@@ -79,6 +78,15 @@ async function thumbUrl(file: string) {
       >;
     };
   };
+  // a busy Commons answers in plain words, not JSON: wait and ask again
+  let json: Info | undefined;
+  for (let tries = 0; !json; tries++) {
+    const res = await fetch(api, { headers: { "User-Agent": AGENT } });
+    const text = await res.text();
+    if (res.ok && text.startsWith("{")) json = JSON.parse(text) as Info;
+    else if (tries >= 5) throw new Error(`${file}: ${res.status} ${text}`);
+    else await sleep(10000 * (tries + 1));
+  }
   const info = Object.values(json.query.pages)[0]?.imageinfo?.[0];
   if (!info) throw new Error(`${file}: not on Commons`);
   return info.width > FETCH_WIDTH && info.thumburl ? info.thumburl : info.url;
