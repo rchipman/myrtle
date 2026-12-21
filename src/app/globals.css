@@ -3085,3 +3085,15 @@ html:has(dialog:modal) {
 [inert] [data-card-body] {
   scrollbar-width: none;
 }
+
+/* The Continue pill and the sound player share the bottom-left corner: while
+   the player shows, the pill rides just above it (Rob, 2026-12-20: "the sound
+   controller covers the continue button"). */
+body:has([data-sound-pill]) .continue-dock {
+  bottom: 5.25rem;
+}
+@media (min-width: 48rem) {
+  body:has([data-sound-pill]) .continue-dock {
+    bottom: 6rem;
+  }
+}

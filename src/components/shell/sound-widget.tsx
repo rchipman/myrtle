@@ -212,6 +212,8 @@ export function SoundWidget() {
       <div
         aria-hidden={away || open}
         inert={away || open}
+        // the Continue pill sits above it while it shows (globals.css)
+        data-sound-pill={away || open ? undefined : ""}
         className={cn(
           PANEL_FLOATING,
           "fixed bottom-3 left-3 z-40 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-full py-1.5 pr-2 pl-1.5 transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none md:bottom-5 md:left-5",
