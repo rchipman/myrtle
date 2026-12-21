@@ -26,7 +26,12 @@ vi.mock("node:fs", async (real) => {
   return { ...fs, default: { ...fs, readFileSync }, readFileSync };
 });
 
-import { stopScript, type NarrationPart } from "./stop-narration";
+import {
+  pathNarrated,
+  stopScript,
+  voicesPath,
+  type NarrationPart,
+} from "./stop-narration";
 
 const verses = (parts: NarrationPart[] | undefined, ref: string) =>
   parts?.find(
@@ -123,5 +128,47 @@ describe("follow along targets (path-narration-follow-along)", () => {
       script?.[step].flatMap((p) => (p.kind === "clip" && p.at ? [p.at] : []));
     expect(at("where")).toContain("opening");
     expect(at("reflect")).toContain("reflect");
+  });
+});
+
+describe("a path counts as narrated (paths-narrated-mark)", () => {
+  const clip = { src: "/a.mp3", hash: "x", ms: 1000, text: "Words." };
+  const path = {
+    sessions: [{ id: "one", ideas: ["first"] }],
+    sideStops: [{ id: "aside", ideas: ["second"] }],
+  };
+  const all = {
+    "one/reflect": clip,
+    "_idea/first": clip,
+    "aside/reflect": clip,
+    "_idea/second": clip,
+  };
+
+  it("when every stop's Reflect and every idea is voiced, side stops too", () => {
+    expect(voicesPath(all, path)).toBe(true);
+  });
+
+  it("not when a stop, an idea or a side stop is missing, or no file", () => {
+    const without = (key: string) =>
+      Object.fromEntries(Object.entries(all).filter(([k]) => k !== key));
+    expect(voicesPath(without("one/reflect"), path)).toBe(false);
+    expect(voicesPath(without("_idea/first"), path)).toBe(false);
+    expect(voicesPath(without("aside/reflect"), path)).toBe(false);
+    expect(voicesPath(null, path)).toBe(false);
+    expect(voicesPath(all, { sessions: [] })).toBe(false);
+  });
+
+  it("reads the path's own manifest", () => {
+    expect(
+      pathNarrated({
+        id: "the-jordan",
+        sessions: [
+          { id: "lot-sees-the-plain", ideas: ["lot-chooses-the-plain"] },
+        ],
+      }),
+    ).toBe(true);
+    expect(
+      pathNarrated({ id: "no-such-path", sessions: [{ id: "a", ideas: [] }] }),
+    ).toBe(false);
   });
 });

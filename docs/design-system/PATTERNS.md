@@ -42,6 +42,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **A box of content**: `PANEL_RAISED`, `PANEL_INSET` or `PANEL_FLOATING` (src/lib/ui.ts), titled by `PANEL_HEADING`. Pages: everywhere. Specimen: #panels.
 - **A book, as the reader's own**: `BookCover` (progress/journey-row.tsx) in its `CoverFrame` with `FitTitle`; fanned three at a time by `CoverFan` (myrtle/cover-fan.tsx). Pages: /journey, home. Specimen: #book-covers.
 - **A book's deck lying closed**: `DeckShelf` and `Spread` (progress/deck-shelf.tsx). Pages: /journey, era pages. Specimen: #decks.
+- **A path to choose**: `PathChoiceCard` (path/path-choice-card.tsx): its picture or slot, the meta line (what it follows, its minutes, and a muted headphones "Narrated" once every stop is voiced, from `pathNarrated` in src/lib/content/stop-narration.ts), title, summary, award, progress and passport. Pages: /paths, /read. Specimen: #library.
 
 ### Path stops
 

@@ -1,7 +1,7 @@
 import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "@/components/myrtle/link";
-import { ImageIcon } from "lucide-react";
+import { Headphones, ImageIcon } from "lucide-react";
 import { PictureCredit } from "@/components/myrtle/outside-picture";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { PathCardPassport } from "@/components/path/path-card-passport";
@@ -9,6 +9,7 @@ import { PathChoiceProgress } from "@/components/path/path-choice-progress";
 import { pathIndex, type VisiblePath } from "@/lib/content/paths";
 import type { Award } from "@/lib/content/schema";
 import { getScene } from "@/lib/scenes";
+import { pathNarrated } from "@/lib/content/stop-narration";
 import { pathHref } from "@/lib/path-href";
 import { pathPlain } from "@/lib/path-art";
 import { CARD } from "@/lib/ui";
@@ -94,6 +95,19 @@ export function PathChoiceCard({
             ? FOLLOWS[path.follows]
             : "One thread"}{" "}
         · about {Math.round(minutes / 5) * 5} minutes in all
+        {pathNarrated(path) && (
+          <>
+            {" "}
+            {/* a fact about the path, not a control: the Listen button's
+                headphones, muted, kept with its word when the line wraps.
+                The icon is the separator, so no dot is left at a line's
+                end or start when it wraps at 390 */}
+            <span className="inline-flex items-center gap-1 whitespace-nowrap text-ink-muted">
+              <Headphones aria-hidden className="size-3.5 flex-none" />
+              Narrated
+            </span>
+          </>
+        )}
       </p>
       <H className="font-reading text-2xl font-medium group-hover:underline">
         <Link

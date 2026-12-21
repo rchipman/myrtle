@@ -255,6 +255,37 @@ export function stopScript({
   return script;
 }
 
+/** A path's stops, road and side alike, with the ideas each reads. */
+type PathStops = {
+  sessions: Array<{ id: string; ideas: string[] }>;
+  sideStops?: Array<{ id: string; ideas: string[] }>;
+};
+
+/**
+ * Whether a manifest voices a whole path (paths-narrated-mark): every stop's
+ * Reflect and every idea it reads. Partly voiced paths don't count.
+ */
+export function voicesPath(manifest: Manifest | null, path: PathStops) {
+  if (!manifest) return false;
+  const stops = [...path.sessions, ...(path.sideStops ?? [])];
+  return (
+    stops.length > 0 &&
+    stops.every(
+      (s) =>
+        `${s.id}/reflect` in manifest &&
+        s.ideas.every((id) => `_idea/${id}` in manifest),
+    )
+  );
+}
+
+/** Whether every stop of a path is read aloud (the Paths page's mark). */
+export function pathNarrated(path: PathStops & { id: string }) {
+  return voicesPath(
+    readJson<Manifest>(`data/audio/narration/${path.id}.json`),
+    path,
+  );
+}
+
 /**
  * Each verse's window in the chapter's reading, for a one-chapter ref, with
  * the quote showing it when that isn't the first (`quotes`, in order).
