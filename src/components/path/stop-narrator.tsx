@@ -722,7 +722,14 @@ export function StopNarrator({
         caption={caption}
         shown={captionOn}
         playing={playing}
-        clock={() => (playing ? voice().currentTime * 1000 : intoRef.current)}
+        // paused in a breath or the reflect stop's wait: the last word said
+        clock={() =>
+          playing
+            ? voice().currentTime * 1000
+            : held
+              ? saidInto
+              : intoRef.current
+        }
       />
       <span
         className="flex items-center gap-1 font-ui"
