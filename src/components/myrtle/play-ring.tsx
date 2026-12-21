@@ -75,7 +75,7 @@ export function PlayRing({
       </PlayButton>
       {/* the way through, as a ring round the play button (Rob, 2026-12-08) */}
       <span
-        className="relative grid size-10 place-items-center"
+        className="relative grid size-10 shrink-0 place-items-center"
         role="progressbar"
         aria-label={where}
         aria-valuemin={0}
