@@ -8,6 +8,9 @@
  *    before it has at least 80% of its cards (PASS_SHARE, rounded up), or as
  *    soon as anything has been done at the stop itself (a card or a read), so
  *    work done elsewhere on Myrtle is never locked away.
+ *  - An Explorer finds every stop open (docs/plans/modes-and-journal.md:
+ *    "Nothing is locked"); the rule above is a Scholar's. Either way a stop
+ *    is reached by that rule, which the road's walked line follows.
  *  - A stop is mastered when every one of its cards is collected.
  *  - The current stop is the first open stop not mastered, else the last stop.
  *
@@ -30,7 +33,11 @@ export type StopState = {
   total: number;
   /** Cards needed to open the next stop. */
   toOpenNext: number;
+  /** Open to walk: always for an Explorer, else once reached. */
   open: boolean;
+  /** Reached in order: the first stop, one worked on, or the one after a
+   * finished stop (a Scholar's rule for open). */
+  reached: boolean;
   mastered: boolean;
 };
 
@@ -45,6 +52,8 @@ export function stopStates(
    * the stop before it is stamped and is mastered once it is stamped itself,
    * in place of counting cards (Rob, 2026-12-13). */
   stamped?: Set<string>,
+  /** The reader's mode: an Explorer's stops are all open (explorer-stops-open). */
+  mode: "explorer" | "scholar" = "scholar",
 ): { stops: StopState[]; current: number } {
   const out: StopState[] = [];
   stops.forEach((s, i) => {
@@ -55,7 +64,7 @@ export function stopStates(
       collected > 0 ||
       s.ideas.some((id) => read.has(id)) ||
       s.cards.some((k) => latest.has(k));
-    const open =
+    const reached =
       i === 0 ||
       touched ||
       (prev !== undefined &&
@@ -67,7 +76,8 @@ export function stopStates(
       collected,
       total,
       toOpenNext: Math.max(0, cardsToPass(total) - collected),
-      open,
+      open: reached || mode === "explorer",
+      reached,
       mastered: stamped ? stamped.has(s.id) : total > 0 && collected === total,
     });
   });

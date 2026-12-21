@@ -47,6 +47,27 @@ describe("path stops", () => {
     expect(r.stops.map((s) => s.open)).toEqual([true, false, true]);
   });
 
+  it("opens every stop for an Explorer, reached still in order", () => {
+    const r = stopStates(stops, new Map(), new Set(), undefined, "explorer");
+    expect(r.stops.map((s) => s.open)).toEqual([true, true, true]);
+    expect(r.stops.map((s) => s.reached)).toEqual([true, false, false]);
+    expect(r.stops.some((s) => s.mastered)).toBe(false);
+    expect(r.current).toBe(0);
+  });
+
+  it("keeps a Scholar's stops in order, stamped one by one", () => {
+    const r = stopStates(
+      stops,
+      new Map(),
+      new Set(),
+      new Set(["a"]),
+      "scholar",
+    );
+    expect(r.stops.map((s) => s.open)).toEqual([true, true, false]);
+    expect(r.stops.map((s) => s.mastered)).toEqual([true, false, false]);
+    expect(r.current).toBe(1);
+  });
+
   it("points at the last stop when everything is mastered", () => {
     const all = right(...stops.flatMap((s) => s.cards));
     expect(stopStates(stops, all, new Set()).current).toBe(2);

@@ -74,7 +74,7 @@ import {
   takeTravel,
   type Travel,
 } from "@/lib/path-travel";
-import { latestAnswers, sessionSide } from "@/lib/progress/rules";
+import { latestAnswers, readerMode, sessionSide } from "@/lib/progress/rules";
 import { stopStates, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 import { Tip } from "@/components/myrtle/tip";
@@ -249,7 +249,16 @@ export function PathJourney({
     const stamped = walked
       ? new Set(walked.sessions.filter((x) => x.complete).map((x) => x.id))
       : undefined;
-    return { ...stopStates(stops, latest, read, stamped), sideDone };
+    return {
+      ...stopStates(
+        stops,
+        latest,
+        read,
+        stamped,
+        progress ? readerMode(progress) : undefined,
+      ),
+      sideDone,
+    };
   }, [progress, stops, walked]);
 
   // null follows the reader's current stop until they choose one.
@@ -419,7 +428,9 @@ export function PathJourney({
   const S = Math.max(260, Math.min(620, width * 0.6));
   const A = Math.round(Math.min(narrow ? 70 : 110, H * 0.17));
   const x = (i: number) => (i + 1) * S;
-  const lastOpen = states.reduce((n, s, i) => (s.open ? i : n), 0);
+  // the walked line runs to the last stop reached in order, even where an
+  // Explorer finds every stop open
+  const lastOpen = states.reduce((n, s, i) => (s.reached ? i : n), 0);
   const road = useMemo(() => {
     const seg = (i: number) => {
       const up = i % 2 === 0 ? -1 : 1;

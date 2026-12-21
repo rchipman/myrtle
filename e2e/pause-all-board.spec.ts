@@ -44,7 +44,7 @@ for (const width of [1280, 390]) {
           // a move along the road starts the board's beds
           await page.getByRole("button", { name: "Next stop" }).click();
           await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
-          // stop 2 is locked: back to stop 1, playing on
+          // back to stop 1, playing on
           await page.getByRole("button", { name: "Previous stop" }).click();
         }
         await page.getByRole("link", { name: /Walk the path/ }).click();

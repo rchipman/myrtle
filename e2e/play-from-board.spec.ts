@@ -21,6 +21,15 @@ async function track(page: Page) {
   });
 }
 
+/** A reader who chose Scholar: the board's stops open in order. */
+const scholar = (page: Page) =>
+  page.addInitScript(() =>
+    localStorage.setItem(
+      "myrtle-progress-2",
+      JSON.stringify({ v: 2, mode: { mode: "scholar", at: 1 } }),
+    ),
+  );
+
 /** The narrator's clips playing now. */
 const voicePlaying = (page: Page) =>
   page.evaluate(() =>
@@ -67,14 +76,35 @@ for (const width of [1280, 390]) {
     expect(new URL(page.url()).hash).toBe("");
   });
 
-  test(`a stop not yet open has no Play, ${width}`, async ({ page }) => {
+  test(`a Scholar's stop not yet open has no Play, ${width}`, async ({
+    page,
+  }) => {
     await page.setViewportSize({ width, height: 900 });
+    await scholar(page);
     await page.goto("/path");
+    await page.getByRole("button", { name: "Next stop" }).click();
     await page.getByRole("button", { name: "Next stop" }).click();
     await expect(page.getByText(/stamp it to open this stop/)).toBeVisible();
     await expect(page.getByRole("button", { name: /^Listen to / })).toHaveCount(
       0,
     );
+  });
+
+  // explorer-stops-open: an Explorer (the default) finds every stop open
+  test(`an Explorer's third stop is open with its Play, ${width}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/path");
+    await page.getByRole("button", { name: "Next stop" }).click();
+    await page.getByRole("button", { name: "Next stop" }).click();
+    await expect(
+      page.getByRole("link", { name: /Walk the path/ }),
+    ).toBeVisible();
+    await expect(page.getByText(/stamp it to open this stop/)).toHaveCount(0);
+    await expect(
+      page.getByRole("button", { name: /^Listen to / }),
+    ).toBeVisible();
   });
 }
 
