@@ -54,16 +54,21 @@ export function DiveTimelineView({
                     "bg-rule-strong",
                   )}
                 />
-                <span
-                  className={cn(
-                    "relative mt-1 rounded-full",
-                    now
-                      ? "size-3.5 bg-ink ring-4 ring-surface-raised"
-                      : e.certainty === "scripture"
-                        ? "size-2.5 border-2 border-ink bg-page"
-                        : "size-2.5 bg-ink-muted",
-                  )}
-                />
+                {/* the dot sits on the middle of the title's first line
+                    (text-lg, leading-snug), whatever its size (Rob,
+                    2026-12-20: "slightly off vertical centering") */}
+                <span className="relative flex h-[calc(1.125rem*1.375)] items-center">
+                  <span
+                    className={cn(
+                      "rounded-full",
+                      now
+                        ? "size-3.5 bg-ink ring-4 ring-surface-raised"
+                        : e.certainty === "scripture"
+                          ? "size-2.5 border-2 border-ink bg-page"
+                          : "size-2.5 bg-ink-muted",
+                    )}
+                  />
+                </span>
               </div>
               <div className={cn("min-w-0", last ? "pb-2" : "pb-7")}>
                 <p className="font-read text-lg leading-snug font-medium">
