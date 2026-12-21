@@ -516,7 +516,11 @@ export function StopNarrator({
     const paint = () => {
       const map = wordsOn.current;
       if (map?.on !== litOn) return;
-      const ms = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
+      // paused, the player's own place in the part (a Back or On while
+      // paused hasn't moved the voice yet), as the caption reads it
+      const ms = playing
+        ? el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0)
+        : intoRef.current;
       const now = litAt(p, ms);
       // only the word of what is marked (the voice may not have moved on yet)
       const range =

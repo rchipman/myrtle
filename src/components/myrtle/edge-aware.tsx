@@ -109,35 +109,23 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       // refit as the content changes, for a sheet opened upward
       const ro = new ResizeObserver(() => fit());
       ro.observe(pop);
-      // and as what it keeps clear of comes, goes, moves or grows (a caption
-      // rising in, a longer one)
-      const watch = () => {
+      // and, frame by frame while open, as what it keeps clear of comes,
+      // goes, rises in or grows (a caption mounting, sliding up, a longer
+      // one): a mark that moves by transform is seen by no observer
+      let raf = 0;
+      const track = () => {
+        raf = requestAnimationFrame(track);
         fit();
-        if (clear)
-          for (const el of document.querySelectorAll<HTMLElement>(clear))
-            ro.observe(el);
       };
-      const mo = new MutationObserver(watch);
-      if (clear)
-        mo.observe(document.body, {
-          subtree: true,
-          attributes: true,
-          attributeFilter: ["data-shown"],
-        });
-      watch();
+      fit();
+      if (clear) raf = requestAnimationFrame(track);
       addEventListener("resize", fit);
       addEventListener("scroll", fit, true);
-      if (clear) {
-        addEventListener("animationend", watch, true);
-        addEventListener("transitionend", watch, true);
-      }
       live.set(pop, () => {
         ro.disconnect();
-        mo.disconnect();
+        cancelAnimationFrame(raf);
         removeEventListener("resize", fit);
         removeEventListener("scroll", fit, true);
-        removeEventListener("animationend", watch, true);
-        removeEventListener("transitionend", watch, true);
       });
     };
     document.addEventListener("toggle", onToggle, true);
