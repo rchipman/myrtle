@@ -378,6 +378,7 @@ export function SessionSteps({
                       sound={beds.scene}
                       draft={beds.draft}
                       playing={beds.started}
+                      bedsOn={beds.started}
                       className="size-11"
                     />
                   </span>

@@ -634,6 +634,7 @@ export function StopNarrator({
             heading="Under the stop"
             end
             clear=".narr-band[data-shown] .atlas-cinema-line"
+            bedsOn={beds.started}
             mix={beds.mix}
             onLevel={beds.setLevel}
             music={beds.music}

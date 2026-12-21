@@ -59,7 +59,7 @@ export function useBoardSound(
   deck = false,
   label?: string,
 ) {
-  const { mix, now } = soundCtl.useSound();
+  const { mix, now, held } = soundCtl.useSound();
   const [started, setStarted] = useState(false);
   const playing = useRef(false);
   /** The reader paused the beds in the widget: a move along the road
@@ -92,7 +92,8 @@ export function useBoardSound(
     kind: "music",
     beds: one(sound?.music),
     verse: 1,
-    playing: started,
+    // Pause all holds them where no player leads them (under the deck)
+    playing: started && !held,
     level: mix.music,
     duck,
   });
@@ -100,7 +101,7 @@ export function useBoardSound(
     kind: "sound",
     beds: one(sound?.scene),
     verse: 1,
-    playing: started,
+    playing: started && !held,
     level: mix.sound,
     duck,
   });

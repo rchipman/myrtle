@@ -8,14 +8,18 @@
  * controller's (lib/sound/controller.ts): this is one view of them.
  */
 import { useRef } from "react";
-import { Waves } from "lucide-react";
+import { Pause, Play, Waves } from "lucide-react";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import {
   DEFAULT_MIX as DEFAULT,
+  pauseAll,
+  playAll,
   useOwnControls,
+  useSound,
   type Mix,
 } from "@/lib/sound/controller";
+import { Button } from "@/components/myrtle/button";
 import {
   setAiArt,
   setFollowAlong,
@@ -50,6 +54,7 @@ export function SoundMix({
   className,
   end,
   clear,
+  bedsOn = false,
   look,
   voice = true,
   heading = "Under the reading",
@@ -77,6 +82,9 @@ export function SoundMix({
   /** What else floats above the button, kept clear (a selector: the
    * narrator's caption band on a Path stop). */
   clear?: string;
+  /** This page's beds play now with no player leading them (a Path stop's,
+   * under its deck): Pause all holds them too. */
+  bedsOn?: boolean;
   /** The popover's id, unique on the page (the mini player has its own). */
   id?: string;
   className?: string;
@@ -99,6 +107,10 @@ export function SoundMix({
     clear,
   });
   const on = playing && ((music && mix.music > 0) || (sound && mix.sound > 0));
+  // Pause all: the voice and the beds at once, levels kept (the one
+  // controller's state, so the foot bar and the corner widget agree)
+  const s = useSound();
+  const going = !s.held && (!!s.now?.playing || !!s.beds?.playing || bedsOn);
   const rows = ROWS.filter(([k]) =>
     k === "voice" ? voice : k === "music" ? music : sound,
   );
@@ -136,6 +148,29 @@ export function SoundMix({
           "fixed inset-auto m-0 w-72 overflow-y-auto p-4 font-ui text-ink",
         )}
       >
+        {/* first in the menu, in reach at 390 with no scroll (mock A) */}
+        {(going || s.held) && (
+          <div className="mb-4">
+            <Button
+              className="w-full"
+              onClick={() => (going ? pauseAll() : playAll())}
+            >
+              {going ? (
+                <Pause aria-hidden className="size-4" />
+              ) : (
+                <Play aria-hidden className="size-4" />
+              )}
+              {going ? "Pause all" : "Play"}
+            </Button>
+            <p className="mt-2 text-xs text-ink-muted">
+              {!going
+                ? "Paused. Play picks up where it stopped, at your levels."
+                : voice
+                  ? "Stops the narrator, the music and the scene together. Your levels stay as they are."
+                  : "Stops the music and the scene together. Your levels stay as they are."}
+            </p>
+          </div>
+        )}
         <p className="type-ui-heading text-ink">
           {heading}
           {draft && <DraftBadge className="ml-2" />}

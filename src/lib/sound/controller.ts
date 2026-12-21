@@ -77,6 +77,8 @@ export type SoundState = {
   beds?: { label: string; href?: string; playing: boolean };
   /** The scene switches this page offers, if any. */
   look?: Look;
+  /** Pause all is on: everything waits until something plays again. */
+  held?: boolean;
 };
 
 export const DEFAULT_MIX: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -199,6 +201,7 @@ let current: Player | null = null;
  */
 export function claim(p: Player, playing = true) {
   current = p;
+  if (playing) unhold();
   update({
     now: { source: p.source, label: p.label, href: p.href, playing },
   });
@@ -214,6 +217,7 @@ export function release(p: Player) {
 /** The player tells the controller it played or paused on its own. */
 export function playing(p: Player, on: boolean) {
   if (current !== p) return;
+  if (on) unhold();
   const now = getSound().now;
   if (now && now.playing !== on) update({ now: { ...now, playing: on } });
 }
@@ -254,6 +258,7 @@ export function releaseBeds(p: BedsPlayer) {
 /** The beds' player says they began or stopped (or took a new label). */
 export function bedsPlaying(p: BedsPlayer, on: boolean) {
   if (bedsBy !== p) return;
+  if (on) unhold();
   const b = getSound().beds;
   if (b && (b.playing !== on || b.label !== p.label))
     update({ beds: { label: p.label, href: p.href, playing: on } });
@@ -265,6 +270,41 @@ export function toggleBeds() {
   if (!bedsBy || !b) return;
   if (b.playing) bedsBy.pause();
   else bedsBy.play();
+}
+
+// ---- everything at once ----
+
+/** What Pause all stopped through its players, so Play brings back that. */
+let heldPlayers: { voice: boolean; beds: boolean } | null = null;
+
+/** Pause all (sound-popover-pause-all): the voice and the beds stop
+ * together, every level kept where it was. The beds no player leads (a
+ * stop's, under its deck) wait on `held`. */
+export function pauseAll() {
+  const s = getSound();
+  const voice = !!(current && s.now?.playing);
+  const beds = !!(bedsBy && s.beds?.playing);
+  heldPlayers = { voice, beds };
+  update({ held: true });
+  if (voice) current!.pause();
+  if (beds) bedsBy!.pause();
+}
+
+/** Play after Pause all: what it stopped goes on from its place, the held
+ * beds with it. */
+export function playAll() {
+  const want = heldPlayers ?? { voice: !!current, beds: !!bedsBy };
+  heldPlayers = null;
+  update({ held: false });
+  if (want.voice && current && !getSound().now?.playing) current.play();
+  if (want.beds && bedsBy && !getSound().beds?.playing) bedsBy.play();
+}
+
+/** Anything played again ends a Pause all. */
+function unhold() {
+  if (!getSound().held) return;
+  heldPlayers = null;
+  update({ held: false });
 }
 
 // ---- the scene switches a page offers ----
@@ -369,5 +409,6 @@ export function resetSound() {
   current = null;
   bedsBy = null;
   goTo = null;
+  heldPlayers = null;
   listeners.clear();
 }

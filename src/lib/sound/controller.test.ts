@@ -10,6 +10,8 @@ import {
   toggleBeds,
   getSound,
   level,
+  pauseAll,
+  playAll,
   playing,
   queueAt,
   release,
@@ -188,5 +190,53 @@ describe("who plays the beds", () => {
     board.label = "Stop 2";
     bedsPlaying(board, true);
     expect(getSound().beds?.label).toBe("Stop 2");
+  });
+});
+
+describe("Pause all (sound-popover-pause-all)", () => {
+  const beds = () => ({ label: "Stop 1", play: vi.fn(), pause: vi.fn() });
+
+  it("pauses the voice and the beds together, levels kept, and Play brings both back", () => {
+    setLevel("music", 0.4);
+    const stop = player({ source: "path" });
+    const bed = beds();
+    claim(stop);
+    claimBeds(bed);
+    pauseAll();
+    expect(stop.pause).toHaveBeenCalled();
+    expect(bed.pause).toHaveBeenCalled();
+    // the beds no player leads wait on it too
+    expect(getSound().held).toBe(true);
+    playing(stop, false);
+    bedsPlaying(bed, false);
+    expect(getSound().mix).toEqual({ voice: 1, music: 0.4, sound: 1 });
+    playAll();
+    expect(getSound().held).toBe(false);
+    expect(stop.play).toHaveBeenCalled();
+    expect(bed.play).toHaveBeenCalled();
+  });
+
+  it("brings back only what it paused", () => {
+    const stop = player({ source: "path" });
+    const bed = beds();
+    claim(stop);
+    playing(stop, false);
+    claimBeds(bed);
+    pauseAll();
+    expect(stop.pause).not.toHaveBeenCalled();
+    bedsPlaying(bed, false);
+    playAll();
+    expect(stop.play).not.toHaveBeenCalled();
+    expect(bed.play).toHaveBeenCalled();
+  });
+
+  it("ends when anything plays again (the foot bar's Play)", () => {
+    const stop = player({ source: "path" });
+    claim(stop);
+    pauseAll();
+    playing(stop, false);
+    expect(getSound().held).toBe(true);
+    playing(stop, true);
+    expect(getSound().held).toBe(false);
   });
 });
