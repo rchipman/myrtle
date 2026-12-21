@@ -58,8 +58,14 @@ export type NarrationPart =
       /** The quote on the page that shows these verses. */
       at?: Said;
       /** Each verse's window in the reading, in ms, and the quote showing
-       * it where that isn't `at` (a window read across two cards). */
-      times?: Array<{ v: number; start: number; end: number; at?: Said }>;
+       * it where that isn't `at` (a window read across two cards), or null
+       * where no quote on the page shows it. */
+      times?: Array<{
+        v: number;
+        start: number;
+        end: number;
+        at?: Said | null;
+      }>;
     }
   | { kind: "pause"; ms: number };
 
@@ -267,7 +273,9 @@ function verseTimes(ref: string, quotes: string[]) {
         v,
         start,
         end,
-        ...(q && q !== quotes[0] && { at: `verse:${q}` as Said }),
+        ...(!q
+          ? { at: null }
+          : q !== quotes[0] && { at: `verse:${q}` as Said }),
       };
     });
 }

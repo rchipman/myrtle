@@ -337,7 +337,10 @@ export function StopNarrator({
     cards < 2
       ? -1
       : !lit
-        ? byTime
+        ? // following a part shown elsewhere on the page, the deck holds
+          following && heard && p && p.kind !== "pause" && p.at
+          ? -1
+          : byTime
         : !here
           ? -1
           : here.shares && p?.kind === "clip"

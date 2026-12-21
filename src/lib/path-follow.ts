@@ -22,6 +22,8 @@ export function litAt(
   const now = part.start + Math.max(0, into);
   let at = part.times[0];
   for (const t of part.times) if (t.start <= now) at = t;
+  // a verse no quote on the page shows lights nothing
+  if (at.at === null) return null;
   return { at: at.at ?? part.at, verse: at.v };
 }
 

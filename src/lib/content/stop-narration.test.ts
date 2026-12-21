@@ -58,7 +58,12 @@ describe("follow along targets (path-narration-follow-along)", () => {
     });
     const window = verses(script?.["read-1"], "Gen 1:1-3");
     expect(window?.at).toBe("verse:Gen 1:1");
-    expect(window?.times?.every((t) => t.at === undefined)).toBe(true);
+    // verse 1 on its quote; 2 and 3 shown nowhere, so nothing lit
+    expect(window?.times?.map((t) => [t.v, t.at])).toEqual([
+      [1, undefined],
+      [2, null],
+      [3, null],
+    ]);
   });
 
   it("names the opening, the bridges and the question", () => {
