@@ -42,6 +42,8 @@ import {
 } from "@/components/path/session-steps";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { OutsidePicture } from "@/components/myrtle/outside-picture";
+import { cn } from "@/lib/cn";
+import type { BookArtImage } from "@/lib/content/schema";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { isWorkQuote } from "@/lib/content/schema";
 import { ideaCardArt } from "@/lib/card-art";
@@ -627,7 +629,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             label: "Spotlight",
             title: fact ? "Did you know?" : entityView!.name,
             content: fact ? (
-              <FactSpotlight view={factView(fact)} />
+              <FactSpotlight view={factView(fact)} img={fact.image} />
             ) : (
               <div className="flex flex-col items-center gap-(--space-6) text-center sm:flex-row sm:items-start sm:text-left">
                 <Link
@@ -855,29 +857,52 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   );
 }
 
-function FactSpotlight({ view }: { view: ReturnType<typeof factView> }) {
+function FactSpotlight({
+  view,
+  img,
+}: {
+  view: ReturnType<typeof factView>;
+  img?: BookArtImage;
+}) {
+  // the fact's own picture, when it has one (Rob, 2026-12-20, on the Flood
+  // Tablet: "be cool t have a picture of the tablet here if one is
+  // available"): beside the text on a wide slide, above it on a phone
   return (
-    <div>
-      <p className="flex flex-wrap items-center gap-2 type-kicker text-ink">
-        {view.title} <CertaintyBadge level={view.certainty} compact />
-      </p>
-      <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
-        {glossed([view.text], "fact", { passages: view.refs })[0]}
-      </p>
-      {(view.refs.length > 0 || view.reference) && (
-        <p className="mt-(--space-3) type-ui-caption text-ink-muted">
-          {view.refs.join("; ")}
-          {view.refs.length > 0 && view.reference && " · "}
-          {view.reference && (
-            <Link
-              href={view.reference.href}
-              className="text-ink link-underline"
-            >
-              {view.reference.term} in Then &amp; Now
-            </Link>
-          )}
-        </p>
+    <div
+      className={cn(
+        img &&
+          "grid gap-(--space-5) sm:grid-cols-[minmax(0,1fr)_16rem] sm:items-start",
       )}
+    >
+      {img && (
+        <OutsidePicture
+          img={img}
+          sizes="(min-width: 40rem) 16rem, 100vw"
+          className="sm:order-last"
+        />
+      )}
+      <div className="min-w-0">
+        <p className="flex flex-wrap items-center gap-2 type-kicker text-ink">
+          {view.title} <CertaintyBadge level={view.certainty} compact />
+        </p>
+        <p className="mt-(--space-2) font-reading text-lg leading-relaxed">
+          {glossed([view.text], "fact", { passages: view.refs })[0]}
+        </p>
+        {(view.refs.length > 0 || view.reference) && (
+          <p className="mt-(--space-3) type-ui-caption text-ink-muted">
+            {view.refs.join("; ")}
+            {view.refs.length > 0 && view.reference && " · "}
+            {view.reference && (
+              <Link
+                href={view.reference.href}
+                className="text-ink link-underline"
+              >
+                {view.reference.term} in Then &amp; Now
+              </Link>
+            )}
+          </p>
+        )}
+      </div>
     </div>
   );
 }
