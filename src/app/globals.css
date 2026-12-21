@@ -2039,6 +2039,18 @@ html[data-atlas-cinema] .cinema-show {
   padding-inline: 0.08em;
   margin-inline: -0.08em;
 }
+/* In dark the caption is dark too, the theme's own raised surface and ink,
+   and the word being said takes the dark theme's wash (Rob, 2026-12-21:
+   "dark mode narrator overlay is not dark"). Atlas watch mode keeps its
+   parchment card. */
+[data-theme="ink"] .narr-band .atlas-cinema-line {
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
+  outline: 1px solid var(--color-rule);
+}
+[data-theme="ink"] .narr-band .atlas-cinema-word.read-lit-read-word {
+  --speech: inherit;
+}
 
 .atlas-sketches {
   /* pinned to the foot of the screen, under the era strip (Rob, 2026-12-08) */
