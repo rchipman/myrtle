@@ -405,11 +405,11 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
       breathe([clip("a"), clip("b"), reading, clip("c"), think, clip("d")]),
     ).toEqual([
       clip("a"),
-      { kind: "pause", ms: BREATH_MS },
+      { kind: "pause", ms: BREATH_MS, breath: true },
       clip("b"),
-      { kind: "pause", ms: BREATH_MS },
+      { kind: "pause", ms: BREATH_MS, breath: true },
       reading,
-      { kind: "pause", ms: AFTER_READING_MS },
+      { kind: "pause", ms: AFTER_READING_MS, breath: true },
       clip("c"),
       think,
       clip("d"),
@@ -478,7 +478,7 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
     })!.reflect;
     const q = reflect.findIndex((p) => p.kind === "clip" && p.at === "reflect");
     expect(reflect.slice(q + 1, q + 4)).toMatchObject([
-      { kind: "pause", ms: BREATH_MS },
+      { kind: "pause", ms: BREATH_MS, breath: true },
       { kind: "clip", src: expect.stringMatching(/--reflect-stop\.mp3$/) },
       { kind: "pause", wait: true },
     ]);

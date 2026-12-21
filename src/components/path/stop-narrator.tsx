@@ -48,6 +48,20 @@ const HANDS_OFF_MS = 5000;
 /** The deck's slide up (SessionSteps): a Play from the board speaks as it lands. */
 const LAND_MS = 520;
 
+/** A step's parts less the breaths left with nothing to breathe between
+ * (a welcome or another mode's clip left out beside them). */
+function unbreathed(parts: NarrationPart[]) {
+  return parts.filter(
+    (p, i) =>
+      p.kind !== "pause" ||
+      !p.breath ||
+      (i > 0 &&
+        i < parts.length - 1 &&
+        parts[i - 1].kind !== "pause" &&
+        parts[i + 1].kind !== "pause"),
+  );
+}
+
 const length = (p: NarrationPart) =>
   p.kind === "verses" ? p.end - p.start : p.ms;
 
@@ -109,11 +123,13 @@ export function StopNarrator({
   const following = useFollowAlong();
 
   const partsOf = (i: number) =>
-    (script[stepIds[i]] ?? []).filter(
-      (p) =>
-        p.kind !== "clip" ||
-        ((!p.welcome || !onward) &&
-          (!p.mode || p.mode === (scholar ? "scholar" : "explorer"))),
+    unbreathed(
+      (script[stepIds[i]] ?? []).filter(
+        (p) =>
+          p.kind !== "clip" ||
+          ((!p.welcome || !onward) &&
+            (!p.mode || p.mode === (scholar ? "scholar" : "explorer"))),
+      ),
     );
   const parts = partsOf(index);
 
@@ -201,9 +217,17 @@ export function StopNarrator({
   function start() {
     beds.start();
     const el = voice();
+    // at a stop for the reader (the reflect stop), Play goes on past it
+    const at =
+      parts[part]?.kind === "pause" && parts[part].wait ? part + 1 : part;
+    if (at !== part) {
+      intoRef.current = 0;
+      setInto(0);
+      setPart(at);
+    }
     // an iPhone opens the element only inside the tap: start the part's
     // file here (the effect then seeks it), and every stop after reuses it
-    const p = parts[part];
+    const p = parts[at];
     if (p && p.kind !== "pause") {
       const src = new URL(mediaUrl(p.src), location.href).href;
       if (el.src !== src) el.src = src;
@@ -312,12 +336,8 @@ export function StopNarrator({
     // a stop for the reader (the reflect stop): the player waits for Play,
     // which goes on from the part after it
     if (p.kind === "pause" && p.wait) {
-      intoRef.current = 0;
-      /* eslint-disable react-hooks/set-state-in-effect -- the script says wait */
-      setInto(0);
-      setPart((n) => n + 1);
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- the script says wait
       setPlaying(false);
-      /* eslint-enable react-hooks/set-state-in-effect */
       return;
     }
     if (p.kind === "pause") {
@@ -664,17 +684,32 @@ export function StopNarrator({
     setPart(to);
     setTake((n) => n + 1);
   }
+  // Back and On go by the parts that speak, never to a breath or a stop
+  const said = (k: number) => !!parts[k] && parts[k].kind !== "pause";
+  const saidBefore = (i: number) => {
+    for (let k = i - 1; k >= 0; k--) if (said(k)) return k;
+    return -1;
+  };
   function back() {
     rewound.current = true;
     setRewind((n) => n + 1);
-    if (into > 2000 || part === 0) {
-      if (part === 0 && into <= 2000 && index > 0) return go(index - 1);
+    // in a breath or a stop: the part just said, from its top
+    if (!said(part)) {
+      const k = saidBefore(part);
+      if (k >= 0) return restart(k);
+      if (index > 0) return go(index - 1);
       return restart(part);
     }
-    restart(part - 1);
+    const before = saidBefore(part);
+    if (into > 2000 || before < 0) {
+      if (before < 0 && into <= 2000 && index > 0) return go(index - 1);
+      return restart(part);
+    }
+    restart(before);
   }
   function on() {
-    if (part < parts.length - 1) return restart(part + 1);
+    for (let k = part + 1; k < parts.length; k++)
+      if (said(k)) return restart(k);
     nextStep();
   }
 

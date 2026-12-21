@@ -98,6 +98,8 @@ export type NarrationPart =
       ms: number;
       /** A stop, not a breath: the player waits for the reader's Play. */
       wait?: true;
+      /** A breath put between two parts (breathe), not a moment of its own. */
+      breath?: true;
     };
 
 /** A stop's parts, by step id ("where", "read-1", "check-1"…). */
@@ -128,6 +130,7 @@ export function breathe(parts: NarrationPart[]): NarrationPart[] {
       out.push({
         kind: "pause",
         ms: before.kind === "verses" ? AFTER_READING_MS : BREATH_MS,
+        breath: true,
       });
     out.push(p);
   }
