@@ -26,8 +26,9 @@ const SIZES = (shape: Shape) =>
 
 /**
  * A picture on a deep dive: the wide hero across the top, or a banner inside
- * a section. It shows the named scene once that scene is approved, or an
- * openly licensed painting or photo, credited under it. With both, the
+ * a section. It shows the named scene once that scene is approved, or the
+ * slot's Myrtle sketch, or an openly licensed painting or photo, credited
+ * under it. With both, the
  * painting stands in for the scene when the reader turns AI art to sketches
  * or off (Rob, 2026-12-09: the dive was all hatched boxes in sketches mode).
  * With neither, a hatched placeholder says what the picture will show.
@@ -45,21 +46,28 @@ export function DiveArtFigure({
   className?: string;
 }) {
   const scene = art.scene ? getScene(art.scene) : undefined;
+  // Myrtle's own picture: the approved scene, else the slot's sketch
+  const mine = scene
+    ? { src: sceneSrc(scene.id), alt: scene.alt, focus: scene.focus }
+    : art.sketch;
   const frame = cn(
     "relative w-full overflow-hidden",
     ASPECT[shape],
     ROUND[shape],
   );
 
-  if (!scene && !art.image)
+  const slot = (
+    <div
+      className={cn(frame, "art-placeholder grid place-items-center")}
+      data-tip={`Picture to come: ${art.brief}`}
+    >
+      <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
+    </div>
+  );
+  if (!mine && !art.image)
     return (
       <figure className={className}>
-        <div
-          className={cn(frame, "art-placeholder grid place-items-center")}
-          data-tip={`Picture to come: ${art.brief}`}
-        >
-          <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
-        </div>
+        {slot}
         {/* the hero's caption clears the portrait rising into its foot,
             as the credit does below */}
         {shape !== "card" && (
@@ -82,15 +90,15 @@ export function DiveArtFigure({
   // into the picture's foot
   if (shape === "hero")
     className = cn(className, "[&_figcaption]:pl-40 [&_figcaption]:text-right");
-  if (!scene) return <div className={className}>{painting}</div>;
+  if (!mine) return <div className={className}>{painting}</div>;
 
-  const [fx, fy] = scene.focus ?? [0.5, 0.5];
+  const [fx, fy] = mine.focus ?? [0.5, 0.5];
   const sceneFigure = (
     <figure>
       <div className={frame}>
         <Image
-          src={sceneSrc(scene.id)}
-          alt={scene.alt}
+          src={mine.src}
+          alt={mine.alt}
           fill
           sizes={SIZES(shape)}
           preload={preload}
@@ -100,16 +108,16 @@ export function DiveArtFigure({
         />
         {/* a card is a link: no button inside it */}
         {shape !== "card" && (
-          <PictureLightbox img={{ src: sceneSrc(scene.id), alt: scene.alt }} />
+          <PictureLightbox img={{ src: mine.src, alt: mine.alt }} />
         )}
       </div>
     </figure>
   );
-  if (!painting) return <div className={className}>{sceneFigure}</div>;
+  // with AI art off, the painting stands in, else the hatched slot
   return (
     <div className={className}>
       <div data-ai-art-main>{sceneFigure}</div>
-      <div data-ai-art-alt>{painting}</div>
+      <div data-ai-art-alt>{painting || <figure>{slot}</figure>}</div>
     </div>
   );
 }

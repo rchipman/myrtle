@@ -1425,12 +1425,29 @@ export type DeepDiveLens = z.infer<typeof DeepDiveLens>;
 
 /**
  * A picture slot on a deep dive: `brief` says what it should show; `scene`
- * names an image in content/art/scenes.json. Until that scene exists and is
- * approved, the page shows a hatched placeholder with the brief.
+ * names an image in content/art/scenes.json, or `sketch` is the slot's own
+ * Myrtle sketch (Flash, the sketch style; moses-dive-art). With neither, nor
+ * an `image`, the page shows a hatched placeholder with the brief.
  */
 export const DiveArt = z.object({
   brief: z.string().trim().min(10),
   scene: Id.optional(),
+  sketch: z
+    .object({
+      src: z
+        .string()
+        .regex(
+          /^\/art\/(?:dives|paths)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+          'src is a path under public/art/dives/ (or a Path stop\'s sketch under public/art/paths/), like "/art/dives/moses/sketch/hero.webp"',
+        ),
+      alt: z.string().trim().min(1),
+      /** Where a crop should centre, [x, y] from 0 to 1. */
+      focus: z
+        .tuple([z.number().min(0).max(1), z.number().min(0).max(1)])
+        .optional(),
+      status: Status,
+    })
+    .optional(),
   /**
    * An openly licensed picture (a painting, engraving or photo), credited
    * under it. With a scene it is the scene's twin, shown when the reader
@@ -1810,7 +1827,7 @@ const BookArtImageFields = {
   src: z
     .string()
     .regex(
-      /^\/art\/(?:books|chapters|paths|ideas|facts|world|sheets)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
+      /^\/art\/(?:books|chapters|paths|ideas|facts|world|sheets|dives)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/,
       'src is a path under public/, like "/art/books/ruth/hero.webp"',
     ),
   alt: z.string().trim().min(1, "alt text must not be empty"),

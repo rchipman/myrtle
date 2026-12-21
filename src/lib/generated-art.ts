@@ -74,6 +74,7 @@ export const SKETCH_MODEL = {
   eras: "flash",
   doors: "flash",
   stops: "flash",
+  dives: "flash",
   books: "flash",
   spines: "flash",
 } as const satisfies Record<string, ImageModel>;
@@ -443,6 +444,7 @@ export function coverSketches(): {
   eras: SketchArt[];
   doors: SketchArt[];
   stops: SketchArt[];
+  dives: SketchArt[];
   books: SketchArt[];
   spines: SketchArt[];
 } {
@@ -569,8 +571,75 @@ export function coverSketches(): {
       );
     });
 
-  return { eras, doors, stops, books: bookArt, spines };
+  // each deep dive's sketches (moses-dive-art): a Path stop's sketch it
+  // borrows is listed on the stop, with the dive as one more place it shows
+  const diveDir = join(process.cwd(), "content/deep-dives");
+  const dives: SketchArt[] = [];
+  for (const f of readdirSync(diveDir)
+    .filter((f) => f.endsWith(".json"))
+    .sort()) {
+    const dive = JSON.parse(readFileSync(join(diveDir, f), "utf8")) as {
+      id: string;
+      hero: DiveSketchSlot;
+      sittings?: {
+        id: string;
+        title: string;
+        hero: DiveSketchSlot;
+        sections: string[];
+      }[];
+      sections: {
+        id: string;
+        title: string;
+        art?: DiveSketchSlot;
+        inserts?: { art?: DiveSketchSlot }[];
+      }[];
+    };
+    const at = (part?: string) =>
+      `/deep-dives/${dive.id}${part ? `/${part}` : ""}`;
+    // a section reads on its sitting's page
+    const sittingOf = (section: string) =>
+      dive.sittings?.find((s) => s.sections.includes(section));
+    const slots: { art?: DiveSketchSlot; label: string; href: string }[] = [
+      {
+        art: dive.hero,
+        label: `The ${capital(dive.id)} deep dive`,
+        href: at(),
+      },
+      ...(dive.sittings ?? []).map((s) => ({
+        art: s.hero,
+        label: `${capital(dive.id)} deep dive: ${s.title}`,
+        href: at(s.id),
+      })),
+      ...dive.sections.flatMap((s) =>
+        [s.art, ...(s.inserts ?? []).map((i) => i.art)].map((art) => ({
+          art,
+          label: `${capital(dive.id)} deep dive: ${s.title}`,
+          href: `${at(sittingOf(s.id)?.id)}#${s.id}`,
+        })),
+      ),
+    ];
+    for (const { art, label, href } of slots) {
+      if (!art?.sketch) continue;
+      const use = { label, href };
+      const stop = stops.find((x) => x.src === art.sketch!.src);
+      if (stop) stop.uses.push(use);
+      else
+        dives.push({
+          // "/art/dives/moses/sketch/seder.webp" → "dive-moses-seder"
+          id: `dive-${dive.id}-${art.sketch.src.replace(/^.*\/|\.webp$/g, "")}`,
+          name: capital(
+            art.sketch.alt.replace(/^A sketch of /, "").replace(/\.$/, ""),
+          ),
+          src: art.sketch.src,
+          uses: [use],
+        });
+    }
+  }
+
+  return { eras, doors, stops, dives, books: bookArt, spines };
 }
+
+type DiveSketchSlot = { sketch?: { src: string; alt: string } };
 
 /** Where God's mark shows (components/myrtle/god-mark.tsx). */
 /** The blank red wax the gold Scholar seal is pressed into (Flash, 2026-12-10). */

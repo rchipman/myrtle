@@ -34,7 +34,8 @@ export function diveFolio(dive: DeepDive): FolioView | undefined {
     (e) => e.kind === kind && e.id === entityId,
   );
   const scene = dive.hero.scene ? getScene(dive.hero.scene) : undefined;
-  // the painting first, as the mock draws it; the scene where there is none
+  // the painting first, as the mock draws it; the scene or the sketch where
+  // there is none
   const cover = dive.hero.image
     ? {
         src: dive.hero.image.src,
@@ -42,7 +43,12 @@ export function diveFolio(dive: DeepDive): FolioView | undefined {
       }
     : scene
       ? { src: sceneSrc(scene.id), focus: scene.focus ?? [0.5, 0.5] }
-      : undefined;
+      : dive.hero.sketch
+        ? {
+            src: dive.hero.sketch.src,
+            focus: dive.hero.sketch.focus ?? [0.5, 0.5],
+          }
+        : undefined;
   return {
     id: dive.id,
     name: subject?.name ?? dive.id,

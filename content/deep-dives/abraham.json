@@ -371,7 +371,13 @@
           "layout": "wide",
           "caption": "From the hills above the Dead Sea, the plain where Genesis sets Sodom. Abraham watched the smoke from somewhere like this.",
           "art": {
-            "brief": "A sketch: Abraham alone on a hilltop at dawn, seen from behind, looking down over a wide hazy plain toward the Dead Sea, a thin column of smoke rising far off. No fire, no figures in the city."
+            "brief": "A sketch: Abraham alone on a hilltop at dawn, seen from behind, looking down over a wide hazy plain toward the Dead Sea, a thin column of smoke rising far off. No fire, no figures in the city.",
+            "sketch": {
+              "src": "/art/dives/abraham/sketch/hilltop-dawn.webp",
+              "alt": "A sketch of old Abraham seen from behind on a hilltop at dawn, looking down over a hazy plain where a thin column of smoke rises.",
+              "focus": [0.6, 0.5],
+              "status": "draft"
+            }
           }
         }
       ],
@@ -1170,7 +1176,13 @@
       ],
       "ideas": ["genesis/binding-of-isaac"],
       "art": {
-        "brief": "A small idol shop in Ur at lamplight: clay and stone figures on shelves, all smashed but one large figure holding a club, and a boy standing calmly beside it."
+        "brief": "A small idol shop in Ur at lamplight: clay and stone figures on shelves, all smashed but one large figure holding a club, and a boy standing calmly beside it.",
+        "sketch": {
+          "src": "/art/dives/abraham/sketch/idol-shop.webp",
+          "alt": "A sketch of a small idol shop at lamplight, the figures on its shelves smashed except one large idol holding a club, a boy standing calmly beside it.",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
       },
       "inserts": [
         {
@@ -1184,7 +1196,13 @@
           "after": 3,
           "layout": "side",
           "art": {
-            "brief": "Myrtle sketch: young Abram and old Terah facing each other across a table of small household idols in a mud-brick room, Terah with a finger to his lips."
+            "brief": "Myrtle sketch: young Abram and old Terah facing each other across a table of small household idols in a mud-brick room, Terah with a finger to his lips.",
+            "sketch": {
+              "src": "/art/dives/abraham/sketch/terah-idols.webp",
+              "alt": "A sketch of young Abram and his old father Terah sitting across a low table of small clay idols in a mud-brick room, Terah with a finger to his lips.",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
           },
           "caption": "In Jubilees, Terah agrees with his son in private and begs him to stay silent."
         },
@@ -1387,7 +1405,13 @@
         "acts/stephen-full-of-grace"
       ],
       "art": {
-        "brief": "Myrtle sketch: a letter-writer's table in a Roman house, a papyrus sheet half written, a reed pen and an ink pot, an oil lamp burning low."
+        "brief": "Myrtle sketch: a letter-writer's table in a Roman house, a papyrus sheet half written, a reed pen and an ink pot, an oil lamp burning low.",
+        "sketch": {
+          "src": "/art/dives/abraham/sketch/letter-table.webp",
+          "alt": "A sketch of a letter-writer's table in a Roman house, a half-written papyrus, a reed pen and an ink pot beside a lamp burning low.",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
       },
       "inserts": [
         {
@@ -1414,7 +1438,13 @@
           "after": 6,
           "layout": "wide",
           "art": {
-            "brief": "Myrtle sketch: Abraham's camp of goat-hair tents on a stony hillside at dusk, with a distant walled town on the ridge he never owns."
+            "brief": "Myrtle sketch: Abraham's camp of goat-hair tents on a stony hillside at dusk, with a distant walled town on the ridge he never owns.",
+            "sketch": {
+              "src": "/art/dives/abraham/sketch/tents-dusk.webp",
+              "alt": "A sketch of black goat-hair tents and flocks on a stony hillside at dusk, a walled town catching the last light on the ridge beyond.",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
           },
           "caption": "Hebrews pictures Abraham living in tents in the promised land, a stranger in a foreign country, looking for a city God would build."
         }
@@ -1565,7 +1595,13 @@
           "after": 3,
           "layout": "side",
           "art": {
-            "brief": "Myrtle sketch: a young mother running between two low rocky hills under a hard sun, a water skin in her hand, a baby lying in the shade of a thorn bush behind her."
+            "brief": "Myrtle sketch: a young mother running between two low rocky hills under a hard sun, a water skin in her hand, a baby lying in the shade of a thorn bush behind her.",
+            "sketch": {
+              "src": "/art/dives/abraham/sketch/hagar-running.webp",
+              "alt": "A sketch of Hagar running across a dry valley between rocky hills with a water jar, her baby lying in the shade of a thorn bush behind her.",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
           },
           "caption": "Hajar's search for water between Safa and Marwa, told in the hadith and remembered by every pilgrim on the Hajj."
         },
@@ -1710,9 +1746,6 @@
         }
       ],
       "ideas": ["genesis/binding-of-isaac"],
-      "art": {
-        "brief": "Myrtle sketch: a gallery wall in a quiet museum, three framed pictures of the same mountain scene in different styles, a visitor's silhouette in front."
-      },
       "inserts": [
         {
           "kind": "gallery",
@@ -2068,7 +2101,13 @@
       ],
       "ideas": ["genesis/leave-your-country", "romans/abraham-believed"],
       "art": {
-        "brief": "Myrtle sketch: Abraham as an old man outside his tent at night, seen from behind, looking up at a sky crowded with stars."
+        "brief": "Myrtle sketch: Abraham as an old man outside his tent at night, seen from behind, looking up at a sky crowded with stars.",
+        "sketch": {
+          "src": "/art/paths/sketch/faith-counted-as-righteousness.webp",
+          "alt": "A sketch of Abram sitting under the oaks of Mamre at night, looking up at a sky crowded with stars.",
+          "focus": [0.5, 0.55],
+          "status": "draft"
+        }
       },
       "inserts": [
         {
@@ -2076,7 +2115,13 @@
           "after": 1,
           "layout": "side",
           "art": {
-            "brief": "Myrtle sketch: two grown brothers, Isaac and Ishmael, standing together at the mouth of a rock-cut cave, heads bowed, a field and an oak behind them."
+            "brief": "Myrtle sketch: two grown brothers, Isaac and Ishmael, standing together at the mouth of a rock-cut cave, heads bowed, a field and an oak behind them.",
+            "sketch": {
+              "src": "/art/dives/abraham/sketch/brothers-cave.webp",
+              "alt": "A sketch of Isaac and Ishmael, two grown brothers, standing with heads bowed at the mouth of a rock-cut cave, an oak and a field behind them.",
+              "focus": [0.5, 0.5],
+              "status": "draft"
+            }
           },
           "caption": "Isaac and Ishmael bury their father, as Genesis 25:9 tells it."
         }
@@ -2285,7 +2330,13 @@
       "question": "Who is Abraham as Genesis tells it, with the hard parts left in?",
       "bridge": "Genesis gives a man who trusts and lies, bargains and obeys, and two sons who part and then bury him together. Where and when could such a man have lived? The next sitting goes to the ruins and the clay tablets.",
       "hero": {
-        "brief": "Abram, Sarai and the young Lot leaving the walls of Haran at first light, with donkeys, goats and a few servants, the road bending southwest toward hills on the horizon."
+        "brief": "Abram, Sarai and the young Lot leaving the walls of Haran at first light, with donkeys, goats and a few servants, the road bending southwest toward hills on the horizon.",
+        "sketch": {
+          "src": "/art/paths/sketch/abrahams-call.webp",
+          "alt": "A sketch of Abram setting out from Haran.",
+          "focus": [0.5, 0.6],
+          "status": "draft"
+        }
       },
       "sections": ["story-road", "story-covenant", "story-two-sons"]
     },
@@ -2307,7 +2358,13 @@
       "question": "How did Jews, Christians and Muslims each come to read Abraham as their own?",
       "bridge": "Each faith told Abraham from its own sources: the covenant and the idol-breaker of Jewish teaching, Paul's father of all who believe, the Qur'an's Ibrahim at the Kaaba. The last sitting goes to Hebron, where Jews and Muslims pray at his tomb.",
       "hero": {
-        "brief": "Myrtle sketch: three books open side by side on one table under a single lamp, a Torah scroll, a codex of Paul's letters and a Qur'an manuscript, a few stars through the window."
+        "brief": "Myrtle sketch: three books open side by side on one table under a single lamp, a Torah scroll, a codex of Paul's letters and a Qur'an manuscript, a few stars through the window.",
+        "sketch": {
+          "src": "/art/dives/abraham/sketch/the-readings.webp",
+          "alt": "A sketch of a Torah scroll, a book of Paul's letters and a decorated Qur'an open side by side on one table under a single oil lamp, stars in the window.",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
       },
       "sections": [
         "readings-jewish",

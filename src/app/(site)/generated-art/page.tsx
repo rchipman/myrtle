@@ -547,6 +547,24 @@ export default async function Page() {
       ),
     },
     {
+      model: SKETCH_MODEL.dives,
+      images: sketches.dives.length,
+      node: (
+        <Group
+          id="deep-dive-sketches"
+          title="Deep dive sketches"
+          note="Scenes on the deep dives that no painting or photo shows: a sitting's head, a section's banner, a picture in the text. A dive also borrows Path stop sketches, listed above with the dive among their places. With AI art off, the slot's painting or its hatched placeholder shows instead."
+        >
+          <Pictures
+            items={sketches.dives}
+            thumb="aspect-video object-center"
+            size={[1376, 768]}
+            cols="grid-cols-2 sm:grid-cols-3"
+          />
+        </Group>
+      ),
+    },
+    {
       model: SKETCH_MODEL.books,
       images: sketches.books.length,
       node: (

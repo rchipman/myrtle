@@ -3,7 +3,13 @@
   "entity": "person:moses",
   "dek": "A Hebrew child raised in Pharaoh's house, a shepherd called from a burning bush, and the teacher three faiths claim. His story read closely, set in its world, and followed to the present.",
   "hero": {
-    "brief": "Moses as an old man standing on the summit of Mount Nebo at evening, staff in hand, looking west across the Jordan valley toward green hills he will not reach."
+    "brief": "Moses as an old man standing on the summit of Mount Nebo at evening, staff in hand, looking west across the Jordan valley toward green hills he will not reach.",
+    "sketch": {
+      "src": "/art/dives/moses/sketch/nebo.webp",
+      "alt": "A sketch of old Moses seen from behind on the summit of Mount Nebo at evening, leaning on his staff and looking west over the Jordan valley and the palms of Jericho.",
+      "focus": [0.6, 0.5],
+      "status": "draft"
+    }
   },
   "tags": {
     "passages": [
@@ -36,7 +42,13 @@
       "question": "Who is Moses as the Torah tells it, with his failures left in?",
       "bridge": "Exodus to Deuteronomy gives a man who kills, runs, argues with God and dies outside the land. When and where could this have happened? The next sitting goes to Egypt's records and the desert.",
       "hero": {
-        "brief": "The infant Moses in a reed basket among papyrus at the edge of the Nile, his sister watching from the reeds, and Pharaoh's daughter coming down to the water with her attendants."
+        "brief": "The infant Moses in a reed basket among papyrus at the edge of the Nile, his sister watching from the reeds, and Pharaoh's daughter coming down to the water with her attendants.",
+        "sketch": {
+          "src": "/art/paths/sketch/slaves-in-egypt.webp",
+          "alt": "A sketch of Moses drawn from the water.",
+          "focus": [0.5, 0.6],
+          "status": "draft"
+        }
       },
       "sections": [
         "story-birth-and-bush",
@@ -63,7 +75,13 @@
       "question": "How do Judaism, Christianity and Islam each read Moses, in their own terms?",
       "bridge": "Three faiths honor Moses and disagree about what became of his Torah. The last sitting follows his law and his story into courts, churches, songs and studios, down to the Passover table.",
       "hero": {
-        "brief": "An open Torah scroll on a reading desk in a synagogue, a silver pointer resting on the column of Hebrew text."
+        "brief": "An open Torah scroll on a reading desk in a synagogue, a silver pointer resting on the column of Hebrew text.",
+        "sketch": {
+          "src": "/art/dives/moses/sketch/torah-scroll.webp",
+          "alt": "A sketch of an open Torah scroll on a synagogue reading desk, a silver pointer resting on the text, a lamp hanging above and tall windows behind.",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
       },
       "sections": ["readings-jewish", "readings-christian", "readings-islam"]
     },
@@ -74,7 +92,13 @@
       "question": "What have later ages done with the law of Moses and the story of the exodus?",
       "bridge": "From the laws of Sinai to a song at Fort Monroe and a speech in Memphis, the story has kept being retold, and each spring it is told again at the Passover table.",
       "hero": {
-        "brief": "A family Seder table set with flat bread, a plate of bitter herbs and cups of wine, a child holding a Haggadah open to ask the first question."
+        "brief": "A family Seder table set with flat bread, a plate of bitter herbs and cups of wine, a child holding a Haggadah open to ask the first question.",
+        "sketch": {
+          "src": "/art/dives/moses/sketch/seder.webp",
+          "alt": "A sketch of a family at a Passover Seder table set with matzah and candles, a small child standing on a chair with an open booklet to ask the first question.",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
       },
       "sections": [
         "legacy-law",
@@ -287,7 +311,16 @@
           "explanation": "The text says what Moses did and what followed. It does not praise or condemn the act, and later readers have judged it in both ways.",
           "ref": "Exod 2:11-15"
         }
-      ]
+      ],
+      "art": {
+        "brief": "The bush that burns and is not burned up, at the foot of the mountain of God, Moses kneeling with his sandals off.",
+        "sketch": {
+          "src": "/art/paths/sketch/the-burning-bush.webp",
+          "alt": "A sketch of the bush that did not burn.",
+          "focus": [0.5, 0.6],
+          "status": "draft"
+        }
+      }
     },
     {
       "id": "story-plagues-and-sea",
@@ -336,7 +369,13 @@
           "after": 4,
           "layout": "wide",
           "art": {
-            "brief": "The Israelites walking through the divided sea before dawn, a wall of dark water on each side, Moses at the shore behind them with his staff raised, a pillar of fire in the distance."
+            "brief": "The Israelites walking through the divided sea before dawn, a wall of dark water on each side, Moses at the shore behind them with his staff raised, a pillar of fire in the distance.",
+            "sketch": {
+              "src": "/art/paths/sketch/through-the-sea.webp",
+              "alt": "A sketch of Israel crossing the sea on dry ground.",
+              "focus": [0.5, 0.45],
+              "status": "draft"
+            }
           },
           "caption": "Exodus 14 gives the crossing a whole night and a strong east wind. The song in chapter 15 tells the same event as poetry."
         }
@@ -537,7 +576,16 @@
           "explanation": "The LORD is called compassionate and gracious, slow to anger and abounding in loving devotion and faithfulness, and one who does not leave the guilty unpunished.",
           "ref": "Exod 34:6-7"
         }
-      ]
+      ],
+      "art": {
+        "brief": "Israel camped at the foot of Mount Sinai, the mountain wrapped in cloud.",
+        "sketch": {
+          "src": "/art/paths/sketch/at-the-mountain.webp",
+          "alt": "A sketch of Israel at Mount Sinai.",
+          "focus": [0.5, 0.5],
+          "status": "draft"
+        }
+      }
     },
     {
       "id": "story-wilderness-and-nebo",
@@ -679,7 +727,16 @@
           "explanation": "Deuteronomy 34:6 says God buried Moses in a valley in Moab and that no one knows the place to this day.",
           "ref": "Deut 34:6"
         }
-      ]
+      ],
+      "art": {
+        "brief": "Moses, old, retelling the long road to the people on the plains of Moab.",
+        "sketch": {
+          "src": "/art/paths/sketch/remember-the-road.webp",
+          "alt": "A sketch of Moses retelling the journey.",
+          "focus": [0.5, 0.6],
+          "status": "draft"
+        }
+      }
     },
     {
       "id": "world-egypt",
