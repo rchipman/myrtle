@@ -28,7 +28,12 @@ import {
 } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { CLIP_RATE, PAD_MS, shapeTail, staticTail } from "./narration-clip.mjs";
+import {
+  CLIP_RATE,
+  fitWords,
+  shapeTail,
+  staticTail,
+} from "./narration-clip.mjs";
 
 const PATHS = "public/audio/paths";
 const NAMES = "public/audio/names";
@@ -157,18 +162,26 @@ for (const id of paths) {
       const key = keyOf.get(path.basename(file));
       if (!key) return;
       manifest[key].ms = length;
-      // no word runs past the clip's last sound (its pad is silence)
-      const last = length - PAD_MS;
-      for (const t of words?.[key] ?? []) {
-        t[2] = Math.min(t[2], last);
-        t[3] = Math.min(t[3], last);
-      }
+      if (words?.[key]) fitWords(words[key], length);
     });
   if (!check && manifest)
     writeFileSync(manifestFile, JSON.stringify(manifest, null, 1) + "\n");
   if (!check && words) writeFileSync(wordsFile, JSON.stringify(words) + "\n");
 }
-if (all || args.includes("--names")) for (const file of mp3s(NAMES)) run(file);
+if (all || args.includes("--names")) {
+  // a voiced name plays to its `end` (SayName): the clip's new length
+  const voicedFile = "data/names/voiced.json";
+  const voiced = JSON.parse(readFileSync(voicedFile, "utf8"));
+  const bySrc = new Map(
+    Object.values(voiced).map((v) => [path.basename(v.src), v]),
+  );
+  for (const file of mp3s(NAMES))
+    run(file, (length) => {
+      const v = bySrc.get(path.basename(file));
+      if (v) v.end = length;
+    });
+  if (!check) writeFileSync(voicedFile, JSON.stringify(voiced, null, 1) + "\n");
+}
 
 rmSync(tmp, { recursive: true, force: true });
 console.log(

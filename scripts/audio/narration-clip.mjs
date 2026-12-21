@@ -204,3 +204,25 @@ export function staticTail(samples) {
       .filter((x) => x.rms > 1500 && x.flat > 0.3).length >= 3
   );
 }
+
+/**
+ * A clip's word timings fitted to its length after its tail is cut: no word
+ * runs into the pad, and every word keeps a time of its own. Where the
+ * aligner had placed the last word in the static (it heard the burst as the
+ * word), the word is given the moment before the clip's end, after the word
+ * before it, so the caption still lights it while the voice says it.
+ */
+export function fitWords(timed, lengthMs) {
+  const last = lengthMs - PAD_MS;
+  let before = 0;
+  for (const t of timed) {
+    t[3] = Math.min(t[3], last);
+    if (t[2] >= t[3])
+      t[2] = Math.max(
+        0,
+        before < t[3] ? Math.max(before, t[3] - 250) : t[3] - 20,
+      );
+    before = t[3];
+  }
+  return timed;
+}

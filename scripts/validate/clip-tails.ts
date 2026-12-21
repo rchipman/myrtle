@@ -45,15 +45,28 @@ export function checkClipTails(root = process.cwd()): Issue[] {
     const hash = createHash("sha1").update(bytes).digest("hex");
     let bad = cache[hash];
     if (bad === undefined) {
-      const pcm = execFileSync(
-        "ffmpeg",
-        ["-v", "error", "-i", file, "-f", "s16le", "-ac", "1"].concat([
-          "-ar",
-          String(CLIP_RATE),
-          "-",
-        ]),
-        { maxBuffer: 1 << 28 },
-      );
+      let pcm: Buffer;
+      try {
+        pcm = execFileSync(
+          "ffmpeg",
+          ["-v", "error", "-i", file, "-f", "s16le", "-ac", "1"].concat([
+            "-ar",
+            String(CLIP_RATE),
+            "-",
+          ]),
+          { maxBuffer: 1 << 28 },
+        );
+      } catch (e) {
+        // no decoder on this machine (a fresh CI runner): say so, don't fail
+        if ((e as NodeJS.ErrnoException).code !== "ENOENT") throw e;
+        issues.push({
+          level: "warning",
+          file: "public/audio",
+          message:
+            "clip tails not checked: ffmpeg isn't installed (brew install ffmpeg)",
+        });
+        return issues;
+      }
       bad = staticTail(
         new Int16Array(pcm.buffer, pcm.byteOffset, pcm.length >> 1),
       ) as boolean;

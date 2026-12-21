@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import {
   expectedMs,
+  fitWords,
   PAD_MS,
   shapeTail,
   staticTail,
@@ -114,5 +115,32 @@ describe("word timings stay inside their clips", () => {
       }
     }
     expect(late).toEqual([]);
+  });
+});
+
+describe("fitting word timings to a cut clip", () => {
+  it("keeps every word inside the clip, each with a time of its own", () => {
+    // the aligner heard the burst as the last word: it starts past the end
+    const timed = [
+      [0, 3, 100, 400],
+      [4, 6, 450, 600],
+      [7, 9, 1300, 1500],
+    ];
+    fitWords(timed, 1000);
+    expect(timed[2]).toEqual([7, 9, 630, 880]);
+    expect(timed.every((t) => t[2] < t[3])).toBe(true);
+    // the words before it are as they were
+    expect(timed[0]).toEqual([0, 3, 100, 400]);
+  });
+
+  it("gives every published word a time of its own", () => {
+    const dir = "data/audio/narration";
+    const empty: string[] = [];
+    for (const f of readdirSync(dir).filter((f) => f.endsWith(".words.json")))
+      for (const [key, timed] of Object.entries<number[][]>(
+        JSON.parse(readFileSync(`${dir}/${f}`, "utf8")),
+      ))
+        if (timed.some((t) => t[2] >= t[3])) empty.push(`${f} ${key}`);
+    expect(empty).toEqual([]);
   });
 });
