@@ -196,8 +196,14 @@ describe("every voicing download goes through voicedClip", () => {
     for (let i = 0; i < RATE * 0.8; i++)
       samples.push(6000 * Math.sin((2 * Math.PI * 180 * i) / RATE));
     for (let i = 0; i < RATE * 0.02; i++) samples.push(0);
-    for (let i = 0; i < RATE * 0.2; i++)
-      samples.push((((i * 7919) % 1000) / 1000 - 0.5) * 30000);
+    // broadband static, seeded, with the burst's dip a third of the way in
+    let seed = 11;
+    for (let i = 0; i < RATE * 0.2; i++) {
+      seed = (seed * 16807) % 2147483647;
+      const t = i / (RATE * 0.2);
+      const level = t > 0.3 && t < 0.4 ? 1500 : 20000 * (1 - t * 0.6);
+      samples.push((seed / 2147483647 - 0.5) * level);
+    }
     const pcm = Buffer.from(Int16Array.from(samples).buffer);
     const dir = mkdtempSync(join(tmpdir(), "voiced-"));
     try {
@@ -220,9 +226,11 @@ describe("every voicing download goes through voicedClip", () => {
         ],
         { maxBuffer: 1 << 26 },
       );
-      expect(
-        staticTail(new Int16Array(out.buffer, out.byteOffset, out.length >> 1)),
-      ).toBe(false);
+      const clip = new Int16Array(out.buffer, out.byteOffset, out.length >> 1);
+      expect(staticTail(clip)).toBe(false);
+      // the burst is gone: the 800 ms word and the two pads, not the 1.26 s
+      // CLIP_FILTER alone would keep
+      expect(clip.length / RATE).toBeLessThan(1.12);
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
