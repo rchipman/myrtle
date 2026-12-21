@@ -185,7 +185,10 @@ export function sharedEnds(
     for (const [p, ss] of over) {
       if (over.some(([q]) => q !== p && p.startsWith(`${q} `))) continue;
       const longest = over
-        .filter(([q, qs]) => q.startsWith(p) && qs.size === ss.size)
+        .filter(
+          ([q, qs]) =>
+            (q === p || q.startsWith(`${p} `)) && qs.size === ss.size,
+        )
         .reduce((a, b) => (b[0].length > a[0].length ? b : a))[0];
       const [kind, said] = longest.split("\u0000");
       const ws = said.split(" ");

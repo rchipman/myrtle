@@ -68,6 +68,28 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
     ]);
   });
 
+  it("extends an opening by whole words only", () => {
+    // Codex on fe896bf7: "king" is not "kingdom"
+    const recap = (text: string) => [{ kind: "explorerRecap", text }];
+    const found = sharedEnds([
+      recap("We see the king."),
+      recap("We see the king."),
+      recap("We see the king."),
+      recap("We see the kingdom."),
+      recap("We see the kingdom."),
+      recap("We see the kingdom."),
+      recap("A road through water."),
+      recap("Night over Egypt."),
+      recap("Bread from the sky."),
+      recap("Walls fall down."),
+      recap("A shepherd boy."),
+      recap("Fire on the mountain."),
+      recap("Rain at last."),
+    ]).map((f) => f.phrase);
+    expect(found).toContain("we see the king");
+    expect(found).toContain("we see the kingdom");
+  });
+
   it("leaves out a Bible reference said as it is read", () => {
     expect(words("Listen to Genesis chapter 11, verses 1 to 9.")).toEqual([
       "listen",
