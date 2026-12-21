@@ -7,6 +7,7 @@ import {
   idQualifier,
   place,
 } from "@/lib/seo";
+import { CARD } from "@/lib/ui";
 import Link from "@/components/myrtle/link";
 import { Fragment } from "react";
 import { EraArt } from "@/components/atlas/atlas-timeline";
@@ -660,6 +661,31 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
               id="short"
               className="mt-6"
             />
+
+            {/* the deep dive, near the top, not only at the foot (Rob,
+                2026-12-20: "also in the glossary sheet for moses and abraham") */}
+            {dive && (
+              <Link
+                href={`/deep-dives/${dive.id}`}
+                className={`${CARD} group mt-6 flex items-center justify-between gap-4 transition duration-200 hover:shadow-lift focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus motion-reduce:transition-none`}
+              >
+                <span>
+                  <span className="block type-kicker text-ink-muted">
+                    Deep dive
+                    {dive.sittings?.length
+                      ? ` · ${dive.sittings.length} sittings`
+                      : ""}
+                  </span>
+                  <span className="mt-1 block font-reading text-lg font-medium">
+                    {dive.question ?? dive.dek}
+                  </span>
+                </span>
+                <ArrowRight
+                  aria-hidden
+                  className="size-4 shrink-0 text-ink-muted transition group-hover:translate-x-0.5"
+                />
+              </Link>
+            )}
 
             {atlas && !spot && (
               <p className="mt-6 font-sans text-sm">

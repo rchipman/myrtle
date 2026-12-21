@@ -45,7 +45,7 @@ export function SheetRail({
   }, [toc]);
 
   return (
-    <div className="sticky top-24 max-h-[calc(100vh-7rem)] space-y-8 overflow-y-auto pb-4">
+    <div className="sticky top-24 max-h-[calc(100vh-7rem)] space-y-8 overflow-y-auto pb-4 [scrollbar-width:none]">
       <nav aria-label="On this sheet">
         <p className="mb-2 type-ui-heading text-ink">On this sheet</p>
         <ol className="border-l border-rule font-sans text-sm">
