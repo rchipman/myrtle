@@ -129,6 +129,22 @@ export function StopNarrator({
     parts.slice(0, part).reduce((t, p) => t + length(p), 0);
   const done = total ? Math.min(1, (before + into) / total) : 0;
 
+  // paused, the part holds the voice's own place, not the last timeupdate's,
+  // so the caption's lit word stays the one heard (narration-captions)
+  const partNow = useRef<NarrationPart | undefined>(undefined);
+  useEffect(() => {
+    partNow.current = parts[part];
+  });
+  function hold() {
+    const p = partNow.current;
+    if (voiceEl && p && p.kind !== "pause")
+      intoRef.current = Math.max(
+        0,
+        voiceEl.currentTime * 1000 - (p.kind === "verses" ? p.start : 0),
+      );
+    setPlaying(false);
+  }
+
   // the controller: now playing, and the road as its queue
   const player = useRef<soundCtl.Player>(null);
   // a control elsewhere plays this render's start, not the first one's
@@ -139,7 +155,7 @@ export function StopNarrator({
     source: "path",
     label,
     play: () => startNow.current(),
-    pause: () => setPlaying(false),
+    pause: () => hold(),
   };
   useEffect(() => {
     const p = player.current!;
@@ -562,7 +578,7 @@ export function StopNarrator({
             playing={playing}
             done={done}
             onPlay={start}
-            onPause={() => setPlaying(false)}
+            onPause={hold}
             onPrev={back}
             onNext={on}
             prevLabel="Back a part"

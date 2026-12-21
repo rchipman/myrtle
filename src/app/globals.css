@@ -2016,6 +2016,9 @@ html[data-atlas-cinema] .cinema-show {
   mask-image: linear-gradient(to bottom, transparent, #000 1.1em);
 }
 .narr-band .atlas-cinema-word.read-lit-read-word {
+  /* the parchment line is light in every theme: the light theme's word wash
+     (tokens.css --speech), else in dark the gilt wash all but vanishes */
+  --speech: #7d5f22;
   border-radius: 0.25rem;
   padding-inline: 0.08em;
   margin-inline: -0.08em;
