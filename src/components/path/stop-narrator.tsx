@@ -434,16 +434,21 @@ export function StopNarrator({
       ...step.querySelectorAll<HTMLElement>("[data-said]"),
     ].filter((el) => el.dataset.said === now.at);
     let spot: HTMLElement | undefined;
+    // a caption's words are in its band: the block it sits by is kept in
+    // view, unmarked, so the slide stays plain (narration-captions, mock A)
+    const cur = parts[part];
+    const quiet = cur?.kind === "clip" && !!cur.caption;
     for (const block of blocks) {
       const verses =
         now.verse === undefined
           ? []
           : [...block.querySelectorAll<HTMLElement>(`[data-v="${now.verse}"]`)];
-      const words = !verses.length && inlineWash(block);
-      block.setAttribute(
-        "data-now",
-        verses.length ? "verses" : words ? "words" : "",
-      );
+      const words = !quiet && !verses.length && inlineWash(block);
+      if (!quiet)
+        block.setAttribute(
+          "data-now",
+          verses.length ? "verses" : words ? "words" : "",
+        );
       for (const v of verses) v.setAttribute("data-now", "");
       // a passage folded away opens to show it
       const fold = block.querySelector("details");

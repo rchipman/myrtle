@@ -1999,6 +1999,11 @@ html[data-atlas-cinema] .cinema-show {
     translate: 0 0;
   }
 }
+/* over the slide's own text what shows through the line is blurred away, so
+   only its words read (watch mode's is a touch clear, over a map) */
+.narr-band .atlas-cinema-line {
+  backdrop-filter: blur(12px);
+}
 .narr-band-bar {
   position: absolute;
   inset-inline: 0;
