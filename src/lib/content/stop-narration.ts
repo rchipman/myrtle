@@ -38,7 +38,9 @@ export type Said =
   | "bridge-after"
   | "lesson"
   | "reflect"
-  | `verse:${string}`;
+  | `verse:${string}`
+  /** A reading's lead-in, printed on the reading's slide (mock B). */
+  | `lead:${string}`;
 
 /** A word as heard: [from, to) in its text, and its start and end in ms
  * (align-narration.py for a clip, align.py for a reading). */
@@ -172,7 +174,8 @@ export function stopScript({
   ): NarrationPart[] => {
     const c = m[key];
     // the narrator's frame: words the slide doesn't show (narration-captions)
-    const caption = isCaption(key);
+    // a lead-in printed on its reading's slide is read there (mock B)
+    const caption = isCaption(key) && !extra.at?.startsWith("lead:");
     // word timings for a caption, and for a clip whose own words the page
     // shows (a lead-in's are not the verse it leads into)
     const words =
@@ -249,7 +252,7 @@ export function stopScript({
         const at: Said = `verse:${ref}`;
         const times = verseTimes(ref);
         return [
-          ...say(`lead-in-${slug(ref)}`, { at }),
+          ...say(`lead-in-${slug(ref)}`, { at: `lead:${ref}` }),
           ...(heard
             ? [
                 {
@@ -413,6 +416,18 @@ export function stepReadings(parts: NarrationPart[] | undefined) {
       if (!refs.includes(ref)) refs.push(ref);
     }
   return refs;
+}
+
+/**
+ * Each reading's lead-in in a step, as said, by its ref: printed on the
+ * reading's slide (path-slides-follow-narration, mock B).
+ */
+export function stepLeads(parts: NarrationPart[] | undefined) {
+  const leads: Record<string, string> = {};
+  for (const p of parts ?? [])
+    if (p.kind === "clip" && p.at?.startsWith("lead:"))
+      leads[p.at.slice("lead:".length)] ??= p.text;
+  return leads;
 }
 
 /**

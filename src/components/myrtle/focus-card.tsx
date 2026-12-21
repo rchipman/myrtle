@@ -27,6 +27,10 @@ export type FocusProgress = {
   part?: { at: number; count: number };
   /** Segments that end in a small diamond: a step with questions. */
   marked?: (i: number) => boolean;
+  /** How many slides each segment holds (a narrated stop's steps, mock B):
+   * a segment of more than one is that many short bars, always shown, so the
+   * bar has one bar per slide and fills only forward. */
+  slides?: (i: number) => number;
 };
 
 /**
@@ -53,6 +57,7 @@ export function FocusCard({
   onBack,
   scroller,
   footer,
+  aside,
   className,
   children,
 }: {
@@ -76,6 +81,8 @@ export function FocusCard({
   onBack: (() => void) | null;
   scroller?: Ref<HTMLDivElement>;
   footer: ReactNode;
+  /** Beside the scrolling middle, on its left (a stop's parts list). */
+  aside?: ReactNode;
   className?: string;
   children: ReactNode;
 }) {
@@ -136,7 +143,7 @@ export function FocusCard({
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const { count, at, select, shortFrom, part, marked } = progress;
+  const { count, at, select, shortFrom, part, marked, slides } = progress;
   // One segment: filled to `fill` (0 to 1), growing from the left. Steps done
   // are a softer ink; the one being read is full ink, a little thicker, on a
   // darker track, so it stands out from both sides.
@@ -163,10 +170,24 @@ export function FocusCard({
   // being read through with parts inside it stays one bar, filled part of the
   // way, with a dot under it for each part.
   const segment = (i: number) => {
-    const parts = part && i === at ? part : null;
+    const n = slides?.(i) ?? 1;
+    // a step of several slides: a bar for each, filled up to the one shown
+    const split = n > 1;
+    const parts = part && i === at && !split ? part : null;
+    const upTo = i < at ? n : i > at ? 0 : part && split ? part.at + 1 : 1;
     return (
       <span className="relative block w-full">
-        {bar(parts ? (parts.at + 1) / parts.count : i <= at ? 1 : 0, i === at)}
+        {split ? (
+          <span className="flex gap-0.5">
+            {Array.from({ length: n }, (_, j) => (
+              <span key={j} className="flex-1">
+                {bar(j < upTo ? 1 : 0, i === at)}
+              </span>
+            ))}
+          </span>
+        ) : (
+          bar(parts ? (parts.at + 1) / parts.count : i <= at ? 1 : 0, i === at)
+        )}
         {marked?.(i) && (
           // A milestone at the segment's end: pale until the reader is on the
           // step's last part, then ink; filled once passed.
@@ -203,7 +224,11 @@ export function FocusCard({
   };
   // The segment being read through widens with its parts, so each is a usable size.
   const grow = (i: number) =>
-    part && i === at ? { flexGrow: Math.max(2, part.count) } : undefined;
+    slides
+      ? { flexGrow: slides(i) }
+      : part && i === at
+        ? { flexGrow: Math.max(2, part.count) }
+        : undefined;
   const short = (i: number) => shortFrom !== undefined && i >= shortFrom;
 
   return (
@@ -308,12 +333,15 @@ export function FocusCard({
           )}
         </header>
 
-        <div
-          ref={scroller}
-          onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 8)}
-          className="min-h-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
-        >
-          {children}
+        <div className="flex min-h-0 flex-1">
+          {aside}
+          <div
+            ref={scroller}
+            onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 8)}
+            className="min-h-0 min-w-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
+          >
+            {children}
+          </div>
         </div>
 
         <nav

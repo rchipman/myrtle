@@ -83,6 +83,13 @@ describe(
                     )
                   : [],
           );
+          // a lead-in is printed on its reading's slide (mock B)
+          for (const p of parts)
+            if (p.kind === "clip" && p.at?.startsWith("lead:")) {
+              read++;
+              if (!shown.has(`verse:${p.at.slice(5)}`))
+                missing.push(`${id} ${step} ${p.at}`);
+            }
           for (const v of verseParts(parts)) {
             read++;
             if (!v.at || !shown.has(v.at))
@@ -99,6 +106,19 @@ describe(
 
     it("turns each deck on only: its cards in the order the script reads them", () => {
       const back: string[] = [];
+      // a reading's card holds its lead-in and its verses
+      const card = (at: string) => at.replace(/^lead:/, "verse:");
+      for (const { id, script } of all) {
+        // Where we are: the opening's slide, then a slide per reading
+        const where = stepReadings(script.where).map((r) => `verse:${r}`);
+        let at = 0;
+        for (const p of script.where ?? []) {
+          if (p.kind === "pause" || !p.at) continue;
+          const n = where.indexOf(card(p.at)) + 1;
+          if (n < at) back.push(`${id} where ${p.at}`);
+          else at = n;
+        }
+      }
       for (const { id, script, decks } of all)
         decks.forEach((deck, i) => {
           const step = `read-${i + 1}`;
@@ -111,7 +131,9 @@ describe(
               p.at === "idea"
                 ? bodies
                 : deck.flatMap((c, n) =>
-                    c.kind === "verse" && `verse:${c.ref}` === p.at ? [n] : [],
+                    c.kind === "verse" && `verse:${c.ref}` === card(p.at!)
+                      ? [n]
+                      : [],
                   );
             if (!cards.length || cards[0] < at)
               back.push(`${id} ${step} ${p.at}`);

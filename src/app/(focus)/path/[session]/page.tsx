@@ -25,7 +25,7 @@ import {
   IdeaFurther,
   verseView,
 } from "@/components/myrtle/idea-cards";
-import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { Fragment, type ReactNode } from "react";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
@@ -65,7 +65,13 @@ import {
   visiblePaths,
 } from "@/lib/content/paths";
 import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
-import { stepReadings, stopScript } from "@/lib/content/stop-narration";
+import {
+  stepLeads,
+  stepReadings,
+  stopScript,
+} from "@/lib/content/stop-narration";
+import { CardDeck } from "@/components/myrtle/card-deck";
+import { LeadIn, ReadingSlide } from "@/components/myrtle/reading-slide";
 import { pathHref } from "@/lib/path-href";
 import { bodySources, ideaSources } from "@/lib/content/idea-sources";
 import { SourcesList } from "@/components/myrtle/sources-list";
@@ -317,6 +323,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         book: k.book,
         label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
         quiz: true,
+        slide: `${items.length} question${items.length === 1 ? "" : "s"}`,
         // Once the card is earned the step is the idea's Go further
         // (Rob, 2026-12-13).
         title: <CheckpointTitle session={session.id} idea={k.id} />,
@@ -445,11 +452,37 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   const readings = (step: string) =>
     script ? stepReadings(script[step]) : undefined;
   const whereReadings = readings("where") ?? [];
+  // each reading's lead-in, printed on its slide (mock B)
+  const leads = (step: string) => (script ? stepLeads(script[step]) : {});
+
+  // Where we are, with a reading the narrator leads into there: a slide for
+  // the opening and one for each reading, in the order read (mock B)
+  const whereSlides = (main: ReactNode) =>
+    whereReadings.length ? (
+      <CardDeck
+        label={`${session.title}: where we are`}
+        names={[session.title, ...whereReadings]}
+        cards={[
+          <Fragment key="where">{main}</Fragment>,
+          ...whereReadings.map((ref) => (
+            <ReadingSlide
+              key={ref}
+              verseRef={ref}
+              lead={leads("where")[ref]}
+              quote={verseView(ref)}
+            />
+          )),
+        ]}
+      />
+    ) : (
+      main
+    );
 
   const steps: SessionStep[] = [
     {
       id: "where",
       label: "Where we are",
+      slide: session.title,
       title: eraLabel(session.era),
       backdrop: opening,
       quietTitle: true,
@@ -488,7 +521,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           {plainLead}
         </div>
       ),
-      content: (
+      content: whereSlides(
         <>
           {/* data-said: the block a part read aloud marks (follow along,
               stop-narrator.tsx; stop-narration.ts names them) */}
@@ -546,21 +579,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               )}
             </section>
           )}
-          {/* a reading the narrator leads into here, last as it is read
-              (path-slides-follow-narration): the idea deck's verse block */}
-          {whereReadings.map((ref) => (
-            <div
-              key={ref}
-              className="now-verse mt-(--space-5) flow-root"
-              data-said={`verse:${ref}`}
-            >
-              <QuoteBlock
-                className="max-w-(--read-measure)"
-                quote={verseView(ref)}
-              />
-            </div>
-          ))}
-        </>
+        </>,
       ),
     },
     ...ideas.flatMap((k, i): SessionStep[] => [
@@ -568,6 +587,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         id: `read-${i + 1}`,
         book: k.book,
         label: ideas.length > 1 ? `Read ${i + 1}` : "Read",
+        about: k.title,
         title: k.title,
         quietTitle: true,
         backdrop: ideaArt(k),
@@ -611,6 +631,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 withFurther={false}
                 paired
                 readings={readings(`read-${i + 1}`)}
+                leads={leads(`read-${i + 1}`)}
               />
             </ReadTracker>
             {read(k).sources.length > 0 && (
@@ -632,6 +653,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           {
             id: "see-it",
             label: "See it",
+            about: seeIt.placeView?.name,
+            slide: seeIt.ref ? refLabel(seeIt.ref) : "Where it happened",
             backdrop: sceneArt,
             title: "Where it happened",
             content: (
@@ -653,6 +676,11 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                     href={`/atlas?era=${session.era}&focus=${seeIt.located.id}`}
                   />
                 )}
+                {seeIt.ref && leads("see-it")[seeIt.ref] && (
+                  <LeadIn verseRef={seeIt.ref}>
+                    {leads("see-it")[seeIt.ref]}
+                  </LeadIn>
+                )}
                 {seeIt.ref && (
                   <div className="now-verse" data-said={`verse:${seeIt.ref}`}>
                     <PassageReader
@@ -672,6 +700,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           {
             id: "spotlight",
             label: "Spotlight",
+            slide: fact ? fact.title : entityView!.name,
             title: fact ? "Did you know?" : entityView!.name,
             content: fact ? (
               <FactSpotlight view={factView(fact)} img={fact.image} />
@@ -740,6 +769,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     {
       id: "reflect",
       label: "Reflect",
+      slide: "A moment to reflect",
       backdrop: opening,
       title: "A moment to reflect",
       content: (

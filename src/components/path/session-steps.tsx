@@ -17,7 +17,19 @@ import { PathPassportButton } from "./path-passport-button";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import type { Backdrop } from "@/components/myrtle/art-swap";
-import { FLOW_CHANGE, readFlow, sendFlow, type FlowSnapshot } from "@/lib/flow";
+import {
+  FLOW_CHANGE,
+  readFlow,
+  sendFlow,
+  sendFlowTo,
+  type FlowSnapshot,
+} from "@/lib/flow";
+import {
+  StopPartsAside,
+  StopPartsSheet,
+  slideCount,
+  type StopPart,
+} from "./stop-parts";
 import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
@@ -65,6 +77,10 @@ export type SessionStep = {
   skipUnlessDue?: string[];
   /** On the last step, the main button in the footer (Continue's place). */
   action?: ReactNode;
+  /** In the stop's parts list, after the step's name ("Noah and the flood"). */
+  about?: string;
+  /** Its one line in the parts list when it is a single slide ("3 questions"). */
+  slide?: string;
 };
 
 const ReviewShown = createContext(false);
@@ -223,6 +239,45 @@ export function SessionSteps({
     return () => sec?.removeEventListener(FLOW_CHANGE, read);
   }, [index]);
 
+  // The stop's slides, step by step, as its decks name them (mock B): read
+  // from the page, so the list and the bar always match the cards shown.
+  const [names, setNames] = useState<Array<string[] | null>>([]);
+  useLayoutEffect(() => {
+    setNames(
+      steps.map((_, i) => {
+        const cards = sections.current[i]?.querySelectorAll<HTMLElement>(
+          '[aria-roledescription="card deck"] [role="group"][data-slide-name]',
+        );
+        return cards?.length
+          ? [...cards].map((c) => c.dataset.slideName ?? "")
+          : null;
+      }),
+    );
+  }, [steps]);
+  const parts: StopPart[] = steps.map((s) => ({
+    label: s.label,
+    about: s.about,
+    slide: s.slide,
+    quiz: s.quiz,
+    names: names[steps.indexOf(s)] ?? null,
+  }));
+  // the slide shown in the step: its deck's card
+  const slideAt = parts[index]?.names ? (flow?.at ?? 0) : 0;
+  const slidesBefore = parts
+    .slice(0, index)
+    .reduce((n, p) => n + slideCount(p), 0);
+  const slideTotal = parts.reduce((n, p) => n + slideCount(p), 0);
+  /** From the parts list: to a step, and in its deck to a slide. */
+  function pick(step: number, slide: number) {
+    if (step !== index) go(step);
+    if (!parts[step]?.names) return;
+    // once the step shows, its deck can turn
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => sendFlowTo(sections.current[step], slide)),
+    );
+  }
+  const list = { parts, index, at: slideAt, pick };
+
   // the last part of the step shown: one count a visit
   const counted = useRef(false);
   useEffect(() => {
@@ -301,7 +356,9 @@ export function SessionSteps({
               {here.mark}
             </span>
           }
-          status={`${here.label} · ${index + 1} of ${total}`}
+          tools={<StopPartsSheet {...list} />}
+          aside={<StopPartsAside {...list} />}
+          status={`Slide ${slidesBefore + slideAt + 1} of ${slideTotal}`}
           leave={{
             href: backHref,
             label: `Leave this step: back to ${backLabel}`,
@@ -320,6 +377,7 @@ export function SessionSteps({
                 `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
             },
             marked: (i) => !!steps[i].quiz,
+            slides: (i) => slideCount(parts[i]),
           }}
           backdrop={backdrop}
           onForward={onForward}
@@ -442,14 +500,14 @@ export function SessionSteps({
               <div className="shrink-0">{steps[0].lead}</div>
             )}
             {here.pin && (
-              <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0">
+              <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0 lg:px-8">
                 {here.pin}
               </div>
             )}
             {/* A pinned step starts from the top, so no gap opens under its pin. */}
             <div
               className={cn(
-                "mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 pb-10 sm:px-7 md:px-0",
+                "mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 pb-10 sm:px-7 md:px-0 lg:px-8",
                 here.pin ? "justify-start" : "justify-center",
               )}
             >

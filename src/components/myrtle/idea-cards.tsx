@@ -29,6 +29,7 @@ import { OutsidePicture } from "./outside-picture";
 import { PassageReader } from "./passage-reader";
 import { ProseText } from "./prose-text";
 import { QuoteBlock, QuoteStack } from "./quote-block";
+import { ReadingSlide } from "./reading-slide";
 import { WorkQuoteBlock } from "./work-quote";
 import { ReadingSurface } from "./reading-surface";
 import { OtherPassages } from "./read-it-in-scripture";
@@ -87,6 +88,9 @@ export type IdeaCardsProps = {
    * (`readAlongCards`).
    */
   readings?: string[];
+  /** Each reading's lead-in as the narrator says it, printed on its slide
+   * (mock B). */
+  leads?: Record<string, string>;
   className?: string;
 };
 
@@ -172,6 +176,7 @@ export function IdeaCards({
   withFurther = true,
   paired = false,
   readings,
+  leads,
   className,
 }: IdeaCardsProps) {
   const further = withFurther && hasFurther(idea);
@@ -289,12 +294,10 @@ export function IdeaCards({
                 className="mx-auto max-w-(--read-measure)"
               />
             )}
-            <div
-              className="now-verse mt-5 flow-root"
-              data-said={`verse:${card.ref}`}
-            >
-              <QuoteBlock
-                className="flow-root max-w-(--read-measure)"
+            <div className="mt-5">
+              <ReadingSlide
+                verseRef={card.ref}
+                lead={leads?.[card.ref]}
                 quote={verseView(card.ref)}
               />
             </div>
@@ -379,6 +382,15 @@ export function IdeaCards({
     <ReadingSurface className={className}>
       <CardDeck
         label={`${idea.title}: idea cards`}
+        names={cards.map((c) =>
+          c.kind === "verse"
+            ? c.ref
+            : c.kind === "further"
+              ? "Go further"
+              : c.kind === "quote"
+                ? "A quote"
+                : "idea",
+        )}
         cards={cards.map((c, i) => (
           <Fragment key={i}>{content(c, images[i], i)}</Fragment>
         ))}

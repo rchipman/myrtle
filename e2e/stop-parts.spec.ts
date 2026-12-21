@@ -1,0 +1,98 @@
+import { expect, test, type Page } from "@playwright/test";
+
+/**
+ * A Path stop's parts in the order they are told (path-slides-follow-
+ * narration, mock B): the list down the card's left from 1024 that folds to
+ * a rail and opens again, the bottom sheet below 1024, and a narrated stop
+ * that turns forward only with every verse heard on screen, lit as read.
+ */
+const STOP = "/path/flood-and-tower";
+
+const slide = async (page: Page) => {
+  const t = await page
+    .locator(".focus-card-head [aria-live]")
+    .first()
+    .innerText();
+  const m = /Slide (\d+) of (\d+)/.exec(t);
+  return m ? [Number(m[1]), Number(m[2])] : [0, 0];
+};
+
+test("the parts list folds to a rail and opens again, 1280", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(STOP);
+  const list = page.locator("[data-stop-list]");
+  await expect(list.getByText("In the order it is told")).toBeVisible();
+  // one line per reading, in the order read; a tap goes to its slide
+  await list.getByRole("button", { name: "Genesis 6:5–6" }).click();
+  await expect.poll(async () => (await slide(page))[0]).toBe(2);
+  await expect(page.locator('[data-said="lead:Gen 6:5-6"]')).toBeVisible();
+  await expect(page.locator('[data-said="verse:Gen 6:5-6"]')).toBeVisible();
+
+  await list.getByRole("button", { name: "Fold the parts list away" }).click();
+  await expect(list.getByText("In the order it is told")).toBeHidden();
+  const open = list.getByRole("button", { name: "Show the parts list" });
+  await expect(open).toBeVisible();
+  // kept for the visit
+  await page.reload();
+  await expect(open).toBeVisible();
+  await open.click();
+  await expect(list.getByText("In the order it is told")).toBeVisible();
+});
+
+for (const width of [390, 768]) {
+  test(`the parts list opens as a sheet, ${width}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto(STOP);
+    await expect(page.locator("[data-stop-list]")).toBeHidden();
+    await page.getByRole("button", { name: "Parts of this stop" }).click();
+    const sheet = page.getByRole("dialog", { name: "In the order it is told" });
+    await expect(sheet).toBeVisible();
+    await sheet.getByRole("button", { name: "Genesis 9:13–15" }).click();
+    await expect(sheet).toBeHidden();
+    // Where's two slides, Read 1's three paragraphs, then the reading
+    await expect.poll(async () => (await slide(page))[0]).toBe(6);
+  });
+}
+
+for (const width of [1280, 390]) {
+  test(`a narrated stop turns forward only, every verse lit, ${width}`, async ({
+    page,
+  }) => {
+    test.setTimeout(240_000);
+    await page.setViewportSize({ width, height: 900 });
+    // the voice three times as fast: the follow along keeps its clock
+    await page.addInitScript(() => {
+      const play = HTMLMediaElement.prototype.play;
+      HTMLMediaElement.prototype.play = function () {
+        this.playbackRate = 3;
+        return play.call(this);
+      };
+    });
+    await page.goto(STOP);
+    await page.locator('[data-listen] button[aria-label="Play"]').click();
+    let last = 1;
+    let litVerses = 0;
+    let litLead = 0;
+    const end = Date.now() + 150_000;
+    // through Where we are and into Read 1's reading
+    while (Date.now() < end && last < 6) {
+      const [n] = await slide(page);
+      expect(n, "the deck never turns back").toBeGreaterThanOrEqual(last);
+      last = n;
+      // a verse being read is on screen, its words lit
+      const v = page.locator('[data-said^="verse:"] [data-v][data-now]');
+      if (await v.count()) {
+        await expect(v.first()).toBeInViewport();
+        litVerses++;
+      }
+      if (await page.locator('[data-said^="lead:"][data-now]').count())
+        litLead++;
+      await page.waitForTimeout(400);
+    }
+    expect(last).toBeGreaterThanOrEqual(6);
+    expect(litLead).toBeGreaterThan(0);
+    expect(litVerses).toBeGreaterThan(0);
+  });
+}

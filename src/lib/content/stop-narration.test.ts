@@ -68,6 +68,7 @@ import {
   asideWording,
   isCaption,
   pathNarrated,
+  stepLeads,
   stepReadings,
   stopScript,
   voicesPath,
@@ -98,12 +99,16 @@ describe("follow along targets (path-narration-follow-along)", () => {
       [2, undefined, true],
       [3, undefined, true],
     ]);
-    // the lead-in turns to the reading's card
+    // the lead-in is printed on the reading's slide and lit there, word by
+    // word, not a caption (mock B)
     const lead = script?.["read-1"].find(
-      (p) => p.kind === "clip" && p.at === "verse:Gen 12:1-3",
+      (p) => p.kind === "clip" && p.at === "lead:Gen 12:1-3",
     );
     expect(lead).toBeDefined();
+    expect(lead?.kind === "clip" && lead.caption).toBeFalsy();
+    expect(lead?.kind === "clip" && lead.words?.length).toBeGreaterThan(0);
     expect(stepReadings(script?.["read-1"])).toEqual(["Gen 12:1-3"]);
+    expect(Object.keys(stepLeads(script?.["read-1"]))).toEqual(["Gen 12:1-3"]);
   });
 
   it("marks an idea's quote cards when it has no verses of its own", () => {

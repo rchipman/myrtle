@@ -24,20 +24,25 @@ export type FlowState = {
   at?: number;
   count?: number;
   go: (dir: 1 | -1) => void;
+  /** Jump straight to part `i` (a stop's parts list), where it can. */
+  to?: (i: number) => void;
 };
 
 export type FlowSnapshot = Omit<FlowState, "go">;
 
 export const FLOW_CHANGE = "flow-change";
 export const FLOW_GO = "flow-go";
+export const FLOW_TO = "flow-to";
 
 export function useFlowTarget(
   root: RefObject<HTMLElement | null>,
   state: FlowState,
 ) {
   const go = useRef(state.go);
+  const to = useRef(state.to);
   useEffect(() => {
     go.current = state.go;
+    to.current = state.to;
   });
   const { more, wait, back, label, sub, at, count } = state;
   useEffect(() => {
@@ -60,8 +65,13 @@ export function useFlowTarget(
     if (!el) return;
     const onGo = (e: Event) =>
       go.current(Number((e as CustomEvent).detail) as 1 | -1);
+    const onTo = (e: Event) => to.current?.(Number((e as CustomEvent).detail));
     el.addEventListener(FLOW_GO, onGo);
-    return () => el.removeEventListener(FLOW_GO, onGo);
+    el.addEventListener(FLOW_TO, onTo);
+    return () => {
+      el.removeEventListener(FLOW_GO, onGo);
+      el.removeEventListener(FLOW_TO, onTo);
+    };
   }, [root]);
 }
 
@@ -86,4 +96,11 @@ export function sendFlow(scope: HTMLElement | null | undefined, dir: 1 | -1) {
   scope
     ?.querySelector("[data-flow]")
     ?.dispatchEvent(new CustomEvent(FLOW_GO, { detail: dir }));
+}
+
+/** Jump the flow inside a step straight to its part `i` (from 0). */
+export function sendFlowTo(scope: HTMLElement | null | undefined, i: number) {
+  scope
+    ?.querySelector("[data-flow]")
+    ?.dispatchEvent(new CustomEvent(FLOW_TO, { detail: i }));
 }

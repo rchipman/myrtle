@@ -394,7 +394,8 @@ export function StopNarrator({
   const rewound = useRef(false);
   const [rewind, setRewind] = useState(0);
   useEffect(() => {
-    if (!playing || !stepIds[index]?.startsWith("read-")) return;
+    // a step whose slides are a deck: an idea, or Where with its readings
+    if (!playing || !/^(read-|where$)/.test(stepIds[index] ?? "")) return;
     if (want < 0 || flow?.at === undefined) return;
     const t = target.current;
     if (!t || t.step !== index || t.want !== want || t.rewind !== rewind)

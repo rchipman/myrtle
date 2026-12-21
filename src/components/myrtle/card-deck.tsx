@@ -29,10 +29,14 @@ const KEY_SKIP = "input, textarea, select, [contenteditable], [popover]";
  */
 export function CardDeck({
   cards,
+  names,
   label,
   className,
 }: {
   cards: ReactNode[];
+  /** Each card's name as a stop's parts list says it (path-slides-follow-
+   * narration, mock B): "idea" for a paragraph of the idea, a reading's ref. */
+  names?: string[];
   /** Names the whole set, e.g. "Loyalty in a foreign land: idea cards". */
   label: string;
   className?: string;
@@ -150,6 +154,7 @@ export function CardDeck({
     at: index,
     count: total,
     go: (dir) => go(index + dir, false),
+    to: (i) => i >= 0 && i < total && go(i, false),
   });
 
   const atStart = index === 0;
@@ -169,6 +174,7 @@ export function CardDeck({
             key={i}
             role="group"
             aria-label={`Card ${i + 1} of ${total}`}
+            data-slide-name={names?.[i]}
             tabIndex={-1}
             data-entered={i === entered ? "" : undefined}
             className={cn(

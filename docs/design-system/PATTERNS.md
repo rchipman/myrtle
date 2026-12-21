@@ -47,7 +47,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 ### Path stops
 
 - **A path, stop by stop**: `PathBoard` (path/path-board.tsx), each stop a `StepStamp` (path/step-stamp.tsx) in a frame from the award family. Pages: /path, /paths/[path]. Specimen: #path-board.
-- **One step of a path**: `SessionSteps` (path/session-steps.tsx) inside `FocusCard`, its sources in `SourcesSheet`. Pages: /path/[session]. Specimen: #path-step.
+- **One step of a path**: `SessionSteps` (path/session-steps.tsx) inside `FocusCard`, its sources in `SourcesSheet`, its parts in order in `StopPartsAside` and `StopPartsSheet` (path/stop-parts.tsx), a reading's slide `ReadingSlide` (myrtle/reading-slide.tsx). Pages: /path/[session]. Specimen: #path-step.
 - **Moving to the next stop**: Reflect's `GoOnButton` (path/go-on.tsx) slides the deck down and hands off to `PathJourney`, which travels the marker with a `Letterbox` and slides the next deck up (src/lib/path-travel.ts carries the hand-off). Pages: /path/[session], /paths/[path]. Specimen: #path-step.
 - **Words said aloud that the slide doesn't show**: `NarrationCaption` (path/narration-caption.tsx), the Atlas watch mode's foot letterbox (`.atlas-cinema-bar`, `.atlas-cinema-line`, `.atlas-cinema-word`) risen over the foot of a Path stop read aloud, each word lit as it is heard; `StopNarrator` (path/stop-narrator.tsx) is its clock. Pages: /path/[session]. Specimen: #path-step.
 - **A deep dive as a folio**: `DiveFolio` (deep-dive/dive-folio.tsx), the page whose vine border draws a side per sitting finished; `DiveFolioPanel` beside a dive's sittings, `FolioShelf` (deep-dive/folio-shelf.tsx) on My Journey. Where the reader stands comes from `folioStanding` (src/lib/progress/folio.ts). Pages: /deep-dives/[id], /journey. Specimen: #deep-dive-pages.
@@ -180,6 +180,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/button.tsx`: `ButtonLink`, `Button`. The one pill button, as a link or a button.
 - `myrtle/card-back.tsx`: `CardBack`. A key-idea card from the back: painting, gilt frame, flower in glass.
 - `myrtle/card-deck.tsx`: `CardDeck`. The frame around an idea's cards.
+- `myrtle/reading-slide.tsx`: `ReadingSlide`, `LeadIn`. A reading's slide on a narrated stop: its ref, the narrator's lead-in lit as said, the verse block.
 - `myrtle/card-pages.tsx`: `CardPagesContext`, `PagePill`. In the card reader, a pill that turns to another page.
 - `myrtle/certainty-badge.tsx`: `CertaintyBadge`. Certainty by icon, label and border.
 - `myrtle/chapter-text.tsx`: `ChapterMentions`, `ChapterText`. A chapter's text with its names marked.

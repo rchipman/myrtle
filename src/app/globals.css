@@ -1404,6 +1404,14 @@ html[data-listening="resting"] [data-listen] {
   mask-image: none;
 }
 
+/* A stop's parts list (stop-parts.tsx) starts under the top controls when
+   they float over a bleeding lead, as the slide's own text does. */
+html:not([data-ai-art="off"])
+  .focus-card:has([data-bleed]):not(:has([data-bleed] img[data-failed]))
+  [data-stop-list] {
+  padding-top: calc(var(--space-8) + var(--space-1));
+}
+
 /* ---------- Bleeding lead ----------
    A FocusCard lead picture marked data-bleed (a Path stop's sketch) runs up
    under the card's top controls. They float over the sketch on a soft wash,
