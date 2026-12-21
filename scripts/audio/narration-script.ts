@@ -33,6 +33,8 @@ if (!path) throw new Error(`no path ${pathId}`);
 const STEP: Record<string, string> = {
   where: "Where we are",
   "see-it": "See it",
+  spotlight: "Spotlight",
+  review: "Review (when due)",
   reflect: "Reflect",
   next: "Next",
 };
@@ -44,13 +46,15 @@ const stepName = (id: string) =>
   );
 
 /** Steps in the order the stop shows them (path/[session]/page.tsx): where,
- * each read and its check, see it, reflect. */
+ * each read and its check, see it, spotlight, review (when due), reflect,
+ * and a side stop's next. */
+const LATER = ["see-it", "spotlight", "review", "reflect", "next"];
 const rank = (id: string) => {
   if (id === "where") return 0;
-  if (id === "see-it") return 999;
   const m = /^(read|check)-(\d+)$/.exec(id);
   if (m) return 2 + Number(m[2]) * 2 + (m[1] === "check" ? 1 : 0);
-  return id === "reflect" ? 1000 : 1001;
+  const later = LATER.indexOf(id);
+  return 1000 + (later < 0 ? LATER.length : later);
 };
 
 /** What a clip is, from its file name: `<stop>--welcome`, `_idea--babel`. */
@@ -96,6 +100,7 @@ road.forEach((session, i) => {
       arc: s.arc,
       arcEnds: !side && !!s.arc && arcAfter !== s.arc,
       last: !side && i === road.length - 1,
+      side,
       ideas: s.ideaViews.map((k) => ({
         id: k.id,
         verses: k.verses,

@@ -437,6 +437,10 @@ export function SessionCheck({
 }) {
   const progress = useProgress();
   const today = useToday();
+  // the questions first found, kept for the visit: answering the last one
+  // due leaves the runner up to show how it went and turn to the cards, and
+  // the narrator's Review wait to end with it (path-narration-every-slide)
+  const [kept, setKept] = useState<CheckItem[] | null>(null);
   // Wait for the reader's records: which earlier questions are due.
   if (!progress || !today)
     return (
@@ -461,15 +465,17 @@ export function SessionCheck({
     where: pool[k].where,
     verse: pool[k].verse,
   }));
+  const items = kept ?? [...own, ...due];
+  if (!kept && items.length) setKept(items);
   // A stop with nothing due has no Review step (SessionSteps), so this is
   // only a fallback for a link that lands here after the reader answered.
-  if (own.length + due.length === 0)
+  if (items.length === 0)
     return <SessionCards session={session} faces={faces} />;
   return (
     <FixedCheck
       session={session}
-      items={[...own, ...due]}
-      earlier={due.length}
+      items={items}
+      earlier={items.length - own.length}
       faces={faces}
     />
   );

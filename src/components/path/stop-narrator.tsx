@@ -324,10 +324,11 @@ export function StopNarrator({
   function nextStep() {
     const id = stepIds[index];
     // the Scholar answers the questions before going on; every reader
-    // answers a Review that is due (path-narration-every-slide)
+    // answers a Review that is due, all of it, before Reflect
+    // (path-narration-every-slide)
     if (
-      ((scholar && id.startsWith("check-")) || id === "review") &&
-      flow?.wait
+      (scholar && id.startsWith("check-") && flow?.wait) ||
+      (id === "review" && (flow?.wait || flow?.more))
     ) {
       setPlaying(false);
       return;
