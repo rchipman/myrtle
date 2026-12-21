@@ -3097,3 +3097,15 @@ body:has([data-sound-pill]) .continue-dock {
     bottom: 6rem;
   }
 }
+/* ...and the footer keeps room at its foot for the player, so the last links
+   scroll clear of it, as they do of the Continue pill (Rob, 2026-12-20:
+   "probably they should have the same code to avoid covering the footer
+   links"). */
+body:has([data-sound-pill]) footer {
+  padding-bottom: calc(var(--space-8) + var(--space-4) + var(--space-1));
+}
+@media (min-width: 48rem) {
+  body:has([data-sound-pill]) footer {
+    padding-bottom: var(--space-9);
+  }
+}
