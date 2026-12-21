@@ -3078,3 +3078,10 @@ html:has(dialog:modal) {
   background: var(--gilt);
   border-color: var(--gilt);
 }
+
+/* A card in a stack or fan that isn't interactive (inert) shows no scrollbar,
+   whatever size it's drawn at (Rob, 2026-12-20: "small cards that are stacked
+   shouldnt show the scroll bar ... this is also on the my journey page"). */
+[inert] [data-card-body] {
+  scrollbar-width: none;
+}
