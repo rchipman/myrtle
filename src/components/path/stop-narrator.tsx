@@ -384,6 +384,8 @@ export function StopNarrator({
     litRef.current = lit;
   });
   const target = useRef<{ step: number; want: number; reached: boolean }>(null);
+  // the reader took the voice back a part: the deck goes back with it
+  const rewound = useRef(false);
   useEffect(() => {
     if (!playing || !stepIds[index]?.startsWith("read-")) return;
     if (want < 0 || flow?.at === undefined) return;
@@ -393,10 +395,13 @@ export function StopNarrator({
     const aim = target.current!;
     if (aim.reached) return;
     // the deck is laid out as it is read (path-slides-follow-narration), so
-    // it only ever turns on; a card the reader has turned ahead to stays
+    // it only ever turns on, unless the reader takes the voice back; a card
+    // the reader has turned ahead to stays
     if (flow.at < want && flow.more) turn(1);
+    else if (flow.at > want && flow.back && rewound.current) turn(-1);
     else {
       aim.reached = true;
+      rewound.current = false;
       // the card is fitted now: bring what is read into view
       // (the lit block on this card, for an idea read across its cards)
       const spot = spotRef.current;
@@ -553,6 +558,7 @@ export function StopNarrator({
     setTake((n) => n + 1);
   }
   function back() {
+    rewound.current = true;
     if (into > 2000 || part === 0) {
       if (part === 0 && into <= 2000 && index > 0) return go(index - 1);
       return restart(part);
