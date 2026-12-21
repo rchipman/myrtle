@@ -76,6 +76,11 @@ export type Prefs = {
   portrait: string | null;
   /** The highest level whose new portraits the reader has been shown. */
   levelSeen: number;
+  /**
+   * A Path stop read aloud marks the part being read and keeps it in view
+   * (Rob, 2026-12-20: "optional, can be turned off"). On by default.
+   */
+  followAlong: boolean;
 };
 
 export const AI_ART = ["on", "off"] as const;
@@ -93,6 +98,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   marks: "icons",
   portrait: null,
   levelSeen: 0,
+  followAlong: true,
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -160,6 +166,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
       typeof o.levelSeen === "number" && o.levelSeen >= 0
         ? Math.min(99, Math.floor(o.levelSeen))
         : 0,
+    followAlong: o.followAlong !== false,
   };
 }
 
@@ -291,6 +298,11 @@ function applyHardNotes(v: boolean) {
   else document.documentElement.dataset.hardNotes = "off";
 }
 
+/** Turns follow along on a Path stop read aloud on or off. */
+export function setFollowAlong(v: boolean) {
+  write({ ...getPrefs(), followAlong: v });
+}
+
 /** Changes how glossary words are marked, at once, on every page. */
 export function setMarks(v: Marks) {
   write({ ...getPrefs(), marks: v });
@@ -345,6 +357,11 @@ export function useHardNotes(): boolean {
 /** How glossary words are marked ("icons" on the server and before hydration). */
 export function useMarks(): Marks {
   return usePrefs()?.marks ?? "icons";
+}
+
+/** Whether a stop read aloud follows along (true on the server and before hydration). */
+export function useFollowAlong(): boolean {
+  return usePrefs()?.followAlong ?? true;
 }
 
 /** The reader's name, or null if not given (and on the server). */

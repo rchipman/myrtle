@@ -1,5 +1,6 @@
 import Image from "@/components/myrtle/media-image";
 import { Fragment, type ReactNode } from "react";
+import { cn } from "@/lib/cn";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { passageText, quoteSegments } from "@/lib/bible/text-core";
@@ -202,7 +203,12 @@ export function IdeaCards({
                 below it, never under it. */}
             <div className="flow-root">
               {picture}
-              <div className="prose-myrtle">
+              {/* paired is the Path's deck: the idea read aloud marks its
+                  words, and the verse its quote (follow along) */}
+              <div
+                className={cn("prose-myrtle", paired && "now-verse")}
+                data-said={paired ? "idea" : undefined}
+              >
                 {card.index === 0 ? (
                   <DropCapParagraph rest={body(0)}>
                     {idea.body[0]}
@@ -213,10 +219,15 @@ export function IdeaCards({
               </div>
             </div>
             {verses?.[card.index] && (
-              <QuoteBlock
-                className="mt-(--space-5) max-w-(--read-measure)"
-                quote={verseView(verses[card.index])}
-              />
+              <div
+                className="now-verse mt-(--space-5)"
+                data-said={`verse:${verses[card.index]}`}
+              >
+                <QuoteBlock
+                  className="max-w-(--read-measure)"
+                  quote={verseView(verses[card.index])}
+                />
+              </div>
             )}
           </>
         );

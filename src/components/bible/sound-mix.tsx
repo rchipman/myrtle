@@ -16,7 +16,12 @@ import {
   useOwnControls,
   type Mix,
 } from "@/lib/sound/controller";
-import { setAiArt, useAiArt } from "@/lib/prefs";
+import {
+  setAiArt,
+  setFollowAlong,
+  useAiArt,
+  useFollowAlong,
+} from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
@@ -49,7 +54,10 @@ export function SoundMix({
   heading = "Under the reading",
   playing = true,
   carries = false,
+  follow = false,
 }: {
+  /** Offer the Follow along switch (a Path stop read aloud). */
+  follow?: boolean;
   /** Say that the music and scene play on in the corner widget once the
    * reader leaves (the chapter reader). */
   carries?: boolean;
@@ -173,7 +181,7 @@ export function SoundMix({
             The music and the scene play on in the corner when you leave.
           </p>
         )}
-        <SceneSwitches look={look} />
+        <SceneSwitches look={look} follow={follow} />
       </div>
     </>
   );
@@ -181,11 +189,20 @@ export function SoundMix({
 
 /** The switches for what the scene shows (weather, painted scenes) that mean
  * something here: in a mixer, and in the corner widget for a page with none. */
-export function SceneSwitches({ look }: { look?: Partial<SceneLook> }) {
+export function SceneSwitches({
+  look,
+  follow = false,
+}: {
+  look?: Partial<SceneLook>;
+  /** Offer Follow along (a Path stop read aloud, mock A): its own row,
+   * the same checkbox as the scene's. */
+  follow?: boolean;
+}) {
   const shown = useSceneLook();
   const artOff = useAiArt() === "off";
+  const following = useFollowAlong();
   const switches = LOOKS.filter(([k]) => look?.[k]);
-  if (!switches.length) return null;
+  if (!switches.length && !follow) return null;
   return (
     <>
       <p className="mt-4 type-ui-heading text-ink">On the screen</p>
@@ -220,6 +237,24 @@ export function SceneSwitches({ look }: { look?: Partial<SceneLook> }) {
             )}
           </li>
         ))}
+        {follow && (
+          <li>
+            <label className="flex cursor-pointer items-start gap-2.5 py-1 text-sm">
+              <input
+                type="checkbox"
+                checked={following}
+                onChange={(e) => setFollowAlong(e.target.checked)}
+                className="mt-0.5 size-4 accent-(--color-ink)"
+              />
+              <span className="min-w-0">
+                <span className="block text-ink">Follow along</span>
+                <span className="block text-xs text-ink-muted">
+                  Marks the part being read and keeps it in view.
+                </span>
+              </span>
+            </label>
+          </li>
+        )}
       </ul>
     </>
   );

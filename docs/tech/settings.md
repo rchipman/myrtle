@@ -11,7 +11,8 @@ stretch, in `myrtle-settings-edited`; the account's win on a first sync);
 otherwise none is sent anywhere.
 
 Source files: `src/lib/reading-settings.ts` (the "Aa" panel),
-`src/lib/prefs.ts` (the welcome, name, pictures, marks), `src/lib/ai-art.ts`
+`src/lib/prefs.ts` (the welcome, name, pictures, marks, follow along on a
+Path stop read aloud), `src/lib/ai-art.ts`
 (the boot scripts for the pictures and nudity switches and the `PREFS_KEY`
 name), `src/lib/translation.ts` (BSB or KJV), `src/lib/theme.ts` (parchment or
 ink), `src/lib/narrator-pref.ts` (the listening voice), and

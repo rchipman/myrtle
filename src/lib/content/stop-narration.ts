@@ -13,12 +13,27 @@
  * - See it: the place's verse, when a lead-in names it.
  * - Reflect: the bridge out, the path's lesson at its end, the question and
  *   a moment to think, an arc's award where the arc ends, the hand-off.
+ *
+ * Follow along (path-narration-follow-along): a part's `at` names the block
+ * on the stop's page it reads (the block's `data-said`), and a verse window
+ * carries each verse's time, so the player can light what is being read.
  */
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseRef, type Range } from "@/lib/bible/reference";
 import { quoteListen } from "./quote-listen";
+import { chapterAudio } from "./chapter-audio";
+
+/** Where on the page a part is read from: the block's `data-said`. */
+export type Said =
+  | "opening"
+  | "bridge-before"
+  | "idea"
+  | "bridge-after"
+  | "lesson"
+  | "reflect"
+  | `verse:${string}`;
 
 export type NarrationPart =
   | {
@@ -26,6 +41,8 @@ export type NarrationPart =
       src: string;
       ms: number;
       text: string;
+      /** The block it reads, if the page shows one. */
+      at?: Said;
       /** Only when the reader arrives fresh, not from the stop before. */
       welcome?: true;
       /** Only in this reader mode. */
@@ -38,6 +55,10 @@ export type NarrationPart =
       start: number;
       end: number;
       ref: string;
+      /** The quote on the page that shows these verses. */
+      at?: Said;
+      /** Each verse's window in the reading, in ms. */
+      times?: Array<{ v: number; start: number; end: number }>;
     }
   | { kind: "pause"; ms: number };
 
@@ -127,16 +148,24 @@ export function stopScript({
   // each lead-in goes to the idea whose verses it reads, else the one whose
   // passage holds it; the place's verse goes to See it
   const placed = new Map<string, string>();
+  // the quote on the page that shows a lead-in's verses (an idea's own verse,
+  // or the place's), for follow along
+  const shown = new Map<string, Said>();
   for (const ref of leadIns) {
     const r = parseRef(ref)?.ranges[0];
     if (!r) continue;
     if (seeRef && ref === seeRef) {
       placed.set(ref, "see-it");
+      shown.set(ref, `verse:${seeRef}`);
       continue;
     }
     const i = ideas.findIndex((k) =>
       ranges(k.verses).some((v) => overlaps(r, v)),
     );
+    const verse = ideas[i]?.verses?.find((v) =>
+      ranges([v]).some((x) => overlaps(r, x)),
+    );
+    if (verse) shown.set(ref, `verse:${verse}`);
     const j =
       i >= 0
         ? i
@@ -153,8 +182,9 @@ export function stopScript({
       )
       .flatMap((ref) => {
         const heard = quoteListen(ref, "BSB");
+        const at = shown.get(ref);
         return [
-          ...say(`lead-in-${slug(ref)}`),
+          ...say(`lead-in-${slug(ref)}`, at && { at }),
           ...(heard
             ? [
                 {
@@ -163,6 +193,7 @@ export function stopScript({
                   start: heard.start,
                   end: heard.end,
                   ref,
+                  ...(at && { at, times: verseTimes(ref) }),
                 },
               ]
             : []),
@@ -171,17 +202,17 @@ export function stopScript({
 
   const script: StopScript = {
     where: [
-      ...say("welcome", { welcome: true }),
-      ...say("arcintro"),
-      ...say("picture"),
-      ...say("bridge-before"),
+      ...say("welcome", { welcome: true, at: "opening" }),
+      ...say("arcintro", { at: "opening" }),
+      ...say("picture", { at: "opening" }),
+      ...say("bridge-before", { at: "bridge-before" }),
       ...leadInto("where"),
     ],
     "see-it": leadInto("see-it"),
     reflect: [
-      ...say("bridge-after"),
-      ...(last ? clip("_path/lesson") : []),
-      ...say("reflect"),
+      ...say("bridge-after", { at: "bridge-after" }),
+      ...(last ? clip("_path/lesson", { at: "lesson" }) : []),
+      ...say("reflect", { at: "reflect" }),
       { kind: "pause", ms: THINK_MS },
       ...(arcEnds && arc ? clip(`_path/arc-${arc}`) : []),
       ...(last ? clip("_path/award") : say("handoff")),
@@ -189,7 +220,7 @@ export function stopScript({
   };
   ideas.forEach((k, i) => {
     script[`read-${i + 1}`] = [
-      ...clip(`_idea/${k.id}`),
+      ...clip(`_idea/${k.id}`, { at: "idea" }),
       ...leadInto(`read-${i + 1}`),
       // the Explorer's recap of the whole stop, once every idea is read
       ...(i === ideas.length - 1
@@ -202,4 +233,13 @@ export function stopScript({
       i === 0 ? say("quizintro", { mode: "scholar" }) : [];
   });
   return script;
+}
+
+/** Each verse's window in the chapter's reading, for a one-chapter ref. */
+function verseTimes(ref: string) {
+  const r = parseRef(ref)?.ranges[0];
+  if (!r || r.start.chapter !== r.end.chapter) return undefined;
+  return chapterAudio(r.start.book, r.start.chapter, "BSB")
+    ?.verses.filter((v) => v.v >= r.start.verse && v.v <= r.end.verse)
+    .map(({ v, start, end }) => ({ v, start, end }));
 }

@@ -587,9 +587,11 @@ function ReflectionForm({
       // the cards in a column beside the note, when they show (reflect-cards-beside)
       className="sm:has-[[data-reflect-cards]]:grid sm:has-[[data-reflect-cards]]:grid-cols-[minmax(0,1fr)_12.5rem] sm:has-[[data-reflect-cards]]:gap-x-(--space-6)"
     >
+      {/* the question, marked while it is read aloud (follow along) */}
       <label
         htmlFor={id}
-        className="block font-reading text-lg leading-relaxed sm:col-span-2"
+        data-said="reflect"
+        className="now-verse block font-reading text-lg leading-relaxed sm:col-span-2"
       >
         {prompt}
       </label>

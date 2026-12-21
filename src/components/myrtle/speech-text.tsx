@@ -61,17 +61,22 @@ function numbered(
   const out: React.ReactNode[] = [];
   let at = 0;
   let k = 0;
+  // each piece carries its verse (data-v), so a Path stop read aloud can
+  // light the verse being read (follow along, stop-narrator.tsx)
+  let v: number | undefined;
   const wrap = (s: SpeechSegment, t: string, key: number) =>
     s.who ? (
-      <span key={key} className="speech-divine" data-who={s.who}>
+      <span key={key} className="speech-divine" data-who={s.who} data-v={v}>
         {t}
       </span>
     ) : s.said ? (
-      <span key={key} className="dialogue">
+      <span key={key} className="dialogue" data-v={v}>
         {t}
       </span>
     ) : (
-      <span key={key}>{t}</span>
+      <span key={key} data-v={v}>
+        {t}
+      </span>
     );
   for (const s of runs) {
     const end = at + s.text.length;
@@ -82,6 +87,7 @@ function numbered(
           out.push(wrap(s, s.text.slice(from - at, m.at - at), k++));
         out.push(<Num key={k++} n={m.n} label={m.label} />);
         from = m.at;
+        v = m.n;
       }
     if (from < end) out.push(wrap(s, s.text.slice(from - at), k++));
     at = end;

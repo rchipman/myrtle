@@ -56,8 +56,16 @@ describe("parsePrefs", () => {
       marks: "icons",
       portrait: null,
       levelSeen: 0,
+      followAlong: true,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
+    // follow along is on unless turned off
+    expect(parsePrefs(JSON.stringify({ followAlong: false })).followAlong).toBe(
+      false,
+    );
+    expect(parsePrefs(JSON.stringify({ followAlong: "no" })).followAlong).toBe(
+      true,
+    );
     expect(parsePrefs(JSON.stringify({ portrait: "ruth" })).portrait).toBe(
       "ruth",
     );

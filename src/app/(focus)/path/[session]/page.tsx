@@ -457,15 +457,19 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       ),
       content: (
         <>
-          <div className="prose-myrtle">
+          {/* data-said: the block a part read aloud marks (follow along,
+              stop-narrator.tsx; stop-narration.ts names them) */}
+          <div className="now-verse prose-myrtle" data-said="opening">
             <DropCapParagraph level="illuminated">
               {session.recap}
             </DropCapParagraph>
           </div>
           {session.bridge?.before && (
-            <p className="mt-(--space-4) border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
-              {session.bridge.before}
-            </p>
+            <div className="now-verse mt-(--space-4)" data-said="bridge-before">
+              <p className="border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
+                {session.bridge.before}
+              </p>
+            </div>
           )}
           {session.world && (
             // The world around the story, under Where we are (Rob's pick;
@@ -599,11 +603,13 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   />
                 )}
                 {seeIt.ref && (
-                  <PassageReader
-                    refs={[seeIt.ref]}
-                    flat
-                    idPrefix={`${session.id}-see`}
-                  />
+                  <div className="now-verse" data-said={`verse:${seeIt.ref}`}>
+                    <PassageReader
+                      refs={[seeIt.ref]}
+                      flat
+                      idPrefix={`${session.id}-see`}
+                    />
+                  </div>
                 )}
               </div>
             ),
@@ -688,12 +694,14 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       content: (
         <>
           {session.bridge?.after && (
-            <p className="mb-(--space-4) border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
-              {session.bridge.after}
-            </p>
+            <div className="now-verse mb-(--space-4)" data-said="bridge-after">
+              <p className="border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
+                {session.bridge.after}
+              </p>
+            </div>
           )}
           {!side && n === path.sessions.length && path.lesson && (
-            <section className="mb-(--space-5)">
+            <section className="now-verse mb-(--space-5)" data-said="lesson">
               <h3 className="type-ui-label text-ink-muted">
                 What the story showed
               </h3>

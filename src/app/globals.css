@@ -2493,6 +2493,44 @@ html[data-ai-art="off"] .atlas-sketches {
   background: var(--speech);
 }
 
+/* Follow along on a Path stop read aloud (stop-narrator.tsx): the block
+ * being read wears the now-verse mark; in a quote, the verse being read takes
+ * the reader's verse wash and the quote keeps only its bar. A marked block of
+ * reading keeps its measure inside the inset. */
+.now-verse.prose-myrtle {
+  max-width: calc(var(--read-measure) + 1.5rem);
+}
+.now-verse[data-now="verses"] {
+  background-color: transparent;
+}
+/* In a Path stop's deck the track clips at the card's edge, so nothing is
+ * pulled out: a quote's bar sits in its own left gutter, and the idea's
+ * words take the wash alone (a bar would touch the letters). */
+.session-focus .idea-card .now-verse {
+  margin-inline: 0;
+  padding-inline: 0;
+}
+.session-focus .idea-card .now-verse.prose-myrtle {
+  max-width: var(--read-measure);
+}
+.session-focus .idea-card .now-verse.prose-myrtle[data-now] {
+  box-shadow: none;
+  border-radius: 0.375rem;
+}
+/* ...washed line by line where the browser paints highlights
+ * (stop-narrator.tsx, inlineWash), so the wash never runs under the
+ * card's medallion. */
+.now-verse[data-now="words"] {
+  background-color: transparent;
+}
+::highlight(follow-words) {
+  background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
+}
+[data-said] [data-v][data-now] {
+  background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
 .now-verse[data-now-focus] {
   box-shadow: inset 4px 0 0 var(--speech);
   background-color: color-mix(

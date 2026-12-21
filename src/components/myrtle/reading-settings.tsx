@@ -30,8 +30,10 @@ import { applyTranslation, type BibleTranslation } from "@/lib/translation";
 import {
   DEFAULT_PREFS,
   setHardNotes,
+  setFollowAlong,
   setMarks,
   useHardNotes,
+  useFollowAlong,
   useMarks,
   type Marks,
 } from "@/lib/prefs";
@@ -289,6 +291,7 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
   const bible = useTranslation();
   const marks = useMarks();
   const hardNotes = useHardNotes();
+  const followAlong = useFollowAlong();
   const set = updateSettings;
   return (
     <div className="divide-y divide-rule/60">
@@ -433,6 +436,16 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
           onChange={setHardNotes}
         />
       )}
+      {/* path-narration-follow-along (Rob, 2026-12-20: "optional, can be
+          turned off"): on by default; also in a stop's sound menu */}
+      {show("text") && (
+        <Switch
+          label="Follow along"
+          hint="When a Path stop is read aloud, the part being read is marked and kept in view."
+          checked={followAlong}
+          onChange={setFollowAlong}
+        />
+      )}
       {show("look") && (
         <Switch
           label="Drop caps"
@@ -476,6 +489,7 @@ export function resetAll() {
   applyTranslation("BSB");
   setMarks(DEFAULT_PREFS.marks);
   setHardNotes(DEFAULT_PREFS.hardNotes);
+  setFollowAlong(DEFAULT_PREFS.followAlong);
 }
 
 /** Live sample in the current settings, so changes are visible even when the sheet covers the page. */

@@ -13,6 +13,11 @@
  *
  * One audio element for the whole visit: an iPhone lets a page play only
  * an element first played inside a tap, so every stop reuses it.
+ *
+ * Follow along (path-narration-follow-along, on unless the reader turns it
+ * off): the block being read wears the reader's now-verse mark, a verse
+ * window lights its verse, the deck turns to the card holding it, and the
+ * page keeps it in view unless the reader has just scrolled.
  */
 import { useEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
@@ -26,11 +31,15 @@ import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
+import { useFollowAlong } from "@/lib/prefs";
+import { litAt, litKey, type Lit } from "@/lib/path-follow";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
 /** A breath between one step and the next. */
 const GAP_MS = 700;
+/** How long the reader's own scrolling holds the page still. */
+const HANDS_OFF_MS = 5000;
 
 let voiceEl: HTMLAudioElement | null = null;
 function voice() {
@@ -88,6 +97,9 @@ export function StopNarrator({
   const [into, setInto] = useState(0);
   const [take, setTake] = useState(0);
   const intoRef = useRef(0);
+  // the stop has been played this visit: what it reads may be marked
+  const [heard, setHeard] = useState(false);
+  const following = useFollowAlong();
 
   const partsOf = (i: number) =>
     (script[stepIds[i]] ?? []).filter(
@@ -178,6 +190,7 @@ export function StopNarrator({
     if (now?.playing && !ours(now)) soundCtl.toggle();
     soundCtl.claim(player.current!);
     setPlaying(true);
+    setHeard(true);
   }
 
   // a new step, or a move inside one, starts its part from the top
@@ -305,8 +318,20 @@ export function StopNarrator({
   // turned toward the card the voice is on, each time that card changes, so
   // a back as well as an on; a card the reader turns by hand stays put
   const cards = flow?.count ?? 0;
+  // following, a quote's card is turned to (held still until the page says
+  // which card that is); else the card for the voice's share of the step
+  const lit = following && heard ? litAt(parts[part], into) : null;
+  const litOn = lit ? `${index}|${litKey(lit)}` : "";
+  const litBlock = lit ? `${index}|${lit.at}` : "";
+  const [litCard, setLitCard] = useState<{ on: string; card: number }>();
   const want =
-    cards > 1 ? Math.min(cards - 1, Math.floor(stepDone * cards)) : -1;
+    cards < 2
+      ? -1
+      : lit?.at.startsWith("verse:")
+        ? litCard?.on === litBlock
+          ? Math.min(cards - 1, litCard.card)
+          : -1
+        : Math.min(cards - 1, Math.floor(stepDone * cards));
   const target = useRef<{ step: number; want: number; reached: boolean }>(null);
   useEffect(() => {
     if (!playing || !stepIds[index]?.startsWith("read-")) return;
@@ -320,6 +345,61 @@ export function StopNarrator({
     else if (flow.at > want && flow.back) turn(-1);
     else aim.reached = true;
   }, [playing, index, stepIds, flow, want, turn]);
+
+  // follow along: mark what is being read, and keep it in view
+  const handsOff = useRef(0);
+  useEffect(() => {
+    const hold = () => (handsOff.current = Date.now() + HANDS_OFF_MS);
+    const opts = { passive: true } as const;
+    window.addEventListener("wheel", hold, opts);
+    window.addEventListener("touchmove", hold, opts);
+    window.addEventListener("keydown", hold);
+    return () => {
+      window.removeEventListener("wheel", hold);
+      window.removeEventListener("touchmove", hold);
+      window.removeEventListener("keydown", hold);
+    };
+  }, []);
+  const litRef = useRef<Lit | null>(null);
+  useEffect(() => {
+    litRef.current = lit;
+  });
+  useEffect(() => {
+    unmark();
+    const now = litRef.current;
+    const step = document.getElementById(stepIds[index] ?? "");
+    if (!now || !step) return;
+    const blocks = [
+      ...step.querySelectorAll<HTMLElement>(
+        `[data-said="${CSS.escape(now.at)}"]`,
+      ),
+    ];
+    let spot: HTMLElement | undefined;
+    for (const block of blocks) {
+      const verses =
+        now.verse === undefined
+          ? []
+          : [...block.querySelectorAll<HTMLElement>(`[data-v="${now.verse}"]`)];
+      const words = !verses.length && inlineWash(block);
+      block.setAttribute(
+        "data-now",
+        verses.length ? "verses" : words ? "words" : "",
+      );
+      for (const v of verses) v.setAttribute("data-now", "");
+      // a passage folded away opens to show it
+      const fold = block.querySelector("details");
+      if (fold && !fold.open) fold.open = true;
+      spot ??= verses[0] ?? block;
+    }
+    // one block, in a deck: turn to its card
+    const card = blocks.length === 1 ? cardOf(blocks[0]) : -1;
+    setLitCard({ on: litBlock, card });
+    if (spot && playing && Date.now() > handsOff.current) keepInView(spot);
+    // marks follow what is read; a pause keeps them, a new step or part moves them
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [litOn]);
+  // off, or leaving the stop: no marks left behind
+  useEffect(() => () => unmark(), []);
 
   function restart(to: number) {
     intoRef.current = 0;
@@ -374,6 +454,7 @@ export function StopNarrator({
             sound={beds.scene}
             draft={beds.draft}
             playing={beds.started}
+            follow
           />
         )}
       </span>
@@ -387,6 +468,75 @@ export function StopNarrator({
       )}
     </>
   );
+}
+
+/** Takes every follow-along mark off the page. */
+function unmark() {
+  for (const el of document.querySelectorAll(
+    "[data-said][data-now], [data-said] [data-v][data-now]",
+  ))
+    el.removeAttribute("data-now");
+  if ("highlights" in CSS) CSS.highlights.delete(WORDS);
+}
+
+/** The highlight under an idea's words in a deck (globals.css). */
+const WORDS = "follow-words";
+
+/**
+ * An idea's words in a deck are washed line by line, as the reader washes a
+ * verse (the Custom Highlight API), so the wash never runs under the card's
+ * medallion; where the browser can't paint it, the block's wash stands in.
+ */
+function inlineWash(block: HTMLElement) {
+  if (
+    !block.closest(".idea-card") ||
+    !("highlights" in CSS) ||
+    /CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)
+  )
+    return false;
+  const range = document.createRange();
+  range.selectNodeContents(block);
+  const held = CSS.highlights.get(WORDS);
+  if (held) held.add(range);
+  else CSS.highlights.set(WORDS, new Highlight(range));
+  return true;
+}
+
+/** Which card of its deck an element is on, or -1 outside a deck. */
+function cardOf(el: HTMLElement) {
+  const card = el.closest('[aria-roledescription="card deck"] [role="group"]');
+  return card?.parentElement
+    ? [...card.parentElement.children].indexOf(card)
+    : -1;
+}
+
+/**
+ * Scrolls what is being read back into the comfortable band of its scroller,
+ * only when it has left it, as the reader keeps its voice in view; up and
+ * down only, so a deck's track never slides. Reduced motion: no glide.
+ */
+function keepInView(el: HTMLElement) {
+  let box: HTMLElement | null = el.parentElement;
+  while (box) {
+    const y = getComputedStyle(box).overflowY;
+    if ((y === "auto" || y === "scroll") && box.scrollHeight > box.clientHeight)
+      break;
+    box = box.parentElement;
+  }
+  const frame = box?.getBoundingClientRect() ?? {
+    top: 0,
+    bottom: window.innerHeight,
+  };
+  // clear of the top controls and the foot bar
+  const top = frame.top + (box ? 24 : 96);
+  const bottom = frame.bottom - (box ? 24 : 120);
+  const r = el.getBoundingClientRect();
+  if (r.top >= top && (r.bottom <= bottom || r.height > bottom - top)) return;
+  const by = r.top - (top + (bottom - top) * 0.25);
+  const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches
+    ? "auto"
+    : "smooth";
+  (box ?? window).scrollBy({ top: by, behavior });
 }
 
 function rememberPlayOn(id: string) {
