@@ -371,7 +371,8 @@ async function fetchBatch(name, { only, because, item, paid }) {
           key: k,
           keptSec: ms / 1000,
           hash: h,
-          wasSec: was && was.hash !== h ? was.ms / 1000 : null,
+          // (its own take, if it was, is matched and left alone by the totals)
+          wasSec: was ? was.ms / 1000 : null,
         });
       else if (was)
         replaced.push({
