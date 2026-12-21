@@ -239,4 +239,19 @@ describe("Pause all (sound-popover-pause-all)", () => {
     playing(stop, true);
     expect(getSound().held).toBe(false);
   });
+
+  it("ends when the widget plays the beds again, or claims them playing", () => {
+    const bed = beds();
+    claimBeds(bed);
+    pauseAll();
+    bedsPlaying(bed, false);
+    toggleBeds();
+    expect(getSound().held).toBe(false);
+    expect(bed.play).toHaveBeenCalled();
+    pauseAll();
+    claimBeds(beds(), false);
+    expect(getSound().held).toBe(true);
+    claimBeds(beds(), true);
+    expect(getSound().held).toBe(false);
+  });
 });

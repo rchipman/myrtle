@@ -227,7 +227,10 @@ export function toggle() {
   const now = getSound().now;
   if (!current || !now) return;
   if (now.playing) current.pause();
-  else current.play();
+  else {
+    unhold();
+    current.play();
+  }
 }
 
 // ---- the bed layers ----
@@ -245,6 +248,7 @@ let bedsBy: BedsPlayer | null = null;
 /** A page (or the widget) plays the beds now; returns the release. */
 export function claimBeds(p: BedsPlayer, on = true) {
   bedsBy = p;
+  if (on) unhold();
   update({ beds: { label: p.label, href: p.href, playing: on } });
   return () => releaseBeds(p);
 }
@@ -269,7 +273,10 @@ export function toggleBeds() {
   const b = getSound().beds;
   if (!bedsBy || !b) return;
   if (b.playing) bedsBy.pause();
-  else bedsBy.play();
+  else {
+    unhold();
+    bedsBy.play();
+  }
 }
 
 // ---- everything at once ----

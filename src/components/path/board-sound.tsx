@@ -65,9 +65,10 @@ export function useBoardSound(
   /** The reader paused the beds in the widget: a move along the road
    * doesn't start them again. */
   const paused = useRef(false);
+  // held by Pause all they are not playing: leaving hands nothing on
   useEffect(() => {
-    playing.current = started;
-  }, [started]);
+    playing.current = started && !held;
+  }, [started, held]);
 
   // Leaving for the board or the next stop with the beds on, they wait for
   // that page to take them up rather than fade (declared before the beds,
@@ -142,11 +143,12 @@ export function useBoardSound(
         },
       };
       player.current = p;
-      soundCtl.claimBeds(p, started);
+      soundCtl.claimBeds(p, started && !held);
     }
     player.current.label = label ?? "";
-    soundCtl.bedsPlaying(player.current, started && hasBeds);
-  }, [claimed, label, started, hasBeds]);
+    // what plays: held by Pause all, the beds wait, and say so
+    soundCtl.bedsPlaying(player.current, started && hasBeds && !held);
+  }, [claimed, label, started, hasBeds, held]);
   useEffect(
     () => () => {
       if (player.current) soundCtl.releaseBeds(player.current);
