@@ -48,6 +48,9 @@ describe("spoken: page text for the narrator's ear", () => {
       "about 21 kilometres (13 miles) long, 705 feet below, 215 metres high",
     );
     expect(spoken("in 2 more")).toBe("in 2 more");
+    expect(spoken("1 km, 1 ft, 21 km, 1,200 m and 2.5 mi")).toBe(
+      "1 kilometre, 1 foot, 21 kilometres, 1,200 metres and 2.5 miles",
+    );
   });
   it("expands Jr. and St.", () => {
     expect(spoken("Martin Luther King Jr. and St. Paul")).toBe(

@@ -29,7 +29,7 @@ export function spoken(text) {
       })
       // a distance the world paragraphs write short (narration-entity-
       // scripts): 30 km, 21 km (13 mi), 705 ft
-      .replace(UNIT, (_, n, u) => `${n} ${UNITS[u]}`)
+      .replace(UNIT, (_, n, u) => `${n} ${(n === "1" ? UNIT_ONE : UNITS)[u]}`)
       .replace(/\bJr\./g, "Junior")
       .replace(/\bSt\.? (?=[A-Z])/g, "Saint ")
       .replace(/\s+/g, " ")
@@ -54,7 +54,9 @@ const REGNAL =
 const NUMBERED_BOOK =
   /\b([123]) (Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras)\b/g;
 const UNITS = { km: "kilometres", mi: "miles", m: "metres", ft: "feet" };
-const UNIT = /(\d) (km|mi|m|ft)\b(?!')/g;
+const UNIT_ONE = { km: "kilometre", mi: "mile", m: "metre", ft: "foot" };
+// the whole quantity, so 1 km is one kilometre and 21 km is not
+const UNIT = /(?<![\d.,])(\d[\d,]*(?:\.\d+)?) (km|mi|m|ft)\b(?!')/g;
 // 5:24, 5:24-27, or across chapters 7:53-8:11
 const BARE_REF = /(Psalms? )?\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
 
