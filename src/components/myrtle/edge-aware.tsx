@@ -95,10 +95,11 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         // the popover's own cap (its max-h class), and its height uncapped by the screen
         const cap = parseFloat(getComputedStyle(pop).maxHeight) || Infinity;
         const b = btn.getBoundingClientRect();
+        room = clearOf(b, clear, side, gap);
         const at = placeBeside(b, pop.offsetWidth, pop.offsetHeight, {
           side,
           align,
-          gap: clearOf(b, clear, side, gap),
+          gap: room,
         });
         pop.style.left = `${at.left}px`;
         pop.style.top = `${at.top}px`;
@@ -109,13 +110,16 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       // refit as the content changes, for a sheet opened upward
       const ro = new ResizeObserver(() => fit());
       ro.observe(pop);
-      // and, frame by frame while open, as what it keeps clear of comes,
-      // goes, rises in or grows (a caption mounting, sliding up, a longer
-      // one): a mark that moves by transform is seen by no observer
+      // and as what it keeps clear of comes, goes, rises in or grows (a
+      // caption mounting, sliding up, a longer one), which no observer sees
+      // when it moves by transform: looked at each frame while open, refit
+      // only when the room it leaves changes (a refit resets the scroll)
       let raf = 0;
+      let room: number | undefined;
       const track = () => {
         raf = requestAnimationFrame(track);
-        fit();
+        const now = clearOf(btn.getBoundingClientRect(), clear, side, gap);
+        if (now !== room) fit();
       };
       fit();
       if (clear) raf = requestAnimationFrame(track);
