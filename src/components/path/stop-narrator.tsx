@@ -35,6 +35,8 @@ import { ListeningResting } from "@/components/myrtle/listening-resting";
 import { useFollowAlong } from "@/lib/prefs";
 import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
+import { voice, voiceIfMade } from "./narrator-voice";
+import { reducedMotion, takeListen } from "@/lib/path-travel";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -43,12 +45,8 @@ const GAP_MS = 700;
 /** How long the reader's own scrolling holds the page still. */
 const HANDS_OFF_MS = 5000;
 
-let voiceEl: HTMLAudioElement | null = null;
-function voice() {
-  voiceEl ??= new Audio();
-  voiceEl.preload = "auto";
-  return voiceEl;
-}
+/** The deck's slide up (SessionSteps): a Play from the board speaks as it lands. */
+const LAND_MS = 520;
 
 const length = (p: NarrationPart) =>
   p.kind === "verses" ? p.end - p.start : p.ms;
@@ -142,6 +140,7 @@ export function StopNarrator({
   });
   function hold() {
     const p = partNow.current;
+    const voiceEl = voiceIfMade();
     if (voiceEl && p && p.kind !== "pause")
       intoRef.current = Math.max(
         0,
@@ -231,6 +230,25 @@ export function StopNarrator({
     // eslint-disable-next-line react-hooks/set-state-in-effect -- sessionStorage is only readable after hydration
     setOnward(true);
     start();
+    // once, on arrival
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Play pressed on the board (path-narration-play-from-stepper): the stop
+  // starts from its first step, welcome and all, once the deck has slid up.
+  // (kept until it plays: a development double-run must not lose it)
+  const listening = useRef(false);
+  useEffect(() => {
+    listening.current ||= takeListen(session);
+    if (!listening.current) return;
+    const t = window.setTimeout(
+      () => {
+        listening.current = false;
+        startNow.current();
+      },
+      reducedMotion() ? 0 : LAND_MS,
+    );
+    return () => window.clearTimeout(t);
     // once, on arrival
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -329,6 +347,7 @@ export function StopNarrator({
   }, [playing, index, part, take]);
 
   useEffect(() => {
+    const voiceEl = voiceIfMade();
     if (voiceEl) voiceEl.volume = Math.min(1, voiceLevel);
   }, [voiceLevel]);
 

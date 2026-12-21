@@ -23,6 +23,7 @@ import {
 import { PathTestLink } from "./path-test-link";
 import { PathRewardsLine } from "./path-rewards";
 import { pathRewards } from "@/lib/content/path-rewards";
+import { pathNarrated } from "@/lib/content/stop-narration";
 
 /** The chart behind the road: Egypt to Babylon, the Path's whole world. */
 /** Wide, for the panorama behind the road: from Italy's heel to Persia. */
@@ -66,6 +67,7 @@ export function PathBoard({ path }: { path: VisiblePath }) {
           awards: journeyAwards(),
         }}
         stops={pathStops(path.id)}
+        narrated={pathNarrated(path)}
         chart={
           <AntiqueChart
             chart={chartFor(PATH_CHART)}

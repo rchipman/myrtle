@@ -1,5 +1,12 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { markDeckUp, startTravel, takeDeckUp, takeTravel } from "./path-travel";
+import {
+  markDeckUp,
+  markListen,
+  startTravel,
+  takeDeckUp,
+  takeListen,
+  takeTravel,
+} from "./path-travel";
 
 describe("the move between Path stops", () => {
   beforeEach(() => {
@@ -24,6 +31,14 @@ describe("the move between Path stops", () => {
     markDeckUp("b");
     expect(takeDeckUp("b")).toBe(true);
     expect(takeDeckUp("b")).toBe(false);
+  });
+
+  it("starts the narrator only on the stop Play named, once", () => {
+    markListen("b");
+    expect(takeListen("c")).toBe(false);
+    markListen("b");
+    expect(takeListen("b")).toBe(true);
+    expect(takeListen("b")).toBe(false);
   });
 
   it("ignores a flag left over from long ago", () => {

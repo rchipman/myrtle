@@ -13,11 +13,13 @@ export function PlayButton({
   label,
   onClick,
   strong,
+  className,
   children,
 }: {
   label: string;
   onClick: () => void;
   strong?: boolean;
+  className?: string;
   children: ReactNode;
 }) {
   return (
@@ -31,6 +33,7 @@ export function PlayButton({
         strong
           ? "bg-ink text-page hover:bg-ink/85"
           : "text-ink-muted hover:bg-ink/5 hover:text-ink",
+        className,
       )}
     >
       {children}

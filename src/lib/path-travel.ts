@@ -46,6 +46,14 @@ export const markDeckUp = (to: string) => put(DECK_UP_KEY, { to });
 export const takeDeckUp = (session: string) =>
   take<{ to: string }>(DECK_UP_KEY)?.to === session;
 
+const LISTEN_KEY = "myrtle-path-listen";
+/** Play pressed on the board: the stop `to` starts its narration as its
+ * deck lands (path-narration-play-from-stepper). */
+export const markListen = (to: string) => put(LISTEN_KEY, { to });
+/** The stop's narrator reads it once, as it opens. */
+export const takeListen = (session: string) =>
+  take<{ to: string }>(LISTEN_KEY)?.to === session;
+
 export const reducedMotion = () =>
   typeof window !== "undefined" &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;

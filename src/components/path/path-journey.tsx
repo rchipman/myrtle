@@ -48,6 +48,7 @@ import {
   Lightbulb,
   Lock,
   MapPin,
+  Play,
   UserRound,
 } from "lucide-react";
 import type {
@@ -67,6 +68,7 @@ import {
 } from "@/lib/progress/hooks";
 import {
   markDeckUp,
+  markListen,
   peekTravel,
   reducedMotion,
   takeTravel,
@@ -83,6 +85,8 @@ import { useLook, useSound } from "@/lib/sound/controller";
 import { PAPER } from "@/components/passport/stamp";
 import { useSceneLook } from "@/lib/scene-look";
 import { buttonClass } from "@/components/myrtle/button";
+import { PlayButton } from "@/components/myrtle/play-ring";
+import { openVoice } from "./narrator-voice";
 
 const KIND_ICON: Record<CloudKind, typeof MapPin> = {
   person: UserRound,
@@ -193,7 +197,10 @@ export function PathJourney({
   stops,
   chart,
   journey,
+  narrated = false,
 }: {
+  /** Every stop is read aloud: the chosen stop's card offers Play. */
+  narrated?: boolean;
   /** For the journey line shown while the move to the next stop runs. */
   journey: JourneyData;
   stops: PathStop[];
@@ -364,6 +371,16 @@ export function PathJourney({
     // runs when the board is shown; the request is read once
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Play on the stop's card: open the narrator's voice inside this tap (an
+  // iPhone's rule), then open the stop as the move does, deck sliding up,
+  // and the stop's narrator starts as it lands.
+  const listen = (id: string) => {
+    openVoice();
+    markListen(id);
+    markDeckUp(id);
+    router.push(`/path/${id}`);
+  };
 
   // The camera has arrived: the stop grows into the medallion, the cloud fans.
   const isFanned = fanned === -1 || fanned === sel;
@@ -656,12 +673,47 @@ export function PathJourney({
             <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
               {shown.title}
             </h2>
-            <StepStamp
-              step={shown.id}
-              size={56}
-              count={false}
-              className="mx-auto mt-2 w-fit border-t border-rule pt-2 text-left"
-            />
+            <div className="mx-auto mt-2 flex w-fit items-center gap-3 border-t border-rule pt-2">
+              <StepStamp
+                step={shown.id}
+                size={56}
+                count={false}
+                className="text-left"
+              />
+              {/* Play beside the stamp (Rob, 2026-12-21: "Yes beside the
+                  stamp"): the stop opens with its deck sliding up and the
+                  narrator starts as it lands, without a second tap. The
+                  stop player's ring, unfilled, so Walk the path stays the
+                  one filled button (mock A). */}
+              {narrated && states[stops.indexOf(shown)]?.open && (
+                <span
+                  data-listen
+                  className="relative grid size-11 shrink-0 place-items-center"
+                >
+                  <svg
+                    aria-hidden
+                    viewBox="0 0 40 40"
+                    className="pointer-events-none absolute inset-0"
+                  >
+                    <circle
+                      cx="20"
+                      cy="20"
+                      r="18.5"
+                      fill="none"
+                      strokeWidth="2"
+                      className="stroke-rule"
+                    />
+                  </svg>
+                  <PlayButton
+                    label={`Listen to ${shown.title}`}
+                    onClick={() => listen(shown.id)}
+                    className="size-11 text-ink"
+                  >
+                    <Play className="size-4" />
+                  </PlayButton>
+                </span>
+              )}
+            </div>
           </div>
         </div>
 
@@ -869,7 +921,8 @@ function placement(
 ) {
   // Angles run clockwise from lower left, over the top, to lower right,
   // leaving a wedge open below for the title.
-  const gap = narrow ? 70 : 56;
+  // (wider on a phone: the card under the medallion holds Play too)
+  const gap = narrow ? 80 : 56;
   const from = 90 + gap;
   const span = 360 - gap * 2;
   const angle =
