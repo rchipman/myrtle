@@ -2,6 +2,30 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
+// the world paragraphs are voiced in narration-reads-prompt's Batch: until
+// then, the manifest gets a clip for each here
+vi.mock("node:fs", async (real) => {
+  const fs = await real<typeof import("node:fs")>();
+  const readFileSync = ((file: string, ...rest: unknown[]) => {
+    const text = (fs.readFileSync as (...a: unknown[]) => string)(
+      file,
+      ...rest,
+    );
+    if (!String(file).endsWith("data/audio/narration/whole-story.json"))
+      return text;
+    const m = JSON.parse(text);
+    for (const stop of ["in-the-beginning", "abrahams-call"])
+      m[`${stop}/world`] ??= {
+        src: `/audio/paths/whole-story/${stop}--world.mp3`,
+        hash: "x",
+        ms: 20000,
+        text: "The world around the story.",
+      };
+    return JSON.stringify(m);
+  }) as typeof fs.readFileSync;
+  return { ...fs, default: { ...fs, readFileSync }, readFileSync };
+});
+
 import { stopScript, type NarrationPart } from "./stop-narration";
 
 const verses = (parts: NarrationPart[] | undefined, ref: string) =>
@@ -64,6 +88,25 @@ describe("follow along targets (path-narration-follow-along)", () => {
       [2, null],
       [3, null],
     ]);
+  });
+
+  it("reads the world around the story where the page shows it: after the bridge in", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "in-the-beginning",
+      arcEnds: false,
+      last: false,
+      ideas: [],
+    });
+    const where = script?.where.flatMap((p) =>
+      p.kind === "clip" ? [p.src.split("--").pop()] : [],
+    );
+    const world = where?.indexOf("world.mp3") ?? -1;
+    expect(where?.indexOf("picture.mp3")).toBeGreaterThanOrEqual(0);
+    expect(world).toBeGreaterThan(where!.indexOf("picture.mp3"));
+    const bridge = where?.indexOf("bridge-before.mp3") ?? -1;
+    if (bridge >= 0) expect(world).toBeGreaterThan(bridge);
+    expect(script?.where[world]).toMatchObject({ kind: "clip", at: "world" });
   });
 
   it("names the opening, the bridges and the question", () => {

@@ -6,7 +6,8 @@
  * plays each step's parts in order and turns the step when they end.
  *
  * - Where we are: the welcome (left out when the reader comes straight on
- *   from the stop before), the arc's opening, the picture, the bridge in.
+ *   from the stop before), the arc's opening, the picture, the bridge in,
+ *   the world around the story.
  * - Read: the idea itself, then each verse it leads into, lead-in first.
  * - Checkpoint: the Explorer hears the recap and plays on; the Scholar hears
  *   the quiz's opening and the player waits for the answers.
@@ -29,6 +30,7 @@ import { chapterAudio } from "./chapter-audio";
 export type Said =
   | "opening"
   | "bridge-before"
+  | "world"
   | "idea"
   | "bridge-after"
   | "lesson"
@@ -222,6 +224,8 @@ export function stopScript({
       ...say("arcintro", { at: "opening" }),
       ...say("picture", { at: "opening" }),
       ...say("bridge-before", { at: "bridge-before" }),
+      // the world around the story, under the bridge on the page
+      ...say("world", { at: "world" }),
       ...leadInto("where"),
     ],
     "see-it": leadInto("see-it"),

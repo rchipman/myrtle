@@ -483,7 +483,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               <h3 id={`${session.id}-world`} className={KICKER}>
                 The world around the story
               </h3>
-              <div className="mt-(--space-2) prose-myrtle">
+              <div
+                className="now-verse mt-(--space-2) prose-myrtle"
+                data-said="world"
+              >
                 <p>
                   {session.world}
                   <Footnotes

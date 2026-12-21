@@ -6,9 +6,9 @@
 // What is spoken, per stop: the narration file's lines (content/paths/
 // narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
 // explorerRecap, handoff), plus, read straight from the path so they never
-// drift from the page: the bridge before and after, the Reflect question,
-// and each idea's deck text (its body). Per path: the award, arc awards and
-// the closing lesson.
+// drift from the page: the bridge before and after, the world around the
+// story, the Reflect question, and each idea's deck text (its body). Per
+// path: the award, arc awards and the closing lesson.
 //
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
@@ -91,6 +91,9 @@ function lines() {
     for (const part of ["welcome", "arcIntro", "picture"])
       add(`${s.id}/${slug(part)}`, say[part]);
     add(`${s.id}/bridge-before`, s.bridge?.before);
+    // the world around the story, read where it sits under Where we are
+    // (narration-world-paragraph)
+    add(`${s.id}/world`, s.world);
     for (const [ref, t] of Object.entries(say.leadIns ?? {}))
       add(`${s.id}/lead-in-${slug(ref)}`, t);
     for (const part of ["quizIntro", "explorerRecap"])
