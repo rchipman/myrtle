@@ -13,7 +13,8 @@
  * Usage: npx tsx scripts/assets/dive-pictures.ts <picks.json> [--dry]
  * A pick: { dive, where, file: "File:X.jpg", sourceUrl, title, credit, alt,
  * focus?, nudity?, brief?, caption?, after? }. A slot already holding a
- * picture is left alone. Content stays draft.
+ * picture is left alone, so a run can be repeated. A pick with nudity stops
+ * the run: it needs a swap made by hand. Content stays draft.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -117,6 +118,13 @@ function slotArt(dive: Record<string, unknown>, p: Pick) {
       string,
       unknown
     >[];
+    // run again, the figure made last time is found by its brief
+    const made = inserts.find(
+      (x) =>
+        x.kind === "figure" &&
+        (x.art as Record<string, unknown>)?.brief === p.brief,
+    );
+    if (made) return made.art as Record<string, unknown>;
     const figure = {
       kind: "figure",
       after: p.after,
@@ -133,6 +141,16 @@ function slotArt(dive: Record<string, unknown>, p: Pick) {
     string,
     unknown
   >;
+}
+
+// a picture with nudity needs its swap (validate refuses it without), which
+// this script can't make: crop one by hand and add it instead
+const bare = picks.filter((p) => p.nudity);
+if (bare.length) {
+  console.error(
+    `Nudity needs a swap; add these by hand: ${bare.map((p) => `${p.dive} ${p.where}`).join(", ")}`,
+  );
+  process.exit(1);
 }
 
 const dives = new Map<string, Record<string, unknown>>();
@@ -165,7 +183,6 @@ for (const p of picks) {
     sourceUrl: p.sourceUrl,
     focus: p.focus ?? [0.5, 0.5],
     status: "draft",
-    ...(p.nudity && { nudity: true }),
   };
   console.log(`${p.dive} ${p.where}: ${src}`);
 }

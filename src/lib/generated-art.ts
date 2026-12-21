@@ -591,7 +591,7 @@ export function coverSketches(): {
         id: string;
         title: string;
         art?: DiveSketchSlot;
-        inserts?: { art?: DiveSketchSlot }[];
+        inserts?: { art?: DiveSketchSlot; items?: { art: DiveSketchSlot }[] }[];
       }[];
     };
     const at = (part?: string) =>
@@ -611,7 +611,14 @@ export function coverSketches(): {
         href: at(s.id),
       })),
       ...dive.sections.flatMap((s) =>
-        [s.art, ...(s.inserts ?? []).map((i) => i.art)].map((art) => ({
+        // the section's banner, its figures and its galleries' pictures
+        [
+          s.art,
+          ...(s.inserts ?? []).flatMap((i) => [
+            i.art,
+            ...(i.items ?? []).map((x) => x.art),
+          ]),
+        ].map((art) => ({
           art,
           label: `${capital(dive.id)} deep dive: ${s.title}`,
           href: `${at(sittingOf(s.id)?.id)}#${s.id}`,

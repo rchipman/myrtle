@@ -17,7 +17,8 @@ export type FolioView = {
   name: string;
   /** The dive's award, written under the name ("Friend of God"). */
   award: string;
-  cover?: { src: string; focus: [number, number] };
+  /** `ai` when it is Myrtle's own picture, hidden with AI art off. */
+  cover?: { src: string; focus: [number, number]; ai?: true };
   quiz: string;
   sittings: Array<{ id: string; title: string; questions: string[] }>;
 };
@@ -42,11 +43,16 @@ export function diveFolio(dive: DeepDive): FolioView | undefined {
         focus: dive.hero.image.focus ?? ([0.5, 0.5] as [number, number]),
       }
     : scene
-      ? { src: sceneSrc(scene.id), focus: scene.focus ?? [0.5, 0.5] }
+      ? {
+          src: sceneSrc(scene.id),
+          focus: scene.focus ?? [0.5, 0.5],
+          ai: true,
+        }
       : dive.hero.sketch
         ? {
             src: dive.hero.sketch.src,
             focus: dive.hero.sketch.focus ?? [0.5, 0.5],
+            ai: true,
           }
         : undefined;
   return {

@@ -121,6 +121,8 @@ export function DiveFolio({
             <Image
               src={view.cover.src}
               alt=""
+              // Myrtle's own picture goes with AI art off, leaving the hatching
+              data-ai-art-main={view.cover.ai ? "" : undefined}
               fill
               sizes={sizes}
               style={{
