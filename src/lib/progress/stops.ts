@@ -85,6 +85,16 @@ export function stopStates(
   return { stops: out, current: first === -1 ? out.length - 1 : first };
 }
 
+/**
+ * The last stop of the unbroken run reached from the first: where the road's
+ * walked line ends. A stop worked on further along, past stops not reached,
+ * doesn't carry the line through them.
+ */
+export function walkedTo(stops: Array<Pick<StopState, "reached">>) {
+  const gap = stops.findIndex((s) => !s.reached);
+  return gap === -1 ? Math.max(0, stops.length - 1) : Math.max(0, gap - 1);
+}
+
 /** questionKey for every question of the given quizzes. */
 export const stopCards = (
   quizzes: Array<{ id: string; questions: Array<{ id: string }> }>,

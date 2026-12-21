@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cardsToPass, stopCards, stopStates } from "./stops";
+import { cardsToPass, stopCards, stopStates, walkedTo } from "./stops";
 
 const stop = (id: string, n: number) => ({
   id,
@@ -53,6 +53,21 @@ describe("path stops", () => {
     expect(r.stops.map((s) => s.reached)).toEqual([true, false, false]);
     expect(r.stops.some((s) => s.mastered)).toBe(false);
     expect(r.current).toBe(0);
+  });
+
+  it("walks the road only as far as the stops reached in order", () => {
+    // an Explorer reads at stop c, skipping b
+    const r = stopStates(
+      stops,
+      new Map(),
+      new Set(["c-idea"]),
+      undefined,
+      "explorer",
+    );
+    expect(r.stops.map((s) => s.reached)).toEqual([true, false, true]);
+    expect(walkedTo(r.stops)).toBe(0);
+    expect(walkedTo([{ reached: true }, { reached: true }])).toBe(1);
+    expect(walkedTo([])).toBe(0);
   });
 
   it("keeps a Scholar's stops in order, stamped one by one", () => {

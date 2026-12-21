@@ -75,7 +75,7 @@ import {
   type Travel,
 } from "@/lib/path-travel";
 import { latestAnswers, readerMode, sessionSide } from "@/lib/progress/rules";
-import { stopStates, type StopState } from "@/lib/progress/stops";
+import { stopStates, walkedTo, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 import { Tip } from "@/components/myrtle/tip";
 import { StepStamp } from "./step-stamp";
@@ -430,7 +430,7 @@ export function PathJourney({
   const x = (i: number) => (i + 1) * S;
   // the walked line runs to the last stop reached in order, even where an
   // Explorer finds every stop open
-  const lastOpen = states.reduce((n, s, i) => (s.reached ? i : n), 0);
+  const lastOpen = walkedTo(states);
   const road = useMemo(() => {
     const seg = (i: number) => {
       const up = i % 2 === 0 ? -1 : 1;
