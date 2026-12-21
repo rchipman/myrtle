@@ -14,8 +14,15 @@ const EDGE = 8;
 
 export type Side = "above" | "below";
 export type Align = "start" | "center" | "end";
-/** `gap`: px between opener and popover; 4 below it, 8 above (where a thumb is). */
-export type Place = { side?: Side; align?: Align; gap?: number };
+/** `gap`: px between opener and popover; 4 below it, 8 above (where a thumb is).
+ * `clear`: what else floats on that side (a selector), kept clear: opened
+ * above, the popover sits above any of it on screen. */
+export type Place = {
+  side?: Side;
+  align?: Align;
+  gap?: number;
+  clear?: string;
+};
 
 /**
  * Where a w×h box goes beside `b`: on the preferred side when it fits, else
@@ -64,7 +71,7 @@ export function placeBeside(
  */
 export function useEdgeAware(ids: string[], place: Place = {}) {
   const key = ids.join(" ");
-  const { side, align, gap } = place;
+  const { side, align, gap, clear } = place;
   useEffect(() => {
     const want = new Set(key.split(" "));
     /** The open popover's refit, to undo on close. */
@@ -87,12 +94,12 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         pop.style.maxHeight = "";
         // the popover's own cap (its max-h class), and its height uncapped by the screen
         const cap = parseFloat(getComputedStyle(pop).maxHeight) || Infinity;
-        const at = placeBeside(
-          btn.getBoundingClientRect(),
-          pop.offsetWidth,
-          pop.offsetHeight,
-          { side, align, gap },
-        );
+        const b = btn.getBoundingClientRect();
+        const at = placeBeside(b, pop.offsetWidth, pop.offsetHeight, {
+          side,
+          align,
+          gap: clearOf(b, clear, side, gap),
+        });
         pop.style.left = `${at.left}px`;
         pop.style.top = `${at.top}px`;
         // capped by the room, not by today's content: a sheet whose content
@@ -116,7 +123,19 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       document.removeEventListener("toggle", onToggle, true);
       [...live.keys()].forEach(stop);
     };
-  }, [key, side, align, gap]);
+  }, [key, side, align, gap, clear]);
+}
+
+/** The gap above an opener that keeps a popover clear of what floats over
+ * it there (`clear`), or the gap asked for. */
+function clearOf(b: DOMRect, clear?: string, side?: Side, gap?: number) {
+  if (!clear || side !== "above") return gap;
+  const tops = [...document.querySelectorAll<HTMLElement>(clear)]
+    .filter((el) => getComputedStyle(el).visibility !== "hidden")
+    .map((el) => el.getBoundingClientRect())
+    .filter((r) => r.height && r.top < b.top)
+    .map((r) => r.top);
+  return tops.length ? b.top - Math.min(...tops) + (gap ?? 8) : gap;
 }
 
 /** useEdgeAware for a server-rendered page: renders nothing. */

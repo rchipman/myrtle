@@ -49,6 +49,7 @@ export function SoundMix({
   id = "sound-mix",
   className,
   end,
+  clear,
   look,
   voice = true,
   heading = "Under the reading",
@@ -73,6 +74,9 @@ export function SoundMix({
   /** Line the levels up with the button's right edge, not its middle (the
    * mini player sits at the right of the screen). */
   end?: boolean;
+  /** What else floats above the button, kept clear (a selector: the
+   * narrator's caption band on a Path stop). */
+  clear?: string;
   /** The popover's id, unique on the page (the mini player has its own). */
   id?: string;
   className?: string;
@@ -89,7 +93,11 @@ export function SoundMix({
   // a mixer on screen is a view of the controller: the corner widget defers
   const button = useRef<HTMLButtonElement>(null);
   useOwnControls(button);
-  useEdgeAware([id], { side: "above", align: end ? "end" : "center" });
+  useEdgeAware([id], {
+    side: "above",
+    align: end ? "end" : "center",
+    clear,
+  });
   const on = playing && ((music && mix.music > 0) || (sound && mix.sound > 0));
   const rows = ROWS.filter(([k]) =>
     k === "voice" ? voice : k === "music" ? music : sound,

@@ -1834,12 +1834,14 @@ html[data-atlas-cinema] .cinema-show {
   }
 }
 .atlas-cinema-bar {
-  background: oklch(0.14 0.005 60 / 0.92);
+  --cinema-bar: oklch(0.14 0.005 60);
+  background: color-mix(in oklab, var(--cinema-bar) 92%, transparent);
   animation: atlas-cinema-in 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 .atlas-cinema-line {
   /* parchment, so the card reads as lifted off the black bar */
-  background: oklch(0.95 0.02 82 / 0.96);
+  --cinema-paper: oklch(0.95 0.02 82);
+  background: color-mix(in oklab, var(--cinema-paper) 96%, transparent);
   color: oklch(0.24 0.012 60);
   box-shadow:
     0 0 0 1px oklch(0.4 0.03 70 / 0.18),
@@ -1991,6 +1993,8 @@ html[data-atlas-cinema] .cinema-show {
 /* the band rises as one: its bar doesn't slide in again on its own */
 .narr-band .atlas-cinema-bar {
   animation: none;
+  /* opaque, so no tail of the slide's letters shows under the caption */
+  background: var(--cinema-bar);
 }
 @media (prefers-reduced-motion: reduce) {
   .narr-band,
@@ -2002,7 +2006,14 @@ html[data-atlas-cinema] .cinema-show {
 /* over the slide's own text what shows through the line is blurred away, so
    only its words read (watch mode's is a touch clear, over a map) */
 .narr-band .atlas-cinema-line {
-  backdrop-filter: blur(12px);
+  /* opaque: no letter of the slide reads through the caption
+     (narration-captions-polish) */
+  background: var(--cinema-paper);
+}
+/* one word lit at a time: the word just said drops back at once, ink and
+   swell, as its wash does (no settle left beside the next) */
+.narr-band .atlas-cinema-word {
+  transition: none;
 }
 .narr-band-bar {
   position: absolute;
@@ -2587,17 +2598,19 @@ html[data-ai-art="off"] .atlas-sketches {
   box-shadow: none;
   border-radius: 0.375rem;
 }
-/* ...washed line by line where the browser paints highlights
- * (stop-narrator.tsx, inlineWash), so the wash never runs under the
- * card's medallion. */
+/* On a Path stop one mark only: the word being said lights in place, never
+ * a tinted box, a gilt rule or a wash under the block's lines
+ * (narration-captions-polish; "Gold has three jobs"). The block's wash
+ * stands alone only where its words can't be lit (stop-narrator.tsx,
+ * litInPlace). */
+.session-focus .now-verse[data-now] {
+  box-shadow: none;
+}
 .now-verse[data-now="words"] {
   background-color: transparent;
 }
-::highlight(follow-words) {
-  background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
-}
-/* ...and the word being said lit as the reader lights it (read-word), over
- * the wash (stop-narrator.tsx, lightWord; path-narration-word-light). */
+/* the word being said lit as the reader lights it (read-word)
+ * (stop-narrator.tsx, lightWord; path-narration-word-light) */
 ::highlight(follow-word) {
   background-color: color-mix(in oklab, var(--speech) 30%, transparent);
 }

@@ -457,7 +457,7 @@ export function StopNarrator({
         now.verse === undefined
           ? []
           : [...block.querySelectorAll<HTMLElement>(`[data-v="${now.verse}"]`)];
-      const words = !quiet && !verses.length && inlineWash(block);
+      const words = !quiet && !verses.length && litInPlace(block, cur);
       if (!quiet)
         block.setAttribute(
           "data-now",
@@ -558,6 +558,18 @@ export function StopNarrator({
   if (frameClip && captionOn && caption?.id !== captionId)
     setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });
 
+  // while the sound menu is open the music note steps aside, so the menu,
+  // the note and the caption never pile up (the menu sits above the band)
+  const [mixOpen, setMixOpen] = useState(false);
+  useEffect(() => {
+    const onToggle = (e: Event) => {
+      if ((e.target as HTMLElement).id === "stop-sound")
+        setMixOpen((e as ToggleEvent).newState === "open");
+    };
+    document.addEventListener("toggle", onToggle, true);
+    return () => document.removeEventListener("toggle", onToggle, true);
+  }, []);
+
   function restart(to: number) {
     intoRef.current = 0;
     setInto(0);
@@ -613,6 +625,7 @@ export function StopNarrator({
             id="stop-sound"
             heading="Under the stop"
             end
+            clear=".narr-band[data-shown] .atlas-cinema-line"
             mix={beds.mix}
             onLevel={beds.setLevel}
             music={beds.music}
@@ -628,7 +641,7 @@ export function StopNarrator({
         // it steps aside while the narrator's caption is up there
         <MusicNote
           piece={beds.note.piece}
-          shown={beds.note.shown && !captionOn}
+          shown={beds.note.shown && !captionOn && !mixOpen}
           className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
         />
       )}
@@ -643,7 +656,6 @@ function unmark() {
   ))
     el.removeAttribute("data-now");
   if ("highlights" in CSS) {
-    CSS.highlights.delete(WORDS);
     CSS.highlights.delete(WORD);
   }
 }
@@ -813,27 +825,21 @@ function wordRanges(
   }
 }
 
-/** The highlight under an idea's words in a deck (globals.css). */
-const WORDS = "follow-words";
-
 /**
- * An idea's words in a deck are washed line by line, as the reader washes a
- * verse (the Custom Highlight API), so the wash never runs under the card's
- * medallion; where the browser can't paint it, the block's wash stands in.
+ * Whether a block read aloud lights its words in place, the word being said
+ * alone (narration-captions-polish: no box, no rule, no wash under its
+ * lines): a block of reading, not a quote (its verses take their own
+ * wash), while a clip with timed words is said, where the browser paints
+ * highlights. Otherwise the block's wash stands in.
  */
-function inlineWash(block: HTMLElement) {
-  if (
-    !block.matches(".idea-card .prose-myrtle") ||
-    !("highlights" in CSS) ||
-    /CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)
-  )
-    return false;
-  const range = document.createRange();
-  range.selectNodeContents(block);
-  const held = CSS.highlights.get(WORDS);
-  if (held) held.add(range);
-  else CSS.highlights.set(WORDS, new Highlight(range));
-  return true;
+function litInPlace(block: HTMLElement, p: NarrationPart | undefined) {
+  return (
+    block.matches(".now-verse") &&
+    !block.dataset.said?.startsWith("verse:") &&
+    p?.kind === "clip" &&
+    !!p.words?.length &&
+    paints()
+  );
 }
 
 /** Which card of its deck an element is on, or -1 outside a deck. */
