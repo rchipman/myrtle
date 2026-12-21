@@ -66,7 +66,7 @@ export function readLedger(file = LEDGER) {
  * kept), hash (of what was kept), refused (why, or null), noAudio }. `replaced` is each published
  * clip it saved over: { key, sec, why }. `recut` is each clip a fetch of a
  * batch already in the ledger saved again, paid for by that batch's line:
- * { key, keptSec, hash }.
+ * { key, keptSec, hash, wasSec (the published clip it saved over, if another) }.
  */
 export function runLine({
   date = new Date().toISOString(),
@@ -121,7 +121,10 @@ export function runLine({
     replaced: replaced.map((r) => ({ ...r, sec: round(r.sec, 1) })),
     ...(recut.length && {
       recut: Object.fromEntries(
-        recut.map((c) => [c.key, [round(c.keptSec, 2), c.hash ?? null]]),
+        recut.map((c) => [
+          c.key,
+          [round(c.keptSec, 2), c.hash ?? null, c.wasSec ?? null],
+        ]),
       ),
     }),
     source,
@@ -199,21 +202,31 @@ export function totals(lines, live = () => null) {
     // a replaced clip was paid for by the run that made it: it counts
     // against that run's item (and the path, the same as this run's)
     const replace = (was, sec) => {
-      if (was) was.sec = sec;
       const owner = was?.item ?? "before the ledger";
-      for (const g of [all, byPath[l.path], (byItem[owner] ??= blank())]) {
+      const charged = [all, byPath[l.path], (byItem[owner] ??= blank())];
+      for (const g of charged) {
         g.replaced++;
         g.replacedSec += sec;
       }
+      // kept on the take, so a re-cut that publishes it again can undo it
+      if (was) Object.assign(was, { sec, charged });
     };
     for (const r of l.replaced)
       replace(current.get(`${l.path}|${r.key}`), r.sec);
     // each take is its batch's: a re-cut finds the one its batch paid for
     const batch = l.batches?.[0] ?? l.source;
     const take = (key) => `${batch}|${l.path}|${key}`;
-    for (const [key, [sec, hash]] of Object.entries(l.recut ?? {})) {
+    for (const [key, [sec, hash, wasSec]] of Object.entries(l.recut ?? {})) {
       const t = takes.get(take(key));
       if (!t) continue;
+      if (t.charged) {
+        // replaced before, published again: no longer thrown away
+        for (const g of t.charged) {
+          g.replaced--;
+          g.replacedSec -= t.sec;
+        }
+        t.charged = null;
+      }
       if (t.refused) {
         // refused or never shaped the first time, kept now
         t.refused = false;
@@ -227,7 +240,7 @@ export function totals(lines, live = () => null) {
       t.sec = live(l.path, key, hash) ?? sec;
       // saved over another take: that one is thrown away
       const pub = current.get(`${l.path}|${key}`);
-      if (pub && pub !== t) replace(pub, pub.sec);
+      if (pub && pub !== t) replace(pub, wasSec ?? pub.sec);
       current.set(`${l.path}|${key}`, t);
     }
     for (const r of l.refused)

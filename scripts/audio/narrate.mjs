@@ -366,7 +366,13 @@ async function fetchBatch(name, { only, because, item, paid }) {
       // in the ledger only once it is published: a re-cut is matched to its
       // paid take by the totals (which also see the take it displaced); a
       // new take throws away the clip it saved over
-      if (paid) recut.push({ key: k, keptSec: ms / 1000, hash: h });
+      if (paid)
+        recut.push({
+          key: k,
+          keptSec: ms / 1000,
+          hash: h,
+          wasSec: was && was.hash !== h ? was.ms / 1000 : null,
+        });
       else if (was)
         replaced.push({
           key: k,
@@ -380,33 +386,37 @@ async function fetchBatch(name, { only, because, item, paid }) {
     // the ledger, then the manifest, follow every clip saved, even when a
     // later one stopped the fetch (the ledger first: a paid batch is never
     // lost to a manifest that can't be written)
-    if (clips.length || recut.length) {
-      const line = appendRun(
-        runLine({
-          item,
-          path: pathId,
-          model: MODEL,
-          voice: VOICE,
-          batches: [name],
-          asked: paid ? 0 : all.length,
-          clips,
-          replaced,
-          recut,
-          inTokens: paid ? null : all.reduce((a, x) => a + x.inTokens, 0),
-          source: "narrate.mjs",
-        }),
+    try {
+      if (clips.length || recut.length) {
+        const line = appendRun(
+          runLine({
+            item,
+            path: pathId,
+            model: MODEL,
+            voice: VOICE,
+            batches: [name],
+            asked: paid ? 0 : all.length,
+            clips,
+            replaced,
+            recut,
+            inTokens: paid ? null : all.reduce((a, x) => a + x.inTokens, 0),
+            source: "narrate.mjs",
+          }),
+        );
+        console.log(
+          paid
+            ? `ledger: ${recut.length} clips re-cut from ${name}, logged before`
+            : `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, $${line.usd.toFixed(2)}`,
+        );
+      }
+    } finally {
+      // the manifest is written even if the ledger can't be
+      const sorted = Object.fromEntries(
+        Object.entries(m).sort(([a], [b]) => a.localeCompare(b)),
       );
-      console.log(
-        paid
-          ? `ledger: ${recut.length} clips re-cut from ${name}, logged before`
-          : `ledger: ${line.saved} kept, ${line.refused.length} refused, ${line.replaced.length} replaced, ${line.audioSec} s of audio, $${line.usd.toFixed(2)}`,
-      );
+      mkdirSync(path.dirname(manifestFile), { recursive: true });
+      writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
     }
-    const sorted = Object.fromEntries(
-      Object.entries(m).sort(([a], [b]) => a.localeCompare(b)),
-    );
-    mkdirSync(path.dirname(manifestFile), { recursive: true });
-    writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
   }
   console.log(`saved ${saved} of ${list.length} clips; ${manifestFile}`);
   if (refused.length)
