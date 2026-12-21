@@ -41,6 +41,13 @@ const COMING: Coming[] = [
 /** Pages that already reach past the 66 books. */
 const OPEN_NOW = [
   {
+    // Rob, 2026-12-20: "do we have a link to the deep dives page from
+    // somewhere? maybe it belongs in beyond?"
+    href: "/deep-dives",
+    label: "Deep dives",
+    more: "Long illustrated reads on the world of Abraham and of Moses, in sittings.",
+  },
+  {
     href: pathHref("how-we-got-the-bible"),
     label: "How We Got the Bible",
     more: "A path from clay and scroll to the printed page.",
@@ -95,7 +102,7 @@ export default function Page() {
         <h2 id="open-now" className="type-ui-heading text-ink">
           Open now
         </h2>
-        <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-4) sm:grid-cols-3">
+        <ul className="mt-(--space-3) grid grid-cols-1 gap-(--space-4) sm:grid-cols-2">
           {OPEN_NOW.map((o) => (
             <li key={o.href}>
               <Link
