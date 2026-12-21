@@ -214,15 +214,23 @@ export function staticTail(samples) {
  */
 export function fitWords(timed, lengthMs) {
   const last = lengthMs - PAD_MS;
-  let before = 0;
-  for (const t of timed) {
+  // the words the aligner placed at or past the clip's end, all at its tail
+  const late = timed.findIndex((t) => t[2] >= last);
+  for (const t of late < 0 ? timed : timed.slice(0, late))
     t[3] = Math.min(t[3], last);
-    if (t[2] >= t[3])
-      t[2] = Math.max(
-        0,
-        before < t[3] ? Math.max(before, t[3] - 250) : t[3] - 20,
-      );
-    before = t[3];
-  }
+  if (late < 0) return timed;
+  // they share the stretch before the end, in order, after the word before
+  // them has begun, each with a start of its own
+  const n = timed.length - late;
+  const prev = timed[late - 1];
+  const from = Math.max(
+    prev ? prev[2] + 1 : 0,
+    Math.min(prev ? prev[3] : 0, last - 250 * n),
+  );
+  const step = Math.max(1, (last - from) / n);
+  timed.slice(late).forEach((t, k) => {
+    t[2] = Math.round(from + k * step);
+    t[3] = Math.round(from + (k + 1) * step);
+  });
   return timed;
 }

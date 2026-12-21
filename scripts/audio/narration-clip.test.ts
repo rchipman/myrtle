@@ -127,7 +127,7 @@ describe("fitting word timings to a cut clip", () => {
       [7, 9, 1300, 1500],
     ];
     fitWords(timed, 1000);
-    expect(timed[2]).toEqual([7, 9, 630, 880]);
+    expect(timed[2]).toEqual([7, 9, 600, 880]);
     expect(timed.every((t) => t[2] < t[3])).toBe(true);
     // the words before it are as they were
     expect(timed[0]).toEqual([0, 3, 100, 400]);
@@ -142,5 +142,20 @@ describe("fitting word timings to a cut clip", () => {
       ))
         if (timed.some((t) => t[2] >= t[3])) empty.push(`${f} ${key}`);
     expect(empty).toEqual([]);
+  });
+});
+
+describe("several words past a cut clip's end", () => {
+  it("share the stretch before it in order, each starting after the last", () => {
+    const timed = [
+      [0, 3, 100, 980],
+      [4, 6, 1200, 1300],
+      [7, 9, 1300, 1500],
+    ];
+    fitWords(timed, 1000);
+    const starts = timed.map((t) => t[2]);
+    expect(starts).toEqual([...starts].sort((a, b) => a - b));
+    expect(new Set(starts).size).toBe(3);
+    expect(timed.every((t) => t[2] < t[3] && t[3] <= 880)).toBe(true);
   });
 });

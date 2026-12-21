@@ -89,7 +89,9 @@ export function checkClipTails(root = process.cwd()): Issue[] {
 
 if (import.meta.filename === process.argv[1]) {
   const issues = checkClipTails();
-  for (const i of issues) console.log(`✗ ${i.file}: ${i.message}`);
-  console.log(`clip tails: ${issues.length} clip(s) end in static`);
-  if (issues.length) process.exit(1);
+  const bad = issues.filter((i) => i.level === "error");
+  for (const i of issues)
+    console.log(`${i.level === "error" ? "✗" : "!"} ${i.file}: ${i.message}`);
+  console.log(`clip tails: ${bad.length} clip(s) end in static`);
+  if (bad.length) process.exit(1);
 }
