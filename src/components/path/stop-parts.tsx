@@ -236,7 +236,7 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
         data-more={more || undefined}
         id={listId}
         hidden={!open}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain data-more:mask-b-from-90% px-3 pt-2 pb-6"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain [scrollbar-width:none] data-more:mask-b-from-90% px-3 pt-2 pb-6"
       >
         <PartsList {...props} />
       </div>
@@ -280,7 +280,7 @@ export function StopPartsSheet(props: Parameters<typeof PartsList>[0]) {
             size="md"
           />
         </div>
-        <div className="overflow-y-auto overscroll-contain px-3 pt-3 pb-6">
+        <div className="overflow-y-auto overscroll-contain [scrollbar-width:none] px-3 pt-3 pb-6">
           <PartsList
             {...props}
             pick={(step, slide) => {
