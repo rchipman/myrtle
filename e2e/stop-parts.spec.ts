@@ -115,3 +115,26 @@ test("a part picked while the narrator reads moves the voice there, 1280", async
   ).toBeVisible({ timeout: 10_000 });
   expect(await slide(page)).toEqual([6, expect.any(Number)]);
 });
+
+test("with Follow along off, a part picked mid-narration still shows that slide, 1280", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "myrtle-prefs",
+      JSON.stringify({ followAlong: false }),
+    ),
+  );
+  await page.goto(STOP);
+  await page.locator('[data-listen] button[aria-label="Play"]').click();
+  await page.waitForTimeout(2000);
+  await page
+    .locator("[data-stop-list]")
+    .getByRole("button", { name: "Genesis 9:13–15" })
+    .click();
+  await expect.poll(async () => (await slide(page))[0]).toBe(6);
+  // the deck stays there, not taken back by the voice's clock
+  await page.waitForTimeout(3000);
+  expect((await slide(page))[0]).toBeGreaterThanOrEqual(6);
+});

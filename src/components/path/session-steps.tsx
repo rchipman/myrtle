@@ -37,6 +37,7 @@ import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { useBoardSound } from "./board-sound";
 import * as soundCtl from "@/lib/sound/controller";
+import { useFollowAlong } from "@/lib/prefs";
 import { SoundMix } from "@/components/bible/sound-mix";
 import { MusicNote } from "@/components/bible/music-note";
 import { BedsHosted } from "@/components/bible/sound-bed";
@@ -158,6 +159,7 @@ export function SessionSteps({
     [allSteps, skipped],
   );
   const reviewShown = steps.some((s) => s.id === "review");
+  const following = useFollowAlong();
   const beds = useBoardSound(sound, true);
   const [wanted, setIndex] = useState(0);
   // The records can arrive after the hash set the step (a reload on
@@ -284,12 +286,13 @@ export function SessionSteps({
       name: parts[step]?.names?.[slide],
       n: (s?.n ?? 0) + 1,
     }));
-    // while the narrator reads, the voice leads: it goes to the part and the
-    // deck follows it there, so two never turn the deck at once
+    // while the narrator reads with Follow along on, the voice leads: it
+    // goes to the part and the deck follows it there, so two never turn the
+    // deck at once
     const now = soundCtl.getSound().now;
     if (
       !parts[step]?.names ||
-      (narration && now?.source === "path" && now.playing)
+      (narration && following && now?.source === "path" && now.playing)
     )
       return;
     // once the step shows, its deck can turn

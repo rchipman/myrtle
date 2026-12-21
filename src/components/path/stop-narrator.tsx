@@ -595,9 +595,13 @@ export function StopNarrator({
             (p.at === `lead:${seek.name}` || p.at === `verse:${seek.name}`),
         )
       : -1;
-    rewound.current = true;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- a pick from the list moves the voice
-    setRewind((n) => n + 1);
+    // the deck follows the voice back only when the voice leads it (playing,
+    // following); otherwise the list has turned the deck itself
+    if (playing && following) {
+      rewound.current = true;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- a pick from the list moves the voice
+      setRewind((n) => n + 1);
+    }
     restart(Math.max(0, at));
     // each pick once; the parts are this render's
     // eslint-disable-next-line react-hooks/exhaustive-deps
