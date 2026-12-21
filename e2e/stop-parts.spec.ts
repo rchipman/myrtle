@@ -12,8 +12,8 @@ const slide = async (page: Page) => {
   const t = await page
     .locator(".focus-card-head [aria-live]")
     .first()
-    .innerText();
-  const m = /Slide (\d+) of (\d+)/.exec(t);
+    .textContent();
+  const m = /Slide (\d+) of (\d+)/.exec(t ?? "");
   return m ? [Number(m[1]), Number(m[2])] : [0, 0];
 };
 

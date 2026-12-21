@@ -382,7 +382,12 @@ export function SessionSteps({
           }
           tools={<StopPartsSheet {...list} />}
           aside={<StopPartsAside {...list} />}
-          status={`Slide ${slidesBefore + slideAt + 1} of ${slideTotal}`}
+          // on a phone the bar says it; the count stays for screen readers
+          status={
+            <span className="max-sm:sr-only">
+              Slide {slidesBefore + slideAt + 1} of {slideTotal}
+            </span>
+          }
           leave={{
             href: backHref,
             label: `Leave this step: back to ${backLabel}`,

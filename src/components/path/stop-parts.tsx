@@ -127,9 +127,9 @@ function PartsList({
                         onClick={() => pick(i, e.at)}
                         aria-current={here ? "step" : undefined}
                         className={cn(
-                          "flex min-h-9 w-full items-center gap-2 rounded-md border-l-2 px-2 text-left type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
+                          "flex min-h-9 w-full items-center gap-2 rounded-r-md border-l-3 px-2 text-left type-ui-caption focus-visible:outline-2 focus-visible:outline-focus",
                           here
-                            ? "border-ink bg-ink/5 font-medium text-ink"
+                            ? "border-ink bg-surface-sunken font-medium text-ink"
                             : "border-transparent text-ink-muted hover:bg-ink/5 hover:text-ink",
                         )}
                       >
@@ -219,7 +219,7 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
       <div
         id={listId}
         hidden={!open}
-        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 pt-2 pb-6"
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain mask-b-from-90% px-3 pt-2 pb-6"
       >
         <PartsList {...props} />
       </div>
