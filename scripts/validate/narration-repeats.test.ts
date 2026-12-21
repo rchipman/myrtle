@@ -1,0 +1,89 @@
+import { describe, expect, it } from "vitest";
+import {
+  overlappingLeadIns,
+  repeatedPhrases,
+  shapeWords,
+  sharedEnds,
+  words,
+} from "./narration-repeats";
+
+describe("narration says each thing once (whole-story-flood-tower-repetitive)", () => {
+  it("finds lead-ins that read a verse twice, however the ref is spelled", () => {
+    expect(
+      overlappingLeadIns(["Gen 11:1-9", "Gen 11:4", "Gen 9:13", "Gen 6:5-6"]),
+    ).toEqual([["Gen 11:1-9", "Gen 11:4"]]);
+    expect(overlappingLeadIns(["1 Kgs 3:5", "1Kgs 3:5"])).toHaveLength(1);
+    // readings that follow on are fine
+    expect(overlappingLeadIns(["Gen 11:1-4", "Gen 11:5-9"])).toEqual([]);
+  });
+
+  it("flags a phrase of four words said in three clips of a stop, once", () => {
+    const found = repeatedPhrases([
+      "They settle on the plain in Shinar and build.",
+      "On the plain in Shinar, a tower rises.",
+      "Back on the plain in Shinar, God comes down.",
+      "The plain in Shinar again? No.",
+    ]);
+    expect(found).toEqual([{ phrase: "on the plain in shinar", times: 4 }]);
+    // twice is not a repeat
+    expect(
+      repeatedPhrases(["the plain in Shinar", "the plain in Shinar", "no"]),
+    ).toEqual([]);
+  });
+
+  it("leaves out a Bible reference said as it is read", () => {
+    expect(words("Listen to Genesis chapter 11, verses 1 to 9.")).toEqual([
+      "listen",
+      "to",
+    ]);
+    expect(words("Listen to First Kings chapter 18, verse 21.")).toEqual([
+      "listen",
+      "to",
+    ]);
+    expect(
+      repeatedPhrases([
+        "Listen to Genesis chapter 11, verse 4.",
+        "Listen to Genesis chapter 11, verse 8.",
+        "Listen to Genesis chapter 9, verse 13.",
+      ]),
+    ).toEqual([]);
+  });
+
+  it("reads names and numbers as stand-ins when comparing openings and closings", () => {
+    expect(shapeWords("Here it is. Listen to Genesis chapter 11.")).toEqual([
+      "here",
+      "it",
+      "is",
+      "listen",
+      "to",
+      "‹name›",
+      "chapter",
+      "‹n›",
+    ]);
+  });
+
+  it("flags a closing shared by clips of one kind in more than a fifth of the stops", () => {
+    const leadIn = (opening: string, ref: string) => ({
+      kind: "leadIn",
+      text: `${opening} Listen to ${ref}.`,
+    });
+    const stops = [
+      [leadIn("In the beginning.", "Genesis chapter 1, verse 1")],
+      [leadIn("A bush burns.", "Exodus chapter 3, verse 14")],
+      [{ kind: "leadIn", text: "Hear how Ruth answers in chapter 1." }],
+      [{ kind: "leadIn", text: "Then David sings." }],
+      [{ kind: "leadIn", text: "Psalm 23 comes next." }],
+      [{ kind: "picture", text: "Listen to Genesis chapter 1, verse 1." }],
+    ];
+    expect(sharedEnds(stops)).toEqual([
+      {
+        kind: "leadIn",
+        end: "closes",
+        phrase: "listen to ‹name› chapter ‹n› verse ‹n›",
+        stops: 2,
+      },
+    ]);
+    // one stop in six is under a fifth
+    expect(sharedEnds(stops.slice(1))).toEqual([]);
+  });
+});

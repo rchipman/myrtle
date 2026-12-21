@@ -89,6 +89,12 @@ failures):
   are kept by each clip's content hash in `node_modules/.cache/myrtle/`, so
   a run decodes only new or changed clips; the first run on a machine decodes
   them all, a few minutes. `npm run audio:clip-tails -- <path id>` fixes one.
+- A path's narrator says each thing once (`scripts/validate/narration-repeats.ts`,
+  warnings for the review agent, over `content/paths/narration/*.json`): no
+  two lead-ins of a stop read the same verse; no phrase of 4 or more words in
+  3 or more clips of one stop (a reference said as it is read aside); no
+  phrase of 4 or more words opening or closing one kind of clip in more than
+  a fifth of the path's stops, names and numbers counting as any.
 
 ## Changing a schema
 
