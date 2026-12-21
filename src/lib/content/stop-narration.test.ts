@@ -21,6 +21,13 @@ vi.mock("node:fs", async (real) => {
         ms: 20000,
         text: "The world around the story.",
       };
+    // the recap is voiced in whole-story-one-script's run
+    m["abrahams-call/recap"] ??= {
+      src: "/audio/paths/whole-story/abrahams-call--recap.mp3",
+      hash: "x",
+      ms: 15000,
+      text: "Last time, the builders of Babel were scattered.",
+    };
     return JSON.stringify(m);
   }) as typeof fs.readFileSync;
   return { ...fs, default: { ...fs, readFileSync }, readFileSync };
@@ -113,6 +120,31 @@ describe("follow along targets (path-narration-follow-along)", () => {
     expect(bridge).toBeGreaterThanOrEqual(0);
     expect(world).toBeGreaterThan(bridge);
     expect(script?.where[world]).toMatchObject({ kind: "clip", at: "world" });
+  });
+
+  it("reads the opening paragraph for every reader, after the welcome's frame (path-narration-opening-read)", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "abrahams-call",
+      arcEnds: false,
+      last: false,
+      ideas: [],
+    });
+    const where = script?.where ?? [];
+    const recap = where.findIndex(
+      (p) => p.kind === "clip" && p.src.endsWith("--recap.mp3"),
+    );
+    expect(recap).toBeGreaterThan(0);
+    const part = where[recap];
+    // shown on the page, so lit word by word, not a caption, and not only
+    // for a fresh arrival
+    expect(part).toMatchObject({ kind: "clip", at: "opening" });
+    expect(part.kind === "clip" && (part.caption || part.welcome)).toBeFalsy();
+    expect(isCaption("abrahams-call/recap")).toBe(false);
+    const after = (name: string) =>
+      where.findIndex((p) => p.kind === "clip" && p.src.endsWith(name));
+    expect(recap).toBeGreaterThan(after("--picture.mp3"));
+    expect(recap).toBeLessThan(after("--bridge-before.mp3"));
   });
 
   it("names the opening, the bridges and the question", () => {

@@ -95,7 +95,8 @@ failures):
   3 or more clips of one stop (a reference said as it is read aside); no
   phrase of 4 or more words opening or closing one kind of clip in more than
   a fifth of the path's stops (2 at least), a name or number standing for any
-  and counting as a word, with two words of its own.
+  and counting as a word, with two words of its own; no welcome sharing 6 or
+  more words in a row with the stop's recap, which is read after it.
 
 ## Changing a schema
 

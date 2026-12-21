@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   overlappingLeadIns,
   repeatedPhrases,
+  retold,
   shapeWords,
   sharedEnds,
   words,
@@ -147,5 +148,20 @@ describe("narration says each thing once (whole-story-flood-tower-repetitive)", 
     ]);
     // one stop in six is under a fifth
     expect(sharedEnds(stops.slice(1))).toEqual([]);
+  });
+
+  it("finds a welcome that retells its recap (path-narration-opening-read)", () => {
+    const recap =
+      "Last time, the builders of Babel were scattered across the earth.";
+    expect(
+      retold(
+        "Welcome. Last time, the builders of Babel were scattered, and now God calls a man.",
+        recap,
+      ),
+    ).toBe("last time the builders of babel were scattered");
+    // five words in a row is a greeting that names the story
+    expect(
+      retold("Good to have you. The builders of Babel scattered.", recap),
+    ).toBeUndefined();
   });
 });

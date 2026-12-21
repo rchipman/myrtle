@@ -6,8 +6,8 @@
  * plays each step's parts in order and turns the step when they end.
  *
  * - Where we are: the welcome (left out when the reader comes straight on
- *   from the stop before), the arc's opening, the picture, the bridge in,
- *   the world around the story.
+ *   from the stop before), the arc's opening, the picture, the opening
+ *   paragraph itself, the bridge in, the world around the story.
  * - Read: the idea itself, then each verse it leads into, lead-in first.
  * - Checkpoint: the Explorer hears the recap and plays on; the Scholar hears
  *   the quiz's opening and the player waits for the answers.
@@ -254,6 +254,9 @@ export function stopScript({
       ...say("welcome", { welcome: true, at: "opening" }),
       ...say("arcintro", { at: "opening" }),
       ...say("picture", { at: "opening" }),
+      // the opening paragraph as written, for every reader, lit as heard
+      // (path-narration-opening-read)
+      ...say("recap", { at: "opening" }),
       ...say("bridge-before", { at: "bridge-before" }),
       // the world around the story, under the bridge on the page
       ...say("world", { at: "world" }),
@@ -287,8 +290,10 @@ export function stopScript({
 }
 
 /** Clips whose words the stop's page shows as they are said: the idea, the
- * bridges, the world around the story, the question and the path's lesson. */
+ * opening paragraph, the bridges, the world around the story, the question
+ * and the path's lesson. */
 const SHOWN = new Set([
+  "recap",
   "bridge-before",
   "world",
   "bridge-after",
@@ -299,8 +304,8 @@ const SHOWN = new Set([
 /**
  * Whether a clip (its manifest key, `<stop>/<part>` or `_path/…`, `_idea/…`)
  * is the narrator's frame, said with nothing on the slide to read along:
- * the welcome, the arc's opening, the picture, each lead-in, the recap, the
- * quiz's opening, an arc's close, the award and the hand-off.
+ * the welcome, the arc's opening, the picture, each lead-in, the Explorer's
+ * recap, the quiz's opening, an arc's close, the award and the hand-off.
  */
 export function isCaption(key: string) {
   const [owner, part = ""] = key.split("/");

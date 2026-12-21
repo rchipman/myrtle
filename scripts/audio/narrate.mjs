@@ -6,8 +6,9 @@
 // What is spoken, per stop: the narration file's lines (content/paths/
 // narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
 // explorerRecap, handoff), plus, read straight from the path so they never
-// drift from the page: the bridge before and after, the world around the
-// story, the Reflect question, and each idea's deck text (its body). Per
+// drift from the page: the stop's opening paragraph (its recap), the bridge
+// before and after, the world around the story, the Reflect question, and
+// each idea's deck text (its body). Per
 // path: the award, arc awards and the closing lesson.
 //
 // Usage:
@@ -113,6 +114,9 @@ function lines() {
     const say = n.stops?.[s.id] ?? {};
     for (const part of ["welcome", "arcIntro", "picture"])
       add(`${s.id}/${slug(part)}`, say[part]);
+    // the paragraph under the stop's title, as written, for every reader
+    // (path-narration-opening-read)
+    add(`${s.id}/recap`, s.recap);
     add(`${s.id}/bridge-before`, s.bridge?.before);
     // the world around the story, read where it sits under Where we are
     // (narration-world-paragraph)

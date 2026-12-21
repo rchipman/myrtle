@@ -13,6 +13,9 @@
  *   is one phrase, and so is "Our sketch shows Babel"), with at least two
  *   words of its own: the hand-over to a reading is said in varied words.
  *
+ * - The welcome doesn't retell the stop's recap, read word for word after it
+ *   (path-narration-opening-read): no run of 6 or more words from it.
+ *
  * Warnings for the review agent: the Whole Story's words are rewritten as
  * one script in whole-story-one-script, the other paths in
  * narration-polish-rollout.
@@ -203,6 +206,42 @@ export function sharedEnds(
   return found;
 }
 
+/** Words in a row the welcome may share with the recap it now comes before. */
+const RECAP_RUN = 6;
+
+/**
+ * The first run of RECAP_RUN or more words the welcome shares with its
+ * stop's recap, which is read word for word after it
+ * (path-narration-opening-read): the welcome greets, it doesn't retell.
+ */
+export function retold(welcome: string, recap: string) {
+  const w = words(welcome);
+  const r = ` ${words(recap).join(" ")} `;
+  for (let i = 0; i + RECAP_RUN <= w.length; i++) {
+    let end = i + RECAP_RUN;
+    if (!r.includes(` ${w.slice(i, end).join(" ")} `)) continue;
+    while (end < w.length && r.includes(` ${w.slice(i, end + 1).join(" ")} `))
+      end++;
+    return w.slice(i, end).join(" ");
+  }
+  return undefined;
+}
+
+/** Each stop's recap, road and side, from the path itself. */
+function recaps(root: string, path: string) {
+  const f = join(root, `content/paths/${path}.json`);
+  if (!existsSync(f)) return new Map<string, string>();
+  const p = JSON.parse(readFileSync(f, "utf8")) as {
+    sessions?: Array<{ id: string; recap?: string }>;
+    sideStops?: Array<{ id: string; recap?: string }>;
+  };
+  return new Map(
+    [...(p.sessions ?? []), ...(p.sideStops ?? [])].flatMap((s) =>
+      s.recap ? [[s.id, s.recap] as const] : [],
+    ),
+  );
+}
+
 export function checkNarrationRepeats(root = process.cwd()): Issue[] {
   const dir = join(root, "content/paths/narration");
   if (!existsSync(dir)) return [];
@@ -213,7 +252,17 @@ export function checkNarrationRepeats(root = process.cwd()): Issue[] {
       issues.push({ file, path, message, level: "warning" });
     const n = JSON.parse(readFileSync(join(dir, name), "utf8")) as Narration;
     const stops = Object.entries(n.stops ?? {});
+    const recap = recaps(root, name.replace(/\.json$/, ""));
     for (const [id, stop] of stops) {
+      const run =
+        typeof stop.welcome === "string" && recap.has(id)
+          ? retold(stop.welcome, recap.get(id)!)
+          : undefined;
+      if (run)
+        warn(
+          `stops.${id}.welcome`,
+          `the welcome says "${run}", which the recap read after it says too: greet, don't retell (path-narration-opening-read)`,
+        );
       for (const [a, b] of overlappingLeadIns(Object.keys(stop.leadIns ?? {})))
         warn(
           `stops.${id}.leadIns`,
