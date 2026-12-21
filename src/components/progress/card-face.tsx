@@ -186,8 +186,11 @@ export function FixedFace({
           setAtEnd(el.scrollTop + el.clientHeight >= el.scrollHeight - 2);
         }}
         className="relative flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain"
+        // a small card (a stack, a fan) shows no bar: it isn't read there
+        // (Rob, 2026-12-20: "small cards that are stacked shouldnt show the
+        // scroll bar")
         style={{
-          scrollbarWidth: "thin",
+          scrollbarWidth: width < 200 ? "none" : "thin",
           scrollbarColor:
             "color-mix(in srgb, var(--gilt) 60%, transparent) transparent",
         }}
