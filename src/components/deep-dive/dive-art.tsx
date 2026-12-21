@@ -70,7 +70,11 @@ export function DiveArtFigure({
   );
   if (!mine && !art.image)
     return (
-      <figure className={className}>
+      <figure
+        className={className}
+        data-standin="hatched"
+        data-standin-for={`dive: ${art.brief}`}
+      >
         {slot}
         {/* the hero's caption clears the portrait rising into its foot,
             as the credit does below */}

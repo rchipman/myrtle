@@ -48,6 +48,8 @@ function Medallion({
   return (
     <span
       aria-hidden
+      data-standin={src ? undefined : "empty"}
+      data-standin-for={src ? undefined : "group stop"}
       className={cn(
         "relative block shrink-0 overflow-hidden rounded-full border border-rule-strong bg-(--medallion-canvas) p-0.5",
         className,

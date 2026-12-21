@@ -16,16 +16,12 @@
  * picture is left alone, so a run can be repeated. A pick with nudity stops
  * the run: it needs a swap made by hand. Content stays draft.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import sharp from "sharp";
 import prettier from "prettier";
+import { fetchCommons, sleep } from "./commons";
 
 const WIDTH = 1600;
-/** Commons serves only its standard thumbnail widths without throttling. */
-const FETCH_WIDTH = 1920;
-const AGENT =
-  "myrtle-art-fetch/1.0 (public-domain and CC art for a Bible study app)";
 
 type Pick = {
   dive: string;
@@ -50,7 +46,6 @@ if (!listPath) {
 }
 const picks = JSON.parse(readFileSync(listPath, "utf8")) as Pick[];
 const root = process.cwd();
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** "sections[3].inserts[0]" → its file name, "sections-3-inserts-0". */
 const slug = (where: string) =>
@@ -58,52 +53,6 @@ const slug = (where: string) =>
     .replace(/[[\].]+/g, "-")
     .replace(/-+$/, "")
     .toLowerCase();
-
-/** The Commons thumbnail URL for a file, at FETCH_WIDTH or its own width. */
-async function thumbUrl(file: string) {
-  const api = new URL("https://commons.wikimedia.org/w/api.php");
-  api.search = new URLSearchParams({
-    action: "query",
-    titles: file,
-    prop: "imageinfo",
-    iiprop: "url|size",
-    iiurlwidth: String(FETCH_WIDTH),
-    format: "json",
-  }).toString();
-  type Info = {
-    query: {
-      pages: Record<
-        string,
-        { imageinfo?: { thumburl?: string; url: string; width: number }[] }
-      >;
-    };
-  };
-  // a busy Commons answers in plain words, not JSON: wait and ask again
-  let json: Info | undefined;
-  for (let tries = 0; !json; tries++) {
-    const res = await fetch(api, { headers: { "User-Agent": AGENT } });
-    const text = await res.text();
-    const busy = res.status === 429 || res.status >= 500 || res.ok;
-    if (res.ok && text.startsWith("{")) json = JSON.parse(text) as Info;
-    // a refusal that won't change (400, 403, 404) fails at once
-    else if (!busy || tries >= 5)
-      throw new Error(`${file}: ${res.status} ${text.slice(0, 200)}`);
-    else await sleep(10000 * (tries + 1));
-  }
-  const info = Object.values(json.query.pages)[0]?.imageinfo?.[0];
-  if (!info) throw new Error(`${file}: not on Commons`);
-  return info.width > FETCH_WIDTH && info.thumburl ? info.thumburl : info.url;
-}
-
-async function download(url: string): Promise<Buffer> {
-  for (let tries = 0; ; tries++) {
-    const res = await fetch(url, { headers: { "User-Agent": AGENT } });
-    if (res.ok) return Buffer.from(await res.arrayBuffer());
-    if (res.status !== 429 || tries >= 4)
-      throw new Error(`${url}: ${res.status}`);
-    await sleep(5000 * (tries + 1));
-  }
-}
 
 /** The object at a slot, creating a section's new figure when asked. */
 function slotArt(dive: Record<string, unknown>, p: Pick) {
@@ -177,13 +126,7 @@ for (const p of picks) {
   const src = `/art/dives/${p.dive}/${slug(p.where)}.webp`;
   const out = path.join(root, "public", src);
   if (!dry && !existsSync(out)) {
-    mkdirSync(path.dirname(out), { recursive: true });
-    const raw = await download(await thumbUrl(p.file));
-    await sharp(raw)
-      .rotate()
-      .resize({ width: WIDTH, withoutEnlargement: true })
-      .webp({ quality: 80 })
-      .toFile(out);
+    await fetchCommons(p.file, out, WIDTH);
     await sleep(1500);
   }
   art.image = {

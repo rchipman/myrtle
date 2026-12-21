@@ -22,6 +22,8 @@ export function RoundPic({
   return (
     <span
       aria-hidden
+      data-standin={src ? undefined : n === undefined ? "empty" : "number"}
+      data-standin-for={src ? undefined : "story card"}
       className={cn(
         "relative grid shrink-0 place-items-center overflow-hidden rounded-full border-gilt bg-surface-sunken font-read text-read-0 text-ink-muted tabular-nums",
         thin ? "border" : "border-2",

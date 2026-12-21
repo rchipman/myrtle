@@ -116,7 +116,11 @@ export function DiveFolio({
       </svg>
       <div className="folio-body">
         {/* hatched until the picture arrives, never a blank page */}
-        <div className="folio-pic art-placeholder">
+        <div
+          className="folio-pic art-placeholder"
+          data-standin={view.cover ? undefined : "hatched"}
+          data-standin-for={view.cover ? undefined : "folio cover"}
+        >
           {view.cover ? (
             <Image
               src={view.cover.src}

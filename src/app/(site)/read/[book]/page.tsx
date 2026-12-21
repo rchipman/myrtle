@@ -335,7 +335,11 @@ export default async function BookOverviewPage({
             </figcaption>
           </figure>
         ) : (
-          <div className="art-placeholder order-2 aspect-[4/3] self-center rounded-md lg:col-start-2 lg:row-start-1" />
+          <div
+            className="art-placeholder order-2 aspect-[4/3] self-center rounded-md lg:col-start-2 lg:row-start-1"
+            data-standin="hatched"
+            data-standin-for="book hero"
+          />
         )}
         <Rolodex
           items={shelf}

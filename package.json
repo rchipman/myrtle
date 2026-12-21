@@ -37,6 +37,7 @@
     "format:check": "prettier --check .",
     "check:links": "tsx scripts/check/links.ts",
     "check:crawl": "node scripts/check/crawl.mjs",
+    "check:standins": "node scripts/check/standins.mjs",
     "verse": "tsx scripts/bible/verse.ts",
     "brand": "tsx scripts/assets/brand-icons.ts",
     "art:world": "tsx scripts/assets/chart-world.ts",

@@ -523,7 +523,7 @@ function RoundPic({
   focus?: [number, number];
   size: number;
 }) {
-  if (!src) return <Medallion icon={Crown} size={size} />;
+  if (!src) return <Medallion icon={Crown} size={size} standin="era picture" />;
   const [fx, fy] = focus ?? [0.5, 0.4];
   return (
     <span

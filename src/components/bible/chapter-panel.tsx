@@ -483,7 +483,11 @@ export function ChapterPanel({
           className="mb-6"
         />
       ) : (
-        <figure className="mb-6">
+        <figure
+          className="mb-6"
+          data-standin="hatched"
+          data-standin-for={`chapter: ${at.book} ${at.chapter}`}
+        >
           <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">
             <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
           </div>

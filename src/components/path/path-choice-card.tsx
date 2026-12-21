@@ -84,7 +84,11 @@ export function PathChoiceCard({
         </figure>
       )}
       {!scene && !plain && (
-        <div className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center">
+        <div
+          className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center"
+          data-standin="hatched"
+          data-standin-for={`path: ${path.id}`}
+        >
           <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
         </div>
       )}

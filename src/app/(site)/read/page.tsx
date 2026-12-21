@@ -474,6 +474,6 @@ function StepMedallion({ step }: { step: (typeof CAME_TO_BE)[number] }) {
   return getPortrait(id) ? (
     <Portrait id={id} size={56} variant="medallion" alt="" />
   ) : (
-    <Medallion icon={step.icon} size={56} />
+    <Medallion icon={step.icon} size={56} standin={`canon: ${step.sketch}`} />
   );
 }

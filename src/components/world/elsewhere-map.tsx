@@ -449,6 +449,8 @@ export function Thumb({
 }) {
   return (
     <span
+      data-standin={e.image ? undefined : "empty"}
+      data-standin-for={e.image ? undefined : "world event"}
       className={cn(
         "relative block shrink-0 overflow-hidden rounded-full border border-rule bg-surface-sunken",
         large ? "size-28" : small ? "size-10" : "size-14",

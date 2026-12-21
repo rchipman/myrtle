@@ -530,6 +530,8 @@ function Medallion({ src }: { src?: string }) {
   return (
     <span
       aria-hidden
+      data-standin={src ? undefined : "icon"}
+      data-standin-for={src ? undefined : "review card"}
       className="relative flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-rule-strong bg-surface text-ink-muted"
     >
       {src ? (

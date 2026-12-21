@@ -140,7 +140,11 @@ export function PagePicture({
     );
   if (!slot) return null;
   return (
-    <figure className={className}>
+    <figure
+      className={className}
+      data-standin="hatched"
+      data-standin-for={`idea: ${slot.brief}`}
+    >
       <div
         className={cn(frame, "art-placeholder grid place-items-center")}
         data-tip={`Picture to come: ${slot.brief}`}

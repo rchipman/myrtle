@@ -258,6 +258,8 @@ export function PortraitPlaceholder({
   return (
     <span
       aria-hidden
+      data-standin="icon"
+      data-standin-for={`portrait: ${kind ?? ""}`}
       className={cn(
         "art-placeholder inline-grid shrink-0 place-items-center rounded-full",
         className,

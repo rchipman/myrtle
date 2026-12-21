@@ -27,6 +27,8 @@ export function BookCover({
         !cover && "art-placeholder",
         className,
       )}
+      data-standin={cover ? undefined : "hatched"}
+      data-standin-for={cover ? undefined : "book cover"}
     >
       {cover && (
         <ArtSwap img={cover}>

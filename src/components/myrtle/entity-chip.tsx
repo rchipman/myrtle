@@ -88,6 +88,8 @@ export function EntityChip({
         ) : (
           <span
             aria-hidden
+            data-standin="icon"
+            data-standin-for={`${entity.kind}: ${entity.id}`}
             className="inline-flex items-center justify-center rounded-full bg-surface-sunken text-ink-muted"
             style={{ width: avatar, height: avatar }}
           >
