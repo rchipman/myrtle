@@ -104,6 +104,9 @@ test("a part picked while the narrator reads moves the voice there, 1280", async
   await page.goto(STOP);
   await page.locator('[data-listen] button[aria-label="Play"]').click();
   await page.waitForTimeout(2000);
+  // the narrator is reading: the pick is one the voice must follow
+  const pause = page.locator('[data-listen] button[aria-label="Pause"]');
+  await expect(pause).toBeVisible();
   await page
     .locator("[data-stop-list]")
     .getByRole("button", { name: "Genesis 9:13–15" })
@@ -113,6 +116,7 @@ test("a part picked while the narrator reads moves the voice there, 1280", async
   await expect(
     page.locator('[data-said="lead:Gen 9:13-15"][data-now]'),
   ).toBeVisible({ timeout: 10_000 });
+  await expect(pause).toBeVisible();
   expect(await slide(page)).toEqual([6, expect.any(Number)]);
 });
 
@@ -129,6 +133,9 @@ test("with Follow along off, a part picked mid-narration still shows that slide,
   await page.goto(STOP);
   await page.locator('[data-listen] button[aria-label="Play"]').click();
   await page.waitForTimeout(2000);
+  // the narrator is reading: the pick is one the voice must follow
+  const pause = page.locator('[data-listen] button[aria-label="Pause"]');
+  await expect(pause).toBeVisible();
   await page
     .locator("[data-stop-list]")
     .getByRole("button", { name: "Genesis 9:13–15" })
@@ -136,5 +143,6 @@ test("with Follow along off, a part picked mid-narration still shows that slide,
   await expect.poll(async () => (await slide(page))[0]).toBe(6);
   // the deck stays there, not taken back by the voice's clock
   await page.waitForTimeout(3000);
+  await expect(pause).toBeVisible();
   expect((await slide(page))[0]).toBeGreaterThanOrEqual(6);
 });
