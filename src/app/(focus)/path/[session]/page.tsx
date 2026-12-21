@@ -20,7 +20,12 @@ import { Portrait } from "@/components/myrtle/portrait";
 import { SpotlightFacts } from "@/components/myrtle/spotlight-facts";
 import { spotlightFacts } from "@/lib/content/spotlight-facts";
 import { glossaryKey } from "@/lib/glossary";
-import { IdeaCards, IdeaFurther } from "@/components/myrtle/idea-cards";
+import {
+  IdeaCards,
+  IdeaFurther,
+  verseView,
+} from "@/components/myrtle/idea-cards";
+import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
@@ -60,7 +65,7 @@ import {
   visiblePaths,
 } from "@/lib/content/paths";
 import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
-import { stopScript } from "@/lib/content/stop-narration";
+import { stepReadings, stopScript } from "@/lib/content/stop-narration";
 import { pathHref } from "@/lib/path-href";
 import { bodySources, ideaSources } from "@/lib/content/idea-sources";
 import { SourcesList } from "@/components/myrtle/sources-list";
@@ -416,6 +421,31 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       `${session.id}-world`,
     ),
   };
+
+  // Read aloud where the path is narrated (whole-story-touchstone): the
+  // stop's script. Its decks are laid out in the order it reads them
+  // (path-slides-follow-narration), narration on or off.
+  const arcAfter = path.sessions[n]?.arc;
+  const script = stopScript({
+    path: path.id,
+    stop: session.id,
+    arc: session.arc,
+    arcEnds: !side && !!session.arc && arcAfter !== session.arc,
+    last: !side && n === path.sessions.length,
+    ideas: ideas.map((k) => ({
+      id: k.id,
+      verses: k.verses,
+      whereToRead: k.whereToRead,
+      quotes: k.quotes.flatMap((q) =>
+        !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
+      ),
+    })),
+    seeRef: session.seeIt?.ref,
+  });
+  const readings = (step: string) =>
+    script ? stepReadings(script[step]) : undefined;
+  const whereReadings = readings("where") ?? [];
+
   const steps: SessionStep[] = [
     {
       id: "where",
@@ -516,6 +546,20 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               )}
             </section>
           )}
+          {/* a reading the narrator leads into here, last as it is read
+              (path-slides-follow-narration): the idea deck's verse block */}
+          {whereReadings.map((ref) => (
+            <div
+              key={ref}
+              className="now-verse mt-(--space-5) flow-root"
+              data-said={`verse:${ref}`}
+            >
+              <QuoteBlock
+                className="max-w-(--read-measure)"
+                quote={verseView(ref)}
+              />
+            </div>
+          ))}
         </>
       ),
     },
@@ -566,6 +610,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 nested
                 withFurther={false}
                 paired
+                readings={readings(`read-${i + 1}`)}
               />
             </ReadTracker>
             {read(k).sources.length > 0 && (
@@ -781,25 +826,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       : []),
   ];
 
-  // Read aloud where the path is narrated (whole-story-touchstone): the
-  // stop's script, its beds as on the board, and the road as a queue.
-  const arcAfter = path.sessions[n]?.arc;
-  const script = stopScript({
-    path: path.id,
-    stop: session.id,
-    arc: session.arc,
-    arcEnds: !side && !!session.arc && arcAfter !== session.arc,
-    last: !side && n === path.sessions.length,
-    ideas: ideas.map((k) => ({
-      id: k.id,
-      verses: k.verses,
-      whereToRead: k.whereToRead,
-      quotes: k.quotes.flatMap((q) =>
-        !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
-      ),
-    })),
-    seeRef: session.seeIt?.ref,
-  });
+  // Read aloud where the path is narrated: the stop's script (above), its
+  // beds as on the board, and the road as a queue.
   // what plays under the stop, narrated or not (path-sound-under-deck)
   const sound =
     pathStops(path.id).find((s) => s.id === session.id)?.sound ??

@@ -18,6 +18,8 @@
  * Follow along (path-narration-follow-along): a part's `at` names the block
  * on the stop's page it reads (the block's `data-said`), and a verse window
  * carries each verse's time, so the player can light what is being read.
+ * Each lead-in's verses have a card of their own (`stepReadings`), laid out
+ * in the order read (path-slides-follow-narration).
  */
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
@@ -196,24 +198,19 @@ export function stopScript({
   // each lead-in goes to the idea whose verses it reads, else the one whose
   // passage holds it; the place's verse goes to See it
   const placed = new Map<string, string>();
-  // the quotes on the page that show a lead-in's verses (an idea's own verse
-  // or quote card, or the place's), for follow along
-  const shown = new Map<string, string[]>();
   for (const ref of leadIns) {
     const r = parseRef(ref)?.ranges[0];
     if (!r) continue;
     if (seeRef && ref === seeRef) {
       placed.set(ref, "see-it");
-      shown.set(ref, [seeRef]);
       continue;
     }
     // as the deck shows them: an idea's own verses, else its quote cards
     const quoted = (k: (typeof ideas)[number]) =>
-      (k.verses?.length ? k.verses : (k.quotes ?? [])).filter((v) =>
+      (k.verses?.length ? k.verses : (k.quotes ?? [])).some((v) =>
         ranges([v]).some((x) => overlaps(r, x)),
       );
-    const i = ideas.findIndex((k) => quoted(k).length > 0);
-    if (i >= 0) shown.set(ref, quoted(ideas[i]));
+    const i = ideas.findIndex(quoted);
     const j =
       i >= 0
         ? i
@@ -230,12 +227,12 @@ export function stopScript({
       )
       .flatMap((ref) => {
         const heard = quoteListen(ref, "BSB");
-        const quotes = shown.get(ref) ?? [];
-        const at: Said | undefined = quotes[0]
-          ? `verse:${quotes[0]}`
-          : undefined;
+        // its own card shows the reading, verse for verse
+        // (path-slides-follow-narration; See it's passage is the place's ref)
+        const at: Said = `verse:${ref}`;
+        const times = verseTimes(ref);
         return [
-          ...say(`lead-in-${slug(ref)}`, at && { at }),
+          ...say(`lead-in-${slug(ref)}`, { at }),
           ...(heard
             ? [
                 {
@@ -244,7 +241,8 @@ export function stopScript({
                   start: heard.start,
                   end: heard.end,
                   ref,
-                  ...(at && { at, times: verseTimes(ref, quotes) }),
+                  at,
+                  ...(times && { times }),
                 },
               ]
             : []),
@@ -341,31 +339,32 @@ export function pathNarrated(path: PathStops & { id: string }) {
 }
 
 /**
- * Each verse's window in the chapter's reading, for a one-chapter ref, with
- * the quote showing it when that isn't the first (`quotes`, in order).
+ * The readings a step's deck shows, in the order they are read
+ * (path-slides-follow-narration): each lead-in's verses, one card each.
  */
-function verseTimes(ref: string, quotes: string[]) {
+export function stepReadings(parts: NarrationPart[] | undefined) {
+  const refs: string[] = [];
+  for (const p of parts ?? [])
+    if (p.kind !== "pause" && p.at?.startsWith("verse:")) {
+      const ref = p.at.slice("verse:".length);
+      if (!refs.includes(ref)) refs.push(ref);
+    }
+  return refs;
+}
+
+/**
+ * Each verse's window in the chapter's reading, for a one-chapter ref, all
+ * on the reading's own card.
+ */
+function verseTimes(ref: string) {
   const r = parseRef(ref)?.ranges[0];
   if (!r || r.start.chapter !== r.end.chapter) return undefined;
-  const holds = (q: string, v: number) =>
-    ranges([q]).some(
-      (x) =>
-        x.start.book === r.start.book &&
-        order(x) <= r.start.chapter * 1000 + v &&
-        r.start.chapter * 1000 + v <= close(x),
-    );
   return chapterAudio(r.start.book, r.start.chapter, "BSB")
     ?.verses.filter((v) => v.v >= r.start.verse && v.v <= r.end.verse)
-    .map(({ v, start, end, words }) => {
-      const q = quotes.find((q) => holds(q, v));
-      return {
-        v,
-        start,
-        end,
-        ...(q && words.length && { words }),
-        ...(!q
-          ? { at: null }
-          : q !== quotes[0] && { at: `verse:${q}` as Said }),
-      };
-    });
+    .map(({ v, start, end, words }) => ({
+      v,
+      start,
+      end,
+      ...(words.length && { words }),
+    }));
 }

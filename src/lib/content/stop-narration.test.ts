@@ -29,6 +29,7 @@ vi.mock("node:fs", async (real) => {
 import {
   isCaption,
   pathNarrated,
+  stepReadings,
   stopScript,
   voicesPath,
   type NarrationPart,
@@ -42,7 +43,7 @@ const verses = (parts: NarrationPart[] | undefined, ref: string) =>
   );
 
 describe("follow along targets (path-narration-follow-along)", () => {
-  it("lights each verse on the quote that shows it, across two cards", () => {
+  it("reads each lead-in's verses on its own card, every verse there (path-slides-follow-narration)", () => {
     const script = stopScript({
       path: "whole-story",
       stop: "abrahams-call",
@@ -51,17 +52,19 @@ describe("follow along targets (path-narration-follow-along)", () => {
       ideas: [{ id: "leave-your-country", verses: ["Gen 12:1", "Gen 12:2-3"] }],
     });
     const window = verses(script?.["read-1"], "Gen 12:1-3");
-    expect(window?.at).toBe("verse:Gen 12:1");
-    expect(window?.times?.map((t) => [t.v, t.at])).toEqual([
-      [1, undefined],
-      [2, "verse:Gen 12:2-3"],
-      [3, "verse:Gen 12:2-3"],
+    expect(window?.at).toBe("verse:Gen 12:1-3");
+    // all three verses on the reading's card, each with its words
+    expect(window?.times?.map((t) => [t.v, t.at, !!t.words?.length])).toEqual([
+      [1, undefined, true],
+      [2, undefined, true],
+      [3, undefined, true],
     ]);
-    // the lead-in marks the quote it leads into
+    // the lead-in turns to the reading's card
     const lead = script?.["read-1"].find(
-      (p) => p.kind === "clip" && p.at === "verse:Gen 12:1",
+      (p) => p.kind === "clip" && p.at === "verse:Gen 12:1-3",
     );
     expect(lead).toBeDefined();
+    expect(stepReadings(script?.["read-1"])).toEqual(["Gen 12:1-3"]);
   });
 
   it("marks an idea's quote cards when it has no verses of its own", () => {
@@ -79,22 +82,16 @@ describe("follow along targets (path-narration-follow-along)", () => {
     expect(ats).toContain("verse:1Cor 5:7");
   });
 
-  it("targets only the quotes the deck shows: an idea's verses, not its quotes", () => {
+  it("gives a lead-in placed in Where its card there", () => {
     const script = stopScript({
       path: "whole-story",
-      stop: "in-the-beginning",
+      stop: "flood-and-tower",
       arcEnds: false,
       last: false,
-      ideas: [{ id: "good-world", verses: ["Gen 1:1"], quotes: ["Gen 1:1-3"] }],
+      ideas: [],
     });
-    const window = verses(script?.["read-1"], "Gen 1:1-3");
-    expect(window?.at).toBe("verse:Gen 1:1");
-    // verse 1 on its quote; 2 and 3 shown nowhere, so nothing lit
-    expect(window?.times?.map((t) => [t.v, t.at])).toEqual([
-      [1, undefined],
-      [2, null],
-      [3, null],
-    ]);
+    expect(stepReadings(script?.where)).toContain("Gen 6:5-6");
+    expect(verses(script?.where, "Gen 6:5-6")?.at).toBe("verse:Gen 6:5-6");
   });
 
   it("reads the world around the story where the page shows it: after the bridge in", () => {

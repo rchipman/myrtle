@@ -1,0 +1,124 @@
+import { describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
+import { isValidRef } from "@/lib/bible/reference";
+import { readAlongCards } from "@/lib/idea-cards";
+import { isWorkQuote } from "./schema";
+import { findSession, visiblePath } from "./paths";
+import { stepReadings, stopScript, type NarrationPart } from "./stop-narration";
+
+/**
+ * path-slides-follow-narration: a narrated stop's slides follow its script.
+ * The Whole Story first (Rob: "start with the whole story"); the other paths
+ * follow in narration-polish-rollout.
+ */
+const PATH = "whole-story";
+
+function stops() {
+  const p = visiblePath(PATH)!;
+  return [...p.sessions, ...(p.sideStops ?? [])].map((s) => {
+    const { session } = findSession(s.id)!;
+    const ideas = session.ideaViews;
+    const script = stopScript({
+      path: PATH,
+      stop: s.id,
+      arcEnds: false,
+      last: false,
+      ideas: ideas.map((k) => ({
+        id: k.id,
+        verses: k.verses,
+        whereToRead: k.whereToRead,
+        quotes: k.quotes.flatMap((q) =>
+          !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
+        ),
+      })),
+      seeRef: session.seeIt?.ref,
+    })!;
+    // each Read step's deck as the page lays it out
+    const decks = ideas.map((k) =>
+      readAlongCards(
+        {
+          body: k.body,
+          quotes: k.quotes.map((q) =>
+            isWorkQuote(q) || !isValidRef(q.ref) ? null : q.ref,
+          ),
+          verses: k.verses,
+        },
+        stepReadings(script[`read-${ideas.indexOf(k) + 1}`]),
+        { further: false },
+      ),
+    );
+    return { id: s.id, seeRef: session.seeIt?.ref, script, decks };
+  });
+}
+
+const verseParts = (parts: NarrationPart[]) =>
+  parts.filter(
+    (p): p is Extract<NarrationPart, { kind: "verses" }> => p.kind === "verses",
+  );
+
+// reads the whole content tree on first call: slow when the machine is busy
+describe(
+  "The Whole Story's slides follow its narration",
+  { timeout: 30_000 },
+  () => {
+    const all = stops();
+
+    it("shows every reading on the step that reads it, every verse on its card", () => {
+      const missing: string[] = [];
+      let read = 0;
+      for (const { id, seeRef, script, decks } of all)
+        for (const [step, parts] of Object.entries(script)) {
+          // the verse blocks the page shows on this step
+          const shown = new Set<string>(
+            step === "where"
+              ? stepReadings(script.where).map((r) => `verse:${r}`)
+              : step === "see-it"
+                ? seeRef
+                  ? [`verse:${seeRef}`]
+                  : []
+                : step.startsWith("read-")
+                  ? decks[Number(step.slice(5)) - 1].flatMap((c) =>
+                      c.kind === "verse" ? [`verse:${c.ref}`] : [],
+                    )
+                  : [],
+          );
+          for (const v of verseParts(parts)) {
+            read++;
+            if (!v.at || !shown.has(v.at))
+              missing.push(`${id} ${step} ${v.ref}`);
+            for (const t of v.times ?? [])
+              if (t.at !== undefined || !t.words?.length)
+                missing.push(`${id} ${step} ${v.ref} verse ${t.v}`);
+          }
+        }
+      expect(missing).toEqual([]);
+      // the road's 186 readings and the side stops', so nothing passes empty
+      expect(read).toBeGreaterThanOrEqual(186);
+    });
+
+    it("turns each deck on only: its cards in the order the script reads them", () => {
+      const back: string[] = [];
+      for (const { id, script, decks } of all)
+        decks.forEach((deck, i) => {
+          const step = `read-${i + 1}`;
+          const bodies = deck.flatMap((c, n) => (c.kind === "body" ? [n] : []));
+          let at = 0;
+          for (const p of script[step] ?? []) {
+            if (p.kind === "pause" || !p.at) continue;
+            // the idea's clip reads its paragraphs through, first to last
+            const cards =
+              p.at === "idea"
+                ? bodies
+                : deck.flatMap((c, n) =>
+                    c.kind === "verse" && `verse:${c.ref}` === p.at ? [n] : [],
+                  );
+            if (!cards.length || cards[0] < at)
+              back.push(`${id} ${step} ${p.at}`);
+            else at = cards.at(-1)!;
+          }
+        });
+      expect(back).toEqual([]);
+    });
+  },
+);

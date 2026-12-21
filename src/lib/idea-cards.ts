@@ -13,14 +13,23 @@
  * if that has not been shown yet; otherwise no image. No image appears twice.
  */
 
+import { expandRef, verseKey } from "./bible/reference";
+
 export type CardSpec =
-  | { kind: "body"; index: number }
+  | {
+      kind: "body";
+      index: number;
+      /** A narrated deck: the paragraph's own verse has a reading's card. */
+      bare?: true;
+    }
   | {
       kind: "quote";
       index: number;
       /** Further quotes read straight after it, on the same card. */
       also?: number[];
     }
+  /** A narrated deck: the verses one reading reads aloud. */
+  | { kind: "verse"; ref: string }
   | { kind: "further" };
 
 /**
@@ -53,6 +62,56 @@ export function buildCards(
       if (quoteSlot(q, idea.body.length) === b)
         cards.push({ kind: "quote", index: q });
   }
+  if (further) cards.push({ kind: "further" });
+  return cards;
+}
+
+/** Whether two refs share a verse (an unreadable ref shares none). */
+function sharesVerse(a: string, b: string) {
+  const keys = (r: string) => {
+    try {
+      return expandRef(r).map(verseKey);
+    } catch {
+      return [];
+    }
+  };
+  const mine = new Set(keys(a));
+  return keys(b).some((k) => mine.has(k));
+}
+
+/**
+ * A narrated Path stop's deck (path-slides-follow-narration): the cards in
+ * the order the narrator reads them, so following along only ever turns on.
+ * The idea's paragraphs first, as its clip reads them through; then a verse
+ * card for each reading the narrator leads into (`readings`, in the order
+ * they are read). A paragraph's own verse (`verses`) or a Bible quote that a
+ * reading reads from gives way to that reading's card; one no reading
+ * touches stays: a verse on its paragraph, a quote after the readings, as
+ * does another writer's words. Silent readers get the same deck.
+ */
+export function readAlongCards(
+  idea: {
+    body: readonly unknown[];
+    /** Each quote's ref, or null for another writer's words. */
+    quotes: ReadonlyArray<string | null>;
+    verses?: readonly string[];
+  },
+  readings: readonly string[],
+  { further = true }: { further?: boolean } = {},
+): CardSpec[] {
+  const read = (ref: string) => readings.some((r) => sharesVerse(r, ref));
+  const cards: CardSpec[] = idea.body.map((_, index) => {
+    const verse = idea.verses?.[index];
+    return verse && read(verse)
+      ? { kind: "body", index, bare: true }
+      : { kind: "body", index };
+  });
+  for (const ref of readings) cards.push({ kind: "verse", ref });
+  // a paired idea shows no quote cards (its verses stand in for them)
+  if (!idea.verses?.length)
+    idea.quotes.forEach((ref, index) => {
+      if (ref === null || !read(ref)) cards.push({ kind: "quote", index });
+    });
   if (further) cards.push({ kind: "further" });
   return cards;
 }

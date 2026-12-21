@@ -1,7 +1,8 @@
 import Image from "@/components/myrtle/media-image";
 import { Fragment, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
-import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { formatRef, isValidRef, parseRef } from "@/lib/bible/reference";
+import { chapterArt } from "@/lib/chapter-art";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { passageText, quoteSegments } from "@/lib/bible/text-core";
 import {
@@ -14,6 +15,7 @@ import {
   assignCardImages,
   buildCards,
   joinQuotes,
+  readAlongCards,
   type CardImage,
   type CardSpec,
   type IdeaArt,
@@ -78,6 +80,13 @@ export type IdeaCardsProps = {
    * title, then its `heads`) and ends with its own verse (`verses`) in place
    * of separate verse cards. Ideas without `verses` keep their quote cards. */
   paired?: boolean;
+  /**
+   * A narrated Path stop (path-slides-follow-narration): the readings the
+   * narrator leads into, in the order read. The deck is laid out as it is
+   * heard: the paragraphs, then a verse card for each reading
+   * (`readAlongCards`).
+   */
+  readings?: string[];
   className?: string;
 };
 
@@ -137,6 +146,18 @@ export function IdeaFurther({
   );
 }
 
+/** A verse as a QuoteBlock shows it: the BSB, with its Listen and the other
+ * translation (the paired verse, a reading's card, Where's reading). */
+export function verseView(ref: string) {
+  const text = passageText("BSB", ref);
+  return {
+    ref: formatRef(ref),
+    translation: "BSB" as const,
+    text,
+    ...quoteExtras({ ref, translation: "BSB", text }),
+  };
+}
+
 export function IdeaCards({
   idea,
   credits,
@@ -150,27 +171,42 @@ export function IdeaCards({
   nested = false,
   withFurther = true,
   paired = false,
+  readings,
   className,
 }: IdeaCardsProps) {
   const further = withFurther && hasFurther(idea);
   const verses = paired ? idea.verses : undefined;
   const cards = joinQuotes(
-    buildCards(idea, { further, paired: !!verses }),
+    readings
+      ? readAlongCards(
+          {
+            body: idea.body,
+            quotes: idea.quotes.map((q) =>
+              isWorkQuote(q) || !isValidRef(q.ref) ? null : q.ref,
+            ),
+            verses,
+          },
+          readings,
+          { further },
+        )
+      : buildCards(idea, { further, paired: !!verses }),
     (q) => !isWorkQuote(idea.quotes[q]),
   );
-  const verseView = (ref: string) => {
-    const text = passageText("BSB", ref);
-    return {
-      ref: formatRef(ref),
-      translation: "BSB" as const,
-      text,
-      ...quoteExtras({ ref, translation: "BSB", text }),
-    };
-  };
   const quoteSegs = idea.quotes.map((q) =>
     isWorkQuote(q) ? undefined : quoteSegments(q),
   );
   const images = assignCardImages(cards, art);
+  // a reading's card the idea's own art doesn't reach shows its chapter's
+  // outside picture, once a deck (every panel has imagery)
+  const shownArt = new Set<string>();
+  const chapterPictures = cards.map((c, i) => {
+    if (c.kind !== "verse" || images[i]) return undefined;
+    const at = parseRef(c.ref)?.ranges[0]?.start;
+    const img = at && chapterArt(at.book, at.chapter);
+    if (!img || shownArt.has(img.src)) return undefined;
+    shownArt.add(img.src);
+    return img;
+  });
 
   const body = (i: number) =>
     chips?.body[i] ?? (
@@ -218,7 +254,7 @@ export function IdeaCards({
                 )}
               </div>
             </div>
-            {verses?.[card.index] && (
+            {verses?.[card.index] && !card.bare && (
               <div
                 className="now-verse mt-(--space-5)"
                 data-said={`verse:${verses[card.index]}`}
@@ -229,6 +265,33 @@ export function IdeaCards({
                 />
               </div>
             )}
+          </>
+        );
+      }
+      case "verse": {
+        // a reading the narrator leads into, its words lit as heard: the
+        // paired verse's block, on a card of its own
+        const outside = chapterPictures[n];
+        return (
+          <>
+            {picture}
+            {outside && (
+              <OutsidePicture
+                img={outside}
+                aspect="aspect-[21/9]"
+                sizes="(min-width: 42rem) 38rem, 100vw"
+                className="mx-auto max-w-(--read-measure)"
+              />
+            )}
+            <div
+              className="now-verse mt-5 flow-root"
+              data-said={`verse:${card.ref}`}
+            >
+              <QuoteBlock
+                className="flow-root max-w-(--read-measure)"
+                quote={verseView(card.ref)}
+              />
+            </div>
           </>
         );
       }

@@ -16,8 +16,9 @@
  *
  * Follow along (path-narration-follow-along, on unless the reader turns it
  * off): the block being read wears the reader's now-verse mark, a verse
- * window lights its verse, the deck turns to the card holding it, and the
- * page keeps it in view unless the reader has just scrolled.
+ * window lights its verse, the deck turns on to the card holding it (laid
+ * out in the order read, path-slides-follow-narration), and the page keeps
+ * it in view unless the reader has just scrolled.
  */
 import { useEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
@@ -332,8 +333,8 @@ export function StopNarrator({
     ? (before - lengths.slice(0, index).reduce((a, b) => a + b, 0) + into) /
       lengths[index]
     : 0;
-  // turned toward the card the voice is on, each time that card changes, so
-  // a back as well as an on; a card the reader turns by hand stays put
+  // turned on to the card the voice is on, each time that card changes; a
+  // card the reader turns by hand stays put
   const cards = flow?.count ?? 0;
   // following, a quote's card is turned to (held still until the page says
   // which card that is); else the card for the voice's share of the step
@@ -391,8 +392,9 @@ export function StopNarrator({
       target.current = { step: index, want, reached: false };
     const aim = target.current!;
     if (aim.reached) return;
+    // the deck is laid out as it is read (path-slides-follow-narration), so
+    // it only ever turns on; a card the reader has turned ahead to stays
     if (flow.at < want && flow.more) turn(1);
-    else if (flow.at > want && flow.back) turn(-1);
     else {
       aim.reached = true;
       // the card is fitted now: bring what is read into view

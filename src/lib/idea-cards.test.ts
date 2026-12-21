@@ -6,6 +6,7 @@ import {
   joinQuotes,
   buildCards,
   quoteSlot,
+  readAlongCards,
   type CardImage,
   type CardSpec,
 } from "./idea-cards";
@@ -16,7 +17,11 @@ const idea = (body: number, quotes: number) => ({
 });
 const short = (cards: CardSpec[]) =>
   cards.map((c) =>
-    c.kind === "further" ? "F" : `${c.kind === "body" ? "b" : "q"}${c.index}`,
+    c.kind === "further"
+      ? "F"
+      : c.kind === "verse"
+        ? `v:${c.ref}`
+        : `${c.kind === "body" ? (c.bare ? "B" : "b") : "q"}${c.index}`,
   );
 
 describe("buildCards", () => {
@@ -226,6 +231,62 @@ describe("joinQuotes", () => {
       { kind: "body", index: 1 },
       { kind: "quote", index: 1, also: [2] },
       { kind: "quote", index: 3 },
+    ]);
+  });
+});
+
+describe("readAlongCards (path-slides-follow-narration)", () => {
+  const body = ["p0", "p1", "p2"];
+  it("lays the paragraphs out first, then a card per reading as read", () => {
+    const cards = readAlongCards(
+      { body, quotes: [], verses: ["Gen 1:31", "Gen 1:27", "Gen 1:1"] },
+      ["Gen 1:1-3", "Gen 1:26-27", "Gen 1:31"],
+    );
+    // every paragraph's verse is read on a reading's card, so none repeats
+    expect(short(cards)).toEqual([
+      "B0",
+      "B1",
+      "B2",
+      "v:Gen 1:1-3",
+      "v:Gen 1:26-27",
+      "v:Gen 1:31",
+      "F",
+    ]);
+  });
+
+  it("keeps a verse no reading reads on its paragraph", () => {
+    const cards = readAlongCards(
+      {
+        body,
+        quotes: [],
+        verses: ["Josh 6:1-20", "Josh 6:20-21", "Josh 6:26-27"],
+      },
+      ["Josh 6:2", "Josh 6:16"],
+      { further: false },
+    );
+    expect(short(cards)).toEqual([
+      "B0",
+      "b1",
+      "b2",
+      "v:Josh 6:2",
+      "v:Josh 6:16",
+    ]);
+  });
+
+  it("leaves quotes no reading reads, and another writer's words, after the readings", () => {
+    const cards = readAlongCards(
+      { body, quotes: ["John 1:1", null, "John 1:5", "John 1:9"] },
+      ["John 1:5", "John 1:1"],
+      { further: false },
+    );
+    expect(short(cards)).toEqual([
+      "b0",
+      "b1",
+      "b2",
+      "v:John 1:5",
+      "v:John 1:1",
+      "q1",
+      "q3",
     ]);
   });
 });
