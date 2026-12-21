@@ -1962,6 +1962,64 @@ html[data-atlas-cinema] .cinema-show {
     animation: none;
   }
 }
+/* The narrator's caption on a Path stop read aloud (narration-caption.tsx,
+   narration-captions, Rob's pick: mock A): watch mode's foot letterbox laid
+   over the foot of the slide, just above the stop's foot bar. It rises in as
+   watch mode's does when a frame clip starts and sinks away when the slide's
+   own text takes over. */
+.narr-band {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  z-index: 10;
+  pointer-events: none;
+  visibility: hidden;
+  opacity: 0;
+  translate: 0 1.5rem;
+  transition:
+    opacity 300ms ease-in,
+    translate 300ms ease-in,
+    visibility 0s 300ms;
+}
+.narr-band[data-shown] {
+  visibility: visible;
+  opacity: 1;
+  translate: 0 0;
+  transition: none;
+  animation: atlas-cinema-up 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+/* the band rises as one: its bar doesn't slide in again on its own */
+.narr-band .atlas-cinema-bar {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .narr-band,
+  .narr-band[data-shown] {
+    animation: none;
+    translate: 0 0;
+  }
+}
+.narr-band-bar {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 3.25rem;
+}
+/* three lines at most: a long clip scrolls up inside, the lit word kept in
+   view, the words already said fading out at the top once it has moved */
+.narr-band-lines {
+  position: relative;
+  max-height: calc(3 * 1.375em);
+  overflow: hidden;
+}
+.narr-band-lines[data-scrolled] {
+  mask-image: linear-gradient(to bottom, transparent, #000 1.1em);
+}
+.narr-band .atlas-cinema-word.read-lit-read-word {
+  border-radius: 0.25rem;
+  padding-inline: 0.08em;
+  margin-inline: -0.08em;
+}
 
 .atlas-sketches {
   /* pinned to the foot of the screen, under the era strip (Rob, 2026-12-08) */

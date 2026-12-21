@@ -27,11 +27,13 @@ vi.mock("node:fs", async (real) => {
 });
 
 import {
+  isCaption,
   pathNarrated,
   stopScript,
   voicesPath,
   type NarrationPart,
 } from "./stop-narration";
+import { wordAt } from "@/lib/path-follow";
 
 const verses = (parts: NarrationPart[] | undefined, ref: string) =>
   parts?.find(
@@ -170,5 +172,69 @@ describe("a path counts as narrated (paths-narrated-mark)", () => {
     expect(
       pathNarrated({ id: "no-such-path", sessions: [{ id: "a", ideas: [] }] }),
     ).toBe(false);
+  });
+});
+
+describe("the narrator's caption (narration-captions)", () => {
+  it("names the frame, not the words the slide shows", () => {
+    expect(isCaption("in-the-beginning/welcome")).toBe(true);
+    expect(isCaption("in-the-beginning/lead-in-gen-1-1-3")).toBe(true);
+    expect(isCaption("in-the-beginning/handoff")).toBe(true);
+    expect(isCaption("_path/arc-beginnings")).toBe(true);
+    expect(isCaption("_path/award")).toBe(true);
+    expect(isCaption("_idea/good-world")).toBe(false);
+    for (const part of ["bridge-before", "world", "bridge-after", "reflect"])
+      expect(isCaption(`in-the-beginning/${part}`)).toBe(false);
+    expect(isCaption("_path/lesson")).toBe(false);
+  });
+
+  it("gives every frame clip of every stop its words, side stops too", async () => {
+    const { default: path } =
+      await import("../../../content/paths/whole-story.json");
+    const stops: Array<{ id: string; arc?: string; ideas: string[] }> = [
+      ...path.sessions,
+      ...(path.sideStops ?? []),
+    ];
+    expect(stops.length).toBe(40);
+    let captions = 0;
+    for (const [i, s] of stops.entries()) {
+      const script = stopScript({
+        path: "whole-story",
+        stop: s.id,
+        arc: s.arc,
+        arcEnds: true,
+        last: i === path.sessions.length - 1,
+        ideas: s.ideas.map((id) => ({ id })),
+      });
+      for (const p of Object.values(script ?? {}).flat()) {
+        if (p.kind !== "clip" || !p.caption) continue;
+        captions++;
+        expect(p.words?.length, p.src).toBeGreaterThan(0);
+        // every word's place is inside the clip's text
+        expect(p.words!.at(-1)![1]).toBeLessThanOrEqual(p.text.length);
+      }
+    }
+    expect(captions).toBeGreaterThan(stops.length * 3);
+  });
+
+  it("lights the word being said in the welcome", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "in-the-beginning",
+      arcEnds: false,
+      last: false,
+      ideas: [{ id: "good-world" }],
+    });
+    const welcome = script?.where[0];
+    if (welcome?.kind !== "clip") throw new Error("no welcome");
+    expect(welcome.caption).toBe(true);
+    const said = (ms: number) => {
+      const w = welcome.words![wordAt(welcome.words!, ms)];
+      return welcome.text.slice(w[0], w[1]);
+    };
+    expect(said(9600)).toBe("good");
+    // between two words, the word just said stays lit
+    expect(said(10500)).toBe("world");
+    expect(wordAt(welcome.words!, 0)).toBe(-1);
   });
 });

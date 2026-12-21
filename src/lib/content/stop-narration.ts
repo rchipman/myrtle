@@ -49,8 +49,12 @@ export type NarrationPart =
       text: string;
       /** The block it reads, if the page shows one. */
       at?: Said;
-      /** Each word's time in the clip, where the page shows the block. */
+      /** Each word's time in the clip, where the page shows the block or
+       * the clip is a caption. */
       words?: Timed[];
+      /** The narrator's frame, whose words the slide doesn't show: shown as
+       * a caption over the slide while it plays (narration-captions). */
+      caption?: true;
       /** Only when the reader arrives fresh, not from the stop before. */
       welcome?: true;
       /** Only in this reader mode. */
@@ -164,10 +168,14 @@ export function stopScript({
     extra: Partial<Extract<NarrationPart, { kind: "clip" }>> = {},
   ): NarrationPart[] => {
     const c = m[key];
-    // word timings only for a clip whose own words the page shows (a
-    // lead-in's are not the verse it leads into)
+    // the narrator's frame: words the slide doesn't show (narration-captions)
+    const caption = isCaption(key);
+    // word timings for a caption, and for a clip whose own words the page
+    // shows (a lead-in's are not the verse it leads into)
     const words =
-      extra.at && !extra.at.startsWith("verse:") ? timed?.[key] : undefined;
+      caption || (extra.at && !extra.at.startsWith("verse:"))
+        ? timed?.[key]
+        : undefined;
     return c
       ? [
           {
@@ -177,6 +185,7 @@ export function stopScript({
             text: c.text,
             ...extra,
             ...(words?.length && { words }),
+            ...(caption && { caption: true as const }),
           },
         ]
       : [];
@@ -277,6 +286,27 @@ export function stopScript({
       i === 0 ? say("quizintro", { mode: "scholar" }) : [];
   });
   return script;
+}
+
+/** Clips whose words the stop's page shows as they are said: the idea, the
+ * bridges, the world around the story, the question and the path's lesson. */
+const SHOWN = new Set([
+  "bridge-before",
+  "world",
+  "bridge-after",
+  "reflect",
+  "lesson",
+]);
+
+/**
+ * Whether a clip (its manifest key, `<stop>/<part>` or `_path/…`, `_idea/…`)
+ * is the narrator's frame, said with nothing on the slide to read along:
+ * the welcome, the arc's opening, the picture, each lead-in, the recap, the
+ * quiz's opening, an arc's close, the award and the hand-off.
+ */
+export function isCaption(key: string) {
+  const [owner, part = ""] = key.split("/");
+  return owner !== "_idea" && !SHOWN.has(part);
 }
 
 /** A path's stops, road and side alike, with the ideas each reads. */

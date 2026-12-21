@@ -33,6 +33,7 @@ import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
 import { useFollowAlong } from "@/lib/prefs";
 import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
+import { NarrationCaption, type Caption } from "./narration-caption";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -513,6 +514,15 @@ export function StopNarrator({
     [],
   );
 
+  // the narrator's frame, which the slide doesn't show, as a caption over
+  // it (narration-captions); the last one kept while the band sinks away
+  const frameClip = p?.kind === "clip" && p.caption ? p : undefined;
+  const captionOn = following && heard && !!frameClip;
+  const captionId = frameClip ? `${index}|${part}|${frameClip.src}` : "";
+  const [caption, setCaption] = useState<Caption | null>(null);
+  if (frameClip && captionOn && caption?.id !== captionId)
+    setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });
+
   function restart(to: number) {
     intoRef.current = 0;
     setInto(0);
@@ -536,6 +546,12 @@ export function StopNarrator({
       {/* the stop's voice and beds are Myrtle's own, on the media host: while
           it is down the note takes their place (media-fail-soft) */}
       <ListeningResting foot />
+      <NarrationCaption
+        caption={caption}
+        shown={captionOn}
+        playing={playing}
+        clock={() => voice().currentTime * 1000}
+      />
       <span
         className="flex items-center gap-1 font-ui"
         data-side-action
@@ -571,10 +587,11 @@ export function StopNarrator({
         )}
       </span>
       {beds.note && (
-        // bottom left, over the empty page above the foot bar (mock C)
+        // bottom left, over the empty page above the foot bar (mock C);
+        // it steps aside while the narrator's caption is up there
         <MusicNote
           piece={beds.note.piece}
-          shown={beds.note.shown}
+          shown={beds.note.shown && !captionOn}
           className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
         />
       )}
@@ -649,7 +666,8 @@ function wordRanges(
   const none = { at: (() => undefined) as WordRanges };
   if (!p || p.kind === "pause") return none;
   if (p.kind === "clip") {
-    if (!p.words?.length) return none;
+    // a caption's words are lit in its band, not looked for on the page
+    if (!p.words?.length || p.caption) return none;
     // a block's words across its text nodes, so a word split by markup (a
     // drop cap's first letter) is still one word
     const shown: Array<{ range: () => Range; text: string; block: number }> =

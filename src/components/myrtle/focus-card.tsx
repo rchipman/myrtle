@@ -318,7 +318,9 @@ export function FocusCard({
 
         <nav
           aria-label="Move through"
-          className="flex shrink-0 items-center gap-2 border-t border-rule px-4 py-3"
+          // relative: a Path stop's narrator caption rises from its top edge
+          // over the slide (narration-caption.tsx)
+          className="relative flex shrink-0 items-center gap-2 border-t border-rule px-4 py-3"
         >
           {footer}
         </nav>
