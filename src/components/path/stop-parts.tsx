@@ -179,6 +179,8 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
     if (!el) return;
     const ro = new ResizeObserver(measure);
     ro.observe(el);
+    // and the list in it, which grows or shrinks as steps come and go
+    if (el.firstElementChild) ro.observe(el.firstElementChild);
     return () => ro.disconnect();
   }, [open]);
   useEffect(() => {
