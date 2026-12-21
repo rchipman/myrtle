@@ -328,17 +328,22 @@ export default async function Page({
         {/* Line length is the reader's (Reading Settings), counted at the reading size */}
         <article className="relative mx-auto w-full max-w-(--read-measure) pb-12 font-read text-read-0">
           <header className="pt-6 pb-6">
-            <div className="mt-1 flex items-center gap-2">
-              <h1 className="chapter-title type-headline-l">{title}</h1>
-              {/* how to read the page, folded into a small (i) (Rob: "maybe its just a small tooltip?") */}
-              <button
-                type="button"
-                popoverTarget="reading-hint"
-                aria-label="How to read this page"
-                className="grid size-8 translate-y-0.75 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
-              >
-                <Info aria-hidden className="size-4" />
-              </button>
+            {/* On a phone the title keeps its own line and the controls wrap
+                under it, never squeezing it word by word (Rob, 2026-12-21:
+                "make space for the book & chapter titles on mobile") */}
+            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-3">
+              <span className="flex min-w-0 items-center gap-2">
+                <h1 className="chapter-title type-headline-l">{title}</h1>
+                {/* how to read the page, folded into a small (i) (Rob: "maybe its just a small tooltip?") */}
+                <button
+                  type="button"
+                  popoverTarget="reading-hint"
+                  aria-label="How to read this page"
+                  className="grid size-8 translate-y-0.75 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+                >
+                  <Info aria-hidden className="size-4" />
+                </button>
+              </span>
               <p
                 id="reading-hint"
                 popover="auto"
@@ -351,11 +356,13 @@ export default async function Page({
                 says it. Tap an underlined name to see who or where it is.
               </p>
               <EdgeAware ids={["reading-hint"]} />
-              <ChapterJump
-                osis={book.osis}
-                chapter={chapter}
-                name={book.name}
-              />
+              <span className="flex items-center gap-2">
+                <ChapterJump
+                  osis={book.osis}
+                  chapter={chapter}
+                  name={book.name}
+                />
+              </span>
             </div>
           </header>
           {hard && <HardNote note={hard} />}
