@@ -122,14 +122,22 @@ export function ReaderShell({
     const box = sheetBox.current;
     if (!open || wide || !box) return;
     const root = document.documentElement;
-    const mark = () =>
+    // A sheet over half the screen leaves too little reading for the scene
+    // and its veil: they drop to faint (Rob, 2026-12-20, release-2 walkthrough).
+    const mark = () => {
       root.style.setProperty("--sheet-h", `${box.offsetHeight}px`);
+      root.toggleAttribute(
+        "data-sheet-tall",
+        box.offsetHeight >= window.innerHeight / 2,
+      );
+    };
     mark();
     const watch = new ResizeObserver(mark);
     watch.observe(box);
     return () => {
       watch.disconnect();
       root.style.removeProperty("--sheet-h");
+      root.removeAttribute("data-sheet-tall");
     };
   }, [open, wide]);
 

@@ -2677,6 +2677,17 @@ html[data-ai-art="off"] .atlas-sketches {
       bottom 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
       opacity 0.7s;
   }
+  /* a sheet over half the screen: no veil, the scene and weather very faint,
+   * so the few lines left stay readable (reader-shell.tsx, data-sheet-tall) */
+  html[data-sheet-tall] [data-panel] .read-scene-veil {
+    display: none;
+  }
+  html[data-sheet-tall] [data-panel] .read-scene img[data-on] {
+    opacity: 0.1;
+  }
+  html[data-sheet-tall] [data-panel] .read-weather {
+    opacity: 0.12;
+  }
 }
 /* with the panel open, the scene spans the reading, not the panel too
  * (reader-shell.tsx) */
