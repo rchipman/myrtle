@@ -196,9 +196,7 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
         )}
       >
         {open && (
-          <h2 className={cn(KICKER, "flex-1 text-ink-muted")}>
-            In the order it is told
-          </h2>
+          <h2 className={cn(KICKER, "flex-1")}>In the order it is told</h2>
         )}
         <button
           type="button"
