@@ -12,7 +12,8 @@
  * An idea pick fills the slot with that brief, or adds a slot with it when
  * there is none. A slot already holding a picture is left alone, so a run can
  * be repeated. A pick with nudity stops the run: it needs a swap made by
- * hand. Pictures stay draft.
+ * hand. An entry with `miss` (why nothing fit) is listed and skipped.
+ * Pictures stay draft.
  *
  * Usage: npx tsx scripts/assets/slot-pictures.ts <picks.json> [--dry]
  */
@@ -51,7 +52,14 @@ if (!listPath) {
   console.error("Usage: tsx scripts/assets/slot-pictures.ts <picks.json>");
   process.exit(1);
 }
-const picks = JSON.parse(readFileSync(listPath, "utf8")) as Pick[];
+// a miss ({ chapter, miss: "why" }) is a slot nobody found a picture for:
+// listed, then left for a Myrtle scene brief
+const entries = JSON.parse(readFileSync(listPath, "utf8")) as (
+  Pick | { chapter?: string; idea?: string; miss: string }
+)[];
+const picks = entries.filter((p): p is Pick => !("miss" in p));
+for (const m of entries)
+  if ("miss" in m) console.log(`${m.chapter ?? m.idea}: missed, ${m.miss}`);
 const root = process.cwd();
 const chaptersFile = path.join(root, "content/art/chapters.json");
 const ideasFile = path.join(root, "content/art/ideas.json");
