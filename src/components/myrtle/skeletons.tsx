@@ -368,7 +368,6 @@ function FocusFrameSkeleton({
   bar,
   aside,
   foot,
-  bleed = false,
   children,
 }: {
   label: string;
@@ -379,9 +378,6 @@ function FocusFrameSkeleton({
   bar: ReactNode;
   aside?: ReactNode;
   foot: ReactNode;
-  /** The top controls float over the lead picture, as they do over a Path
-   * stop's sketch (globals.css, Bleeding lead); in the flow with AI art off. */
-  bleed?: boolean;
   children: ReactNode;
 }) {
   return (
@@ -389,14 +385,12 @@ function FocusFrameSkeleton({
       label={label}
       className="-mx-6 flex min-h-dvh flex-col md:mx-0 md:items-center md:justify-center md:py-6"
     >
-      <div className="relative flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised">
-        <div
-          className={cn(
-            "relative z-10 shrink-0 px-4 pt-2 pb-2",
-            bleed &&
-              "absolute inset-x-0 top-0 bg-linear-to-b from-surface-raised/80 via-surface-raised/45 via-70% to-transparent pb-4 [html[data-ai-art=off]_&]:relative [html[data-ai-art=off]_&]:bg-none [html[data-ai-art=off]_&]:pb-2",
-          )}
-        >
+      {/* focus-card and focus-card-head, as FocusCard draws them, so a
+          child marked data-bleed (a Path stop's sketch) floats the controls
+          over it in the tone the loaded page has (globals.css, Bleeding
+          lead) */}
+      <div className="focus-card relative flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised">
+        <div className="focus-card-head relative z-10 shrink-0 px-4 pt-2 pb-2">
           <div className="flex items-center gap-2">
             <Link
               href={leave.href}
@@ -473,7 +467,6 @@ export function StopSkeleton({
         </>
       }
       bar={<SkSegments steps={STOP_STEPS} />}
-      bleed
       aside={
         // stop-parts.tsx StopPartsAside, open, under the floating controls
         <div className="hidden w-64 shrink-0 flex-col border-r border-rule pt-[calc(var(--space-8)+var(--space-1))] mask-b-from-80% lg:flex [html[data-ai-art=off]_&]:pt-0">
@@ -556,8 +549,16 @@ export function StopSkeleton({
         </div>
       }
     >
-      {/* the stop's sketch, bleeding up under the controls */}
-      <div className="relative aspect-[16/9] max-h-[min(25rem,45cqh)] w-full overflow-hidden [html[data-ai-art=off]_&]:hidden">
+      {/* the stop's sketch, bleeding up under the controls; untoned, as
+          203 of the paths' 209 sketches are light, so on Ink too the
+          controls take the light sketch's ink, and the sketch waits in the
+          light (parchment) tone it will most likely have
+          (path-stop-skeleton-ink-controls) */}
+      <div
+        data-bleed
+        data-theme="parchment"
+        className="relative aspect-[16/9] max-h-[min(25rem,45cqh)] w-full overflow-hidden mask-b-from-50% [html[data-ai-art=off]_&]:hidden"
+      >
         <span className="absolute inset-0 bg-ink/[0.035] mask-b-from-50%" />
         <SkScene className="absolute inset-0 h-full" />
       </div>
