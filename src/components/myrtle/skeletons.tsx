@@ -1,9 +1,17 @@
 "use client";
 
-import type { CSSProperties, ReactNode } from "react";
-import { ChevronLeft, ChevronRight, ListOrdered, X } from "lucide-react";
+import { Fragment, type CSSProperties, type ReactNode } from "react";
+import {
+  ChevronLeft,
+  ChevronRight,
+  Library,
+  ListOrdered,
+  PanelLeftClose,
+  X,
+} from "lucide-react";
 import Link from "@/components/myrtle/link";
 import { FocusBar } from "@/components/shell/focus-bar";
+import { PAPER } from "@/components/passport/ink";
 import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
@@ -277,31 +285,75 @@ function SkCover() {
 }
 
 /** The segmented bar's empty track, as FocusCard draws it before it fills:
- * a diamond ends each step with questions. */
+ * one segment per step, split into a bar per slide where a step has
+ * several, the first a little thicker (the one being read); a diamond ends
+ * each step with questions. */
 function SkSegments({
-  count,
-  marks = [],
+  steps,
   shortFrom,
 }: {
-  count: number;
-  marks?: number[];
+  /** Each step's slides, and whether it ends in a diamond. */
+  steps: Array<[slides: number, mark?: boolean]>;
   shortFrom?: number;
 }) {
-  return Array.from({ length: count }, (_, i) => (
+  return steps.map(([slides, mark], i) => (
     <span
       key={i}
       className={cn(
         "relative block flex-1",
         shortFrom !== undefined && i >= shortFrom && "md:max-w-10",
       )}
+      style={slides > 1 ? { flexGrow: slides } : undefined}
     >
-      <span className="block h-1 rounded-full bg-rule" />
-      {marks.includes(i) && (
-        <span className="absolute top-1/2 right-0 size-2 -translate-y-1/2 rotate-45 border-[1.5px] border-rule-strong bg-page md:bg-surface-raised" />
+      <span className="flex gap-0.5">
+        {Array.from({ length: slides }, (_, j) => (
+          <span
+            key={j}
+            className={cn(
+              "block flex-1 rounded-full",
+              i === 0 ? "h-1.5 bg-rule-strong" : "h-1 bg-rule",
+            )}
+          />
+        ))}
+      </span>
+      {mark && (
+        <span className="absolute top-1/2 right-0 size-2 -translate-y-1/2 rotate-45 border-[1.5px] border-rule-strong bg-surface-raised" />
       )}
     </span>
   ));
 }
+
+/** A Path stop's steps as nearly every stop has them (18 slides): where we
+ * are, a reading of six slides and its check, another and its check, then
+ * where it happened, the idea's card and reflect. The route alone can't say
+ * a stop's own count (the page reads it from its decks), and every Whole
+ * Story stop measured has this shape or one slide off it. */
+const STOP_STEPS: Array<[number, boolean?]> = [
+  [1],
+  [6],
+  [1, true],
+  [6],
+  [1, true],
+  [1],
+  [1],
+  [1],
+];
+
+/** The parts list as a stop opens it: where we are (one line, its one
+ * part, the one being read), a reading (two lines, four parts), its check
+ * (one line, one part), the next reading; the widths of each line. */
+const STOP_PARTS: Array<[string[], string[]]> = [
+  [["w-21"], ["w-24"]],
+  [
+    ["w-48", "w-28"],
+    ["w-24", "w-20", "w-24", "w-18"],
+  ],
+  [["w-14"], ["w-19"]],
+  [
+    ["w-48", "w-12"],
+    ["w-24", "w-23", "w-21", "w-24"],
+  ],
+];
 
 /**
  * FocusCard's frame (focus-card.tsx), drawn for real while its page loads:
@@ -316,6 +368,7 @@ function FocusFrameSkeleton({
   bar,
   aside,
   foot,
+  bleed = false,
   children,
 }: {
   label: string;
@@ -326,6 +379,9 @@ function FocusFrameSkeleton({
   bar: ReactNode;
   aside?: ReactNode;
   foot: ReactNode;
+  /** The top controls float over the lead picture, as they do over a Path
+   * stop's sketch (globals.css, Bleeding lead); in the flow with AI art off. */
+  bleed?: boolean;
   children: ReactNode;
 }) {
   return (
@@ -334,7 +390,13 @@ function FocusFrameSkeleton({
       className="-mx-6 flex min-h-dvh flex-col md:mx-0 md:items-center md:justify-center md:py-6"
     >
       <div className="relative flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised">
-        <div className="relative z-10 shrink-0 px-4 pt-2 pb-2">
+        <div
+          className={cn(
+            "relative z-10 shrink-0 px-4 pt-2 pb-2",
+            bleed &&
+              "absolute inset-x-0 top-0 bg-linear-to-b from-surface-raised/80 via-surface-raised/45 via-70% to-transparent pb-4 [html[data-ai-art=off]_&]:relative [html[data-ai-art=off]_&]:bg-none [html[data-ai-art=off]_&]:pb-2",
+          )}
+        >
           <div className="flex items-center gap-2">
             <Link
               href={leave.href}
@@ -360,7 +422,7 @@ function FocusFrameSkeleton({
         </div>
         <div className="flex min-h-0 flex-1">
           {aside}
-          <div className="min-h-0 min-w-0 flex-1 overflow-hidden">
+          <div className="min-h-0 min-w-0 flex-1 overflow-hidden [container:idea-card/size]">
             {children}
           </div>
         </div>
@@ -396,7 +458,7 @@ export function StopSkeleton({
       }}
       caption={
         <>
-          <SkSpan w="w-28" className="max-sm:hidden" />
+          <SkSpan w="w-24" className="max-sm:hidden" />
           <ChevronRight aria-hidden className="size-3 shrink-0 max-sm:hidden" />
           <SkSpan w="w-20" />
         </>
@@ -405,54 +467,103 @@ export function StopSkeleton({
         <>
           <ListOrdered
             aria-hidden
-            className="mx-3 size-5 shrink-0 text-ink-muted lg:hidden"
+            className="mr-5 size-5 shrink-0 text-ink-muted lg:hidden"
           />
           <SkSpan w="w-19" className="max-sm:hidden" />
         </>
       }
-      bar={<SkSegments count={19} marks={[6, 13]} />}
+      bar={<SkSegments steps={STOP_STEPS} />}
+      bleed
       aside={
-        <div className="hidden w-64 shrink-0 flex-col border-r border-rule pt-1 pr-1 pl-5 mask-b-from-80% lg:flex">
-          <p className={cn(KICKER, "flex h-10 items-center")}>
-            In the order it is told
-          </p>
-          {[
-            [2, ["w-24", "w-20", "w-24", "w-18"]],
-            [1, ["w-17"]],
-            [2, ["w-24", "w-23", "w-21"]],
-          ].map(([lines, items], g) => (
-            <div key={g} className="mt-3 space-y-1 pr-3">
-              {Array.from({ length: lines as number }, (_, i) => (
-                <SkSpan key={i} w={i ? "w-1/2" : "w-11/12"} className="pl-2" />
-              ))}
-              {(items as string[]).map((w, i) => (
-                <div key={i} className="flex h-8 items-center gap-2 pl-2">
-                  <span className="size-2.5 shrink-0 rounded-full border border-ink-faint" />
-                  <SkSpan w={w} />
+        // stop-parts.tsx StopPartsAside, open, under the floating controls
+        <div className="hidden w-64 shrink-0 flex-col border-r border-rule pt-[calc(var(--space-8)+var(--space-1))] mask-b-from-80% lg:flex [html[data-ai-art=off]_&]:pt-0">
+          <div className="flex shrink-0 items-center gap-1 pt-3 pr-1 pl-5">
+            <p className={cn(KICKER, "flex-1")}>In the order it is told</p>
+            <span
+              aria-hidden
+              className="grid size-10 shrink-0 place-items-center text-ink-muted"
+            >
+              <PanelLeftClose className="size-4" />
+            </span>
+          </div>
+          <div className="space-y-4 px-3 pt-2">
+            {STOP_PARTS.map(([lines, items], g) => (
+              <div key={g}>
+                <div className="px-2 py-0.5">
+                  {lines.map((w, i) => (
+                    <SkSpan key={i} w={w} />
+                  ))}
                 </div>
-              ))}
-            </div>
-          ))}
+                <div className="mt-1 space-y-0.5">
+                  {items.map((w, i) => (
+                    <div
+                      key={i}
+                      className={cn(
+                        "flex min-h-9 items-center gap-2 rounded-r-md border-l-3 px-2",
+                        g === 0
+                          ? "border-ink bg-surface-sunken"
+                          : "border-transparent",
+                      )}
+                    >
+                      <span className="grid size-3.5 shrink-0 place-items-center">
+                        <span
+                          className={cn(
+                            g === 0
+                              ? "size-1.5 rounded-full bg-ink"
+                              : g === 2
+                                ? // a check's questions: a small diamond
+                                  "size-2 rotate-45 border border-ink-faint"
+                                : "size-2.5 rounded-full border border-ink-faint",
+                          )}
+                        />
+                      </span>
+                      <SkSpan w={w} />
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       }
       foot={
-        <>
-          <SkSpan w="w-30" />
-          <div className="absolute left-1/2 flex -translate-x-1/2 items-center gap-3">
-            <SkCircle size={38} />
-            <SkBlock className="h-3 w-4.5 rounded-sm" />
-          </div>
+        // session-steps.tsx's foot: the stop's line, the narrator's
+        // controls (back and on a part from 640) and the sound levels, then
+        // Continue, an arrow alone on a phone
+        <div className="grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
+          <SkSpan w="w-30 sm:w-46" />
+          <span className="flex items-center gap-1.5 justify-self-center">
+            <ChevronLeft
+              aria-hidden
+              className="mx-2.5 size-4 text-ink-faint max-sm:hidden"
+            />
+            <SkCircle size={36} />
+            <ChevronRight
+              aria-hidden
+              className="mx-2.5 size-4 text-ink-faint max-sm:hidden"
+            />
+            <span className="grid size-9 place-items-center">
+              <SkBlock className="h-3 w-4.5 rounded-sm" />
+            </span>
+          </span>
           <span
             aria-hidden
-            className={cn(SK_GO, "ml-auto h-11 w-11 rounded-pill md:w-46")}
+            className={cn(
+              SK_GO,
+              "h-11 w-11 justify-self-end rounded-pill sm:w-46",
+            )}
           />
-        </>
+        </div>
       }
     >
-      <SkScene className="h-32 md:h-64" />
+      {/* the stop's sketch, bleeding up under the controls */}
+      <div className="relative aspect-[16/9] max-h-[min(25rem,45cqh)] w-full overflow-hidden [html[data-ai-art=off]_&]:hidden">
+        <span className="absolute inset-0 bg-ink/[0.035] mask-b-from-50%" />
+        <SkScene className="absolute inset-0 h-full" />
+      </div>
       <div className="px-5 md:px-8">
         <SkSpan w="w-50" size="title" className="mt-3 justify-center" />
-        <div className="relative mt-4">
+        <div className="relative mt-1.5">
           <span
             aria-hidden
             className={cn(SK, "absolute top-1 left-2 h-20 w-16 rounded-sm")}
@@ -469,13 +580,19 @@ export function StopSkeleton({
             />
           ))}
         </div>
-        <div className="mt-6 border-t border-rule pt-4">
-          <SkSpan w="w-48" size="kicker" />
-          {["w-[96%]", "w-[99%]", "w-[92%]", "w-[97%]", "w-[90%]"].map(
-            (w, i) => (
-              <SkSpan key={i} w={w} size="body" />
-            ),
-          )}
+        <div className="mt-5 border-t border-rule pt-4">
+          <SkSpan w="w-48" size="kicker" className="mb-2.5" />
+          {[
+            "w-[96%]",
+            "w-[99%]",
+            "w-[92%]",
+            "w-[97%]",
+            "w-[90%]",
+            "w-[95%]",
+            "w-[93%]",
+          ].map((w, i) => (
+            <SkSpan key={i} w={w} size="body" />
+          ))}
         </div>
       </div>
     </FocusFrameSkeleton>
@@ -514,8 +631,26 @@ export function IdeaSkeleton({
           <SkSpan w="w-16" />
         </>
       }
-      status={<SkSpan w="w-14" className="max-sm:hidden" />}
-      bar={<SkSegments count={11} shortFrom={7} />}
+      status={
+        // the sources (sources-sheet.tsx: the icon alone on a phone) and
+        // where in the idea
+        <>
+          <span className="inline-flex min-h-11 shrink-0 items-center gap-1.5 text-ink-muted">
+            <Library aria-hidden className="size-3.5 max-sm:size-4" />
+            <SkSpan w="w-14" className="max-sm:hidden" />
+          </span>
+          {/* empty on a phone, but its gap stays, as the page's does */}
+          <span className="shrink-0">
+            <SkSpan w="w-12" className="max-sm:hidden" />
+          </span>
+        </>
+      }
+      bar={
+        <SkSegments
+          steps={Array.from({ length: 11 }, () => [1])}
+          shortFrom={7}
+        />
+      }
       foot={
         <span
           aria-hidden
@@ -523,7 +658,7 @@ export function IdeaSkeleton({
         />
       }
     >
-      <div className="flex flex-col items-center px-5 pt-5 md:px-8 md:pt-6">
+      <div className="flex flex-col items-center px-5 pt-3 md:px-8 md:pt-5">
         <SkSpan w="w-40" size="kicker" />
         <div className="mt-1 flex w-full flex-col items-center">
           {["w-56", "w-66", "w-58"].map((w, i) => (
@@ -599,7 +734,7 @@ function BoardMedallion({
       </span>
       {tag && (
         <span
-          className="absolute top-[calc(var(--s)/2+4px)] left-0 grid h-5 -translate-x-1/2 place-items-center rounded-sm bg-surface-raised md:top-[calc(var(--ds)/2+4px)]"
+          className="absolute z-2 top-[calc(var(--s)/2+4px)] left-0 grid h-5 -translate-x-1/2 place-items-center rounded-sm bg-surface-raised md:top-[calc(var(--ds)/2+4px)]"
           style={{ width: tag }}
         >
           <span className={cn(SK, "block h-2 w-[70%] rounded-sm")} />
@@ -667,7 +802,7 @@ export function BoardSkeleton({ label = "the path" }: { label?: string }) {
           aria-hidden
           className="absolute top-[44%] left-1/2 size-px overflow-visible fill-none"
         >
-          {["M50 -30Q130 -78 215 -26", "M98 -36Q310 -145 600 -6"].map(
+          {["M50 -30Q130 -78 215 -26", "M98 -36Q360 -150 640 0L1000 193"].map(
             (d, i) => (
               <g key={d} className={i ? "max-md:hidden" : "md:hidden"}>
                 <path d={d} className="stroke-rule-strong" strokeWidth={20} />
@@ -688,52 +823,79 @@ export function BoardSkeleton({ label = "the path" }: { label?: string }) {
           ring={7}
           className="z-1"
         />
-        <div className="absolute top-[57.8%] left-1/2 h-37 w-[min(21.3rem,calc(100%-3rem))] -translate-x-1/2 rounded-md border border-rule bg-page px-5 pt-3.5 shadow-raised md:top-[62.5%] md:h-39 md:pt-4">
-          <SkSpan w="w-41" className="justify-center" />
-          <SkSpan w="w-49" size="title" className="mt-1 justify-center" />
-          <div className="mt-2 flex items-center gap-2.5 border-t border-rule pt-2">
-            <SkCircle size={55} />
-            <div className="min-w-0 flex-1">
-              <SkSpan w="w-[44%]" />
-              <SkSpan w="w-[94%]" />
-            </div>
-            <SkCircle size={43} />
+        {/* the stop's card: on passport paper in both themes, as
+            path-journey.tsx draws it, its stamp and Play side by side */}
+        <div
+          data-theme="parchment"
+          className="absolute top-[57.8%] left-1/2 w-[min(21.3rem,calc(100%-2rem))] -translate-x-1/2 rounded-md border border-rule bg-(--paper) px-5 pt-2.5 pb-2 shadow-raised md:top-[62.5%]"
+          style={{ "--paper": PAPER } as CSSProperties}
+        >
+          <SkSpan w="w-41" size="kicker" className="justify-center" />
+          <span
+            aria-hidden
+            className="mt-1 flex h-[1lh] items-center justify-center font-read text-2xl leading-tight sm:text-3xl"
+          >
+            <span className={cn(SK, "block h-[0.62em] w-49 rounded-sm")} />
+          </span>
+          <div className="mx-auto mt-2 flex w-fit items-center gap-3 border-t border-rule pt-2">
+            <span className="flex items-center gap-2">
+              <SkCircle size={56} />
+              <span>
+                <SkSpan w="w-20" />
+                <SkSpan w="w-44" />
+              </span>
+            </span>
+            <SkCircle size={44} />
           </div>
         </div>
       </div>
-      <div className="relative -mx-6 h-36 shrink-0 bg-page md:-mx-12">
-        <div className="mx-auto flex max-w-3xl items-center justify-between px-4 pt-4">
+      {/* path-journey.tsx's foot: the open stop's dot in the middle, the
+          next ones to its right, an arrow each side; Walk the path under */}
+      <div className="relative -mx-6 shrink-0 border-t border-rule bg-surface-raised px-4 py-4 sm:px-6 md:-mx-12">
+        <div className="mx-auto flex max-w-3xl items-center gap-3">
           {[ChevronLeft, ChevronRight].map((Icon, i) => (
             <span
               key={i}
               aria-hidden
               className={cn(
-                "grid size-10 place-items-center rounded-full border border-rule-strong text-ink-faint",
+                "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong text-ink-faint",
                 i ? "order-3" : "order-1",
               )}
             >
-              <Icon className="size-4.5" />
+              <Icon className="size-5" />
             </span>
           ))}
-          <span className="order-2 flex items-center gap-1.5">
-            <span className={cn(SK_GO, "size-8.5 rounded-full")} />
-            {[0, 1, 2, 3].map((i) => (
-              <SkCircle
-                key={i}
-                size={26}
-                className={cn(i > 1 && "max-md:hidden")}
-              />
-            ))}
-            <SkCircle size={26} className="ml-4" />
+          <span className="order-2 grid min-w-0 flex-1 grid-cols-[1fr_auto_1fr] items-center gap-1 py-1.5 sm:gap-1.5">
+            <span />
+            <span
+              className={cn(
+                SK_GO,
+                "mx-1 size-6 scale-125 rounded-full sm:size-7",
+              )}
+            />
+            <span className="flex items-center gap-1 sm:gap-1.5">
+              {[0, 1, 2, 3, 4].map((i) => (
+                <Fragment key={i}>
+                  {i === 4 && (
+                    <span className="px-0.5 font-ui text-xs text-ink-faint">
+                      …
+                    </span>
+                  )}
+                  <span
+                    className={cn(
+                      SK,
+                      "block size-6 shrink-0 rounded-full sm:size-7",
+                      (i === 2 || i === 3) && "max-sm:hidden",
+                    )}
+                  />
+                </Fragment>
+              ))}
+            </span>
           </span>
         </div>
-        <span
-          aria-hidden
-          className={cn(
-            SK_GO,
-            "absolute top-18 left-1/2 h-14 w-50 -translate-x-1/2 rounded-pill",
-          )}
-        />
+        <div className="mt-4 flex justify-center">
+          <span aria-hidden className={cn(SK_GO, "h-14 w-50 rounded-pill")} />
+        </div>
       </div>
     </Skeleton>
   );
