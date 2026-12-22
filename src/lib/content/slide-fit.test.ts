@@ -14,8 +14,9 @@ import { stepReadings, stopScript } from "./stop-narration";
 /**
  * slide-art-fit (Rob, 2026-12-22: "describe the painting and HOW IT RELATES
  * TO THE SLIDE"): every picture on a Whole Story deck card has a line in
- * content/art/slide-fit.json saying how it bears on that card, for
- * slide-art-narration to build on. The deck's pictures are worked out as the
+ * content/art/slide-fit.json saying how it bears on that card, as has each
+ * stop's opening sketch and picture (stop/where), for slide-art-narration to
+ * build on. The deck's pictures are worked out as the
  * page lays them out: a card's own art (the idea's medallion on its first
  * card), else a reading's chapter picture, once a deck.
  */
@@ -29,6 +30,9 @@ function deckPictures() {
   const out: { key: string; src: string }[] = [];
   for (const s of [...p.sessions, ...(p.sideStops ?? [])]) {
     const { session } = findSession(s.id)!;
+    // the opening's lead: the stop's sketch, or its openly licensed picture
+    for (const art of [session.sketch, session.picture])
+      if (art?.src) out.push({ key: `${s.id}/where`, src: art.src });
     const ideas = session.ideaViews;
     const script = stopScript({
       path: PATH,

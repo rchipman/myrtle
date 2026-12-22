@@ -54,6 +54,15 @@ for (const stop of stops) {
         )
         .map((v) => {
           const fig = v.closest("figure");
+          // an artwork with a nudity swap carries both credits, each in the
+          // branch its picture sits in
+          const branch = v.closest("[data-art-nude], [data-art-swap]");
+          const which = branch?.hasAttribute("data-art-swap")
+            ? "[data-art-swap]"
+            : "[data-art-nude]";
+          const caption =
+            fig?.querySelector(`figcaption ${which}`) ??
+            fig?.querySelector("figcaption");
           // a resized picture is /_next/image?url=<file>; the file is what we name
           const u = new URL(v.getAttribute("src") ?? "", location.href);
           const file =
@@ -61,7 +70,7 @@ for (const stop of stops) {
           return {
             src: new URL(file ?? "", location.href).pathname,
             alt: v.getAttribute("alt") ?? "",
-            credit: clean(fig?.querySelector("figcaption")?.textContent),
+            credit: clean(caption?.textContent),
           };
         });
     const out = [];
@@ -97,6 +106,22 @@ for (const stop of stops) {
     }
     return out;
   });
+  // the opening's lead (the stop's sketch, or its openly licensed picture
+  // with AI art off) sits above the steps, outside them: taken from the path
+  const session = [...path.sessions, ...(path.sideStops ?? [])].find(
+    (x) => x.id === stop,
+  );
+  for (const art of [session.sketch, session.picture])
+    if (art?.src)
+      result.push({
+        stop,
+        step: "where",
+        slide: "Where we are",
+        text: session.recap,
+        src: art.src,
+        alt: art.alt ?? "",
+        credit: [art.title, art.credit].filter(Boolean).join(". "),
+      });
   for (const r of rows) result.push({ stop, ...r });
   console.log(`${stop}: ${rows.length} pictures`);
 }

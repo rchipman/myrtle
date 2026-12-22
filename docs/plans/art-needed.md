@@ -604,3 +604,4 @@ Slots in content/deep-dives/abraham.json, shown as hatched placeholders until fi
 - legacy-father-of-many.art: old Abraham outside his tent at night under the stars, from behind (Batch sketch)
 - legacy-father-of-many.inserts.0: Isaac and Ishmael at the mouth of the cave, heads bowed (Batch sketch)
 - sound-widget.moods: a painted medallion for each of the 11 music moods in data/audio/moods.json (tender, peace, wonder, journey, conflict, dread, grief, night, holy, joy, court), for the corner sound widget's now-playing medallion and mood chips; a music glyph stands in (Batch sketch)
+- whole-story exiles-in-babylon sketch (/art/paths/sketch/exiles-in-babylon.webp): redraw with all three friends, Shadrach, Meshach and Abednego, standing before the golden statue (Dan 3:12); today it shows two (slide-art-fit, 2026-12-22) (Batch sketch)
