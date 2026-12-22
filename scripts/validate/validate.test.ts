@@ -41,7 +41,7 @@ const BOOK = {
   },
   storyPlace: "conquest-judges",
   readingMinutes: 10,
-  arcs: [{ id: "one", title: "One", range: "Ruth 1" }],
+  arcs: [{ id: "one", title: "One", range: "Ruth 1", when: -1100 }],
   tags: { passages: ["Ruth 1"] },
   status: "draft",
 };
@@ -1467,6 +1467,21 @@ describe("content validator", () => {
         },
       }).join(),
     ).toMatch(/outside Ruth/);
+  });
+  it("dates every part on an era's timeline", () => {
+    const errs = (arcs: object[]) =>
+      run({ "books/ruth/book.json": { ...BOOK, arcs } }).join("\n");
+    expect(errs([{ id: "one", title: "One", range: "Ruth 1" }])).toMatch(
+      /arcs\.0\.when: a part on its era's timeline needs a when/,
+    );
+    expect(
+      errs([{ id: "one", title: "One", range: "Ruth 1", when: -600 }]),
+    ).toMatch(/-600 is far outside its era/);
+    expect(
+      errs([
+        { id: "one", title: "One", range: "Ruth 1", when: -1100, story: true },
+      ]),
+    ).toMatch(/story book's parts are on the timeline already/);
   });
   it("style-lints prose", () => {
     const long = Array.from({ length: 95 }, () => "word").join(" ") + ".";

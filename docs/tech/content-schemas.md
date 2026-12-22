@@ -22,7 +22,13 @@ The main shapes:
   `claims`, `tags`, a `status` and an optional `sheet`.
 - `content/books/<book>/`: `book.json`, then `ideas/`, `quizzes/`, `chapters/`
   (chapter quizzes), `map.json` (the book's events on the Atlas) and
-  `reception.json` (Through the ages).
+  `reception.json` (Through the ages). A book's `arcs` are its parts, each
+  set in the book's `storyPlace` era or its own `era`. An era page's How it
+  unfolds takes every part of the story books (law, history, the gospels and
+  Acts) and the parts marked `story: true` (a prophet's part that narrates
+  the era's events), sorted by each part's `when`, a year
+  (`src/lib/content/era-timeline.ts`); validate requires `when` on every part
+  on a dated era's timeline.
 - `content/paths/`, `journeys/`, `deep-dives/`: the Path engine's sessions, the
   Atlas routes and the long essays.
 - `content/journey/stations.json` and `awards.json`: the rules the progress

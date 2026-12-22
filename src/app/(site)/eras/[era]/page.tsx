@@ -365,7 +365,7 @@ export default async function EraDoorPage({
                   ? "The prophets who spoke to these kings and their people."
                   : door.voices.every((v) => v.genre === "letters")
                     ? "The letters written to the first churches."
-                    : "Other books from these years, heard beside the story."}
+                    : "The books of these years beyond the histories, each in its own voice."}
               </p>
               <ul className="mt-(--space-2) divide-y divide-rule border-y border-rule">
                 {door.voices.map((v) => {

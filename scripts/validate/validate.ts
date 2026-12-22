@@ -53,7 +53,8 @@ import {
 import { siteTarget } from "../../src/lib/content/targets";
 import { emphasisBalanced, emphasisPhrases } from "../../src/lib/emphasis";
 import { sessionStatus } from "../../src/lib/progress/path";
-import { ERAS } from "../../src/lib/story";
+import { ERAS, ERA_YEARS, type EraId } from "../../src/lib/story";
+import { onTimeline, storyBook } from "../../src/lib/content/era-timeline";
 import { checkCues } from "./cues";
 import { checkPicture, namesOnlyLicence } from "./pictures";
 import { checkSpeech } from "./speech";
@@ -585,6 +586,30 @@ export function validate(
           b.file,
           `arcs[${i}].era`,
           `unknown era "${a.era}" (see src/lib/story.ts)`,
+        );
+      // an era's timeline sorts by `when` (era-timeline-prophets)
+      const years = ERA_YEARS[(a.era ?? b.storyPlace) as EraId];
+      if (a.story && storyBook(b.osis))
+        err(
+          b.file,
+          `arcs.${i}.story`,
+          "a story book's parts are on the timeline already: drop story",
+        );
+      if (years && onTimeline(b.osis, a) && a.when === undefined)
+        err(
+          b.file,
+          `arcs.${i}.when`,
+          "a part on its era's timeline needs a when (the year, BC negative)",
+        );
+      if (
+        years &&
+        a.when !== undefined &&
+        (a.when < years[0] - 100 || a.when > years[1] + 100)
+      )
+        err(
+          b.file,
+          `arcs.${i}.when`,
+          `${a.when} is far outside its era (${years[0]} to ${years[1]})`,
         );
       if (arcIds.has(a.id))
         err(b.file, `arcs.${i}.id`, `duplicate arc id "${a.id}"`);

@@ -17,6 +17,7 @@ import { ideaPageArt } from "@/lib/idea-art";
 import { bookArt } from "@/lib/book-art";
 import { isVisible } from "@/lib/content/load";
 import { canonGenre } from "@/lib/content/read";
+import { byWhen, onTimeline, storyBook } from "@/lib/content/era-timeline";
 import {
   getContent,
   sourcesById,
@@ -185,22 +186,34 @@ export function eraDoor(era: EraId) {
       href: `/glossary/${glossaryKey("place", p.id)}`,
     }));
 
-  // the story in order: the history books' parts set in it (Kings, say),
-  // with the other books (the prophets) as the voices heard along the way
-  const told = (p: (typeof parts)[number]) =>
-    ["law", "history", "gospels-acts"].includes(canonGenre(p.book.osis));
-  const story = parts.filter(told).map(({ book, arc, ideas }) => ({
-    id: `${book.id}-${arc.id}`,
-    title: arc.title,
-    summary: arc.summary,
-    book: book.title,
-    range: formatRef(arc.range),
-    // the part's first picture, for its medallion on the timeline
-    image: ideas
-      .map((i) => ideaPageArt(book.id, i.id).find((s) => s.image)?.image)
-      .find(Boolean),
-    href: `/read/${book.id}#arc-${arc.id}`,
-  }));
+  // the story in time order: the history books' parts set in it (Kings,
+  // say) and the prophets' parts that narrate its events (Jeremiah's
+  // siege); the other books are the voices heard along the way
+  const told = (p: (typeof parts)[number]) => storyBook(p.book.osis);
+  const timeline = byWhen(
+    parts.filter((p) => onTimeline(p.book.osis, p.arc)),
+    (p) => p.arc.when,
+  );
+  const story = timeline.map(({ book, arc, ideas }) => {
+    const pics = ideas.flatMap(
+      (i) => ideaPageArt(book.id, i.id).find((s) => s.image)?.image ?? [],
+    );
+    // a prophet's book is in The voices too, with its own picture: the
+    // timeline row takes another where the part has one
+    const voice = storyBook(book.osis)
+      ? undefined
+      : decks.find((d) => d.id === book.id)?.art?.src;
+    return {
+      id: `${book.id}-${arc.id}`,
+      title: arc.title,
+      summary: arc.summary,
+      book: book.title,
+      range: formatRef(arc.range),
+      // the part's first picture, for its medallion on the timeline
+      image: pics.find((p) => p.src !== voice) ?? pics[0],
+      href: `/read/${book.id}#arc-${arc.id}`,
+    };
+  });
   const voices = books.filter(
     (b) => !parts.some((p) => p.book.id === b.id && told(p)),
   );

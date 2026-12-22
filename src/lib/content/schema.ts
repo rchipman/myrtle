@@ -360,6 +360,12 @@ export const Book = z.object({
       /** Story-ribbon era when it differs from the book's storyPlace
        * (Genesis moves from Creation to the Patriarchs). */
       era: z.string().optional(),
+      /** A prophet's or writing's part that narrates events of its era, so
+       * it joins the era's timeline beside the story books (era-timeline). */
+      story: z.boolean().optional(),
+      /** The year (BC negative) the part's events centre on, ordering an
+       * era's timeline; every part on a dated era's timeline has one. */
+      when: z.number().int().optional(),
     }),
   ),
   tags: Tags.default(Tags.parse({})),
