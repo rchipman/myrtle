@@ -2634,6 +2634,12 @@ html[data-ai-art="off"] .atlas-sketches {
 ::highlight(follow-word) {
   background-color: color-mix(in oklab, var(--speech) 30%, transparent);
 }
+/* where the word light just left, for one frame: an outline no one sees,
+ * so Safari paints the place afresh and the old word's light goes
+ * (src/lib/word-light.ts; word-light-drop-cap-stuck) */
+[data-word-repaint] {
+  outline: 1px solid transparent;
+}
 [data-said] [data-v][data-now] {
   background-color: color-mix(in oklab, var(--surface-sunken) 70%, transparent);
   box-decoration-break: clone;

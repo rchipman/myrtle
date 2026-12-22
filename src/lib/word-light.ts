@@ -1,0 +1,47 @@
+/**
+ * The word light: one CSS Custom Highlight per name, replaced word by word
+ * (the Path's narrator, stop-narrator.tsx; the reader's read-along).
+ *
+ * Safari on iPhone can leave the old word painted when the light moves on
+ * (word-light-drop-cap-stuck, Rob 2026-12-22: the drop cap and the title's
+ * last word stayed lit while the voice read on): WebKit doesn't always
+ * repaint the place a highlight leaves, worst from a floated drop cap or
+ * another block. So each time the light moves, the elements the old word sat
+ * in are marked data-word-repaint for one frame, which changes their outline
+ * (globals.css, invisible) and makes the browser paint them afresh.
+ */
+
+const shown = new Map<string, Range>();
+
+/** Lights `range` under `name`, or nothing; clears the old word's paint. */
+export function setWordLight(name: string, range?: Range, priority = 0) {
+  const old = shown.get(name);
+  if (range) {
+    const h = new Highlight(range);
+    h.priority = priority;
+    CSS.highlights.set(name, h);
+    shown.set(name, range);
+  } else {
+    CSS.highlights.delete(name);
+    shown.delete(name);
+  }
+  if (old && old !== range) repaint(old);
+}
+
+/** The elements a range's ends sit in, each once. */
+export function rangeHosts(range: Range): Element[] {
+  const hosts = new Set<Element>();
+  for (const node of [range.startContainer, range.endContainer]) {
+    const el = node.nodeType === 1 ? (node as Element) : node.parentElement;
+    if (el) hosts.add(el);
+  }
+  return [...hosts];
+}
+
+function repaint(range: Range) {
+  const hosts = rangeHosts(range);
+  for (const el of hosts) el.setAttribute("data-word-repaint", "");
+  requestAnimationFrame(() => {
+    for (const el of hosts) el.removeAttribute("data-word-repaint");
+  });
+}

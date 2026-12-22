@@ -38,6 +38,7 @@ import { NarrationCaption, type Caption } from "./narration-caption";
 import { voice, voiceIfMade } from "./narrator-voice";
 import { useFurtherOpen } from "./session-parts";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
+import { setWordLight } from "@/lib/word-light";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -844,9 +845,7 @@ function unmark() {
     "[data-said][data-now], [data-said] [data-v][data-now]",
   ))
     el.removeAttribute("data-now");
-  if ("highlights" in CSS) {
-    CSS.highlights.delete(WORD);
-  }
+  if ("highlights" in CSS) setWordLight(WORD);
 }
 
 /** The highlight on the word being said (globals.css, the reader's look). */
@@ -855,11 +854,7 @@ const WORD = "follow-word";
 /** Lights one word, or none. Where the browser can't paint highlights the
  * block's wash stands alone. */
 function lightWord(range: Range | undefined) {
-  if (!paints()) return;
-  if (!range) return void CSS.highlights.delete(WORD);
-  const h = new Highlight(range);
-  h.priority = 1;
-  CSS.highlights.set(WORD, h);
+  if (paints()) setWordLight(WORD, range, 1);
 }
 
 const paints = () =>

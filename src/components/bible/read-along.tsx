@@ -83,6 +83,7 @@ import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
 import { mediaUrl, onMediaHost } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
+import { setWordLight } from "@/lib/word-light";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -555,8 +556,7 @@ export function ReadAlong({
 
   const lit = (name: string, range?: Range) => {
     if (paintsBoxes()) return litBoxes(name, range);
-    if (range) CSS.highlights.set(name, new Highlight(range));
-    else CSS.highlights.delete(name);
+    setWordLight(name, range);
   };
 
   function follow(v: number) {
