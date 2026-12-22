@@ -77,7 +77,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 ### Empty and loading states
 
-- **Waiting for a page**: its page type's skeleton (`ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`, myrtle/skeletons.tsx), built from the atoms in myrtle/skeleton.tsx. Pages: every followed link that is still loading, through `NavSkeleton` (myrtle/nav-skeleton.tsx; no route has a loading.tsx, so the page is in its first HTML). Specimen: #skeletons.
+- **Waiting for a page**: its page type's skeleton (`ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`; a Path stop `StopSkeleton`, a key idea `IdeaSkeleton` and the Path board `BoardSkeleton`, each the shape of its page at 390 and 1280; myrtle/skeletons.tsx), built from the atoms in myrtle/skeleton.tsx. Pages: every followed link that is still loading, through `NavSkeleton` (myrtle/nav-skeleton.tsx; no route has a loading.tsx, so the page is in its first HTML). Specimen: #skeletons.
 - **Waiting for the reader's progress**: `Loading` (myrtle/loading.tsx), the one loading line. Pages: /journey and progress panels. Specimen: #small.
 - **Nothing here**: `LostPage` (shell/lost-page.tsx) for a page that is gone; an empty list says so in one muted line with the way to fill it, in the panel it would fill. Pages: 404, empty lists. Specimen: #shell.
 - **The media host is down, blocked or capped**: a picture that won't load becomes the hatched "picture to come" slot, as with AI art off (`img[data-failed]`, from the boot script in lib/media.ts and `MediaFailSoft`, shell/media-fail-soft.tsx); listening rests: controls for audio Myrtle serves itself carry `data-listen` and hide, and `ListeningResting` (myrtle/listening-resting.tsx) says "Listening is resting" in their place, an inset note on a page, words only in a Path step's foot bar. Pages: every page, when the host fails. Specimen: #small.
@@ -265,7 +265,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/sheet-rail.tsx`: `SheetRail`. A sheet's right-hand rail: contents and related links.
 - `myrtle/side-sketch.tsx`: `SideSketch`. A page beside a tall sketch.
 - `myrtle/skeleton.tsx`: `SkLine`, `SkBlock`, `SkCircle`, `SkPill`, `Skeleton`, `SkHeading`, `SkParagraph`, `SkCard`, `SkRow`, `SkVerses`, `SkChoices`. The skeleton atoms.
-- `myrtle/skeletons.tsx`: `ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`. One skeleton per page type.
+- `myrtle/skeletons.tsx`: `ArticleSkeleton`, `IndexSkeleton`, `ChapterSkeleton`, `FlowSkeleton`, `MapSkeleton`, `JourneySkeleton`, `HomeSkeleton`, `StopSkeleton`, `IdeaSkeleton`, `BoardSkeleton`. One skeleton per page type.
 - `myrtle/sound-library.tsx`: `SoundLibrary`. The sounds page's player.
 - `myrtle/sources-browser.tsx`: `SourcesBrowser`. The sources index.
 - `myrtle/sources-list.tsx`: `SourcesList`. The Sources list that ends every page.

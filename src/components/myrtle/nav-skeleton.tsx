@@ -11,11 +11,14 @@ import {
 import { cn } from "@/lib/cn";
 import {
   ArticleSkeleton,
+  BoardSkeleton,
   ChapterSkeleton,
   FlowSkeleton,
+  IdeaSkeleton,
   IndexSkeleton,
   JourneySkeleton,
   MapSkeleton,
+  StopSkeleton,
 } from "./skeletons";
 
 /**
@@ -155,7 +158,8 @@ const ROUTES: [RegExp, () => ReactNode][] = [
   [/^\/journey\/(due|settings)/, () => JOURNEY("list")],
   [/^\/journey(\/|$)/, () => JOURNEY("road")],
   [/^\/path\/test/, () => FLOW("the test")],
-  [/^\/path(\/|$)/, () => FLOW("the path")],
+  [/^\/path\/[^/]+/, () => <StopSkeleton />],
+  [/^\/path\/?$/, () => <BoardSkeleton />],
   [/^\/paths\/[^/]+\/test/, () => FLOW("the test")],
   [
     /^\/paths\/[^/]+/,
@@ -166,6 +170,7 @@ const ROUTES: [RegExp, () => ReactNode][] = [
     ),
   ],
   [/^\/paths\/?$/, () => <IndexSkeleton label="the paths" variant="grid" />],
+  [/^\/read\/[^/]+\/open\/[^/]+/, () => <IdeaSkeleton />],
   [/^\/read\/[^/]+\/open/, () => FLOW("the book")],
   [/^\/read\/[^/]+\/test/, () => FLOW("the test")],
   [/^\/read\/[^/]+/, () => <ArticleSkeleton label="the book" />],
