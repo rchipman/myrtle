@@ -30,11 +30,19 @@ import { applyTranslation, type BibleTranslation } from "@/lib/translation";
 import {
   DEFAULT_PREFS,
   setHardNotes,
+  setAsides,
+  setCaptions,
   setFollowAlong,
+  setHideNudity,
   setMarks,
+  setPictureTalk,
+  useAsides,
+  useCaptions,
   useHardNotes,
   useFollowAlong,
+  useHideNudity,
   useMarks,
+  usePictureTalk,
   type Marks,
 } from "@/lib/prefs";
 import { useTranslation } from "./translation-switch";
@@ -283,7 +291,7 @@ function useThemePreference(): ThemePreference {
  * Settings page shows them in two parts, how the page looks and what it
  * shows (Rob, 2026-12-15: a page with a left nav, not one long scroll).
  */
-type Part = "look" | "text";
+type Part = "look" | "text" | "narration";
 export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
   const show = (p: Part) => !part || part === p;
   const s = useReadingSettings();
@@ -292,6 +300,10 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
   const marks = useMarks();
   const hardNotes = useHardNotes();
   const followAlong = useFollowAlong();
+  const captions = useCaptions();
+  const pictureTalk = usePictureTalk();
+  const asides = useAsides();
+  const hideNudity = useHideNudity();
   const set = updateSettings;
   return (
     <div className="divide-y divide-rule/60">
@@ -436,15 +448,42 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
           onChange={setHardNotes}
         />
       )}
-      {/* path-narration-follow-along (Rob, 2026-12-20: "optional, can be
-          turned off"): on by default; also in a stop's sound menu */}
-      {show("text") && (
-        <Switch
-          label="Follow along"
-          hint="When a Path stop is read aloud, the part being read is marked and kept in view."
-          checked={followAlong}
-          onChange={setFollowAlong}
-        />
+      {/* what a narrated Path stop includes (narration-options, Rob,
+          2026-12-22); path-narration-follow-along: also in a stop's sound
+          menu. Each on by default. */}
+      {show("narration") && (
+        <>
+          <Switch
+            label="Follow along"
+            hint="The part being read is marked and kept in view."
+            checked={followAlong}
+            onChange={setFollowAlong}
+          />
+          <Switch
+            label="Captions"
+            hint="The narrator's own words, over the slide while they are said."
+            checked={captions}
+            onChange={setCaptions}
+          />
+          <Switch
+            label="Pictures described"
+            hint="The narrator tells who made a picture and how it bears on the story, and the picture fills the screen while they do."
+            checked={pictureTalk}
+            onChange={setPictureTalk}
+          />
+          <Switch
+            label="Asides"
+            hint="The world around the story, and the spotlight, read aloud."
+            checked={asides}
+            onChange={setAsides}
+          />
+          <Switch
+            label="Hide artworks with nudity"
+            hint="Historical art that shows the body is swapped for a version that does not."
+            checked={hideNudity}
+            onChange={setHideNudity}
+          />
+        </>
       )}
       {show("look") && (
         <Switch
@@ -490,6 +529,9 @@ export function resetAll() {
   setMarks(DEFAULT_PREFS.marks);
   setHardNotes(DEFAULT_PREFS.hardNotes);
   setFollowAlong(DEFAULT_PREFS.followAlong);
+  setCaptions(DEFAULT_PREFS.captions);
+  setPictureTalk(DEFAULT_PREFS.pictureTalk);
+  setAsides(DEFAULT_PREFS.asides);
 }
 
 /** Live sample in the current settings, so changes are visible even when the sheet covers the page. */

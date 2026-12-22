@@ -226,6 +226,26 @@ describe("follow along targets (path-narration-follow-along)", () => {
     expect(verses(script?.where, "Gen 6:5-6")?.at).toBe("verse:Gen 6:5-6");
   });
 
+  it("marks the world's lines and the spotlight's as asides, so a reader can leave them out (narration-options)", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "abrahams-call",
+      arcEnds: false,
+      last: false,
+      ideas: [],
+    });
+    const world = script?.where.find(
+      (p) => p.kind === "clip" && p.at === "world",
+    );
+    expect(world).toMatchObject({ aside: true });
+    // none of the opening's own words is an aside
+    const recap = script?.where.find(
+      (p) => p.kind === "clip" && p.at === "opening",
+    );
+    expect(recap).not.toMatchObject({ aside: true });
+    for (const p of script?.spotlight ?? [])
+      if (p.kind === "clip") expect(p.aside).toBe(true);
+  });
   it("reads the world around the story where the page shows it: after the bridge in", () => {
     // a stop with a bridge in, so the order against it is checked
     const script = stopScript({

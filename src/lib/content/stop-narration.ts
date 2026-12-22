@@ -102,6 +102,9 @@ export type NarrationPart =
       picture?: string;
       /** That picture's nudity swap, if it has one. */
       pictureSwap?: string;
+      /** An aside (the world, the spotlight): a reader may turn them off
+       * (narration-options). */
+      aside?: true;
       /** Only while this view of the opening shows: its sketch with AI
        * art on ("ai"), its painting with it off ("plain"). */
       view?: "ai" | "plain";
@@ -291,6 +294,8 @@ export function stopScript({
   // led into by a line saying what it is: the path's wordings for its kind
   // in turn, by the stop's place, so no two stops in a row say the same
   // (path-narration-aside-leadins)
+  const asideOf = (p: NarrationPart): NarrationPart =>
+    p.kind === "clip" ? { ...p, aside: true } : p;
   const place = pathStopIds(path).indexOf(stop);
   const aside = (kind: string, parts: NarrationPart[]): NarrationPart[] => {
     if (!parts.length) return parts;
@@ -300,7 +305,7 @@ export function stopScript({
       (k) => m[k]?.text,
       place,
     );
-    return key ? [...clip(key), ...parts] : parts;
+    return (key ? [...clip(key), ...parts] : parts).map(asideOf);
   };
 
   // each slide picture's part (slide-art-narration): said once a stop, just
@@ -441,7 +446,7 @@ export function stopScript({
   script.spotlight.push(
     ...Object.keys(art)
       .filter((src) => !told.has(src))
-      .flatMap((src) => tell([{ step: "spotlight", src }])),
+      .flatMap((src) => tell([{ step: "spotlight", src }]).map(asideOf)),
   );
   for (const step of Object.keys(script)) script[step] = breathe(script[step]);
   return script;

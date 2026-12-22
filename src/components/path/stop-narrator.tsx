@@ -32,7 +32,14 @@ import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
-import { useAiArt, useFollowAlong, useHideNudity } from "@/lib/prefs";
+import {
+  useAiArt,
+  useAsides,
+  useCaptions,
+  useFollowAlong,
+  useHideNudity,
+  usePictureTalk,
+} from "@/lib/prefs";
 import {
   alignWords,
   litAt,
@@ -41,6 +48,7 @@ import {
   type Lit,
 } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
+import { kept } from "@/lib/narration-options";
 import { NarratedPicture } from "./narrated-picture";
 import { voice, voiceIfMade } from "./narrator-voice";
 import { useFurtherOpen } from "./session-parts";
@@ -139,6 +147,10 @@ export function StopNarrator({
   const following = useFollowAlong();
   const aiArt = useAiArt();
   const hideNudity = useHideNudity();
+  // what the narration includes (narration-options)
+  const pictureTalk = usePictureTalk();
+  const asidesOn = useAsides();
+  const captions = useCaptions();
 
   // the invitation into an idea's Go further, and its stop, only while that
   // Go further is on screen (the card earned): until then the step ends
@@ -152,7 +164,9 @@ export function StopNarrator({
           (!p.mode || p.mode === (scholar ? "scholar" : "explorer")) &&
           // the opening's picture as shown: its sketch, or its painting
           // with AI art off (slide-art-narration)
-          (!p.view || p.view === (aiArt === "off" ? "plain" : "ai"))),
+          (!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&
+          // what the reader left out (narration-options)
+          kept(p, { pictureTalk, asides: asidesOn })),
     );
     const hidden = all.findIndex(
       (p) =>
@@ -704,7 +718,7 @@ export function StopNarrator({
   // the narrator's frame, which the slide doesn't show, as a caption over
   // it (narration-captions); the last one kept while the band sinks away
   const frameClip = p?.kind === "clip" && p.caption ? p : undefined;
-  const captionOn = following && heard && !!frameClip;
+  const captionOn = captions && heard && !!frameClip;
   const captionId = frameClip ? `${index}|${saidAt}|${frameClip.src}` : "";
   const [caption, setCaption] = useState<Caption | null>(null);
   if (frameClip && captionOn && caption?.id !== captionId)
@@ -725,7 +739,7 @@ export function StopNarrator({
     aiArt === "off" && /\/art\/(portraits|marks|covers)\//.test(artFile ?? "");
   const artKey = `${captionId}|${take}`;
   const pictureOn =
-    captionOn && !!artFile && !artHidden && closedArt !== artKey;
+    following && heard && !!artFile && !artHidden && closedArt !== artKey;
   const [artSrc, setArtSrc] = useState<string | null>(null);
   if (artFile && pictureOn && artSrc !== artFile) setArtSrc(artFile);
 
@@ -813,7 +827,7 @@ export function StopNarrator({
       <ListeningResting foot />
       <NarratedPicture
         src={artSrc}
-        caption={caption}
+        caption={captions ? caption : null}
         shown={pictureOn}
         playing={playing}
         moved={take}

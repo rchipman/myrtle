@@ -282,6 +282,9 @@ export function JourneyView({
             <SettingsPanel id="reading" title="Reading">
               <ReadingSettingsControls part="text" />
             </SettingsPanel>
+            <SettingsPanel id="narration" title="Narration">
+              <ReadingSettingsControls part="narration" />
+            </SettingsPanel>
             <SettingsPanel id="art" title="Art">
               <ArtSettingsControls />
             </SettingsPanel>
@@ -1041,6 +1044,7 @@ function settingsSections(account: boolean): Array<[string, string]> {
   return [
     ["appearance", "Appearance"],
     ["reading", "Reading"],
+    ["narration", "Narration"],
     ["art", "Art"],
     ["questions", "Questions"],
     ["your-data", "Your progress file"],

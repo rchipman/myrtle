@@ -57,8 +57,25 @@ describe("parsePrefs", () => {
       portrait: null,
       levelSeen: 0,
       followAlong: true,
+      pictureTalk: true,
+      asides: true,
+      captions: true,
+      narrationOptionsSeen: 0,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
+    // the narration's choices are on unless turned off (narration-options)
+    for (const k of ["pictureTalk", "asides", "captions"] as const) {
+      expect(parsePrefs(JSON.stringify({ [k]: false }))[k]).toBe(false);
+      expect(parsePrefs(JSON.stringify({ [k]: "no" }))[k]).toBe(true);
+    }
+    expect(
+      parsePrefs(JSON.stringify({ narrationOptionsSeen: 5 }))
+        .narrationOptionsSeen,
+    ).toBe(5);
+    expect(
+      parsePrefs(JSON.stringify({ narrationOptionsSeen: -1 }))
+        .narrationOptionsSeen,
+    ).toBe(0);
     // follow along is on unless turned off
     expect(parsePrefs(JSON.stringify({ followAlong: false })).followAlong).toBe(
       false,

@@ -81,6 +81,17 @@ export type Prefs = {
    * (Rob, 2026-12-20: "optional, can be turned off"). On by default.
    */
   followAlong: boolean;
+  /**
+   * What a narrated Path stop includes (narration-options, Rob, 2026-12-22):
+   * the pictures described (and shown full screen), the asides (the world
+   * around the story, the spotlight), and the narrator's captions over the
+   * slide. Each on by default.
+   */
+  pictureTalk: boolean;
+  asides: boolean;
+  captions: boolean;
+  /** The reader has been shown these choices at a narrated path (the time). */
+  narrationOptionsSeen: number;
 };
 
 export const AI_ART = ["on", "off"] as const;
@@ -99,6 +110,10 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   portrait: null,
   levelSeen: 0,
   followAlong: true,
+  pictureTalk: true,
+  asides: true,
+  captions: true,
+  narrationOptionsSeen: 0,
 }) as Prefs;
 
 /** Longest name kept; anything longer is cut. */
@@ -167,6 +182,13 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
         ? Math.min(99, Math.floor(o.levelSeen))
         : 0,
     followAlong: o.followAlong !== false,
+    pictureTalk: o.pictureTalk !== false,
+    asides: o.asides !== false,
+    captions: o.captions !== false,
+    narrationOptionsSeen:
+      typeof o.narrationOptionsSeen === "number" && o.narrationOptionsSeen > 0
+        ? o.narrationOptionsSeen
+        : 0,
   };
 }
 
@@ -303,6 +325,27 @@ export function setFollowAlong(v: boolean) {
   write({ ...getPrefs(), followAlong: v });
 }
 
+/** Turns the narrated pictures (their parts and full screen view) on or off. */
+export function setPictureTalk(v: boolean) {
+  write({ ...getPrefs(), pictureTalk: v });
+}
+
+/** Turns the narrated asides (the world, the spotlight) on or off. */
+export function setAsides(v: boolean) {
+  write({ ...getPrefs(), asides: v });
+}
+
+/** Turns the narrator's captions over a slide on or off. */
+export function setCaptions(v: boolean) {
+  write({ ...getPrefs(), captions: v });
+}
+
+/** The reader has seen the narration's choices; it asks no more. */
+export function markNarrationOptionsSeen() {
+  if (getPrefs().narrationOptionsSeen > 0) return;
+  write({ ...getPrefs(), narrationOptionsSeen: Date.now() });
+}
+
 /** Changes how glossary words are marked, at once, on every page. */
 export function setMarks(v: Marks) {
   write({ ...getPrefs(), marks: v });
@@ -362,6 +405,26 @@ export function useMarks(): Marks {
 /** Whether a stop read aloud follows along (true on the server and before hydration). */
 export function useFollowAlong(): boolean {
   return usePrefs()?.followAlong ?? true;
+}
+
+/** Whether narrated pictures are told (true on the server and before hydration). */
+export function usePictureTalk(): boolean {
+  return usePrefs()?.pictureTalk ?? true;
+}
+
+/** Whether narrated asides are read (true on the server and before hydration). */
+export function useAsides(): boolean {
+  return usePrefs()?.asides ?? true;
+}
+
+/** Whether the narrator's captions show (true on the server and before hydration). */
+export function useCaptions(): boolean {
+  return usePrefs()?.captions ?? true;
+}
+
+/** When the reader was shown the narration's choices, 0 if never (and on the server). */
+export function useNarrationOptionsSeen(): number {
+  return usePrefs()?.narrationOptionsSeen ?? 0;
 }
 
 /** The reader's name, or null if not given (and on the server). */
