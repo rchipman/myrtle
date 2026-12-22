@@ -208,6 +208,10 @@ describe("follow along targets (path-narration-follow-along)", () => {
         "Gen 2:8",
       ),
     ).toEqual({ unread: [], unplaced: ["Genesis one"] });
+    // a See it verse read there leaves the idea's card of it silent
+    expect(
+      leadInGaps(["Luke 2:4"], [{ id: "c", quotes: ["Luke 2:4"] }], "Luke 2:4"),
+    ).toEqual({ unread: ["Luke 2:4"], unplaced: [] });
   });
 
   it("gives a lead-in placed in Where its card there", () => {

@@ -49,6 +49,14 @@ describe("narration keys both ways (narration-pipeline-checks)", () => {
     ]);
   });
 
+  it("counts an idea clip with no word timings as lighting nothing", async () => {
+    const { matchedShare } = await import("./narration-keys");
+    expect(matchedShare([], ["In", "the", "beginning"])).toBe(0);
+    expect(matchedShare(["in", "the"], ["In", "the", "beginning"])).toBeCloseTo(
+      2 / 3,
+    );
+  });
+
   it("validate fails on an unplayed clip and warns on a silent card or a word light that can't follow", () => {
     const issues = narrationKeyIssues([
       {

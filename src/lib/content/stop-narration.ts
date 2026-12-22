@@ -439,14 +439,23 @@ export function leadInGaps(
   ideas: ScriptIdea[],
   seeRef?: string,
 ) {
-  const lead = leadIns.flatMap((ref) => parseRef(ref)?.ranges[0] ?? []);
-  const shown = [
-    ...(seeRef ? [seeRef] : []),
-    ...ideas.flatMap((k) => (k.verses?.length ? [] : (k.quotes ?? []))),
-  ];
-  const unread = [...new Set(shown)].filter(
-    (ref) => !ranges([ref]).some((x) => lead.some((l) => overlaps(l, x))),
-  );
+  // each step hears only the lead-ins placed on it (a See it verse read
+  // there leaves an idea's card of the same verse silent)
+  const placed = placeLeadIns(leadIns, ideas, seeRef);
+  const on = (step: string) =>
+    leadIns.flatMap((ref) =>
+      placed.get(ref) === step ? (parseRef(ref)?.ranges[0] ?? []) : [],
+    );
+  const silent = (ref: string, step: string) =>
+    !ranges([ref]).some((x) => on(step).some((l) => overlaps(l, x)));
+  const unread = [
+    ...(seeRef && silent(seeRef, "see-it") ? [seeRef] : []),
+    ...ideas.flatMap((k, i) =>
+      k.verses?.length
+        ? []
+        : (k.quotes ?? []).filter((ref) => silent(ref, `read-${i + 1}`)),
+    ),
+  ].filter((ref, i, all) => all.indexOf(ref) === i);
   const unplaced = leadIns.filter((ref) => !parseRef(ref)?.ranges[0]);
   return { unread, unplaced };
 }

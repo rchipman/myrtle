@@ -116,9 +116,10 @@ export function pathReport(path: string, root = process.cwd()): PathReport {
       const clip = m[key];
       if (!clip || seen.has(key)) continue;
       seen.add(key);
-      const said = timed[key]?.length
-        ? timed[key].map(([from, to]) => clip.text.slice(from, to))
-        : clip.text.split(/\s+/);
+      // no timings: the player lights nothing (stop-narrator.tsx)
+      const said = (timed[key] ?? []).map(([from, to]) =>
+        clip.text.slice(from, to),
+      );
       const matched = matchedShare(said, shownWords(k.body));
       if (matched < MIN_MATCHED)
         wordLight.push({ key, matched: Math.round(matched * 100) / 100 });
