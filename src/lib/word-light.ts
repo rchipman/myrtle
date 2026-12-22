@@ -7,7 +7,7 @@
  * last word stayed lit while the voice read on): WebKit doesn't always
  * repaint the place a highlight leaves, worst from a floated drop cap or
  * another block. So each time the light moves, the elements the old word sat
- * in are marked data-word-repaint for one frame, which changes their outline
+ * in are marked data-word-repaint through a painted frame, which changes their outline
  * (globals.css, invisible) and makes the browser paint them afresh.
  */
 
@@ -41,7 +41,11 @@ export function rangeHosts(range: Range): Element[] {
 function repaint(range: Range) {
   const hosts = rangeHosts(range);
   for (const el of hosts) el.setAttribute("data-word-repaint", "");
-  requestAnimationFrame(() => {
-    for (const el of hosts) el.removeAttribute("data-word-repaint");
-  });
+  // two frames: set outside a frame (a part ending, the reader closing),
+  // one frame could take it off before any paint (Codex, 09382bde)
+  requestAnimationFrame(() =>
+    requestAnimationFrame(() => {
+      for (const el of hosts) el.removeAttribute("data-word-repaint");
+    }),
+  );
 }

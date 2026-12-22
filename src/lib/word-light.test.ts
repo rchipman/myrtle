@@ -50,7 +50,7 @@ describe("setWordLight", () => {
     });
   });
 
-  it("marks where the old word sat for one frame as the light moves on", async () => {
+  it("marks where the old word sat through a painted frame as the light moves on", async () => {
     const { setWordLight } = await import("./word-light");
     const dropcap = new FakeEl();
     const para = new FakeEl();
@@ -59,7 +59,11 @@ describe("setWordLight", () => {
     setWordLight("follow-word", range(text(para)));
     expect(dropcap.attrs.has("data-word-repaint")).toBe(true);
     expect(para.attrs.size).toBe(0);
-    for (const f of frames) f();
+    // it stays through the next frame, so that frame paints it
+    const run = () => frames.splice(0).forEach((f) => f());
+    run();
+    expect(dropcap.attrs.has("data-word-repaint")).toBe(true);
+    run();
     expect(dropcap.attrs.size).toBe(0);
   });
 
