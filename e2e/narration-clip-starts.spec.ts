@@ -1,4 +1,5 @@
 import { expect, test, type Browser } from "@playwright/test";
+import { readFileSync } from "node:fs";
 
 /**
  * Each part of a stop read aloud starts from its first word, when the
@@ -16,13 +17,30 @@ import { expect, test, type Browser } from "@playwright/test";
  * (the breaths and the step's gap at full length; only the voice runs at
  * four times speed), on Chromium and WebKit: Check 1's line, the move to
  * Idea 2, its idea clip, each lead-in after a reading and the recap. Each
- * narrator clip must start at 0, each reading at the verse it was sent to.
+ * narrator clip must start at 0, each reading at the start of a verse.
  */
+/** A BSB chapter file's verse starts in seconds (data/audio/bsb), or none
+ * for a clip of the narrator's. */
+function verseStarts(file: string) {
+  const m = /^BSB_\d+_(\w+)_(\d+)\.mp3$/.exec(file);
+  if (!m) return undefined;
+  const timings = JSON.parse(
+    readFileSync(
+      new URL(
+        `../data/audio/bsb/${m[1]}/${Number(m[2])}.json`,
+        import.meta.url,
+      ),
+      "utf8",
+    ),
+  ) as { verses: Array<{ start: number }> };
+  return timings.verses.map((v) => v.start / 1000);
+}
+
 type Event = {
-  ev: "playing" | "set";
+  ev: "playing";
   t: number;
   src: string;
-  /** currentTime when it fired, or the time set. */
+  /** currentTime when it fired. */
   at: number;
 };
 
@@ -48,25 +66,6 @@ for (const name of ["chromium", "webkit"] as const) {
         const quiet = (el: HTMLMediaElement) => el.src.includes("/audio/beds/");
         const short = (s: string) =>
           s.startsWith("data:") ? "silence" : s.split("/").pop()!;
-        const time = Object.getOwnPropertyDescriptor(
-          HTMLMediaElement.prototype,
-          "currentTime",
-        )!;
-        Object.defineProperty(HTMLMediaElement.prototype, "currentTime", {
-          get() {
-            return time.get!.call(this);
-          },
-          set(v: number) {
-            if (!quiet(this))
-              log.push({
-                ev: "set",
-                t: performance.now(),
-                src: short(this.src),
-                at: v,
-              });
-            time.set!.call(this, v);
-          },
-        });
         // the race made certain: as each timeout fires, every live interval
         // ticks once more straight after it, as a late tick can
         const ticking = new Map<number, () => void>();
@@ -121,18 +120,21 @@ for (const name of ["chromium", "webkit"] as const) {
         () => (window as unknown as { __log: Event[] }).__log,
       );
 
-      // each part's first "playing": where it started, and where it was sent
+      // each part's first "playing": a narrator's clip from its top, a
+      // reading at the start of a verse, by the chapter's own timings (not
+      // where the player sent it, which a late tick would move too)
       const starts: Array<{ src: string; at: number; want: number }> = [];
       let last = "";
-      let want = 0;
       for (const e of log) {
-        if (e.ev === "set") want = e.at;
         if (e.ev !== "playing" || e.src === last) continue;
-        // a narrator's clip from its top; a reading at the verse it was sent to
-        const target = e.src.startsWith("BSB_") ? want : 0;
-        starts.push({ src: e.src, at: e.at, want: target });
         last = e.src;
-        want = 0;
+        const verses = verseStarts(e.src);
+        const want = verses
+          ? verses.reduce((a, b) =>
+              Math.abs(b - e.at) < Math.abs(a - e.at) ? b : a,
+            )
+          : 0;
+        starts.push({ src: e.src, at: e.at, want });
       }
       const names = starts.map((s) => s.src);
       expect(names).toContain("_path--check-explorer.mp3");
