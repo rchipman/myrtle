@@ -55,16 +55,31 @@ describe("setWordLight", () => {
     const dropcap = new FakeEl();
     const para = new FakeEl();
     setWordLight("follow-word", range(text(dropcap)));
+    const run = () => frames.splice(0).forEach((f) => f());
+    run();
+    run();
     expect(dropcap.attrs.size).toBe(0);
     setWordLight("follow-word", range(text(para)));
     expect(dropcap.attrs.has("data-word-repaint")).toBe(true);
-    expect(para.attrs.size).toBe(0);
     // it stays through the next frame, so that frame paints it
-    const run = () => frames.splice(0).forEach((f) => f());
     run();
     expect(dropcap.attrs.has("data-word-repaint")).toBe(true);
     run();
     expect(dropcap.attrs.size).toBe(0);
+  });
+
+  // word-light-glossary-words: a name's chip (a button) is painted afresh
+  // when the light lands on it, and the same word set again marks nothing
+  it("marks where the new word sits, once", async () => {
+    const { setWordLight } = await import("./word-light");
+    const chip = new FakeEl();
+    const r = range(text(chip));
+    setWordLight("follow-word", r);
+    expect(chip.attrs.has("data-word-repaint")).toBe(true);
+    frames.splice(0).forEach((f) => f());
+    frames.splice(0).forEach((f) => f());
+    setWordLight("follow-word", r);
+    expect(chip.attrs.size).toBe(0);
   });
 
   it("marks both ends of a word across elements, and on clearing", async () => {

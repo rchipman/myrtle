@@ -386,6 +386,10 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
  * See src/components/myrtle/then-now-chip.tsx. */
 .then-now-chip {
   display: inline;
+  /* drawn as a word, never as the system's button: on iPhone a native
+   * button's text missed the narrator's word light (word-light-glossary-words) */
+  -webkit-appearance: none;
+  appearance: none;
   padding: 0 0.08em;
   margin: 0 -0.08em;
   border-radius: 3px;
@@ -424,6 +428,10 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
  * it opens the same popover. See src/components/myrtle/mention-chip.tsx. */
 .mention-chip {
   display: inline;
+  /* drawn as a word, never as the system's button: on iPhone a native
+   * button's text missed the narrator's word light (word-light-glossary-words) */
+  -webkit-appearance: none;
+  appearance: none;
   padding: 0 0.08em;
   margin: 0 -0.08em;
   border-radius: 3px;
