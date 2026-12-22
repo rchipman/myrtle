@@ -23,6 +23,10 @@ import { JOURNEY } from "@/lib/story";
 import { useReaderName } from "@/lib/prefs";
 import { cn } from "@/lib/cn";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { useEdgeAware } from "@/components/myrtle/edge-aware";
+
+/** Between the badge and its menu, in px. */
+const MENU_GAP = 8;
 
 /**
  * My Journey on every top bar: the reader's station medallion, traveler title
@@ -47,7 +51,6 @@ export function JourneyBadge({
   const j = useJourney(useJourneyData(data));
   const name = useReaderName();
   const menuId = useId();
-  const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
   const here = path === JOURNEY.href || path.startsWith(`${JOURNEY.href}/`);
@@ -68,29 +71,16 @@ export function JourneyBadge({
   const stroke = band;
   const size = ring - 2 * (stroke + band);
 
-  // Placed under the badge, right edges aligned, kept on screen. Runs on the
-  // click, before the browser opens the popover.
-  function place() {
-    const btn = buttonRef.current;
-    const menu = menuRef.current;
-    if (!btn || !menu) return;
-    const r = btn.getBoundingClientRect();
-    const vw = document.documentElement.clientWidth;
-    // 23rem, so it grows with a larger text size rather than clipping
-    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
-    const w = Math.min(23 * rem, vw - 16);
-    menu.style.width = `${w}px`;
-    menu.style.top = `${Math.round(r.bottom + 8)}px`;
-    menu.style.left = `${Math.round(Math.min(Math.max(8, r.right - w), vw - w - 8))}px`;
-  }
+  // Placed under the badge, right edges aligned, kept on screen: the one
+  // placement (myrtle/edge-aware.tsx). Its width is the class's 23rem, so it
+  // grows with a larger text size rather than clipping.
+  useEdgeAware([menuId], { align: "end", gap: MENU_GAP });
 
   return (
     <>
       <button
-        ref={buttonRef}
         type="button"
         popoverTarget={menuId}
-        onClick={place}
         aria-expanded={open}
         aria-label={
           s
@@ -153,7 +143,7 @@ export function JourneyBadge({
         onToggle={(e) => setOpen(e.newState === "open")}
         className={cn(
           PANEL_FLOATING,
-          // top, right and width are near where place() puts it: under the
+          // top, right and width are near where useEdgeAware puts it: under the
           // header, at the page container's right edge (CONTAINER's gutters).
           // They hold when the page's script hasn't run yet (a slow first
           // load, or a dev server whose scripts were refused), since the

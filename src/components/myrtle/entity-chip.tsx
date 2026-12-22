@@ -15,7 +15,7 @@ import type {
 } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
 import { KIND_LABEL } from "@/lib/entity-kind";
-import { PANEL_FLOATING } from "@/lib/ui";
+import { ChipHoverCard } from "./chip-hover-card";
 
 export type EntityView = {
   id: string;
@@ -59,17 +59,16 @@ export function EntityChip({
   onOpen?: (e: EntityView) => void;
   size?: "sm" | "md";
 }) {
-  const tipId = useId();
   const sheetId = `${useId().replace(/:/g, "")}-sheet`;
   const Icon = KIND_ICON[entity.kind];
   const avatar = size === "sm" ? 20 : 26;
   return (
-    <span className="group relative inline-flex align-middle">
+    <span className="relative inline-flex align-middle">
       <button
         type="button"
-        aria-describedby={tipId}
         onClick={onOpen ? () => onOpen(entity) : undefined}
         popoverTarget={onOpen ? undefined : sheetId}
+        data-hover-card={onOpen ? sheetId : undefined}
         className={cn(
           "inline-flex items-center rounded-full border border-rule bg-surface-raised font-ui text-ink transition-colors hover:border-ink-muted hover:bg-surface-raised",
           size === "sm"
@@ -98,16 +97,10 @@ export function EntityChip({
         )}
         <span className="font-medium">{entity.name}</span>
       </button>
-      <span
-        id={tipId}
-        role="tooltip"
-        className={cn(
-          PANEL_FLOATING,
-          "pointer-events-none invisible absolute bottom-full group-has-[:popover-open]:hidden left-0 z-30 mb-2 w-72 translate-y-1 p-3 font-ui text-sm opacity-0 transition duration-150 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:transition-none",
-        )}
-      >
+      {/* the shared hover card: portaled, kept on screen (popover-portal-edge) */}
+      <ChipHoverCard popId={sheetId}>
         <Preview entity={entity} />
-      </span>
+      </ChipHoverCard>
       {!onOpen && (
         <span
           id={sheetId}

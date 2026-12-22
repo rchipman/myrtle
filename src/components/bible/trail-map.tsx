@@ -17,6 +17,7 @@ import Image from "@/components/myrtle/media-image";
 import { mapStyle, NO_ROUTE, themeColors } from "@/components/atlas/map-style";
 import { Portrait } from "@/components/myrtle/portrait";
 import { PANEL_FLOATING, PANEL_RAISED } from "@/lib/ui";
+import { Floating } from "@/components/myrtle/edge-aware";
 import { cn } from "@/lib/cn";
 
 export type TrailStop = {
@@ -72,8 +73,6 @@ export function TrailMap({
     key: string;
     x: number;
     y: number;
-    w: number;
-    h: number;
   } | null>(null);
   // where the medallion stands once the line has reached this step
   const [landed, setLanded] = useState<{
@@ -269,15 +268,9 @@ export function TrailMap({
       m.on("mousemove", "trail-dots", (e) => {
         const key = e.features?.[0]?.properties?.key;
         m!.getCanvas().style.cursor = "pointer";
-        const c = m!.getContainer();
-        if (key)
-          setHover({
-            key,
-            x: e.point.x,
-            y: e.point.y,
-            w: c.clientWidth,
-            h: c.clientHeight,
-          });
+        // on screen, for the card portaled beside it
+        const c = m!.getContainer().getBoundingClientRect();
+        if (key) setHover({ key, x: c.left + e.point.x, y: c.top + e.point.y });
       });
       m.on("mouseleave", "trail-dots", () => {
         m!.getCanvas().style.cursor = "";
@@ -745,28 +738,24 @@ function DotCard({
   hover,
 }: {
   stops: TrailStop[];
-  hover: { key: string; x: number; y: number; w: number; h: number };
+  hover: { key: string; x: number; y: number };
 }) {
   const here = stops.flatMap((s, i) =>
     s.key === hover.key ? [{ ...s, i }] : [],
   );
   const first = here[0];
   if (!first) return null;
-  const below = hover.y < hover.h / 2;
-  const left = hover.x > hover.w / 2;
+  // into the larger half, 14px off the dot, kept on screen
   return (
-    <div
-      aria-hidden
-      className={cn(
-        PANEL_FLOATING,
-        "pointer-events-none absolute z-20 w-72 p-3 text-left",
-      )}
-      style={{
-        top: below ? hover.y + 14 : undefined,
-        bottom: below ? undefined : hover.h - hover.y + 14,
-        left: left ? undefined : Math.max(8, hover.x - 16),
-        right: left ? Math.max(8, hover.w - hover.x - 16) : undefined,
+    <Floating
+      anchor={{
+        left: hover.x - 16,
+        right: hover.x + 16,
+        top: hover.y - 14,
+        bottom: hover.y + 14,
       }}
+      place={{ side: hover.y < innerHeight / 2 ? "below" : "above", gap: 0 }}
+      className={cn(PANEL_FLOATING, "w-72 p-3 text-left")}
     >
       <div className="flex items-center gap-2.5">
         <Portrait id={first.portrait ?? ""} alt="" size={44} variant="bust" />
@@ -794,6 +783,6 @@ function DotCard({
       <p className="mt-2 type-ui-caption text-ink-muted">
         Click the dot to step there.
       </p>
-    </div>
+    </Floating>
   );
 }

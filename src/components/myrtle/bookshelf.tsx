@@ -34,6 +34,7 @@ import { artBg } from "@/lib/art-bg";
 import { cn } from "@/lib/cn";
 import { Jump, Meter, pickUp } from "./book-progress";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { placeBeside } from "./edge-aware";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
 
@@ -289,15 +290,14 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
   );
 }
 
-/** Gap between the spine and its card, and the least space kept from the screen's edge. */
+/** Gap between the spine and its card. */
 const GAP = 10;
-const EDGE = 8;
 
 /**
  * The quick facts card over a spine. Portaled to <body>, so the shelf's
  * scroller cannot clip it, and placed before paint: centred above the spine,
  * below it when there is no room above, never past the screen's edges
- * (as chip-hover-card.tsx). Escape closes it; scrolling closes it too.
+ * (the one placement, myrtle/edge-aware.tsx). Escape closes it; scrolling closes it too.
  */
 function SpineFacts({
   book: b,
@@ -317,17 +317,11 @@ function SpineFacts({
   useLayoutEffect(() => {
     const el = card.current;
     if (!el) return;
-    const r = anchor.getBoundingClientRect();
-    const w = el.offsetWidth;
-    const h = el.offsetHeight;
-    const vw = document.documentElement.clientWidth;
-    const vh = window.innerHeight;
-    const above = r.top - GAP - h;
-    let top = above >= EDGE ? above : r.bottom + GAP;
-    top = Math.min(Math.max(top, EDGE), Math.max(EDGE, vh - EDGE - h));
-    const left = Math.min(
-      Math.max(r.left + r.width / 2 - w / 2, EDGE),
-      Math.max(EDGE, vw - EDGE - w),
+    const { left, top } = placeBeside(
+      anchor.getBoundingClientRect(),
+      el.offsetWidth,
+      el.offsetHeight,
+      { side: "above", align: "center", gap: GAP, fit: "shift" },
     );
     setAt({ left, top });
   }, [anchor, b]);

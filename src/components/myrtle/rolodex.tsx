@@ -13,6 +13,7 @@ import {
   type ReactNode,
 } from "react";
 import { cn } from "@/lib/cn";
+import { placeBeside, widest } from "./edge-aware";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { CloseButton } from "@/components/myrtle/close-button";
 
@@ -48,6 +49,8 @@ const FAR = [
 ];
 const MID = 52;
 const NEAR = 34;
+/** Between the middle medallion and the picker, in px. */
+const GAP = 12;
 
 /**
  * The book and era pages' line (approved by Rob, 2026-12-12, from
@@ -144,32 +147,20 @@ export function Rolodex({
     const fit = () => {
       const r = mid.current?.getBoundingClientRect();
       if (!r) return;
-      const vw = document.documentElement.clientWidth;
-      const vh = window.innerHeight;
-      const gap = 12;
-      const edge = 8;
-      const width = Math.min(want, vw - edge * 2);
-      const centre = r.left + r.width / 2;
-      const left = Math.min(
-        Math.max(centre - width / 2, edge),
-        vw - width - edge,
-      );
-      const below = vh - r.bottom - gap - edge;
-      const above = r.top - gap - edge;
-      const down = below >= 320 || below >= above;
+      // the one placement (myrtle/edge-aware.tsx), as if 416px tall (the
+      // list scrolls past that); opened above, it hangs from its foot, so a
+      // shorter list still meets the medallion
+      const width = Math.min(want, widest());
+      const p = placeBeside(r, width, 416, { align: "center", gap: GAP });
+      const maxHeight = Math.min(416, p.room);
       setPlace(
-        down
-          ? {
-              left,
-              width,
-              top: r.bottom + gap,
-              maxHeight: Math.min(416, below),
-            }
+        p.at === "below"
+          ? { left: p.left, width, top: p.top, maxHeight }
           : {
-              left,
+              left: p.left,
               width,
-              bottom: vh - r.top + gap,
-              maxHeight: Math.min(416, above),
+              bottom: innerHeight - r.top + GAP,
+              maxHeight,
             },
       );
     };

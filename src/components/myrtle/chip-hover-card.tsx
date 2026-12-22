@@ -12,9 +12,10 @@ import { createPortal } from "react-dom";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
-/** Gap between the chip and its card, and the least space kept from the screen's edge. */
+import { placeBeside, placeIn } from "./edge-aware";
+
+/** Gap between the chip and its card. */
 const GAP = 6;
-const EDGE = 8;
 /** How long the card waits after the pointer leaves, so it can cross the gap. */
 const HIDE_AFTER = 150;
 
@@ -178,7 +179,8 @@ export function ChipHoverCard({
 /**
  * Where the card goes: under the chip's first line, starting at its left
  * edge; above the chip instead when it does not fit below and there is more
- * room above; never past the screen's sides, top or bottom.
+ * room above; never past the screen's sides, top or bottom (the one
+ * placement, myrtle/edge-aware.tsx).
  */
 export function place(
   chip: HTMLElement | null,
@@ -188,33 +190,32 @@ export function place(
   const lines = chip.getClientRects();
   const first = lines[0] ?? chip.getBoundingClientRect();
   const last = lines[lines.length - 1] ?? first;
-  const w = card.offsetWidth;
-  const h = card.offsetHeight;
-  const vw = document.documentElement.clientWidth;
-  const vh = window.innerHeight;
-  return position(
-    { left: first.left, top: first.top, bottom: last.bottom },
-    { w, h },
-    { w: vw, h: vh },
+  const { left, top } = placeBeside(
+    {
+      left: first.left,
+      right: first.right,
+      top: first.top,
+      bottom: last.bottom,
+    },
+    card.offsetWidth,
+    card.offsetHeight,
+    { gap: GAP, fit: "shift" },
   );
+  return { left, top };
 }
 
-/** The placement itself, pure, so it can be tested. */
+/** The placement for a view of w×h, pure, so it can be tested. */
 export function position(
   chip: { left: number; top: number; bottom: number },
   card: { w: number; h: number },
   view: { w: number; h: number },
 ): { left: number; top: number } {
-  const below = chip.bottom + GAP;
-  const above = chip.top - GAP - card.h;
-  const fitsBelow = below + card.h <= view.h - EDGE;
-  const roomAbove = chip.top - EDGE;
-  const roomBelow = view.h - EDGE - chip.bottom;
-  let top = fitsBelow || roomBelow >= roomAbove ? below : above;
-  top = Math.min(Math.max(top, EDGE), Math.max(EDGE, view.h - EDGE - card.h));
-  const left = Math.min(
-    Math.max(chip.left, EDGE),
-    Math.max(EDGE, view.w - EDGE - card.w),
+  const { left, top } = placeIn(
+    { ...chip, right: chip.left },
+    card.w,
+    card.h,
+    { left: 0, top: 0, width: view.w, height: view.h },
+    { gap: GAP, fit: "shift" },
   );
   return { left, top };
 }

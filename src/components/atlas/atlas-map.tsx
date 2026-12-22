@@ -117,6 +117,11 @@ import {
   type BorderFeature,
 } from "@/lib/borders";
 import { PANEL_FLOATING } from "@/lib/ui";
+import { Floating } from "@/components/myrtle/edge-aware";
+
+/** A pin's card: above it, below near the top, 12px clear (popover-portal-edge). */
+const PIN_GAP = 12;
+const PIN_CARD = { side: "above", gap: PIN_GAP } as const;
 import { CloseButton } from "@/components/myrtle/close-button";
 import { creditLine } from "@/lib/credit";
 import { mediaUrl } from "@/lib/media";
@@ -1269,23 +1274,23 @@ export function AtlasMap({
           ?.querySelector("button")
           ?.getBoundingClientRect();
         if (pin) {
-          const box = m.getContainer().getBoundingClientRect();
           const leftward = pin.left > innerWidth - 320;
           setPower({
             name,
             color: tone,
             // the card stands 16px off x: 8px clear of the pin's edge
-            x: leftward ? pin.right - box.left - 8 : pin.left - box.left + 8,
-            y: pin.top - box.top - 16,
+            x: leftward ? pin.right - 8 : pin.left + 8,
+            y: pin.top - 16,
             flip: !leftward,
           });
           return;
         }
+        const box = m.getContainer().getBoundingClientRect();
         setPower({
           name,
           color: tone,
-          x: e.point.x,
-          y: e.point.y,
+          x: box.left + e.point.x,
+          y: box.top + e.point.y,
           // the open detail covers the map's right edge on a wide screen
           flip:
             e.point.x >
@@ -1700,18 +1705,17 @@ export function AtlasMap({
         // cards say who ruled them for everyone. Over a pin it rides on the
         // pin's own card instead (Rob, 2026-12-08: "tack the power onto the
         // location card ... instead of having two cards showing")
-        <div
-          aria-hidden
-          className={cn(
-            PANEL_FLOATING,
-            "pointer-events-none absolute z-20 w-max max-w-64 px-3 py-2",
-          )}
-          style={{
-            top: power.y + 16,
-            ...(power.flip
-              ? { right: `calc(100% - ${power.x - 16}px)` }
-              : { left: power.x + 16 }),
+        // 16px off the pointer (x, y on screen), rightward and below, or
+        // leftward when flipped; kept on screen by the one placement
+        <Floating
+          anchor={{
+            left: power.x + 16,
+            right: power.x - 16,
+            top: power.y - 16,
+            bottom: power.y + 16,
           }}
+          place={{ align: power.flip ? "end" : "start", gap: 0 }}
+          className={cn(PANEL_FLOATING, "w-max max-w-64 px-3 py-2")}
         >
           <p className="flex items-center gap-2 font-reading text-base leading-snug text-ink">
             <span
@@ -1733,7 +1737,7 @@ export function AtlasMap({
             , approximate
             {powers[power.name] && ". Click to read about it."}
           </p>
-        </div>
+        </Floating>
       )}
       {failed && (
         <p className="absolute inset-x-0 top-1/3 z-10 mx-auto max-w-sm rounded-md bg-surface-raised p-4 text-center type-ui-body text-ink-muted shadow-raised">
@@ -2163,12 +2167,11 @@ function Pin({
   onHover: (on: boolean) => void;
   onChoose: () => void;
 }) {
-  /** Where the card opens: below a pin near the top, leftward near the right. */
-  const [at, setAt] = useState({ below: false, left: false });
+  /** The pin its card floats beside. */
+  const [pinEl, setPinEl] = useState<HTMLElement | null>(null);
   const gone = (away && faded) || tucked;
   const show = (el: HTMLElement) => {
-    const r = el.getBoundingClientRect();
-    setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
+    setPinEl(el);
     onHover(true);
   };
   const eras = [
@@ -2240,16 +2243,10 @@ function Pin({
         </span>
       </button>
       {hovered && !chosen && (
-        <div
-          aria-hidden
-          className={cn(
-            cn(
-              PANEL_FLOATING,
-              "pointer-events-none absolute z-10 w-72 p-3 text-left",
-            ),
-            at.below ? "top-full mt-3" : "bottom-full mb-3",
-            at.left ? "right-0" : "-left-2",
-          )}
+        <Floating
+          anchor={pinEl}
+          place={PIN_CARD}
+          className={cn(PANEL_FLOATING, "w-72 p-3 text-left")}
         >
           <div className="flex items-center gap-2.5">
             <Portrait
@@ -2304,7 +2301,7 @@ function Pin({
               </p>
             </div>
           )}
-        </div>
+        </Floating>
       )}
     </div>
   );
@@ -2368,12 +2365,11 @@ function EventPin({
     // a mark with a count rides above single ones, so no number is hidden
     raise(host, hovered ? "30" : chosen ? "20" : (count ?? 0) > 1 ? "10" : "");
   }, [host, hovered, chosen, count]);
-  /** Where the card opens, as for a place: below near the top, leftward near the right. */
-  const [at, setAt] = useState({ below: false, left: false });
+  /** The mark its card floats beside, as for a place. */
+  const [pinEl, setPinEl] = useState<HTMLElement | null>(null);
   if (!shown) return null;
   const show = (el: HTMLElement) => {
-    const r = el.getBoundingClientRect();
-    setAt({ below: r.top < 260, left: r.left > innerWidth - 320 });
+    setPinEl(el);
     setHovered(true);
     onPoint(true);
   };
@@ -2427,16 +2423,10 @@ function EventPin({
         </span>
       </button>
       {hovered && !chosen && (
-        <div
-          aria-hidden
-          className={cn(
-            cn(
-              PANEL_FLOATING,
-              "pointer-events-none absolute z-10 w-72 p-3 text-left",
-            ),
-            at.below ? "top-full mt-3" : "bottom-full mb-3",
-            at.left ? "right-0" : "-left-2",
-          )}
+        <Floating
+          anchor={pinEl}
+          place={PIN_CARD}
+          className={cn(PANEL_FLOATING, "w-72 p-3 text-left")}
         >
           <div className="flex items-center gap-2.5">
             {image ? (
@@ -2484,7 +2474,7 @@ function EventPin({
               </ArtSwap>
             )}
           </p>
-        </div>
+        </Floating>
       )}
     </div>
   );

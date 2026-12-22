@@ -26,9 +26,8 @@ export type PopInfo = {
   note?: string;
 };
 
-/** Gap between the thing and its card, and the least space kept from the screen's edge. */
+/** Gap between the thing and its card. */
 const GAP = 10;
-const EDGE = 8;
 
 /**
  * A card, a spine or a passport that opens its progress when pressed. The
@@ -152,17 +151,14 @@ export function Popover({
   useLayoutEffect(() => {
     const el = card.current;
     if (!el) return;
-    const h = el.offsetHeight;
-    const p = placeBeside(anchor.getBoundingClientRect(), el.offsetWidth, h, {
-      side,
-      align: "center",
-      gap: GAP,
-    });
     // no inner scroll: a card taller than the room is kept on the screen
-    setAt({
-      left: p.left,
-      top: Math.max(EDGE, Math.min(p.top, innerHeight - EDGE - h)),
-    });
+    const p = placeBeside(
+      anchor.getBoundingClientRect(),
+      el.offsetWidth,
+      el.offsetHeight,
+      { side, align: "center", gap: GAP, fit: "shift" },
+    );
+    setAt({ left: p.left, top: p.top });
   }, [anchor, side, children]);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {

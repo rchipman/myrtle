@@ -4,9 +4,10 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { cn } from "@/lib/cn";
 
-/** Gap between a thing and its tip, and the least space kept from the screen's edge. */
+import { placeBeside } from "./edge-aware";
+
+/** Gap between a thing and its tip. */
 const GAP = 8;
-const EDGE = 8;
 
 /**
  * The tooltip's looks, kept from the tooltips it replaced (Rob, 2026-12-13:
@@ -92,16 +93,14 @@ export function TipLayer() {
   useEffect(() => {
     const t = tipEl.current;
     if (!tip || !t) return;
-    const w = t.offsetWidth;
-    const h = t.offsetHeight;
-    const r = tip.rect;
-    const vw = document.documentElement.clientWidth;
-    const left = Math.min(
-      Math.max(EDGE, r.left + r.width / 2 - w / 2),
-      vw - EDGE - w,
-    );
-    const above = r.top - GAP - h;
-    const top = above >= EDGE ? above : r.bottom + GAP;
+    // placed by the one placement (its max-w classes keep it narrower
+    // than the screen)
+    const { left, top } = placeBeside(tip.rect, t.offsetWidth, t.offsetHeight, {
+      side: "above",
+      align: "center",
+      gap: GAP,
+      fit: "shift",
+    });
     setAt({ left, top });
   }, [tip]);
 
@@ -111,8 +110,9 @@ export function TipLayer() {
       ref={tipEl}
       role="tooltip"
       className={cn(
-        "pointer-events-none fixed z-[100] max-w-64 transition-opacity duration-100",
-        tip.text.split("\n").length > 8 && "max-w-96",
+        "pointer-events-none fixed z-[100] max-w-[min(16rem,calc(100vw-1rem))] transition-opacity duration-100",
+        tip.text.split("\n").length > 8 &&
+          "max-w-[min(24rem,calc(100vw-1rem))]",
         TIP_TONES[tip.tone],
         at ? "opacity-100" : "opacity-0",
       )}

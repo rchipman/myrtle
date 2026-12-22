@@ -284,7 +284,7 @@ export function CardCelebration({
             </div>
           </div>
           <div
-            className="pointer-events-none absolute top-full left-1/2 mt-8 -ml-[13rem] w-[26rem] text-center text-on-ink transition-[opacity,transform] duration-500"
+            className="pointer-events-none absolute top-full left-1/2 mt-8 -ml-[min(13rem,calc(50vw-0.75rem))] w-[min(26rem,calc(100vw-1.5rem))] text-center text-on-ink transition-[opacity,transform] duration-500"
             style={{
               opacity: past("caption") && !out ? 1 : 0,
               transform: past("caption") ? "none" : "translateY(6px)",

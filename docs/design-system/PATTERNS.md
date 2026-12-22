@@ -198,7 +198,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/divine-seal.tsx`: `DivineSeal`. The gold ring and flower on God's and Jesus's medallions.
 - `myrtle/draft-badge.tsx`: `DraftBadge`. The one draft mark.
 - `myrtle/drop-cap.tsx`: `DropCapParagraph`, `DropCapInitial`. Plain and illuminated drop caps.
-- `myrtle/edge-aware.tsx`: `EdgeAware`. The one placement for what floats beside its opener.
+- `myrtle/edge-aware.tsx`: `EdgeAware`, `Floating`. The one placement for what floats beside its opener; `Floating` portals a hover card (a map pin's, a trail dot's) and keeps it on screen.
 - `myrtle/entity-chip.tsx`: `EntityChip`, `EntityRow`. A person, place, object or theme chip, alone or in a row.
 - `myrtle/era-marks.tsx`: `EraMark`. Each era's line mark, for the card back's diamond.
 - `myrtle/era-sketch.tsx`: `EraSketch`. An era's faint sketch behind a heading.
