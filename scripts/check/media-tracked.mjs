@@ -21,6 +21,16 @@ export function namedMedia(text) {
   return [...new Set(text.match(MEDIA) ?? [])].map((p) => `public${p}`);
 }
 
+/**
+ * The environment for a git run in `root`, without the GIT_DIR, GIT_INDEX_FILE
+ * and the like a git hook sets: with them, git acts on the hook's repo
+ * whatever the cwd (a test's `git init` once set core.bare on the real one).
+ */
+export const gitEnv = () =>
+  Object.fromEntries(
+    Object.entries(process.env).filter(([k]) => !k.startsWith("GIT_")),
+  );
+
 function files(dir, keep) {
   if (!existsSync(dir)) return [];
   return readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
@@ -40,6 +50,7 @@ export function untrackedMedia(root = process.cwd()) {
       ["ls-files", "-z", "--", "public/art", "public/audio"],
       {
         cwd: root,
+        env: gitEnv(),
         encoding: "utf8",
         maxBuffer: 1 << 28,
       },

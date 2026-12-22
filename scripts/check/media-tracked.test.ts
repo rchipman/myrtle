@@ -3,14 +3,16 @@ import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { namedMedia, untrackedMedia } from "./media-tracked.mjs";
+import { gitEnv, namedMedia, untrackedMedia } from "./media-tracked.mjs";
 
 /** A repo whose shared exclude skips public/art and public/audio, as slim
  * worktrees leave it. */
 function repo() {
   const root = mkdtempSync(join(tmpdir(), "media-tracked-"));
   const git = (...a: string[]) =>
-    execFileSync("git", a, { cwd: root, stdio: "pipe" });
+    // gitEnv: under a git hook (pre-push runs the tests) GIT_DIR names the
+    // real repo, and git would act on it, not this one
+    execFileSync("git", a, { cwd: root, stdio: "pipe", env: gitEnv() });
   git("init", "-q");
   writeFileSync(
     join(root, ".git/info/exclude"),
