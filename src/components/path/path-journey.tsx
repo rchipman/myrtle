@@ -1440,7 +1440,7 @@ function Controls({
     <div
       className={cn(
         "relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6",
-        widget && "pb-20 lg:pb-4",
+        widget && "pb-22 lg:pb-4",
       )}
     >
       <div className="mx-auto flex max-w-3xl items-center gap-3">
