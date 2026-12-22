@@ -119,6 +119,13 @@ export function StopNarrator({
   const [into, setInto] = useState(0);
   const [take, setTake] = useState(0);
   const intoRef = useRef(0);
+  // which part and take intoRef was last written for: a part starts part-way
+  // only from its own place (a pause, then Play), never from a late tick of
+  // the part before it, which can land after that part ended and before the
+  // next one starts (narration-step-start-clipped: a breath's tick seeked the
+  // next clip 1.5 s in)
+  const intoFor = useRef("");
+  const partKey = `${index}|${part}|${take}`;
   // the stop has been played this visit: what it reads may be marked
   const [heard, setHeard] = useState(false);
   const following = useFollowAlong();
@@ -164,18 +171,20 @@ export function StopNarrator({
 
   // paused, the part holds the voice's own place, not the last timeupdate's,
   // so the caption's lit word stays the one heard (narration-captions)
-  const partNow = useRef<NarrationPart | undefined>(undefined);
+  const partNow = useRef<{ p?: NarrationPart; key: string }>({ key: "" });
   useEffect(() => {
-    partNow.current = parts[part];
+    partNow.current = { p: parts[part], key: partKey };
   });
   function hold() {
-    const p = partNow.current;
+    const { p, key } = partNow.current;
     const voiceEl = voiceIfMade();
-    if (voiceEl && p && p.kind !== "pause")
+    if (voiceEl && p && p.kind !== "pause") {
+      intoFor.current = key;
       intoRef.current = Math.max(
         0,
         voiceEl.currentTime * 1000 - (p.kind === "verses" ? p.start : 0),
       );
+    }
     setPlaying(false);
   }
 
@@ -345,7 +354,11 @@ export function StopNarrator({
       const t = window.setTimeout(() => nextStepRef.current(), GAP_MS);
       return () => window.clearTimeout(t);
     }
-    const from = intoRef.current;
+    const from = intoFor.current === partKey ? intoRef.current : 0;
+    const mark = (t: number) => {
+      intoFor.current = partKey;
+      intoRef.current = t;
+    };
     // pause() fires one more timeupdate: a part ends once, never skips the next
     let ended = false;
     const onEnd = () => {
@@ -366,8 +379,9 @@ export function StopNarrator({
       const began = performance.now() - from;
       // the ring moves on a tick; the pause ends on time (a breath is short)
       const id = window.setInterval(() => {
+        if (ended) return;
         const t = performance.now() - began;
-        intoRef.current = t;
+        mark(t);
         setInto(t);
       }, 250);
       const done = window.setTimeout(onEnd, Math.max(0, p.ms - from));
@@ -392,7 +406,7 @@ export function StopNarrator({
       // a late tick after the part ended must not set the next part's start
       if (ended) return;
       const t = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
-      intoRef.current = Math.max(0, t);
+      mark(Math.max(0, t));
       setInto(intoRef.current);
       if (el.currentTime >= stopAt) {
         el.pause();
