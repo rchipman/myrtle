@@ -373,11 +373,22 @@ function FocusFrameSkeleton({
  * the title centred, the opening words around the big first letter, and the
  * foot bar with Play in the middle and Continue at the end.
  */
-export function StopSkeleton({ label = "the stop" }: { label?: string }) {
+export function StopSkeleton({
+  label = "the stop",
+  from,
+}: {
+  label?: string;
+  /** The page being left: the way out turns back to it, as a stop's own
+   * board isn't known until it loads (any path's stop is /path/<stop>). */
+  from?: string;
+}) {
   return (
     <FocusFrameSkeleton
       label={label}
-      leave={{ href: "/path", label: "Leave this step: back to the Path" }}
+      leave={{
+        href: from ?? "/path",
+        label: from ? "Turn back" : "Leave this step: back to the Path",
+      }}
       caption={
         <>
           <SkSpan w="w-28" className="max-sm:hidden" />
@@ -475,18 +486,22 @@ export function StopSkeleton({ label = "the stop" }: { label?: string }) {
 export function IdeaSkeleton({
   label = "the idea",
   book,
+  from,
 }: {
   label?: string;
   /** The book's slug, from the link (/read/<book>/open/...). */
   book?: string;
+  /** The page being left: the way out turns back to it, as the idea's own
+   * close does (useCameFrom). */
+  from?: string;
 }) {
   const name = book && BOOKS.find((b) => bookSlug(b) === book)?.name;
   return (
     <FocusFrameSkeleton
       label={label}
       leave={{
-        href: book ? `/read/${book}` : "/read",
-        label: "Close the idea",
+        href: from ?? (book ? `/read/${book}` : "/read"),
+        label: from ? "Turn back" : "Close the idea",
       }}
       caption={
         <>

@@ -120,9 +120,10 @@ export function useRouter() {
 }
 
 /** A full-screen page (app/(focus)): its skeleton covers the site's header
- * too, as the page will. */
+ * too, as the page will, coming in with the skeleton's own 150ms grace so a
+ * fast load never flashes an empty screen (Codex, a03722d3). */
 const FULL = (node: ReactNode) => (
-  <div className="fixed inset-0 z-50 overflow-hidden bg-page px-6 md:px-12">
+  <div className="fixed inset-0 z-50 animate-[sk-in_0s_150ms_forwards] overflow-hidden bg-page px-6 opacity-0 md:px-12">
     {/* the journey badge in its bar, as the focus layout gives it */}
     <JourneyDataProvider>{node}</JourneyDataProvider>
   </div>
@@ -139,7 +140,10 @@ const JOURNEY = (variant: "road" | "shelf" | "deck" | "marks" | "list") => (
 );
 
 /** Each page type's skeleton, most specific path first; null draws none. */
-const ROUTES: [RegExp, (m: RegExpExecArray) => ReactNode][] = [
+const ROUTES: [
+  RegExp,
+  (m: RegExpExecArray, from: string | undefined) => ReactNode,
+][] = [
   [
     /^\/atlas\/?$/,
     () => (
@@ -167,7 +171,7 @@ const ROUTES: [RegExp, (m: RegExpExecArray) => ReactNode][] = [
   [/^\/journey\/(due|settings)/, () => JOURNEY("list")],
   [/^\/journey(\/|$)/, () => JOURNEY("road")],
   [/^\/path\/test/, () => FLOW("the test")],
-  [/^\/path\/[^/]+/, () => FULL(<StopSkeleton />)],
+  [/^\/path\/[^/]+/, (_, from) => FULL(<StopSkeleton from={from} />)],
   [/^\/path\/?$/, () => FULL(<BoardSkeleton />)],
   [/^\/paths\/[^/]+\/test/, () => FLOW("the test")],
   [
@@ -179,7 +183,10 @@ const ROUTES: [RegExp, (m: RegExpExecArray) => ReactNode][] = [
     ),
   ],
   [/^\/paths\/?$/, () => <IndexSkeleton label="the paths" variant="grid" />],
-  [/^\/read\/([^/]+)\/open\/[^/]+/, (m) => FULL(<IdeaSkeleton book={m[1]} />)],
+  [
+    /^\/read\/([^/]+)\/open\/[^/]+/,
+    (m, from) => FULL(<IdeaSkeleton book={m[1]} from={from} />),
+  ],
   [/^\/read\/[^/]+\/open/, () => FLOW("the book")],
   [/^\/read\/[^/]+\/test/, () => FLOW("the test")],
   [/^\/read\/[^/]+/, () => <ArticleSkeleton label="the book" />],
@@ -226,10 +233,12 @@ const ROUTES: [RegExp, (m: RegExpExecArray) => ReactNode][] = [
   ],
 ];
 
-export function skeletonFor(path: string): ReactNode {
+/** The skeleton for a page being fetched; `from`, the page being left, is
+ * where a skeleton's way out turns back to. */
+export function skeletonFor(path: string, from?: string): ReactNode {
   for (const [re, draw] of ROUTES) {
     const m = re.exec(path);
-    if (m) return draw(m);
+    if (m) return draw(m, from);
   }
   return null;
 }
@@ -251,7 +260,7 @@ export function NavSkeleton({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (pending && pending.from !== pathname) setPending(null);
   }, [pathname]);
-  const skeleton = waiting ? skeletonFor(waiting) : null;
+  const skeleton = waiting ? skeletonFor(waiting, target?.from) : null;
   return (
     <>
       {skeleton}
