@@ -53,6 +53,18 @@ describe("holdScreen (keep-screen-on)", () => {
     await flush();
     expect(release).toHaveBeenCalledTimes(1);
   });
+  it("never keeps two locks after the page hides and returns at once", async () => {
+    const page = fakePage();
+    const stop = holdScreen({ request }, page as unknown as Document);
+    page.change("hidden");
+    page.change("visible");
+    await flush();
+    // two requests went out; one lock is kept, the other let go
+    expect(request).toHaveBeenCalledTimes(2);
+    expect(release).toHaveBeenCalledTimes(1);
+    stop();
+    expect(release).toHaveBeenCalledTimes(2);
+  });
   it("is silent where the API is missing or refuses", async () => {
     const page = fakePage();
     expect(() =>

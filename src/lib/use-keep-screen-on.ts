@@ -23,11 +23,12 @@ export function holdScreen(wake: WakeLock | undefined, page: Page): () => void {
   let lock: Lock | null = null;
   let gone = false;
   const take = () => {
-    if (gone || lock || page.visibilityState !== "visible") return;
+    if (gone || page.visibilityState !== "visible") return;
     wake
       .request("screen")
       .then((l) => {
-        if (gone) void l.release().catch(() => {});
+        // gone, or a faster request already holds one: this one lets go
+        if (gone || lock) void l.release().catch(() => {});
         else lock = l;
       })
       .catch(() => {});
