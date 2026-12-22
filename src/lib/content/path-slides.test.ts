@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
@@ -102,6 +103,39 @@ describe(
       expect(missing).toEqual([]);
       // the road's 186 readings and the side stops', so nothing passes empty
       expect(read).toBeGreaterThanOrEqual(186);
+    });
+
+    it("reads each See it caption as written, opening on the place (where-it-happened-leadin)", () => {
+      const clips = JSON.parse(
+        readFileSync("data/audio/narration/whole-story.json", "utf8"),
+      ) as Record<string, { text: string }>;
+      const off: string[] = [];
+      let seen = 0;
+      for (const s of [
+        ...visiblePath(PATH)!.sessions,
+        ...(visiblePath(PATH)!.sideStops ?? []),
+      ]) {
+        const see = findSession(s.id)!.session.seeIt;
+        const caption = see?.caption;
+        if (!caption) continue;
+        seen++;
+        if (clips[`${s.id}/see-it`]?.text !== caption) off.push(s.id);
+        // a lead-in is full sentences naming the place the chip names
+        const name = see.place
+          ? (
+              JSON.parse(
+                readFileSync(`content/places/${see.place}.json`, "utf8"),
+              ) as { name: string }
+            ).name
+          : "";
+        if (
+          !/[.!?]$/.test(caption) ||
+          !caption.toLowerCase().includes(name.toLowerCase())
+        )
+          off.push(`${s.id} (no lead-in naming ${name})`);
+      }
+      expect(off).toEqual([]);
+      expect(seen).toBe(38);
     });
 
     it("shows no paragraph's own verse on a stop's idea cards (path-idea-card-verses)", () => {

@@ -1211,7 +1211,9 @@ export const Session = z.object({
     .object({
       place: Id.optional(),
       ref: Ref.optional(),
-      caption: z.string().min(10).max(200),
+      /** Read aloud as written: a lead-in that names the place, where it is
+       * and what happened there (where-it-happened-leadin). */
+      caption: z.string().min(10).max(280),
     })
     .optional(),
   spotlight: SpotlightRef.optional(),

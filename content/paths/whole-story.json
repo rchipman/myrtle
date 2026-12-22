@@ -52,7 +52,7 @@
       "seeIt": {
         "place": "eden",
         "ref": "Gen 2:8",
-        "caption": "The garden God planted in Eden, in the east, where He placed the first man."
+        "caption": "The story begins in Eden, where God planted a garden in the east and placed the man He had formed. No one knows where Eden was, though Genesis names the Tigris and the Euphrates among its rivers."
       },
       "spotlight": {
         "kind": "theme",
@@ -81,6 +81,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-image-of-god"],
           "section": "world"
+        },
+        {
+          "text": "The LORD God planted a garden in Eden, in the east, and placed there the man He had formed.",
+          "certainty": "scripture",
+          "refs": ["Gen 2:8"],
+          "section": "seeIt"
+        },
+        {
+          "text": "A river flowed out of Eden and divided into four, among them the Tigris and the Euphrates.",
+          "certainty": "scripture",
+          "refs": ["Gen 2:10-14"],
+          "section": "seeIt"
+        },
+        {
+          "text": "No one knows where Eden was, and scholars have suggested many places.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-garden-of-eden"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -115,7 +133,7 @@
       "seeIt": {
         "place": "babel",
         "ref": "Gen 11:1-9",
-        "caption": "The plain where the city and its tower were built, and where the languages were scattered."
+        "caption": "This part of the story happened at Babel, on the plain of Shinar, in what is now Iraq. Here people set out to build a city and a tower, and here their language was confused and they were scattered."
       },
       "spotlight": {
         "kind": "fact",
@@ -174,6 +192,36 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "People journeying eastward found a plain in the land of Shinar and settled there.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The city was called Babel because there the LORD confused the language of the whole world and scattered the people.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:8-9"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The land of Shinar here means lower Mesopotamia, and Babel is the Hebrew form of Babylon.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tower-of-babel"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Babylon's ruins lie on the Euphrates near Hillah in Iraq.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-babylon"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The people said, Come, let us build for ourselves a city with a tower that reaches to the heavens.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:4"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -209,7 +257,7 @@
       "seeIt": {
         "place": "canaan",
         "ref": "Gen 12:5-6",
-        "caption": "The land of Canaan, where Abram arrives with Sarai, Lot and all they own."
+        "caption": "Abram's journey led to Canaan, the land between the Jordan River and the Mediterranean Sea. He arrived with Sarai, Lot and all they owned, and traveled as far as the Oak of Moreh at Shechem."
       },
       "spotlight": {
         "kind": "person",
@@ -299,6 +347,24 @@
               "sources": ["wikipedia-binding-of-isaac"]
             }
           ]
+        },
+        {
+          "text": "Abram took Sarai, Lot and all their possessions and came to the land of Canaan.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:5"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Abram traveled through the land as far as the Oak of Moreh at Shechem.",
+          "certainty": "scripture",
+          "refs": ["Gen 12:6"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Canaan is the Bible's name for the land between the Jordan River and the Mediterranean Sea.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-canaan"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -334,7 +400,7 @@
       "seeIt": {
         "place": "haran",
         "ref": "Gen 29:9-10",
-        "caption": "Near Haran, Jacob meets Rachel at a well and waters her father's sheep."
+        "caption": "Jacob fled to Haran, a city in what is now southeast Turkey, where his uncle Laban lived. At a well near the town he met Rachel and watered her father's sheep."
       },
       "spotlight": {
         "kind": "person",
@@ -372,6 +438,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-nuzi-texts"],
           "section": "world"
+        },
+        {
+          "text": "Rebekah told Jacob to flee to her brother Laban in Haran.",
+          "certainty": "scripture",
+          "refs": ["Gen 27:43"],
+          "section": "seeIt"
+        },
+        {
+          "text": "At a well, among shepherds from Haran, Jacob met Rachel and watered Laban's sheep.",
+          "certainty": "scripture",
+          "refs": ["Gen 29:4-10"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Biblical Haran is Harran in Şanlıurfa Province, southeast Turkey.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-harran"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -407,7 +491,7 @@
       "seeIt": {
         "place": "egypt",
         "ref": "Gen 46:5-7",
-        "caption": "Jacob's whole family goes down to Egypt with their livestock and everything they own."
+        "caption": "Now the story moves to Egypt, the land along the Nile in north-east Africa. Jacob went down there with his whole family, their livestock and everything they owned, and they settled in Goshen."
       },
       "spotlight": {
         "kind": "person",
@@ -455,6 +539,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-hyksos"],
           "section": "world"
+        },
+        {
+          "text": "Jacob and all his offspring went to Egypt with their livestock and possessions.",
+          "certainty": "scripture",
+          "refs": ["Gen 46:6-7"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Pharaoh let Jacob's family settle in the land of Goshen.",
+          "certainty": "scripture",
+          "refs": ["Gen 47:5-6"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Egypt is the land along the Nile in north-east Africa.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ancient-egypt"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -490,7 +592,7 @@
       "seeIt": {
         "place": "midian",
         "ref": "Exod 2:15",
-        "caption": "Midian, where Moses fled from Pharaoh and sat down beside a well."
+        "caption": "When Pharaoh tried to kill him, Moses fled to Midian, a desert land most scholars place in northwest Arabia. He sat down beside a well there and soon found a home with the family of a Midianite priest."
       },
       "spotlight": {
         "kind": "person",
@@ -567,6 +669,24 @@
           "certainty": "scripture",
           "refs": ["Exod 3:11"],
           "section": "reflect"
+        },
+        {
+          "text": "Pharaoh sought to kill Moses, and Moses fled to the land of Midian and sat down beside a well.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:15"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses agreed to stay with the priest of Midian and married his daughter Zipporah.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:16-21"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Most scholars place Midian in northwest Arabia, east of the Gulf of Aqaba, though its edges are uncertain.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-midian"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -602,7 +722,7 @@
       "seeIt": {
         "place": "red-sea",
         "ref": "Exod 14:21-22",
-        "caption": "The sea where an east wind blew all night and Israel crossed on dry ground."
+        "caption": "Leaving Egypt, Israel came to the Red Sea. No one knows exactly where they crossed, but Exodus says an east wind blew all night and the people walked through the sea on dry ground."
       },
       "spotlight": {
         "kind": "theme",
@@ -660,6 +780,18 @@
           "certainty": "scripture",
           "refs": ["Exod 12:14"],
           "section": "reflect"
+        },
+        {
+          "text": "All that night the LORD drove back the sea with a strong east wind, and the Israelites went through the sea on dry ground.",
+          "certainty": "scripture",
+          "refs": ["Exod 14:21-22"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Where Israel crossed is unknown. Proposals range from lakes and marshes near the Nile Delta to the Gulf of Aqaba.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-crossing-the-red-sea"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -695,7 +827,7 @@
       "seeIt": {
         "place": "mount-sinai",
         "ref": "Exod 19:1-2",
-        "caption": "The Wilderness of Sinai, where Israel camped in front of the mountain."
+        "caption": "In the third month after leaving Egypt, Israel camped in front of Mount Sinai. Tradition places it in the south of Egypt's Sinai Peninsula, but no one knows for sure which mountain it was."
       },
       "spotlight": {
         "kind": "fact",
@@ -752,6 +884,18 @@
           "certainty": "scripture",
           "refs": ["Exod 20:2"],
           "section": "reflect"
+        },
+        {
+          "text": "In the third month after leaving Egypt, Israel came to the Wilderness of Sinai and camped in front of the mountain.",
+          "certainty": "scripture",
+          "refs": ["Exod 19:1-2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Christian tradition points to Jebel Musa in the south of Egypt's Sinai Peninsula, but several other sites have been proposed and none is proven.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mount-sinai", "wikipedia-mount-sinai-bible"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -787,7 +931,7 @@
       "seeIt": {
         "place": "kadesh",
         "ref": "Num 13:26",
-        "caption": "Kadesh in the Wilderness of Paran, where the spies brought back their report and the fruit of the land."
+        "caption": "Kadesh was an oasis on the southern edge of the promised land, probably a spring in the north of today's Sinai Peninsula. Here the spies came back to Moses with their report and the fruit of the land."
       },
       "spotlight": {
         "kind": "person",
@@ -853,6 +997,18 @@
           "certainty": "scripture",
           "refs": ["Num 13:31-33", "Num 14:6-9"],
           "section": "reflect"
+        },
+        {
+          "text": "The spies came back to Moses at Kadesh in the Wilderness of Paran with their report and the fruit of the land.",
+          "certainty": "scripture",
+          "refs": ["Num 13:26"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Kadesh was an oasis on the far southern edge of Canaan. Most modern scholars place it at the spring of Ain el-Qudeirat in northern Sinai.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-kadesh-biblical"],
+          "section": "seeIt"
         }
       ],
       "minutes": 10,
@@ -888,7 +1044,7 @@
       "seeIt": {
         "place": "jericho",
         "ref": "Josh 6:20",
-        "caption": "The wall falls, and the people go straight up into the city and take it."
+        "caption": "Jericho, an oasis town in the Jordan Valley and one of the oldest towns on earth, was the first city Israel faced after crossing the Jordan. The rams' horns sounded, the people shouted, and its wall fell."
       },
       "spotlight": {
         "kind": "person",
@@ -984,6 +1140,24 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Israel crossed the Jordan and camped at Gilgal, on the east edge of Jericho, and the LORD gave Jericho into Joshua's hand.",
+          "certainty": "scripture",
+          "refs": ["Josh 4:19", "Josh 6:1-2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "When the rams' horns sounded and the people shouted, the wall collapsed and they took the city.",
+          "certainty": "scripture",
+          "refs": ["Josh 6:20"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jericho is an oasis town in the Jordan Valley, and people have lived by its spring for about 11,000 years.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jericho", "wikipedia-tell-es-sultan"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1019,7 +1193,7 @@
       "seeIt": {
         "place": "ophrah",
         "ref": "Judg 6:11",
-        "caption": "Gideon threshes wheat in a winepress at Ophrah to hide it from Midian."
+        "caption": "Gideon's story begins at Ophrah, his home town in the land of the tribe of Manasseh, though no one knows exactly where it stood. Here he was threshing wheat in a winepress, hiding it from the Midianites."
       },
       "spotlight": {
         "kind": "person",
@@ -1070,6 +1244,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-baal", "wikipedia-asherah-pole"],
           "section": "world"
+        },
+        {
+          "text": "The angel of the LORD sat under the oak in Ophrah, where Gideon was threshing wheat in a winepress to hide it from the Midianites.",
+          "certainty": "scripture",
+          "refs": ["Judg 6:11"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Gideon's clan was in Manasseh.",
+          "certainty": "scripture",
+          "refs": ["Judg 6:15"],
+          "section": "seeIt"
+        },
+        {
+          "text": "No one knows for sure where Ophrah was.",
+          "certainty": "consensus",
+          "sources": ["cambridge-bible-judges-6"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1096,7 +1288,7 @@
       "seeIt": {
         "place": "elah-valley",
         "ref": "1 Sam 17:2",
-        "caption": "Saul's army camps in the Valley of Elah, lined up to face the Philistines."
+        "caption": "The Valley of Elah is a wide valley in the low hills southwest of Jerusalem, in today's Israel. Saul's army camped here, lined up for battle against the Philistines on the hill across the valley."
       },
       "spotlight": {
         "kind": "person",
@@ -1172,6 +1364,24 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Saul and the men of Israel camped in the Valley of Elah and lined up for battle against the Philistines.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 17:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Philistines stood on one hill and Israel on another, with the valley between them.",
+          "certainty": "scripture",
+          "refs": ["1 Sam 17:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Valley of Elah lies in the Shephelah, the low hills southwest of Jerusalem, in Israel.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-valley-of-elah"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1207,7 +1417,7 @@
       "seeIt": {
         "place": "jerusalem",
         "ref": "2 Sam 5:7",
-        "caption": "David captures the stronghold of Zion, and it becomes the City of David."
+        "caption": "David made Jerusalem his capital, a city in the hills of Judea between the Mediterranean and the Dead Sea. He captured its stronghold of Zion from the Jebusites, and it became known as the City of David."
       },
       "spotlight": {
         "kind": "person",
@@ -1303,6 +1513,24 @@
           "certainty": "scripture",
           "refs": ["2 Sam 5:6-7"],
           "section": "world"
+        },
+        {
+          "text": "David captured the fortress of Zion from the Jebusites, took up residence there and called it the City of David.",
+          "certainty": "scripture",
+          "refs": ["2 Sam 5:6-9"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jerusalem sits on a plateau in the Judean hills, between the Mediterranean and the Dead Sea.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jerusalem"],
+          "section": "seeIt"
+        },
+        {
+          "text": "In Jerusalem David reigned over all Israel and Judah thirty-three years.",
+          "certainty": "scripture",
+          "refs": ["2 Sam 5:5"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1323,7 +1551,7 @@
       "seeIt": {
         "place": "gibeon",
         "ref": "1 Kgs 3:5",
-        "caption": "At Gibeon the Lord appears to Solomon in a dream by night."
+        "caption": "Gibeon was a hill town about 10 kilometers northwest of Jerusalem, home to the great high place where Solomon went to offer sacrifices. One night there the LORD appeared to him in a dream."
       },
       "spotlight": {
         "kind": "person",
@@ -1394,6 +1622,18 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Solomon went to Gibeon, the great high place, to sacrifice, and there the LORD appeared to him in a dream by night.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 3:4-5"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Gibeon's ruins lie at al-Jib, about 10 km northwest of Jerusalem.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-al-jib"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1429,7 +1669,7 @@
       "seeIt": {
         "place": "mount-carmel",
         "ref": "1 Kgs 18:38",
-        "caption": "Fire from the Lord falls and burns up the offering, the stones, and the water."
+        "caption": "Mount Carmel is a long green ridge in northern Israel that runs down to the Mediterranean. Here Elijah faced the prophets of Baal, and the fire of the LORD fell and burned up the offering, the stones and the water."
       },
       "spotlight": {
         "kind": "person",
@@ -1484,6 +1724,24 @@
           "certainty": "scripture",
           "refs": ["1 Kgs 17:1", "1 Kgs 18:38"],
           "section": "world"
+        },
+        {
+          "text": "Elijah summoned all Israel and the prophets of Baal to Mount Carmel.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 18:19"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The fire of the LORD fell and consumed the sacrifice, the wood, the stones and the dust, and licked up the water.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 18:38"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Mount Carmel is a ridge in northern Israel running down to the Mediterranean.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mount-carmel"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1519,7 +1777,7 @@
       "seeIt": {
         "place": "samaria",
         "ref": "2 Kgs 17:6",
-        "caption": "The king of Assyria captures Samaria and carries the Israelites away to Assyria."
+        "caption": "Samaria was the capital of the northern kingdom of Israel, in the hills north of Jerusalem. After a three-year siege the king of Assyria captured it and carried the Israelites away to Assyria."
       },
       "spotlight": {
         "kind": "fact",
@@ -1603,6 +1861,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-lachish-letters"],
           "section": "world"
+        },
+        {
+          "text": "King Omri bought the hill of Samaria and built his city there.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 16:24"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The king of Assyria besieged Samaria for three years, captured it, and carried the Israelites away to Assyria.",
+          "certainty": "scripture",
+          "refs": ["2 Kgs 17:5-6"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The old capital is the village of Sebastia, about 50 km north of Jerusalem.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-samaria-ancient-city"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1638,7 +1914,7 @@
       "seeIt": {
         "place": "chebar",
         "ref": "Ezek 1:1",
-        "caption": "Among the exiles by the Kebar River, the heavens open and Ezekiel sees visions of God."
+        "caption": "Ezekiel lived among the exiles from Judah by the River Kebar in Babylonia, probably a canal near the city of Nippur in what is now Iraq. There the heavens opened and he saw visions of God."
       },
       "spotlight": {
         "kind": "fact",
@@ -1710,6 +1986,18 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Ezekiel was among the exiles by the River Kebar, in the land of the Chaldeans, when the heavens opened and he saw visions of God.",
+          "certainty": "scripture",
+          "refs": ["Ezek 1:1", "Ezek 1:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Recent scholarship places the Kebar as a canal near Nippur, in Iraq.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chebar"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1745,7 +2033,7 @@
       "seeIt": {
         "place": "water-gate",
         "ref": "Neh 8:1",
-        "caption": "All the people gather in the square before the Water Gate to hear the Law read."
+        "caption": "Back in Jerusalem, all the people gathered in the square before the Water Gate, on the east side of the city. There Ezra the scribe read them the Book of the Law of Moses."
       },
       "spotlight": {
         "kind": "fact",
@@ -1813,6 +2101,18 @@
           "certainty": "consensus",
           "sources": ["wikipedia-yehud-medinata"],
           "section": "world"
+        },
+        {
+          "text": "All the people gathered in the square before the Water Gate, and Ezra the scribe read the Book of the Law of Moses.",
+          "certainty": "scripture",
+          "refs": ["Neh 8:1-3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Water Gate stood on the east side of Jerusalem, near Ophel.",
+          "certainty": "consensus",
+          "sources": ["rpb-cambridge-nehemiah-3"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1848,7 +2148,7 @@
       "seeIt": {
         "place": "bethlehem",
         "ref": "Luke 2:4",
-        "caption": "Joseph goes up from Nazareth to Bethlehem, the town of David, with Mary."
+        "caption": "Bethlehem, a small town in the hills about 10 kilometers south of Jerusalem, was known as the city of David. Joseph went up there from Nazareth with Mary, because he belonged to the house and line of David."
       },
       "spotlight": {
         "kind": "person",
@@ -1955,6 +2255,18 @@
           "certainty": "consensus",
           "sources": ["wikipedia-nativity-of-jesus"],
           "section": "world"
+        },
+        {
+          "text": "Joseph went up from Nazareth to the city of David called Bethlehem with Mary, because he was of the house and line of David.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:4-5"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Bethlehem is about 10 km south of Jerusalem, in the hills of Judah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-bethlehem"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -1991,7 +2303,7 @@
       "seeIt": {
         "place": "sea-of-galilee",
         "ref": "Mark 1:16",
-        "caption": "Jesus walks beside the Sea of Galilee and sees Simon and Andrew casting their nets."
+        "caption": "The Sea of Galilee is a freshwater lake in what is now northern Israel, with fishing towns around it in Jesus' day. Walking along its shore, Jesus saw Simon and his brother Andrew casting their net."
       },
       "spotlight": {
         "kind": "person",
@@ -2039,6 +2351,18 @@
           "certainty": "consensus",
           "sources": ["wikipedia-disciple-christianity"],
           "section": "world"
+        },
+        {
+          "text": "Walking beside the Sea of Galilee, Jesus saw Simon and Andrew casting a net, for they were fishermen.",
+          "certainty": "scripture",
+          "refs": ["Mark 1:16"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Sea of Galilee is a freshwater lake in northern Israel, and in Jesus' day fishing towns stood around its shore.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sea-of-galilee"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2074,7 +2398,7 @@
       "seeIt": {
         "place": "galilee",
         "ref": "Matt 5:1",
-        "caption": "Seeing the crowds, Jesus goes up on the mountain and sits down to teach."
+        "caption": "Jesus taught all through Galilee, the hill and lake country of what is now northern Israel. When he saw the crowds following him, he went up on the mountain and sat down to teach."
       },
       "spotlight": {
         "kind": "place",
@@ -2123,6 +2447,24 @@
           "certainty": "scripture",
           "refs": ["Luke 15:20"],
           "section": "world"
+        },
+        {
+          "text": "Jesus went throughout Galilee teaching, and large crowds followed him.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:23-25"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Seeing the crowds, Jesus went up on the mountain, sat down and began to teach.",
+          "certainty": "scripture",
+          "refs": ["Matt 5:1-2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Galilee is the hill and lake country of northern Israel.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-galilee"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2158,7 +2500,7 @@
       "seeIt": {
         "place": "caesarea-philippi",
         "ref": "Mark 8:27",
-        "caption": "Jesus and his disciples set out for the villages around Caesarea Philippi."
+        "caption": "Caesarea Philippi stood at the foot of Mount Hermon, beside a spring that feeds the Jordan River. On the road to its villages, Jesus asked his disciples who people said he was."
       },
       "spotlight": {
         "kind": "person",
@@ -2194,6 +2536,18 @@
           "certainty": "scripture",
           "refs": ["John 11:18"],
           "section": "world"
+        },
+        {
+          "text": "On the way to the villages around Caesarea Philippi, Jesus asked his disciples who people said he was.",
+          "certainty": "scripture",
+          "refs": ["Mark 8:27"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Caesarea Philippi stood at the foot of Mount Hermon, beside a spring that feeds the Jordan; its ruins are at Banias.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-banias"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2229,7 +2583,7 @@
       "seeIt": {
         "place": "golgotha",
         "ref": "John 19:17",
-        "caption": "Carrying his own cross, Jesus goes out to the Place of the Skull, called Golgotha."
+        "caption": "Jesus carried his own cross out to Golgotha, the Place of the Skull, just outside the city of Jerusalem. Tradition places it inside today's Church of the Holy Sepulchre, though some prefer another site nearby."
       },
       "spotlight": {
         "kind": "person",
@@ -2301,6 +2655,24 @@
           "certainty": "scripture",
           "refs": ["1 Sam 25:41"],
           "section": "world"
+        },
+        {
+          "text": "Carrying his own cross, Jesus went out to the Place of the Skull, called Golgotha.",
+          "certainty": "scripture",
+          "refs": ["John 19:17"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The place where Jesus was crucified was near the city, outside the gate.",
+          "certainty": "scripture",
+          "refs": ["John 19:20", "Heb 13:12"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Since the 300s most Christians have placed Golgotha inside the Church of the Holy Sepulchre, while some prefer a rocky hill near the Garden Tomb.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-calvary", "wikipedia-garden-tomb"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2336,7 +2708,7 @@
       "seeIt": {
         "place": "jerusalem",
         "ref": "Luke 24:1",
-        "caption": "Early on the first day of the week, the women come to the tomb with the spices they prepared."
+        "caption": "Just outside Jerusalem, very early on the first day of the week, the women came to Jesus' tomb with the spices they had prepared. They found the stone rolled away."
       },
       "spotlight": {
         "kind": "person",
@@ -2413,6 +2785,18 @@
             "John 20:1-18"
           ],
           "section": "world"
+        },
+        {
+          "text": "The tomb was in a garden at the place of the crucifixion, which was near the city.",
+          "certainty": "scripture",
+          "refs": ["John 19:20", "John 19:41-42"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Very early on the first day of the week the women came to the tomb with the spices they had prepared, and found the stone rolled away.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:1-2"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2448,7 +2832,7 @@
       "seeIt": {
         "place": "jerusalem",
         "ref": "Acts 2:5",
-        "caption": "Jerusalem at the feast, full of God-fearing Jews from every nation under heaven."
+        "caption": "At the feast of Pentecost, God-fearing Jews from every nation under heaven were living in Jerusalem. Here the Spirit came on Jesus' followers, and each person heard them speaking in their own language."
       },
       "spotlight": {
         "kind": "person",
@@ -2523,6 +2907,18 @@
           "certainty": "scripture",
           "refs": ["Acts 6:1-5"],
           "section": "world"
+        },
+        {
+          "text": "When the day of Pentecost came, the disciples were filled with the Holy Spirit and began to speak in other tongues.",
+          "certainty": "scripture",
+          "refs": ["Acts 2:1-4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God-fearing Jews from every nation were dwelling in Jerusalem, and each one heard them speaking in his own language.",
+          "certainty": "scripture",
+          "refs": ["Acts 2:5-6"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2558,7 +2954,7 @@
       "seeIt": {
         "place": "caesarea",
         "ref": "Acts 10:24",
-        "caption": "Caesarea, where Cornelius waited for Peter with his relatives and close friends."
+        "caption": "Caesarea was the harbor city Herod the Great built on the Mediterranean coast, in what is now Israel. Here Cornelius, a centurion, waited for Peter with his relatives and close friends."
       },
       "spotlight": {
         "kind": "person",
@@ -2618,6 +3014,24 @@
           "certainty": "scripture",
           "refs": ["Acts 10:1", "Acts 10:28"],
           "section": "world"
+        },
+        {
+          "text": "Cornelius, a centurion, lived at Caesarea.",
+          "certainty": "scripture",
+          "refs": ["Acts 10:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Cornelius was expecting Peter at Caesarea and had called together his relatives and close friends.",
+          "certainty": "scripture",
+          "refs": ["Acts 10:24"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Herod the Great built Caesarea and its harbor on the coast and named it for Augustus. Its ruins lie on Israel's Mediterranean coast.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-caesarea-maritima"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2653,7 +3067,7 @@
       "seeIt": {
         "place": "rome",
         "ref": "Acts 28:16",
-        "caption": "Rome, where Paul was allowed to live by himself, with a soldier to guard him."
+        "caption": "The book of Acts ends in Rome, the capital of the empire that ruled the Mediterranean world. Paul arrived there as a prisoner and was allowed to live on his own, with a soldier to guard him."
       },
       "spotlight": {
         "kind": "person",
@@ -2733,6 +3147,24 @@
             "eusebius-church-history-2"
           ],
           "section": "world"
+        },
+        {
+          "text": "When they arrived in Rome, Paul was permitted to stay by himself, with a soldier to guard him.",
+          "certainty": "scripture",
+          "refs": ["Acts 28:16"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Acts closes with Paul in Rome, staying two years in his own rented house.",
+          "certainty": "scripture",
+          "refs": ["Acts 28:30-31"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Rome grew into the power that ruled the Mediterranean world in Jesus' day.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ancient-rome"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2768,7 +3200,7 @@
       "seeIt": {
         "place": "patmos",
         "ref": "Rev 1:9",
-        "caption": "Patmos, the island where John was sent because of the word of God and his testimony about Jesus."
+        "caption": "John saw the visions of Revelation on Patmos, a small Greek island in the Aegean Sea, off the west coast of Turkey. He was there because of the word of God and his testimony about Jesus."
       },
       "spotlight": {
         "kind": "theme",
@@ -2938,6 +3370,18 @@
               "sources": ["wikipedia-preterism"]
             }
           ]
+        },
+        {
+          "text": "John was on the island of Patmos because of the word of God and his testimony about Jesus, and saw his vision there.",
+          "certainty": "scripture",
+          "refs": ["Rev 1:9-10"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Patmos is a small Greek island in the Aegean, off the west coast of Turkey.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-patmos"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -2973,7 +3417,7 @@
       "seeIt": {
         "place": "eden",
         "ref": "Gen 2:9",
-        "caption": "Eden, where the tree of life first grew. In John's vision it grows again, by the river of the water of life."
+        "caption": "The story comes full circle. The tree of life first grew in Eden, and in John's vision it grows again in the new Jerusalem, beside the river of the water of life, and its leaves are for the healing of the nations."
       },
       "spotlight": {
         "kind": "theme",
@@ -3022,6 +3466,24 @@
           "certainty": "scripture",
           "refs": ["Gen 2:9-10"],
           "section": "world"
+        },
+        {
+          "text": "The tree of life stood in the middle of the garden.",
+          "certainty": "scripture",
+          "refs": ["Gen 2:9"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Beside the river of the water of life stood the tree of life, and its leaves are for the healing of the nations.",
+          "certainty": "scripture",
+          "refs": ["Rev 22:1-2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "John saw the holy city, the new Jerusalem, coming down out of heaven from God, and the river of the water of life flowing down its main street.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:2", "Rev 22:1-2"],
+          "section": "seeIt"
         }
       ],
       "status": "draft",
@@ -3061,7 +3523,7 @@
       "seeIt": {
         "place": "uz",
         "ref": "Job 1:1",
-        "caption": "The land of Uz, where a blameless and upright man named Job lived."
+        "caption": "Job's story is set in the land of Uz. No one knows where Uz lay, though Lamentations links it with Edom, south of the Dead Sea. Job was blameless and upright, a man who feared God and shunned evil."
       },
       "spotlight": {
         "kind": "person",
@@ -3147,6 +3609,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-ludlul-bel-nemeqi"],
           "section": "world"
+        },
+        {
+          "text": "There was a man in the land of Uz named Job, blameless and upright, fearing God and shunning evil.",
+          "certainty": "scripture",
+          "refs": ["Job 1:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Lamentations speaks of the Daughter of Edom who dwells in the land of Uz.",
+          "certainty": "scripture",
+          "refs": ["Lam 4:21"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Where Uz lay is debated. Lamentations links it to Edom, south of the Dead Sea.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-land-of-uz"],
+          "section": "seeIt"
         }
       ],
       "minutes": 8
@@ -3164,7 +3644,7 @@
       "seeIt": {
         "place": "mount-sinai",
         "ref": "Lev 27:34",
-        "caption": "Mount Sinai, where the LORD gave Moses the commands of Leviticus for Israel."
+        "caption": "Leviticus closes at Mount Sinai, where the LORD gave Moses its commands for Israel. Tradition places the mountain at Jebel Musa in Egypt's Sinai Peninsula, but no one knows for sure which mountain it was."
       },
       "quizzes": ["appointed-feasts-quiz", "day-of-atonement-quiz"],
       "reflect": "Israel's year was built around remembering. What days in your year help you remember what matters?",
@@ -3195,6 +3675,18 @@
           "certainty": "scripture",
           "refs": ["Lev 16:2", "Lev 16:21-22", "Lev 16:34"],
           "section": "world"
+        },
+        {
+          "text": "These are the commandments the LORD gave to Moses for the Israelites on Mount Sinai.",
+          "certainty": "scripture",
+          "refs": ["Lev 27:34"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The mountain most people visit as Sinai is Jebel Musa in Egypt's Sinai Peninsula, but whether it is the biblical mountain is an open question.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mount-sinai", "wikipedia-mount-sinai-bible"],
+          "section": "seeIt"
         }
       ],
       "minutes": 8
@@ -3212,7 +3704,7 @@
       "seeIt": {
         "place": "bethlehem",
         "ref": "Ruth 2:3",
-        "caption": "Ruth gleans in the field that belongs to Boaz, of Elimelech's clan."
+        "caption": "Naomi brought Ruth home to Bethlehem, a town in the hills of Judah, as the barley harvest began. There Ruth gleaned in a field that happened to belong to Boaz, a relative of Naomi's husband, Elimelech."
       },
       "spotlight": {
         "kind": "person",
@@ -3248,6 +3740,24 @@
           "certainty": "consensus",
           "sources": ["wikipedia-book-of-ruth"],
           "section": "world"
+        },
+        {
+          "text": "Naomi returned to Bethlehem with Ruth at the beginning of the barley harvest.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:22"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Boaz was a relative of Naomi's husband, from the clan of Elimelech, and Ruth happened to glean in his field.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:1", "Ruth 2:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Bethlehem is a town in the hills of Judah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-bethlehem"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
@@ -3409,7 +3919,7 @@
       "seeIt": {
         "place": "joppa",
         "ref": "Jonah 1:3",
-        "caption": "Jonah goes down to Joppa and finds a ship bound for Tarshish."
+        "caption": "Joppa was an old port on the Mediterranean, now Jaffa, part of Tel Aviv in Israel. Running from the LORD, Jonah went down there and paid his fare on a ship bound for Tarshish."
       },
       "spotlight": {
         "kind": "person",
@@ -3493,6 +4003,18 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Jonah fled from the presence of the LORD, went down to Joppa, found a ship bound for Tarshish and paid the fare.",
+          "certainty": "scripture",
+          "refs": ["Jonah 1:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Joppa is Jaffa, the old port in the southern part of Tel Aviv-Yafo, Israel.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jaffa"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
@@ -3510,7 +4032,7 @@
       "seeIt": {
         "place": "tekoa",
         "ref": "Amos 1:1",
-        "caption": "Amos is among the sheepherders of Tekoa when he receives his visions about Israel."
+        "caption": "Tekoa was a small town in the hills of Judah, about 16 kilometers south of Jerusalem, where farmland gave way to wilderness. Amos was among its sheepherders when he received his visions about Israel."
       },
       "spotlight": {
         "kind": "fact",
@@ -3582,6 +4104,18 @@
             }
           ],
           "section": "world"
+        },
+        {
+          "text": "Amos was among the sheepherders of Tekoa and saw visions concerning Israel.",
+          "certainty": "scripture",
+          "refs": ["Amos 1:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Tekoa is placed at Khirbet Tuqu', about 16 km south of Jerusalem, where farmland gave way to the wilderness.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tuqu"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
@@ -3599,7 +4133,7 @@
       "seeIt": {
         "place": "susa",
         "ref": "Esth 2:17",
-        "caption": "The king loves Esther more than all the others and sets the royal crown on her head."
+        "caption": "Esther's story takes place in Susa, a royal city of the Persian kings in what is now southwest Iran. In its palace King Xerxes loved Esther more than all the other women and set the royal crown on her head."
       },
       "spotlight": {
         "kind": "person",
@@ -3672,6 +4206,24 @@
           "refs": ["Esth 1:1"],
           "sources": ["wikipedia-xerxes-i", "wikipedia-book-of-esther"],
           "section": "world"
+        },
+        {
+          "text": "King Xerxes reigned from his royal throne in the citadel of Susa.",
+          "certainty": "scripture",
+          "refs": ["Esth 1:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Esther was taken to King Xerxes in the royal palace, and he loved her more than all the others and set the royal crown on her head.",
+          "certainty": "scripture",
+          "refs": ["Esth 2:16-17"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Susa was a royal capital of the Persian kings; its ruins lie by the town of Shush in southwest Iran.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-susa"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
@@ -3689,7 +4241,7 @@
       "seeIt": {
         "place": "jerusalem-temple",
         "ref": "John 10:22-23",
-        "caption": "Jesus walks in the temple courts at the Feast of Dedication, in winter."
+        "caption": "In winter Jesus walked in the temple in Jerusalem, at the Feast of Dedication. The feast remembered the day the temple was cleansed and dedicated again, about two hundred years earlier."
       },
       "spotlight": {
         "kind": "person",
@@ -3746,6 +4298,18 @@
           "certainty": "scripture",
           "refs": ["Matt 2:1", "Luke 2:1"],
           "section": "world"
+        },
+        {
+          "text": "It was winter, at the Feast of Dedication, and Jesus was walking in the temple courts in Solomon's Colonnade.",
+          "certainty": "scripture",
+          "refs": ["John 10:22-23"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Feast of Dedication, Hanukkah, remembers the rededication of the Second Temple in 164 BC, after the Maccabean revolt.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hanukkah"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
@@ -3763,7 +4327,7 @@
       "seeIt": {
         "place": "nazareth",
         "ref": "Luke 1:26",
-        "caption": "God sends the angel Gabriel to a town in Galilee called Nazareth."
+        "caption": "Nazareth was a small Jewish village in the hills of Galilee, in what is now northern Israel. God sent the angel Gabriel there, to a virgin named Mary who was pledged to marry Joseph."
       },
       "spotlight": {
         "kind": "person",
@@ -3823,6 +4387,18 @@
           "certainty": "consensus",
           "sources": ["wikipedia-herod-the-great"],
           "section": "world"
+        },
+        {
+          "text": "God sent the angel Gabriel to a town in Galilee called Nazareth, to a virgin named Mary pledged in marriage to Joseph.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:26-27"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Nazareth was a small Jewish village in Lower Galilee, today a city in northern Israel.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nazareth"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
@@ -3840,7 +4416,7 @@
       "seeIt": {
         "place": "corinth",
         "ref": "Acts 18:11",
-        "caption": "Corinth, where Paul stayed a year and a half, teaching the word of God."
+        "caption": "Corinth was a wealthy trading city on the narrow neck of land that joins the south of Greece to the rest of the country. Paul stayed there a year and a half, teaching the word of God."
       },
       "spotlight": {
         "kind": "fact",
@@ -3937,6 +4513,18 @@
           "certainty": "consensus",
           "sources": ["wikipedia-amanuensis", "wikipedia-pauline-epistles"],
           "section": "world"
+        },
+        {
+          "text": "Paul stayed in Corinth a year and a half, teaching the word of God.",
+          "certainty": "scripture",
+          "refs": ["Acts 18:11"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Corinth was a wealthy trading city on the isthmus that joins the Peloponnese to the rest of Greece.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ancient-corinth"],
+          "section": "seeIt"
         }
       ],
       "status": "draft"
