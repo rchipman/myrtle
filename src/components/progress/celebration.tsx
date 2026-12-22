@@ -76,6 +76,8 @@ export function Celebrations({ data: given }: { data?: JourneyData }) {
   return (
     <div
       aria-live="polite"
+      // a toast over a full-screen skeleton still closes and pauses on hover
+      data-stay-live=""
       className="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex justify-center p-4 sm:justify-end sm:p-6"
     >
       {moment?.choice ? (
