@@ -58,7 +58,7 @@ function label(p: Extract<NarrationPart, { kind: "clip" }>) {
   const file = p.src
     .split("/")
     .pop()!
-    .replace(/\.mp3$/, "");
+    .replace(/\.mp3(\?.*)?$/, "");
   const [owner, part] = file.split("--");
   const who =
     owner === "_idea"
