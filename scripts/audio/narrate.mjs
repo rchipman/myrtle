@@ -5,7 +5,8 @@
 //
 // What is spoken, per stop: the narration file's lines (content/paths/
 // narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
-// explorerRecap, spotlight, reflectStop, handoff), plus, read straight from the path so
+// explorerRecap, spotlight, reflectStop, handoff, and art: each slide
+// picture's part by its file), plus, read straight from the path so
 // they never drift from the page: the stop's opening paragraph (its recap),
 // the bridge before and after, the world around the story, See it's
 // caption, the Reflect question, and each idea's deck text (its body). Per
@@ -152,6 +153,13 @@ function lines() {
     // spotlight (path-narration-every-slide)
     add(`${s.id}/see-it`, s.seeIt?.caption);
     add(`${s.id}/spotlight`, say.spotlight);
+    // each slide picture's part, by its file (slide-art-narration; the key
+    // is stop-narration.ts's artKey)
+    for (const [src, t] of Object.entries(say.art ?? {}))
+      add(
+        `${s.id}/art-${slug(src.replace(/^\/art\//, "").replace(/\.\w+$/, ""))}`,
+        t,
+      );
     add(`${s.id}/bridge-after`, s.bridge?.after);
     add(`${s.id}/reflect`, s.reflect);
     add(`${s.id}/reflect-stop`, say.reflectStop);

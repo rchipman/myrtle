@@ -14,13 +14,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { dirname, join } from "node:path";
-import { isValidRef } from "../../src/lib/bible/reference";
-import { isWorkQuote } from "../../src/lib/content/schema";
-import { visiblePath } from "../../src/lib/content/paths";
-import {
-  stopScript,
-  type NarrationPart,
-} from "../../src/lib/content/stop-narration";
+import { findSession, visiblePath } from "../../src/lib/content/paths";
+import { scriptFor } from "../../src/lib/content/path-scripts";
+import { type NarrationPart } from "../../src/lib/content/stop-narration";
 
 const [pathId, outArg] = process.argv.slice(2);
 if (!pathId) {
@@ -64,7 +60,12 @@ function label(p: Extract<NarrationPart, { kind: "clip" }>) {
     .pop()!
     .replace(/\.mp3$/, "");
   const [owner, part] = file.split("--");
-  const who = owner === "_idea" ? "Slide text" : "Narrator's frame";
+  const who =
+    owner === "_idea"
+      ? "Slide text"
+      : p.picture
+        ? `Picture (${p.picture}${p.view ? `, AI art ${p.view === "ai" ? "on" : "off"} only` : ""})`
+        : "Narrator's frame";
   const mode =
     p.mode === "explorer"
       ? " (Explorer only)"
@@ -94,30 +95,9 @@ road.forEach((session, i) => {
       .map((s) => ({ s, side: true, n: 0 })),
   ];
   for (const { s, side, n } of stops) {
-    const arcAfter = road[i + 1]?.arc;
-    const script = stopScript({
-      path: pathId,
-      stop: s.id,
-      arc: s.arc,
-      arcEnds: !side && !!s.arc && arcAfter !== s.arc,
-      last: !side && i === road.length - 1,
-      side,
-      ideas: s.ideaViews.map((k) => ({
-        id: k.id,
-        verses: k.verses,
-        whereToRead: k.whereToRead,
-        quotes: k.quotes.flatMap((q) =>
-          !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
-        ),
-        // as idea-cards' hasFurther: its invitation is heard once the card
-        // is earned
-        further:
-          k.whereToRead.length > 0 ||
-          k.deeper.length > 0 ||
-          k.claims.length > 0,
-      })),
-      seeRef: s.seeIt?.ref,
-    });
+    // as the stop's page builds it, slide pictures placed (path-scripts.ts)
+    const found = findSession(s.id);
+    const script = found ? scriptFor(found) : undefined;
     out.push(
       "",
       "---",

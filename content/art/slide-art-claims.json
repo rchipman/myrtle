@@ -1,0 +1,2642 @@
+{
+  "$comment": "slide-art-narration: each Whole Story slide picture's narrated part (its text is in content/paths/narration/whole-story.json, stops.<stop>.art), by '<stop> <src>': who made it, whether this part carries the note on them (once a path, where the path first meets them), and each claim with its certainty and sources. Draft.",
+  "status": "draft",
+  "whole-story": {
+    "in-the-beginning /art/paths/sketch/in-the-beginning.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "in-the-beginning /art/paths/in-the-beginning.webp": {
+      "maker": "Gustave Doré",
+      "note": true,
+      "claims": [
+        {
+          "text": "Doré was born in Strasbourg in 1832 and began as a caricaturist for Le journal pour rire at fifteen, in Paris.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        },
+        {
+          "text": "Doré's illustrated Bible of 1866 had 241 engravings.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        }
+      ]
+    },
+    "in-the-beginning /art/portraits/stage-adam-eden-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "in-the-beginning /art/ideas/genesis/raphael-creation-of-the-animals.webp": {
+      "maker": "Raphael",
+      "note": true,
+      "claims": [
+        {
+          "text": "Raphael was born in Urbino in 1483, moved to Rome in 1508 and died there in 1520, aged 37; he ran a large workshop.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Raphael"
+          ]
+        },
+        {
+          "text": "Raphael's workshop painted the Vatican loggia frescoes around 1519; the ceiling has 52 Bible scenes from the Creation onward.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Vatican_loggias"
+          ]
+        }
+      ]
+    },
+    "in-the-beginning /art/ideas/genesis/michelangelo-adam.webp": {
+      "maker": "Michelangelo",
+      "note": true,
+      "claims": [
+        {
+          "text": "Pope Julius II commissioned the Sistine ceiling, painted 1508 to 1512; The Creation of Adam dates to about 1511 to 1512.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
+            "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+          ]
+        },
+        {
+          "text": "Michelangelo was primarily a sculptor and was reluctant to take the commission.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+          ]
+        },
+        {
+          "text": "Vasari and Condivi say Michelangelo painted standing with his head tilted back, not lying down.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+          ]
+        }
+      ]
+    },
+    "in-the-beginning /art/ideas/genesis/tissot-remontrances-de-dieu.webp": {
+      "maker": "James Tissot",
+      "note": true,
+      "claims": [
+        {
+          "text": "Tissot, born in Nantes, worked in London from 1871 painting Victorian society; in 1885 a religious vision at Saint-Sulpice turned him to biblical subjects.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot"
+          ]
+        },
+        {
+          "text": "Tissot travelled to the Middle East in 1886, 1889 and 1896.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot"
+          ]
+        },
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "in-the-beginning /art/portraits/placeholder-concept-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "flood-and-tower /art/paths/sketch/flood-and-tower.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "flood-and-tower /art/paths/flood-and-tower.webp": {
+      "maker": "Edward Hicks",
+      "note": true,
+      "claims": [
+        {
+          "text": "Edward Hicks was a Quaker minister in Bucks County, Pennsylvania, trained as a coach and house painter who also painted tavern signs, and painted 62 versions of The Peaceable Kingdom.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Edward_Hicks"
+          ]
+        },
+        {
+          "text": "Noah's Ark, 1846, Philadelphia Museum of Art, is based on an 1844 lithograph by Nathaniel Currier, with animals like those of his peaceable kingdoms.",
+          "certainty": "consensus",
+          "sources": [
+            "https://philamuseum.org/collection/object/52107"
+          ]
+        }
+      ]
+    },
+    "flood-and-tower /art/portraits/sketch-noah-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "flood-and-tower /art/ideas/genesis/tissot-sacrifice-of-the-rainbow.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "flood-and-tower /art/portraits/placeholder-group-mesopotamian-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "flood-and-tower /art/chapters/gen-10.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot died in 1902; engravings after his Old Testament paintings were published in 1904.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot"
+          ]
+        }
+      ]
+    },
+    "flood-and-tower /art/facts/flood.webp": {
+      "maker": "The Flood Tablet",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Flood Tablet, tablet 11 of the Epic of Gilgamesh, is Neo-Assyrian, 7th century BC, from Nineveh; found by Hormuzd Rassam; translated by George Smith in 1872; British Museum K.3375.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
+          ]
+        }
+      ]
+    },
+    "abrahams-call /art/paths/sketch/abrahams-call.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "abrahams-call /art/paths/abrahams-call.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "abrahams-call /art/portraits/sketch-abraham-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "abrahams-call /art/ideas/genesis/bassano-abraham-leaves-harran.webp": {
+      "maker": "Francesco Bassano the Younger",
+      "note": true,
+      "claims": [
+        {
+          "text": "Francesco Bassano the Younger, born 1549 in Bassano del Grappa, eldest son of Jacopo Bassano, ran the family business's branch in Venice.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Francesco_Bassano_the_Younger"
+          ]
+        },
+        {
+          "text": "The Rijksmuseum's Abraham Leaves Haran is attributed to Francesco II Bassano.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.rijksmuseum.nl/en/collection/SK-A-3377"
+          ]
+        },
+        {
+          "text": "Francesco is thought to have made many copies of the Departure of Abraham composition.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.nationalgallery.org.uk/paintings/workshop-or-imitator-of-jacopo-bassano-the-departure-of-abraham"
+          ]
+        }
+      ]
+    },
+    "abrahams-call /art/chapters/gen-22.webp": {
+      "maker": "Rembrandt",
+      "note": true,
+      "claims": [
+        {
+          "text": "Rembrandt was born in Leiden in 1606 and moved to Amsterdam at the end of 1631; he taught many pupils.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Rembrandt"
+          ]
+        },
+        {
+          "text": "The Sacrifice of Isaac, 1635, is in the Hermitage; Catherine II bought it from the Walpole collection in 1779.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Sacrifice_of_Isaac_(Rembrandt)",
+            "https://www.pubhist.com/w498"
+          ]
+        }
+      ]
+    },
+    "jacob-becomes-israel /art/paths/sketch/jacob-becomes-israel.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "jacob-becomes-israel /art/paths/jacob-becomes-israel.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "jacob-becomes-israel /art/portraits/placeholder-prophet-e-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "jacob-becomes-israel /art/ideas/genesis/stom-esau-sells-birthright.webp": {
+      "maker": "Matthias Stom",
+      "note": true,
+      "claims": [
+        {
+          "text": "Matthias Stom, Dutch or possibly Flemish, worked in Rome, Naples and Sicily; his works use a covered candle or hidden light source; linked to the Caravaggisti.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Matthias_Stom"
+          ]
+        },
+        {
+          "text": "Stom's Esau Selling his Birthright to Jacob, 1642 to 1645, is in the Gemäldegalerie, Berlin.",
+          "certainty": "consensus",
+          "sources": [
+            "https://artsandculture.google.com/asset/esau-selling-his-birthright-to-jacob-matthias-stom/YAFOsc0vZiZNjA"
+          ]
+        }
+      ]
+    },
+    "jacob-becomes-israel /art/ideas/genesis/flinck-isaac-blessing.webp": {
+      "maker": "Govert Flinck",
+      "note": true,
+      "claims": [
+        {
+          "text": "Govert Flinck, born in Kleve in 1615, was a silk mercer's apprentice who secretly drew, then studied under Rembrandt.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Govert_Flinck"
+          ]
+        },
+        {
+          "text": "Isaac Blessing Jacob, about 1638, Rijksmuseum, is Rembrandtesque in style.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Isaac_Blessing_Jacob_(Govert_Flinck)"
+          ]
+        }
+      ]
+    },
+    "jacob-becomes-israel /art/portraits/stage-jacob-young-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "jacob-becomes-israel /art/ideas/genesis/delacroix-jacob-angel.webp": {
+      "maker": "Eugène Delacroix",
+      "note": true,
+      "claims": [
+        {
+          "text": "Delacroix, leader of the French Romantic school, died in 1863.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
+          ]
+        },
+        {
+          "text": "Delacroix was commissioned in 1849 to decorate a chapel at Saint-Sulpice; the work was completed in 1861.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.metmuseum.org/art/online-features/metcollects/eugene-delacroix-jacob-wrestling-angel"
+          ]
+        },
+        {
+          "text": "Delacroix moved to rue de Furstenberg on 28 December 1857 to be near Saint-Sulpice.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.musee-delacroix.fr/en/museum-studio/eugene-delacroix/delacroix-in-paris"
+          ]
+        }
+      ]
+    },
+    "jacob-becomes-israel /art/chapters/gen-33.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "meant-for-good /art/paths/sketch/meant-for-good.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "meant-for-good /art/paths/meant-for-good.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "meant-for-good /art/portraits/sketch-joseph-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "meant-for-good /art/ideas/genesis/velazquez-joseph-coat.webp": {
+      "maker": "Diego Velázquez",
+      "note": true,
+      "claims": [
+        {
+          "text": "Velázquez painted Joseph's Tunic in 1630 during his first journey to Rome, staying with the Count of Monterrey, Spanish ambassador; he brought it back to Spain; it is in the Sacristía Mayor of El Escorial.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Joseph%27s_Tunic"
+          ]
+        }
+      ]
+    },
+    "meant-for-good /art/portraits/stage-joseph-vizier-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "meant-for-good /art/chapters/gen-50.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Engravings after Tissot's Old Testament paintings were published in 1904.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot"
+          ]
+        }
+      ]
+    },
+    "job-and-the-whirlwind /art/portraits/sketch-job-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "job-and-the-whirlwind /art/ideas/job/blake-satan-before-the-throne.webp": {
+      "maker": "William Blake",
+      "note": true,
+      "claims": [
+        {
+          "text": "Blake was born in London in 1757, lived nearly all his life there, and was largely unrecognised in his lifetime; he began his Job illustrations at age 65.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/William_Blake"
+          ]
+        },
+        {
+          "text": "John Linnell commissioned the Job engravings in 1823; 22 prints were published in 1826, with biblical texts in the margins.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/William_Blake%27s_Illustrations_of_the_Book_of_Job"
+          ]
+        }
+      ]
+    },
+    "job-and-the-whirlwind /art/ideas/job/blake-whirlwind.webp": {
+      "maker": "William Blake",
+      "note": false,
+      "claims": [
+        {
+          "text": "Plate 13 of Blake's Job, The Lord Answering Job out of the Whirlwind; the plates are dated 1825.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/William_Blake%27s_Illustrations_of_the_Book_of_Job"
+          ]
+        }
+      ]
+    },
+    "slaves-and-a-fire /art/paths/sketch/the-burning-bush.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "slaves-and-a-fire /art/paths/slaves-and-a-fire.webp": {
+      "maker": "Lodewijk de Deyster",
+      "note": true,
+      "claims": [
+        {
+          "text": "Lodewijk de Deyster, a Bruges painter who died there in 1711, also built harpsichords, violins and organs; the Groeningemuseum holds his Moses Defends the Daughters of Jethro, about 1680 to 1690.",
+          "certainty": "consensus",
+          "sources": [
+            "https://nl.wikipedia.org/wiki/Lodewijk_de_Deyster"
+          ]
+        }
+      ]
+    },
+    "slaves-and-a-fire /art/portraits/placeholder-place-egyptian-large-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "slaves-and-a-fire /art/portraits/sketch-moses-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "slaves-and-a-fire /art/ideas/exodus/burning-bush.webp": {
+      "maker": "Moses and the burning bush",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Dura-Europos synagogue's last phase is dated to AD 244 by inscription, with a tile of 245; it was buried after the city's fall in 256 to 257, discovered in 1932; its paintings are in the National Museum of Damascus.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dura-Europos_synagogue"
+          ]
+        }
+      ]
+    },
+    "a-road-through-the-sea /art/paths/sketch/through-the-sea.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-road-through-the-sea /art/paths/a-road-through-the-sea.webp": {
+      "maker": "Toros Roslin",
+      "note": true,
+      "claims": [
+        {
+          "text": "Toros Roslin was the most prominent Armenian manuscript illuminator of the High Middle Ages, working at Hromkla in Cilicia; his 1266 Mashtots was commissioned by bishop Vartan of Hromkla and includes The Passage of the Red Sea, a theme he introduced to Armenian painting.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Toros_Roslin"
+          ]
+        }
+      ]
+    },
+    "a-road-through-the-sea /art/portraits/sketch-moses-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-road-through-the-sea /art/chapters/exod-12.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "a-road-through-the-sea /art/ideas/exodus/through-the-sea.webp": {
+      "maker": "Hans Jordaens III",
+      "note": true,
+      "claims": [
+        {
+          "text": "Hans III Jordaens, about 1590 to 1643, Antwerp painter; birth year and place uncertain; painted staffage for Abraham Govaerts.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hans_III_Jordaens"
+          ]
+        },
+        {
+          "text": "Houbraken recorded a painting by him of Pharaoh's army drowning in the Red Sea, though he may have confused him with Hans IV Jordaens.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hans_III_Jordaens"
+          ]
+        }
+      ]
+    },
+    "a-road-through-the-sea /art/portraits/placeholder-concept-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "at-sinai /art/paths/sketch/at-the-mountain.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "at-sinai /art/paths/at-sinai.webp": {
+      "maker": "Cosimo Rosselli",
+      "note": true,
+      "claims": [
+        {
+          "text": "Cosimo Rosselli, Florentine, was summoned to Rome by Sixtus IV in 1481 with Botticelli, Perugino and Ghirlandaio to paint the Sistine Chapel walls.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cosimo_Rosselli"
+          ]
+        },
+        {
+          "text": "Vasari wrote that Rosselli's bright colours and gold won the Pope's approval.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cosimo_Rosselli"
+          ]
+        },
+        {
+          "text": "The Descent from Mount Sinai fresco, 1481 to 1482, by Rosselli and assistants, shows Moses receiving the law, the golden calf, the broken tablets and new tablets.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Descent_from_Mount_Sinai_(Sistine_Chapel)"
+          ]
+        }
+      ]
+    },
+    "at-sinai /art/portraits/sketch-moses-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "at-sinai /art/ideas/exodus/ten-words.webp": {
+      "maker": "Rembrandt",
+      "note": false,
+      "claims": [
+        {
+          "text": "Rembrandt declared insolvency in July 1656.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Rembrandt"
+          ]
+        },
+        {
+          "text": "Moses Breaking the Tablets of the Law, 1659, Gemäldegalerie Berlin, shows Moses about to break the tablets.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Moses_Breaking_the_Tablets_of_the_Law"
+          ]
+        }
+      ]
+    },
+    "at-sinai /art/ideas/exodus/golden-calf.webp": {
+      "maker": "Sébastien Bourdon",
+      "note": true,
+      "claims": [
+        {
+          "text": "Bourdon, born in Montpellier in 1616, fled Rome in 1638 to avoid prosecution as a Protestant, was a founding elder of the Royal Academy in 1648, and became Queen Christina's first court painter in 1652.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/S%C3%A9bastien_Bourdon"
+          ]
+        }
+      ]
+    },
+    "feasts-and-holy-days /art/portraits/placeholder-group-priests-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "feasts-and-holy-days /art/portraits/placeholder-high-priest-old-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "feasts-and-holy-days /art/chapters/lev-16.webp": {
+      "maker": "William Holman Hunt",
+      "note": true,
+      "claims": [
+        {
+          "text": "Holman Hunt was born in London in 1827, helped found the Pre-Raphaelite Brotherhood in 1848, and went to the Holy Land in the mid-1850s.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/William_Holman_Hunt"
+          ]
+        },
+        {
+          "text": "Hunt painted most of The Scapegoat on the Dead Sea shore in 1854; he saw the scapegoat as prefiguring Christ; the dealer Gambart said he wanted a nice religious picture and got a great goat; it is at the Lady Lever Art Gallery.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)"
+          ]
+        }
+      ]
+    },
+    "feasts-and-holy-days /art/ideas/hebrews/tissot-ark-of-the-covenant.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's Old Testament paintings date from about 1896 to 1902 and many are held by the Jewish Museum, New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot",
+            "https://collections.thejewishmuseum.org/collection/26293-jacob"
+          ]
+        }
+      ]
+    },
+    "forty-years-wandering /art/paths/sketch/in-the-wilderness.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "forty-years-wandering /art/paths/forty-years-wandering.webp": {
+      "maker": "The Stoning of Moses",
+      "note": true,
+      "claims": [
+        {
+          "text": "The mosaic is a fifth-century work in the nave of the Basilica of Santa Maria Maggiore in Rome, part of a cycle of Old Testament scenes, with later restorations.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Santa_Maria_Maggiore",
+            "https://christianiconography.info/staMariaMaggiore/stoningMoses.html"
+          ]
+        },
+        {
+          "text": "The church was erected just after the Council of Ephesus of 431, and Pope Sixtus III is credited with building it.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Santa_Maria_Maggiore"
+          ]
+        },
+        {
+          "text": "In the mosaic a hand appears above the shield of light around Moses, Caleb and Joshua as the Israelites try to stone them (Numbers 14).",
+          "certainty": "consensus",
+          "sources": [
+            "https://christianiconography.info/staMariaMaggiore/stoningMoses.html"
+          ]
+        }
+      ]
+    },
+    "forty-years-wandering /art/portraits/sketch-moses-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "forty-years-wandering /art/portraits/stage-moses-old-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "forty-years-wandering /art/ideas/deuteronomy/moses-pleading.webp": {
+      "maker": "Providence Lithograph Company",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Providence Lithograph Company grew from a Providence, Rhode Island, lithography partnership begun in 1868; from 1878 it emphasized religious lesson material for Sunday schools and became a leading American printer of it.",
+          "certainty": "consensus",
+          "sources": [
+            "https://snaccooperative.org/view/29273335"
+          ]
+        }
+      ]
+    },
+    "forty-years-wandering /art/portraits/placeholder-man-patriarchs-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "into-the-land /art/paths/sketch/into-the-land.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "into-the-land /art/paths/into-the-land.webp": {
+      "maker": "Jean Fouquet",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jean Fouquet was born in Tours, about 1420, and worked for the French court, becoming court painter to Louis XI near the end of his career.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jean_Fouquet"
+          ]
+        },
+        {
+          "text": "Fouquet travelled to Italy between about 1445 and 1447 and painted Pope Eugene IV there.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jean_Fouquet"
+          ]
+        },
+        {
+          "text": "Fouquet illuminated a manuscript of Josephus' Antiquities of the Jews, most of whose surviving miniatures are in the Bibliothèque nationale de France; it is dated about 1470 to 1476.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jean_Fouquet",
+            "https://arlima.net/mss/france/paris/bibliotheque_nationale_de_france/nouvelles_acquisitions_francaises/21013.html"
+          ]
+        }
+      ]
+    },
+    "into-the-land /art/portraits/sketch-joshua-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "when-the-judges-ruled /art/paths/sketch/when-the-judges-ruled.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "when-the-judges-ruled /art/portraits/placeholder-soldier-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "when-the-judges-ruled /art/portraits/placeholder-farmer-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "ruth-in-bethlehem /art/portraits/sketch-ruth-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "ruth-in-bethlehem /art/chapters/ruth-1.webp": {
+      "maker": "Philip Hermogenes Calderon",
+      "note": true,
+      "claims": [
+        {
+          "text": "Philip Hermogenes Calderon was born in Poitiers, France, in 1833, trained in London and Paris, and became Keeper of the Royal Academy in 1887.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Philip_Hermogenes_Calderon"
+          ]
+        },
+        {
+          "text": "Calderon first planned to study engineering, but became so interested in drawing technical figures and diagrams that he turned to art.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Philip_Hermogenes_Calderon"
+          ]
+        },
+        {
+          "text": "Ruth and Naomi was shown at the Royal Academy in 1886 and bought by the Walker Art Gallery after the Liverpool Autumn Exhibition of 1886.",
+          "certainty": "consensus",
+          "sources": [
+            "https://victorianweb.org/painting/calderon/paintings/18.html"
+          ]
+        },
+        {
+          "text": "The painting's rosy tone suggests early morning; Orpah, on the right, has gathered her belongings to stay in Moab.",
+          "certainty": "consensus",
+          "sources": [
+            "https://victorianweb.org/painting/calderon/paintings/18.html"
+          ]
+        }
+      ]
+    },
+    "ruth-in-bethlehem /art/chapters/matt-1.webp": {
+      "maker": "Georges de La Tour",
+      "note": true,
+      "claims": [
+        {
+          "text": "Georges de La Tour set up his studio in Lunéville, in the Duchy of Lorraine, in 1620 and painted mostly religious scenes lit by candlelight.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Georges_de_La_Tour"
+          ]
+        },
+        {
+          "text": "La Tour was quickly forgotten after his death in 1652 and rediscovered in 1915 by the German art historian Hermann Voss.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Georges_de_La_Tour"
+          ]
+        },
+        {
+          "text": "The Dream of Saint Joseph dates from about 1628 to 1645 and is held by the Musée d'arts de Nantes; the visiting figure is ambiguous, an angel or a young girl.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Dream_of_Saint_Joseph_(La_Tour)"
+          ]
+        }
+      ]
+    },
+    "a-king-like-the-nations /art/paths/sketch/a-king-like-the-nations.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-king-like-the-nations /art/paths/a-king-like-the-nations.webp": {
+      "maker": "Caspar Luyken",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jan Luyken was born and died in Amsterdam, was an engraver, became a Mennonite at about 26 and wrote moralistic poetry; he and his son Caspar made the engravings for Het Menselyk Bedryf (1694).",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jan_Luyken"
+          ]
+        },
+        {
+          "text": "The etching was printed in Jan Luyken's Bible picture book, De schriftuurlyke geschiedenissen, published in Amsterdam in 1712, with plates by Caspar Luyken.",
+          "certainty": "consensus",
+          "sources": [
+            "https://data.cerl.org/stcn/23861770X?orig=1",
+            "https://en.wikipedia.org/wiki/Jan_Luyken"
+          ]
+        }
+      ]
+    },
+    "a-king-like-the-nations /art/portraits/stage-samuel-old-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-king-like-the-nations /art/portraits/stage-david-youth-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "king-after-gods-heart /art/paths/sketch/king-after-gods-heart.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "king-after-gods-heart /art/paths/king-after-gods-heart.webp": {
+      "maker": "Zanobi Strozzi",
+      "note": true,
+      "claims": [
+        {
+          "text": "Zanobi Strozzi (1412 to 1468) was a painter and manuscript illuminator born in Florence, closely associated with Fra Angelico, probably as his pupil.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Zanobi_Strozzi"
+          ]
+        },
+        {
+          "text": "Between 1446 and 1454 Strozzi worked on choir books for San Marco, commissioned by Cosimo de' Medici.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Zanobi_Strozzi"
+          ]
+        }
+      ]
+    },
+    "king-after-gods-heart /art/portraits/sketch-david-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "king-after-gods-heart /art/ideas/2-samuel/davids-son.webp": {
+      "maker": "The Tel Dan Stele",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Tel Dan Stele was found at Tel Dan in northern Israel, fragment A in 1993 and fragments B1 and B2 in 1994, and is kept at the Israel Museum, Jerusalem.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+          ]
+        },
+        {
+          "text": "The stele is written in Old Aramaic and dates to about the ninth century BC; most scholars attribute it to Hazael of Aram-Damascus, though the text does not name him.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+          ]
+        },
+        {
+          "text": "Most scholars read the phrase bytdwd as House of David; a minority disputes the reading.",
+          "certainty": "debated",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+          ]
+        }
+      ]
+    },
+    "king-after-gods-heart /art/chapters/luke-1.webp": {
+      "maker": "Henry Ossawa Tanner",
+      "note": true,
+      "claims": [
+        {
+          "text": "Henry Ossawa Tanner's father, Benjamin Tucker Tanner, became a bishop in the African Methodist Episcopal Church; Tanner moved to Paris in 1891 and became the first African American painter to gain international acclaim.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Henry_Ossawa_Tanner"
+          ]
+        },
+        {
+          "text": "Tanner travelled to Egypt and Palestine in 1897 and painted The Annunciation as his entry for the 1898 Paris Salon, showing the angel as a column of light.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Annunciation_(Tanner)"
+          ]
+        },
+        {
+          "text": "The Annunciation was acquired for the Wilstach Collection in 1899 and is held by the Philadelphia Museum of Art; it was Tanner's first work bought by an American museum.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Annunciation_(Tanner)"
+          ]
+        }
+      ]
+    },
+    "king-after-gods-heart /art/ideas/2-samuel/you-are-that-man.webp": {
+      "maker": "Palma il Giovane",
+      "note": true,
+      "claims": [
+        {
+          "text": "Palma il Giovane (about 1548 to 1628) was born in Venice into a family of painters, the great-nephew of Palma Vecchio.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Palma_il_Giovane"
+          ]
+        },
+        {
+          "text": "After Titian's death, Palma il Giovane was commissioned to complete Titian's unfinished Pietà; after Tintoretto died in 1594 he remained one of Venice's leading painters, with a large studio.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Palma_il_Giovane"
+          ]
+        }
+      ]
+    },
+    "king-after-gods-heart /art/ideas/psalms/holbein-nathan-reproves-david.webp": {
+      "maker": "Hans Holbein the Younger",
+      "note": true,
+      "claims": [
+        {
+          "text": "Hans Holbein the Younger was born about 1497 in Augsburg, worked mainly in Basel designing woodcuts and book illustrations, and became King's Painter to Henry VIII by 1536.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger"
+          ]
+        },
+        {
+          "text": "Holbein's Old Testament drawings were probably made between 1523 and 1526 and were not published until 1538, first in a folio Bible printed in Lyon and in a separate edition the same year.",
+          "certainty": "consensus",
+          "sources": [
+            "https://zsr.wfu.edu/2011/images-of-the-old-testament-by-hans-holbein",
+            "https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger"
+          ]
+        }
+      ]
+    },
+    "king-after-gods-heart /art/portraits/placeholder-prophet-d-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "israels-songbook /art/portraits/sketch-david-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "israels-songbook /art/ideas/psalms/galla-placidia-good-shepherd.webp": {
+      "maker": "The Good Shepherd",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Mausoleum of Galla Placidia in Ravenna was built between 425 and 450; its likely patron was Galla Placidia, daughter of Theodosius I, who was probably not buried there but in Rome.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mausoleum_of_Galla_Placidia"
+          ]
+        },
+        {
+          "text": "The Good Shepherd lunette over the north entrance shows Christ as a beardless shepherd among his flock, in purple and gold, with a cross-shaped staff.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Mausoleum_of_Galla_Placidia"
+          ]
+        }
+      ]
+    },
+    "israels-songbook /art/ideas/psalms/tissot-david-praying-in-the-night.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "James Tissot worked on an Old Testament series about 1896 to 1902 and never completed it before his death in 1902.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot"
+          ]
+        }
+      ]
+    },
+    "israels-songbook /art/portraits/placeholder-priest-c-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "wisdom-and-a-temple /art/paths/sketch/wisdom-and-a-temple.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "wisdom-and-a-temple /art/paths/wisdom-and-a-temple.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Doré's illustrated Bible, La Grande Bible de Tours, was published in 1866, with designs cut as wood engravings.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Doré"
+          ]
+        }
+      ]
+    },
+    "wisdom-and-a-temple /art/portraits/sketch-solomon-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-wisdom-books /art/portraits/sketch-solomon-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-wisdom-books /art/ideas/proverbs/solomon-instructing-rehoboam.webp": {
+      "maker": "Solomon instructing Rehoboam",
+      "note": true,
+      "claims": [
+        {
+          "text": "Leaves of this Bible, made in southern France, perhaps Toulouse, about 1275 to 1300, are held by the Cleveland Museum of Art.",
+          "certainty": "consensus",
+          "sources": [
+            "https://openaccess-api.clevelandart.org/api/collectiononline/metadata/2008.2.251.a"
+          ]
+        }
+      ]
+    },
+    "the-wisdom-books /art/ideas/proverbs/wisdom-has-built-her-house-icon.webp": {
+      "maker": "Wisdom Has Built Her House",
+      "note": true,
+      "claims": [
+        {
+          "text": "The icon type Wisdom Has Built Her House takes its name from Proverbs 9:1; its most notable example is a mid-sixteenth-century icon from near Novgorod.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Holy_Wisdom_(iconography)"
+          ]
+        },
+        {
+          "text": "The type is read as referring to the incarnation of Christ, with the house as the Theotokos, Mary.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Holy_Wisdom_(iconography)"
+          ]
+        }
+      ]
+    },
+    "the-wisdom-books /art/ideas/ecclesiastes/tres-riches-heures-october.webp": {
+      "maker": "The Limbourg brothers",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Très Riches Heures was made about 1412 to 1416 for John, Duke of Berry, mainly by the Limbourg brothers, Paul, Johan and Herman, and is held at the Musée Condé, Chantilly.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Très_Riches_Heures_du_Duc_de_Berry"
+          ]
+        },
+        {
+          "text": "The Limbourg brothers and the duke died in 1416, possibly of plague, leaving the manuscript unfinished; an anonymous painter added to it in the 1440s.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Très_Riches_Heures_du_Duc_de_Berry"
+          ]
+        },
+        {
+          "text": "The October miniature shows the Louvre in the background.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Très_Riches_Heures_du_Duc_de_Berry"
+          ]
+        }
+      ]
+    },
+    "the-wisdom-books /art/portraits/placeholder-elder-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-kingdom-splits /art/paths/sketch/a-kingdom-splits.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-kingdom-splits /art/paths/a-kingdom-splits.webp": {
+      "maker": "The Stoning of Adoniram (1 Kings 12)",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Thesaurus sacrarum historiarum veteris testamenti was first published in Antwerp in 1579 by Gerard de Jode, as an Old Testament edition made largely from print series De Jode already had in stock.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.swaen.com/listings/listing/watch/id/43082"
+          ]
+        },
+        {
+          "text": "Rehoboam sent Adoram (Adoniram), who was over the forced labor, and Israel stoned him to death; Rehoboam fled to Jerusalem in his chariot.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=1+Kings+12%3A18&version=ESV"
+          ]
+        }
+      ]
+    },
+    "a-kingdom-splits /art/portraits/placeholder-king-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "a-kingdom-splits /art/portraits/sketch-elijah-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "jonah-runs /art/portraits/sketch-jonah-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "jonah-runs /art/ideas/jonah/running-from-god.webp": {
+      "maker": "Peter Paul Rubens",
+      "note": true,
+      "claims": [
+        {
+          "text": "Peter Paul Rubens spent most of his career in Antwerp, ran a large workshop, and worked as a diplomat; Philip IV of Spain and Charles I of England both knighted him.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+          ]
+        }
+      ]
+    },
+    "jonah-runs /art/ideas/jonah/should-i-not-care.webp": {
+      "maker": "Jonah Under the Gourd Vine",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jonah Under the Gourd Vine is an Anatolian marble of about AD 280 to 290 in the Cleveland Museum of Art, one of a group of Jonah sculptures.",
+          "certainty": "consensus",
+          "sources": [
+            "https://openaccess-api.clevelandart.org/api/collectiononline/metadata/1965.239"
+          ]
+        },
+        {
+          "text": "An unconfirmed report says the whole group was found in a single huge pithos, or jar.",
+          "certainty": "debated",
+          "sources": [
+            "https://openaccess-api.clevelandart.org/api/collectiononline/metadata/1965.239"
+          ]
+        }
+      ]
+    },
+    "the-prophets-speak /art/portraits/placeholder-prophet-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "Amos was among the shepherds of Tekoa.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Amos+1%3A1&version=ESV"
+          ]
+        }
+      ]
+    },
+    "the-prophets-speak /art/portraits/sketch-isaiah-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-prophets-speak /art/chapters/isa-53.webp": {
+      "maker": "The Great Isaiah Scroll (1QIsaᵃ)",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Great Isaiah Scroll was found by Bedouin shepherds in Qumran Cave 1 in late 1946 or early 1947 and is dated to about 125 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Great_Isaiah_Scroll"
+          ]
+        },
+        {
+          "text": "It is the oldest known complete copy of the Book of Isaiah, about 7.34 meters (24 feet) long, and is housed in the Shrine of the Book at the Israel Museum.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Great_Isaiah_Scroll"
+          ]
+        }
+      ]
+    },
+    "the-prophets-speak /art/ideas/acts/rembrandt-baptism-of-the-eunuch.webp": {
+      "maker": "Rembrandt",
+      "note": false,
+      "claims": [
+        {
+          "text": "Rembrandt's The Baptism of the Eunuch is signed RH 1626 and has been owned by the Museum Catharijneconvent, Utrecht, since 1976.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Baptism_of_the_Eunuch"
+          ]
+        }
+      ]
+    },
+    "the-prophets-speak /art/facts/samaria-ivory-lotus.webp": {
+      "maker": "Ivory chain of lotus buds and blossoms from Samaria",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Samaria ivories date to the ninth to eighth centuries BC, when Samaria was the capital of Israel, and were mainly parts of furniture decoration found near the palace.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.iaw.unibe.ch/forschung/vorderasiatische_archaeologie/the_ivory_carvings_from_samaria/index_ger.html"
+          ]
+        },
+        {
+          "text": "The Samaria ivories combine Egyptian motifs in a Phoenician style and probably came from Phoenicia.",
+          "certainty": "consensus",
+          "sources": [
+            "https://cojs.org/?p=7499"
+          ]
+        }
+      ]
+    },
+    "both-kingdoms-fall /art/paths/sketch/both-kingdoms-fall.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "both-kingdoms-fall /art/paths/both-kingdoms-fall.webp": {
+      "maker": "The Babylonian Chronicle tablet on the capture of Jerusalem in 597 BC",
+      "note": true,
+      "claims": [
+        {
+          "text": "The chronicle of Nebuchadnezzar's early years (ABC 5, BM 21946) is in the British Museum and was published by Donald Wiseman in 1956.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Babylonian_Chronicles"
+          ]
+        },
+        {
+          "text": "For Nebuchadnezzar's seventh year the chronicle records the siege of the city of Judah, its capture on the second of Adar (March 597 BC), the capture of its king, and the installation of a king of his own choice.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(597_BC)",
+            "https://www.livius.org/cg-cm/chronicles/abc5/jerusalem.html"
+          ]
+        }
+      ]
+    },
+    "both-kingdoms-fall /art/portraits/placeholder-king-d-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "both-kingdoms-fall /art/portraits/placeholder-king-foreign-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "both-kingdoms-fall /art/facts/lachish-letter.webp": {
+      "maker": "A Hebrew letter in ink on pottery from Lachish",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Lachish letters, ink inscriptions on pottery, were discovered by James Leslie Starkey at Lachish in January and February 1935.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lachish_letters"
+          ]
+        },
+        {
+          "text": "They were likely written shortly before Nebuchadnezzar's forces took Lachish in about 588 to 586 BC; seventeen are in the British Museum.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Lachish_letters"
+          ]
+        }
+      ]
+    },
+    "exiles-in-babylon /art/paths/sketch/exiles-in-babylon.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "exiles-in-babylon /art/paths/exiles-in-babylon.webp": {
+      "maker": "Raphael",
+      "note": false,
+      "claims": [
+        {
+          "text": "Raphael's Vision of Ezekiel is a small oil panel dated about 1517 to 1518.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ezekiel%27s_Vision_(Raphael)",
+            "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+          ]
+        },
+        {
+          "text": "It is kept in the Palatine Gallery of the Palazzo Pitti in Florence.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ezekiel%27s_Vision_(Raphael)",
+            "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+          ]
+        },
+        {
+          "text": "A small figure lit by a ray of light at the lower left is usually identified as Ezekiel.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+          ]
+        }
+      ]
+    },
+    "exiles-in-babylon /art/portraits/placeholder-man-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "exiles-in-babylon /art/ideas/daniel/three-in-the-furnace.webp": {
+      "maker": "Three Youths in the Fiery Furnace",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Hosios Loukas monastery is near Distomo in Boeotia, Greece, on the slopes of Mount Helicon.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hosios_Loukas"
+          ]
+        },
+        {
+          "text": "The mosaic of the three youths in the fiery furnace dates from the eleventh century and is in the diakonikon, a side chapel of the church.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(diakonikon)_-_Fiery_furnace_01.jpg",
+            "https://en.wikipedia.org/wiki/Hosios_Loukas"
+          ]
+        }
+      ]
+    },
+    "exiles-in-babylon /art/portraits/placeholder-prophet-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "exiles-in-babylon /art/facts/jehoiachin-ration-tablet.webp": {
+      "maker": "A Babylonian ration tablet naming Jehoiachin",
+      "note": true,
+      "claims": [
+        {
+          "text": "Robert Koldewey's excavations at Babylon, between 1899 and 1917, found the ration tablets in a vaulted building near the Ishtar Gate.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+          ]
+        },
+        {
+          "text": "The tablets date to about 595 to 570 BC and record oil rations for Ya'u-kinu, king of the land of Yahudu, and his sons, identified as Jehoiachin.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+          ]
+        },
+        {
+          "text": "The tablets are kept in the Museum of the Ancient Near East in the Pergamon Museum, Berlin.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+          ]
+        }
+      ]
+    },
+    "coming-home /art/paths/sketch/read-and-explained.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "coming-home /art/paths/coming-home.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Doré's Nehemiah Views the Ruins of Jerusalem's Walls is dated 1866 and illustrates Nehemiah 2.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg"
+          ]
+        },
+        {
+          "text": "Nehemiah went out by night to inspect the broken walls of Jerusalem.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Nehemiah+2%3A11-16&version=NIV"
+          ]
+        }
+      ]
+    },
+    "coming-home /art/portraits/placeholder-king-foreign-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "coming-home /art/ideas/ezra/dore-cyrus-vessels.webp": {
+      "maker": "Gustave Doré",
+      "note": true,
+      "claims": [
+        {
+          "text": "Doré's Cyrus Restores the Vessels of the Temple is dated 1866, from Doré's English Bible.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg"
+          ]
+        },
+        {
+          "text": "Cyrus brought out the vessels Nebuchadnezzar had taken from the temple in Jerusalem and handed them over for the return.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Ezra+1%3A7-11&version=NIV"
+          ]
+        },
+        {
+          "text": "Doré was born in Strasbourg in 1832 and began as a caricaturist for Le journal pour rire at fifteen, in Paris.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        },
+        {
+          "text": "Doré's illustrated Bible of 1866 had 241 engravings.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        }
+      ]
+    },
+    "coming-home /art/portraits/placeholder-prophet-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "coming-home /art/ideas/nehemiah/luyken-ezra-reads.webp": {
+      "maker": "Jan Luyken",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jan Luyken lived from 1649 to 1712 and was born and died in Amsterdam.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jan_Luyken"
+          ]
+        },
+        {
+          "text": "Luyken joined the Mennonite church at 26 and made 104 etchings for the 1685 edition of the Martyrs Mirror.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jan_Luyken"
+          ]
+        },
+        {
+          "text": "The print, after Luyken's own design, was published by Pieter Mortier in Amsterdam in 1700 for David Martin's history of the Old and New Testaments, illustrated with more than 400 prints; it is in the Rijksmuseum.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Ezra_leest_publiekelijk_de_wetten_van_Mozes_voor,_RP-P-OB-44.912.jpg"
+          ]
+        }
+      ]
+    },
+    "coming-home /art/ideas/ezra/cyrus-cylinder.webp": {
+      "maker": "The Cyrus Cylinder",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Cyrus Cylinder was made about 539 to 530 BC and placed in the foundations of the Esagila temple in Babylon.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+          ]
+        },
+        {
+          "text": "Hormuzd Rassam found it at Babylon in 1879.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+          ]
+        },
+        {
+          "text": "It describes Cyrus restoring temples and returning displaced peoples and statues to their homes.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+          ]
+        },
+        {
+          "text": "The cylinder does not mention Jews, Judah or Jerusalem, and scholars debate its link to the return described in Ezra.",
+          "certainty": "debated",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+          ]
+        },
+        {
+          "text": "It is kept in the British Museum, London.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+          ]
+        }
+      ]
+    },
+    "esther-in-susa /art/portraits/placeholder-woman-egyptian-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "esther-in-susa /art/ideas/esther/bol-esther-mordecai.webp": {
+      "maker": "Ferdinand Bol",
+      "note": true,
+      "claims": [
+        {
+          "text": "Ferdinand Bol was born in Dordrecht, was an apprentice of Rembrandt and lived in his house in Amsterdam.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ferdinand_Bol"
+          ]
+        },
+        {
+          "text": "In 1669 Bol married Anna van Erckel, a widow, and afterward retired from painting.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ferdinand_Bol"
+          ]
+        },
+        {
+          "text": "The painting is dated 1654 on its Commons record, oil on canvas, in the Hermitage; the Hermitage catalogues it as Nathan and Bathsheba.",
+          "certainty": "debated",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:%27Esther_and_Mordecai%27_by_Ferdinand_Bol,_1654,_The_Hermitage.JPG"
+          ]
+        }
+      ]
+    },
+    "esther-in-susa /art/portraits/placeholder-official-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "Mordecai recorded these events and sent letters to the Jews establishing the days of Purim.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Esther+9%3A20-22&version=NIV"
+          ]
+        }
+      ]
+    },
+    "esther-in-susa /art/ideas/esther/megillah-amsterdam.webp": {
+      "maker": "Illustrated Esther scroll (megillah)",
+      "note": true,
+      "claims": [
+        {
+          "text": "The scroll is an eighteenth-century parchment megillah, possibly from Alsace, in the Jewish Historical Museum, Amsterdam.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Book_of_Esther_JHM_Amsterdam_08112012_06.jpg"
+          ]
+        },
+        {
+          "text": "A megillah is a handwritten scroll of the book of Esther read at the festival of Purim.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Book_of_Esther_JHM_Amsterdam_08112012_06.jpg"
+          ]
+        }
+      ]
+    },
+    "esther-in-susa /art/ideas/esther/persepolis-audience-relief.webp": {
+      "maker": "Relief of a royal audience from Persepolis",
+      "note": true,
+      "claims": [
+        {
+          "text": "Two nearly identical audience reliefs found in the Persepolis Treasury once decorated the eastern and northern stairs of the Apadana, the audience hall.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.livius.org/articles/place/persepolis/persepolis-photos/persepolis-treasury/"
+          ]
+        },
+        {
+          "text": "The relief is held in the National Museum of Iran, Tehran.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Persepolis_-_Royal_audience_low-relief.jpg"
+          ]
+        },
+        {
+          "text": "Mordecai was second in rank to King Xerxes.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Esther+10%3A3&version=NIV"
+          ]
+        }
+      ]
+    },
+    "between-the-testaments /art/portraits/placeholder-prophet-b-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "between-the-testaments /art/ideas/malachi/romanino-malachi.webp": {
+      "maker": "Romanino",
+      "note": true,
+      "claims": [
+        {
+          "text": "Romanino, born Girolamo Romani in Brescia, worked in Brescia and nearby cities.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Romanino"
+          ]
+        },
+        {
+          "text": "He painted Passion frescoes in Cremona cathedral in 1519 to 1520, and by 1521 Pordenone had replaced him there.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Romanino"
+          ]
+        },
+        {
+          "text": "The fresco of the prophet Malachi is in the refectory of the convent of the Santissimo Corpo di Cristo, San Cristo, in Brescia.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Refettorio_Romanino_San_Cristo_Profeta_Malachia_Brescia.jpg"
+          ]
+        }
+      ]
+    },
+    "between-the-testaments /art/chapters/mal-3.webp": {
+      "maker": "Jacob Cornelisz van Oostsanen",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jacob Cornelisz van Oostsanen was born in or near Oostzaan, bought a house on the Kalverstraat in Amsterdam in 1500, and is called one of the first important artists working in Amsterdam.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jacob_Cornelisz_van_Oostsanen"
+          ]
+        },
+        {
+          "text": "He is credited with about 200 woodcuts.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jacob_Cornelisz_van_Oostsanen"
+          ]
+        },
+        {
+          "text": "The woodcut of the prophet Malachi belongs to the series The Prophets, dated 1521 to 1525, in the Rijksmuseum.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:De_profeet_Maleachi_De_Profeten_(serietitel),_RP-P-BI-6321.jpg"
+          ]
+        },
+        {
+          "text": "Malachi 3 speaks of God's messenger who will prepare the way.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Malachi+3%3A1&version=NIV"
+          ]
+        }
+      ]
+    },
+    "between-the-testaments /art/ideas/malachi/elijah-chariot-poulakis.webp": {
+      "maker": "Theodore Poulakis",
+      "note": true,
+      "claims": [
+        {
+          "text": "Theodore Poulakis was born in Chania, Crete, in 1622, lived in Venice and Corfu, and died in Corfu in 1692.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Theodore_Poulakis"
+          ]
+        },
+        {
+          "text": "The icon was painted in the second half of the 1600s for the Church of Prophet Elijah in Ano Korakiana, Corfu.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Poulakis_Theodoros-The_ascension_of_prophen_Elijah_and_scenes_from_his_life_(borders).jpg"
+          ]
+        },
+        {
+          "text": "It was stolen in 1976 and cut into nine pieces, recovered, conserved, and is now in the Byzantine and Christian Museum, Athens.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Poulakis_Theodoros-The_ascension_of_prophen_Elijah_and_scenes_from_his_life_(borders).jpg"
+          ]
+        },
+        {
+          "text": "Malachi says God will send Elijah before the great and dreadful day of the Lord.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Malachi+4%3A5&version=NIV"
+          ]
+        }
+      ]
+    },
+    "word-became-flesh /art/paths/sketch/the-word-became-flesh.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "word-became-flesh /art/paths/word-became-flesh.webp": {
+      "maker": "Gerard van Honthorst",
+      "note": true,
+      "claims": [
+        {
+          "text": "Gerard van Honthorst was born in Utrecht in 1592 and was in Rome from about 1616 to 1620.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerard_van_Honthorst"
+          ]
+        },
+        {
+          "text": "Italians called him Gherardo delle Notti, Gerard of the Night, though the nickname spread mainly later.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+            "https://en.wikipedia.org/wiki/Adoration_of_the_Child_(Honthorst)"
+          ]
+        },
+        {
+          "text": "The Adoration of the Child dates from about 1619 to 1621 and is in the Uffizi, Florence.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Adoration_of_the_Child_(Honthorst)"
+          ]
+        },
+        {
+          "text": "John says the light shines in the darkness.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=John+1%3A5&version=NIV"
+          ]
+        }
+      ]
+    },
+    "word-became-flesh /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "word-became-flesh /art/chapters/john-1.webp": {
+      "maker": "Papyrus 66",
+      "note": true,
+      "claims": [
+        {
+          "text": "Papyrus 66 is a near-complete codex of John's Gospel, found in 1952 near Dishna, Egypt, and kept in the Bodmer Library in Cologny-Geneva.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Papyrus_66"
+          ]
+        },
+        {
+          "text": "It is often dated to about AD 200; other scholars argue for an earlier or a fourth-century date.",
+          "certainty": "debated",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Papyrus_66"
+          ]
+        },
+        {
+          "text": "It is one of the oldest well-preserved New Testament manuscripts known.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Papyrus_66"
+          ]
+        }
+      ]
+    },
+    "word-became-flesh /art/chapters/luke-2.webp": {
+      "maker": "Govert Flinck",
+      "note": false,
+      "claims": [
+        {
+          "text": "Flinck's Angels Announcing the Birth of Christ to the Shepherds is dated 1639 and is in the Louvre.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Govert_Flinck_-_Angels_Announcing_the_Birth_of_Christ_to_the_Shepherds_-_WGA07928.jpg"
+          ]
+        }
+      ]
+    },
+    "word-became-flesh /art/portraits/sketch-mary-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-first-christmas /art/portraits/sketch-mary-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-first-christmas /art/chapters/luke-1.webp": {
+      "maker": "Henry Ossawa Tanner",
+      "note": false,
+      "claims": []
+    },
+    "the-first-christmas /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-first-christmas /art/chapters/matt-2.webp": {
+      "maker": "Giotto",
+      "note": true,
+      "claims": [
+        {
+          "text": "Giotto was born around 1267, probably in or near Florence.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Giotto"
+          ]
+        },
+        {
+          "text": "Vasari tells that Giotto answered a pope's request for a sample of his work with a perfect circle drawn freehand.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Giotto"
+          ]
+        },
+        {
+          "text": "The Scrovegni Chapel in Padua was built for the banker Enrico Scrovegni as a family chapel and funerary monument, and Giotto's frescoes date between 1303 and 1305.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Scrovegni_Chapel"
+          ]
+        },
+        {
+          "text": "Halley's comet, seen in 1301, probably inspired Giotto's comet-like star, though some argue for other comets.",
+          "certainty": "debated",
+          "sources": [
+            "https://www.esa.int/ESA_Multimedia/Images/1998/01/The_adoration_of_the_Magi"
+          ]
+        }
+      ]
+    },
+    "the-first-christmas /art/portraits/placeholder-king-herodian-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "follow-me /art/paths/sketch/follow-me.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "follow-me /art/paths/follow-me.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "Tissot's The Calling of Saint Peter and Saint Andrew is dated 1886 to 1894 and is in the Brooklyn Museum.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.brooklynmuseum.org/opencollection/objects/4458"
+          ]
+        }
+      ]
+    },
+    "follow-me /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "follow-me /art/portraits/sketch-john-the-baptist-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "upside-down-kingdom /art/paths/sketch/upside-down-kingdom.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "upside-down-kingdom /art/paths/upside-down-kingdom.webp": {
+      "maker": "Carl Bloch",
+      "note": true,
+      "claims": [
+        {
+          "text": "Carl Bloch was born in Copenhagen; his parents wanted him to become a naval officer; he lived in Italy from 1859 to 1866.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Carl_Bloch"
+          ]
+        },
+        {
+          "text": "He painted twenty-three scenes from the life of Christ for the King's Chapel at Frederiksborg Castle in Hillerød between 1865 and 1879.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Carl_Bloch"
+          ]
+        },
+        {
+          "text": "The Sermon on the Mount is dated 1877 and is part of that series.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.worldhistory.org/image/19573/sermon-on-the-mount/"
+          ]
+        }
+      ]
+    },
+    "upside-down-kingdom /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "upside-down-kingdom /art/portraits/placeholder-place-levant-medium-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "who-do-you-say /art/paths/sketch/who-do-you-say.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "who-do-you-say /art/paths/who-do-you-say.webp": {
+      "maker": "Pietro Perugino",
+      "note": true,
+      "claims": [
+        {
+          "text": "Perugino, born Pietro Vannucci, is named for Perugia, where he trained.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pietro_Perugino"
+          ]
+        },
+        {
+          "text": "Pope Sixtus IV commissioned Perugino to decorate the new chapel, and the Delivery of the Keys dates from about 1481 to 1482.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Delivery_of_the_Keys"
+          ]
+        },
+        {
+          "text": "A superstition held that the cardinal housed in the cell beneath this fresco during a conclave was likely to be elected pope.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Delivery_of_the_Keys"
+          ]
+        },
+        {
+          "text": "Jesus promises Peter the keys of the kingdom of heaven after Peter's confession.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=Matthew+16%3A15-19&version=NIV"
+          ]
+        }
+      ]
+    },
+    "who-do-you-say /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "who-do-you-say /art/portraits/sketch-lazarus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-cross /art/paths/sketch/the-place-of-the-skull.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-cross /art/paths/the-cross.webp": {
+      "maker": "Pieter Bruegel the Elder",
+      "note": true,
+      "claims": [
+        {
+          "text": "Bruegel lived in Antwerp from 1555 to 1563, moved to Brussels around 1563, married there, and died in 1569; his sons Pieter the Younger and Jan became painters.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+          ]
+        },
+        {
+          "text": "The Procession to Calvary is signed and dated 1564 and is in the Kunsthistorisches Museum, Vienna.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Procession_to_Calvary_(Bruegel)"
+          ]
+        },
+        {
+          "text": "It may have been commissioned by Niclaes Jonghelinck, an Antwerp collector who owned sixteen Bruegels.",
+          "certainty": "debated",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Procession_to_Calvary_(Bruegel)"
+          ]
+        }
+      ]
+    },
+    "the-cross /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-cross /art/portraits/placeholder-roman-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "he-is-risen /art/paths/sketch/the-stone-rolled-away.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "he-is-risen /art/paths/he-is-risen.webp": {
+      "maker": "Fra Angelico",
+      "note": true,
+      "claims": [
+        {
+          "text": "Fra Angelico was born Guido di Pietro in Tuscany and became a Dominican friar; contemporaries called him Fra Giovanni Angelico.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Fra_Angelico"
+          ]
+        },
+        {
+          "text": "At San Marco in Florence he painted a fresco in each cell as an aid to prayer; Cosimo de' Medici commissioned the convent's decoration.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Fra_Angelico"
+          ]
+        },
+        {
+          "text": "The Resurrection fresco in Cell 8 is dated about 1440 to 1442, with sources varying.",
+          "certainty": "consensus",
+          "sources": [
+            "https://learnofchrist.com/art/artwork/fra-angelico-resurrection-cell-8"
+          ]
+        }
+      ]
+    },
+    "he-is-risen /art/portraits/stage-jesus-risen-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "he-is-risen /art/chapters/john-stanhope-why-seek-ye-the-living-among-the-dead-st-luke--f126a3.webp": {
+      "maker": "John Roddam Spencer Stanhope",
+      "note": true,
+      "claims": [
+        {
+          "text": "Stanhope was born near Barnsley, Yorkshire, joined Rossetti's Oxford Union murals, suffered from asthma, wintered in Florence and moved there permanently in 1880.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/John_Roddam_Spencer_Stanhope"
+          ]
+        },
+        {
+          "text": "The painting is a replica of one of twelve panels for the chapel at Marlborough College, dated 1886, shown at the Grosvenor Gallery in 1886, and held by the Art Gallery of New South Wales in Sydney.",
+          "certainty": "consensus",
+          "sources": [
+            "https://victorianweb.org/painting/stanhope/paintings/3.html"
+          ]
+        }
+      ]
+    },
+    "he-is-risen /art/portraits/sketch-mary-magdalene-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-spirit-comes /art/paths/sketch/the-spirit-comes.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-spirit-comes /art/paths/the-spirit-comes.webp": {
+      "maker": "Titian",
+      "note": true,
+      "claims": [
+        {
+          "text": "Titian was born in Pieve di Cadore and worked mainly in Venice, where he died in 1576.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Titian"
+          ]
+        },
+        {
+          "text": "Titian's Pentecost in Santa Maria della Salute dates from 1555 and is a second version, painted after the first deteriorated and led to legal proceedings with the canons of Santo Spirito in Isola.",
+          "certainty": "consensus",
+          "sources": [
+            "https://basilicasalutevenezia.it/?p=21101"
+          ]
+        },
+        {
+          "text": "The painting was moved to Santa Maria della Salute from the island of Santo Spirito in 1656.",
+          "certainty": "consensus",
+          "sources": [
+            "https://basilicasalutevenezia.it/?p=21101"
+          ]
+        }
+      ]
+    },
+    "the-spirit-comes /art/portraits/sketch-peter-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-spirit-comes /art/ideas/acts/el-greco-pentecost.webp": {
+      "maker": "El Greco",
+      "note": true,
+      "claims": [
+        {
+          "text": "El Greco, Spanish for the Greek, was born on Crete, trained as an icon painter, worked in Venice and Rome, and settled in Toledo in 1577.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/El_Greco"
+          ]
+        },
+        {
+          "text": "El Greco's Pentecost is probably one of the canvases of the altarpiece for the Colegio de doña María de Aragón in Madrid, painted 1596 to 1600; five surviving canvases are in the Prado.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pentecost_(El_Greco)"
+          ]
+        }
+      ]
+    },
+    "the-spirit-comes /art/portraits/sketch-stephen-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-spirit-comes /art/chapters/acts-6.webp": {
+      "maker": "Philip Galle after Maerten van Heemskerck",
+      "note": true,
+      "claims": [
+        {
+          "text": "Maarten van Heemskerck worked mainly in Haarlem, spent 1532 to 1536 in Italy drawing classical sculpture and ruins, and died in 1574.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Maarten_van_Heemskerck"
+          ]
+        },
+        {
+          "text": "Philip Galle was born in Haarlem and engraved several works by Heemskerck; he later moved to Antwerp.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Philips_Galle"
+          ]
+        },
+        {
+          "text": "Galle's Acts of the Apostles series, after Heemskerck's drawings, has 34 plates and was produced in Antwerp in 1575, the year after Heemskerck's death.",
+          "certainty": "consensus",
+          "sources": [
+            "https://collections.tepapa.govt.nz/object/37343"
+          ]
+        }
+      ]
+    },
+    "the-spirit-comes /art/ideas/acts/rembrandt-stoning-of-stephen.webp": {
+      "maker": "Rembrandt",
+      "note": false,
+      "claims": [
+        {
+          "text": "Rembrandt made The Stoning of Saint Stephen in 1625, at the age of 19; it is his first signed painting and is in the Musée des Beaux-Arts de Lyon.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen"
+          ]
+        },
+        {
+          "text": "A figure between Stephen and the man raising a large rock is identified as a self-portrait of Rembrandt.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen"
+          ]
+        }
+      ]
+    },
+    "the-door-opens /art/paths/sketch/the-door-opens.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-door-opens /art/paths/the-door-opens.webp": {
+      "maker": "Gerbrand van den Eeckhout",
+      "note": true,
+      "claims": [
+        {
+          "text": "Gerbrand van den Eeckhout was born in Amsterdam in 1621, was a favorite student of Rembrandt, and his paintings were sometimes confused with his master's.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerbrand_van_den_Eeckhout"
+          ]
+        },
+        {
+          "text": "Eeckhout was unmarried and late in life lived with his widowed sister-in-law and her five children on the Herengracht in Amsterdam.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerbrand_van_den_Eeckhout"
+          ]
+        },
+        {
+          "text": "The Vision of Cornelius the Centurion is signed and dated 1664 and is in the Walters Art Museum, Baltimore.",
+          "certainty": "consensus",
+          "sources": [
+            "https://art.thewalters.org/detail/32288/vision-of-cornelius-the-centurion/",
+            "https://en.wikipedia.org/wiki/Gerbrand_van_den_Eeckhout"
+          ]
+        }
+      ]
+    },
+    "the-door-opens /art/portraits/sketch-paul-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-door-opens /art/ideas/acts/bruegel-conversion-of-paul.webp": {
+      "maker": "Pieter Bruegel the Elder",
+      "note": true,
+      "claims": [
+        {
+          "text": "Pieter Bruegel the Elder painted The Conversion of Paul in 1567; it is in the Kunsthistorisches Museum, Vienna, and shows Saul fallen from his horse, small within a mountain landscape with an army.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.khm.at/en/artworks/the-conversion-of-paul-328"
+          ]
+        },
+        {
+          "text": "Bruegel lived in Antwerp from 1555 to 1563, moved to Brussels around 1563, married there, and died in 1569; his sons Pieter the Younger and Jan became painters.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+          ]
+        }
+      ]
+    },
+    "the-door-opens /art/portraits/sketch-peter-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-door-opens /art/ideas/acts/fetti-peters-vision.webp": {
+      "maker": "Domenico Fetti",
+      "note": true,
+      "claims": [
+        {
+          "text": "Domenico Fetti was born in Rome about 1589, worked in Mantua under Gonzaga patronage from 1613 to 1622, left for Venice after feuds with prominent Mantuans, and died in Venice in 1623 aged about 34.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Domenico_Fetti"
+          ]
+        },
+        {
+          "text": "Fetti's Vision of Saint Peter dates from about 1619, was in the Gonzaga collection in Mantua in 1627, belonged to Charles I of England in 1628, and is now in the Kunsthistorisches Museum, Vienna.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Peter%27s_vision_of_a_sheet_with_animals_-_Kunsthistorisches_Museum_Wien.jpg"
+          ]
+        }
+      ]
+    },
+    "the-door-opens /art/ideas/acts/antakya-st-peter-church.webp": {
+      "maker": "The Church of Saint Peter",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Church of Saint Peter is a cave church on Mount Starius near Antakya, ancient Antioch; tradition holds that Peter preached in Antioch and founded its church.",
+          "certainty": "tradition",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Church_of_Saint_Peter"
+          ]
+        },
+        {
+          "text": "The church's oldest surviving parts date from at least the 4th or 5th century; Crusaders lengthened it after taking Antioch in 1098, and Capuchin friars rebuilt the facade in 1863.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Church_of_Saint_Peter"
+          ]
+        },
+        {
+          "text": "Acts 11:26 says the disciples were first called Christians at Antioch.",
+          "certainty": "scripture",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Church_of_Saint_Peter"
+          ]
+        }
+      ]
+    },
+    "the-door-opens /art/portraits/placeholder-soldier-roman-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-letters /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-letters /art/portraits/sketch-paul-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-letters /art/ideas/1-corinthians/bronze-mirror.webp": {
+      "maker": "Greek bronze mirror",
+      "note": true,
+      "claims": [
+        {
+          "text": "The mirror is Greek bronze, from the second half of the 4th century BC, accession 1982.331 at the Metropolitan Museum of Art.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Bronze_circular_mirror_MET_DP20839.jpg"
+          ]
+        },
+        {
+          "text": "The Met's record says this mirror was restituted in June 2026 and is no longer in its collection.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.metmuseum.org/art/collection/search/255768"
+          ]
+        }
+      ]
+    },
+    "the-letters /art/facts/p46.webp": {
+      "maker": "A double leaf of Papyrus 46 with part of Romans",
+      "note": true,
+      "claims": [
+        {
+          "text": "Papyrus 46 is an early manuscript of Paul's letters, dated by handwriting to about AD 175 to 225.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Papyrus_46"
+          ]
+        },
+        {
+          "text": "Its find spot is unknown, but it most likely comes from Egypt, probably the Faiyum.",
+          "certainty": "debated",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Papyrus_46"
+          ]
+        },
+        {
+          "text": "Its leaves are held by the Chester Beatty Library in Dublin and the University of Michigan.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Papyrus_46"
+          ]
+        }
+      ]
+    },
+    "to-rome /art/paths/sketch/rome-at-last.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "to-rome /art/paths/to-rome.webp": {
+      "maker": "Rembrandt",
+      "note": false,
+      "claims": [
+        {
+          "text": "Rembrandt's The Apostle Paul in Prison dates from 1627 and is in the Staatsgalerie Stuttgart.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/List_of_paintings_by_Rembrandt"
+          ]
+        },
+        {
+          "text": "Rembrandt was 19 in 1625, so about 21 in 1627.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/The_Stoning_of_Saint_Stephen"
+          ]
+        }
+      ]
+    },
+    "to-rome /art/portraits/sketch-paul-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "to-rome /art/chapters/acts-27.webp": {
+      "maker": "F",
+      "note": true,
+      "claims": [
+        {
+          "text": "The picture comes from William A. Foster's The Bible Panorama, or The Holy Scriptures in Picture and Story, 1891, and shows Paul's shipwreck, Acts 27.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:The_Bible_panorama,_or_The_Holy_Scriptures_in_picture_and_story_(1891)_(14598394969).jpg"
+          ]
+        }
+      ]
+    },
+    "to-rome /art/ideas/acts/la-hyre-paul-on-malta.webp": {
+      "maker": "Laurent de La Hyre",
+      "note": true,
+      "claims": [
+        {
+          "text": "Laurent de La Hyre was born in Paris, never visited Italy, and was a founding member of the French Royal Academy of Painting and Sculpture in 1648.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Laurent_de_La_Hyre"
+          ]
+        },
+        {
+          "text": "Saint Paul Shipwrecked on Malta dates from 1630 and is in the Birmingham Museum of Art, Alabama.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Laurent_de_La_Hyre%27s_Saint_Paul_Shipwrecked_on_Malta.jpg"
+          ]
+        }
+      ]
+    },
+    "to-rome /art/chapters/2tim-4.webp": {
+      "maker": "Rembrandt",
+      "note": false,
+      "claims": [
+        {
+          "text": "Rembrandt's The Apostle Paul in Prison dates from 1627 and is in the Staatsgalerie Stuttgart.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/List_of_paintings_by_Rembrandt"
+          ]
+        }
+      ]
+    },
+    "the-lamb-on-the-throne /art/paths/sketch/the-lamb-on-the-throne.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-lamb-on-the-throne /art/paths/the-lamb-on-the-throne.webp": {
+      "maker": "Hubert and Jan van Eyck",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Ghent Altarpiece was commissioned by Joos Vijd and Lysbette Borluut and completed in 1432; Hubert van Eyck is thought to have designed it and Jan van Eyck painted most of it. It is in Saint Bavo's Cathedral, Ghent.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+          ]
+        },
+        {
+          "text": "The Just Judges panel was stolen in 1934 and is still missing; in 1942 the altarpiece was seized on Hitler's order and hidden in the Altaussee salt mines until 1945.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+          ]
+        }
+      ]
+    },
+    "the-lamb-on-the-throne /art/portraits/sketch-john-son-of-zebedee-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-lamb-on-the-throne /art/ideas/revelation/durer-seven-candlesticks.webp": {
+      "maker": "Albrecht Dürer",
+      "note": true,
+      "claims": [
+        {
+          "text": "Dürer's Apocalypse, published in Nuremberg in 1498, is a series of 15 woodcuts on Revelation, made when many expected the world to end around 1500; Dürer published and sold it himself and it made him famous across Europe.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Apocalypse_(D%C3%BCrer)"
+          ]
+        }
+      ]
+    },
+    "the-lamb-on-the-throne /art/portraits/placeholder-jesus-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "the-lamb-on-the-throne /art/ideas/revelation/bamberg-lamb-and-the-sealed-book.webp": {
+      "maker": "The Lamb and the book with seven seals",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Bamberg Apocalypse was made at the Reichenau scriptorium and completed between 1000 and 1020.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bamberg_Apocalypse"
+          ]
+        },
+        {
+          "text": "Henry II and Cunigunde gave it to the newly founded Collegiate Abbey of Saint Stephan in Bamberg; it is held by the Bamberg State Library.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bamberg_Apocalypse"
+          ]
+        }
+      ]
+    },
+    "the-lamb-on-the-throne /art/portraits/placeholder-concept-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "all-things-new /art/paths/sketch/all-things-new.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "all-things-new /art/paths/all-things-new.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Doré's illustrated Bible, La Grande Bible de Tours, was published by Mame in Tours in 1866 with 241 wood engravings.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9%27s_illustrations_for_La_Grande_Bible_de_Tours"
+          ]
+        }
+      ]
+    },
+    "all-things-new /art/portraits/sketch-jerusalem-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "all-things-new /art/ideas/revelation/duvet-new-jerusalem.webp": {
+      "maker": "Jean Duvet",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jean Duvet was a French goldsmith and engraver, goldsmith to Francis I and Henry II, who lived in Langres.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jean_Duvet"
+          ]
+        },
+        {
+          "text": "The frontispiece of his Apocalypse, dated 1555, says he was 70; the series was published with text in Lyon in 1561.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jean_Duvet"
+          ]
+        }
+      ]
+    },
+    "all-things-new /art/portraits/stage-jesus-revelation-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    },
+    "all-things-new /art/ideas/revelation/duvet-fountain-of-living-water.webp": {
+      "maker": "Jean Duvet",
+      "note": false,
+      "claims": []
+    },
+    "all-things-new /art/portraits/placeholder-concept-medallion.webp": {
+      "maker": null,
+      "note": false,
+      "claims": []
+    }
+  }
+}

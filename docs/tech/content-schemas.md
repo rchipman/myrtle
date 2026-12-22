@@ -112,7 +112,12 @@ failures):
 - A path's narration file holds the narrator's own lines; `scripts/audio/narrate.mjs`
   voices them with the page text it reads straight from the path. Per stop:
   `welcome`, `arcIntro`, `picture`, `leadIns` (by ref), `quizIntro`,
-  `explorerRecap`, `spotlight`, `reflectStop`, `handoff`. Per path: `award`,
+  `explorerRecap`, `spotlight`, `reflectStop`, `handoff`, and `art` (each
+  slide picture's part, by its file, keyed `<stop>/art-<file>` when voiced;
+  placed after its card's words by `src/lib/content/slide-pictures.ts`, its
+  maker, note and sourced claims in `content/art/slide-art-claims.json`).
+  The opening's `picture` line gives way where its picture has an `art`
+  part. Per path: `award`,
   `arcAwards`, `asides` (`world`, `spotlight`: wordings taken in turn),
   `check`, `checkExplorer`, `review`, `reflectStop` (where a stop has none)
   and `further` (each idea's invitation into its Go further, by idea id).

@@ -32,7 +32,7 @@ import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
-import { useFollowAlong } from "@/lib/prefs";
+import { useAiArt, useFollowAlong } from "@/lib/prefs";
 import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
 import { voice, voiceIfMade } from "./narrator-voice";
@@ -130,6 +130,7 @@ export function StopNarrator({
   // the stop has been played this visit: what it reads may be marked
   const [heard, setHeard] = useState(false);
   const following = useFollowAlong();
+  const aiArt = useAiArt();
 
   // the invitation into an idea's Go further, and its stop, only while that
   // Go further is on screen (the card earned): until then the step ends
@@ -140,7 +141,10 @@ export function StopNarrator({
       (p) =>
         p.kind !== "clip" ||
         ((!p.welcome || !onward) &&
-          (!p.mode || p.mode === (scholar ? "scholar" : "explorer"))),
+          (!p.mode || p.mode === (scholar ? "scholar" : "explorer")) &&
+          // the opening's picture as shown: its sketch, or its painting
+          // with AI art off (slide-art-narration)
+          (!p.view || p.view === (aiArt === "off" ? "plain" : "ai"))),
     );
     const hidden = all.findIndex(
       (p) =>

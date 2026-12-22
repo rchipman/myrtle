@@ -8,6 +8,7 @@ import { isValidRef } from "@/lib/bible/reference";
 import { hasFurther } from "@/lib/idea-cards";
 import { isWorkQuote } from "./schema";
 import { visiblePath, type FoundSession } from "./paths";
+import { slidePictures } from "./slide-pictures";
 import { stopScript, type ScriptIdea, type StopScript } from "./stop-narration";
 
 type Idea = FoundSession["session"]["ideaViews"][number];
@@ -26,7 +27,7 @@ export const scriptIdea = (k: Idea): ScriptIdea => ({
 /** A stop's script, as its page asks for it. */
 export function scriptFor({ path, session, n, side }: FoundSession) {
   const arcAfter = path.sessions[n]?.arc;
-  return stopScript({
+  const args = {
     path: path.id,
     stop: session.id,
     arc: session.arc,
@@ -35,7 +36,13 @@ export function scriptFor({ path, session, n, side }: FoundSession) {
     side,
     ideas: session.ideaViews.map(scriptIdea),
     seeRef: session.seeIt?.ref,
-  });
+  };
+  // the decks are laid out by the readings the script leads into, and each
+  // slide picture's part is placed by its card (slide-art-narration): so
+  // the script once for the layout, then again with the pictures
+  const plain = stopScript(args);
+  if (!plain) return plain;
+  return stopScript({ ...args, pictures: slidePictures(session, plain) });
 }
 
 /** Every stop of a path, road then side, with its script and ideas. */

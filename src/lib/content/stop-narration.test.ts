@@ -239,8 +239,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
       p.kind === "clip" ? [p.src.split("--").pop()] : [],
     );
     const world = where?.indexOf("world.mp3") ?? -1;
-    expect(where?.indexOf("picture.mp3")).toBeGreaterThanOrEqual(0);
-    expect(world).toBeGreaterThan(where!.indexOf("picture.mp3"));
+    // the opening's picture is told in its own part now (slide-art-narration)
+    expect(where?.indexOf("recap.mp3")).toBeGreaterThanOrEqual(0);
+    expect(world).toBeGreaterThan(where!.indexOf("recap.mp3"));
     const bridge = where!.indexOf("bridge-before.mp3");
     expect(bridge).toBeGreaterThanOrEqual(0);
     expect(world).toBeGreaterThan(bridge);

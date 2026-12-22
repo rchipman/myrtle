@@ -52,6 +52,7 @@ import { parseRef, type Range } from "@/lib/bible/reference";
 import { bookIndex } from "@/lib/bible/books";
 import { quoteListen } from "./quote-listen";
 import { chapterAudio } from "./chapter-audio";
+import type { SlidePicture } from "./slide-pictures";
 
 /** Where on the page a part is read from: the block's `data-said`. */
 export type Said =
@@ -95,6 +96,13 @@ export type NarrationPart =
       /** The invitation into this idea's Go further: said only while it is
        * on screen, then the player waits for Play. */
       further?: string;
+      /** A slide picture's part (slide-art-narration): the picture it
+       * tells of, by its file, for the full-screen view and the
+       * narration options to know it by. */
+      picture?: string;
+      /** Only while this view of the opening shows: its sketch with AI
+       * art on ("ai"), its painting with it off ("plain"). */
+      view?: "ai" | "plain";
     }
   | {
       kind: "verses";
@@ -162,7 +170,14 @@ export function breathe(parts: NarrationPart[]): NarrationPart[] {
 }
 
 type Narration = {
-  stops?: Record<string, { leadIns?: Record<string, string> }>;
+  stops?: Record<
+    string,
+    {
+      leadIns?: Record<string, string>;
+      /** Each slide picture's part, by its file (slide-art-narration). */
+      art?: Record<string, string>;
+    }
+  >;
   /** The lines that lead into each kind of aside (path-narration-aside-leadins). */
   asides?: Record<string, unknown>;
 };
@@ -183,6 +198,11 @@ const slug = (s: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+
+/** A slide picture's part, by its file: `/art/paths/sketch/x.webp` is
+ * `art-paths-sketch-x` (narrate.mjs names it the same). */
+export const artKey = (src: string) =>
+  `art-${slug(src.replace(/^\/art\//, "").replace(/\.\w+$/, ""))}`;
 
 /** A range's first and last verse as one number, to compare within a book. */
 const order = (r: Range) => r.start.chapter * 1000 + r.start.verse;
@@ -209,6 +229,7 @@ export function stopScript({
   side = false,
   ideas,
   seeRef,
+  pictures = [],
 }: {
   path: string;
   stop: string;
@@ -221,6 +242,9 @@ export function stopScript({
   side?: boolean;
   ideas: ScriptIdea[];
   seeRef?: string;
+  /** The pictures on the stop's slides (slidePictures), to place each
+   * picture's part beside the card it is on. */
+  pictures?: SlidePicture[];
 }): StopScript | undefined {
   const m = readJson<Manifest>(`data/audio/narration/${path}.json`);
   if (!m) return undefined;
@@ -277,6 +301,33 @@ export function stopScript({
     return key ? [...clip(key), ...parts] : parts;
   };
 
+  // each slide picture's part (slide-art-narration): said once a stop, just
+  // after the words on its card (the idea's first card after the idea, a
+  // reading's after its verses), so it tells how the picture bears on what
+  // was just heard. A caption, as the narrator's frame is.
+  const art = narration?.stops?.[stop]?.art ?? {};
+  const told = new Set<string>();
+  const tell = (pics: SlidePicture[]): NarrationPart[] =>
+    pics.flatMap((p) => {
+      // the opening's two views are each told, the player plays the one shown
+      if (!(p.src in art) || (told.has(p.src) && !p.view)) return [];
+      told.add(p.src);
+      return say(artKey(p.src), {
+        picture: p.src,
+        ...(p.view && { view: p.view }),
+      });
+    });
+  const picturesOn = (step: string, on?: SlidePicture["on"] | "other") =>
+    pictures.filter(
+      (p) =>
+        p.step === step &&
+        (on === "other"
+          ? p.on !== "idea" && !p.on?.startsWith("verse:")
+          : p.on === on),
+    );
+  // where a picture is told, the opening's short picture line gives way
+  const opening = tell(picturesOn("where"));
+
   const placed = placeLeadIns(leadIns, ideas, seeRef);
   const leadInto = (step: string): NarrationPart[] =>
     leadIns
@@ -305,6 +356,8 @@ export function stopScript({
                 },
               ]
             : []),
+          // the picture on the reading's card
+          ...tell(picturesOn(step, `verse:${ref}`)),
         ];
       });
 
@@ -316,10 +369,12 @@ export function stopScript({
     where: [
       ...say("welcome", { welcome: true, at: "opening" }),
       ...say("arcintro", { at: "opening" }),
-      ...say("picture", { at: "opening" }),
+      ...(opening.length ? [] : say("picture", { at: "opening" })),
       // the opening paragraph as written, for every reader, lit as heard
       // (path-narration-opening-read)
       ...say("recap", { at: "opening" }),
+      // the opening's picture, told once its paragraph is heard
+      ...opening,
       ...say("bridge-before", { at: "bridge-before" }),
       // the world around the story, under the bridge on the page
       ...aside("world", say("world", { at: "world" })),
@@ -349,9 +404,13 @@ export function stopScript({
     ...(side && { next: say("handoff") }),
   };
   ideas.forEach((k, i) => {
-    script[`read-${i + 1}`] = [
+    const step = `read-${i + 1}`;
+    script[step] = [
       ...clip(`_idea/${k.id}`, { at: "idea" }),
-      ...leadInto(`read-${i + 1}`),
+      ...tell(picturesOn(step, "idea")),
+      ...leadInto(step),
+      // a picture on a card no reading reads (a quote card)
+      ...tell(picturesOn(step, "other")),
       // the Explorer's recap of the whole stop, once every idea is read
       ...(i === ideas.length - 1
         ? say("explorerrecap", { mode: "explorer" })
@@ -375,6 +434,12 @@ export function stopScript({
         : []),
     ];
   });
+  // the spotlight's picture: any the stop's slides haven't told already
+  script.spotlight.push(
+    ...Object.keys(art)
+      .filter((src) => !told.has(src))
+      .flatMap((src) => tell([{ step: "spotlight", src }])),
+  );
   for (const step of Object.keys(script)) script[step] = breathe(script[step]);
   return script;
 }

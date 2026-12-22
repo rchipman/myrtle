@@ -6,10 +6,14 @@ const json = <T>(file: string): T =>
 const manifest = json<Record<string, { src: string; text?: string }>>(
   "data/audio/narration/whole-story.json",
 );
-const path = json<{
-  sessions: Array<{ id: string }>;
-  sideStops: Array<{ id: string }>;
-}>("content/paths/whole-story.json");
+type Stop = {
+  id: string;
+  sketch?: { src?: string };
+  picture?: { src?: string };
+};
+const path = json<{ sessions: Stop[]; sideStops: Stop[] }>(
+  "content/paths/whole-story.json",
+);
 
 /**
  * The Whole Story played through, every stop start to end
@@ -272,8 +276,16 @@ async function playStop(page: Page, stop: string, preset?: string) {
       (ref) => `${stop}/lead-in-${slug(ref)}`,
     ),
   );
+  // the opening's painting is told only with AI art off, where it shows in
+  // place of the sketch (slide-art-narration)
+  const s = [...path.sessions, ...path.sideStops].find((x) => x.id === stop);
+  const painting =
+    s?.sketch?.src && s.picture?.src
+      ? `${stop}/art-${slug(s.picture.src.replace(/^\/art\//, "").replace(/\.\w+$/, ""))}`
+      : undefined;
   const missing = unheard.filter(
     (k) =>
+      k !== painting &&
       !k.endsWith("/quizintro") &&
       !(k.includes("/lead-in-") && !leads.has(k)) &&
       !(stop === road.at(-1) && k.endsWith("/handoff")),
