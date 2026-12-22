@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from "node:fs";
 
 const json = <T>(file: string): T =>
   JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), "utf8"));
-const manifest = json<Record<string, unknown>>(
+const manifest = json<Record<string, { src: string; text?: string }>>(
   "data/audio/narration/whole-story.json",
 );
 const path = json<{
@@ -21,25 +21,63 @@ const path = json<{
  * the voice runs at 16 times speed with the breaths cut short. Where the
  * player waits for the reader (the reflect stop, a Go further invitation)
  * the test presses Play again. A stop passes when its handoff clip has
- * ended, no clip failed to load, every clip lit its words on the slide in
- * view, and the voice never went quiet for 20 s while playing.
+ * ended, no clip failed to load, every clip lit its own words (on the
+ * slide in view, or in the caption) and every reading a verse in view,
+ * every clip of the stop an Explorer should hear was heard, the reflect
+ * stop waited, and the voice never went quiet for 20 s while playing.
  */
 test.skip(!process.env.PLAYTHROUGH, "set PLAYTHROUGH=1 to play the path");
 test.use({
   launchOptions: { args: ["--autoplay-policy=no-user-gesture-required"] },
 });
 
-type Heard = { src: string; at: number; hash: string; lit: boolean | null };
-type Probe = { heard: Heard[]; ended: string[]; failed: string[] };
+type Heard = {
+  src: string;
+  at: number;
+  hash: string;
+  /** Something lit in view: a block of words, a verse or the caption. */
+  lit: boolean | null;
+  /** A verse lit in view (a reading). */
+  verse: boolean | null;
+  /** The lit block's and the caption's words, to match the clip's. */
+  text: string;
+};
+type Probe = {
+  heard: Heard[];
+  ended: string[];
+  failed: string[];
+  /** The readings seen with a verse lit in view while they played. */
+  verseLit: Record<string, true>;
+};
 
 const road = path.sessions.map((s) => s.id);
 const side = path.sideStops.map((s) => s.id);
 const only = process.env.PLAYTHROUGH_STOPS?.split(",").filter(Boolean);
 const keys = Object.keys(manifest);
+const narration = json<{
+  stops: Record<string, { leadIns?: Record<string, string> }>;
+}>("content/paths/narration/whole-story.json");
+/** As narrate.mjs names a lead-in. */
+const slug = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+/** A clip's first words, as the page prints them. */
+const opening = (key: string) =>
+  norm(manifest[key]?.text ?? "")
+    .split(" ")
+    .slice(0, 5)
+    .join(" ");
 
 async function playStop(page: Page, stop: string, preset?: string) {
   await page.addInitScript(() => {
-    const probe: Probe = { heard: [], ended: [], failed: [] };
+    const probe: Probe = { heard: [], ended: [], failed: [], verseLit: {} };
     (window as unknown as { __probe: Probe }).__probe = probe;
     // the breaths, the slide moves and the deck's landing, cut short
     const later = window.setTimeout.bind(window);
@@ -51,32 +89,63 @@ async function playStop(page: Page, stop: string, preset?: string) {
         ...rest,
       )) as typeof window.setTimeout;
     const seen = new WeakSet<HTMLMediaElement>();
+    const inView = (el: Element) => {
+      const r = el.getBoundingClientRect();
+      return (
+        r.width > 0 &&
+        r.bottom > 0 &&
+        r.top < innerHeight &&
+        r.right > 0 &&
+        r.left < innerWidth
+      );
+    };
+    // a reading's verse lit in view (a passage's verse, or a one-verse
+    // card's whole block), watched every 100 ms while it plays
+    let voice: HTMLMediaElement | null = null;
+    setInterval(() => {
+      if (!voice || voice.paused) return;
+      const lit = [
+        ...document.querySelectorAll(
+          "[data-said][data-now], [data-said] [data-now]",
+        ),
+      ];
+      if (lit.some((e) => inView(e))) probe.verseLit[voice.src] = true;
+    }, 100);
     const watch = (el: HTMLMediaElement) => {
       seen.add(el);
       el.addEventListener("playing", () => {
         el.playbackRate = 16;
+        if (!el.src.includes("/audio/beds/")) voice = el;
         const h: Heard = {
           src: el.src,
           at: performance.now(),
           hash: location.hash,
           lit: null,
+          verse: null,
+          text: "",
         };
         probe.heard.push(h);
         // once the part has begun, its words are lit on the slide in
-        // view, or (a line of the narrator's own) shown in the caption
-        later(() => {
-          const now = document.querySelector<HTMLElement>(
-            "[data-said][data-now], [data-said] [data-v][data-now], .narr-band[data-shown] .atlas-cinema-line",
-          );
-          if (!now) return void (h.lit = false);
-          const r = now.getBoundingClientRect();
-          h.lit =
-            r.width > 0 &&
-            r.bottom > 0 &&
-            r.top < innerHeight &&
-            r.right > 0 &&
-            r.left < innerWidth;
-        }, 150);
+        // view, or (a line of the narrator's own) shown in the caption;
+        // looked at twice, as a reading's first verse lights on a tick
+        const look = () => {
+          const lit = [
+            ...document.querySelectorAll<HTMLElement>(
+              "[data-said][data-now], .narr-band[data-shown] .atlas-cinema-line",
+            ),
+          ].filter(inView);
+          const verses = [
+            // a verse of a passage, or a one-verse card's whole verse
+            ...document.querySelectorAll(
+              "[data-said][data-now], [data-said] [data-now]",
+            ),
+          ].filter(inView);
+          h.verse ||= verses.length > 0;
+          h.lit ||= lit.length > 0 || h.verse;
+          h.text += ` ${lit.map((e) => e.textContent).join(" ")}`;
+        };
+        later(look, 150);
+        later(look, 600);
       });
       el.addEventListener("ended", () => probe.ended.push(el.src));
       el.addEventListener("error", () => probe.failed.push(el.src));
@@ -146,33 +215,77 @@ async function playStop(page: Page, stop: string, preset?: string) {
   }
   const p = await probe();
   const name = (s: string) => decodeURIComponent(s.split("/").pop()!);
-  // a clip's play and the seek after it each fire "playing": one part
-  const narr = p.heard
-    .filter((h) => h.src.includes("/audio/paths/"))
-    .filter((h, i, all) => h.src !== all[i - 1]?.src);
+  // a clip's play and the seek after it each fire "playing": one part,
+  // lit if either saw it lit
+  const parts = (heard: Heard[]) =>
+    heard.reduce<Heard[]>((all, h) => {
+      const last = all.at(-1);
+      if (last?.src !== h.src) return [...all, { ...h }];
+      last.lit ||= h.lit;
+      last.verse ||= h.verse;
+      last.text += ` ${h.text}`;
+      return all;
+    }, []);
+  const narr = parts(p.heard.filter((h) => h.src.includes("/audio/paths/")));
+  const readings = parts(
+    p.heard.filter(
+      (h) =>
+        !h.src.includes("/audio/paths/") && !h.src.includes("/audio/beds/"),
+    ),
+  );
   const unlit = [
-    ...new Set(narr.filter((h) => h.lit === false).map((h) => name(h.src))),
+    ...new Set([
+      ...narr.filter((h) => h.lit === false).map((h) => name(h.src)),
+      // a reading lights its verses
+      ...readings.filter((h) => !p.verseLit[h.src]).map((h) => name(h.src)),
+    ]),
   ];
-  const heardKeys = new Set(narr.map((h) => name(h.src).replace(/\.mp3$/, "")));
+  // what is lit is this clip's words, not the part before's
+  const key = (h: Heard) =>
+    name(h.src)
+      .replace(/\.mp3$/, "")
+      .replace("--", "/");
+  const wrongWords = narr
+    .filter((h) => h.lit && !norm(h.text).includes(opening(key(h))))
+    .map((h) => key(h));
+  const heardKeys = new Set(narr.map(key));
   const unheard = keys
     .filter((k) => k.startsWith(`${stop}/`))
-    .filter((k) => !heardKeys.has(k.replace("/", "--")));
+    .filter((k) => !heardKeys.has(k));
+  // all an Explorer should hear of the stop's own: not the Scholar's quiz
+  // opening, not a lead-in the script no longer has, nor the road's last
+  // hand-off (the award is said there)
+  const leads = new Set(
+    Object.keys(narration.stops[stop]?.leadIns ?? {}).map(
+      (ref) => `${stop}/lead-in-${slug(ref)}`,
+    ),
+  );
+  const missing = unheard.filter(
+    (k) =>
+      !k.endsWith("/quizintro") &&
+      !(k.includes("/lead-in-") && !leads.has(k)) &&
+      !(stop === road.at(-1) && k.endsWith("/handoff")),
+  );
   const summary = {
     stop,
     further: narr
       .filter((h) => name(h.src).startsWith("_further--"))
       .map((h) => `${name(h.src)} ${h.hash}`),
     clips: narr.length,
-    readings: p.heard.filter(
-      (h) =>
-        !h.src.includes("/audio/paths/") && !h.src.includes("/audio/beds/"),
-    ).length,
+    readings: readings.length,
     resumes,
     failed: [...p.failed, ...bad],
     unlit,
+    wrongWords,
+    missing,
     unheard,
   };
   console.log(`PLAYTHROUGH ${JSON.stringify(summary)}`);
+  if (process.env.PLAYTHROUGH_DEBUG)
+    console.log(
+      JSON.stringify(p.verseLit),
+      readings.map((h) => h.src),
+    );
   if (process.env.PLAYTHROUGH_DEBUG)
     console.log(
       narr
@@ -194,8 +307,18 @@ for (const [width, stops] of [
       const s = await playStop(page, stop);
       expect(s.failed).toEqual([]);
       expect(s.unlit).toEqual([]);
+      expect(s.wrongWords).toEqual([]);
+      expect(s.missing).toEqual([]);
+      expect(s.resumes).toContain(reflectStop(stop));
     });
   }
+}
+
+/** The clip the reflect stop waits on: the stop's own, else the path's. */
+function reflectStop(stop: string) {
+  return manifest[`${stop}/reflect-stop`]
+    ? `${stop}--reflect-stop.mp3`
+    : "_path--reflect-stop.mp3";
 }
 
 // A fresh reader has no card earned, so no Go further shows and its
@@ -207,8 +330,14 @@ test("a Go further invitation waits for Play, 1280", async ({ page }) => {
   const s = await playStop(page, "abrahams-call", "passport-half");
   expect(s.failed).toEqual([]);
   expect(s.unlit).toEqual([]);
-  expect(s.further.length).toBeGreaterThan(0);
-  for (const f of s.further) expect(s.resumes).toContain(f.split(" ")[0]);
+  expect(s.wrongWords).toEqual([]);
+  // both ideas' cards are in: each invitation is said, and waits for Play
+  const both = [
+    "_further--leave-your-country.mp3",
+    "_further--binding-of-isaac.mp3",
+  ];
+  expect(s.further.map((f) => f.split(" ")[0])).toEqual(both);
+  expect(s.resumes).toEqual([...both, reflectStop("abrahams-call")]);
 });
 
 // Every clip the path's manifest names is a file that is there, the Go
