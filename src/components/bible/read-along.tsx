@@ -44,6 +44,7 @@ import { SheetClose } from "@/components/myrtle/then-now-chip";
 import { cn } from "@/lib/cn";
 import type { ChapterAudio } from "@/lib/content/chapter-audio";
 import { useTimeSpent } from "@/lib/progress/hooks";
+import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import type { Speaker } from "@/lib/content/bible-chapter";
 import type { VerseSpeech } from "@/lib/speech-tags";
 import { startedListening } from "@/lib/listen-tour";
@@ -298,6 +299,7 @@ export function ReadAlong({
   /** The reading ended for a reader sent from a Path: its Return card. */
   const [backCard, setBackCard] = useState(false);
   useTimeSpent("listen", playing);
+  useKeepScreenOn(playing);
   const [failed, setFailed] = useState(false);
   const [now, setNow] = useState(0);
   const [speed, setSpeed] = useState(0);

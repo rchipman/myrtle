@@ -107,6 +107,7 @@ import {
 } from "@/lib/mini-reader";
 import { ERA_YEARS, ERAS, type EraId } from "@/lib/story";
 import { useTimeSpent } from "@/lib/progress/hooks";
+import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import { recordOpen } from "@/lib/progress/store";
 import {
   BORDER_YEARS,
@@ -532,6 +533,7 @@ export function AtlasMap({
   const [cinema, setCinema] = useState(false);
   const watching = cinema && scene.on;
   useTimeSpent("watch", watching);
+  useKeepScreenOn(watching);
   useEffect(() => {
     if (!watching) return;
     const html = document.documentElement;

@@ -49,6 +49,7 @@ import {
 } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
 import { kept } from "@/lib/narration-options";
+import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import { NarratedPicture } from "./narrated-picture";
 import { voice, voiceIfMade } from "./narrator-voice";
 import { useFurtherOpen } from "./session-parts";
@@ -130,6 +131,7 @@ export function StopNarrator({
   // (set on arrival, so the server's page and the first render agree)
   const [onward, setOnward] = useState(false);
   const [playing, setPlaying] = useState(false);
+  useKeepScreenOn(playing);
   const [part, setPart] = useState(0);
   // how far into the part, in ms; a restart of the same part bumps `take`
   const [into, setInto] = useState(0);

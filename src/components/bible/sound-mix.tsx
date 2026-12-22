@@ -25,6 +25,8 @@ import {
   setFollowAlong,
   useAiArt,
   useFollowAlong,
+  useKeepScreenOn,
+  setKeepScreenOn,
 } from "@/lib/prefs";
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
@@ -244,6 +246,7 @@ export function SceneSwitches({
   const shown = useSceneLook();
   const artOff = useAiArt() === "off";
   const following = useFollowAlong();
+  const keepOn = useKeepScreenOn();
   const switches = LOOKS.filter(([k]) => look?.[k]);
   if (!switches.length && !follow) return null;
   return (
@@ -280,6 +283,24 @@ export function SceneSwitches({
             )}
           </li>
         ))}
+        {follow && (
+          <li>
+            <label className="flex cursor-pointer items-start gap-2.5 py-1 text-sm">
+              <input
+                type="checkbox"
+                checked={keepOn}
+                onChange={(e) => setKeepScreenOn(e.target.checked)}
+                className="mt-0.5 size-4 accent-(--color-ink)"
+              />
+              <span className="min-w-0">
+                <span className="block text-ink">Keep the screen on</span>
+                <span className="block text-xs text-ink-muted">
+                  The screen does not dim or lock while it is read aloud.
+                </span>
+              </span>
+            </label>
+          </li>
+        )}
         {follow && (
           <li>
             <label className="flex cursor-pointer items-start gap-2.5 py-1 text-sm">

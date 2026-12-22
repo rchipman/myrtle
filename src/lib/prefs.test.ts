@@ -60,11 +60,17 @@ describe("parsePrefs", () => {
       pictureTalk: true,
       asides: true,
       captions: true,
+      keepScreenOn: true,
       narrationOptionsSeen: 0,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
     // the narration's choices are on unless turned off (narration-options)
-    for (const k of ["pictureTalk", "asides", "captions"] as const) {
+    for (const k of [
+      "pictureTalk",
+      "asides",
+      "captions",
+      "keepScreenOn",
+    ] as const) {
       expect(parsePrefs(JSON.stringify({ [k]: false }))[k]).toBe(false);
       expect(parsePrefs(JSON.stringify({ [k]: "no" }))[k]).toBe(true);
     }

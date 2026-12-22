@@ -34,6 +34,7 @@ import {
   setCaptions,
   setFollowAlong,
   setHideNudity,
+  setKeepScreenOn,
   setMarks,
   setPictureTalk,
   useAsides,
@@ -41,6 +42,7 @@ import {
   useHardNotes,
   useFollowAlong,
   useHideNudity,
+  useKeepScreenOn,
   useMarks,
   usePictureTalk,
   type Marks,
@@ -304,6 +306,7 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
   const pictureTalk = usePictureTalk();
   const asides = useAsides();
   const hideNudity = useHideNudity();
+  const keepOn = useKeepScreenOn();
   const set = updateSettings;
   return (
     <div className="divide-y divide-rule/60">
@@ -478,6 +481,12 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
             onChange={setAsides}
           />
           <Switch
+            label="Keep the screen on while listening"
+            hint="The screen does not dim or lock while a stop or chapter is read aloud, or the Atlas plays in watch mode."
+            checked={keepOn}
+            onChange={setKeepScreenOn}
+          />
+          <Switch
             label="Hide artworks with nudity"
             hint="Historical art that shows the body is swapped for a version that does not."
             checked={hideNudity}
@@ -531,6 +540,7 @@ export function resetAll() {
   setFollowAlong(DEFAULT_PREFS.followAlong);
   setCaptions(DEFAULT_PREFS.captions);
   setPictureTalk(DEFAULT_PREFS.pictureTalk);
+  setKeepScreenOn(DEFAULT_PREFS.keepScreenOn);
   setAsides(DEFAULT_PREFS.asides);
 }
 

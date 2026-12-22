@@ -90,6 +90,8 @@ export type Prefs = {
   pictureTalk: boolean;
   asides: boolean;
   captions: boolean;
+  /** The screen stays on while something is read aloud or the Atlas watches. */
+  keepScreenOn: boolean;
   /** The reader has been shown these choices at a narrated path (the time). */
   narrationOptionsSeen: number;
 };
@@ -113,6 +115,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   pictureTalk: true,
   asides: true,
   captions: true,
+  keepScreenOn: true,
   narrationOptionsSeen: 0,
 }) as Prefs;
 
@@ -185,6 +188,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     pictureTalk: o.pictureTalk !== false,
     asides: o.asides !== false,
     captions: o.captions !== false,
+    keepScreenOn: o.keepScreenOn !== false,
     narrationOptionsSeen:
       typeof o.narrationOptionsSeen === "number" && o.narrationOptionsSeen > 0
         ? o.narrationOptionsSeen
@@ -340,6 +344,11 @@ export function setCaptions(v: boolean) {
   write({ ...getPrefs(), captions: v });
 }
 
+/** Turns keeping the screen on while listening or watching on or off. */
+export function setKeepScreenOn(v: boolean) {
+  write({ ...getPrefs(), keepScreenOn: v });
+}
+
 /** The reader has seen the narration's choices; it asks no more. */
 export function markNarrationOptionsSeen() {
   if (getPrefs().narrationOptionsSeen > 0) return;
@@ -420,6 +429,11 @@ export function useAsides(): boolean {
 /** Whether the narrator's captions show (true on the server and before hydration). */
 export function useCaptions(): boolean {
   return usePrefs()?.captions ?? true;
+}
+
+/** Whether the screen is kept on while listening or watching (true on the server and before hydration). */
+export function useKeepScreenOn(): boolean {
+  return usePrefs()?.keepScreenOn ?? true;
 }
 
 /** When the reader was shown the narration's choices, 0 if never (and on the server). */
