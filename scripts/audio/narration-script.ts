@@ -72,7 +72,8 @@ function label(p: Extract<NarrationPart, { kind: "clip" }>) {
         ? " (Scholar only)"
         : "";
   const fresh = p.welcome ? " (only when arriving fresh)" : "";
-  return `**${who}: ${part}**${mode}${fresh}`;
+  const earned = p.further ? " (once the card is earned)" : "";
+  return `**${who}: ${part}**${mode}${fresh}${earned}`;
 }
 
 const out: string[] = [
@@ -108,6 +109,12 @@ road.forEach((session, i) => {
         quotes: k.quotes.flatMap((q) =>
           !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
         ),
+        // as idea-cards' hasFurther: its invitation is heard once the card
+        // is earned
+        further:
+          k.whereToRead.length > 0 ||
+          k.deeper.length > 0 ||
+          k.claims.length > 0,
       })),
       seeRef: s.seeIt?.ref,
     });

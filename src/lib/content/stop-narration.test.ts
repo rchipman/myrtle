@@ -411,9 +411,13 @@ describe("the narrator's caption (narration-captions)", () => {
       const w = welcome.words![wordAt(welcome.words!, ms)];
       return welcome.text.slice(w[0], w[1]);
     };
-    expect(said(9600)).toBe("good");
+    // the fourth word, while it is said
+    const [, , , w4, w5] = welcome.words!;
+    const word = (w: (typeof welcome.words)[number]) =>
+      welcome.text.slice(w[0], w[1]);
+    expect(said(w4[2] + 1)).toBe(word(w4));
     // between two words, the word just said stays lit
-    expect(said(10500)).toBe("world");
+    expect(said((w4[3] + w5[2]) / 2)).toBe(word(w4));
     expect(wordAt(welcome.words!, 0)).toBe(-1);
   });
 });
@@ -537,7 +541,8 @@ describe("the invitation into Go further (path-narration-go-further-pause)", () 
       last: false,
       ideas: [
         { id: "leave-your-country", further },
-        { id: "binding-of-isaac", further: true },
+        // a Go further with no invitation voiced
+        { id: "not-voiced-yet", further: true },
       ],
     })!;
 
@@ -561,7 +566,7 @@ describe("the invitation into Go further (path-narration-go-further-pause)", () 
     expect(
       script(false)["check-1"].some((p) => p.kind === "clip" && p.further),
     ).toBe(false);
-    // binding-of-isaac has a Go further but no voiced invitation yet
+    // the second idea has a Go further but no voiced invitation
     expect(
       script(true)["check-2"].some(
         (p) =>
@@ -660,12 +665,14 @@ describe("every slide a stop shows is narrated (path-narration-every-slide)", ()
     })!;
     const lines = (step: string, mode: "explorer" | "scholar") =>
       heard(script[step], mode).map((p) => (p.kind === "clip" ? p.text : ""));
-    expect(lines("check-1", "scholar")).toHaveLength(1);
-    expect(lines("check-1", "scholar")[0]).not.toBe("A few questions on that.");
-    expect(lines("check-2", "scholar")).toEqual(["A few questions on that."]);
-    expect(lines("check-1", "explorer")).toEqual(["Questions, if you like."]);
-    expect(lines("review", "explorer")).toEqual([
-      "Before we go on, a quick look back.",
+    const n = JSON.parse(
+      readFileSync("content/paths/narration/whole-story.json", "utf8"),
+    );
+    expect(lines("check-1", "scholar")).toEqual([
+      n.stops["abrahams-call"].quizIntro,
     ]);
+    expect(lines("check-2", "scholar")).toEqual([n.check]);
+    expect(lines("check-1", "explorer")).toEqual([n.checkExplorer]);
+    expect(lines("review", "explorer")).toEqual([n.review]);
   });
 });
