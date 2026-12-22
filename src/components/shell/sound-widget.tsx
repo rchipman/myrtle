@@ -14,7 +14,7 @@
  * here. A page that draws its own sound controls (the reader's player, a
  * stop's foot bar) registers them and the widget slides away meanwhile.
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
 import {
   AudioLines,
@@ -463,7 +463,8 @@ function Level({
         onChange={(e) => soundCtl.setLevel(layer, Number(e.target.value) / 100)}
         aria-label={`${label} volume`}
         aria-valuetext={value > 0 ? `${Math.round(value * 100)}%` : "off"}
-        className="mt-2 h-1 w-full cursor-pointer accent-(--speech)"
+        className="ink-range mt-2 w-full cursor-pointer"
+        style={{ "--fill": `${Math.round(value * 100)}%` } as CSSProperties}
       />
       {choices && (
         <ul

@@ -7,7 +7,7 @@
  * off and back to where it was. The levels are the app's one sound
  * controller's (lib/sound/controller.ts): this is one view of them.
  */
-import { useRef } from "react";
+import { useRef, type CSSProperties } from "react";
 import { Pause, Play, Waves } from "lucide-react";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
@@ -214,7 +214,10 @@ export function SoundMix({
                   onChange={(e) => onLevel(k, Number(e.target.value) / 100)}
                   aria-label={`${label} volume`}
                   aria-valuetext={v > 0 ? `${Math.round(v * 100)}%` : "off"}
-                  className="h-1 w-full cursor-pointer accent-(--speech)"
+                  className="ink-range w-full cursor-pointer"
+                  style={
+                    { "--fill": `${Math.round(v * 100)}%` } as CSSProperties
+                  }
                 />
               </li>
             );
