@@ -41,6 +41,7 @@ import {
   type Lit,
 } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
+import { NarratedPicture } from "./narrated-picture";
 import { voice, voiceIfMade } from "./narrator-voice";
 import { useFurtherOpen } from "./session-parts";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
@@ -708,6 +709,16 @@ export function StopNarrator({
   if (frameClip && captionOn && caption?.id !== captionId)
     setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });
 
+  // a picture's part (slide-art-fullscreen): the picture rises full screen
+  // with the caption over it while it is described, and slides away at the
+  // part's end. A tap or Escape skips on to the next part.
+  const [closedArt, setClosedArt] = useState("");
+  const artPart = p?.kind === "clip" && p.picture ? p : undefined;
+  const pictureOn = captionOn && !!artPart && closedArt !== captionId;
+  const [artSrc, setArtSrc] = useState<string | null>(null);
+  if (artPart && pictureOn && artSrc !== artPart.picture)
+    setArtSrc(artPart.picture ?? null);
+
   // while the sound menu is open the music note steps aside, so the menu,
   // the note and the caption never pile up (the menu sits above the band)
   const [mixOpen, setMixOpen] = useState(false);
@@ -781,24 +792,35 @@ export function StopNarrator({
     nextStep();
   }
 
+  // paused in a breath or the reflect stop's wait: the last word said
+  const captionClock = () =>
+    playing ? voice().currentTime * 1000 : held ? saidInto : intoRef.current;
+
   return (
     <>
       {/* the stop's voice and beds are Myrtle's own, on the media host: while
           it is down the note takes their place (media-fail-soft) */}
       <ListeningResting foot />
-      <NarrationCaption
+      <NarratedPicture
+        src={artSrc}
         caption={caption}
-        shown={captionOn}
+        shown={pictureOn}
         playing={playing}
         moved={take}
-        // paused in a breath or the reflect stop's wait: the last word said
-        clock={() =>
-          playing
-            ? voice().currentTime * 1000
-            : held
-              ? saidInto
-              : intoRef.current
-        }
+        clock={captionClock}
+        onPlay={start}
+        onPause={hold}
+        onClose={() => {
+          setClosedArt(captionId);
+          on();
+        }}
+      />
+      <NarrationCaption
+        caption={caption}
+        shown={captionOn && !pictureOn}
+        playing={playing}
+        moved={take}
+        clock={captionClock}
       />
       <span
         className="flex items-center gap-1 font-ui"
