@@ -254,7 +254,7 @@ describe("readAlongCards (path-slides-follow-narration)", () => {
     ]);
   });
 
-  it("keeps a verse no reading reads on its paragraph", () => {
+  it("shows no paragraph's verse, even one no reading reads (path-idea-card-verses)", () => {
     const cards = readAlongCards(
       {
         body,
@@ -266,8 +266,8 @@ describe("readAlongCards (path-slides-follow-narration)", () => {
     );
     expect(short(cards)).toEqual([
       "B0",
-      "b1",
-      "b2",
+      "B1",
+      "B2",
       "v:Josh 6:2",
       "v:Josh 6:16",
     ]);

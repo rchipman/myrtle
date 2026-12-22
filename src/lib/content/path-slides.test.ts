@@ -48,7 +48,7 @@ function stops() {
         { further: false },
       ),
     );
-    return { id: s.id, seeRef: session.seeIt?.ref, script, decks };
+    return { id: s.id, seeRef: session.seeIt?.ref, script, decks, ideas };
   });
 }
 
@@ -102,6 +102,22 @@ describe(
       expect(missing).toEqual([]);
       // the road's 186 readings and the side stops', so nothing passes empty
       expect(read).toBeGreaterThanOrEqual(186);
+    });
+
+    it("shows no paragraph's own verse on a stop's idea cards (path-idea-card-verses)", () => {
+      const shown: string[] = [];
+      let paired = 0;
+      for (const { id, decks, ideas } of all)
+        decks.forEach((deck, i) => {
+          for (const c of deck)
+            if (c.kind === "body" && ideas[i].verses?.[c.index]) {
+              paired++;
+              if (!c.bare) shown.push(`${id} ${ideas[i].id} ${c.index}`);
+            }
+        });
+      expect(shown).toEqual([]);
+      // the Whole Story's paired ideas, so nothing passes empty
+      expect(paired).toBeGreaterThan(40);
     });
 
     it("turns each deck on only: its cards in the order the script reads them", () => {

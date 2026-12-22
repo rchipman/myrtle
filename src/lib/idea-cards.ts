@@ -84,10 +84,12 @@ function sharesVerse(a: string, b: string) {
  * the order the narrator reads them, so following along only ever turns on.
  * The idea's paragraphs first, as its clip reads them through; then a verse
  * card for each reading the narrator leads into (`readings`, in the order
- * they are read). A paragraph's own verse (`verses`) or a Bible quote that a
- * reading reads from gives way to that reading's card; one no reading
- * touches stays: a verse on its paragraph, a quote after the readings, as
- * does another writer's words. Silent readers get the same deck.
+ * they are read). No paragraph shows its own verse (`verses`), read or not
+ * (path-idea-card-verses, Rob: "get the idea deck read entirely and then
+ * reinforce it with the verses"): the reading's cards carry Scripture. A
+ * Bible quote a reading reads from gives way to that reading's card; one no
+ * reading touches stays after the readings, as does another writer's words.
+ * Silent readers get the same deck.
  */
 export function readAlongCards(
   idea: {
@@ -100,12 +102,13 @@ export function readAlongCards(
   { further = true }: { further?: boolean } = {},
 ): CardSpec[] {
   const read = (ref: string) => readings.some((r) => sharesVerse(r, ref));
-  const cards: CardSpec[] = idea.body.map((_, index) => {
-    const verse = idea.verses?.[index];
-    return verse && read(verse)
+  // path-idea-card-verses: every paragraph is bare, read or not; the verse
+  // slides carry Scripture
+  const cards: CardSpec[] = idea.body.map((_, index) =>
+    idea.verses?.[index]
       ? { kind: "body", index, bare: true }
-      : { kind: "body", index };
-  });
+      : { kind: "body", index },
+  );
   for (const ref of readings) cards.push({ kind: "verse", ref });
   // a paired idea shows no quote cards (its verses stand in for them)
   if (!idea.verses?.length)
