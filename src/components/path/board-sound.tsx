@@ -165,6 +165,11 @@ export function useBoardSound(
           paused.current = true;
           setStarted(false);
         },
+        // the pill went away: with no control left on the board, a move
+        // along the road starts the beds again (sound-widget-lifetime)
+        dismiss: () => {
+          paused.current = false;
+        },
       };
       player.current = p;
       soundCtl.claimBeds(p, on);

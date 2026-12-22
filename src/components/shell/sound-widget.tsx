@@ -149,15 +149,20 @@ export function SoundWidget() {
       const g = soundCtl.getSound();
       const has = !!g.beds;
       const on = !!(g.beds?.playing || g.now?.playing);
-      if (`${has} ${on}` === was) return;
-      was = `${has} ${on}`;
+      const key = `${has} ${on}`;
+      if (key === was) return;
+      // beds gone and back (a page's, or the widget's own reclaimed) keep
+      // a close: only playing ends it
+      const fresh = has && !was.startsWith("true");
+      was = key;
+      if (!has) return;
       setLife((l) =>
-        !has
-          ? PILL_START
-          : pillLife(
-              l,
-              on ? { type: "playing" } : { type: "paused", at: Date.now() },
-            ),
+        pillLife(
+          l,
+          on
+            ? { type: "playing" }
+            : { type: fresh ? "shown" : "paused", at: Date.now() },
+        ),
       );
     });
     return () => {
@@ -171,6 +176,9 @@ export function SoundWidget() {
     return () => clearTimeout(t);
   }, [life]);
   const gone = pillGone(life, now);
+  useEffect(() => {
+    if (gone) soundCtl.dismissBeds();
+  }, [gone]);
   useEffect(() => {
     if (shown || open) loadCatalog().then(setCat, () => {});
   }, [shown, open]);
@@ -269,7 +277,7 @@ export function SoundWidget() {
         <CloseButton
           label="Stop the sound and close"
           onClick={() => {
-            soundCtl.pauseAll();
+            if (soundCtl.getSound().beds?.playing) soundCtl.toggleBeds();
             setLife((l) => pillLife(l, { type: "closed" }));
           }}
           className="size-10"

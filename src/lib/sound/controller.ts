@@ -56,6 +56,9 @@ export type BedsPlayer = {
   href?: string;
   play: () => void;
   pause: () => void;
+  /** The widget put its pill away (closed, or long paused): forget the
+   * reader's pause, so the page's own moves may start the beds again. */
+  dismiss?: () => void;
 };
 
 /** The switches for what the scene shows (weather, painted scenes) that
@@ -266,6 +269,11 @@ export function bedsPlaying(p: BedsPlayer, on: boolean) {
   const b = getSound().beds;
   if (b && (b.playing !== on || b.label !== p.label))
     update({ beds: { label: p.label, href: p.href, playing: on } });
+}
+
+/** The widget's pill went away: the beds' player may start afresh. */
+export function dismissBeds() {
+  bedsBy?.dismiss?.();
 }
 
 /** Play or pause the beds. */

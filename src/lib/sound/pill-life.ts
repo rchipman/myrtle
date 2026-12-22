@@ -21,6 +21,8 @@ export type PillLife = {
 export type PillEvent =
   | { type: "playing" }
   | { type: "paused"; at: number }
+  /** Beds came (back) paused: their own two minutes, a close kept. */
+  | { type: "shown"; at: number }
   | { type: "touched"; at: number }
   | { type: "closed" };
 
@@ -32,6 +34,8 @@ export function pillLife(s: PillLife, e: PillEvent): PillLife {
       return PILL_START;
     case "paused":
       return { ...s, pausedSince: s.pausedSince ?? e.at };
+    case "shown":
+      return { ...s, pausedSince: e.at };
     case "touched":
       return s.pausedSince === null ? s : { ...s, pausedSince: e.at };
     case "closed":

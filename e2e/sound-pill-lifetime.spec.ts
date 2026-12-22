@@ -72,5 +72,9 @@ for (const width of [1280, 390]) {
       .click();
     await expect.poll(() => bedsPlaying(page)).toEqual([]);
     await expect(page.locator("[data-sound-pill]")).toHaveCount(0);
+    // the board has no other control: a move along the road plays again
+    await page.getByRole("button", { name: "Next stop" }).click();
+    await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
+    await expect(page.locator("[data-sound-pill]")).toHaveCount(1);
   });
 }

@@ -45,4 +45,14 @@ describe("the corner sound pill's lifetime", () => {
     expect(pillGone(pillLife(s, { type: "paused", at: 1 }), 2)).toBe(true);
     expect(pillGone(pillLife(s, { type: "playing" }), 0)).toBe(false);
   });
+
+  it("keeps a close when beds come back paused, which get their own two minutes", () => {
+    // closed, then the widget's carried beds released and claimed paused
+    const closed = run({ type: "playing" }, { type: "closed" });
+    expect(pillGone(pillLife(closed, { type: "shown", at: 5 }), 6)).toBe(true);
+    // a page's beds showing paused long after the last pause
+    const old = run({ type: "paused", at: 0 }, { type: "shown", at: 1e6 });
+    expect(pillGone(old, 1e6 + 1)).toBe(false);
+    expect(pillGone(old, 1e6 + PAUSED_AWAY_MS)).toBe(true);
+  });
 });
