@@ -453,7 +453,11 @@ async function fetchBatch(name, { only, because, item, paid }) {
     );
 }
 
-if (cmd === "lines") {
+if (cmd === "lines" && rest.includes("--json")) {
+  // every line as spoken, and nothing else, for a draft of the script
+  // before it is voiced
+  console.log(JSON.stringify(lines()));
+} else if (cmd === "lines") {
   const all = lines();
   const t = todo(null);
   const e = estimate(t);
@@ -462,8 +466,6 @@ if (cmd === "lines") {
   );
   if (rest.includes("--list"))
     for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));
-  // every line as spoken, for a draft of the script before it is voiced
-  if (rest.includes("--json")) console.log(JSON.stringify(all));
   const odd = all.flatMap((l) =>
     misread(l.text).map((w) => `  ${l.key}: ${w}`),
   );
