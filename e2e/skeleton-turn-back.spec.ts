@@ -38,9 +38,20 @@ for (const width of [1280, 390]) {
     const left = page.locator("main h1").first();
     await expect(left).toBeVisible();
     await expect(page.locator("main [inert]").first()).toBeAttached();
+    // and so is the rest of the layout: the site header and footer (Codex,
+    // 80ef668a)
+    const header = page.locator("header").first();
+    const footer = page.locator("footer").last();
+    const outside = (loc: typeof header) =>
+      loc.evaluate((el) => el.closest("[inert]") !== null);
+    await expect.poll(() => outside(header)).toBe(true);
+    await expect.poll(() => outside(footer)).toBe(true);
+    // the skeleton itself stays live
+    await expect(page.getByRole("link", { name: "Turn back" })).toBeVisible();
 
     await page.getByRole("link", { name: "Turn back" }).click();
     await expect(wait).toHaveCount(0);
+    await expect.poll(() => outside(header)).toBe(false);
     await expect(page).toHaveURL(/\/$/);
     // home is back on screen
     await expect(page.locator("main h1").first()).toBeVisible();

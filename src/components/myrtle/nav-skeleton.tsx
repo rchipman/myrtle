@@ -6,11 +6,13 @@ import {
   isValidElement,
   useEffect,
   useMemo,
+  useRef,
   useSyncExternalStore,
   type ReactNode,
 } from "react";
 import { JourneyDataProvider } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
+import { inertOutside } from "@/lib/inert-outside";
 import {
   ArticleSkeleton,
   BoardSkeleton,
@@ -276,9 +278,21 @@ export function NavSkeleton({ children }: { children: ReactNode }) {
   // drawn until the skeleton has faded in over it, but out of reach: no
   // tabbing into it, nothing read out from under it (Codex, abb70928)
   const covered = isValidElement(skeleton) && skeleton.type === FullScreen;
+  // and so is the rest of the layout it covers: the site header, the footer,
+  // the Continue and sound pills (Codex, 80ef668a)
+  const layer = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (covered && layer.current) return inertOutside(layer.current);
+  }, [covered]);
   return (
     <>
-      {skeleton}
+      {covered ? (
+        <div ref={layer} className="contents">
+          {skeleton}
+        </div>
+      ) : (
+        skeleton
+      )}
       <div
         className={cn(skeleton && !covered ? "hidden" : "contents")}
         inert={covered || undefined}
