@@ -94,7 +94,8 @@ export function pathReport(path: string, root = process.cwd()): PathReport {
   const played = new Set<string>();
   for (const { script } of stops)
     for (const parts of Object.values(script ?? {}))
-      for (const p of parts) if (p.kind === "clip") played.add(p.src);
+      for (const p of parts)
+        if (p.kind === "clip") played.add(p.src.split("?")[0]);
   const unplayed = Object.keys(m).filter((k) => !played.has(m[k].src));
 
   const leadIns = stops.flatMap(({ stop, ideas, seeRef }) => {
