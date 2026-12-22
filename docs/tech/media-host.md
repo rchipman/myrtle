@@ -120,6 +120,16 @@ rules on the Cloudflare zone, scoped to the media host and named
 Bot Fight Mode stays off: on the Free plan nothing can exempt the resizer
 from its challenge. The token needs Zone WAF Edit as well as Cache Purge.
 
+Applied 2026-12-22. `MEDIA_EXTRA_ORIGINS` in `.env` lists the hub's review
+copy (localhost and 127.0.0.1 on port 3100, and its tailnet name on 3543
+for the phone), since that copy is a production build and fetches from the
+host; rerun `media:guard` and `media:sync -- --setup` (CORS) whenever the
+list changes. Checked then: a Referer from another site gets 403 while
+Myrtle's, none and the review copy's pass; a loop on one audio file gets
+429 after about 120 requests (0.4 s) and is let go 10 s later; a normal
+session (the board's beds, a narrated stop, a chapter read aloud, an idea)
+made 11 requests in 71 s, at most 4 in any 10 s, none refused.
+
 ## When the host fails
 
 If the host is down, blocked or capped, pages keep working
