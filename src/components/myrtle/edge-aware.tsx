@@ -241,7 +241,9 @@ function clearOf(b: DOMRect, clear?: string, side?: Side, gap?: number) {
     .map((el) => el.getBoundingClientRect())
     .filter((r) => r.height && r.top < b.top)
     .map((r) => r.top);
-  return tops.length ? b.top - Math.min(...tops) + (gap ?? 8) : gap;
+  // flush on what it clears: a gap would show the slide between them
+  // (sound-popover-pause-all-follow)
+  return tops.length ? b.top - Math.min(...tops) : gap;
 }
 
 /**
