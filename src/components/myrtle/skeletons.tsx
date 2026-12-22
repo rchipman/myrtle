@@ -8,6 +8,7 @@ import { FocusJourneyBadge } from "@/components/shell/journey-badge";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 import { KICKER } from "@/lib/ui";
+import { cancelPending } from "./nav-skeleton";
 import {
   SK,
   SkBlock,
@@ -338,6 +339,8 @@ function FocusFrameSkeleton({
             <Link
               href={leave.href}
               aria-label={leave.label}
+              // turning back to the page still on screen ends the wait there
+              onClick={cancelPending}
               className="-ml-2 grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
             >
               <X aria-hidden className="size-5" />

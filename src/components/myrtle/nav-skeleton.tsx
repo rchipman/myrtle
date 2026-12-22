@@ -3,6 +3,7 @@
 import { useLinkStatus } from "next/link";
 import { usePathname, useRouter as useNextRouter } from "next/navigation";
 import {
+  isValidElement,
   useEffect,
   useMemo,
   useSyncExternalStore,
@@ -53,6 +54,12 @@ function setPending(next: Pending | null) {
 function startPending(path: string) {
   const from = window.location.pathname;
   if (path !== from) setPending({ path, from });
+}
+/** The reader turned back from a page still loading (a skeleton's way
+ * out): the page they are on shows again at once, with no pathname change
+ * or link left to clear the wait (Codex, 52f0d9c1). */
+export function cancelPending() {
+  setPending(null);
 }
 function subscribe(l: () => void) {
   listeners.add(l);
@@ -120,14 +127,18 @@ export function useRouter() {
 }
 
 /** A full-screen page (app/(focus)): its skeleton covers the site's header
- * too, as the page will, coming in with the skeleton's own 150ms grace so a
- * fast load never flashes an empty screen (Codex, a03722d3). */
-const FULL = (node: ReactNode) => (
-  <div className="fixed inset-0 z-50 animate-[sk-in_0s_150ms_forwards] overflow-hidden bg-page px-6 opacity-0 md:px-12">
-    {/* the journey badge in its bar, as the focus layout gives it */}
-    <JourneyDataProvider>{node}</JourneyDataProvider>
-  </div>
-);
+ * too, as the page will, coming in with the skeleton's own 150ms grace. The
+ * page being left stays drawn under it (NavSkeleton), so a fast load never
+ * flashes an empty screen (Codex, a03722d3, 52f0d9c1). */
+function FullScreen({ children }: { children: ReactNode }) {
+  return (
+    <div className="fixed inset-0 z-50 animate-[sk-in_0s_150ms_forwards] overflow-hidden bg-page px-6 opacity-0 md:px-12">
+      {/* the journey badge in its bar, as the focus layout gives it */}
+      <JourneyDataProvider>{children}</JourneyDataProvider>
+    </div>
+  );
+}
+const FULL = (node: ReactNode) => <FullScreen>{node}</FullScreen>;
 const FLOW = (label: string) => (
   <div className="mt-16 min-h-dvh">
     <FlowSkeleton label={label} />
@@ -261,10 +272,15 @@ export function NavSkeleton({ children }: { children: ReactNode }) {
     if (pending && pending.from !== pathname) setPending(null);
   }, [pathname]);
   const skeleton = waiting ? skeletonFor(waiting, target?.from) : null;
+  // a full-screen skeleton covers the page it leaves, so that page stays
+  // drawn until the skeleton has faded in over it
+  const covered = isValidElement(skeleton) && skeleton.type === FullScreen;
   return (
     <>
       {skeleton}
-      <div className={cn(skeleton ? "hidden" : "contents")}>{children}</div>
+      <div className={cn(skeleton && !covered ? "hidden" : "contents")}>
+        {children}
+      </div>
     </>
   );
 }
