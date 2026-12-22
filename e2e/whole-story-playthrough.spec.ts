@@ -63,10 +63,22 @@ const slug = (s: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+/** A numbered book as the voice says it ("Second Timothy") and the page prints it ("2 Timothy"). */
+const SPOKEN_BOOK_NUMBER =
+  /\b(first|second|third) (samuel|kings|chronicles|corinthians|thessalonians|timothy|peter|john)\b/g;
+const BOOK_NUMBER: Record<string, string> = {
+  first: "1",
+  second: "2",
+  third: "3",
+};
 const norm = (s: string) =>
   s
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, " ")
+    .replace(
+      SPOKEN_BOOK_NUMBER,
+      (_, n: string, book: string) => `${BOOK_NUMBER[n]} ${book}`,
+    )
     .trim();
 /** A clip's first words, as the page prints them. */
 const opening = (key: string) =>
