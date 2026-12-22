@@ -60,6 +60,7 @@ import { checkPicture, namesOnlyLicence } from "./pictures";
 import { checkSpeech } from "./speech";
 import { checkClipTails } from "./clip-tails";
 import { checkNarrationRepeats } from "./narration-repeats";
+import { checkNarrationKeys } from "./narration-keys";
 import { citedIds, stripCites } from "../../src/lib/content/footnotes";
 import { namedPeople } from "../../src/lib/content/named-people";
 import {
@@ -1857,6 +1858,7 @@ function main() {
     ...checkCues(),
     ...checkClipTails(),
     ...checkNarrationRepeats(),
+    ...checkNarrationKeys(),
   ];
   const errors = issues.filter((i) => i.level === "error");
   const warnings = issues.filter((i) => i.level === "warning");

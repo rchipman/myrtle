@@ -62,10 +62,36 @@ const BARE_REF = /(Psalms? )?\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
 
 /**
  * What the voice may still say wrong once `spoken` has done its part, as
- * `narrate.mjs lines` lists it: an abbreviation it doesn't expand.
+ * `narrate.mjs lines` lists it before any Batch is sent (narration-pipeline-
+ * checks): an abbreviation it doesn't expand, a king's numeral `spoken`
+ * left (Xerxes I. or Louis XIV), a word in capitals that isn't a word
+ * (YZBL), a symbol.
  */
 export function misread(text) {
-  return [...text.matchAll(/\b(?:Sr|Mt|Dr|etc|vs|ca|e\.g|i\.e)\./g)].map(
-    (m) => m[0],
-  );
+  return [
+    ...text.matchAll(/\b(?:Sr|Mt|Dr|etc|vs|ca|e\.g|i\.e)\./g),
+    ...text.matchAll(ROMAN_LEFT),
+    ...[...text.matchAll(CAPS)].filter(
+      // (a numeral is ROMAN_LEFT's to name)
+      (m) =>
+        !CAPS_OK.has(m[0]) && !/^[IVXLC]+$/.test(m[0]) && !inCapsRun(text, m),
+    ),
+    ...text.matchAll(/[&%§°+=#@~<>×/\\|]/g),
+  ]
+    .sort((a, b) => a.index - b.index)
+    .map((m) => m[0]);
 }
+
+// a numeral of two letters or more after a name (II to VIII are made words
+// by `spoken`), or I or V closing a clause, where the pronoun never stands
+// (Xerxes I. but not Here I am)
+const ROMAN_LEFT =
+  /\b(?!(?:Then|Now|Here|There|So|And|But|For|If|When|Unless|Am|Did|Do|Have|Was|What|Where|Why|How|Yet|Lord)\b)[A-Z][a-z]+ (?:(?=[IVXLC]{2,}\b)(?:X{0,3})(?:IX|IV|V?I{0,3})|[IV](?=[.,;:)]))\b/g;
+const CAPS = /\b[A-Z]{2,}\b/g;
+// said as they are written: the divine name in small capitals, the eras,
+// I AM
+const CAPS_OK = new Set(["LORD", "GOD", "BC", "AD", "BCE", "CE", "AM"]);
+// a phrase set in capitals (the sign on the cross) is read as words
+const inCapsRun = (text, m) =>
+  /\b[A-Z]{2,}\s*$/.test(text.slice(Math.max(0, m.index - 20), m.index)) ||
+  /^\s*[A-Z]{2,}\b/.test(text.slice(m.index + m[0].length));

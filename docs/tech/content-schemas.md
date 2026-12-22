@@ -112,7 +112,13 @@ failures):
   `arcAwards`, `asides` (`world`, `spotlight`: wordings taken in turn),
   `check`, `checkExplorer`, `review`, `reflectStop` (where a stop has none)
   and `further` (each idea's invitation into its Go further, by idea id).
-  `src/lib/content/stop-narration.ts` says where each is heard.
+  `src/lib/content/stop-narration.ts` says where each is heard. A last road
+  stop's `handoff` is not voiced (the award is said there), nor the path's
+  `reflectStop` when every stop has its own. `scripts/audio/narration-keys.ts`
+  (run under `--conditions=react-server`; validate and `narrate.mjs lines` call
+  it) builds each stop's script as its page does and names voiced clips no
+  stop plays (`--prune` drops them), quote cards no lead-in reads, and idea
+  clips whose word light matches under 80% of the page's words.
 
 ## Changing a schema
 

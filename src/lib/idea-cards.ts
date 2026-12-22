@@ -174,3 +174,13 @@ export function joinQuotes(
   }
   return out;
 }
+
+/** Whether an idea has anything to go further with (its Go further shows). */
+export const hasFurther = (idea: {
+  whereToRead: readonly unknown[];
+  deeper: readonly unknown[];
+  claims: readonly unknown[];
+}) =>
+  idea.whereToRead.length > 0 ||
+  idea.deeper.length > 0 ||
+  idea.claims.length > 0;

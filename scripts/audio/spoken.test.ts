@@ -60,4 +60,23 @@ describe("spoken: page text for the narrator's ear", () => {
   it("lists what it can't fix", () => {
     expect(misread(spoken("Mt. Sinai, e.g. at dawn"))).toEqual(["Mt.", "e.g."]);
   });
+  it("names a king's numeral it left, not the pronoun (narration-pipeline-checks)", () => {
+    expect(misread(spoken("Xerxes I. ruled, then Louis XIV"))).toEqual([
+      "Xerxes I",
+      "Louis XIV",
+    ]);
+    // made words, or the pronoun
+    expect(
+      misread(spoken("Sargon II came. Then I, Daniel, saw. Here I am")),
+    ).toEqual([]);
+  });
+  it("names capitals that aren't words, and symbols", () => {
+    expect(misread("the seal reads YZBL, rich & poor, 50% of them")).toEqual([
+      "YZBL",
+      "&",
+      "%",
+    ]);
+    // the divine name, the eras, a sign set in capitals
+    expect(misread("the LORD in 586 BC: THE KING OF THE JEWS")).toEqual([]);
+  });
 });

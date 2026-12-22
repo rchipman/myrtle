@@ -13,6 +13,7 @@ import {
 } from "@/lib/content/schema";
 import {
   assignCardImages,
+  hasFurther,
   buildCards,
   joinQuotes,
   readAlongCards,
@@ -99,12 +100,9 @@ export type IdeaCardsProps = {
  * for the order and the image rule). Layout-agnostic: it fills its container,
  * and the deck/stack switch is CSS (`.idea-deck`), so it can sit on the idea
  * page or inside a Path session. All text is inside one `ReadingSurface`.
+ * (hasFurther lives in lib/idea-cards.ts, so the narration checks can ask
+ * without React.)
  */
-/** Whether an idea has anything to go further with. */
-export const hasFurther = (idea: IdeaCardsProps["idea"]) =>
-  idea.whereToRead.length > 0 ||
-  idea.deeper.length > 0 ||
-  idea.claims.length > 0;
 
 /**
  * An idea's Go further on its own, outside the deck: on the Path it opens

@@ -23,7 +23,6 @@ import { glossaryKey } from "@/lib/glossary";
 import {
   IdeaCards,
   IdeaFurther,
-  hasFurther,
   verseView,
 } from "@/components/myrtle/idea-cards";
 import { Fragment, type ReactNode } from "react";
@@ -51,7 +50,6 @@ import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { cn } from "@/lib/cn";
 import type { BookArtImage } from "@/lib/content/schema";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
-import { isWorkQuote } from "@/lib/content/schema";
 import { ideaCardArt } from "@/lib/card-art";
 import { cardVerse, ideaCheckItems, questionVerses } from "@/lib/check-items";
 import { displayFace } from "@/lib/card-faces";
@@ -66,11 +64,8 @@ import {
   visiblePaths,
 } from "@/lib/content/paths";
 import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
-import {
-  stepLeads,
-  stepReadings,
-  stopScript,
-} from "@/lib/content/stop-narration";
+import { stepLeads, stepReadings } from "@/lib/content/stop-narration";
+import { scriptFor } from "@/lib/content/path-scripts";
 import { CardDeck } from "@/components/myrtle/card-deck";
 import { LeadIn, ReadingSlide } from "@/components/myrtle/reading-slide";
 import { pathHref } from "@/lib/path-href";
@@ -433,25 +428,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // Read aloud where the path is narrated (whole-story-touchstone): the
   // stop's script. Its decks are laid out in the order it reads them
   // (path-slides-follow-narration), narration on or off.
-  const arcAfter = path.sessions[n]?.arc;
-  const script = stopScript({
-    path: path.id,
-    stop: session.id,
-    arc: session.arc,
-    arcEnds: !side && !!session.arc && arcAfter !== session.arc,
-    last: !side && n === path.sessions.length,
-    side,
-    ideas: ideas.map((k) => ({
-      id: k.id,
-      verses: k.verses,
-      whereToRead: k.whereToRead,
-      quotes: k.quotes.flatMap((q) =>
-        !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
-      ),
-      further: hasFurther(k),
-    })),
-    seeRef: session.seeIt?.ref,
-  });
+  // (path-scripts.ts: the narration checks build it the same way)
+  const script = scriptFor(found);
   const readings = (step: string) =>
     script ? stepReadings(script[step]) : undefined;
   const whereReadings = readings("where") ?? [];

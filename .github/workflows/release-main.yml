@@ -21,6 +21,10 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      # validate decodes every narrator clip to judge its tail
+      # (narration-clip-tail-static); without ffmpeg it only warns
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
       - name: Format
         run: npm run format:check
       - name: Lint

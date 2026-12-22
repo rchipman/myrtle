@@ -123,10 +123,15 @@ function lines() {
   // the stop after Reflect's question where a stop has none of its own
   // (path-narration-pauses), and each idea's invitation into its Go further
   // (path-narration-go-further-pause)
-  add("_path/reflect-stop", n.reflectStop);
+  const stops = [...p.sessions, ...(p.sideStops ?? [])];
+  // only where a stop has no reflect stop of its own: else no stop plays it
+  // (narration-keys.ts, narration-pipeline-checks)
+  if (stops.some((s) => !n.stops?.[s.id]?.reflectStop))
+    add("_path/reflect-stop", n.reflectStop);
   for (const [id, t] of Object.entries(n.further ?? {}))
     add(`_further/${id}`, t);
-  const stops = [...p.sessions, ...(p.sideStops ?? [])];
+  // the road's last stop says the award, not a hand-off
+  const last = p.sessions.at(-1)?.id;
   const ideas = new Set();
   for (const s of stops) {
     const say = n.stops?.[s.id] ?? {};
@@ -150,14 +155,19 @@ function lines() {
     add(`${s.id}/bridge-after`, s.bridge?.after);
     add(`${s.id}/reflect`, s.reflect);
     add(`${s.id}/reflect-stop`, say.reflectStop);
-    add(`${s.id}/handoff`, say.handoff);
+    if (s.id !== last) add(`${s.id}/handoff`, say.handoff);
     for (const id of s.ideas ?? []) ideas.add(id);
   }
   for (const id of ideas) {
     const f = ideaFile(id);
     if (!f) throw new Error(`idea ${id} not found`);
     const idea = read(f);
-    add(`_idea/${id}`, [idea.title + ".", ...(idea.body ?? [])].join(" "));
+    // a title already ending in ? or ! is said as it is ('Is there no God
+    // in Israel?', never '?.': narration-pipeline-checks)
+    const title = /[.?!]["'’”]?$/.test(idea.title)
+      ? idea.title
+      : `${idea.title}.`;
+    add(`_idea/${id}`, [title, ...(idea.body ?? [])].join(" "));
   }
   return out;
 }
@@ -473,6 +483,20 @@ if (cmd === "lines" && rest.includes("--json")) {
     console.log(
       `${odd.length} spots the narrator may misread (spell them out):\n${odd.join("\n")}`,
     );
+  // what the stop scripts play against what is voiced: a reading no lead-in
+  // reads, a voiced clip no stop plays, an idea clip the word light can't
+  // follow (narration-pipeline-checks); the stop pages' own code, so run
+  // apart under the server condition
+  execFileSync(
+    "npx",
+    [
+      "tsx",
+      "--conditions=react-server",
+      "scripts/audio/narration-keys.ts",
+      pathId,
+    ],
+    { stdio: "inherit" },
+  );
 } else if (!key) {
   console.error("Set GEMINI_API_KEY (node --env-file=.env). Never commit it.");
   process.exit(1);

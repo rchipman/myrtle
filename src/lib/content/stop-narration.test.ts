@@ -118,6 +118,7 @@ import {
   asideWording,
   breathe,
   isCaption,
+  leadInGaps,
   pathNarrated,
   stepLeads,
   stepReadings,
@@ -175,6 +176,38 @@ describe("follow along targets (path-narration-follow-along)", () => {
     );
     expect(ats).toContain("verse:Exod 12:13");
     expect(ats).toContain("verse:1Cor 5:7");
+  });
+
+  it("reads a step's readings in Bible order, book first (narration-pipeline-checks)", async () => {
+    const { pathScripts } = await import("./path-scripts");
+    const stop = pathScripts("whole-story").find(
+      (s) => s.stop === "the-prophets-speak",
+    )!;
+    const read = Object.entries(stop.script!)
+      .filter(([step]) => step.startsWith("read-"))
+      .flatMap(([, parts]) => stepReadings(parts));
+    const isaiah = read.indexOf("Isa 52:13");
+    expect(isaiah).toBeGreaterThanOrEqual(0);
+    expect(read.indexOf("Acts 8:34-35")).toBeGreaterThan(isaiah);
+  });
+
+  it("names a reading no lead-in reads, and a lead-in that isn't a reference", () => {
+    const ideas = [
+      { id: "a", quotes: ["Gen 1:1", "John 1:1"] },
+      // a paired idea's verses aren't shown on a narrated deck
+      { id: "b", verses: ["Gen 2:7"] },
+    ];
+    expect(leadInGaps(["Gen 1:1-2", "Exod 3:14"], ideas, "Gen 2:8")).toEqual({
+      unread: ["Gen 2:8", "John 1:1"],
+      unplaced: [],
+    });
+    expect(
+      leadInGaps(
+        ["Gen 2:8", "John 1:1", "Gen 1:1", "Genesis one"],
+        ideas,
+        "Gen 2:8",
+      ),
+    ).toEqual({ unread: [], unplaced: ["Genesis one"] });
   });
 
   it("gives a lead-in placed in Where its card there", () => {

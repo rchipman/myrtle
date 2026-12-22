@@ -49,6 +49,7 @@ import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseRef, type Range } from "@/lib/bible/reference";
+import { bookIndex } from "@/lib/bible/books";
 import { quoteListen } from "./quote-listen";
 import { chapterAudio } from "./chapter-audio";
 
@@ -185,6 +186,9 @@ const slug = (s: string) =>
 
 /** A range's first and last verse as one number, to compare within a book. */
 const order = (r: Range) => r.start.chapter * 1000 + r.start.verse;
+/** Where a range starts in the Bible, book first (Isaiah 52 before Acts 8:
+ * narration-pipeline-checks), to order a step's readings. */
+const canon = (r: Range) => bookIndex(r.start.book) * 1_000_000 + order(r);
 const close = (r: Range) => r.end.chapter * 1000 + r.end.verse;
 
 const overlaps = (a: Range, b: Range) =>
@@ -215,15 +219,7 @@ export function stopScript({
   last: boolean;
   /** A side stop: its Next step goes back to the road. */
   side?: boolean;
-  ideas: Array<{
-    id: string;
-    verses?: string[];
-    whereToRead?: string[];
-    /** The scripture its quote cards show. */
-    quotes?: string[];
-    /** It has a Go further (hasFurther). */
-    further?: boolean;
-  }>;
+  ideas: ScriptIdea[];
   seeRef?: string;
 }): StopScript | undefined {
   const m = readJson<Manifest>(`data/audio/narration/${path}.json`);
@@ -281,35 +277,12 @@ export function stopScript({
     return key ? [...clip(key), ...parts] : parts;
   };
 
-  // each lead-in goes to the idea whose verses it reads, else the one whose
-  // passage holds it; the place's verse goes to See it
-  const placed = new Map<string, string>();
-  for (const ref of leadIns) {
-    const r = parseRef(ref)?.ranges[0];
-    if (!r) continue;
-    if (seeRef && ref === seeRef) {
-      placed.set(ref, "see-it");
-      continue;
-    }
-    // as the deck shows them: an idea's own verses, else its quote cards
-    const quoted = (k: (typeof ideas)[number]) =>
-      (k.verses?.length ? k.verses : (k.quotes ?? [])).some((v) =>
-        ranges([v]).some((x) => overlaps(r, x)),
-      );
-    const i = ideas.findIndex(quoted);
-    const j =
-      i >= 0
-        ? i
-        : ideas.findIndex((k) =>
-            ranges(k.whereToRead).some((v) => within(r, v)),
-          );
-    placed.set(ref, j >= 0 ? `read-${j + 1}` : "where");
-  }
+  const placed = placeLeadIns(leadIns, ideas, seeRef);
   const leadInto = (step: string): NarrationPart[] =>
     leadIns
       .filter((ref) => placed.get(ref) === step)
       .sort(
-        (a, b) => order(parseRef(a)!.ranges[0]) - order(parseRef(b)!.ranges[0]),
+        (a, b) => canon(parseRef(a)!.ranges[0]) - canon(parseRef(b)!.ranges[0]),
       )
       .flatMap((ref) => {
         const heard = quoteListen(ref, "BSB");
@@ -404,6 +377,78 @@ export function stopScript({
   });
   for (const step of Object.keys(script)) script[step] = breathe(script[step]);
   return script;
+}
+
+/** A stop's idea, as the script places readings by it. */
+export type ScriptIdea = {
+  id: string;
+  verses?: string[];
+  whereToRead?: string[];
+  /** The scripture its quote cards show. */
+  quotes?: string[];
+  /** It has a Go further (hasFurther). */
+  further?: boolean;
+};
+
+/** The scripture an idea's deck shows: its own verses, else its quote cards. */
+export const deckRefs = (k: ScriptIdea) =>
+  k.verses?.length ? k.verses : (k.quotes ?? []);
+
+/**
+ * The step each lead-in is read on, by its ref: the place's verse on See it,
+ * else the idea whose deck shows its verses (`read-n`), else the one whose
+ * passage holds it, else Where we are. A ref that doesn't parse is left out.
+ */
+export function placeLeadIns(
+  leadIns: string[],
+  ideas: ScriptIdea[],
+  seeRef?: string,
+) {
+  const placed = new Map<string, string>();
+  for (const ref of leadIns) {
+    const r = parseRef(ref)?.ranges[0];
+    if (!r) continue;
+    if (seeRef && ref === seeRef) {
+      placed.set(ref, "see-it");
+      continue;
+    }
+    const i = ideas.findIndex((k) =>
+      ranges(deckRefs(k)).some((x) => overlaps(r, x)),
+    );
+    const j =
+      i >= 0
+        ? i
+        : ideas.findIndex((k) =>
+            ranges(k.whereToRead).some((v) => within(r, v)),
+          );
+    placed.set(ref, j >= 0 ? `read-${j + 1}` : "where");
+  }
+  return placed;
+}
+
+/**
+ * Which of a stop's readings no lead-in reads (narration-pipeline-checks):
+ * the See it verse and each idea's quote cards against the narration file's
+ * lead-in refs. A narrated deck shows no paired verse (readAlongCards), but
+ * a quote card no reading touches stays, and the narrator passes it in
+ * silence (`unread`). A lead-in whose ref doesn't parse is never played
+ * (`unplaced`). A lead-in on Where we are reads a passage of its own.
+ */
+export function leadInGaps(
+  leadIns: string[],
+  ideas: ScriptIdea[],
+  seeRef?: string,
+) {
+  const lead = leadIns.flatMap((ref) => parseRef(ref)?.ranges[0] ?? []);
+  const shown = [
+    ...(seeRef ? [seeRef] : []),
+    ...ideas.flatMap((k) => (k.verses?.length ? [] : (k.quotes ?? []))),
+  ];
+  const unread = [...new Set(shown)].filter(
+    (ref) => !ranges([ref]).some((x) => lead.some((l) => overlaps(l, x))),
+  );
+  const unplaced = leadIns.filter((ref) => !parseRef(ref)?.ranges[0]);
+  return { unread, unplaced };
 }
 
 /**
