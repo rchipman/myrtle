@@ -413,7 +413,7 @@ describe("the narrator's caption (narration-captions)", () => {
     };
     // the fourth word, while it is said
     const [, , , w4, w5] = welcome.words!;
-    const word = (w: (typeof welcome.words)[number]) =>
+    const word = (w: [number, number, number, number]) =>
       welcome.text.slice(w[0], w[1]);
     expect(said(w4[2] + 1)).toBe(word(w4));
     // between two words, the word just said stays lit
