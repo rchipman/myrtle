@@ -95,6 +95,10 @@ failures):
   are kept by each clip's content hash in `node_modules/.cache/myrtle/`, so
   a run decodes only new or changed clips; the first run on a machine decodes
   them all, a few minutes. `npm run audio:clip-tails -- <path id>` fixes one.
+- Every picture and clip content or data names (`/art/…`, `/audio/…`) is in
+  git's index (`scripts/validate/media-tracked.ts`, from
+  `scripts/check/media-tracked.mjs`, which pre-commit also runs): the shared
+  exclude of slim worktrees skips them in `git add -A`; `git add -f` fixes it.
 - A path's narrator says each thing once (`scripts/validate/narration-repeats.ts`,
   warnings for the review agent, over `content/paths/narration/*.json`): no
   two lead-ins of a stop read the same verse; no phrase of 4 or more words in

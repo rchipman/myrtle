@@ -1,0 +1,67 @@
+import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { namedMedia, untrackedMedia } from "./media-tracked.mjs";
+
+/** A repo whose shared exclude skips public/art and public/audio, as slim
+ * worktrees leave it. */
+function repo() {
+  const root = mkdtempSync(join(tmpdir(), "media-tracked-"));
+  const git = (...a: string[]) =>
+    execFileSync("git", a, { cwd: root, stdio: "pipe" });
+  git("init", "-q");
+  writeFileSync(
+    join(root, ".git/info/exclude"),
+    "/public/art\n/public/audio\n",
+  );
+  const put = (file: string, text = "x") => {
+    mkdirSync(join(root, file, ".."), { recursive: true });
+    writeFileSync(join(root, file), text);
+  };
+  return { root, git, put };
+}
+
+describe("media named by content is in git (media-tracked-check)", () => {
+  it("finds a picture content names that git add -A skipped, until it's added with -f", () => {
+    const { root, git, put } = repo();
+    put("public/art/ideas/new.webp");
+    put("content/books/ruth/ideas/a.json", '{"src": "/art/ideas/new.webp"}');
+    git("add", "-A");
+    expect(untrackedMedia(root)).toEqual([
+      {
+        file: "public/art/ideas/new.webp",
+        named: "content/books/ruth/ideas/a.json",
+        missing: false,
+      },
+    ]);
+    git("add", "-f", "public/art/ideas/new.webp");
+    expect(untrackedMedia(root)).toEqual([]);
+  });
+
+  it("finds a clip a narration manifest names, and one not on disk at all", () => {
+    const { root, git, put } = repo();
+    put("public/audio/paths/p/a--recap.mp3");
+    put(
+      "data/audio/narration/p.json",
+      JSON.stringify({
+        "a/recap": { src: "/audio/paths/p/a--recap.mp3" },
+        "a/gone": { src: "/audio/paths/p/a--gone.mp3" },
+      }),
+    );
+    git("add", "-A");
+    expect(untrackedMedia(root).map((b) => [b.file, b.missing])).toEqual([
+      ["public/audio/paths/p/a--recap.mp3", false],
+      ["public/audio/paths/p/a--gone.mp3", true],
+    ]);
+  });
+
+  it("reads only paths that start at /art or /audio", () => {
+    expect(
+      namedMedia(
+        '"/art/a.webp" docs/art/b.png https://media.example.org/audio/c.mp3 (/audio/d.mp3)',
+      ),
+    ).toEqual(["public/art/a.webp", "public/audio/d.mp3"]);
+  });
+});

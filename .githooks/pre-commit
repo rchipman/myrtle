@@ -47,3 +47,10 @@ if git diff --cached --name-only -- $art_namers | grep -q .; then
   fi
   node scripts/art/manifest.mjs --check || exit 1
 fi
+# Nothing a page names ships untracked (media-tracked-check): slim worktrees
+# put /public/art and /public/audio in the shared .git/info/exclude, so git
+# add -A skips new pictures and clips. Every one content or data names must
+# be in the index; the check prints the git add -f line.
+if git diff --cached --name-only -- content data public/art public/audio | grep -q .; then
+  node scripts/check/media-tracked.mjs || exit 1
+fi
