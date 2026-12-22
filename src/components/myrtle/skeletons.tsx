@@ -837,12 +837,14 @@ export function BoardSkeleton({ label = "the path" }: { label?: string }) {
           >
             <span className={cn(SK, "block h-[0.62em] w-49 rounded-sm")} />
           </span>
-          <div className="mx-auto mt-2 flex w-fit items-center gap-3 border-t border-rule pt-2">
-            <span className="flex items-center gap-2">
+          <div className="mx-auto mt-2 flex w-fit max-w-full items-center gap-3 border-t border-rule pt-2">
+            {/* the text column shrinks on a narrow phone (320), so Play
+                stays inside the card */}
+            <span className="flex min-w-0 items-center gap-2">
               <SkCircle size={56} />
-              <span>
-                <SkSpan w="w-20" />
-                <SkSpan w="w-44" />
+              <span className="min-w-0 flex-1">
+                <SkSpan w="w-full max-w-20" />
+                <SkSpan w="w-44 max-w-full" />
               </span>
             </span>
             <SkCircle size={44} />
