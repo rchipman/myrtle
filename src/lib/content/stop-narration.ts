@@ -100,6 +100,8 @@ export type NarrationPart =
        * tells of, by its file, for the full-screen view and the
        * narration options to know it by. */
       picture?: string;
+      /** That picture's nudity swap, if it has one. */
+      pictureSwap?: string;
       /** Only while this view of the opening shows: its sketch with AI
        * art on ("ai"), its painting with it off ("plain"). */
       view?: "ai" | "plain";
@@ -314,6 +316,7 @@ export function stopScript({
       told.add(p.src);
       return say(artKey(p.src), {
         picture: p.src,
+        ...(p.swap && { pictureSwap: p.swap }),
         ...(p.view && { view: p.view }),
       });
     });

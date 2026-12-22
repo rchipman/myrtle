@@ -32,7 +32,7 @@ import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
-import { useAiArt, useFollowAlong } from "@/lib/prefs";
+import { useAiArt, useFollowAlong, useHideNudity } from "@/lib/prefs";
 import {
   alignWords,
   litAt,
@@ -138,6 +138,7 @@ export function StopNarrator({
   const [heard, setHeard] = useState(false);
   const following = useFollowAlong();
   const aiArt = useAiArt();
+  const hideNudity = useHideNudity();
 
   // the invitation into an idea's Go further, and its stop, only while that
   // Go further is on screen (the card earned): until then the step ends
@@ -714,10 +715,19 @@ export function StopNarrator({
   // part's end. A tap or Escape skips on to the next part.
   const [closedArt, setClosedArt] = useState("");
   const artPart = p?.kind === "clip" && p.picture ? p : undefined;
-  const pictureOn = captionOn && !!artPart && closedArt !== captionId;
+  // the swap for a reader who hides artworks with nudity; nothing full
+  // screen for a picture AI art off hides (the caption stays on the slide)
+  const artFile =
+    artPart && hideNudity && artPart.pictureSwap
+      ? artPart.pictureSwap
+      : artPart?.picture;
+  const artHidden =
+    aiArt === "off" && /\/art\/(portraits|marks|covers)\//.test(artFile ?? "");
+  const artKey = `${captionId}|${take}`;
+  const pictureOn =
+    captionOn && !!artFile && !artHidden && closedArt !== artKey;
   const [artSrc, setArtSrc] = useState<string | null>(null);
-  if (artPart && pictureOn && artSrc !== artPart.picture)
-    setArtSrc(artPart.picture ?? null);
+  if (artFile && pictureOn && artSrc !== artFile) setArtSrc(artFile);
 
   // while the sound menu is open the music note steps aside, so the menu,
   // the note and the caption never pile up (the menu sits above the band)
@@ -811,7 +821,7 @@ export function StopNarrator({
         onPlay={start}
         onPause={hold}
         onClose={() => {
-          setClosedArt(captionId);
+          setClosedArt(artKey);
           on();
         }}
       />

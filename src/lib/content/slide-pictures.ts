@@ -26,6 +26,8 @@ export type SlidePicture = {
   /** The deck card it is on. */
   card?: number;
   src: string;
+  /** Its nudity swap, shown to a reader who hides artworks with nudity. */
+  swap?: string;
   /** On a reading's card: the reading's ref. On an idea's first card: "idea". */
   on?: "idea" | `verse:${string}`;
   /** The opening's lead: the sketch shows with AI art on, the painting off. */
@@ -47,6 +49,7 @@ export function slidePictures(
     out.push({
       step: "where",
       src: picture.src,
+      ...(picture.swap && { swap: picture.swap.src }),
       ...(both && { view: "plain" }),
     });
   session.ideaViews.forEach((k, i) => {
@@ -75,10 +78,14 @@ export function slidePictures(
     const shown = new Set<string>();
     deck.forEach((c, n) => {
       let src = images[n]?.src;
+      let swap: string | undefined;
       if (!src && c.kind === "verse") {
         const at = parseRef(c.ref)?.ranges[0]?.start;
         const img = at && chapterArt(at.book, at.chapter);
-        if (img && !shown.has(img.src)) src = img.src;
+        if (img && !shown.has(img.src)) {
+          src = img.src;
+          swap = img.swap?.src;
+        }
       }
       if (!src) return;
       shown.add(src);
@@ -88,7 +95,13 @@ export function slidePictures(
           : c.kind === "verse"
             ? (`verse:${c.ref}` as const)
             : undefined;
-      out.push({ step, card: n, src, ...(on && { on }) });
+      out.push({
+        step,
+        card: n,
+        src,
+        ...(swap && { swap }),
+        ...(on && { on }),
+      });
     });
   });
   return out;

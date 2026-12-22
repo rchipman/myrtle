@@ -9,7 +9,7 @@
  * closes it and the narrator skips on to the next part. Reduced motion: a
  * plain fade. The picture is kept while it slides away.
  */
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { Pause, Play, X } from "lucide-react";
 import Image from "@/components/myrtle/media-image";
 import { NarrationCaption, type Caption } from "./narration-caption";
@@ -37,6 +37,17 @@ export function NarratedPicture({
   /** A tap, the close button or Escape: skip on to the next part. */
   onClose: () => void;
 }) {
+  const box = useRef<HTMLDivElement>(null);
+  // up: focus moves into it so the deck behind is not driven by the keys;
+  // down: focus goes back to where it was
+  useEffect(() => {
+    if (!shown) return;
+    const from = document.activeElement as HTMLElement | null;
+    box.current?.focus({ preventScroll: true });
+    return () => {
+      if (from?.isConnected) from.focus({ preventScroll: true });
+    };
+  }, [shown]);
   useEffect(() => {
     if (!shown) return;
     const onKey = (e: KeyboardEvent) => {
@@ -48,7 +59,12 @@ export function NarratedPicture({
   if (!src) return null;
   return (
     <div
-      className="narr-art fixed inset-0 z-50 bg-ink text-on-ink"
+      ref={box}
+      tabIndex={-1}
+      role="dialog"
+      aria-modal={shown ? "true" : undefined}
+      aria-label="The picture being described"
+      className="narr-art fixed inset-0 z-50 outline-none"
       data-shown={shown ? "" : undefined}
       aria-hidden={!shown}
       inert={!shown}
@@ -71,7 +87,7 @@ export function NarratedPicture({
           (playing ? onPause : onPlay)();
         }}
         aria-label={playing ? "Pause the narration" : "Play the narration"}
-        className="absolute top-3 left-3 grid size-11 place-items-center rounded-full bg-on-ink/10 hover:bg-on-ink/20 focus-visible:outline-2 focus-visible:outline-focus"
+        className="absolute top-3 left-3 grid size-11 place-items-center rounded-full narr-art-btn focus-visible:outline-2 focus-visible:outline-focus"
       >
         {playing ? (
           <Pause aria-hidden className="size-5" />
@@ -86,7 +102,7 @@ export function NarratedPicture({
           onClose();
         }}
         aria-label="Close the picture"
-        className="absolute top-3 right-3 grid size-11 place-items-center rounded-full bg-on-ink/10 hover:bg-on-ink/20 focus-visible:outline-2 focus-visible:outline-focus"
+        className="absolute top-3 right-3 grid size-11 place-items-center rounded-full narr-art-btn focus-visible:outline-2 focus-visible:outline-focus"
       >
         <X aria-hidden className="size-5" />
       </button>

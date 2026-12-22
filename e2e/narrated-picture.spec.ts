@@ -30,6 +30,9 @@ test("a described picture fills the screen, then slides away, 390", async ({
   const box = await art.boundingBox();
   expect(box?.width).toBe(390);
   expect(box?.height).toBe(900);
+  // a modal while up, so the deck behind takes no keys, and focus is in it
+  await expect(art).toHaveAttribute("aria-modal", "true");
+  await expect(art).toBeFocused();
   // the caption is over its foot, with a word lit
   await expect(art.locator(".narr-band[data-shown]")).toBeVisible();
   // Pause holds it up

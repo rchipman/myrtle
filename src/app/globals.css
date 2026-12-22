@@ -2035,6 +2035,9 @@ html[data-atlas-cinema] .cinema-show {
    down and away when its part ends; reduced motion, a plain fade. The band
    inside rises from the picture's foot. */
 .narr-art {
+  /* a dark screen in every theme: Ink's own ink is light */
+  background: black;
+  color: white;
   visibility: hidden;
   opacity: 0;
   translate: 0 100%;
@@ -2042,6 +2045,12 @@ html[data-atlas-cinema] .cinema-show {
     translate 450ms ease-in,
     opacity 450ms ease-in,
     visibility 0s 450ms;
+}
+.narr-art-btn {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.narr-art-btn:hover {
+  background: color-mix(in srgb, currentColor 20%, transparent);
 }
 .narr-art[data-shown] {
   visibility: visible;
