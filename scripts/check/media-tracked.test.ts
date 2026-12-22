@@ -12,7 +12,11 @@ function repo() {
   const git = (...a: string[]) =>
     // gitEnv: under a git hook (pre-push runs the tests) GIT_DIR names the
     // real repo, and git would act on it, not this one
-    execFileSync("git", a, { cwd: root, stdio: "pipe", env: gitEnv() });
+    execFileSync("git", a, {
+      cwd: root,
+      stdio: "pipe",
+      env: gitEnv() as NodeJS.ProcessEnv,
+    });
   git("init", "-q");
   writeFileSync(
     join(root, ".git/info/exclude"),
