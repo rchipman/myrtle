@@ -79,14 +79,20 @@ export function PlayRing({
       {/* the way through, as a ring round the play button (Rob, 2026-12-08) */}
       <span
         className="relative grid size-10 shrink-0 place-items-center"
-        role="progressbar"
-        aria-label={where}
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-valuenow={Math.round(done * 100)}
-        aria-valuetext={time}
         data-tip={time}
       >
+        {/* the ring's reading for screen readers beside Play, not around
+            it: a progressbar may not hold a button (check:pages,
+            nested-interactive) */}
+        <span
+          role="progressbar"
+          aria-label={where}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={Math.round(done * 100)}
+          aria-valuetext={time}
+          className="sr-only"
+        />
         <svg
           aria-hidden
           viewBox="0 0 40 40"

@@ -65,6 +65,15 @@ file at the host, set
 and release as usual. `build:main` refuses to go on if the host is set and
 the keys are missing.
 
+It is on (2026-12-22): the bucket is `myrtle-media` on TFL's Cloudflare
+account, with the custom domain media.myrtlebible.org on the
+myrtlebible.org zone. Its S3 keys come from the `myrtle-media` API token
+itself (the access key is the token's id from `/user/tokens/verify`, the
+secret the SHA-256 of the token), so renewing the token (cf-token-renew)
+means renewing both lines in `.env`. A plan with nothing to upload
+(`media:sync -- --dry-run`) is the byte check: each file's MD5 is compared
+with its object's ETag.
+
 ## The readings mirror
 
 The Bible readings (Bob Souer's BSB and openbible.com's other voices,
