@@ -17,13 +17,19 @@ import { readFileSync } from "node:fs";
  * (the breaths and the step's gap at full length; only the voice runs at
  * four times speed), on Chromium and WebKit: Check 1's line, the move to
  * Idea 2, its idea clip, each lead-in after a reading and the recap. Each
- * narrator clip must start at 0, each reading at the start of a verse.
+ * narrator clip must start at 0, each reading at its first verse.
  */
-/** A BSB chapter file's verse starts in seconds (data/audio/bsb), or none
- * for a clip of the narrator's. */
-function verseStarts(file: string) {
-  const m = /^BSB_\d+_(\w+)_(\d+)\.mp3$/.exec(file);
-  if (!m) return undefined;
+/** Idea 2's readings in the order read (its lead-ins in
+ * content/paths/narration/whole-story.json): the file and first verse. */
+const READINGS: Array<[file: string, verse: number]> = [
+  ["BSB_01_Gen_002.mp3", 16],
+  ["BSB_01_Gen_003.mp3", 8],
+  ["BSB_01_Gen_003.mp3", 23],
+];
+
+/** Where a verse starts in its BSB chapter file, in seconds (data/audio/bsb). */
+function verseStart(file: string, verse: number) {
+  const m = /^BSB_\d+_(\w+)_(\d+)\.mp3$/.exec(file)!;
   const timings = JSON.parse(
     readFileSync(
       new URL(
@@ -32,8 +38,8 @@ function verseStarts(file: string) {
       ),
       "utf8",
     ),
-  ) as { verses: Array<{ start: number }> };
-  return timings.verses.map((v) => v.start / 1000);
+  ) as { verses: Array<{ v: number; start: number }> };
+  return timings.verses.find((v) => v.v === verse)!.start / 1000;
 }
 
 type Event = {
@@ -120,30 +126,29 @@ for (const name of ["chromium", "webkit"] as const) {
         () => (window as unknown as { __log: Event[] }).__log,
       );
 
-      // each part's first "playing": a narrator's clip from its top, a
-      // reading at the start of a verse, by the chapter's own timings (not
-      // where the player sent it, which a late tick would move too)
+      // each part's first "playing": a narrator's clip from its top; Idea
+      // 2's readings, in order, each at its first verse by the chapter's own
+      // timings (not where the player sent it, which a late tick moves too)
+      const readings = [...READINGS];
       const starts: Array<{ src: string; at: number; want: number }> = [];
       let last = "";
       for (const e of log) {
         if (e.ev !== "playing" || e.src === last) continue;
         last = e.src;
-        const verses = verseStarts(e.src);
-        const want = verses
-          ? verses.reduce((a, b) =>
-              Math.abs(b - e.at) < Math.abs(a - e.at) ? b : a,
-            )
-          : 0;
-        starts.push({ src: e.src, at: e.at, want });
+        if (!e.src.startsWith("BSB_")) {
+          starts.push({ src: e.src, at: e.at, want: 0 });
+          continue;
+        }
+        const [file, verse] = readings.shift() ?? ["(none)", 0];
+        expect(e.src).toBe(file);
+        starts.push({ src: e.src, at: e.at, want: verseStart(file, verse) });
       }
+      expect(readings).toEqual([]);
       const names = starts.map((s) => s.src);
       expect(names).toContain("_path--check-explorer.mp3");
       expect(names).toContain("_idea--garden-and-the-choice.mp3");
       expect(names).toContain("in-the-beginning--lead-in-gen-3-8-9.mp3");
       expect(names).toContain("in-the-beginning--explorerrecap.mp3");
-      expect(names.filter((s) => s.startsWith("BSB_")).length).toBeGreaterThan(
-        1,
-      );
       const late = starts.filter((s) => Math.abs(s.at - s.want) > 0.05);
       expect(late).toEqual([]);
     } finally {
