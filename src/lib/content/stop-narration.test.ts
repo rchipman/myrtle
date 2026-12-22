@@ -236,7 +236,7 @@ describe("follow along targets (path-narration-follow-along)", () => {
       ideas: [],
     });
     const where = script?.where.flatMap((p) =>
-      p.kind === "clip" ? [p.src.split("--").pop()] : [],
+      p.kind === "clip" ? [p.src.split("?")[0].split("--").pop()] : [],
     );
     const world = where?.indexOf("world.mp3") ?? -1;
     // the opening's picture is told in its own part now (slide-art-narration)
@@ -250,6 +250,21 @@ describe("follow along targets (path-narration-follow-along)", () => {
     );
   });
 
+  it("serves every narrated clip under its manifest hash, so a re-voiced clip is fetched fresh (see-it-clip-mismatch)", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "abrahams-call",
+      arcEnds: false,
+      last: false,
+      ideas: [],
+    });
+    const clips = Object.values(script ?? {})
+      .flat()
+      .filter((p) => p.kind === "clip");
+    expect(clips.length).toBeGreaterThan(5);
+    for (const c of clips) expect(c.src).toMatch(/\.mp3\?v=[0-9a-f]{16}$/);
+  });
+
   it("reads the opening paragraph for every reader, after the welcome's frame (path-narration-opening-read)", () => {
     const script = stopScript({
       path: "whole-story",
@@ -260,7 +275,7 @@ describe("follow along targets (path-narration-follow-along)", () => {
     });
     const where = script?.where ?? [];
     const recap = where.findIndex(
-      (p) => p.kind === "clip" && p.src.endsWith("--recap.mp3"),
+      (p) => p.kind === "clip" && p.src.split("?")[0].endsWith("--recap.mp3"),
     );
     expect(recap).toBeGreaterThan(0);
     const part = where[recap];
@@ -270,7 +285,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
     expect(part.kind === "clip" && (part.caption || part.welcome)).toBeFalsy();
     expect(isCaption("abrahams-call/recap")).toBe(false);
     const after = (name: string) =>
-      where.findIndex((p) => p.kind === "clip" && p.src.endsWith(name));
+      where.findIndex(
+        (p) => p.kind === "clip" && p.src.split("?")[0].endsWith(name),
+      );
     expect(recap).toBeGreaterThan(after("--picture.mp3"));
     expect(recap).toBeLessThan(after("--bridge-before.mp3"));
   });
@@ -296,7 +313,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
       if (world < 0) continue;
       // the line before it, past the breath between them
       const lead = where.slice(0, world).findLast((p) => p.kind !== "pause");
-      expect(lead?.kind === "clip" && lead.src).toMatch(/aside-world-\d\.mp3$/);
+      expect(lead?.kind === "clip" && lead.src).toMatch(
+        /aside-world-\d\.mp3\?v=\w+$/,
+      );
       expect(lead).toMatchObject({ caption: true });
       const src = lead?.kind === "clip" ? lead.src : "";
       expect(src).not.toBe(before);
@@ -555,7 +574,7 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
     const q = reflect.findIndex((p) => p.kind === "clip" && p.at === "reflect");
     expect(reflect.slice(q + 1, q + 4)).toMatchObject([
       { kind: "pause", ms: BREATH_MS, breath: true },
-      { kind: "clip", src: expect.stringMatching(/--reflect-stop\.mp3$/) },
+      { kind: "clip", src: expect.stringMatching(/--reflect-stop\.mp3\?v=/) },
       { kind: "pause", wait: true },
     ]);
     // the stop stands in for the moment to think
@@ -565,7 +584,7 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
     // and the hand-off still follows
     expect(reflect.at(-1)).toMatchObject({
       kind: "clip",
-      src: expect.stringMatching(/--handoff\.mp3$/),
+      src: expect.stringMatching(/--handoff\.mp3\?v=/),
     });
   });
 });
@@ -688,7 +707,10 @@ describe("every slide a stop shows is narrated (path-narration-every-slide)", ()
       ideas: [],
     })!;
     const handoff = (parts: NarrationPart[]) =>
-      parts.some((p) => p.kind === "clip" && p.src.endsWith("--handoff.mp3"));
+      parts.some(
+        (p) =>
+          p.kind === "clip" && p.src.split("?")[0].endsWith("--handoff.mp3"),
+      );
     expect(handoff(script.next)).toBe(true);
     expect(handoff(script.reflect)).toBe(false);
   });

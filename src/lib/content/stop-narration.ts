@@ -272,7 +272,7 @@ export function stopScript({
       ? [
           {
             kind: "clip",
-            src: c.src,
+            src: `${c.src}?v=${c.hash}`,
             ms: c.ms,
             text: c.text,
             ...extra,
