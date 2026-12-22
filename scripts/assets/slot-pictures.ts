@@ -136,7 +136,14 @@ for (const p of picks) {
         console.log(`${p.chapter}: has a picture, left alone`);
         continue;
       }
-      const src = `/art/chapters/${p.chapter.toLowerCase().replace(" ", "-")}.webp`;
+      // a fetched picture takes the chapter's name unless an earlier picture
+      // has it (still shown elsewhere, as a path's own art), then its file's
+      // (slide-art-fit: Luke 24's new picture kept the old file otherwise)
+      const plain = `/art/chapters/${p.chapter.toLowerCase().replace(" ", "-")}.webp`;
+      const src =
+        "file" in p && existsSync(path.join(root, "public", plain))
+          ? `/art/chapters/${slug(p.file)}.webp`
+          : plain;
       chapters.chapters[p.chapter] = await picture(p, src);
       console.log(`${p.chapter}: ${chapters.chapters[p.chapter].src}`);
     } else {

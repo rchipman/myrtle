@@ -1,0 +1,1127 @@
+{
+  "$comment": "slide-art-fit: for each picture on a Whole Story slide (stop/step/card, or stop/step for a slide without a deck), one line on what it shows and how it bears on that slide. Written by review agents and checked by the builder; slide-art-narration builds on them. src/lib/content/slide-fit.test.ts keeps every deck picture covered.",
+  "whole-story": {
+    "a-king-like-the-nations/read-1/0": [
+      {
+        "src": "/art/portraits/stage-samuel-old-medallion.webp",
+        "fit": "Faceless old Samuel holding an anointing horn, a town behind. Portrait of the slide's subject."
+      }
+    ],
+    "a-king-like-the-nations/read-2/0": [
+      {
+        "src": "/art/portraits/stage-david-youth-medallion.webp",
+        "fit": "Faceless young David with sling and lamb. The shepherd boy who faces Goliath."
+      }
+    ],
+    "a-king-like-the-nations/spotlight": [
+      {
+        "src": "/art/portraits/stage-samuel-old-medallion.webp",
+        "fit": "Faceless old Samuel holding an anointing horn, a town behind. Portrait of the slide's subject."
+      }
+    ],
+    "a-kingdom-splits/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-king-medallion.webp",
+        "fit": "a generic crowned king with a sceptre, standing for Rehoboam, who comes to Shechem to be crowned."
+      }
+    ],
+    "a-kingdom-splits/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-elijah-medallion.webp",
+        "fit": "Sketch of a rugged grey-bearded prophet: Elijah, the person this Carmel paragraph follows."
+      }
+    ],
+    "a-kingdom-splits/spotlight": [
+      {
+        "src": "/art/portraits/sketch-elijah-medallion.webp",
+        "fit": "Sketch of a rugged grey-bearded prophet: Elijah, the person this card introduces."
+      }
+    ],
+    "a-road-through-the-sea/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "A sketch of Moses, who passes God's Passover instructions on to Israel's elders in Exodus 12: kill the lamb, mark the door, eat ready to leave."
+      }
+    ],
+    "a-road-through-the-sea/read-1/4": [
+      {
+        "src": "/art/chapters/exod-12.webp",
+        "fit": "Tissot: an Israelite paints blood above a doorway. Exactly the sign of Exodus 12:13."
+      }
+    ],
+    "a-road-through-the-sea/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Faceless Moses with staff before mountains. Portrait of the man who answers the frightened people on this slide."
+      }
+    ],
+    "a-road-through-the-sea/read-2/3": [
+      {
+        "src": "/art/ideas/exodus/through-the-sea.webp",
+        "fit": "Jordaens: Israel gathered on the shore as the sea closes on the Egyptians. Shows the crossing, the moment after Moses' words here."
+      }
+    ],
+    "a-road-through-the-sea/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-concept-medallion.webp",
+        "fit": "abstract sunlit clouds over land. Says nothing specific about Passover."
+      }
+    ],
+    "abrahams-call/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-abraham-medallion.webp",
+        "fit": "Sketch of an old man with staff, tents and stars: Abram, the person called to leave his country in this paragraph."
+      }
+    ],
+    "abrahams-call/read-1/3": [
+      {
+        "src": "/art/ideas/genesis/bassano-abraham-leaves-harran.webp",
+        "fit": "Bassano's household setting out with flocks and pots while God appears above: shows the call and departure from Haran."
+      }
+    ],
+    "abrahams-call/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-abraham-medallion.webp",
+        "fit": "Sketch of Abraham with staff, tents and stars: the man God tests in this paragraph."
+      }
+    ],
+    "abrahams-call/read-2/3": [
+      {
+        "src": "/art/chapters/gen-22.webp",
+        "fit": "Rembrandt's angel stopping Abraham's knife over bound Isaac: the test these verses command, shown at its later climax."
+      }
+    ],
+    "abrahams-call/spotlight": [
+      {
+        "src": "/art/portraits/sketch-abraham-medallion.webp",
+        "fit": "Sketch of Abraham with staff, tents and stars: the person this card introduces."
+      }
+    ],
+    "all-things-new/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-jerusalem-medallion.webp",
+        "fit": "A sketch of Jerusalem, the city whose name the new Jerusalem carries: the old city the reader knows, set beside the new one coming down from heaven."
+      }
+    ],
+    "all-things-new/read-1/4": [
+      {
+        "src": "/art/ideas/revelation/duvet-new-jerusalem.webp",
+        "fit": "Duvet's engraving of Revelation 21: an angel with a measuring rod beside John, and the great new Jerusalem above."
+      }
+    ],
+    "all-things-new/read-2/0": [
+      {
+        "src": "/art/portraits/stage-jesus-revelation-medallion.webp",
+        "fit": "Jesus as John saw him in Revelation, holding the seven stars: the Lamb on the throne from which the river of life flows in this idea."
+      }
+    ],
+    "all-things-new/read-2/4": [
+      {
+        "src": "/art/ideas/revelation/duvet-fountain-of-living-water.webp",
+        "fit": "Duvet's engraving of Revelation 22: the angel shows John the river flowing from the throne, with the tree of life, as 22:1 says."
+      }
+    ],
+    "all-things-new/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-concept-medallion.webp",
+        "fit": "painterly sky with light breaking over land: loosely evokes creation for the Creation theme card."
+      }
+    ],
+    "at-sinai/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Sketch of Moses with his staff before mountains: the man at Sinai, where this slide's commandments are given."
+      }
+    ],
+    "at-sinai/read-1/3": [
+      {
+        "src": "/art/ideas/exodus/ten-words.webp",
+        "fit": "Rembrandt's Moses lifting the two stone tablets: shows the Ten Commandments that these verses open."
+      }
+    ],
+    "at-sinai/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Sketch of Moses with his staff before mountains: he is named here, away on the mountain, though the slide centres on Aaron and the calf."
+      }
+    ],
+    "at-sinai/read-2/3": [
+      {
+        "src": "/art/ideas/exodus/golden-calf.webp",
+        "fit": "Bourdon's crowd worshipping the golden calf while Moses descends with the tablets: shows the calf this passage describes."
+      }
+    ],
+    "at-sinai/read-3/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Sketch of Moses with his staff before mountains: the man who pleads for God's presence and asks to see God's glory."
+      }
+    ],
+    "at-sinai/spotlight": [
+      {
+        "src": "/art/ideas/exodus/ten-words.webp",
+        "fit": "Rembrandt's Moses raising the tablets: what was given on the mountain whose place this note asks about."
+      }
+    ],
+    "between-the-testaments/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-prophet-b-medallion.webp",
+        "fit": "faceless prophet with a staff, labelled Malachi: stands in for the prophet whose dispute with the people this card opens."
+      }
+    ],
+    "between-the-testaments/read-1/4": [
+      {
+        "src": "/art/ideas/malachi/romanino-malachi.webp",
+        "fit": "Romanino's fresco of a bearded prophet holding a tablet lettered Malachias: the very prophet answering the complaint in Malachi 2:17."
+      }
+    ],
+    "between-the-testaments/read-1/5": [
+      {
+        "src": "/art/chapters/mal-3.webp",
+        "fit": "A woodcut of the prophet Malachi at his desk, a verse of his third chapter beneath him: the prophet who promises God's messenger, sent to prepare the way."
+      }
+    ],
+    "between-the-testaments/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-prophet-b-medallion.webp",
+        "fit": "faceless prophet labelled Malachi: stands in for the book's prophet, who quotes the people's complaint."
+      }
+    ],
+    "between-the-testaments/read-2/4": [
+      {
+        "src": "/art/chapters/mal-3.webp",
+        "fit": "A woodcut of the prophet Malachi with his pen: the prophet who tells of a scroll of remembrance written before God for those who fear him."
+      }
+    ],
+    "between-the-testaments/read-2/5": [
+      {
+        "src": "/art/ideas/malachi/elijah-chariot-poulakis.webp",
+        "fit": "Poulakis' icon of Elijah taken up in the fiery chariot: the Elijah Malachi says God will send before the great day, two verses on from this sunrise."
+      }
+    ],
+    "between-the-testaments/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-prophet-b-medallion.webp",
+        "fit": "faceless prophet: stands in for Malachi on his person-to-know card."
+      }
+    ],
+    "both-kingdoms-fall/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-king-d-medallion.webp",
+        "fit": "faceless crowned, black-bearded king. Loosely stands for Hoshea, Israel's last king."
+      }
+    ],
+    "both-kingdoms-fall/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-king-foreign-b-medallion.webp",
+        "fit": "faceless king in Mesopotamian dress and curled beard. Reads as Nebuchadnezzar, who takes Jerusalem."
+      }
+    ],
+    "both-kingdoms-fall/spotlight": [
+      {
+        "src": "/art/facts/lachish-letter.webp",
+        "fit": "Photo of an inscribed potsherd from Lachish. The very kind of letter the fact describes (the writing is barely visible)."
+      }
+    ],
+    "coming-home/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-king-foreign-medallion.webp",
+        "fit": "sketch of a bearded eastern king in a jewelled cap, standing for Cyrus, whose proclamation the slide describes."
+      }
+    ],
+    "coming-home/read-1/3": [
+      {
+        "src": "/art/ideas/ezra/dore-cyrus-vessels.webp",
+        "fit": "Doré's Cyrus handing back the temple vessels: the same king and return to Jerusalem's temple that this decree announces."
+      }
+    ],
+    "coming-home/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-prophet-b-medallion.webp",
+        "fit": "a faceless figure with headcloth and staff, labelled Ezra; reads more as a shepherd than a scribe reading the Law."
+      }
+    ],
+    "coming-home/read-2/4": [
+      {
+        "src": "/art/ideas/nehemiah/luyken-ezra-reads.webp",
+        "fit": "Luyken's etching of a great crowd before a raised platform with an open scroll: shows Ezra reading the Law in the square."
+      }
+    ],
+    "coming-home/spotlight": [
+      {
+        "src": "/art/ideas/ezra/cyrus-cylinder.webp",
+        "fit": "Photograph of the Cyrus Cylinder: the very object this fact is about."
+      }
+    ],
+    "esther-in-susa/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-woman-egyptian-medallion.webp",
+        "fit": "woman in Egyptian wig and collar, labelled Esther: loose stand-in; the Egyptian dress is wrong for Susa, and the card opens on Mordecai."
+      }
+    ],
+    "esther-in-susa/read-1/4": [
+      {
+        "src": "/art/ideas/esther/bol-esther-mordecai.webp",
+        "fit": "Bol's Esther and Mordecai: the old man reaches out, urging the troubled queen, the message of Esther 4:14."
+      }
+    ],
+    "esther-in-susa/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-official-medallion.webp",
+        "fit": "official with sealed scroll and pens, labelled Mordecai: stands in for the man who recorded the Purim days."
+      }
+    ],
+    "esther-in-susa/read-2/4": [
+      {
+        "src": "/art/ideas/esther/megillah-amsterdam.webp",
+        "fit": "An illustrated 18th-century Esther scroll: the story as written and read at Purim, the holiday 9:22 establishes (the visible text is an earlier chapter)."
+      }
+    ],
+    "esther-in-susa/read-2/6": [
+      {
+        "src": "/art/ideas/esther/persepolis-audience-relief.webp",
+        "fit": "Persepolis relief of an enthroned Persian king with officials before and behind him: the royal court in which Mordecai ranked second (10:3)."
+      }
+    ],
+    "esther-in-susa/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-official-medallion.webp",
+        "fit": "official with sealed scroll: stands in for Mordecai on his person-to-know card."
+      }
+    ],
+    "exiles-in-babylon/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-man-b-medallion.webp",
+        "fit": "a generic bearded man in a turban, labelled Shadrach; shows one man, no golden statue or furnace."
+      }
+    ],
+    "exiles-in-babylon/read-1/3": [
+      {
+        "src": "/art/ideas/daniel/three-in-the-furnace.webp",
+        "fit": "Mosaic of the three young men praying in the flames under an angel: shows the furnace these verses answer."
+      }
+    ],
+    "exiles-in-babylon/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-prophet-b-medallion.webp",
+        "fit": "the same faceless figure with a staff used for Ezra, here labelled Ezekiel; no valley or bones."
+      }
+    ],
+    "exiles-in-babylon/spotlight": [
+      {
+        "src": "/art/facts/jehoiachin-ration-tablet.webp",
+        "fit": "Photograph of the Babylonian ration tablet with its museum label: the very record naming Jehoiachin that this fact describes."
+      }
+    ],
+    "feasts-and-holy-days/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-group-priests-medallion.webp",
+        "fit": "A stand-in sketch of Israel's priests, who led the sacrifices and holy gatherings of the feast calendar this idea sets out."
+      }
+    ],
+    "feasts-and-holy-days/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-high-priest-old-medallion.webp",
+        "fit": "A stand-in sketch of the high priest, who alone went into the Most Holy Place once a year on the Day of Atonement this idea describes."
+      }
+    ],
+    "feasts-and-holy-days/read-2/3": [
+      {
+        "src": "/art/ideas/hebrews/tissot-ark-of-the-covenant.webp",
+        "fit": "Black-and-white engraving of the ark with cherubim and poles. The object in the Most Holy Place that the verse's entry refers to."
+      }
+    ],
+    "feasts-and-holy-days/read-2/4": [
+      {
+        "src": "/art/chapters/lev-16.webp",
+        "fit": "Holman Hunt, The Scapegoat: the goat with a red band on the Dead Sea shore. The second goat of Leviticus 16:21, sent away."
+      }
+    ],
+    "flood-and-tower/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-noah-medallion.webp",
+        "fit": "Sketch of Noah with a dove and olive sprig, the ark behind: the man this flood paragraph is about."
+      }
+    ],
+    "flood-and-tower/read-1/3": [
+      {
+        "src": "/art/ideas/genesis/tissot-sacrifice-of-the-rainbow.webp",
+        "fit": "Tissot's Noah and family at the altar beside the ark under a rainbow: shows the sign of the covenant these verses name."
+      }
+    ],
+    "flood-and-tower/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-group-mesopotamian-medallion.webp",
+        "fit": "A stand-in sketch of the people of Shinar: the builders who settle on the plain and set out to make a city and a tower in this idea."
+      }
+    ],
+    "flood-and-tower/read-2/3": [
+      {
+        "src": "/art/chapters/gen-10.webp",
+        "fit": "Tissot's Nimrod the hunter, from the Table of Nations in Genesis 10: one of the peoples spreading out from Noah's sons, and the founder of Babel itself (10:10)."
+      }
+    ],
+    "flood-and-tower/spotlight": [
+      {
+        "src": "/art/facts/flood.webp",
+        "fit": "Photograph of the Gilgamesh Flood Tablet: the very clay tablet this fact describes."
+      }
+    ],
+    "follow-me/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "sketch of Jesus by water; the person this card is about."
+      }
+    ],
+    "follow-me/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "sketch of Jesus by water; the person this card is about."
+      }
+    ],
+    "follow-me/spotlight": [
+      {
+        "src": "/art/portraits/sketch-john-the-baptist-medallion.webp",
+        "fit": "Sketch medallion of John the Baptist, rough garment, leather belt and cross staff; the person on this card."
+      }
+    ],
+    "forty-years-wandering/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Sketch of Moses with his staff: the leader who sends the twelve spies."
+      }
+    ],
+    "forty-years-wandering/read-2/0": [
+      {
+        "src": "/art/portraits/stage-moses-old-medallion.webp",
+        "fit": "Sketch of aged, white-bearded Moses: the speaker of Deuteronomy's 'Hear, O Israel'."
+      }
+    ],
+    "forty-years-wandering/read-2/3": [
+      {
+        "src": "/art/ideas/deuteronomy/moses-pleading.webp",
+        "fit": "Bible card of Moses on a rock addressing the seated people, tent shrine and mountain behind: his speech of Deuteronomy 6."
+      }
+    ],
+    "forty-years-wandering/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-man-patriarchs-medallion.webp",
+        "fit": "faceless man in a striped cloak: stands in for Caleb."
+      }
+    ],
+    "he-is-risen/read-1/0": [
+      {
+        "src": "/art/portraits/stage-jesus-risen-medallion.webp",
+        "fit": "Sketch of the risen Jesus showing nail wounds against a dawn sky: the one this paragraph says has risen."
+      }
+    ],
+    "he-is-risen/read-1/3": [
+      {
+        "src": "/art/chapters/john-stanhope-why-seek-ye-the-living-among-the-dead-st-luke--f126a3.webp",
+        "fit": "Stanhope's women at the tomb with their spices, met by an angel who points upward: 'Why do you seek the living among the dead? He is not here; he has risen.'"
+      }
+    ],
+    "he-is-risen/read-2/0": [
+      {
+        "src": "/art/portraits/stage-jesus-risen-medallion.webp",
+        "fit": "Sketch of the risen Jesus with wounded hands at dawn: the one the angel announces, who sends the disciples out."
+      }
+    ],
+    "he-is-risen/spotlight": [
+      {
+        "src": "/art/portraits/sketch-mary-magdalene-medallion.webp",
+        "fit": "Sketch of Mary Magdalene holding an ointment jar: the person this card introduces."
+      }
+    ],
+    "in-the-beginning/read-1/0": [
+      {
+        "src": "/art/portraits/stage-adam-eden-medallion.webp",
+        "fit": "A sketch of Adam in the garden: the first man, made in God's image on the sixth day, the high point of the creation this idea walks through."
+      }
+    ],
+    "in-the-beginning/read-1/3": [
+      {
+        "src": "/art/ideas/genesis/raphael-creation-of-the-animals.webp",
+        "fit": "Raphael's God calling the animals into being: Genesis 1's days of making, which this reading of the first lines and first light opens."
+      }
+    ],
+    "in-the-beginning/read-2/0": [
+      {
+        "src": "/art/portraits/stage-adam-eden-medallion.webp",
+        "fit": "Sketch of Adam in leafy Eden: the man this paragraph places in the garden, though the fig-leaf covering belongs to Genesis 3."
+      }
+    ],
+    "in-the-beginning/read-2/3": [
+      {
+        "src": "/art/ideas/genesis/michelangelo-adam.webp",
+        "fit": "Michelangelo's God giving Adam life: the man God has just formed in Genesis 2, the one he now places in the garden and gives the command about the tree."
+      }
+    ],
+    "in-the-beginning/read-2/4": [
+      {
+        "src": "/art/ideas/genesis/tissot-remontrances-de-dieu.webp",
+        "fit": "Tissot's God calling Adam and Eve to account in the garden: the moment after they hide among the trees, when God calls 'Where are you?'"
+      }
+    ],
+    "in-the-beginning/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-concept-medallion.webp",
+        "fit": "a loose sketch of sunrays breaking through clouds over land; only loosely evokes creation, with no human bearing God's image."
+      }
+    ],
+    "into-the-land/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-joshua-medallion.webp",
+        "fit": "Sketch medallion of Joshua, grey-bearded, in scale armour with a spear; the person this slide is about."
+      }
+    ],
+    "into-the-land/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-joshua-medallion.webp",
+        "fit": "Sketch medallion of Joshua, grey-bearded, in scale armour with a spear; the person this slide is about."
+      }
+    ],
+    "into-the-land/spotlight": [
+      {
+        "src": "/art/portraits/sketch-joshua-medallion.webp",
+        "fit": "Sketch medallion of Joshua, grey-bearded, in scale armour with a spear; the person this slide is about."
+      }
+    ],
+    "israels-songbook/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-david-medallion.webp",
+        "fit": "Faceless crowned David with a lyre. Psalm 23's traditional author."
+      }
+    ],
+    "israels-songbook/read-1/3": [
+      {
+        "src": "/art/ideas/psalms/galla-placidia-good-shepherd.webp",
+        "fit": "Ravenna mosaic: a haloed young shepherd among his sheep. Shows the shepherd image of Psalm 23:1 (as Christ)."
+      }
+    ],
+    "israels-songbook/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-david-medallion.webp",
+        "fit": "Faceless David with a lyre. Traditional singer of Psalm 13 and the other laments."
+      }
+    ],
+    "israels-songbook/read-2/3": [
+      {
+        "src": "/art/ideas/psalms/tissot-david-praying-in-the-night.webp",
+        "fit": "Tissot: an old bearded man sits up on his bed at night, pleading upward. A vivid picture of lament, though drawn for Psalm 77:6."
+      }
+    ],
+    "israels-songbook/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-priest-c-medallion.webp",
+        "fit": "faceless turbaned man with a woven sash. Loosely stands for Asaph the Levite."
+      }
+    ],
+    "jacob-becomes-israel/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-prophet-e-medallion.webp",
+        "fit": "faceless grey-bearded man in fleece holding a scroll, captioned Isaac. Stands in loosely for the father of the twins."
+      }
+    ],
+    "jacob-becomes-israel/read-1/3": [
+      {
+        "src": "/art/ideas/genesis/stom-esau-sells-birthright.webp",
+        "fit": "Stom: Esau and Jacob over the bowl of stew by candlelight, an old woman watching. Shows the twins and the older losing to the younger, a later scene than the prophecy."
+      }
+    ],
+    "jacob-becomes-israel/read-1/5": [
+      {
+        "src": "/art/ideas/genesis/flinck-isaac-blessing.webp",
+        "fit": "Flinck: blind old Isaac blesses Jacob in bed, Rebekah behind. Shows the stolen blessing Esau complains of in these verses."
+      }
+    ],
+    "jacob-becomes-israel/read-2/0": [
+      {
+        "src": "/art/portraits/stage-jacob-young-medallion.webp",
+        "fit": "Faceless young Jacob with a staff in open country. Portrait of the slide's subject heading home."
+      }
+    ],
+    "jacob-becomes-israel/read-2/3": [
+      {
+        "src": "/art/ideas/genesis/delacroix-jacob-angel.webp",
+        "fit": "Delacroix: Jacob wrestles the angel under great trees, his caravan moving off. Exactly the struggle in which he is named Israel."
+      }
+    ],
+    "jacob-becomes-israel/read-2/4": [
+      {
+        "src": "/art/chapters/gen-33.webp",
+        "fit": "Tissot: Esau and Jacob embrace while the family watches. Exactly Genesis 33:4."
+      }
+    ],
+    "jacob-becomes-israel/spotlight": [
+      {
+        "src": "/art/portraits/stage-jacob-young-medallion.webp",
+        "fit": "Faceless young Jacob with a staff. Portrait of the person this spotlight introduces."
+      }
+    ],
+    "job-and-the-whirlwind/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-job-medallion.webp",
+        "fit": "Sketch medallion of Job, aged, in a torn and ash-marked robe; the person this slide is about."
+      }
+    ],
+    "job-and-the-whirlwind/read-1/3": [
+      {
+        "src": "/art/ideas/job/blake-satan-before-the-throne.webp",
+        "fit": "Blake's plate: God enthroned, Satan sweeping before the throne, Job's family below; the heavenly exchange of Job 1:8."
+      }
+    ],
+    "job-and-the-whirlwind/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-job-medallion.webp",
+        "fit": "Sketch medallion of Job, aged, in a torn and ash-marked robe; the person this slide is about."
+      }
+    ],
+    "job-and-the-whirlwind/read-2/3": [
+      {
+        "src": "/art/ideas/job/blake-whirlwind.webp",
+        "fit": "Blake: God sweeps out of the whirlwind over Job, his wife and friends; exactly God's answer in Job 38."
+      }
+    ],
+    "job-and-the-whirlwind/spotlight": [
+      {
+        "src": "/art/portraits/sketch-job-medallion.webp",
+        "fit": "Sketch medallion of Job, aged, in a torn and ash-marked robe; the person this slide is about."
+      }
+    ],
+    "jonah-runs/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-jonah-medallion.webp",
+        "fit": "Sketch medallion of Jonah, seaweed on the shoulder and waves behind; the person this slide is about."
+      }
+    ],
+    "jonah-runs/read-1/3": [
+      {
+        "src": "/art/ideas/jonah/running-from-god.webp",
+        "fit": "Rubens' sailors throwing Jonah into the storm: where running from the call in this verse ends, before chapter 1 is out."
+      }
+    ],
+    "jonah-runs/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-jonah-medallion.webp",
+        "fit": "Sketch medallion of Jonah, seaweed on the shoulder and waves behind; the person this slide is about."
+      }
+    ],
+    "jonah-runs/read-2/3": [
+      {
+        "src": "/art/ideas/jonah/should-i-not-care.webp",
+        "fit": "Jonah sulking under the vine outside Nineveh: the same angry prophet whose prayer this verse gives, and God's answer to him in chapter 4."
+      }
+    ],
+    "jonah-runs/spotlight": [
+      {
+        "src": "/art/portraits/sketch-jonah-medallion.webp",
+        "fit": "Sketch medallion of Jonah, seaweed on the shoulder and waves behind; the person this slide is about."
+      }
+    ],
+    "king-after-gods-heart/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-david-medallion.webp",
+        "fit": "Sketch medallion of David with crown and lyre; the king this slide is about."
+      }
+    ],
+    "king-after-gods-heart/read-1/3": [
+      {
+        "src": "/art/chapters/luke-1.webp",
+        "fit": "Tanner's Annunciation: Mary looks at a shaft of light, Gabriel. Exactly the moment the slide quotes, the angel telling Mary about her son."
+      }
+    ],
+    "king-after-gods-heart/read-1/4": [
+      {
+        "src": "/art/ideas/2-samuel/davids-son.webp",
+        "fit": "Tel Dan Stele fragments, inscribed stone naming the 'house of David': bears on the lasting house promised here, though the caption never says so."
+      }
+    ],
+    "king-after-gods-heart/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-david-medallion.webp",
+        "fit": "Sketch medallion of David with crown and lyre; the king this slide is about."
+      }
+    ],
+    "king-after-gods-heart/read-2/3": [
+      {
+        "src": "/art/ideas/2-samuel/you-are-that-man.webp",
+        "fit": "Palma's painting: white-bearded Nathan leans in, gesturing, while crowned David bows his head. The very confrontation of 'You are that man'."
+      }
+    ],
+    "king-after-gods-heart/read-2/5": [
+      {
+        "src": "/art/ideas/psalms/holbein-nathan-reproves-david.webp",
+        "fit": "Holbein woodcut: Nathan kneels, admonishing a standing David; the day Psalm 51's heading names. Alt is wrong: Nathan kneels, not points."
+      }
+    ],
+    "king-after-gods-heart/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-prophet-d-medallion.webp",
+        "fit": "hooded, bearded prophet with a staff; fits Nathan only generically."
+      }
+    ],
+    "meant-for-good/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-joseph-medallion.webp",
+        "fit": "Faceless Joseph in a striped robe, Egyptian column and grain. Portrait of the slide's subject."
+      }
+    ],
+    "meant-for-good/read-1/3": [
+      {
+        "src": "/art/ideas/genesis/velazquez-joseph-coat.webp",
+        "fit": "Velázquez: brothers bring Jacob Joseph's bloodied coat. Shows the robe and where the brothers' hatred led, a few verses after 37:3-4."
+      }
+    ],
+    "meant-for-good/read-2/0": [
+      {
+        "src": "/art/portraits/stage-joseph-vizier-medallion.webp",
+        "fit": "Faceless Joseph as vizier with gold chain and ring. The man whose words and rule close Genesis in Egypt."
+      }
+    ],
+    "meant-for-good/read-2/4": [
+      {
+        "src": "/art/chapters/gen-50.webp",
+        "fit": "Tissot's Egyptian cortège carrying Jacob home for burial: the father's death that makes the brothers fear Joseph, and brings his words 'you meant evil, God meant good'."
+      }
+    ],
+    "meant-for-good/spotlight": [
+      {
+        "src": "/art/portraits/sketch-joseph-medallion.webp",
+        "fit": "Faceless Joseph in a striped robe, Egyptian column and grain. Portrait of the slide's subject."
+      }
+    ],
+    "ruth-in-bethlehem/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-ruth-medallion.webp",
+        "fit": "Sketch of Ruth holding barley: the Moabite woman this paragraph introduces."
+      }
+    ],
+    "ruth-in-bethlehem/read-1/3": [
+      {
+        "src": "/art/chapters/ruth-1.webp",
+        "fit": "Calderon's Ruth clinging to Naomi as Orpah stands apart: exactly the moment of Ruth 1:16."
+      }
+    ],
+    "ruth-in-bethlehem/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-ruth-medallion.webp",
+        "fit": "Sketch of Ruth holding barley: the great-grandmother of David whom this family tree is about."
+      }
+    ],
+    "ruth-in-bethlehem/read-2/3": [
+      {
+        "src": "/art/chapters/matt-1.webp",
+        "fit": "La Tour's angel waking Joseph, from Matthew 1: the chapter whose family line runs through Boaz and Ruth to Joseph and to Jesus."
+      }
+    ],
+    "ruth-in-bethlehem/spotlight": [
+      {
+        "src": "/art/portraits/sketch-ruth-medallion.webp",
+        "fit": "Sketch of Ruth holding barley: the person this card introduces."
+      }
+    ],
+    "slaves-and-a-fire/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-place-egyptian-large-medallion.webp",
+        "fit": "walled Egyptian city on the Nile with temple and obelisks: the Egypt where the new king enslaves Israel."
+      }
+    ],
+    "slaves-and-a-fire/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Sketch of Moses with a staff before mountains: the shepherd who meets God at the burning bush."
+      }
+    ],
+    "slaves-and-a-fire/read-2/3": [
+      {
+        "src": "/art/ideas/exodus/burning-bush.webp",
+        "fit": "Dura-Europos painting of Moses barefoot by the burning bush, boots set aside, God's hand above: the encounter where 3:7 is spoken."
+      }
+    ],
+    "slaves-and-a-fire/spotlight": [
+      {
+        "src": "/art/portraits/sketch-moses-medallion.webp",
+        "fit": "Sketch of Moses with his staff: portrait of the person this card is about."
+      }
+    ],
+    "the-cross/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "a generic Jesus in tunic and blue mantle; the right person, but no basin, towel or foot washing."
+      }
+    ],
+    "the-cross/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "the same calm generic Jesus; the right person, but nothing of the cross or Golgotha."
+      }
+    ],
+    "the-cross/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-roman-medallion.webp",
+        "fit": "a generic Roman in a toga, standing for Pilate, the prefect this card introduces."
+      }
+    ],
+    "the-door-opens/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-paul-medallion.webp",
+        "fit": "Sketch of Paul with scroll, sword and ships: portrait of Saul/Paul, whose Damascus road encounter this card tells."
+      }
+    ],
+    "the-door-opens/read-1/3": [
+      {
+        "src": "/art/ideas/acts/bruegel-conversion-of-paul.webp",
+        "fit": "Bruegel's Conversion of Paul: soldiers on a mountain road and, small in the middle, Saul fallen from his horse, the moment of Acts 9:3-5."
+      }
+    ],
+    "the-door-opens/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-peter-medallion.webp",
+        "fit": "Sketch of Peter holding keys, a boat behind: portrait of Peter, the subject of this card."
+      }
+    ],
+    "the-door-opens/read-2/3": [
+      {
+        "src": "/art/ideas/acts/fetti-peters-vision.webp",
+        "fit": "Fetti's Vision of Saint Peter: Peter asleep on a rooftop as a sheet of animals comes down, the vision in which Acts 10:15 is spoken."
+      }
+    ],
+    "the-door-opens/read-2/5": [
+      {
+        "src": "/art/ideas/acts/antakya-st-peter-church.webp",
+        "fit": "The cave church of Saint Peter at Antioch: the city where, in this same chapter, the news of Gentiles turning to God first takes hold."
+      }
+    ],
+    "the-door-opens/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-soldier-roman-medallion.webp",
+        "fit": "faceless Roman soldier with shield: stands in for Cornelius the centurion."
+      }
+    ],
+    "the-first-christmas/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-mary-medallion.webp",
+        "fit": "Sketch of Mary in a head covering: portrait of the young woman Gabriel visits on this card."
+      }
+    ],
+    "the-first-christmas/read-1/3": [
+      {
+        "src": "/art/chapters/luke-1.webp",
+        "fit": "Tanner's Annunciation: Mary on her bed facing a shaft of light, the angel's greeting and news of Luke 1:30-31."
+      }
+    ],
+    "the-first-christmas/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "adult Jesus, labelled Jesus: loose stand-in on a card about the Magi seeking a newborn."
+      }
+    ],
+    "the-first-christmas/read-2/3": [
+      {
+        "src": "/art/chapters/matt-2.webp",
+        "fit": "Giotto's Adoration of the Magi under a comet-like star: the visitors and star of Matthew 2:2, shown at their later arrival before the child."
+      }
+    ],
+    "the-first-christmas/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-king-herodian-medallion.webp",
+        "fit": "faceless ruler with gold circlet and purple cloak: stands in for Herod the Great."
+      }
+    ],
+    "the-lamb-on-the-throne/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-john-son-of-zebedee-medallion.webp",
+        "fit": "Sketch medallion of John with book and eagle; the John writing from Patmos."
+      }
+    ],
+    "the-lamb-on-the-throne/read-1/4": [
+      {
+        "src": "/art/ideas/revelation/durer-seven-candlesticks.webp",
+        "fit": "Dürer: John kneels before the figure among seven candlesticks; Revelation 1's opening vision, just after the voice of verse 8."
+      }
+    ],
+    "the-lamb-on-the-throne/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "sketch of Jesus, a plain figure; only loosely the Lamb, whom this card has not yet named."
+      }
+    ],
+    "the-lamb-on-the-throne/read-2/4": [
+      {
+        "src": "/art/ideas/revelation/bamberg-lamb-and-the-sealed-book.webp",
+        "fit": "Bamberg: the Lamb on the sealed book; below, a heavenly speaker points John upward, as in 5:5. Alt's 'crowd' is wrong."
+      }
+    ],
+    "the-lamb-on-the-throne/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-concept-medallion.webp",
+        "fit": "light breaking through clouds over land; only a loose, generic image for the Kingdom of God."
+      }
+    ],
+    "the-letters/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "sketch of Jesus; the card speaks of faith in Jesus Christ."
+      }
+    ],
+    "the-letters/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-paul-medallion.webp",
+        "fit": "Sketch medallion of Paul with scroll and sword; the writer of the love chapter this card introduces."
+      }
+    ],
+    "the-letters/read-2/3": [
+      {
+        "src": "/art/ideas/1-corinthians/bronze-mirror.webp",
+        "fit": "A Greek bronze mirror, like the one Paul names later in this love chapter (13:12): the dim reflection we see now, beside the noisy gong of its first verse."
+      }
+    ],
+    "the-letters/spotlight": [
+      {
+        "src": "/art/facts/p46.webp",
+        "fit": "A double leaf of Papyrus 46, about AD 200, the oldest copy of Paul's letters, with part of Romans: the letter Phoebe carried to Rome."
+      }
+    ],
+    "the-prophets-speak/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-prophet-medallion.webp",
+        "fit": "faceless old prophet with a staff, labelled Amos: stands in for the prophet of this card."
+      }
+    ],
+    "the-prophets-speak/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-isaiah-medallion.webp",
+        "fit": "Sketch of Isaiah holding a scroll before city walls: the prophet whose book contains the servant songs."
+      }
+    ],
+    "the-prophets-speak/read-2/3": [
+      {
+        "src": "/art/ideas/acts/rembrandt-baptism-of-the-eunuch.webp",
+        "fit": "Rembrandt's Baptism of the Eunuch: Philip, the Ethiopian official, his carriage and an open book; the same encounter as Acts 8:34-35, a moment later."
+      }
+    ],
+    "the-prophets-speak/read-2/5": [
+      {
+        "src": "/art/chapters/isa-53.webp",
+        "fit": "The Great Isaiah Scroll's column with Isaiah 53: an ancient copy of the very verse on the slide."
+      }
+    ],
+    "the-prophets-speak/spotlight": [
+      {
+        "src": "/art/facts/samaria-ivory-lotus.webp",
+        "fit": "Carved ivory lotus chain found at Samaria: one of the palace ivories this fact describes."
+      }
+    ],
+    "the-spirit-comes/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-peter-medallion.webp",
+        "fit": "A sketch of Peter, who stands up at Pentecost, after the wind and the flames, to explain to the crowd what has happened."
+      }
+    ],
+    "the-spirit-comes/read-1/3": [
+      {
+        "src": "/art/ideas/acts/el-greco-pentecost.webp",
+        "fit": "El Greco's Pentecost: flames on each head of the gathered believers under a dove; the event of Acts 2:2-4."
+      }
+    ],
+    "the-spirit-comes/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-stephen-medallion.webp",
+        "fit": "Sketch medallion of Stephen holding a martyr's palm; the person this slide introduces."
+      }
+    ],
+    "the-spirit-comes/read-2/3": [
+      {
+        "src": "/art/chapters/acts-6.webp",
+        "fit": "Galle's engraving after Heemskerck of Stephen, haloed, standing before the high priest and the council: the hearing at which they all see his face like an angel's."
+      }
+    ],
+    "the-spirit-comes/read-2/4": [
+      {
+        "src": "/art/ideas/acts/rembrandt-stoning-of-stephen.webp",
+        "fit": "Rembrandt: kneeling Stephen looks up, lit from heaven, as men raise stones; the moment around his words in Acts 7:56."
+      }
+    ],
+    "the-spirit-comes/spotlight": [
+      {
+        "src": "/art/portraits/sketch-peter-medallion.webp",
+        "fit": "Sketch medallion of Peter with keys and a boat; the person on this card."
+      }
+    ],
+    "the-wisdom-books/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-solomon-medallion.webp",
+        "fit": "A sketch of Solomon, whose name heads the book of Proverbs: the wise king tradition links with the sayings this idea opens."
+      }
+    ],
+    "the-wisdom-books/read-1/3": [
+      {
+        "src": "/art/ideas/proverbs/solomon-instructing-rehoboam.webp",
+        "fit": "Initial P opening Proverbs: a seated elder ruler teaches a youth with a book; instruction and learning, as verse 1:5 says."
+      }
+    ],
+    "the-wisdom-books/read-1/5": [
+      {
+        "src": "/art/ideas/proverbs/wisdom-has-built-her-house-icon.webp",
+        "fit": "Novgorod icon of Wisdom's seven-pillared house and feast, from Proverbs 9:1-6: the same chapter's picture of Wisdom as verse 10."
+      }
+    ],
+    "the-wisdom-books/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-solomon-medallion.webp",
+        "fit": "A sketch of Solomon, the son of David the Teacher of Ecclesiastes is traditionally taken to be, the voice of 'a time for everything'."
+      }
+    ],
+    "the-wisdom-books/read-2/3": [
+      {
+        "src": "/art/ideas/ecclesiastes/tres-riches-heures-october.webp",
+        "fit": "Très Riches Heures, October: sowing and harrowing under a calendar arch; seasons and 'a time to plant'."
+      }
+    ],
+    "the-wisdom-books/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-elder-b-medallion.webp",
+        "fit": "white-bearded elder with folded hands; a generic sage for Agur."
+      }
+    ],
+    "to-rome/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-paul-medallion.webp",
+        "fit": "Faceless Paul with scroll and sword, boats behind. Portrait of the slide's subject."
+      }
+    ],
+    "to-rome/read-1/3": [
+      {
+        "src": "/art/chapters/acts-27.webp",
+        "fit": "F. Lix's engraving of the ship breaking up in the surf, men clinging to spars: the storm in which the angel promises Paul that everyone on board will live, and they all reach land."
+      }
+    ],
+    "to-rome/read-1/4": [
+      {
+        "src": "/art/ideas/acts/la-hyre-paul-on-malta.webp",
+        "fit": "La Hyre's Paul on Malta, shaking the snake off into the fire as the islanders lean in: the very moment this verse tells."
+      }
+    ],
+    "to-rome/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-paul-medallion.webp",
+        "fit": "Faceless Paul with scroll and sword, boats behind. Portrait of the slide's subject."
+      }
+    ],
+    "to-rome/read-2/3": [
+      {
+        "src": "/art/chapters/2tim-4.webp",
+        "fit": "Rembrandt's Paul in prison, old and thinking, pen and letters in his lap: the man who writes from his chains that he has fought the good fight and finished the race."
+      }
+    ],
+    "to-rome/spotlight": [
+      {
+        "src": "/art/portraits/sketch-paul-medallion.webp",
+        "fit": "Faceless Paul with scroll and sword, ships behind. Portrait of the person in this spotlight."
+      }
+    ],
+    "upside-down-kingdom/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "faceless Jesus. The teacher speaking on this slide."
+      }
+    ],
+    "upside-down-kingdom/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "faceless Jesus. The teacher speaking on this slide."
+      }
+    ],
+    "upside-down-kingdom/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-place-levant-medium-medallion.webp",
+        "fit": "walled stone city with olive trees. Very loose: no lake or fishing village, which Capernaum was."
+      }
+    ],
+    "when-the-judges-ruled/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-soldier-medallion.webp",
+        "fit": "soldier with helmet, spear and shield (labelled Othniel, whom the text shown doesn't name); loosely suits the judges' wars."
+      }
+    ],
+    "when-the-judges-ruled/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-farmer-b-medallion.webp",
+        "fit": "farmer with winnowing fork and grain; suits Gideon threshing wheat."
+      }
+    ],
+    "when-the-judges-ruled/spotlight": [
+      {
+        "src": "/art/portraits/placeholder-farmer-b-medallion.webp",
+        "fit": "farmer with winnowing fork and grain; suits Gideon threshing wheat."
+      }
+    ],
+    "who-do-you-say/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "faceless Jesus: stands in for Jesus asking 'Who do you say I am?'"
+      }
+    ],
+    "who-do-you-say/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "faceless Jesus: the one who comes to Lazarus's tomb."
+      }
+    ],
+    "who-do-you-say/spotlight": [
+      {
+        "src": "/art/portraits/sketch-lazarus-medallion.webp",
+        "fit": "Sketch of a bearded man in pale robes: portrait medallion of Lazarus on his card."
+      }
+    ],
+    "wisdom-and-a-temple/read-1/0": [
+      {
+        "src": "/art/portraits/sketch-solomon-medallion.webp",
+        "fit": "Sketch of crowned Solomon holding a scroll among columns: the king of this card."
+      }
+    ],
+    "wisdom-and-a-temple/read-2/0": [
+      {
+        "src": "/art/portraits/sketch-solomon-medallion.webp",
+        "fit": "Sketch of crowned Solomon holding a scroll among columns: the king of this card."
+      }
+    ],
+    "wisdom-and-a-temple/spotlight": [
+      {
+        "src": "/art/portraits/sketch-solomon-medallion.webp",
+        "fit": "Sketch of crowned Solomon with a scroll: portrait of the person this card is about."
+      }
+    ],
+    "word-became-flesh/read-1/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "faceless Jesus in tunic and blue mantle. Loosely stands for the Word made flesh."
+      }
+    ],
+    "word-became-flesh/read-1/3": [
+      {
+        "src": "/art/chapters/john-1.webp",
+        "fit": "Papyrus codex of John (Bodmer P66), about AD 200. One of the oldest copies of the very words quoted."
+      }
+    ],
+    "word-became-flesh/read-2/0": [
+      {
+        "src": "/art/portraits/placeholder-jesus-medallion.webp",
+        "fit": "faceless adult Jesus. The slide is shepherds and angels at his birth, so only a loose link through the child announced."
+      }
+    ],
+    "word-became-flesh/read-2/3": [
+      {
+        "src": "/art/chapters/luke-2.webp",
+        "fit": "Flinck: angels in a blaze of light above startled shepherds and flocks. Exactly the announcement in Luke 2:10-11."
+      }
+    ],
+    "word-became-flesh/spotlight": [
+      {
+        "src": "/art/portraits/sketch-mary-medallion.webp",
+        "fit": "Faceless young woman in a pale blue headscarf. Portrait of Mary, the subject of the spotlight."
+      }
+    ]
+  }
+}
