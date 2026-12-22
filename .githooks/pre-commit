@@ -52,5 +52,5 @@ fi
 # add -A skips new pictures and clips. Every one content or data names must
 # be in the index; the check prints the git add -f line.
 if git diff --cached --name-only -- content data public/art public/audio | grep -q .; then
-  node scripts/check/media-tracked.mjs || exit 1
+  node scripts/check/media-tracked.mjs --staged || exit 1
 fi

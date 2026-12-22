@@ -39,43 +39,92 @@ function files(dir, keep) {
   });
 }
 
+const git = (root, args, input) =>
+  execFileSync("git", args, {
+    cwd: root,
+    env: gitEnv(),
+    input,
+    encoding: "utf8",
+    maxBuffer: 1 << 30,
+  });
+
+const NAMER = /^(?:content\/.+\.(?:json|md|mdx|ya?ml)|data\/.+\.json)$/;
+
+/**
+ * The files that may name media and their text: from the working tree, or
+ * with `staged`, as the index holds them (what a commit will contain, so an
+ * unstaged edit neither hides a broken name nor blocks a good commit).
+ */
+function namers(root, staged) {
+  if (!staged)
+    return [
+      ...files(join(root, "content"), (n) => /\.(json|md|mdx|ya?ml)$/.test(n)),
+      ...files(join(root, "data"), (n) => n.endsWith(".json")),
+    ].map((f) => ({
+      name: f.slice(root.length + 1),
+      text: () => readFileSync(f, "utf8"),
+    }));
+  const names = git(root, ["ls-files", "-z", "--", "content", "data"])
+    .split("\0")
+    .filter((n) => NAMER.test(n));
+  // one cat-file run for them all: "<sha> blob <size>\n<bytes>\n" each
+  const out = Buffer.from(
+    execFileSync("git", ["cat-file", "--batch"], {
+      cwd: root,
+      env: gitEnv(),
+      input: names.map((n) => `:${n}`).join("\n") + "\n",
+      maxBuffer: 1 << 30,
+    }),
+  );
+  const list = [];
+  let at = 0;
+  for (const name of names) {
+    const nl = out.indexOf(10, at);
+    const head = out.subarray(at, nl).toString();
+    const size = Number(head.split(" ")[2]);
+    at = nl + 1;
+    if (!/ blob \d+$/.test(head)) continue;
+    const text = out.subarray(at, at + size).toString("utf8");
+    at += size + 1;
+    list.push({ name, text: () => text });
+  }
+  return list;
+}
+
 /**
  * Named media git isn't tracking: `{ file, named }`, where `named` is the
  * content or data file that names it, and `missing` when it isn't on disk.
+ * `staged`: read the naming files as the index holds them (pre-commit).
  */
-export function untrackedMedia(root = process.cwd()) {
+export function untrackedMedia(root = process.cwd(), { staged = false } = {}) {
   const tracked = new Set(
-    execFileSync(
-      "git",
-      ["ls-files", "-z", "--", "public/art", "public/audio"],
-      {
-        cwd: root,
-        env: gitEnv(),
-        encoding: "utf8",
-        maxBuffer: 1 << 28,
-      },
-    )
+    git(root, ["ls-files", "-z", "--", "public/art", "public/audio"])
       .split("\0")
       .filter(Boolean),
   );
-  const namers = [
-    ...files(join(root, "content"), (n) => /\.(json|md|mdx|ya?ml)$/.test(n)),
-    ...files(join(root, "data"), (n) => n.endsWith(".json")),
-  ];
   const out = new Map();
-  for (const f of namers)
-    for (const file of namedMedia(readFileSync(f, "utf8")))
+  for (const f of namers(root, staged))
+    for (const file of namedMedia(f.text()))
       if (!tracked.has(file) && !out.has(file))
         out.set(file, {
           file,
-          named: f.slice(root.length + 1),
+          named: f.name,
           missing: !existsSync(join(root, file)),
         });
   return [...out.values()];
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
-  const bad = untrackedMedia();
+  const args = process.argv.slice(2);
+  const staged = args.includes("--staged");
+  const bad = untrackedMedia(process.cwd(), { staged });
+  const add = bad.filter((b) => !b.missing).map((b) => b.file);
+  if (args.includes("--add") && add.length) {
+    // the fix, run: every named file on disk, forced past the exclude
+    git(process.cwd(), ["add", "-f", "--pathspec-from-file=-"], add.join("\n"));
+    console.log(`media-tracked: staged ${add.length} with git add -f.`);
+    process.exit(bad.length > add.length ? 1 : 0);
+  }
   if (bad.length) {
     console.error(
       `media-tracked: ${bad.length} picture(s) or clip(s) named by content aren't in git (the shared exclude skips them in git add -A):`,
@@ -84,10 +133,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
       console.error(
         `  ${b.file}  (named in ${b.named}${b.missing ? "; not on disk either" : ""})`,
       );
-    const add = bad.filter((b) => !b.missing).map((b) => b.file);
+    if (bad.length > 40) console.error(`  and ${bad.length - 40} more`);
     if (add.length)
       console.error(
-        `fix: git add -f ${add.slice(0, 40).join(" ")}${add.length > 40 ? " …" : ""}`,
+        `fix: node scripts/check/media-tracked.mjs --add  (git add -f on the ${add.length} on disk)`,
       );
     process.exit(1);
   }

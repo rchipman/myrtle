@@ -63,6 +63,31 @@ describe("media named by content is in git (media-tracked-check)", () => {
     ]);
   });
 
+  it("reads the naming files as staged for a commit, not as edited since", () => {
+    const { root, git, put } = repo();
+    put("public/art/a.webp");
+    put("content/x.json", '{"src": "/art/a.webp"}');
+    git("add", "-A");
+    // the name taken out of the working copy only: the commit still has it
+    put("content/x.json", "{}");
+    expect(untrackedMedia(root, { staged: true })).toHaveLength(1);
+    expect(untrackedMedia(root)).toEqual([]);
+  });
+
+  it("--add stages every named file on disk past the exclude", () => {
+    const { root, git, put } = repo();
+    put("public/audio/a.mp3");
+    put("public/art/b.webp");
+    put("data/m.json", '["/audio/a.mp3", "/art/b.webp"]');
+    git("add", "-A");
+    execFileSync("node", [join(__dirname, "media-tracked.mjs"), "--add"], {
+      cwd: root,
+      env: gitEnv() as NodeJS.ProcessEnv,
+      stdio: "pipe",
+    });
+    expect(untrackedMedia(root, { staged: true })).toEqual([]);
+  });
+
   it("reads only paths that start at /art or /audio", () => {
     expect(
       namedMedia(
