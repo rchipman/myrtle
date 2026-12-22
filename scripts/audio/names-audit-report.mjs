@@ -6,7 +6,8 @@
  * times, a fifth), or when the narrator's
  * usual way is unlike Bob Souer's take (narration-names-audit).
  *
- * npm run audio:names-audit-report  → prints the counts and writes
+ * Run in order: npm run audio:names-audit (reads), then `-- --bob`, then
+ * `-- --phonemes`, then npm run audio:names-audit-report: it prints the counts and writes
  * data/audio/names-audit/flags.json (flagged names, their ways
  * with counts and a take of each) for the listening page and the report.
  */
@@ -63,6 +64,14 @@ export function ways(n) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const data = JSON.parse(readFileSync(IN, "utf8"));
+  // names-audit.py run on its own rewrites the takes without their sounds:
+  // say so and leave the last report alone
+  if (!Object.values(data.names).some((n) => n.takes.some((t) => t.ph))) {
+    console.error(
+      "No take has been heard as sounds yet. Run, in order: npm run audio:names-audit; npm run audio:names-audit -- --bob; npm run audio:names-audit -- --phonemes",
+    );
+    process.exit(1);
+  }
   const flags = {};
   let counted = 0;
   for (const [w, n] of Object.entries(data.names)) {

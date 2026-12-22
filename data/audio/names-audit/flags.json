@@ -16351,35 +16351,6 @@
   },
   "unlikeBob": true
  },
- "engedi": {
-  "takes": 1,
-  "ways": [
-   {
-    "sig": "a-i",
-    "n": 1,
-    "ph": "a n ɡ ə r iː",
-    "sample": [
-     {
-      "clip": "line-of-david/_idea/the-lords-anointed",
-      "at": 19183,
-      "to": 19503,
-      "ph": "a n ɡ ə r iː"
-     }
-    ]
-   }
-  ],
-  "split": false,
-  "bob": {
-   "read": "hasesintamer",
-   "src": "https://openbible.com/audio/souer/BSB_01_Gen_014.mp3",
-   "start": 68165,
-   "end": 69225,
-   "ref": "Gen 14:7",
-   "ph": "h æ z ɪ z ɪ n t eɪ m ɚ",
-   "sig": "a-i-e-a"
-  },
-  "unlikeBob": true
- },
  "ziph": {
   "takes": 2,
   "ways": [
@@ -20498,16 +20469,8 @@
    }
   ],
   "split": false,
-  "bob": {
-   "read": "babylon",
-   "src": "https://openbible.com/audio/souer/BSB_01_Gen_010.mp3",
-   "start": 64622,
-   "end": 65282,
-   "ref": "Gen 10:10",
-   "ph": "b æ b ə l ɑː n",
-   "sig": "a"
-  },
-  "unlikeBob": true
+  "bob": null,
+  "unlikeBob": false
  },
  "esther": {
   "takes": 50,

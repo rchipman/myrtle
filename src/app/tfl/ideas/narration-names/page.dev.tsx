@@ -55,18 +55,25 @@ const span = (src: string, a: number, b: number) =>
 
 const CONTROLS = ["shinar", "babel"];
 
-export default function Page() {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ all?: string }>;
+}) {
+  const all = (await searchParams).all !== undefined;
   const flags =
     read<Record<string, Flag>>("data/audio/names-audit/flags.json") ?? {};
   const tryout = read<Tryout[]>("data/audio/names-audit/tryout.json") ?? [];
   const names = Object.entries(flags)
-    .filter(([k, v]) => CONTROLS.includes(k) || (v.split && v.takes >= 8))
+    .filter(
+      ([k, v]) => all || CONTROLS.includes(k) || (v.split && v.takes >= 8),
+    )
     .sort(
       (a, b) =>
         Number(CONTROLS.includes(b[0])) - Number(CONTROLS.includes(a[0])) ||
         (b[1].ways[1]?.n ?? 0) - (a[1].ways[1]?.n ?? 0),
     )
-    .slice(0, 40);
+    .slice(0, all ? undefined : 40);
   return (
     <main className="mx-auto max-w-4xl p-4 font-ui text-sm">
       <h1 className="text-lg">How the narrator says its names</h1>
@@ -74,8 +81,9 @@ export default function Page() {
         Each name below is said more than one way, by a phoneme
         recognizer&apos;s ear (a rough one: it drops and adds sounds, so listen
         before you trust it). Ways are the vowels heard, most common first, with
-        takes to play. Bob Souer&apos;s take of the name is last in each row.
-        Shinar and Babel come first, the two you heard.
+        takes to play (the 40 strongest; add ?all for all{" "}
+        {Object.keys(flags).length} flagged). Bob Souer&apos;s take of the name
+        is last in each row. Shinar and Babel come first, the two you heard.
       </p>
       {names.map(([name, f]) => (
         <section key={name} className="mt-6 border-t border-rule pt-3">

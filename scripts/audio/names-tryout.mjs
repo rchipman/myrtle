@@ -21,7 +21,12 @@ import {
 import os from "node:os";
 import path from "node:path";
 import { voicedClip } from "./narration-clip.mjs";
-import { appendRun, runLine, AUDIO_TOKENS_PER_SEC } from "./voicing-ledger.mjs";
+import {
+  appendRun,
+  readLedger,
+  runLine,
+  AUDIO_TOKENS_PER_SEC,
+} from "./voicing-ledger.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
@@ -71,7 +76,10 @@ if (cmd === "submit") {
   const spec = JSON.parse(readFileSync(OUT, "utf8"));
   let job;
   for (;;) {
-    job = await (await fetch(`${API}/${arg}`, { headers })).json();
+    const res = await fetch(`${API}/${arg}`, { headers });
+    job = await res.json();
+    if (!res.ok)
+      throw new Error(`${arg}: ${JSON.stringify(job).slice(0, 400)}`);
     const state = job.metadata?.state ?? job.state ?? "";
     if (/SUCCEEDED/.test(state)) break;
     if (/FAILED|CANCELLED|EXPIRED/.test(state))
@@ -85,6 +93,7 @@ if (cmd === "submit") {
   const tmp = mkdtempSync(path.join(os.tmpdir(), "tryout-"));
   mkdirSync("public/audio/names-tryout", { recursive: true });
   const clips = [];
+  const saved = new Set();
   for (const r of list) {
     const k = r.metadata?.key;
     const part = r.response?.candidates?.[0]?.content?.parts?.find(
@@ -97,10 +106,27 @@ if (cmd === "submit") {
     voicedClip(Buffer.from(data.data, "base64"), rate, file);
     const sec = (data.data.length * 0.75) / 2 / rate;
     clips.push({ key: k, sec, keptSec: sec, hash: k });
+    saved.add(k);
   }
   rmSync(tmp, { recursive: true, force: true });
   for (const c of spec) c.sent = sent(c);
-  writeFileSync(OUT, JSON.stringify(spec, null, 1) + "\n");
+  const missing = spec.filter((c) => !saved.has(c.id)).map((c) => c.id);
+  if (missing.length) console.error(`no audio for ${missing.join(" ")}`);
+  writeFileSync(
+    OUT,
+    JSON.stringify(
+      spec.filter((c) => saved.has(c.id)),
+      null,
+      1,
+    ) + "\n",
+  );
+  // a batch already in the ledger was paid for once (narrate.mjs does the same)
+  if (readLedger().some((l) => (l.batches ?? []).includes(arg))) {
+    console.log(
+      `${arg} is in the ledger already: clips saved again, not charged again`,
+    );
+    process.exit(missing.length ? 1 : 0);
+  }
   const line = appendRun(
     runLine({
       item,

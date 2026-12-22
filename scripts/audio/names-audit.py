@@ -24,6 +24,7 @@ listening page can cut each one out again. Reads of one clip are cached in
 $MYRTLE_DATA/names-audit-cache.json: a rerun reads only new or changed clips.
 """
 
+import difflib
 import hashlib
 import json
 import os
@@ -124,6 +125,24 @@ def lexicon():
     return lex
 
 
+def said_there(c):
+    """The word(s) of the BSB verse Bob's clip spans, from the timed chapter
+    and its text (data/audio/bsb, data/bible/bsb), lowercase letters."""
+    m = re.match(r"(\w+) (\d+):(\d+)", c["ref"])
+    if not m:
+        return ""
+    book, ch, v = m.group(1), m.group(2), int(m.group(3))
+    try:
+        timed = json.load(open(f"data/audio/bsb/{book}/{ch}.json"))
+        text = json.load(open(f"data/bible/bsb/{book}/{ch}.json"))
+        words = next(x for x in timed["verses"] if x["v"] == v)["words"]
+        verse = next(x for x in text["verses"] if x["v"] == v)["text"]
+    except (OSError, StopIteration, KeyError):
+        return ""
+    span = [w for w in words if w[2] < c["end"] and w[3] > c["start"]]
+    return re.sub(r"[^a-z]", "", " ".join(verse[a:b] for a, b, _, _ in span).lower())
+
+
 def bob():
     """Bob Souer's take of each audited name, read the same way, into OUT."""
     clips = json.load(open("data/names/clips.json"))
@@ -151,6 +170,12 @@ def bob():
             ids, mpf = frames(torch.from_numpy(data).unsqueeze(0))
             cache[k] = read_span(ids, mpf, 0, 1e9)
             json.dump(cache, open(BOB, "w"))
+        # a clip name-clips.ts took under another spelling (Babel's is the
+        # word Babylon) is not Bob saying this name
+        said = said_there(c)
+        if said and w not in said and difflib.SequenceMatcher(None, said, w).ratio() < 0.7:
+            n.pop("bob", None)
+            continue
         n["bob"] = {"read": cache[k], "src": c["src"], "start": c["start"], "end": c["end"], "ref": c["ref"]}
     json.dump(out, open(OUT, "w"), ensure_ascii=False)
     print(f"bob: {sum('bob' in n for n in out['names'].values())} of {len(out['names'])} names")
