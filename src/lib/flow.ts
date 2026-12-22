@@ -60,6 +60,15 @@ export function useFlowTarget(
     set("-count", count === undefined ? "" : String(count));
     el.dispatchEvent(new CustomEvent(FLOW_CHANGE, { bubbles: true }));
   }, [root, more, wait, back, label, sub, at, count]);
+  // gone: the session must stop reading its last snapshot (more: true), or
+  // the foot bar and Play stick (flow-clear-on-unmount)
+  useEffect(() => {
+    const el = root.current;
+    const parent = el?.parentElement;
+    return () => {
+      if (el) releaseFlow(el, parent);
+    };
+  }, [root]);
   useEffect(() => {
     const el = root.current;
     if (!el) return;
@@ -73,6 +82,30 @@ export function useFlowTarget(
       el.removeEventListener(FLOW_TO, onTo);
     };
   }, [root]);
+}
+
+const FLOW_ATTRS = [
+  "",
+  "-more",
+  "-wait",
+  "-back",
+  "-label",
+  "-sub",
+  "-at",
+  "-count",
+];
+
+/**
+ * A flow target is going: take its marks off and tell the session. The
+ * element may already be out of the page, so the news goes up from the
+ * parent it had.
+ */
+export function releaseFlow(
+  el: Pick<Element, "removeAttribute">,
+  parent: Pick<Element, "dispatchEvent"> | null | undefined,
+) {
+  for (const name of FLOW_ATTRS) el.removeAttribute(`data-flow${name}`);
+  parent?.dispatchEvent(new CustomEvent(FLOW_CHANGE, { bubbles: true }));
 }
 
 /** The flow inside an element (a session step), as last published. */
