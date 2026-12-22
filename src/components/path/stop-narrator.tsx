@@ -37,6 +37,7 @@ import {
   useAsides,
   useCaptions,
   useFollowAlong,
+  markNarrationOptionsSeen,
   useHideNudity,
   usePictureTalk,
 } from "@/lib/prefs";
@@ -48,7 +49,7 @@ import {
   type Lit,
 } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
-import { kept } from "@/lib/narration-options";
+import { kept, useOptionsAsk } from "@/lib/narration-options";
 import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import { NarratedPicture } from "./narrated-picture";
 import { voice, voiceIfMade } from "./narrator-voice";
@@ -153,6 +154,8 @@ export function StopNarrator({
   const pictureTalk = usePictureTalk();
   const asidesOn = useAsides();
   const captions = useCaptions();
+  // a reader who has not yet seen the choices is asked, once (narration-options)
+  const ask = useOptionsAsk();
 
   // the invitation into an idea's Go further, and its stop, only while that
   // Go further is on screen (the card earned): until then the step ends
@@ -161,14 +164,17 @@ export function StopNarrator({
   const partsOf = (i: number) => {
     const all = (script[stepIds[i]] ?? []).filter(
       (p) =>
-        p.kind !== "clip" ||
-        ((!p.welcome || !onward) &&
-          (!p.mode || p.mode === (scholar ? "scholar" : "explorer")) &&
-          // the opening's picture as shown: its sketch, or its painting
-          // with AI art off (slide-art-narration)
-          (!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&
-          // what the reader left out (narration-options)
-          kept(p, { pictureTalk, asides: asidesOn })),
+        // the options line and its stop, only for a reader still to be asked
+        (p.kind === "verses" || !p.options || ask) &&
+        (p.kind !== "clip" ||
+          ((!p.options || ask) &&
+            (!p.welcome || !onward) &&
+            (!p.mode || p.mode === (scholar ? "scholar" : "explorer")) &&
+            // the opening's picture as shown: its sketch, or its painting
+            // with AI art off (slide-art-narration)
+            (!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&
+            // what the reader left out (narration-options)
+            kept(p, { pictureTalk, asides: asidesOn }))),
     );
     const hidden = all.findIndex(
       (p) =>
@@ -179,6 +185,15 @@ export function StopNarrator({
     return unbreathed(hidden < 0 ? all : all.slice(0, hidden));
   };
   const parts = partsOf(index);
+
+  // a path with no options line of its own: the panel on the first slide was
+  // there, and Play counts as having seen it (narration-options)
+  const hasOptionsLine = Object.values(script).some((st) =>
+    st.some((p) => p.kind === "clip" && p.options),
+  );
+  useEffect(() => {
+    if (ask && playing && !hasOptionsLine) markNarrationOptionsSeen();
+  }, [ask, playing, hasOptionsLine]);
 
   // a new step starts at its first part
   const [atStep, setAtStep] = useState(index);
@@ -400,6 +415,8 @@ export function StopNarrator({
     // a stop for the reader (the reflect stop): the player waits for Play,
     // which goes on from the part after it
     if (p.kind === "pause" && p.wait) {
+      // the choices have been said: not asked again (narration-options)
+      if (p.options) markNarrationOptionsSeen();
       // eslint-disable-next-line react-hooks/set-state-in-effect -- the script says wait
       setPlaying(false);
       return;

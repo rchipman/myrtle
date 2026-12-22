@@ -35,6 +35,7 @@ import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
+import { NarrationOptionsPanel } from "./narration-options-panel";
 import { useBoardSound } from "./board-sound";
 import * as soundCtl from "@/lib/sound/controller";
 import { useFollowAlong } from "@/lib/prefs";
@@ -560,6 +561,10 @@ export function SessionSteps({
                   {title}
                 </h1>
               </header>
+
+              {narration &&
+                index === 0 &&
+                narration.road[0]?.id === session && <NarrationOptionsPanel />}
 
               {steps.map((s, i) => (
                 <section

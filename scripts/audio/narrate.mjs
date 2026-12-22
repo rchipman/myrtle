@@ -109,6 +109,8 @@ function lines() {
   const out = [];
   const add = (key, text) => text && out.push({ key, text: spoken(text) });
   add("_path/award", n.award);
+  // the first-visit line naming the narration's choices (narration-options)
+  add("_path/options", n.options);
   for (const [arc, t] of Object.entries(n.arcAwards ?? {}))
     add(`_path/arc-${arc}`, t);
   // the lines that lead into an aside, a few wordings a kind, shared by the

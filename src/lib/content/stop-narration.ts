@@ -91,6 +91,10 @@ export type NarrationPart =
       caption?: true;
       /** Only when the reader arrives fresh, not from the stop before. */
       welcome?: true;
+      /** The path's first-visit line naming the narration's choices
+       * (narration-options): said only to a reader who has not yet seen
+       * them, with the panel on the slide. */
+      options?: true;
       /** Only in this reader mode. */
       mode?: "explorer" | "scholar";
       /** The invitation into this idea's Go further: said only while it is
@@ -137,6 +141,8 @@ export type NarrationPart =
       wait?: true;
       /** A breath put between two parts (breathe), not a moment of its own. */
       breath?: true;
+      /** The stop after the options line (narration-options): left out with it. */
+      options?: true;
     };
 
 /** A stop's parts, by step id ("where", "read-1", "check-1"…). */
@@ -373,9 +379,17 @@ export function stopScript({
   const stopHere = say("reflect-stop");
   const reflectStop = stopHere.length ? stopHere : clip("_path/reflect-stop");
 
+  const optionsClip = clip("_path/options", { options: true });
+  const optionsLine: NarrationPart[] = optionsClip.length
+    ? [...optionsClip, { kind: "pause", ms: 0, wait: true, options: true }]
+    : [];
+
   const script: StopScript = {
     where: [
       ...say("welcome", { welcome: true, at: "opening" }),
+      // the narration's choices, to a reader's first path only, then a stop
+      // for them to choose (narration-options)
+      ...(place === 0 && !side ? optionsLine : []),
       ...say("arcintro", { at: "opening" }),
       ...(opening.length ? [] : say("picture", { at: "opening" })),
       // the opening paragraph as written, for every reader, lit as heard

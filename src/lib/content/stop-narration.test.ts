@@ -756,3 +756,27 @@ describe("every slide a stop shows is narrated (path-narration-every-slide)", ()
     expect(lines("review", "explorer")).toEqual([n.review]);
   });
 });
+
+describe("the narration's choices, said to a reader's first path (narration-options)", () => {
+  const first = (stop: string) =>
+    stopScript({
+      path: "whole-story",
+      stop,
+      arcEnds: false,
+      last: false,
+      ideas: [],
+    })?.where ?? [];
+  it("says them after the welcome on the path's first stop, then waits for Play", () => {
+    const where = first("in-the-beginning");
+    const at = where.findIndex((p) => p.kind === "clip" && p.options);
+    expect(at).toBeGreaterThan(-1);
+    const welcome = where.findIndex((p) => p.kind === "clip" && p.welcome);
+    expect(welcome).toBeLessThan(at);
+    const next = where.slice(at + 1).find((p) => p.kind === "pause");
+    expect(next).toMatchObject({ wait: true, options: true });
+  });
+  it("leaves them out of every other stop", () => {
+    const where = first("flood-and-tower");
+    expect(where.some((p) => "options" in p && p.options)).toBe(false);
+  });
+});

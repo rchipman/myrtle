@@ -4,7 +4,9 @@
  * StopNarrator keeps a part only if `kept` says so; the script itself is the
  * same for every reader.
  */
+import { useState } from "react";
 import type { NarrationPart } from "@/lib/content/stop-narration";
+import { usePrefs } from "@/lib/prefs";
 
 export type NarrationChoices = {
   /** The pictures' parts (and their full screen view). */
@@ -18,4 +20,17 @@ export function kept(p: NarrationPart, choices: NarrationChoices): boolean {
   if (!choices.pictureTalk && p.picture) return false;
   if (!choices.asides && p.aside) return false;
   return true;
+}
+
+/**
+ * Whether this visit asks the reader what the narration includes: true from
+ * the moment prefs are read and they have never seen the choices, and held
+ * for the visit, so that marking them seen doesn't pull the options line
+ * and its stop out of the script mid-way.
+ */
+export function useOptionsAsk(): boolean {
+  const prefs = usePrefs();
+  const [ask, setAsk] = useState(false);
+  if (!ask && prefs && prefs.narrationOptionsSeen === 0) setAsk(true);
+  return ask;
 }
