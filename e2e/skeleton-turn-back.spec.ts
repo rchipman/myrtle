@@ -33,8 +33,11 @@ for (const width of [1280, 390]) {
       .getByRole("status")
       .filter({ hasText: "Loading the stop" });
     await expect(wait).toBeVisible();
-    // the page left stays drawn under the skeleton
-    await expect(page.locator("main")).not.toBeEmpty();
+    // the page left stays drawn under the skeleton (not display:none), so a
+    // fast load never shows an empty screen, but out of reach
+    const left = page.locator("main h1").first();
+    await expect(left).toBeVisible();
+    await expect(page.locator("main [inert]").first()).toBeAttached();
 
     await page.getByRole("link", { name: "Turn back" }).click();
     await expect(wait).toHaveCount(0);

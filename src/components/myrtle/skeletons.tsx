@@ -339,8 +339,10 @@ function FocusFrameSkeleton({
             <Link
               href={leave.href}
               aria-label={leave.label}
-              // turning back to the page still on screen ends the wait there
-              onClick={cancelPending}
+              // turning back to the page still on screen ends the wait there;
+              // onNavigate, not onClick: a link opened in a new tab leaves this
+              // tab's wait running (Codex, abb70928)
+              onNavigate={cancelPending}
               className="-ml-2 grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
             >
               <X aria-hidden className="size-5" />

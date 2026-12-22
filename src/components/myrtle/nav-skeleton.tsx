@@ -273,12 +273,16 @@ export function NavSkeleton({ children }: { children: ReactNode }) {
   }, [pathname]);
   const skeleton = waiting ? skeletonFor(waiting, target?.from) : null;
   // a full-screen skeleton covers the page it leaves, so that page stays
-  // drawn until the skeleton has faded in over it
+  // drawn until the skeleton has faded in over it, but out of reach: no
+  // tabbing into it, nothing read out from under it (Codex, abb70928)
   const covered = isValidElement(skeleton) && skeleton.type === FullScreen;
   return (
     <>
       {skeleton}
-      <div className={cn(skeleton && !covered ? "hidden" : "contents")}>
+      <div
+        className={cn(skeleton && !covered ? "hidden" : "contents")}
+        inert={covered || undefined}
+      >
         {children}
       </div>
     </>
