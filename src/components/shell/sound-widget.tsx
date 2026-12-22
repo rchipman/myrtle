@@ -40,6 +40,12 @@ import { SceneSwitches } from "@/components/bible/sound-mix";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { CloseButton } from "@/components/myrtle/close-button";
 import type { SoundCatalog } from "@/lib/content/sound-beds";
+import {
+  PILL_START,
+  pillAwayIn,
+  pillGone,
+  pillLife,
+} from "@/lib/sound/pill-life";
 
 type Carry = {
   music?: BedClip;
@@ -131,6 +137,40 @@ export function SoundWidget() {
   }, [has, carry.take, carry.on, from]);
 
   const shown = !!s.beds;
+
+  // when the pill comes and goes (sound-widget-lifetime, pill-life.ts):
+  // closed, or two minutes paused, it slides away until anything plays
+  const [life, setLife] = useState(PILL_START);
+  const [now, setNow] = useState(0);
+  useEffect(() => {
+    let was = "";
+    // the controller says when the beds come, go, play or stop
+    const off = soundCtl.subscribe(() => {
+      const g = soundCtl.getSound();
+      const has = !!g.beds;
+      const on = !!(g.beds?.playing || g.now?.playing);
+      if (`${has} ${on}` === was) return;
+      was = `${has} ${on}`;
+      setLife((l) =>
+        !has
+          ? PILL_START
+          : pillLife(
+              l,
+              on ? { type: "playing" } : { type: "paused", at: Date.now() },
+            ),
+      );
+    });
+    return () => {
+      off();
+    };
+  }, []);
+  useEffect(() => {
+    const wait = pillAwayIn(life, Date.now());
+    if (wait === null) return;
+    const t = setTimeout(() => setNow(Date.now()), wait + 50);
+    return () => clearTimeout(t);
+  }, [life]);
+  const gone = pillGone(life, now);
   useEffect(() => {
     if (shown || open) loadCatalog().then(setCat, () => {});
   }, [shown, open]);
@@ -143,7 +183,7 @@ export function SoundWidget() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const away = s.controls > 0;
+  const away = s.controls > 0 || gone;
   if (!shown && !open) return null;
 
   const piece = s.layers.music ? cat?.pieces[s.layers.music] : undefined;
@@ -214,14 +254,26 @@ export function SoundWidget() {
         inert={away || open}
         // the Continue pill sits above it while it shows (globals.css)
         data-sound-pill={away || open ? undefined : ""}
+        // pointing at a paused pill starts its two minutes again
+        onPointerEnter={() =>
+          setLife((l) => pillLife(l, { type: "touched", at: Date.now() }))
+        }
         className={cn(
           PANEL_FLOATING,
-          "fixed bottom-3 left-3 z-40 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-full py-1.5 pr-2 pl-1.5 transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none md:bottom-5 md:left-5",
+          "fixed bottom-3 left-3 z-40 flex max-w-[calc(100vw-1.5rem)] items-center gap-3 rounded-full py-1.5 pr-2 pl-1 transition-[opacity,translate] duration-300 ease-out motion-reduce:transition-none md:bottom-5 md:left-5",
           away || open
             ? "pointer-events-none translate-y-[150%] opacity-0"
             : "translate-y-0 opacity-100",
         )}
       >
+        <CloseButton
+          label="Stop the sound and close"
+          onClick={() => {
+            soundCtl.pauseAll();
+            setLife((l) => pillLife(l, { type: "closed" }));
+          }}
+          className="size-10"
+        />
         {medallion}
         <span className="min-w-0">
           <span className="block max-w-[14rem] truncate font-reading text-base leading-tight">
