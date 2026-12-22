@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { cn } from "@/lib/cn";
 
-import { placeBeside } from "./edge-aware";
+import { fitWidth, placeBeside } from "./edge-aware";
 
 /** Gap between a thing and its tip. */
 const GAP = 8;
@@ -93,8 +93,8 @@ export function TipLayer() {
   useEffect(() => {
     const t = tipEl.current;
     if (!tip || !t) return;
-    // placed by the one placement (its max-w classes keep it narrower
-    // than the screen)
+    // no wider than the screen shows, then placed by the one placement
+    fitWidth(t);
     const { left, top } = placeBeside(tip.rect, t.offsetWidth, t.offsetHeight, {
       side: "above",
       align: "center",

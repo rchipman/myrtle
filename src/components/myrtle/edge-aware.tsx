@@ -131,6 +131,15 @@ export function widest() {
   return viewport().width - 2 * EDGE;
 }
 
+/** Caps a floating box at what the screen shows (a pinch zoom shows less
+ * than the layout's 100vw), and at its own max-w class; call before
+ * measuring it. */
+export function fitWidth(el: HTMLElement) {
+  el.style.maxWidth = "";
+  const cap = parseFloat(getComputedStyle(el).maxWidth) || Infinity;
+  el.style.maxWidth = `${Math.min(cap, widest())}px`;
+}
+
 /**
  * Places each native popover (`popover`, opened by a `popovertarget` button)
  * beside its opener while it is open. The popover is `fixed inset-auto m-0`.
@@ -160,11 +169,8 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       let spot = "";
       const fit = () => {
         pop.style.maxHeight = "";
-        // never wider than the screen (a w-72 menu on a narrow phone), nor
-        // than its own max-w class
-        pop.style.maxWidth = "";
-        const capW = parseFloat(getComputedStyle(pop).maxWidth) || Infinity;
-        pop.style.maxWidth = `${Math.min(capW, widest())}px`;
+        // never wider than the screen (a w-72 menu on a narrow phone)
+        fitWidth(pop);
         // the popover's own cap (its max-h class), and its height uncapped by the screen
         const cap = parseFloat(getComputedStyle(pop).maxHeight) || Infinity;
         const b = btn.getBoundingClientRect();
@@ -196,10 +202,16 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         const now = `${b.left} ${b.top} ${clearOf(b, clear, side, gap)}`;
         if (now !== spot) fit();
       };
+      // the page or a box around the opener scrolling moves it; the
+      // popover's own list scrolling does not, and a refit there would
+      // reset its scroll
+      const scrolled = (e: Event) => {
+        if (!pop.contains(e.target as Node)) fit();
+      };
       fit();
       if (clear) raf = requestAnimationFrame(track);
       addEventListener("resize", fit);
-      addEventListener("scroll", fit, true);
+      addEventListener("scroll", scrolled, true);
       // a pinch zoom or the keyboard moves what is on screen, not the window
       visualViewport?.addEventListener("resize", fit);
       visualViewport?.addEventListener("scroll", fit);
@@ -207,7 +219,7 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         ro.disconnect();
         cancelAnimationFrame(raf);
         removeEventListener("resize", fit);
-        removeEventListener("scroll", fit, true);
+        removeEventListener("scroll", scrolled, true);
         visualViewport?.removeEventListener("resize", fit);
         visualViewport?.removeEventListener("scroll", fit);
       });
@@ -257,11 +269,20 @@ export function Floating({
     const el = card.current;
     if (!el || !anchor) return;
     let spot = "";
+    let seen = "";
     let raf = 0;
     const track = () => {
+      // what the screen shows (a pinch zoom or pan changes it): the card no
+      // wider than that, nor than its own max-w class
+      const v = viewport();
+      const view = `${v.left} ${v.top} ${v.width} ${v.height}`;
+      if (view !== seen) {
+        seen = view;
+        fitWidth(el);
+      }
       const b =
         anchor instanceof HTMLElement ? anchor.getBoundingClientRect() : anchor;
-      const now = `${b.left} ${b.top} ${b.right} ${b.bottom} ${el.offsetWidth} ${el.offsetHeight}`;
+      const now = `${view} ${b.left} ${b.top} ${b.right} ${b.bottom} ${el.offsetWidth} ${el.offsetHeight}`;
       if (now !== spot) {
         spot = now;
         const p = placeBeside(b, el.offsetWidth, el.offsetHeight, {
@@ -288,10 +309,7 @@ export function Floating({
       ref={card}
       data-floating
       aria-hidden
-      className={cn(
-        "pointer-events-none fixed z-[90] max-w-[calc(100vw-1rem)]",
-        className,
-      )}
+      className={cn("pointer-events-none fixed z-[90]", className)}
       style={
         at
           ? { left: at.left, top: at.top }

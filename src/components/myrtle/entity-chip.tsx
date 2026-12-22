@@ -60,6 +60,7 @@ export function EntityChip({
   size?: "sm" | "md";
 }) {
   const sheetId = `${useId().replace(/:/g, "")}-sheet`;
+  const aboutId = `${sheetId}-about`;
   const Icon = KIND_ICON[entity.kind];
   const avatar = size === "sm" ? 20 : 26;
   return (
@@ -67,6 +68,7 @@ export function EntityChip({
       <button
         type="button"
         onClick={onOpen ? () => onOpen(entity) : undefined}
+        aria-describedby={aboutId}
         popoverTarget={onOpen ? undefined : sheetId}
         data-hover-card={onOpen ? sheetId : undefined}
         className={cn(
@@ -97,6 +99,13 @@ export function EntityChip({
         )}
         <span className="font-medium">{entity.name}</span>
       </button>
+      {/* what the hover card shows, said to a screen reader (the card itself
+          is aria-hidden) */}
+      <span id={aboutId} hidden>
+        {[KIND_LABEL[entity.kind], entity.dates, entity.summary]
+          .filter(Boolean)
+          .join(". ")}
+      </span>
       {/* the shared hover card: portaled, kept on screen (popover-portal-edge) */}
       <ChipHoverCard popId={sheetId}>
         <Preview entity={entity} />

@@ -34,7 +34,7 @@ import { artBg } from "@/lib/art-bg";
 import { cn } from "@/lib/cn";
 import { Jump, Meter, pickUp } from "./book-progress";
 import { PANEL_FLOATING } from "@/lib/ui";
-import { placeBeside } from "./edge-aware";
+import { fitWidth, placeBeside } from "./edge-aware";
 
 const TONES = ["spine-tone-0", "spine-tone-1", "spine-tone-2"];
 
@@ -317,6 +317,7 @@ function SpineFacts({
   useLayoutEffect(() => {
     const el = card.current;
     if (!el) return;
+    fitWidth(el);
     const { left, top } = placeBeside(
       anchor.getBoundingClientRect(),
       el.offsetWidth,

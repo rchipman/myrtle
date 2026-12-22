@@ -11,7 +11,7 @@ import {
 } from "react";
 import { createPortal } from "react-dom";
 import { Jump, Meter } from "@/components/myrtle/book-progress";
-import { placeBeside } from "@/components/myrtle/edge-aware";
+import { fitWidth, placeBeside } from "@/components/myrtle/edge-aware";
 import { cn } from "@/lib/cn";
 import { PANEL_FLOATING } from "@/lib/ui";
 
@@ -152,6 +152,7 @@ export function Popover({
     const el = card.current;
     if (!el) return;
     // no inner scroll: a card taller than the room is kept on the screen
+    fitWidth(el);
     const p = placeBeside(
       anchor.getBoundingClientRect(),
       el.offsetWidth,

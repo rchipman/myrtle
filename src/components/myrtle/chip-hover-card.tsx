@@ -12,7 +12,7 @@ import { createPortal } from "react-dom";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
-import { placeBeside, placeIn } from "./edge-aware";
+import { fitWidth, placeBeside, placeIn } from "./edge-aware";
 
 /** Gap between the chip and its card. */
 const GAP = 6;
@@ -190,6 +190,7 @@ export function place(
   const lines = chip.getClientRects();
   const first = lines[0] ?? chip.getBoundingClientRect();
   const last = lines[lines.length - 1] ?? first;
+  fitWidth(card);
   const { left, top } = placeBeside(
     {
       left: first.left,

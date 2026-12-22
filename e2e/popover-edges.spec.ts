@@ -223,10 +223,18 @@ for (const run of RUNS) {
             await page.waitForTimeout(350);
             const at = await onScreen(page, target);
             if ("missing" in at) bad.push(`${id} @${edge}: gone`);
-            // the click opened it elsewhere (a name in the wide reader opens
-            // in the side panel, not its sheet)
-            else if (!at.open && !at.size) elsewhere.add(id);
-            else if (!at.layer)
+            // a name in the wide reader opens in the side panel, not its
+            // sheet: that, and only that, may leave the popover closed
+            else if (!at.open) {
+              const panel = await page.evaluate(
+                ([opener]) =>
+                  !!document.querySelector(opener)?.matches("[data-mention]") &&
+                  !!document.querySelector("[data-panel]"),
+                [opener] as const,
+              );
+              if (panel) elsewhere.add(id);
+              else bad.push(`${id} @${edge}: did not open`);
+            } else if (!at.layer)
               bad.push(`${id} @${edge}: not in the top layer`);
             else if (at.out.length)
               bad.push(`${id} @${edge}: ${at.out.join(", ")}`);
