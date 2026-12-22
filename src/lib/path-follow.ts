@@ -63,6 +63,13 @@ export function litAt(
 export const litKey = (lit: Lit | null) =>
   lit ? `${lit.at}#${lit.verse ?? ""}` : "";
 
+/** A word as the page shows it: letters and digits, apostrophes inside, and
+ * a hyphen (plain, non-breaking or soft) joining letters into one word, as
+ * the clip timings keep "seventy-five" and "go-between". En and em dashes
+ * still separate. */
+export const SHOWN_WORD =
+  /[\p{L}\p{N}'’]+(?:[-\u2011\u00AD][\p{L}\p{N}'’]+)*/gu;
+
 /** A word as compared between what is said and what is shown: lower case,
  * letters and digits only (curly and straight apostrophes alike dropped). */
 export const plain = (w: string) =>

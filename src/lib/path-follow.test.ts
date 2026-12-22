@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { alignWords, litAt, litKey, wordAt } from "./path-follow";
+import { alignWords, litAt, litKey, SHOWN_WORD, wordAt } from "./path-follow";
 import type { NarrationPart } from "@/lib/content/stop-narration";
 
 const clip: NarrationPart = {
@@ -222,5 +222,39 @@ describe("an idea's title, lit as its clip says it (narration-title-word-light)"
     const titled = timings[key].filter(([from]) => from < title.length);
     expect(map.slice(0, titled.length)).toEqual(heading.map((_, i) => i));
     expect(map[titled.length]).toBe(heading.length);
+  });
+});
+
+describe("SHOWN_WORD", () => {
+  const words = (t: string) => t.match(SHOWN_WORD) ?? [];
+  it("keeps hyphenated words whole", () => {
+    expect(words("Abram was seventy-five, a go-between.")).toEqual([
+      "Abram",
+      "was",
+      "seventy-five",
+      "a",
+      "go-between",
+    ]);
+    expect(words("a son-in-law\u2011ish\u00ADx")).toEqual([
+      "a",
+      "son-in-law\u2011ish\u00ADx",
+    ]);
+  });
+  it("still splits at en and em dashes and a loose hyphen", () => {
+    expect(words("Gen 1\u20133 so\u2014then a - b")).toEqual([
+      "Gen",
+      "1",
+      "3",
+      "so",
+      "then",
+      "a",
+      "b",
+    ]);
+  });
+  it("lines a hyphenated said word up with the shown one", () => {
+    const shown = words("he was seventy-five then");
+    expect(alignWords(["he", "was", "seventy-five", "then"], shown)).toEqual([
+      0, 1, 2, 3,
+    ]);
   });
 });

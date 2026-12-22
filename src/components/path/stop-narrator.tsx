@@ -33,7 +33,13 @@ import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
 import { useAiArt, useFollowAlong } from "@/lib/prefs";
-import { alignWords, litAt, litKey, type Lit } from "@/lib/path-follow";
+import {
+  alignWords,
+  litAt,
+  litKey,
+  SHOWN_WORD,
+  type Lit,
+} from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
 import { voice, voiceIfMade } from "./narrator-voice";
 import { useFurtherOpen } from "./session-parts";
@@ -922,7 +928,7 @@ function wordRanges(
         while (i > 0 && starts[i] > at) i--;
         return [nodes[i], at - starts[i]];
       };
-      for (const m of all.matchAll(/[\p{L}\p{N}'’]+/gu)) {
+      for (const m of all.matchAll(SHOWN_WORD)) {
         const from = m.index;
         const to = from + m[0].length;
         shown.push({
