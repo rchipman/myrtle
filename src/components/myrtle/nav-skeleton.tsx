@@ -8,14 +8,18 @@ import {
   useSyncExternalStore,
   type ReactNode,
 } from "react";
+import { JourneyDataProvider } from "@/components/shell/journey-badge";
 import { cn } from "@/lib/cn";
 import {
   ArticleSkeleton,
+  BoardSkeleton,
   ChapterSkeleton,
   FlowSkeleton,
+  IdeaSkeleton,
   IndexSkeleton,
   JourneySkeleton,
   MapSkeleton,
+  StopSkeleton,
 } from "./skeletons";
 
 /**
@@ -115,6 +119,14 @@ export function useRouter() {
   );
 }
 
+/** A full-screen page (app/(focus)): its skeleton covers the site's header
+ * too, as the page will. */
+const FULL = (node: ReactNode) => (
+  <div className="fixed inset-0 z-50 overflow-hidden bg-page px-6 md:px-12">
+    {/* the journey badge in its bar, as the focus layout gives it */}
+    <JourneyDataProvider>{node}</JourneyDataProvider>
+  </div>
+);
 const FLOW = (label: string) => (
   <div className="mt-16 min-h-dvh">
     <FlowSkeleton label={label} />
@@ -127,7 +139,7 @@ const JOURNEY = (variant: "road" | "shelf" | "deck" | "marks" | "list") => (
 );
 
 /** Each page type's skeleton, most specific path first; null draws none. */
-const ROUTES: [RegExp, () => ReactNode][] = [
+const ROUTES: [RegExp, (m: RegExpExecArray) => ReactNode][] = [
   [
     /^\/atlas\/?$/,
     () => (
@@ -155,7 +167,8 @@ const ROUTES: [RegExp, () => ReactNode][] = [
   [/^\/journey\/(due|settings)/, () => JOURNEY("list")],
   [/^\/journey(\/|$)/, () => JOURNEY("road")],
   [/^\/path\/test/, () => FLOW("the test")],
-  [/^\/path(\/|$)/, () => FLOW("the path")],
+  [/^\/path\/[^/]+/, () => FULL(<StopSkeleton />)],
+  [/^\/path\/?$/, () => FULL(<BoardSkeleton />)],
   [/^\/paths\/[^/]+\/test/, () => FLOW("the test")],
   [
     /^\/paths\/[^/]+/,
@@ -166,6 +179,7 @@ const ROUTES: [RegExp, () => ReactNode][] = [
     ),
   ],
   [/^\/paths\/?$/, () => <IndexSkeleton label="the paths" variant="grid" />],
+  [/^\/read\/([^/]+)\/open\/[^/]+/, (m) => FULL(<IdeaSkeleton book={m[1]} />)],
   [/^\/read\/[^/]+\/open/, () => FLOW("the book")],
   [/^\/read\/[^/]+\/test/, () => FLOW("the test")],
   [/^\/read\/[^/]+/, () => <ArticleSkeleton label="the book" />],
@@ -213,7 +227,11 @@ const ROUTES: [RegExp, () => ReactNode][] = [
 ];
 
 export function skeletonFor(path: string): ReactNode {
-  return ROUTES.find(([re]) => re.test(path))?.[1]() ?? null;
+  for (const [re, draw] of ROUTES) {
+    const m = re.exec(path);
+    if (m) return draw(m);
+  }
+  return null;
 }
 
 /**

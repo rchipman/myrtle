@@ -125,6 +125,10 @@ const config = (phase: string): NextConfig => ({
   // only until a browser pass of every page kind shows nothing it would
   // block (npm run check:pages); then it is enforced.
   poweredByHeader: false,
+  // A dev server for design reviews and browser tests can drop next dev's
+  // corner badge (MYRTLE_DEV_BADGE=off): it sits over the corner sound
+  // pill's close X, so a shot could not show it (sound-widget-lifetime).
+  ...(process.env.MYRTLE_DEV_BADGE === "off" && { devIndicators: false }),
   headers() {
     return [
       {

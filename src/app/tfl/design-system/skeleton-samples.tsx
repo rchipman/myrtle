@@ -15,13 +15,17 @@ import {
 } from "@/components/myrtle/skeleton";
 import {
   ArticleSkeleton,
+  BoardSkeleton,
   ChapterSkeleton,
   FlowSkeleton,
   HomeSkeleton,
+  IdeaSkeleton,
   IndexSkeleton,
   JourneySkeleton,
   MapSkeleton,
+  StopSkeleton,
 } from "@/components/myrtle/skeletons";
+import { JourneyDataProvider } from "@/components/shell/journey-badge";
 import { States } from "./kit";
 
 const THEMES = ["parchment", "ink"] as const;
@@ -37,6 +41,15 @@ function Pair({ children }: { children: ReactNode }) {
           {children}
         </div>
       ))}
+    </div>
+  );
+}
+
+/** A full-screen skeleton cut to a screen's height, as the page frames it. */
+function FullScreen({ children }: { children: ReactNode }) {
+  return (
+    <div className="h-[52rem] overflow-hidden px-6">
+      <JourneyDataProvider>{children}</JourneyDataProvider>
     </div>
   );
 }
@@ -184,6 +197,39 @@ export function SkeletonSamples() {
             node: (
               <Pair>
                 <JourneySkeleton variant="marks" />
+              </Pair>
+            ),
+          },
+          {
+            id: "stop",
+            label: "Path stop",
+            node: (
+              <Pair>
+                <FullScreen>
+                  <StopSkeleton />
+                </FullScreen>
+              </Pair>
+            ),
+          },
+          {
+            id: "idea",
+            label: "Key idea",
+            node: (
+              <Pair>
+                <FullScreen>
+                  <IdeaSkeleton />
+                </FullScreen>
+              </Pair>
+            ),
+          },
+          {
+            id: "board",
+            label: "Path board",
+            node: (
+              <Pair>
+                <FullScreen>
+                  <BoardSkeleton />
+                </FullScreen>
               </Pair>
             ),
           },
