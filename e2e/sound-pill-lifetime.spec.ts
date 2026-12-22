@@ -36,6 +36,11 @@ async function boardPlaying(page: Page, width: number) {
   await track(page);
   await page.clock.install();
   await page.goto("/path");
+  // next dev's corner badge sits over the pill's close X at the left end;
+  // a production build has no badge
+  await page.addStyleTag({
+    content: "nextjs-portal { display: none !important; }",
+  });
   await page.getByRole("button", { name: "Next stop" }).click();
   await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
   const pill = page.locator("[data-sound-pill]");
