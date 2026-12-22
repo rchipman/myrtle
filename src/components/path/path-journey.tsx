@@ -903,16 +903,20 @@ function StopToken({
           transitionDelay: grown || reduced ? "0ms" : "550ms",
         }}
       >
+        {/* the number is sized by its dot (56% of its height), so it keeps
+            scale with the dot at any medallion size (Rob, 2026-12-22: "On
+            the phone the numbers on the steps ... are not displayed to scale
+            with the dot") */}
         <span
           aria-hidden
-          className="absolute -top-[6%] -right-[6%] grid size-[46%] place-items-center rounded-full border-2 border-surface-raised bg-ink font-ui text-[3.25rem] font-semibold text-on-ink tabular-nums"
+          className="absolute -top-[6%] -right-[6%] grid size-[46%] place-items-center rounded-full border-2 border-surface-raised bg-ink font-ui font-semibold text-on-ink tabular-nums [container-type:size]"
         >
           {state.mastered ? (
             <Check className="size-[60%]" strokeWidth={3} />
           ) : !state.open ? (
             <Lock className="size-[50%]" strokeWidth={2.5} />
           ) : (
-            stop.n
+            <span className="text-[56cqh] leading-none">{stop.n}</span>
           )}
         </span>
       </span>
