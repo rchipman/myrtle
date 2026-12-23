@@ -30,7 +30,12 @@ export function NarrationCaption({
   playing,
   clock,
   moved,
+  tucked = false,
 }: {
+  /** On a stop's footer: the band comes out of the footer's top edge and
+   * sinks back into it, clipped there, never drawn over it
+   * (narration-caption-from-footer). */
+  tucked?: boolean;
   /** Changes when the player is moved by hand (Back, On, a restart), so a
    * paused caption reads its clock again. */
   moved?: number;
@@ -88,7 +93,7 @@ export function NarrationCaption({
   }, [id, words, playing, shown, moved]);
 
   if (!caption) return null;
-  return (
+  const band = (
     <div
       role="region"
       aria-label="The narrator"
@@ -111,6 +116,7 @@ export function NarrationCaption({
       </div>
     </div>
   );
+  return tucked ? <div className="narr-band-tuck">{band}</div> : band;
 }
 
 /** The clip's text, each timed word its own box (`.atlas-cinema-word`) so

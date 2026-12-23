@@ -2012,9 +2012,33 @@ html[data-atlas-cinema] .cinema-show {
   /* opaque, so no tail of the slide's letters shows under the caption */
   background: var(--cinema-bar);
 }
+/* On a stop's footer the band comes out of the footer and goes back into it
+   (narration-caption-from-footer, Rob: "slide from under the footer rather
+   than over top of it ... never above the footer"): the wrapper sits on the
+   footer's top edge and clips there, so the band, tucked a full height down,
+   is behind the footer until it rises, and sinks the same way. It may still
+   fade. */
+.narr-band-tuck {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  z-index: 10;
+  pointer-events: none;
+  clip-path: inset(-100vh -100vw 0 -100vw);
+}
+.narr-band-tuck .narr-band {
+  position: relative;
+  bottom: auto;
+  translate: 0 100%;
+}
+.narr-band-tuck .narr-band[data-shown] {
+  translate: 0 0;
+}
 @media (prefers-reduced-motion: reduce) {
   .narr-band,
-  .narr-band[data-shown] {
+  .narr-band[data-shown],
+  .narr-band-tuck .narr-band,
+  .narr-band-tuck .narr-band[data-shown] {
     animation: none;
     translate: 0 0;
   }

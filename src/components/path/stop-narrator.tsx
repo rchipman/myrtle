@@ -848,6 +848,7 @@ export function StopNarrator({
         }}
       />
       <NarrationCaption
+        tucked
         caption={caption}
         shown={captionOn && !pictureOn}
         playing={playing}
