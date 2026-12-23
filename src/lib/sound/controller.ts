@@ -187,9 +187,50 @@ let ctx: AudioContext | null = null;
 /** The app's one AudioContext, woken: call it inside a tap the first time. */
 export function audioContext() {
   if (typeof AudioContext === "undefined") return null;
-  ctx ??= new AudioContext();
+  if (!ctx) {
+    ctx = new AudioContext();
+    keepAlive(ctx);
+  }
   void ctx.resume();
   return ctx;
+}
+
+/** Is a voice or a bed meant to be playing: if so, a context that isn't
+ * running is wrong. */
+const wantsSound = () => {
+  const s = getSound();
+  return !!s.now?.playing || !!s.beds?.playing;
+};
+
+/**
+ * Wake a context that stopped while sound should play (sound-beds-screen-
+ * lock). iOS interrupts or suspends Web Audio when the screen locks or the
+ * page goes to the background, while the narration (a plain audio element)
+ * plays on: the beds went quiet and stayed so. Called on the context's own
+ * state change and when the page is hidden or shown.
+ */
+export function resumeWhenNeeded(c: Pick<AudioContext, "state" | "resume">) {
+  if ((c.state as string) !== "running" && wantsSound())
+    void c.resume().catch(() => {});
+}
+
+/**
+ * Tell Safari the page plays media (Audio Session API, where it has it), so
+ * its Web Audio goes on under a locked screen like a media app's, and wake
+ * the context whenever it stops while sound should play.
+ */
+function keepAlive(c: AudioContext) {
+  const session = (navigator as { audioSession?: { type: string } })
+    .audioSession;
+  if (session && session.type !== "playback") {
+    try {
+      session.type = "playback";
+    } catch {}
+  }
+  const wake = () => resumeWhenNeeded(c);
+  c.addEventListener("statechange", wake);
+  document.addEventListener("visibilitychange", wake);
+  window.addEventListener("pageshow", wake);
 }
 
 // ---- now playing ----

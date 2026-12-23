@@ -251,6 +251,24 @@ export function StopNarrator({
   useEffect(() => {
     soundCtl.playing(player.current!, playing);
   }, [playing]);
+  // the lock screen, headphones and media keys (sound-beds-screen-lock), as
+  // the reader has: the stop's name, play and pause, and the road's next
+  // and previous stop
+  useEffect(() => {
+    if (!playing || !("mediaSession" in navigator)) return;
+    const media = navigator.mediaSession;
+    media.metadata = new MediaMetadata({ title: label, artist: "Myrtle" });
+    const handlers: [MediaSessionAction, () => void][] = [
+      ["play", () => startNow.current()],
+      ["pause", () => hold()],
+      ["nexttrack", () => void soundCtl.step(1)],
+      ["previoustrack", () => void soundCtl.step(-1)],
+    ];
+    for (const [a, f] of handlers) media.setActionHandler(a, f);
+    return () => {
+      for (const [a] of handlers) media.setActionHandler(a, null);
+    };
+  }, [playing, label]);
   // a stop with no road after it (a side stop) just ends
   const goOnRef = useRef<() => void>(() => setPlaying(false));
   useEffect(() => {

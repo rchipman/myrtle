@@ -7,6 +7,7 @@ import {
   claim,
   claimBeds,
   releaseBeds,
+  resumeWhenNeeded,
   toggleBeds,
   getSound,
   level,
@@ -253,5 +254,44 @@ describe("Pause all (sound-popover-pause-all)", () => {
     expect(getSound().held).toBe(true);
     claimBeds(beds(), true);
     expect(getSound().held).toBe(false);
+  });
+});
+
+describe("the audio context keeps going under a locked screen (sound-beds-screen-lock)", () => {
+  const stub = (state: string) => ({
+    state,
+    resume: vi.fn(() => Promise.resolve()),
+  });
+  const ctx = (s: string) =>
+    stub(s) as unknown as Parameters<typeof resumeWhenNeeded>[0];
+
+  it("wakes a suspended or interrupted context while a voice plays", () => {
+    const p: Player = { source: "path", label: "Stop", play() {}, pause() {} };
+    claim(p, true);
+    for (const state of ["suspended", "interrupted"]) {
+      const c = ctx(state);
+      resumeWhenNeeded(c);
+      expect(c.resume).toHaveBeenCalledTimes(1);
+    }
+    release(p);
+  });
+  it("wakes it while the beds play with no voice", () => {
+    const b = { label: "Stop", play() {}, pause() {} };
+    claimBeds(b, true);
+    const c = ctx("suspended");
+    resumeWhenNeeded(c);
+    expect(c.resume).toHaveBeenCalledTimes(1);
+    releaseBeds(b);
+  });
+  it("leaves a running context, and a quiet one, alone", () => {
+    const p: Player = { source: "path", label: "Stop", play() {}, pause() {} };
+    claim(p, true);
+    const running = ctx("running");
+    resumeWhenNeeded(running);
+    expect(running.resume).not.toHaveBeenCalled();
+    release(p);
+    const quiet = ctx("suspended");
+    resumeWhenNeeded(quiet);
+    expect(quiet.resume).not.toHaveBeenCalled();
   });
 });
