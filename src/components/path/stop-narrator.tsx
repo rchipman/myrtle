@@ -145,6 +145,9 @@ export function StopNarrator({
   // the part the browser would not play (narration-stalls-mid-stop): the
   // caption band says to tap, and Play starts this same part
   const [blocked, setBlocked] = useState("");
+  // the caption id slid away at the reader's next action while the narration
+  // waits (narration-caption-away-on-wait); Play brings the next part's back
+  const [away, setAway] = useState("");
   const warmed = useRef<HTMLAudioElement | null>(null);
   const intoRef = useRef(0);
   // which part and take intoRef was last written for: a part starts part-way
@@ -338,6 +341,7 @@ export function StopNarrator({
     if (now?.playing && !ours(now)) soundCtl.toggle();
     soundCtl.claim(player.current!);
     setBlocked("");
+    setAway("");
     setPlaying(true);
     setHeard(true);
   }
@@ -924,6 +928,20 @@ export function StopNarrator({
   if (!waiting && frameClip && captionOn && caption?.id !== captionId)
     setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });
 
+  // waiting (paused, or at a stop for the reader), the band stays while the
+  // last line is said, then slides away at the next tap or scroll
+  const slideAway = !playing && !waiting && captionOn ? captionId : "";
+  useEffect(() => {
+    if (!slideAway) return;
+    const go = () => setAway(slideAway);
+    const opts = { passive: true, capture: true } as const;
+    const evs = ["pointerdown", "wheel", "touchmove", "keydown"] as const;
+    for (const e of evs) window.addEventListener(e, go, opts);
+    return () => {
+      for (const e of evs) window.removeEventListener(e, go, opts);
+    };
+  }, [slideAway]);
+
   // a picture's part (slide-art-fullscreen): the picture rises full screen
   // with the caption over it while it is described, and slides away at the
   // part's end. A tap or Escape skips on to the next part.
@@ -1043,7 +1061,7 @@ export function StopNarrator({
       <NarrationCaption
         tucked
         caption={caption}
-        shown={captionOn && !pictureOn}
+        shown={captionOn && !pictureOn && away !== captionId}
         playing={playing}
         moved={take}
         clock={captionClock}
