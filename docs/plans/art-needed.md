@@ -543,6 +543,52 @@ stretch or a repeat, each named in its book's commit. Four still have none:
 under its `<book>/<idea>` key in content/art/ideas.json; an idea with no key
 there has none. Beyond ideas share that file but are not counted here.
 
+## Chapter panels with no outside picture (placeholder-fill-law, 2026-12-22)
+
+Exodus to Deuteronomy: Commons had no fitting free picture for these chapters (law lists, censuses, borders). Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown. Num 33, Deut 2, Deut 14 and Deut 22 have a Commons pick that Commons throttled (HTTP 429) on every retry: re-run `scripts/assets/slot-pictures.ts` on the numbers and deuteronomy picks before painting those.
+
+| Chapter | Brief |
+| --- | --- |
+| Exod 21 | A servant going free in the seventh year at a tent door, his master handing him a bundle (21:2); ox in a pen behind |
+| Exod 22 | A shepherd bringing back a neighbour's lost donkey at dusk; a pledged cloak folded on a wall, to be returned by sunset (22:26) |
+| Exod 23 | A village court at the gate: elders and a plain man heard fairly; a field left to rest with the poor gleaning (23:6-11) |
+| Lev 4 | A man leading a young bull to the tabernacle door, laying his hand on its head (4:4); priest waiting |
+| Lev 5 | Two doves held in a poor man's hands before the priest (5:7); no coins |
+| Lev 7 | A family sharing a peace-offering meal at the camp's edge, bread and meat on a mat (7:15) |
+| Lev 15 | A teaching picture: a jar and a clean basin at a tent door, a woman and a man waiting outside the camp's edge; no bathing figures |
+| Lev 18 | The camp's households at dusk, each family at its own tent fire; a neighbouring land of Canaan seen beyond a ridge |
+| Lev 20 | Two roads leaving a camp, one toward the tabernacle, one toward a distant shrine on a hill; no violence shown |
+| Lev 22 | A priest's family eating the holy bread at a tent, a sound lamb brought forward and a blemished one turned back (22:20) |
+| Lev 26 | A harvest field in full grain and rain, with bare ground and a broken clay pot at its edge (26:4, 26) |
+| Lev 27 | A man pledging a gift to the sanctuary: scales and silver weighed by the priest, a field boundary behind |
+| Num 3 | The Levites' tents camped in a ring around the tabernacle, clans by name, firstborn counted by a tally cord |
+| Num 4 | Levite men carrying the covered poles of the tabernacle on the march, a blue cloth over the holy things |
+| Num 5 | A camp edge with a man and woman seeking a priest's judgement; a restitution of silver laid at the priest's feet (5:7) |
+| Num 7 | Twelve leaders in a line bringing six covered carts and oxen to the tabernacle, one tribe each day |
+| Num 15 | A tassel of blue thread on a cloak hem held up in the hand (15:38-39); the camp behind |
+| Num 18 | Levites receiving a tenth of the harvest grain heaped before them at the threshing floor |
+| Num 25 | Moses and the elders turned away from a Moabite hilltop shrine, the camp below; no embracing figures |
+| Num 26 | A long line of men by tribe and clan before Moses and Eleazar, a census on the plains of Moab with Jordan beyond |
+| Num 28 | A priest placing a lamb at the morning altar, the evening lamb waiting; smoke rising |
+| Num 30 | A woman and her father at a tent door, a spoken vow weighed in a quiet household |
+| Num 32 | Reuben and Gad's cattle and sheep spread over the green hills of Gilead, the Jordan far to the west |
+| Num 33 | (Commons pick throttled) Mount Hor from the camp; or a long road with a marker at each stage |
+| Num 34 | The land's borders walked: the sea on the west, the Jordan on the east, a surveyor with a cord |
+| Num 36 | The daughters of Zelophehad and their cousins before Moses with a boundary stone between two tribal fields |
+| Deut 2 | (Commons pick throttled) Wadi Mujib canyon; or Israel skirting Edom's hill country, a road in the wilderness |
+| Deut 7 | Israel at a Canaanite hilltop shrine's broken stones, the people turning to the road; no idols' detail |
+| Deut 12 | Moses pointing to a chosen place, a family carrying offerings up a valley road to one sanctuary |
+| Deut 13 | A town gate at dusk with elders weighing a stranger's claim by lamplight; no violence |
+| Deut 14 | (Commons pick throttled) the clean and unclean animals; or a tithe of grain and wine brought to a feast |
+| Deut 19 | A road with a signpost to the city of refuge, a man running toward its gate; a boundary stone beside the path |
+| Deut 20 | A priest speaking to the army before battle, men returning home from the line; a fruit tree left standing |
+| Deut 21 | A heifer led down to a valley by running water, elders gathered with hands washed (21:6) |
+| Deut 22 | (Commons pick throttled) a rooftop parapet; or an ox and donkey, a lost animal brought back to its owner |
+| Deut 23 | The camp kept clean: a spade by a tent post at the camp edge; a stranger welcomed at the gate |
+| Deut 29 | Israel gathered in the plains of Moab, children, elders, foreigners, and the woodcutter and water-carrier, hearing Moses |
+| Deut 30 | A mountain road with two paths, one into green fields, one into dry land; Moses' hand pointing to the open road |
+| Deut 33 | Moses on a height blessing the tribes, a line of twelve tents or banners below, his hands raised |
+
 ## Done
 
 | Picture | File |
