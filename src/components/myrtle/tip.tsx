@@ -27,6 +27,14 @@ const NOTE: Record<TipTone, string> = {
   ink: "opacity-80",
 };
 
+/** Whether the popover this thing opens is open now: its tip would only
+ * stand beside the menu like a stray card (tooltip-hide-on-open). */
+function opensOpenPopover(mark: HTMLElement) {
+  const id = mark.getAttribute("popovertarget");
+  const pop = id ? document.getElementById(id) : null;
+  return !!pop?.matches(":popover-open");
+}
+
 type Shown = { text: string; note?: string; tone: TipTone; rect: DOMRect };
 
 /**
@@ -53,7 +61,7 @@ export function TipLayer() {
       );
       if (!mark) return;
       const text = mark.dataset.tip;
-      if (!text) return;
+      if (!text || opensOpenPopover(mark)) return;
       setTip({
         text,
         note: mark.dataset.tipNote,
@@ -73,6 +81,12 @@ export function TipLayer() {
       setTip(null);
       setAt(null);
     };
+    // a popover opening takes the tip of its button away (toggle doesn't
+    // bubble: heard in the capture phase)
+    const opened = (e: Event) => {
+      if ((e as ToggleEvent).newState === "open") away();
+    };
+    document.addEventListener("toggle", opened, true);
     document.addEventListener("pointerover", show);
     document.addEventListener("focusin", show);
     document.addEventListener("pointerout", hide);
@@ -80,6 +94,7 @@ export function TipLayer() {
     document.addEventListener("pointerdown", away);
     window.addEventListener("scroll", away, { passive: true, capture: true });
     return () => {
+      document.removeEventListener("toggle", opened, true);
       document.removeEventListener("pointerover", show);
       document.removeEventListener("focusin", show);
       document.removeEventListener("pointerout", hide);
