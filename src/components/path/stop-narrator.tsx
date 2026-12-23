@@ -635,24 +635,27 @@ export function StopNarrator({
   const want =
     cards < 2
       ? -1
-      : !lit
-        ? // following a part shown elsewhere on the page, the deck holds
-          following && heard && p && p.kind !== "pause" && p.at
-          ? -1
-          : byTime
-        : !here
-          ? -1
-          : here.shares && p?.kind === "clip"
-            ? Math.min(
-                cards - 1,
-                (
-                  here.shares.find((s) => saidInto / p.ms < s.upTo) ??
-                  here.shares.at(-1)!
-                ).card,
-              )
-            : here.card >= 0
-              ? Math.min(cards - 1, here.card)
-              : byTime;
+      : p?.kind === "clip" && p.card !== undefined
+        ? // a picture's description holds the card the picture is on
+          Math.min(cards - 1, p.card)
+        : !lit
+          ? // following a part shown elsewhere on the page, the deck holds
+            following && heard && p && p.kind !== "pause" && p.at
+            ? -1
+            : byTime
+          : !here
+            ? -1
+            : here.shares && p?.kind === "clip"
+              ? Math.min(
+                  cards - 1,
+                  (
+                    here.shares.find((s) => saidInto / p.ms < s.upTo) ??
+                    here.shares.at(-1)!
+                  ).card,
+                )
+              : here.card >= 0
+                ? Math.min(cards - 1, here.card)
+                : byTime;
   // what is being read, and until when the reader's own scrolling holds still
   const spotRef = useRef<HTMLElement>(null);
   const handsOff = useRef(0);

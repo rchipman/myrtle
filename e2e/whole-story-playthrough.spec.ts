@@ -162,6 +162,7 @@ async function playStop(page: Page, stop: string, preset?: string) {
         };
         later(look, 150);
         later(look, 600);
+        later(look, 1200);
       });
       el.addEventListener("ended", () => probe.ended.push(el.src));
       el.addEventListener("error", () => probe.failed.push(el.src));
@@ -210,16 +211,27 @@ async function playStop(page: Page, stop: string, preset?: string) {
   for (;;) {
     await page.waitForTimeout(500);
     const p = await probe();
-    if (p.ended.some((s) => s.endsWith(handoff))) break;
+    if (p.ended.some((s) => s.split("?")[0].endsWith(handoff))) break;
     if (voiced(p).length !== count) {
       count = voiced(p).length;
       quiet = Date.now();
     }
+    // a reader still to choose is offered the Scholar's path or to explore,
+    // and the narrator waits for the choice: this reader explores
+    const explore = page.getByRole("button", { name: "Just explore" });
+    if (await explore.isVisible()) {
+      await explore.click();
+      quiet = Date.now();
+      continue;
+    }
     // the player waits for the reader: press Play, as a reader would
     if (await playButton.isVisible()) {
-      const last = voiced(p).at(-1)!.src.split("/").pop()!;
+      const last = voiced(p).at(-1)!.src.split("/").pop()!.split("?")[0];
       resumes.push(last);
-      if (resumes.length > 8) throw new Error(`${stop}: stuck at ${last}`);
+      if (resumes.length > 8)
+        throw new Error(
+          `${stop}: stuck at ${last} after ${resumes.join(" | ")}`,
+        );
       await playButton.click();
       quiet = Date.now();
       continue;
@@ -230,7 +242,8 @@ async function playStop(page: Page, stop: string, preset?: string) {
       );
   }
   const p = await probe();
-  const name = (s: string) => decodeURIComponent(s.split("/").pop()!);
+  const name = (s: string) =>
+    decodeURIComponent(s.split("/").pop()!.split("?")[0]);
   // a clip's play and the seek after it each fire "playing": one part,
   // lit if either saw it lit
   const parts = (heard: Heard[]) =>

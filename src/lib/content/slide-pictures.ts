@@ -43,8 +43,7 @@ export function slidePictures(
   const out: SlidePicture[] = [];
   const { sketch, picture } = session;
   const both = !!sketch?.src && !!picture?.src;
-  if (sketch?.src)
-    out.push({ step: "where", src: sketch.src, ...(both && { view: "ai" }) });
+  if (sketch?.src) out.push({ step: "where", src: sketch.src, view: "ai" });
   if (picture?.src)
     out.push({
       step: "where",

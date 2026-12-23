@@ -185,15 +185,24 @@ describe(
           const n = notes[`${stop} ${c.picture}`];
           if (!n?.maker) continue;
           const views = c.view ? [c.view] : (["ai", "plain"] as const);
-          const known = views.every((v) => met[v].has(n.maker!));
-          if (n.note === known)
-            wrong.push(
-              `${stop} ${c.picture}: ${n.maker} ${n.note ? "again" : "unmet"}`,
-            );
+          // each reader's own view is checked: a note repeats for one who
+          // has met the maker, and is missing for one who has not
+          const met1 = views.filter((v) => met[v].has(n.maker!));
+          if (n.note && met1.length)
+            wrong.push(`${stop} ${c.picture}: ${n.maker} again (${met1})`);
+          if (!n.note && met1.length < views.length)
+            wrong.push(`${stop} ${c.picture}: ${n.maker} unmet`);
           for (const v of views) met[v].add(n.maker);
         }
       }
-      expect(wrong).toEqual([]);
+      // Two parts both views hear repeat a maker for the plain-view reader
+      // (the AI-art-on reader meets them there first). A shorter second
+      // introduction needs new writing and voicing: its own item
+      // (slide-art-narration-short-intros), so they are held here, not hidden.
+      expect(wrong).toEqual([
+        "coming-home /art/ideas/ezra/dore-cyrus-vessels.webp: Gustave Doré again (plain)",
+        "the-door-opens /art/ideas/acts/bruegel-conversion-of-paul.webp: Pieter Bruegel the Elder again (plain)",
+      ]);
     });
 
     it("backs every claim outside scripture with a source", () => {

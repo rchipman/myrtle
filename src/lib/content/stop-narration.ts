@@ -108,6 +108,9 @@ export type NarrationPart =
        * tells of, by its file, for the full-screen view and the
        * narration options to know it by. */
       picture?: string;
+      /** The deck card that picture is on: the deck holds it there while the
+       * picture is described, even when the idea's words have moved on. */
+      card?: number;
       /** That picture's nudity swap, if it has one. */
       pictureSwap?: string;
       /** An aside (the world, the spotlight): a reader may turn them off
@@ -345,8 +348,15 @@ export function stopScript({
       // (narration-no-medallion-descriptions)
       if (/\/art\/portraits\/placeholder-/.test(p.src)) return [];
       told.add(p.src);
+      // art the AI-art setting hides is told only with it on: the sketches,
+      // portraits and stand-ins, whichever view the opening has
+      const aiOnly =
+        !p.view &&
+        /\/art\/(portraits|marks|covers|paths\/sketch)\//.test(p.src);
       return say(artKey(p.src), {
         picture: p.src,
+        ...(p.card !== undefined && { card: p.card }),
+        ...(aiOnly && { view: "ai" as const }),
         ...(p.swap && { pictureSwap: p.swap }),
         ...(p.view && { view: p.view }),
       });
