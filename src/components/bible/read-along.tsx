@@ -84,7 +84,7 @@ import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
 import { mediaUrl, onMediaHost } from "@/lib/media";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
-import { setWordLight } from "@/lib/word-light";
+import { setWordBoxes, setWordLight } from "@/lib/word-light";
 
 type Word = { v: number; from: number; to: number; start: number; end: number };
 
@@ -107,27 +107,6 @@ function paintsBoxes() {
   return (
     !("highlights" in CSS) || /CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)
   );
-}
-
-function litBoxes(name: string, range?: Range) {
-  for (const old of document.querySelectorAll(`[data-lit="${name}"]`))
-    old.remove();
-  const host = range?.startContainer.parentElement?.closest(".read-scripture");
-  if (!range || !(host instanceof HTMLElement)) return;
-  host.classList.add("read-lit-host");
-  const at = host.getBoundingClientRect();
-  for (const r of range.getClientRects()) {
-    if (!r.width) continue;
-    const box = document.createElement("span");
-    box.dataset.lit = name;
-    box.setAttribute("aria-hidden", "true");
-    box.className = `read-lit read-lit-${name}`;
-    box.style.left = `${r.left - at.left + host.scrollLeft}px`;
-    box.style.top = `${r.top - at.top + host.scrollTop}px`;
-    box.style.width = `${r.width}px`;
-    box.style.height = `${r.height}px`;
-    host.append(box);
-  }
 }
 
 /** Text inside a verse that is not the verse's words. */
@@ -557,7 +536,9 @@ export function ReadAlong({
   const handsOff = useRef(0);
 
   const lit = (name: string, range?: Range) => {
-    if (paintsBoxes()) return litBoxes(name, range);
+    // the word is always boxes, for its rounded corners (word-light-rounded);
+    // the verse wash is a highlight where the browser paints it
+    if (name === "read-word" || paintsBoxes()) return setWordBoxes(name, range);
     setWordLight(name, range);
   };
 

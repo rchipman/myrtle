@@ -2545,9 +2545,12 @@ html[data-ai-art="off"] .atlas-sketches {
   z-index: -1;
   pointer-events: none;
 }
-.read-lit-read-word {
+.read-lit-read-word,
+.read-lit-follow-word {
   z-index: -1;
   background-color: color-mix(in oklab, var(--speech) 30%, transparent);
+  /* the caption box's corner (word-light-rounded) */
+  border-radius: 0.25rem;
 }
 .read-lit-read-verse {
   z-index: -2;

@@ -54,7 +54,7 @@ import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import { NarratedPicture } from "./narrated-picture";
 import { voice, voiceIfMade } from "./narrator-voice";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
-import { setWordLight } from "@/lib/word-light";
+import { setWordBoxes } from "@/lib/word-light";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -909,7 +909,7 @@ function unmark() {
     "[data-said][data-now], [data-said] [data-v][data-now]",
   ))
     el.removeAttribute("data-now");
-  if ("highlights" in CSS) setWordLight(WORD);
+  setWordBoxes(WORD);
 }
 
 /** The highlight on the word being said (globals.css, the reader's look). */
@@ -918,11 +918,8 @@ const WORD = "follow-word";
 /** Lights one word, or none. Where the browser can't paint highlights the
  * block's wash stands alone. */
 function lightWord(range: Range | undefined) {
-  if (paints()) setWordLight(WORD, range, 1);
+  setWordBoxes(WORD, range);
 }
-
-const paints = () =>
-  "highlights" in CSS && !/CriOS|FxiOS|EdgiOS/.test(navigator.userAgent);
 
 /** A said word's place on the page, by its index in the part's words. */
 type WordRanges = (word: number) => Range | undefined;
@@ -1085,8 +1082,7 @@ function litInPlace(block: HTMLElement, p: NarrationPart | undefined) {
     block.matches(".now-verse") &&
     !block.dataset.said?.startsWith("verse:") &&
     p?.kind === "clip" &&
-    !!p.words?.length &&
-    paints()
+    !!p.words?.length
   );
 }
 

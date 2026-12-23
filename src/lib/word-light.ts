@@ -55,3 +55,67 @@ function repaint(range: Range) {
     }),
   );
 }
+
+/**
+ * The same light as boxes behind the text, with rounded corners
+ * (word-light-rounded, Rob 2026-12-22: "a rounded corner rather than 90
+ * degree corners, like the ones in the caption box"). The Custom Highlight
+ * API paints only a square background, so the word light is drawn this way
+ * on Path slides and in Bible chapters, in every browser; the reader's
+ * verse wash uses it too where the API can't paint. Boxes are measured from
+ * the range inside a host (the chapter's text, else the word's block) and
+ * placed again when the host is resized or the page reflows.
+ */
+const BLOCKS = "p, li, h1, h2, h3, h4, h5, h6, blockquote, figcaption, dd, dt";
+
+const boxed = new Map<
+  string,
+  { range: Range; host: HTMLElement; ro: ResizeObserver }
+>();
+
+function hostOf(range: Range): HTMLElement | undefined {
+  const el =
+    range.startContainer.nodeType === 1
+      ? (range.startContainer as Element)
+      : range.startContainer.parentElement;
+  const host = el?.closest(".read-scripture") ?? el?.closest(BLOCKS) ?? el;
+  return host instanceof HTMLElement ? host : undefined;
+}
+
+function draw(name: string, range: Range, host: HTMLElement) {
+  for (const old of host.querySelectorAll(`:scope > [data-lit="${name}"]`))
+    old.remove();
+  const at = host.getBoundingClientRect();
+  // a touch of room so the round doesn't clip the letters
+  const pad = name === "read-verse" ? 0 : 2;
+  for (const r of range.getClientRects()) {
+    if (!r.width) continue;
+    const box = document.createElement("span");
+    box.dataset.lit = name;
+    box.setAttribute("aria-hidden", "true");
+    box.className = `read-lit read-lit-${name}`;
+    box.style.left = `${r.left - at.left + host.scrollLeft - pad}px`;
+    box.style.top = `${r.top - at.top + host.scrollTop}px`;
+    box.style.width = `${r.width + 2 * pad}px`;
+    box.style.height = `${r.height}px`;
+    host.append(box);
+  }
+}
+
+/** Lights `range` under `name` as rounded boxes, or nothing. */
+export function setWordBoxes(name: string, range?: Range) {
+  const old = boxed.get(name);
+  if (old) {
+    old.ro.disconnect();
+    boxed.delete(name);
+  }
+  // every box of this name, wherever the last host was
+  for (const b of document.querySelectorAll(`[data-lit="${name}"]`)) b.remove();
+  const host = range && hostOf(range);
+  if (!range || !host) return;
+  host.classList.add("read-lit-host");
+  draw(name, range, host);
+  const ro = new ResizeObserver(() => draw(name, range, host));
+  ro.observe(host);
+  boxed.set(name, { range, host, ro });
+}

@@ -5,7 +5,7 @@ import { expect, test } from "@playwright/test";
  * words, Rob: "The underlined glossary words are not being highlighted
  * during narration"): playing the Flood stop's first reading, 'Noah' in its
  * name chip is lit when it is said, and the chip is a word, not a system
- * button. Every word the light lands on is logged as it is set.
+ * button. Every word the light lands on is logged as it is measured.
  */
 test("the word light lands on a name's chip, 390", async ({ page }) => {
   test.setTimeout(120_000);
@@ -13,20 +13,21 @@ test("the word light lands on a name's chip, 390", async ({ page }) => {
   await page.addInitScript(() => {
     const w = window as unknown as { __lit: string[] };
     w.__lit = [];
-    const set = HighlightRegistry.prototype.set;
-    HighlightRegistry.prototype.set = function (name, h) {
-      const r = [...(h as Highlight)][0] as Range | undefined;
-      const el = r?.startContainer.parentElement;
-      if (name === "follow-word" && r)
-        w.__lit.push(r.toString() + (el?.closest("button") ? "@chip" : ""));
-      return set.call(this, name, h);
+    // the light is boxes (word-light-rounded): each time one is measured,
+    // the word it sits on is logged
+    const rects = Range.prototype.getClientRects;
+    Range.prototype.getClientRects = function () {
+      const el = this.startContainer.parentElement;
+      if (el?.closest("[data-said]"))
+        w.__lit.push(this.toString() + (el.closest("button") ? "@chip" : ""));
+      return rects.call(this);
     };
   });
   await page.goto("/path/flood-and-tower");
   await page.addStyleTag({
     content: "nextjs-portal { display: none !important; }",
   });
-  await page.getByRole("button", { name: /Part 2 of 8/ }).click();
+  await page.getByRole("button", { name: /Part 2 of/ }).click();
   await page.getByRole("button", { name: /^Play/ }).first().click();
   await expect
     .poll(
