@@ -239,6 +239,7 @@ export function stopScript({
   arcEnds,
   last,
   side = false,
+  offers = false,
   ideas,
   seeRef,
   pictures = [],
@@ -252,6 +253,10 @@ export function stopScript({
   last: boolean;
   /** A side stop: its Next step goes back to the road. */
   side?: boolean;
+  /** A road stop with a side stop after it: its close offers the side stop
+   * and the road, and the player waits for the reader's choice
+   * (side-stop-handoff-choice). */
+  offers?: boolean;
   ideas: ScriptIdea[];
   seeRef?: string;
   /** The pictures on the stop's slides (slidePictures), to place each
@@ -424,6 +429,10 @@ export function stopScript({
         : [{ kind: "pause" as const, ms: THINK_MS }]),
       ...(arcEnds && arc ? clip(`_path/arc-${arc}`) : []),
       ...(last ? clip("_path/award") : side ? [] : say("handoff")),
+      // a close that offers a side stop waits for the reader to choose
+      ...(offers && !last && !side && say("handoff").length
+        ? [{ kind: "pause" as const, ms: 0, wait: true as const }]
+        : []),
     ],
     // a side stop's way back to the road
     ...(side && { next: say("handoff") }),

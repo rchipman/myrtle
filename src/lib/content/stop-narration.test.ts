@@ -777,3 +777,46 @@ describe("the narration's choices, said to a reader's first path (narration-opti
     expect(where.some((p) => "options" in p && p.options)).toBe(false);
   });
 });
+
+describe("a close that points to a side stop offers the choice (side-stop-handoff-choice)", () => {
+  const story = JSON.parse(
+    readFileSync("content/paths/whole-story.json", "utf8"),
+  ) as {
+    sessions: { id: string }[];
+    sideStops: { id: string; after: string; title: string }[];
+  };
+  const said = JSON.parse(
+    readFileSync("content/paths/narration/whole-story.json", "utf8"),
+  ) as { stops: Record<string, { handoff?: string }> };
+  const after = [...new Set(story.sideStops.map((x) => x.after))];
+  const close = (stop: string, offers: boolean) =>
+    stopScript({
+      path: "whole-story",
+      stop,
+      arcEnds: false,
+      last: false,
+      offers,
+      ideas: [],
+    })?.reflect ?? [];
+
+  it("waits for the reader's choice after the handoff, on every stop with a side stop", () => {
+    expect(after.length).toBe(9);
+    for (const stop of after) {
+      const reflect = close(stop, true);
+      expect(reflect.at(-1), stop).toMatchObject({ kind: "pause", wait: true });
+      expect(reflect.at(-2)?.kind, stop).toBe("clip");
+    }
+  });
+  it("words each of those handoffs as an offer, never a statement", () => {
+    for (const stop of after) {
+      const text = said.stops[stop]?.handoff ?? "";
+      expect(text, stop).toMatch(/choose where to go next/i);
+      expect(text, stop).toMatch(/go straight on/i);
+    }
+  });
+  it("changes nothing on a stop with no side stop", () => {
+    expect(close("flood-and-tower", false).at(-1)).toMatchObject({
+      kind: "clip",
+    });
+  });
+});

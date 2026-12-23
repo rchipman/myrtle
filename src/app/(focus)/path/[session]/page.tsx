@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import {
   FinishButton,
   GoOnButton,
+  SideStopButton,
   ReviewFirstLink,
   StampLeftLine,
 } from "@/components/path/go-on";
@@ -823,13 +824,25 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         </>
       ),
       action: side ? undefined : next ? (
-        <GoOnButton
-          go={{
-            from: session.id,
-            to: next,
-            boardHref: pathHref(path.id),
-          }}
-        />
+        <span className="flex flex-wrap items-center justify-end gap-2">
+          {path.sideStops
+            .filter((x) => x.after === session.id)
+            .map((x) => (
+              <SideStopButton
+                key={x.id}
+                id={x.id}
+                title={x.title}
+                minutes={x.minutes}
+              />
+            ))}
+          <GoOnButton
+            go={{
+              from: session.id,
+              to: next,
+              boardHref: pathHref(path.id),
+            }}
+          />
+        </span>
       ) : (
         <FinishButton href={onward.length ? "/paths" : "/journey"} />
       ),

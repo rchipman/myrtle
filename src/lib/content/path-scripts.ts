@@ -34,6 +34,8 @@ export function scriptFor({ path, session, n, side }: FoundSession) {
     arcEnds: !side && !!session.arc && arcAfter !== session.arc,
     last: !side && n === path.sessions.length,
     side,
+    // a road stop with a side stop after it offers it in its close
+    offers: !side && path.sideStops.some((x) => x.after === session.id),
     ideas: session.ideaViews.map(scriptIdea),
     seeRef: session.seeIt?.ref,
   };
