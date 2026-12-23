@@ -17,7 +17,7 @@
 //
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
-//   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>]
+//   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>[,<prefix>...]]
 //   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID> --for <item> [--only <key prefix>] [--why "reason"]
 //   (--for names the status item the run is for; --why says why clips with
 //   unchanged words are voiced again. Each fetch adds its line to
@@ -51,7 +51,7 @@ import {
   replacedWhy,
   runLine,
 } from "./voicing-ledger.mjs";
-import { misread, spoken } from "./spoken.mjs";
+import { misread, pronounced, spoken } from "./spoken.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
@@ -107,7 +107,9 @@ function lines() {
   const p = read(`content/paths/${pathId}.json`);
   const n = read(`content/paths/narration/${pathId}.json`);
   const out = [];
-  const add = (key, text) => text && out.push({ key, text: spoken(text) });
+  const add = (key, text) =>
+    text &&
+    out.push({ key, said: spoken(text), text: pronounced(spoken(text)) });
   add("_path/award", n.award);
   // the first-visit line naming the narration's choices (narration-options)
   add("_path/options", n.options);
@@ -190,11 +192,14 @@ const hash = (t) =>
 const manifestFile = `data/audio/narration/${pathId}.json`;
 const manifest = () => (existsSync(manifestFile) ? read(manifestFile) : {});
 
+/** --only: a key prefix, or several joined by commas. */
+const onlyKey = (only, key) => only.split(",").some((p) => key.startsWith(p));
+
 function todo(only) {
   const m = manifest();
   return lines().filter(
     (l) =>
-      (!only || l.key.startsWith(only)) &&
+      (!only || onlyKey(only, l.key)) &&
       (m[l.key]?.hash !== hash(l.text) ||
         !existsSync(path.join("public", m[l.key].src))),
   );
@@ -359,7 +364,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
   try {
     for (const [i, { r, k, data, rate }] of all.entries()) {
       // --only: take just those clips from the batch again (a clip cut wrong)
-      if (only && !k?.startsWith(only)) continue;
+      if (only && !onlyKey(only, k ?? "")) continue;
       if (!k || !data) {
         console.error(
           `${k}: no audio`,
@@ -487,7 +492,7 @@ if (cmd === "lines" && rest.includes("--json")) {
   if (rest.includes("--list"))
     for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));
   const odd = all.flatMap((l) =>
-    misread(l.text).map((w) => `  ${l.key}: ${w}`),
+    misread(l.said).map((w) => `  ${l.key}: ${w}`),
   );
   if (odd.length)
     console.log(

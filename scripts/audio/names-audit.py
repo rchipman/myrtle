@@ -3,7 +3,14 @@ How the narrator says each Bible name across its clips (narration-names-audit,
 Rob 2026-12-21: "the narrator says 'shee-nar' and 'shy-nar' for shinar").
 
   <venv>/bin/python -I scripts/audio/names-audit.py [--only path1,path2] [--limit n]
-                                                     [--bob] [--refresh]
+        [--names a,b] [--out file] [--refresh]   (1: read every take's letters)
+  ... --bob                                      (2: Bob Souer's take of each name)
+  ... --phonemes                                 (3: every take heard as sounds)
+  ... --tryout                                   (the names-tryout.mjs clips)
+then npm run audio:names-audit-report. --names and --out check a few names
+into another file (after a re-voicing: content/pronounce.json respells the
+names the narrator said two ways, and a clip's text then holds the respelling,
+which is mapped back to the name here).
 
 For each name and Bible word the narration says (every name in
 data/names/links.json by our own spelling, plus a short list of Hebrew and
@@ -44,7 +51,11 @@ DATA = os.environ.get("MYRTLE_DATA") or os.path.expanduser(
 )
 CACHE = os.path.join(DATA, "names-audit-cache.json")
 BOB = os.path.join(DATA, "names-audit-bob.json")
-OUT = "data/audio/names-audit/audit.json"
+OUT = (
+    sys.argv[sys.argv.index("--out") + 1]
+    if "--out" in sys.argv
+    else "data/audio/names-audit/audit.json"
+)
 NARR = "data/audio/narration"
 WORD = re.compile(r"[A-Za-z0-9’']+(?:[-,:][A-Za-z0-9’']+)*")
 PAD_MS = 15  # either side of a word (wider reads its neighbours)
@@ -103,6 +114,13 @@ def read_span(ids, ms_per_frame, a_ms, b_ms):
 def norm(w: str) -> str:
     w = w.lower().replace("’", "'")
     return re.sub(r"'s$", "", w)
+
+
+# the respellings content/pronounce.json puts in a clip's text, back to the name
+REV = {}
+if os.path.exists("content/pronounce.json"):
+    for _n, _v in json.load(open("content/pronounce.json"))["say"].items():
+        REV[re.sub(r"'s$", "", _v["say"].lower())] = _n
 
 
 def lexicon():
@@ -292,6 +310,9 @@ def main():
     refresh = "--refresh" in args
     cache = {} if refresh or not os.path.exists(CACHE) else json.load(open(CACHE))
     lex = lexicon()
+    if "--names" in args:  # just these names (the check after a re-voicing)
+        keep = args[args.index("--names") + 1].split(",")
+        lex = {w: r for w, r in lex.items() if w in keep}
     t0 = time.time()
     names = {}
     clips = 0
@@ -312,9 +333,9 @@ def main():
             for a, b, s, e in words:
                 raw = utf16_slice(text, a, b)
                 m = WORD.fullmatch(raw)
-                if not m or not raw[:1].isupper() and norm(raw) not in WORDS:
+                if not m or not (raw[:1].isupper() or norm(raw) in WORDS or norm(raw) in REV):
                     continue
-                w = norm(raw)
+                w = REV.get(norm(raw), norm(raw))
                 if w in lex and (lex[w] or w in WORDS):
                     hits.append((w, a, b, s, e))
             if not hits:

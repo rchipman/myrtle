@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { misread, spoken } from "./spoken.mjs";
+import { misread, pronounced, spoken } from "./spoken.mjs";
 
 describe("spoken: page text for the narrator's ear", () => {
   it("drops markdown and bracketed references", () => {
@@ -78,5 +78,19 @@ describe("spoken: page text for the narrator's ear", () => {
     ]);
     // the divine name, the eras, a sign set in capitals
     expect(misread("the LORD in 586 BC: THE KING OF THE JEWS")).toEqual([]);
+  });
+});
+
+describe("pronounced: one way to say a name", () => {
+  it("swaps a name that comes out two ways for its respelling, keeping its form", () => {
+    expect(pronounced("They settled in the land of Shinar.")).toBe(
+      "They settled in the land of SHY-nar.",
+    );
+    expect(pronounced("Babel’s tower")).toBe("BAY-bul’s tower");
+  });
+  it("leaves other words and names as they are", () => {
+    expect(pronounced("Aaron and Bethel, a Babelfish")).toBe(
+      "Aaron and Bethel, a Babelfish",
+    );
   });
 });

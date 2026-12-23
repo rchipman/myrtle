@@ -1,6 +1,25 @@
 // What the narrator is sent for a line of page text (narrate.mjs): the
 // page keeps its own form, the voice gets words it can't misread.
 
+import { readFileSync } from "node:fs";
+
+// one way to say each name (narration-names-consistent): content/speech/
+// pronounce.json
+const SAY = JSON.parse(readFileSync("content/pronounce.json", "utf8")).say;
+const NAME_SAY = new RegExp(
+  `\\b(${Object.keys(SAY).join("|")})(?=\\b|['’]s\\b)`,
+  "gi",
+);
+
+/**
+ * The names the narrator says two ways, swapped for the respelling that
+ * holds (Shinar → SHY-nar): one token, so the clip keeps its word count and
+ * the aligner and the word light read it as the one word the page shows.
+ * Run on what `spoken` returns.
+ */
+export const pronounced = (text) =>
+  text.replace(NAME_SAY, (m) => SAY[m.toLowerCase()].say);
+
 /**
  * Markdown and bracketed references out, and for the ear (narration-all-
  * paths): a king's numeral (Jeroboam II), a numbered book (2 Kings), a

@@ -62,6 +62,7 @@ import { checkClipTails } from "./clip-tails";
 import { checkNarrationRepeats } from "./narration-repeats";
 import { checkNarrationKeys } from "./narration-keys";
 import { checkMediaTracked } from "./media-tracked";
+import { checkPronounce } from "./pronounce";
 import { citedIds, stripCites } from "../../src/lib/content/footnotes";
 import { namedPeople } from "../../src/lib/content/named-people";
 import {
@@ -1860,6 +1861,7 @@ function main() {
     ...checkClipTails(),
     ...checkNarrationRepeats(),
     ...checkNarrationKeys(),
+    ...checkPronounce(),
     ...checkMediaTracked(),
   ];
   const errors = issues.filter((i) => i.level === "error");
