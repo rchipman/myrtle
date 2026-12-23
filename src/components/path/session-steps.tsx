@@ -117,6 +117,7 @@ export function SessionSteps({
   backHref,
   backLabel,
   title,
+  when,
   overline,
   session,
   narration,
@@ -134,6 +135,8 @@ export function SessionSteps({
   backLabel: string;
   /** The session's title: the page's h1, large on the first step. */
   title: string;
+  /** When the stop happens, one line under the title on the first step. */
+  when?: string;
   /** In the footer on the first step, where Back would be ("Session 1 of 16"),
    * so the card itself reads like the opening of a story book. */
   overline: ReactNode;
@@ -421,6 +424,7 @@ export function SessionSteps({
           onForward={onForward}
           onBack={onBack}
           scroller={scroller}
+          fadeMore
           footer={
             // Back flush left, the card's one side action in the centre; on a
             // phone a side action (data-side-action) leaves Back and Continue
@@ -560,6 +564,11 @@ export function SessionSteps({
                 >
                   {title}
                 </h1>
+                {when && index === 0 && (
+                  <p className="mt-(--space-1) text-center type-ui-body text-ink-muted">
+                    {when}
+                  </p>
+                )}
               </header>
 
               {narration &&

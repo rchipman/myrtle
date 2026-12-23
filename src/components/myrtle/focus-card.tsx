@@ -3,7 +3,14 @@ import { modalOpen } from "@/lib/modal-open";
 import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { X } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode, type Ref } from "react";
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+  type Ref,
+} from "react";
 import { cn } from "@/lib/cn";
 import type { Backdrop } from "./art-swap";
 import { useAiArt, useHideNudity } from "@/lib/prefs";
@@ -58,6 +65,7 @@ export function FocusCard({
   scroller,
   footer,
   aside,
+  fadeMore,
   className,
   children,
 }: {
@@ -80,6 +88,8 @@ export function FocusCard({
   onForward: (() => void) | null;
   onBack: (() => void) | null;
   scroller?: Ref<HTMLDivElement>;
+  /** A soft fade at the foot of the scroll while more sits below it. */
+  fadeMore?: boolean;
   footer: ReactNode;
   /** Beside the scrolling middle, on its left (a stop's parts list). */
   aside?: ReactNode;
@@ -101,6 +111,24 @@ export function FocusCard({
   // Off the top of the scroll: a lead picture that runs under the top
   // controls (globals.css, "Bleeding lead") gives them their ground back.
   const [scrolled, setScrolled] = useState(false);
+  // More below the scroll's foot (fadeMore): measured as the card or its
+  // content resizes, and as it scrolls
+  const [more, setMore] = useState(false);
+  const row = useRef<HTMLDivElement>(null);
+  // the scroll is the row's last child (an aside may stand before it)
+  const measure = () => {
+    const box = row.current?.lastElementChild;
+    if (box) setMore(box.scrollTop + box.clientHeight < box.scrollHeight - 4);
+  };
+  useEffect(() => {
+    const box = row.current?.lastElementChild;
+    if (!fadeMore || !box) return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(box);
+    if (box.firstElementChild) ro.observe(box.firstElementChild);
+    return () => ro.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fadeMore]);
 
   // Empty on arrival, so the bar fills in once the card is up.
   const [arrived, setArrived] = useState(false);
@@ -333,12 +361,16 @@ export function FocusCard({
           )}
         </header>
 
-        <div className="flex min-h-0 flex-1">
+        <div ref={row} className="flex min-h-0 flex-1">
           {aside}
           <div
             ref={scroller}
-            onScroll={(e) => setScrolled(e.currentTarget.scrollTop > 8)}
-            className="min-h-0 min-w-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size]"
+            onScroll={(e) => {
+              setScrolled(e.currentTarget.scrollTop > 8);
+              if (fadeMore) measure();
+            }}
+            data-more={(fadeMore && more) || undefined}
+            className="min-h-0 min-w-0 flex-1 overflow-y-auto overscroll-contain [container:idea-card/size] data-more:mask-b-from-92%"
           >
             {children}
           </div>

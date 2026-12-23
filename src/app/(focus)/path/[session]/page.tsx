@@ -528,7 +528,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             </DropCapParagraph>
           </div>
           {session.bridge?.before && (
-            <div className="now-verse mt-(--space-4)" data-said="bridge-before">
+            <div
+              className="now-verse mt-(--space-5) clear-both"
+              data-said="bridge-before"
+            >
               <p className="border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
                 {session.bridge.before}
               </p>
@@ -904,6 +907,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             backHref={pathHref(path.id)}
             backLabel={path.title}
             title={session.title}
+            when={session.when}
             overline={
               <>
                 <span>
