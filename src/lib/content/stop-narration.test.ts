@@ -819,4 +819,32 @@ describe("a close that points to a side stop offers the choice (side-stop-handof
       kind: "clip",
     });
   });
+
+  it("offers the mode at the path's first checkpoint, said only to a reader who has chosen none (narration-quiz-invite-voice)", () => {
+    const script = stopScript({
+      path: "whole-story",
+      stop: "in-the-beginning",
+      arcEnds: false,
+      last: false,
+      ideas: [{ id: "good-world" }, { id: "garden-and-the-choice" }],
+    })!;
+    const offer = (step: string) =>
+      script[step].filter((p) => p.kind === "clip" && p.unchosen);
+    expect(offer("check-1")).toHaveLength(1);
+    expect(offer("check-1")[0]).toMatchObject({
+      text: expect.stringContaining("Scholar"),
+    });
+    // only the first checkpoint, and only the first stop
+    expect(offer("check-2")).toHaveLength(0);
+    const second = stopScript({
+      path: "whole-story",
+      stop: "flood-and-tower",
+      arcEnds: false,
+      last: false,
+      ideas: [{ id: "noah-and-the-flood" }],
+    })!;
+    expect(second["check-1"].some((p) => p.kind === "clip" && p.unchosen)).toBe(
+      false,
+    );
+  });
 });

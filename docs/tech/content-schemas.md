@@ -111,7 +111,7 @@ failures):
   them, taken in turn.
 - A path's narration file holds the narrator's own lines; `scripts/audio/narrate.mjs`
   voices them with the page text it reads straight from the path. Per stop:
-  `welcome`, `arcIntro`, `picture`, `leadIns` (by ref), `quizIntro`,
+  `welcome`, `arcIntro`, `picture`, `leadIns` (by ref), `quizIntro`, `modeOffer` (the path's first stop only: its first sentence before the shared mode offer, said to a reader with no mode),
   `explorerRecap`, `spotlight`, `reflectStop`, `handoff`, and `art` (each
   slide picture's part, by its file, keyed `<stop>/art-<file>` when voiced;
   placed after its card's words by `src/lib/content/slide-pictures.ts`, its

@@ -172,6 +172,8 @@ export function StopNarrator({
             // the Explorer's line is for one who chose to explore, not
             // one still to be offered the choice
             !(unchosen && p.mode === "explorer") &&
+            // the mode offer, for one still to be offered the choice
+            (!p.unchosen || unchosen) &&
             // the opening's picture as shown: its sketch, or its painting
             // with AI art off (slide-art-narration)
             (!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&

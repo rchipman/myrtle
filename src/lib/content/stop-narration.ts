@@ -98,6 +98,9 @@ export type NarrationPart =
       options?: true;
       /** Only in this reader mode. */
       mode?: "explorer" | "scholar";
+      /** The offer of the mode at a path's first checkpoint: said only to a
+       * reader who has not chosen one (narration-quiz-invite-voice). */
+      unchosen?: true;
       /** The invitation into this idea's Go further: said only while it is
        * on screen, then the player waits for Play. */
       further?: string;
@@ -456,6 +459,9 @@ export function stopScript({
     // the path's line for it
     const opening = i === 0 ? say("quizintro", { mode: "scholar" }) : [];
     script[`check-${i + 1}`] = [
+      // the offer, where the reader has chosen no mode yet: the path's
+      // first stop only, then the narrator waits for the choice
+      ...(i === 0 ? say("modeoffer", { unchosen: true }) : []),
       ...(opening.length ? opening : clip("_path/check", { mode: "scholar" })),
       ...clip("_path/check-explorer", { mode: "explorer" }),
     ];

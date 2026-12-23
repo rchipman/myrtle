@@ -4,7 +4,7 @@
 // line; a line is re-voiced only when its words change.
 //
 // What is spoken, per stop: the narration file's lines (content/paths/
-// narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro,
+// narration/<path>.json: welcome, arcIntro, picture, leadIns, quizIntro, modeOffer (the first stop's),
 // explorerRecap, spotlight, reflectStop, handoff, and art: each slide
 // picture's part by its file), plus, read straight from the path so
 // they never drift from the page: the stop's opening paragraph (its recap),
@@ -102,6 +102,11 @@ function ideaDirs() {
   return dirs;
 }
 
+/** What the mode offer says after its path's own first sentence
+ * (narration-quiz-invite-voice): Rob's words, as ModeOffer shows them. */
+const MODE_OFFER_TAIL =
+  "Now we have a challenge for you. If you'd like to earn the gilt stamp in your passport for this stop and every other, take the Scholar's path: a few questions at each idea, to hold on to what you're learning. Answer them right and the gilt is yours, and you can always come back and try again. Or you can simply explore. You'll collect a traveller's stamp at each stop, and we'll track your progress either way. Choose below. You can change it any time in Settings, under Questions.";
+
 /** Every line the path speaks, keyed `<stop>/<part>`, `_path/<part>`, `_idea/<id>`. */
 function lines() {
   const p = read(`content/paths/${pathId}.json`);
@@ -153,6 +158,10 @@ function lines() {
       add(`${s.id}/lead-in-${slug(ref)}`, t);
     for (const part of ["quizIntro", "explorerRecap"])
       add(`${s.id}/${slug(part)}`, say[part]);
+    // the path's first stop offers the mode at its first checkpoint: its
+    // own first sentence, then the shared offer
+    if (s.id === p.sessions[0]?.id && say.modeOffer)
+      add(`${s.id}/modeoffer`, `${say.modeOffer} ${MODE_OFFER_TAIL}`);
     // See it's caption, as written, and the narrator's own words on the
     // spotlight (path-narration-every-slide)
     add(`${s.id}/see-it`, s.seeIt?.caption);
