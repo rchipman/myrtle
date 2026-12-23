@@ -27,6 +27,7 @@ import { MusicNote } from "@/components/bible/music-note";
 import type { BoardSound } from "./board-sound";
 import * as soundCtl from "@/lib/sound/controller";
 import { useProgress } from "@/lib/progress/hooks";
+import { modeUnset } from "@/lib/progress/checkpoints";
 import { readerMode } from "@/lib/progress/rules";
 import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
@@ -127,6 +128,9 @@ export function StopNarrator({
 }) {
   const progress = useProgress();
   const scholar = !!progress && readerMode(progress) === "scholar";
+  // no mode chosen yet: the first checkpoint offers the choice, and the
+  // narration waits there for it rather than playing past (quiz-invite)
+  const unchosen = !!progress && modeUnset(progress);
   // arriving from the stop before, by itself: no welcome back
   // (set on arrival, so the server's page and the first render agree)
   const [onward, setOnward] = useState(false);
@@ -165,6 +169,9 @@ export function StopNarrator({
           ((!p.options || ask) &&
             (!p.welcome || !onward) &&
             (!p.mode || p.mode === (scholar ? "scholar" : "explorer")) &&
+            // the Explorer's line is for one who chose to explore, not
+            // one still to be offered the choice
+            !(unchosen && p.mode === "explorer") &&
             // the opening's picture as shown: its sketch, or its painting
             // with AI art off (slide-art-narration)
             (!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&
@@ -389,6 +396,7 @@ export function StopNarrator({
     // (path-narration-every-slide)
     if (
       (scholar && id.startsWith("check-") && flow?.wait) ||
+      (unchosen && id.startsWith("check-")) ||
       (id === "review" && (flow?.wait || flow?.more))
     ) {
       setPlaying(false);

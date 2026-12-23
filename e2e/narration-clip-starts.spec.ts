@@ -1,3 +1,4 @@
+import { chooseMode } from "./choose-mode";
 import { expect, test, type Browser } from "@playwright/test";
 import { readFileSync } from "node:fs";
 
@@ -66,6 +67,7 @@ for (const name of ["chromium", "webkit"] as const) {
     try {
       const page = await browser.newPage({ baseURL });
       await page.setViewportSize({ width: 1280, height: 900 });
+      await chooseMode(page, "scholar");
       await page.addInitScript((rate) => {
         const log: Event[] = [];
         (window as unknown as { __log: Event[] }).__log = log;

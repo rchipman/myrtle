@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { chooseMode } from "./choose-mode";
 
 /**
  * Go further is its own part of a Path stop, after the quiz, open to every
@@ -23,6 +24,7 @@ for (const width of [390, 1280]) {
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
+    await chooseMode(page, "scholar");
     await page.goto("/path/ruth-chooses#check-1");
     await answer(page, [2, 0, 2]); // all wrong
     await expect(page.getByText(/right\. Get every one right/)).toBeVisible();

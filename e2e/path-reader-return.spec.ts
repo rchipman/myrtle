@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { chooseMode } from "./choose-mode";
 
 /**
  * Path, reader, back: the Go further card looks the same when the reader
@@ -9,6 +10,7 @@ import { expect, test } from "@playwright/test";
 test("Go further looks the same after the reader and back", async ({
   page,
 }) => {
+  await chooseMode(page, "scholar");
   await page.goto("/path/ruth-chooses#check-1");
   for (const pick of [0, 2, 1]) {
     await page

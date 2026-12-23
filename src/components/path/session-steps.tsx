@@ -34,6 +34,7 @@ import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { stopFinishedKey } from "@/lib/progress/path";
+import { stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
@@ -161,8 +162,11 @@ export function SessionSteps({
     );
   const steps = useMemo(
     () =>
-      skipped ? allSteps.filter((s) => !skipped.includes(s.id)) : allSteps,
-    [allSteps, skipped],
+      stepsForMode(
+        skipped ? allSteps.filter((s) => !skipped.includes(s.id)) : allSteps,
+        progress,
+      ),
+    [allSteps, skipped, progress],
   );
   const reviewShown = steps.some((s) => s.id === "review");
   const following = useFollowAlong();

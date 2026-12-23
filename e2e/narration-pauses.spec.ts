@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { chooseMode } from "./choose-mode";
 
 /**
  * A narrated stop breathes (path-narration-pauses): between one clip and
@@ -15,6 +16,7 @@ type Log = Array<[kind: "play" | "end", at: number, file: string]>;
 
 test("a breath between the narrator's clips, 390", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 900 });
+  await chooseMode(page, "scholar");
   await page.addInitScript(() => {
     const log: Log = [];
     (window as unknown as { __log: Log }).__log = log;
@@ -56,10 +58,11 @@ test("a breath between the narrator's clips, 390", async ({ page }) => {
   expect(gap).toBeLessThan(1200);
 });
 
-test("an Explorer is read on through a checkpoint not yet answered", async ({
+test("an Explorer is read on, the stop leaving its checkpoint out", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
+  await chooseMode(page, "explorer");
   await page.addInitScript(() => {
     const heard: string[] = [];
     (window as unknown as { __heard: string[] }).__heard = heard;
@@ -77,7 +80,7 @@ test("an Explorer is read on through a checkpoint not yet answered", async ({
   await page.goto("/path/in-the-beginning#read-1");
   await page.waitForTimeout(1500);
   await page.locator('[data-listen] button[aria-label="Play"]').click();
-  // the second idea's clip: past Check 1 without a tap
+  // the second idea's clip: an Explorer has no Check 1 to wait at
   await expect
     .poll(
       () =>

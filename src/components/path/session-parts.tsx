@@ -36,7 +36,13 @@ import {
   useToday,
 } from "@/lib/progress/hooks";
 import { dueQuestionKeys, questionKey } from "@/lib/progress/rules";
-import { markSeen, recordView, saveReflection } from "@/lib/progress/store";
+import {
+  markSeen,
+  recordView,
+  saveReflection,
+  setMode,
+} from "@/lib/progress/store";
+import { modeUnset } from "@/lib/progress/checkpoints";
 import { usePath, usePathProgress } from "./path-context";
 import { useReviewShown } from "./session-steps";
 
@@ -151,6 +157,7 @@ export function IdeaCheckpoint({
   ideaHref: string;
 }) {
   const [fixed] = useState(items);
+  const progress = useProgress();
   // A card earned on an earlier visit skips the quiz: the step opens on Go
   // further, with the quiz a tap away (Rob, 2026-12-13). Decided once, when
   // the reader's records are in, so earning it here still plays the moment.
@@ -162,6 +169,8 @@ export function IdeaCheckpoint({
   if (returning === null && p)
     setReturning(!!stepOf(p, session)?.collected.includes(idea));
   if (returning === null) return null;
+  // no mode chosen yet: the first questions a reader meets offer the choice
+  if (progress && modeUnset(progress)) return <ModeOffer />;
   if (returning)
     return (
       <CheckpointDone
@@ -193,6 +202,41 @@ export function IdeaCheckpoint({
         />
       )}
     />
+  );
+}
+
+/**
+ * The first checkpoint a reader meets with no mode chosen (Rob, 2026-12-22):
+ * the choice between answering for the gilt stamp (Scholar) and simply
+ * exploring (Explorer), made once and kept; Settings, Questions changes it.
+ * The words are Rob's, shortened; the narrator waits here for the choice.
+ */
+function ModeOffer() {
+  return (
+    <section data-mode-offer className="mx-auto max-w-prose text-pretty">
+      <p className="type-ui-label text-ink-muted">A challenge for you</p>
+      <p className="mt-(--space-3) font-reading text-lg leading-relaxed">
+        If you&rsquo;d like to earn the gilt stamp in your passport for this
+        stop and every other, take the Scholar&rsquo;s path: a few questions at
+        each idea, to hold on to what you&rsquo;re learning. Answer them right
+        and the gilt is yours; you can always come back and try again.
+      </p>
+      <p className="mt-(--space-3) font-reading text-lg leading-relaxed">
+        Or you can simply explore. You&rsquo;ll collect a traveller&rsquo;s
+        stamp at each stop, and we&rsquo;ll track your progress either way.
+      </p>
+      <div className="mt-(--space-5) flex flex-wrap gap-(--space-3)">
+        <Button onClick={() => setMode("scholar")}>
+          Take the Scholar&rsquo;s path
+        </Button>
+        <Button variant="secondary" onClick={() => setMode("explorer")}>
+          Just explore
+        </Button>
+      </div>
+      <p className="mt-(--space-3) type-ui-caption text-ink-muted">
+        You can change this in Settings, under Questions.
+      </p>
+    </section>
   );
 }
 
