@@ -327,8 +327,10 @@ describe("follow along targets (path-narration-follow-along)", () => {
           last: false,
           ideas: [],
         })?.where ?? [];
+      // the paragraph's own clip (its lead-in shares its block)
       const world = where.findIndex(
-        (p) => p.kind === "clip" && p.at === "world",
+        (p) =>
+          p.kind === "clip" && p.at === "world" && !/aside-world/.test(p.src),
       );
       if (world < 0) continue;
       // the line before it, past the breath between them
@@ -336,7 +338,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
       expect(lead?.kind === "clip" && lead.src).toMatch(
         /aside-world-\d\.mp3\?v=\w+$/,
       );
-      expect(lead).toMatchObject({ caption: true });
+      // on the world's block, so the deck holds its slide while it is said
+      // (narration-world-slide-skips)
+      expect(lead).toMatchObject({ caption: true, at: "world" });
       const src = lead?.kind === "clip" ? lead.src : "";
       expect(src).not.toBe(before);
       before = src;

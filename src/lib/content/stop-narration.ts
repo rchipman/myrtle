@@ -322,7 +322,13 @@ export function stopScript({
       (k) => m[k]?.text,
       place,
     );
-    return (key ? [...clip(key), ...parts] : parts).map(asideOf);
+    // the lead-in sits on the block it leads into, so the deck holds that
+    // slide while it is said instead of turning by the clock
+    // (narration-world-slide-skips)
+    const on = parts.find((p) => p.kind === "clip")?.at;
+    return (key ? [...clip(key, on ? { at: on } : {}), ...parts] : parts).map(
+      asideOf,
+    );
   };
 
   // each slide picture's part (slide-art-narration): said once a stop, just
