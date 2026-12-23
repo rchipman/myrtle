@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { unrespell } from "@/lib/pronounce";
 import { alignWords, litAt, litKey, SHOWN_WORD, wordAt } from "./path-follow";
 import type { NarrationPart } from "@/lib/content/stop-narration";
 
@@ -213,13 +214,13 @@ describe("an idea's title, lit as its clip says it (narration-title-word-light)"
   it.each(keys)("%s: every title word maps to the title, in order", (key) => {
     const { title, body } = idea(key.slice("_idea/".length));
     const { text } = manifest[key];
-    expect(text.startsWith(title)).toBe(true);
+    expect(unrespell(text).startsWith(title)).toBe(true);
     const said = timings[key].map(([from, to]) => text.slice(from, to));
     const heading = words(title);
     const map = alignWords(said, [...heading, ...words(body.join(" "))]);
     // the title is the clip's first words: each lights its own word in the
     // h3, then the body begins where the title ends, none skipped between
-    const titled = timings[key].filter(([from]) => from < title.length);
+    const titled = timings[key].slice(0, heading.length);
     expect(map.slice(0, titled.length)).toEqual(heading.map((_, i) => i));
     expect(map[titled.length]).toBe(heading.length);
   });

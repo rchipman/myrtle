@@ -10,6 +10,7 @@
  * reader's Listen and read along lights it.
  */
 import type { NarrationPart, Said, Timed } from "@/lib/content/stop-narration";
+import { unrespell } from "@/lib/pronounce";
 
 export type Lit = {
   at: Said;
@@ -84,7 +85,7 @@ export const plain = (w: string) =>
  * page's words light when the text itself reaches them.
  */
 export function alignWords(said: readonly string[], shown: readonly string[]) {
-  const a = said.map(plain);
+  const a = said.map((w) => plain(unrespell(w)));
   const b = shown.map(plain);
   const n = a.length;
   const m = b.length;

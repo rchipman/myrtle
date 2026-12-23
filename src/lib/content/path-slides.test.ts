@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { unrespell } from "@/lib/pronounce";
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
@@ -119,7 +120,8 @@ describe(
         const caption = see?.caption;
         if (!caption) continue;
         seen++;
-        if (clips[`${s.id}/see-it`]?.text !== caption) off.push(s.id);
+        if (unrespell(clips[`${s.id}/see-it`]?.text ?? "") !== caption)
+          off.push(s.id);
         // a lead-in is full sentences naming the place the chip names
         const name = see.place
           ? (

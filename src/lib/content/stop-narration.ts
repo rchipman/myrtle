@@ -50,6 +50,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseRef, type Range } from "@/lib/bible/reference";
 import { bookIndex } from "@/lib/bible/books";
+import { unrespellClip } from "@/lib/pronounce";
 import { quoteListen } from "./quote-listen";
 import { chapterAudio } from "./chapter-audio";
 import type { SlidePicture } from "./slide-pictures";
@@ -279,15 +280,17 @@ export function stopScript({
       caption || (extra.at && !extra.at.startsWith("verse:"))
         ? timed?.[key]
         : undefined;
+    // the page's spelling of a name the narrator was given a respelling for
+    const said = unrespellClip(c?.text ?? "", words);
     return c
       ? [
           {
             kind: "clip",
             src: `${c.src}?v=${c.hash}`,
             ms: c.ms,
-            text: c.text,
+            text: said.text,
             ...extra,
-            ...(words?.length && { words }),
+            ...(said.words?.length && { words: said.words }),
             ...(caption && { caption: true as const }),
           },
         ]
