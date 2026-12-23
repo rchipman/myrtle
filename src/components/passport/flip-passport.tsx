@@ -882,7 +882,7 @@ function ArcPage({
                   drawing={x.drawing ?? "uz"}
                   frame={FRAME_OF[x.id] ?? x.frame}
                   ink={arc.ink}
-                  state={x.gilt ? "gilt" : x.got ? "plain" : "empty"}
+                  state={!x.got ? "empty" : x.gilt ? "gilt" : "plain"}
                   size={fit.size}
                 />
               </Inking>
@@ -896,7 +896,7 @@ function ArcPage({
                   drawing={y.drawing ?? "uz"}
                   frame={FRAME_OF[y.id] ?? y.frame}
                   ink={arc.ink}
-                  state={y.gilt ? "gilt" : y.got ? "plain" : "empty"}
+                  state={!y.got ? "empty" : y.gilt ? "gilt" : "plain"}
                   size={Math.round(fit.size * 0.72)}
                 />
               </Inking>

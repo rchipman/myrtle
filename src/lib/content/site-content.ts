@@ -677,7 +677,13 @@ function makeJourneyCatalog(): Catalog {
       sessions: visibleSessions(p, isVisible).flatMap((s) => {
         const here = s.ideas.filter((id) => ideas.has(id));
         return here.length
-          ? [{ ideas: here, cards: here.filter((id) => cards.has(id)) }]
+          ? [
+              {
+                id: s.id,
+                ideas: here,
+                cards: here.filter((id) => cards.has(id)),
+              },
+            ]
           : [];
       }),
     }));

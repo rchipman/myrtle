@@ -40,6 +40,8 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
       finished: !!p?.finished,
       // a Scholar's seal, once the path test is passed
       tier: state ? pathTestStanding(state, path).tier : null,
+      // only a gilt passport opens the test
+      open: state ? pathTestStanding(state, path).open : false,
       completed: p?.completed ?? 0,
       total: p?.total ?? path.sessions.length,
       // side stops stamp only when walked; never needed for the rest
@@ -97,7 +99,7 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
           // a way in from here, started or not (Rob, 2026-12-12: "there needs
           // to be a way for the user to start the paths as well")
           // a Scholar's full passport waits on its test for the seal
-          const toTest = scholar && s.finished && !s.tier;
+          const toTest = scholar && s.open && !s.tier;
           const cta = toTest
             ? "Take the test"
             : s.finished

@@ -794,7 +794,7 @@ export function Stamp({
           <defs>
             <linearGradient id={`${uid}-gilt`} x1="0" y1="0" x2="1" y2="1">
               {GILT_STOPS.map((c, i) => (
-                <stop key={c} offset={i / 2} stopColor={c} />
+                <stop key={i} offset={i / 2} stopColor={c} />
               ))}
             </linearGradient>
           </defs>

@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { pathsDone } from "./rules";
 import { EMPTY_PROGRESS, type ProgressState } from "./model";
 import {
   pathProgress,
@@ -336,6 +337,32 @@ describe("side stops", () => {
       id: "detour",
       n: 1,
       complete: true,
+    });
+  });
+
+  it("the path award counts an ink-stamped stop too", () => {
+    const catalog = {
+      books: [],
+      paths: [
+        {
+          id: "whole-story",
+          sessions: PATH.sessions.map((x) => ({
+            id: x.id,
+            ideas: x.ideas,
+            cards: x.cards.map((c) => c.idea),
+          })),
+        },
+      ],
+    };
+    const s = state({
+      seen: {
+        [stopFinishedKey("whole-story", "one")]: 1,
+        [stopFinishedKey("whole-story", "two")]: 2,
+      },
+    });
+    expect(pathsDone(s, catalog).get("whole-story")).toEqual({
+      done: 2,
+      total: 2,
     });
   });
 });

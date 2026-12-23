@@ -120,7 +120,7 @@ export type CatalogDive = { id: string; quiz: string; questions: string[] };
 /** A path, for its award: each session's ideas, and the ids of those with a card. */
 export type CatalogPath = {
   id: string;
-  sessions: Array<{ ideas: string[]; cards: string[] }>;
+  sessions: Array<{ id?: string; ideas: string[]; cards: string[] }>;
 };
 export type Catalog = {
   books: CatalogBook[];
@@ -849,8 +849,8 @@ export function awardProgress(
 }
 
 /**
- * Sessions complete on each path: every idea read and every card collected,
- * the same rule as lib/progress/path.ts.
+ * Sessions complete on each path: stamped in ink, as lib/progress/path.ts has
+ * it (reached Reflect, or every idea read and every card collected).
  */
 export function pathsDone(
   state: ProgressState,
@@ -868,8 +868,10 @@ export function pathsDone(
       {
         done: p.sessions.filter(
           (s) =>
-            s.ideas.every((id) => read.has(id)) &&
-            s.cards.every((id) => got.has(id)),
+            (s.id !== undefined &&
+              Object.hasOwn(state.seen, `stop:${p.id}:${s.id}`)) ||
+            (s.ideas.every((id) => read.has(id)) &&
+              s.cards.every((id) => got.has(id))),
         ).length,
         total: p.sessions.length,
       },
