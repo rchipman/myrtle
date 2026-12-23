@@ -172,3 +172,20 @@ describe("passportWon", () => {
     expect(passportWon(true, "silver")).toBe("silver");
   });
 });
+
+describe("the path test needs a gilt passport (passport-two-stamps)", () => {
+  const scholar = { mode: { mode: "scholar" as const, at: 1 } };
+  const inked = {
+    ...EMPTY_PROGRESS,
+    ...scholar,
+    seen: Object.fromEntries(
+      PATH.sessions.map((s) => [`stop:${PATH.id}:${s.id}`, 5]),
+    ),
+  } as ProgressState;
+  it("a finished passport of ink stamps does not open it", () => {
+    const s = pathTestStanding(inked, PATH);
+    expect(s.finished).toBe(true);
+    expect(s.gilded).toBe(false);
+    expect(s.open).toBe(false);
+  });
+});

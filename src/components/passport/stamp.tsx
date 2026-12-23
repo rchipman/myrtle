@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { INK, PAPER } from "./ink";
+import { METAL } from "@/lib/tiers";
+import { GILT_LIGHT, INK, PAPER, PLAIN_INK } from "./ink";
 
 /**
  * Mock (Rob, 2026-12-11): every path gets a passport, every step its own
@@ -441,7 +442,17 @@ export const DRAWINGS: Record<string, Drawing> = {
 
 export type Frame =
   "circle" | "dashed" | "rings" | "seal" | "diamond" | "square";
-export type State = "inked" | "ghost" | "empty";
+/**
+ * "inked" is the stamp in its own colour (the awards' and the visas' look).
+ * A stop's two finishes of one stamp (passport-two-stamps): "plain", the
+ * Explorer's, one dark ink for finishing the stop; "gilt", the Scholar's,
+ * the stamp's own colour with gilt laid under its frame, for answering its
+ * questions.
+ */
+export type State = "inked" | "plain" | "gilt" | "ghost" | "empty";
+
+/** The gilt: the awards' gold metal (METAL, tiers.ts), lighter at the ends. */
+const GILT_STOPS = [GILT_LIGHT, METAL.gold.metal, GILT_LIGHT];
 
 export { INK, PAPER };
 
@@ -557,7 +568,9 @@ export function Stamp({
   // its angle; never quite straight, like a hand stamp
   const lean = (h >>> 3) % 24;
   const tilt = state === "empty" ? 0 : lean < 12 ? -3 - lean : lean - 9;
-  const color = state === "ghost" ? "#b3ab9c" : ink;
+  const printed = state === "inked" || state === "plain" || state === "gilt";
+  const color =
+    state === "ghost" ? "#b3ab9c" : state === "plain" ? PLAIN_INK : ink;
   const round =
     frame === "circle" ||
     frame === "dashed" ||
@@ -775,7 +788,29 @@ export function Stamp({
         opacity: state === "ghost" ? 0.6 : 1,
       }}
     >
-      {state === "inked" && <InkTransfer id={`${uid}-ink`} seed={h} />}
+      {printed && <InkTransfer id={`${uid}-ink`} seed={h} />}
+      {state === "gilt" && (
+        <>
+          <defs>
+            <linearGradient id={`${uid}-gilt`} x1="0" y1="0" x2="1" y2="1">
+              {GILT_STOPS.map((c, i) => (
+                <stop key={c} offset={i / 2} stopColor={c} />
+              ))}
+            </linearGradient>
+          </defs>
+          {/* the gilt, a wider line under the frame, so the colour keeps its edge */}
+          <g
+            fill="none"
+            stroke={`url(#${uid}-gilt)`}
+            strokeWidth={4.6}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            data-gilt
+          >
+            {rings}
+          </g>
+        </>
+      )}
       <g
         fill="none"
         stroke={color}
@@ -783,7 +818,7 @@ export function Stamp({
         strokeLinecap="round"
         strokeLinejoin="round"
         style={{ color }}
-        filter={state === "inked" ? `url(#${uid}-ink)` : undefined}
+        filter={printed ? `url(#${uid}-ink)` : undefined}
       >
         {rings}
         {words}

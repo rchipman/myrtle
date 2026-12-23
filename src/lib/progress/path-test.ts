@@ -2,8 +2,9 @@
  * The path test and the passport's seal (Rob, 2026-12-13), the book test's
  * twin (chapters.ts):
  *
- *  - Only a Scholar sits it, and it opens once the passport is full (every
- *    step stamped). An Explorer's passport keeps its stamp.
+ *  - Only a Scholar sits it, and it opens once the passport is gilt (every
+ *    step's gilt stamp, earned by answering its questions). An Explorer's
+ *    passport of ink stamps is a finished journey with no test.
  *  - A sitting draws afresh from the cards along the path, about two per
  *    step (5 to 25), spread from the first step to the last. It is kept as
  *    a milestone "pathtest:<path>" whose shown and missed are the cards'
@@ -79,8 +80,10 @@ export function bestPathTest(state: ProgressState, path: string) {
 
 export type PathTestStanding = {
   scholar: boolean;
-  /** Every step stamped. */
+  /** Every step stamped in ink. */
   finished: boolean;
+  /** Every step gilt: its questions answered. */
+  gilded: boolean;
   /** The path's card questions, answered inside the path. */
   questions: { answered: number; right: number; total: number };
   /** A Scholar with a full passport: the test is open. */
@@ -95,7 +98,8 @@ export function pathTestStanding(
   path: PathInfo,
 ): PathTestStanding {
   const scholar = readerMode(state) === "scholar";
-  const finished = pathProgress(state, path).finished;
+  const walked = pathProgress(state, path);
+  const { finished, gilded } = walked;
   const latest = latestAnswers(sessionSide(state).answers);
   let answered = 0;
   let right = 0;
@@ -113,11 +117,12 @@ export function pathTestStanding(
   return {
     scholar,
     finished,
+    gilded,
     questions: { answered, right, total },
-    open: scholar && finished && total > 0,
+    open: scholar && gilded && total > 0,
     best,
     tier:
-      scholar && finished && best && total > 0
+      scholar && gilded && best && total > 0
         ? tierFor(right / total, best.share)
         : null,
   };

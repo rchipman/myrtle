@@ -95,7 +95,7 @@ export function ReadyForYou({
       title: `${/^the /i.test(p.title) ? "" : "The "}${p.title} test`,
       detail: s.best
         ? `Best so far ${pct(s.best.share)}; a good score seals your passport`
-        : "Your passport is full: the Scholar's test is open",
+        : "Every stop is gilt: the Scholar's test is open",
     });
   }
 

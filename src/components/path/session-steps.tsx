@@ -33,6 +33,8 @@ import {
 import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
+import { stopFinishedKey } from "@/lib/progress/path";
+import { markSeen } from "@/lib/progress/store";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { NarrationOptionsPanel } from "./narration-options-panel";
@@ -328,6 +330,14 @@ export function SessionSteps({
     counted.current = true;
     count("path_step_done", { path: path.id, step: session });
   }, [index, total, path, session]);
+
+  // Reaching Reflect finishes the stop: its ink stamp, whichever mode the
+  // reader is in, with nothing to tap (passport-two-stamps).
+  const atReflect = steps[index]?.id === "reflect";
+  useEffect(() => {
+    if (atReflect && path && session)
+      markSeen([stopFinishedKey(path.id, session)]);
+  }, [atReflect, path, session]);
 
   const turn = (dir: 1 | -1) => sendFlow(sections.current[index], dir);
   const moreInside = !!flow?.more;

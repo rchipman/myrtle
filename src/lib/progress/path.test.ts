@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { EMPTY_PROGRESS, type ProgressState } from "./model";
 import {
   pathProgress,
+  stopFinishedKey,
   sessionForIdea,
   sessionStatus,
   visibleSessions,
@@ -174,9 +175,90 @@ describe("Explorer cards on a path", () => {
   it("count while the reader explores", () => {
     expect(pathProgress(s, PATH).sessions[1].complete).toBe(true);
   });
-  it("don't count for a Scholar, whose path asks for the questions", () => {
+  it("keep their ink stamp for a Scholar, who still has the gilt to earn", () => {
     const scholar = { ...s, mode: { mode: "scholar" as const, at: clock++ } };
-    expect(pathProgress(scholar, PATH).sessions[1].complete).toBe(false);
+    const two = pathProgress(scholar, PATH).sessions[1];
+    expect(two.complete).toBe(true);
+    expect(two.gilt).toBe(false);
+  });
+});
+
+// passport-two-stamps: ink for finishing a stop, gilt for answering it.
+describe("two stamps per stop", () => {
+  const finished = (...ids: string[]) => ({
+    seen: Object.fromEntries(
+      ids.map((id) => [stopFinishedKey("whole-story", id), clock++]),
+    ),
+  });
+  const explorer = (over = {}) => state(over);
+  const scholar = (over = {}) =>
+    state({ mode: { mode: "scholar" as const, at: clock++ }, ...over });
+
+  it("an Explorer who finishes a stop has its ink stamp with nothing to tap", () => {
+    const one = pathProgress(explorer(finished("one")), PATH).sessions[0];
+    expect(one.complete).toBe(true);
+    expect(one.gilt).toBe(false);
+    expect(one.started).toBe(true);
+  });
+
+  it("a Scholar who only finishes has the ink stamp, not the gilt", () => {
+    const one = pathProgress(scholar(finished("one")), PATH).sessions[0];
+    expect(one.complete).toBe(true);
+    expect(one.gilt).toBe(false);
+  });
+
+  it("answering a stop's questions gilds it, over the ink if it was there", () => {
+    const a = finish("a");
+    const b = finish("b");
+    const answered = {
+      reads: [...a.reads, ...b.reads],
+      answers: [...a.answers, ...b.answers],
+    };
+    const ink = pathProgress(scholar(finished("one")), PATH).sessions[0];
+    expect([ink.complete, ink.gilt]).toEqual([true, false]);
+    const both = pathProgress(
+      scholar({ ...answered, ...finished("one") }),
+      PATH,
+    ).sessions[0];
+    expect([both.complete, both.gilt]).toEqual([true, true]);
+    // an Explorer who comes back and answers earns the same gilt
+    const back = pathProgress(
+      explorer({ ...answered, ...finished("one") }),
+      PATH,
+    ).sessions[0];
+    expect([back.complete, back.gilt]).toEqual([true, true]);
+  });
+
+  it("a stop with no card is gilt as soon as it is inked", () => {
+    const bare = { ...PATH, sessions: [{ ...PATH.sessions[1], cards: [] }] };
+    const none = pathProgress(explorer(), bare).sessions[0];
+    expect([none.complete, none.gilt]).toEqual([false, false]);
+    const done = pathProgress(explorer(finished("two")), bare).sessions[0];
+    expect([done.complete, done.gilt]).toEqual([true, true]);
+  });
+
+  it("the path is finished with ink, gilded only when every stop is gilt", () => {
+    const ink = pathProgress(explorer(finished("one", "two")), PATH);
+    expect(ink.finished).toBe(true);
+    expect(ink.gilded).toBe(false);
+    expect(ink.percent).toBe(100);
+    const parts = ["a", "b", "c"].map(finish);
+    const gilt = pathProgress(
+      scholar({
+        reads: [...parts.flatMap((p) => p.reads), read("d")],
+        answers: parts.flatMap((p) => p.answers),
+      }),
+      PATH,
+    );
+    expect(gilt.finished).toBe(true);
+    expect(gilt.gilded).toBe(true);
+  });
+
+  it("a stop finished on another path's name is not stamped here", () => {
+    const other = { seen: { [stopFinishedKey("exodus", "one")]: clock++ } };
+    expect(pathProgress(explorer(other), PATH).sessions[0].complete).toBe(
+      false,
+    );
   });
 });
 

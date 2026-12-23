@@ -467,10 +467,16 @@ const PARTS: Record<string, Arc[]> = {
  */
 export function passportArcs(
   id: string,
-  steps: { id: string; complete: boolean }[],
-  sides: { id: string; after: string; complete: boolean }[] = [],
+  steps: { id: string; complete: boolean; gilt?: boolean }[],
+  sides: {
+    id: string;
+    after: string;
+    complete: boolean;
+    gilt?: boolean;
+  }[] = [],
 ): Arc[] | null {
   const done = new Set(steps.filter((s) => s.complete).map((s) => s.id));
+  const gilt = new Set(steps.filter((s) => s.gilt).map((s) => s.id));
   if (id === "whole-story") {
     let i = 0;
     return ARCS.map((a) => ({
@@ -481,7 +487,12 @@ export function passportArcs(
         return {
           ...x,
           got: done.has(step),
-          side: x.side?.map((y, k) => ({ ...y, got: !!off[k]?.complete })),
+          gilt: gilt.has(step),
+          side: x.side?.map((y, k) => ({
+            ...y,
+            got: !!off[k]?.complete,
+            gilt: !!off[k]?.gilt,
+          })),
         };
       }),
     }));
@@ -490,7 +501,11 @@ export function passportArcs(
   if (!parts) return null;
   return parts.map((a) => ({
     ...a,
-    stops: a.stops.map((x) => ({ ...x, got: done.has(x.id) })),
+    stops: a.stops.map((x) => ({
+      ...x,
+      got: done.has(x.id),
+      gilt: gilt.has(x.id),
+    })),
   }));
 }
 

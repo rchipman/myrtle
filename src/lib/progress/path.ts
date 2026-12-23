@@ -5,12 +5,18 @@
  * and the Bible's chapters (Rob, 2026-12-06). The card shelf is shared.
  *
  * The rules (recorded in docs/DECISIONS.md):
- *  - A session is complete when every idea in it has a read record and every
- *    idea's card is collected (collectedCards: every question of the idea's
- *    quiz has a right latest answer, never taken away once held; or, while
- *    the reader explores, taken as an Explorer card). An idea without a card
- *    only needs reading. A card won by its questions inside a session
- *    counts as that idea read (an Explorer's taken card does not).
+ *  - A session carries two stamps, two finishes of one stamp (Rob,
+ *    2026-12-22). The ink stamp, a traveller's, is given for finishing the
+ *    stop: reaching its Reflect (a `stop:<path>:<session>` mark in `seen`),
+ *    or, as before, every idea read and every card collected, an Explorer's
+ *    taken card too. The gilt stamp, a Scholar's, is laid over the ink one
+ *    when every idea is read and every card is won by its questions
+ *    (collectedCards: every question of the idea's quiz has a right latest
+ *    answer, never taken away once held). A stop with no card needs nothing
+ *    more for the gilt than the ink. A session is complete when it has its
+ *    ink; only a path whose every stop is gilt is `gilded`, and opens the
+ *    path test. A card won by its questions inside a session counts as that
+ *    idea read (an Explorer's taken card does not).
  *  - The current session is the first one not complete. When every session
  *    is complete the path is finished and there is no current session.
  *  - The percentage counts steps: one per idea read and one per card
@@ -27,6 +33,10 @@ import type { Status } from "@/lib/content/schema";
 import { collectedCards } from "./milestones";
 import { sessionSide, type ProgressState } from "./model";
 import { latestAnswers, questionKey, readerMode, type Catalog } from "./rules";
+
+/** The mark that a reader reached a stop's Reflect: its ink stamp. */
+export const stopFinishedKey = (path: string, session: string) =>
+  `stop:${path}:${session}`;
 
 /** What the path rules need about one session: ids, plus what the UI shows. */
 export type PathSessionInfo = {
@@ -85,7 +95,10 @@ export type SessionProgress = {
   questionsLeft: number;
   /** Ideas not read yet. */
   toRead: string[];
+  /** Stamped: the ink stamp is on (finished, or its cards taken). */
   complete: boolean;
+  /** The gilt stamp is on: its questions answered (or nothing to answer). */
+  gilt: boolean;
   /** Something was done here (a read or a collected card). */
   started: boolean;
 };
@@ -102,6 +115,8 @@ export type PathProgress = {
   /** Steps done (ideas read + cards collected) as a share of all steps, 0–100, rounded down. */
   percent: number;
   finished: boolean;
+  /** Every stop of the road is gilt: the path test is open to a Scholar. */
+  gilded: boolean;
   /** Anything on the path done at all. */
   started: boolean;
 };
@@ -129,6 +144,8 @@ export function pathProgress(
   // An Explorer card counts on the way only while the reader explores:
   // a Scholar's path asks for the questions.
   const scholar = readerMode(state) === "scholar";
+  const finishedMarks = (id: string) =>
+    Object.hasOwn(state.seen, stopFinishedKey(path.id, id));
   const sides = path.sideStops ?? [];
   const cards = collectedCards(
     state,
@@ -137,6 +154,10 @@ export function pathProgress(
   const collected = new Set(
     cards.filter((c) => !(scholar && c.explorer)).map((c) => c.idea),
   );
+  // Answered: won by its questions, never an Explorer's taken card.
+  const answered = new Set(cards.filter((c) => !c.explorer).map((c) => c.idea));
+  // Taken counts toward the ink stamp in either mode (old takes keep theirs).
+  const taken = new Set(cards.map((c) => c.idea));
   // A card won by answering its questions on a stop says the idea was read
   // there, though the read's 20 seconds never counted (passport-wrong-stamp:
   // Miriam's song left unstamped behind a finished Deborah).
@@ -158,9 +179,14 @@ export function pathProgress(
           ).length,
         0,
       );
-    const complete =
-      readHere.length === s.ideas.length &&
-      [...cardIdeas].every((id) => collected.has(id));
+    const readAll = readHere.length === s.ideas.length;
+    const takenAll = readAll && [...cardIdeas].every((id) => taken.has(id));
+    const ink = finishedMarks(s.id) || takenAll;
+    const gilt =
+      cardIdeas.size === 0
+        ? ink
+        : readAll && [...cardIdeas].every((id) => answered.has(id));
+    const complete = ink || gilt;
     return {
       id: s.id,
       n,
@@ -170,7 +196,9 @@ export function pathProgress(
       questionsLeft,
       toRead: s.ideas.filter((id) => !read.has(id)),
       complete,
-      started: readHere.length > 0 || collectedHere.length > 0,
+      gilt,
+      started:
+        readHere.length > 0 || collectedHere.length > 0 || finishedMarks(s.id),
     };
   };
   // The road alone makes the path's steps, share, current and finish.
@@ -178,8 +206,10 @@ export function pathProgress(
   let done = 0;
   const sessions = path.sessions.map((s, i) => {
     const r = row(s, i + 1);
-    steps += s.ideas.length + new Set(s.cards.map((c) => c.idea)).size;
-    done += r.read.length + r.collected.length;
+    const all = s.ideas.length + new Set(s.cards.map((c) => c.idea)).size;
+    steps += all;
+    // A stamped stop is all done, though its reads never reached 20 seconds.
+    done += r.complete ? all : r.read.length + r.collected.length;
     return r;
   });
   const sideStops = sides.map((s) =>
@@ -195,6 +225,7 @@ export function pathProgress(
     total: sessions.length,
     percent: steps ? Math.floor((done / steps) * 100) : 0,
     finished: sessions.length > 0 && current === null,
+    gilded: sessions.length > 0 && sessions.every((x) => x.gilt),
     started: sessions.some((s) => s.started),
   };
 }

@@ -217,8 +217,8 @@ export function PathTest({
     return (
       <Intro title={title}>
         <p>
-          The test opens once every step of the path is stamped in your
-          passport.
+          The test opens once every step of the path has its gilt stamp in your
+          passport: the one you earn by answering that step&rsquo;s questions.
         </p>
         <ButtonLink href={back} className="mt-6">
           Back to {path.title}

@@ -8,6 +8,8 @@ export type Stop = {
   drawing?: keyof typeof DRAWINGS;
   frame?: Frame;
   got?: boolean;
+  /** The gilt stamp over the ink one: the stop's questions answered. */
+  gilt?: boolean;
   side?: Stop[];
 };
 

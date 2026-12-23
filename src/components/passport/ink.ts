@@ -16,3 +16,8 @@ export const INK = {
 } as const;
 
 export const PAPER = "#f6eedd";
+
+/** The plain ink of a traveller's stamp: dark, warm, one colour for every arc. */
+export const PLAIN_INK = `color-mix(in srgb, ${INK.bronze} 45%, black)`;
+/** The light end of a gilt stamp's gold. */
+export const GILT_LIGHT = `color-mix(in srgb, ${METAL.gold.metal} 55%, white)`;

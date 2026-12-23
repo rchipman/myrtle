@@ -6,9 +6,14 @@ import { useRouter as useNextRouter } from "next/navigation";
 import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import type { SessionProgress } from "@/lib/progress/path";
 import { usePathProgress } from "./path-context";
+import { readerMode } from "@/lib/progress/rules";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
-import { useJourney, type JourneyData } from "@/lib/progress/hooks";
+import {
+  useJourney,
+  useProgress,
+  type JourneyData,
+} from "@/lib/progress/hooks";
 import { reducedMotion, startTravel, takeTravel } from "@/lib/path-travel";
 
 export type GoOn = {
@@ -152,16 +157,17 @@ function andList(items: ReactNode[]): ReactNode[] {
 }
 
 /**
- * The words for what a stop still needs before its stamp, or null when it
- * is stamped. The stamp's rule is pathProgress's (each idea read and its
- * card collected); `ideas` are the stop's ideas in deck order, each
+ * The words for what a stop still needs before its gilt stamp (the ink one
+ * is given on reaching Reflect), or null when it is gilt. The rule is
+ * pathProgress's (each idea read and its card won by its questions);
+ * `ideas` are the stop's ideas in deck order, each
  * reached at #read-N, and its card at #check-N.
  */
 export function stampLeft(
-  row: Pick<SessionProgress, "complete" | "toRead" | "collected"> | undefined,
+  row: Pick<SessionProgress, "gilt" | "toRead" | "collected"> | undefined,
   ideas: { id: string; title: string; card: boolean }[],
 ): ReactNode | null {
-  if (!row || row.complete) return null;
+  if (!row || row.gilt) return null;
   const toRead = ideas.flatMap((k, i) =>
     row.toRead.includes(k.id) ? [{ ...k, n: i + 1 }] : [],
   );
@@ -196,7 +202,7 @@ export function stampLeft(
   return (
     <>
       {read}
-      {win} to stamp this stop.
+      {win} to gild this stop&rsquo;s stamp.
     </>
   );
 }
@@ -214,11 +220,14 @@ export function StampLeftLine({
   ideas: { id: string; title: string; card: boolean }[];
 }) {
   const p = usePathProgress();
+  const progress = useProgress();
   const words = stampLeft(
     p?.sessions.find((s) => s.id === session),
     ideas,
   );
-  if (!words) return null;
+  // Only a Scholar is asked for the gilt; an Explorer's ink stamp is whole,
+  // and the invitation to answer comes once, at the path's first questions.
+  if (!words || !progress || readerMode(progress) !== "scholar") return null;
   return (
     <p
       data-stamp-left

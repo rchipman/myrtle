@@ -33,6 +33,7 @@ export function PathCardPassport({
       id: x.id,
       after: x.after,
       complete: !!p?.sideStops.find((y) => y.id === x.id)?.complete,
+      gilt: !!p?.sideStops.find((y) => y.id === x.id)?.gilt,
     })),
   );
   return (
