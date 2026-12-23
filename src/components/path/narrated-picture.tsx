@@ -8,8 +8,13 @@
  * the deck carries on. Pause holds it up; a tap, the close button or Escape
  * closes it and the narrator skips on to the next part. Reduced motion: a
  * plain fade. The picture is kept while it slides away.
+ *
+ * It rises only once the picture being told has loaded (a failed one counts:
+ * its plate and caption rise), and each picture is its own image element, so
+ * the one before it is never seen rising for the next (Rob, 2026-12-22: "when
+ * the picture comes up it's the previous picture briefly").
  */
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Pause, Play, X } from "lucide-react";
 import Image from "@/components/myrtle/media-image";
 import { NarrationCaption, type Caption } from "./narration-caption";
@@ -38,41 +43,48 @@ export function NarratedPicture({
   onClose: () => void;
 }) {
   const box = useRef<HTMLDivElement>(null);
+  // the picture whose file has arrived (or failed): the overlay waits for it
+  const [loaded, setLoaded] = useState<string | null>(null);
+  const up = shown && loaded === src;
   // up: focus moves into it so the deck behind is not driven by the keys;
   // down: focus goes back to where it was
   useEffect(() => {
-    if (!shown) return;
+    if (!up) return;
     const from = document.activeElement as HTMLElement | null;
     box.current?.focus({ preventScroll: true });
     return () => {
       if (from?.isConnected) from.focus({ preventScroll: true });
     };
-  }, [shown]);
+  }, [up]);
   useEffect(() => {
-    if (!shown) return;
+    if (!up) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [shown, onClose]);
+  }, [up, onClose]);
   if (!src) return null;
   return (
     <div
       ref={box}
       tabIndex={-1}
       role="dialog"
-      aria-modal={shown ? "true" : undefined}
+      aria-modal={up ? "true" : undefined}
       aria-label="The picture being described"
       className="narr-art fixed inset-0 z-50 outline-none"
-      data-shown={shown ? "" : undefined}
-      aria-hidden={!shown}
-      inert={!shown}
+      data-shown={up ? "" : undefined}
+      aria-hidden={!up}
+      inert={!up}
       data-narrated-picture
       onClick={onClose}
     >
       <div className="absolute inset-0 cursor-zoom-out">
         <Image
+          key={src}
+          loading="eager"
+          onLoad={() => setLoaded(src)}
+          onError={() => setLoaded(src)}
           src={src}
           alt=""
           fill
@@ -113,7 +125,7 @@ export function NarratedPicture({
       >
         <NarrationCaption
           caption={caption}
-          shown={shown}
+          shown={up}
           playing={playing}
           moved={moved}
           clock={clock}
