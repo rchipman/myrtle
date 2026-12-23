@@ -343,7 +343,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               id: `further-${i + 1}`,
               book: k.book,
               label: ideas.length > 1 ? `Go further ${i + 1}` : "Go further",
-              slide: "Go further",
+              about: k.title,
+              slide: "More to know",
               title: "Go further",
               crumb: `Idea ${i + 1} of ${ideas.length} · Go further`,
               // Read it in Scripture in the footer's centre (Rob, 2026-12-18)

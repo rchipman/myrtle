@@ -43,10 +43,7 @@ test("the parts list has Go further after the quiz, for a reader who skips it, 1
     .locator("ol:visible")
     .filter({ hasText: "Check 1" })
     .first();
-  await expect(list.getByText("Go further 1")).toBeVisible();
-  await list
-    .getByRole("button", { name: "Go further", exact: true })
-    .first()
-    .click();
+  await expect(list.getByText("Go further 1", { exact: false })).toBeVisible();
+  await list.getByRole("button", { name: "More to know" }).first().click();
   await expect(page.getByRole("heading", { name: "Go further" })).toBeVisible();
 });
