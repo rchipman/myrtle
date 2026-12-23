@@ -623,29 +623,26 @@ describe("the invitation into Go further (path-narration-go-further-pause)", () 
       ],
     })!;
 
-  it("comes after the checkpoint, reads at Go further, then waits for Play", () => {
+  it("is its own step after the checkpoint, reads at Go further, then waits for Play", () => {
     const check = script(true)["check-1"];
-    const at = check.findIndex((p) => p.kind === "clip" && p.further);
-    expect(at).toBeGreaterThan(0);
-    // the Scholar's opening of the quiz first, a breath between
-    expect(check.slice(0, at).some((p) => p.kind === "clip")).toBe(true);
-    expect(check[at]).toMatchObject({
+    // the quiz step keeps only the quiz's opening
+    expect(check.some((p) => p.kind === "clip" && p.further)).toBe(false);
+    expect(check.some((p) => p.kind === "clip")).toBe(true);
+    const further = script(true)["further-1"];
+    expect(further[0]).toMatchObject({
       kind: "clip",
       further: "leave-your-country",
       at: "further",
       caption: true,
     });
-    expect(check[at + 1]).toMatchObject({ kind: "pause", wait: true });
-    expect(check.at(-1)).toMatchObject({ kind: "pause", wait: true });
+    expect(further.at(-1)).toMatchObject({ kind: "pause", wait: true });
   });
 
-  it("not for an idea with no Go further, nor one whose invitation isn't voiced", () => {
-    expect(
-      script(false)["check-1"].some((p) => p.kind === "clip" && p.further),
-    ).toBe(false);
+  it("no step for an idea with no Go further, none voiced for one whose invitation isn't", () => {
+    expect(script(false)["further-1"]).toBeUndefined();
     // the second idea has a Go further but no voiced invitation
     expect(
-      script(true)["check-2"].some(
+      script(true)["further-2"].some(
         (p) =>
           (p.kind === "clip" && p.further) || (p.kind === "pause" && p.wait),
       ),

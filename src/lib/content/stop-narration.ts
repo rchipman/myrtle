@@ -14,10 +14,10 @@
  *   the quiz's opening and the player waits for the answers. A checkpoint
  *   without the stop's own opening for the reader's mode (every Explorer's,
  *   the Scholar's after the first) has the path's line for it. Then, where
- *   the idea has a Go further and its invitation is voiced, the narrator
- *   says what the passage holds and waits for Play
- *   (path-narration-go-further-pause); the player says it only while that
- *   Go further is on screen (the card earned).
+ *   the idea has a Go further it is its own step after the quiz, open to
+ *   every reader: where its invitation is voiced, the narrator says what the
+ *   passage holds and waits for Play (path-narration-go-further-pause,
+ *   go-further-for-everyone).
  * - See it: the caption under the place, then the place's verse, when a
  *   lead-in names it.
  * - Spotlight: the narrator's own words on the person, place, theme or fact
@@ -443,21 +443,27 @@ export function stopScript({
     ];
     // the Scholar's opening at the first checkpoint, then the questions
     // wait for answers
-    // then the invitation into Go further, and a stop for the reader
-    const further = k.further
-      ? clip(`_further/${k.id}`, { at: "further", further: k.id })
-      : [];
     // a checkpoint the stop's own opening doesn't open, for either mode:
     // the path's line for it
     const opening = i === 0 ? say("quizintro", { mode: "scholar" }) : [];
     script[`check-${i + 1}`] = [
       ...(opening.length ? opening : clip("_path/check", { mode: "scholar" })),
       ...clip("_path/check-explorer", { mode: "explorer" }),
-      ...further,
-      ...(further.length
-        ? [{ kind: "pause" as const, ms: 0, wait: true as const }]
-        : []),
     ];
+    // Go further is its own step after the quiz, open to every reader: the
+    // invitation into it, and a stop for the reader (go-further-for-everyone)
+    if (k.further) {
+      const further = clip(`_further/${k.id}`, {
+        at: "further",
+        further: k.id,
+      });
+      script[`further-${i + 1}`] = [
+        ...further,
+        ...(further.length
+          ? [{ kind: "pause" as const, ms: 0, wait: true as const }]
+          : []),
+      ];
+    }
   });
   // the spotlight's picture: any the stop's slides haven't told already
   script.spotlight.push(

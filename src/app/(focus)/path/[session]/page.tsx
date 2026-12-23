@@ -26,6 +26,7 @@ import {
   verseView,
 } from "@/components/myrtle/idea-cards";
 import { Fragment, type ReactNode } from "react";
+import { hasFurther } from "@/lib/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
@@ -37,7 +38,6 @@ import {
   SessionCheck,
   CardsWhenReviewSkipped,
   SessionFrame,
-  WhenFurtherOpen,
   type ReviewPoolItem,
 } from "@/components/path/session-parts";
 import { ReadItInScriptureButton } from "@/components/myrtle/read-it-in-scripture";
@@ -313,6 +313,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     if (items.length === 0) return [];
     const prefix = `${session.id}-${k.id}`;
     const { notes, sources } = ideaSources(k, prefix);
+    const hasMore = hasFurther(k);
     return [
       {
         id: `check-${i + 1}`,
@@ -320,17 +321,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         label: ideas.length > 1 ? `Check ${i + 1}` : "Check",
         quiz: true,
         slide: `${items.length} question${items.length === 1 ? "" : "s"}`,
-        // Once the card is earned the step is the idea's Go further
-        // (Rob, 2026-12-13).
+        // the quiz and its result only: Go further is the step after
+        // (go-further-for-everyone)
         title: <CheckpointTitle session={session.id} idea={k.id} />,
         crumb: `Idea ${i + 1} of ${ideas.length} · Checkpoint`,
-        // Read it in Scripture in the footer's centre once Go further is
-        // open, not at the end of its long scroll (Rob, 2026-12-18).
-        foot: k.book === "ruth" && (
-          <WhenFurtherOpen session={session.id} idea={k.id}>
-            <ReadItInScriptureButton refs={k.whereToRead} />
-          </WhenFurtherOpen>
-        ),
         content: (
           <IdeaCheckpoint
             session={session.id}
@@ -338,24 +332,44 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             items={items}
             face={faces.find((f) => f.idea === k.id)}
             ideaHref={`#read-${i + 1}`}
-            further={
-              <IdeaFurther
-                idea={k}
-                idPrefix={prefix}
-                chips={ideaProse(k, `${prefix}-further`, notes)}
-                sources={sources}
-                notes={notes}
-                nested
-                open
-                scriptureReader={k.book === "ruth"}
-                pictures={ideaPictures(k.book, k.id, k.whereToRead).flatMap(
-                  (a) => (a.image ? [a.image] : []),
-                )}
-              />
-            }
           />
         ),
       },
+      // Go further, its own part after the quiz, open to every reader
+      // whether the card is earned or not (Rob, 2026-12-22)
+      ...(hasMore
+        ? [
+            {
+              id: `further-${i + 1}`,
+              book: k.book,
+              label: ideas.length > 1 ? `Go further ${i + 1}` : "Go further",
+              slide: "Go further",
+              title: "Go further",
+              crumb: `Idea ${i + 1} of ${ideas.length} · Go further`,
+              // Read it in Scripture in the footer's centre (Rob, 2026-12-18)
+              foot: k.book === "ruth" && (
+                <ReadItInScriptureButton refs={k.whereToRead} />
+              ),
+              content: (
+                <div data-said="further">
+                  <IdeaFurther
+                    idea={k}
+                    idPrefix={prefix}
+                    chips={ideaProse(k, `${prefix}-further`, notes)}
+                    sources={sources}
+                    notes={notes}
+                    nested
+                    open
+                    scriptureReader={k.book === "ruth"}
+                    pictures={ideaPictures(k.book, k.id, k.whereToRead).flatMap(
+                      (a) => (a.image ? [a.image] : []),
+                    )}
+                  />
+                </div>
+              ),
+            },
+          ]
+        : []),
     ];
   };
 

@@ -53,7 +53,6 @@ import { kept, useOptionsAsk } from "@/lib/narration-options";
 import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import { NarratedPicture } from "./narrated-picture";
 import { voice, voiceIfMade } from "./narrator-voice";
-import { useFurtherOpen } from "./session-parts";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
 import { setWordLight } from "@/lib/word-light";
 
@@ -157,10 +156,6 @@ export function StopNarrator({
   // a reader who has not yet seen the choices is asked, once (narration-options)
   const ask = useOptionsAsk();
 
-  // the invitation into an idea's Go further, and its stop, only while that
-  // Go further is on screen (the card earned): until then the step ends
-  // before it, so nothing says it over the quiz (path-narration-go-further-pause)
-  const furtherOpen = useFurtherOpen().split("\n");
   const partsOf = (i: number) => {
     const all = (script[stepIds[i]] ?? []).filter(
       (p) =>
@@ -176,13 +171,7 @@ export function StopNarrator({
             // what the reader left out (narration-options)
             kept(p, { pictureTalk, asides: asidesOn }))),
     );
-    const hidden = all.findIndex(
-      (p) =>
-        p.kind === "clip" &&
-        !!p.further &&
-        !furtherOpen.includes(`${session}/${p.further}`),
-    );
-    return unbreathed(hidden < 0 ? all : all.slice(0, hidden));
+    return unbreathed(all);
   };
   const parts = partsOf(index);
 
@@ -498,25 +487,6 @@ export function StopNarrator({
     const voiceEl = voiceIfMade();
     if (voiceEl) voiceEl.volume = Math.min(1, voiceLevel);
   }, [voiceLevel]);
-
-  // a Go further gone from the screen while its invitation was said (the
-  // quiz taken again): the voice stops at the step's end, and Play goes on
-  // from there once it is earned again
-  const shownParts = parts.length;
-  const shownBefore = useRef({ index, n: shownParts });
-  useEffect(() => {
-    const was = shownBefore.current;
-    shownBefore.current = { index, n: shownParts };
-    // fewer parts than before in this same step, and the player was among
-    // those gone (a new step's count is no loss)
-    if (was.index !== index || shownParts >= was.n || part < shownParts) return;
-    setPlaying(false);
-    setPart(shownParts);
-    setInto(0);
-    intoRef.current = 0;
-    // only when the parts shown change under it
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [shownParts, index]);
 
   // an idea's cards turn as its clip goes: card k for its share of the step
   const stepDone = lengths[index]

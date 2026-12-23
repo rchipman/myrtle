@@ -345,8 +345,8 @@ function reflectStop(stop: string) {
     : "_path--reflect-stop.mp3";
 }
 
-// A fresh reader has no card earned, so no Go further shows and its
-// invitation is left out: here the cards of the path's first stops are in.
+// Go further is open to every reader, so its invitation is said whether or
+// not the card is earned.
 test("a Go further invitation waits for Play, 1280", async ({ page }) => {
   test.skip(!!only && !only.includes("abrahams-call"));
   test.setTimeout(10 * 60_000);

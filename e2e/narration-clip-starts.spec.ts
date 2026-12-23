@@ -71,7 +71,7 @@ for (const name of ["chromium", "webkit"] as const) {
         (window as unknown as { __log: Event[] }).__log = log;
         const quiet = (el: HTMLMediaElement) => el.src.includes("/audio/beds/");
         const short = (s: string) =>
-          s.startsWith("data:") ? "silence" : s.split("/").pop()!;
+          s.startsWith("data:") ? "silence" : s.split("/").pop()!.split("?")[0];
         // the race made certain: as each timeout fires, every live interval
         // ticks once more straight after it, as a late tick can
         const ticking = new Map<number, () => void>();
@@ -117,6 +117,12 @@ for (const name of ["chromium", "webkit"] as const) {
       }, RATE);
       await page.goto("/path/in-the-beginning#check-1");
       await page.waitForTimeout(1500);
+      await page.locator('[data-listen] button[aria-label="Play"]').click();
+      // Go further after Check 1 waits for Play: press it to go on
+      await expect
+        .poll(() => page.evaluate(() => location.hash), { timeout: 150_000 })
+        .toBe("#further-1");
+      await page.waitForTimeout(1000);
       await page.locator('[data-listen] button[aria-label="Play"]').click();
       // on through Idea 2 to Check 2
       await expect

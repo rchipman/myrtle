@@ -25,6 +25,8 @@ test("Go further looks the same after the reader and back", async ({
     .getByRole("button", { name: /^Close$/ })
     .last()
     .click();
+  // Go further is the part after the quiz (go-further-for-everyone)
+  await page.getByRole("button", { name: /^Continue/ }).click();
   const frame = page.locator(".focus-card").first();
   const heading = page.getByRole("heading", { name: "Go further" });
   await expect(heading).toBeVisible();

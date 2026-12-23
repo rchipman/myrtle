@@ -220,11 +220,12 @@ export function SessionSteps({
       }
     };
     const raf = requestAnimationFrame(settle);
-    const late = window.setTimeout(settle, 150);
+    // a heavier step (Go further's pictures) is anchored later still
+    const late = [150, 450].map((ms) => window.setTimeout(settle, ms));
     window.addEventListener("hashchange", fromHash);
     return () => {
       cancelAnimationFrame(raf);
-      clearTimeout(late);
+      late.forEach(clearTimeout);
       window.removeEventListener("hashchange", fromHash);
     };
   }, [steps, allSteps, skipped]);
@@ -576,7 +577,12 @@ export function SessionSteps({
                   data-step
                   hidden={i !== index}
                   aria-labelledby={`${s.id}-h`}
-                  className={cn("step-in", index === 0 && "pt-(--space-4)")}
+                  // scroll-mt: a #step anchor lands on the card's top, not 20px past it
+                  // (the header above the steps), so Go further, a long step, keeps its place
+                  className={cn(
+                    "step-in scroll-mt-5",
+                    index === 0 && "pt-(--space-4)",
+                  )}
                 >
                   <h2
                     id={`${s.id}-h`}

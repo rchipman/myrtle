@@ -16,7 +16,6 @@ import {
   useEffect,
   useId,
   useState,
-  useSyncExternalStore,
   type MouseEvent,
   type ReactNode,
 } from "react";
@@ -75,59 +74,6 @@ const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const stepOf = (p: ReturnType<typeof usePathProgress>, session: string) =>
   p?.sessions.find((x) => x.id === session) ??
   p?.sideStops.find((x) => x.id === session);
-
-/**
- * Which ideas' Go further is on screen, so the step footer can show the
- * card's side action only then: not while the quiz is being taken again.
- */
-const furtherOpen = new Set<string>();
-const furtherSubs = new Set<() => void>();
-function onFurther(f: () => void) {
-  furtherSubs.add(f);
-  return () => void furtherSubs.delete(f);
-}
-
-/** The Go furthers on screen now ("<session>/<idea>", one a line): the
- * narrator invites the reader into one only while it is shown. */
-export function useFurtherOpen() {
-  return useSyncExternalStore(
-    onFurther,
-    () => [...furtherOpen].sort().join("\n"),
-    () => "",
-  );
-}
-
-/** Marks this idea's Go further as on screen while it is mounted. */
-function FurtherShown({ id }: { id: string }) {
-  useEffect(() => {
-    furtherOpen.add(id);
-    furtherSubs.forEach((f) => f());
-    return () => {
-      furtherOpen.delete(id);
-      furtherSubs.forEach((f) => f());
-    };
-  }, [id]);
-  return null;
-}
-
-/** Its children while this idea's Go further is on screen. */
-export function WhenFurtherOpen({
-  session,
-  idea,
-  children,
-}: {
-  session: string;
-  idea: string;
-  children: ReactNode;
-}) {
-  const id = `${session}/${idea}`;
-  const open = useSyncExternalStore(
-    onFurther,
-    () => furtherOpen.has(id),
-    () => false,
-  );
-  return open ? children : null;
-}
 
 /* ---------- the way back ---------- */
 
@@ -196,7 +142,6 @@ export function IdeaCheckpoint({
   items,
   face,
   ideaHref,
-  further,
 }: {
   session: string;
   idea: string;
@@ -204,8 +149,6 @@ export function IdeaCheckpoint({
   face?: CardFaceDisplay;
   /** The idea's own step ("#read-1"). */
   ideaHref: string;
-  /** The idea's Go further, opened once the card is earned. */
-  further?: ReactNode;
 }) {
   const [fixed] = useState(items);
   // A card earned on an earlier visit skips the quiz: the step opens on Go
@@ -229,7 +172,6 @@ export function IdeaCheckpoint({
         total={fixed.length}
         restart={() => setReturning(false)}
         ideaHref={ideaHref}
-        further={further}
         returning
       />
     );
@@ -248,7 +190,6 @@ export function IdeaCheckpoint({
           total={total}
           restart={restart}
           ideaHref={ideaHref}
-          further={further}
         />
       )}
     />
@@ -263,7 +204,6 @@ function CheckpointDone({
   total,
   restart,
   ideaHref,
-  further,
   returning = false,
 }: {
   session: string;
@@ -273,7 +213,6 @@ function CheckpointDone({
   total: number;
   restart: () => void;
   ideaHref: string;
-  further?: ReactNode;
   /** The card was earned on an earlier visit: no score, the quiz on offer. */
   returning?: boolean;
 }) {
@@ -314,8 +253,8 @@ function CheckpointDone({
             <p className="font-reading text-lg leading-relaxed">
               {right === total ? `Every one right: ${right} of ${total}. ` : ""}
               {returning
-                ? "You earned this card already. Here\u2019s where to go further."
-                : "The card is in your deck. Here\u2019s where to go further."}
+                ? "You earned this card already."
+                : "The card is in your deck."}
             </p>
           ) : (
             <p className="font-reading text-lg leading-relaxed">
@@ -344,17 +283,10 @@ function CheckpointDone({
             </a>
           </div>
         )}
-        {/* Earned, the card is in the deck in the top controls and the step
-          is the idea's Go further, one open sheet (Rob, 2026-12-13) */}
+        {/* Earned, the card is in the deck in the top controls; Go further is
+          the step after (Rob, 2026-12-22) */}
         {face && !earned && (
           <CollectibleCard face={face} collected={false} heading="h4" />
-        )}
-        {earned && <FurtherShown id={`${session}/${idea}`} />}
-        {earned && further && (
-          // the narrator's invitation reads here (path-narration-go-further-pause)
-          <div className="pt-(--space-4)" data-said="further">
-            {further}
-          </div>
         )}
       </div>
     </>
@@ -362,8 +294,8 @@ function CheckpointDone({
 }
 
 /**
- * A checkpoint step's heading: "Earn the card" until it is earned, then the
- * idea's "Go further", which the step has become (Rob, 2026-12-13).
+ * A checkpoint step's heading: "Earn the card" until it is earned, then
+ * "The card is yours" (Go further is its own step now, Rob 2026-12-22).
  */
 export function CheckpointTitle({
   session,
@@ -373,7 +305,7 @@ export function CheckpointTitle({
   idea: string;
 }) {
   const s = stepOf(usePathProgress(), session);
-  return s?.collected.includes(idea) ? "Go further" : "Earn the card";
+  return s?.collected.includes(idea) ? "The card is yours" : "Earn the card";
 }
 
 const CELEBRATED = "myrtle:cards-celebrated";
