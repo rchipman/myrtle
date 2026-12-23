@@ -37,7 +37,7 @@ test("the caption rises from behind the footer's top edge", async ({
   expect(clip).toMatch(/inset\(-\d+px -\d+px 0px\)/);
   // the footer: the box the wrapper is placed against (bottom: 100%)
   const foot = await wrap.evaluate(
-    (el) => el.offsetParent!.getBoundingClientRect().top,
+    (el) => (el as HTMLElement).offsetParent!.getBoundingClientRect().top,
   );
   const bottom = (await wrap.boundingBox())!;
   expect(Math.abs(bottom.y + bottom.height - foot)).toBeLessThan(2);
