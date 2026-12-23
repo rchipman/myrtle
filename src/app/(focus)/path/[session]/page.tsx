@@ -824,7 +824,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         </>
       ),
       action: side ? undefined : next ? (
-        <span className="flex flex-wrap items-center justify-end gap-2">
+        <span className="flex min-w-0 flex-wrap items-center justify-end gap-2">
           {path.sideStops
             .filter((x) => x.after === session.id)
             .map((x) => (

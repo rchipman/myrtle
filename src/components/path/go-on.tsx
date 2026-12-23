@@ -112,7 +112,7 @@ export function SideStopButton({
     <Link
       href={`/path/${id}`}
       data-side-stop={id}
-      className={`${buttonClass("secondary")} whitespace-nowrap`}
+      className={`${buttonClass("secondary")} max-sm:px-3 max-sm:py-1`}
     >
       <span>
         <span className="max-sm:sr-only">Side stop: </span>
