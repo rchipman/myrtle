@@ -84,12 +84,26 @@ const norm = (s: string) =>
       (_, n: string, book: string) => `${BOOK_NUMBER[n]} ${book}`,
     )
     .trim();
-/** A clip's first words, as the page prints them. */
-const opening = (key: string) =>
-  norm(manifest[key]?.text ?? "")
-    .split(" ")
-    .slice(0, 5)
-    .join(" ");
+/**
+ * A clip's first words, as the page prints them. The voiced script respells
+ * a hard name ("nay-OH-mee") that the page prints as it is spelled, so the
+ * words are taken from the first run of three words between respelled ones.
+ */
+const opening = (key: string) => {
+  const runs = (manifest[key]?.text ?? "")
+    .split(/\s+/)
+    .reduce<string[][]>(
+      (all, w) =>
+        /-/.test(w) && /[A-Z]{2}/.test(w)
+          ? [...all, []]
+          : [...all.slice(0, -1), [...all.at(-1)!, w]],
+      [[]],
+    )
+    .map((r) => norm(r.join(" ")).split(" ").filter(Boolean));
+  const best =
+    runs.find((r) => r.length >= 3) ?? runs.find((r) => r.length) ?? [];
+  return (best.length ? best : [""]).slice(0, 5).join(" ");
+};
 
 async function playStop(page: Page, stop: string, preset?: string) {
   await page.addInitScript(() => {
@@ -276,7 +290,13 @@ async function playStop(page: Page, stop: string, preset?: string) {
       .replace("--", "/");
   const wrongWords = narr
     .filter((h) => h.lit && !norm(h.text).includes(opening(key(h))))
-    .map((h) => key(h));
+    .map(
+      (h) =>
+        key(h) +
+        (process.env.PLAYTHROUGH_DEBUG
+          ? ` ~${norm(h.text).slice(0, 160)} ~${opening(key(h))}`
+          : ""),
+    );
   const heardKeys = new Set(narr.map(key));
   const unheard = keys
     .filter((k) => k.startsWith(`${stop}/`))
