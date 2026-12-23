@@ -579,6 +579,47 @@ export function StopNarrator({
   // to the card it is aiming for already
   const rewound = useRef(false);
   const [rewind, setRewind] = useState(0);
+  // the reader leads, the narrator follows (narration-follows-slide-skip):
+  // a move to another slide that the narrator did not make itself (Continue
+  // or Back, a swipe, the dots, a key) takes the voice to that slide's own
+  // first line, playing or paused (paused, Play then starts there)
+  const narratorTurned = useRef(0);
+  const sawAt = useRef({ index, at: flow?.at });
+  useEffect(() => {
+    const was = sawAt.current;
+    sawAt.current = { index, at: flow?.at };
+    const at = flow?.at;
+    if (at === undefined || was.at === at) return;
+    // a new step starts at its first part; arriving part-way into a deck
+    // (Back from the step after) goes to the slide shown
+    if (was.index !== index ? at === 0 : false) return;
+    if (was.index === index && was.at === undefined) return;
+    // the narrator's own turn: to the card the voice is on, or on the way
+    // there; anything else is the reader's
+    const turning = Date.now() - narratorTurned.current < 1500;
+    if (
+      at === want ||
+      (turning &&
+        want >= 0 &&
+        at >= Math.min(was.at ?? at, want) &&
+        at <= Math.max(was.at ?? at, want))
+    )
+      return;
+    const step = document.getElementById(stepIds[index] ?? "");
+    const hit = step && partAtCard(parts, step, at);
+    if (!hit) return;
+    // the narrator's own aim is the reader's slide now
+    if (target.current) target.current.reached = true;
+    rewound.current = false;
+    intoFor.current = `${index}|${hit.part}|${take + 1}`;
+    intoRef.current = hit.ms;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the reader's move takes the voice with it
+    setInto(hit.ms);
+    setPart(hit.part);
+    setTake((n) => n + 1);
+    // the reader's move, once
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, flow?.at]);
   useEffect(() => {
     // a step whose slides are a deck: an idea, or Where with its readings
     if (!playing || !/^(read-|where$)/.test(stepIds[index] ?? "")) return;
@@ -591,9 +632,13 @@ export function StopNarrator({
     // the deck is laid out as it is read (path-slides-follow-narration), so
     // it only ever turns on, unless the reader takes the voice back; a card
     // the reader has turned ahead to stays
-    if (flow.at < want && flow.more) turn(1);
-    else if (flow.at > want && flow.back && rewound.current) turn(-1);
-    else {
+    if (flow.at < want && flow.more) {
+      narratorTurned.current = Date.now();
+      turn(1);
+    } else if (flow.at > want && flow.back && rewound.current) {
+      narratorTurned.current = Date.now();
+      turn(-1);
+    } else {
       aim.reached = true;
       rewound.current = false;
       // the card is fitted now: bring what is read into view
@@ -1106,6 +1151,38 @@ function litInPlace(block: HTMLElement, p: NarrationPart | undefined) {
     p?.kind === "clip" &&
     !!p.words?.length
   );
+}
+
+/**
+ * The part that says a deck's card first, and how far into it that card's
+ * words begin (a clip read across several cards, as an idea is, starts each
+ * card where its block's first word is said, else by its share of the
+ * letters). A welcome is skipped: it is said once, at the step's start.
+ */
+function partAtCard(
+  parts: NarrationPart[],
+  step: HTMLElement,
+  card: number,
+): { part: number; ms: number } | null {
+  for (let k = 0; k < parts.length; k++) {
+    const p = parts[k];
+    if (p.kind === "pause" || !p.at || (p.kind === "clip" && p.welcome))
+      continue;
+    const blocks = [
+      ...step.querySelectorAll<HTMLElement>("[data-said]"),
+    ].filter((el) => el.dataset.said === p.at);
+    const cards = blocks.map(cardOf);
+    const i = cards.indexOf(card);
+    if (i < 0) continue;
+    if (i === 0 || p.kind !== "clip") return { part: k, ms: 0 };
+    const start = wordRanges(p, { at: p.at }, blocks).blockStart?.[i];
+    if (start !== undefined) return { part: k, ms: start };
+    const sizes = blocks.map((b) => b.textContent?.length ?? 0);
+    const total = sizes.reduce((a, b) => a + b, 0);
+    const before = sizes.slice(0, i).reduce((a, b) => a + b, 0);
+    return { part: k, ms: total ? (before / total) * p.ms : 0 };
+  }
+  return null;
 }
 
 /** Which card of its deck an element is on, or -1 outside a deck. */
