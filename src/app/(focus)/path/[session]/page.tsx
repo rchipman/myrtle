@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import {
   FinishButton,
   GoOnButton,
-  SideStopButton,
   ReviewFirstLink,
   StampLeftLine,
 } from "@/components/path/go-on";
+import { WhereNext } from "@/components/path/where-next";
 import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import Image from "@/components/myrtle/media-image";
@@ -276,7 +276,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     minutes: nextSession.minutes,
   };
   const next = side ? null : nextView;
-
+  // the side stops this road stop's close offers (side-stop-handoff-choice)
+  const offered =
+    side || !next ? [] : path.sideStops.filter((x) => x.after === session.id);
   // After the last step, where to go on (Rob, 2026-12-08): The Whole Story is
   // the spine and the other paths branch off it, so finishing it offers them,
   // and finishing a branch leads back to the spine first.
@@ -302,6 +304,17 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             steps: p.sessions.length,
             href: pathHref(p.id),
           }));
+  const closeAction = next ? (
+    <GoOnButton
+      go={{
+        from: session.id,
+        to: next,
+        boardHref: pathHref(path.id),
+      }}
+    />
+  ) : (
+    <FinishButton href={onward.length ? "/paths" : "/journey"} />
+  );
 
   // Each idea's checkpoint: its questions right after its cards. Every one
   // right earns the card and opens Go further.
@@ -826,30 +839,43 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           )}
         </>
       ),
-      action: side ? undefined : next ? (
-        <span className="flex min-w-0 flex-wrap items-center justify-end gap-2">
-          {path.sideStops
-            .filter((x) => x.after === session.id)
-            .map((x) => (
-              <SideStopButton
-                key={x.id}
-                id={x.id}
-                title={x.title}
-                minutes={x.minutes}
-              />
-            ))}
-          <GoOnButton
-            go={{
-              from: session.id,
-              to: next,
-              boardHref: pathHref(path.id),
-            }}
-          />
-        </span>
-      ) : (
-        <FinishButton href={onward.length ? "/paths" : "/journey"} />
-      ),
+      action: side || offered ? undefined : closeAction,
     },
+    // a close that offers a side stop ends on one more slide: a card for
+    // each side stop and one for the road on (side-stop-handoff-choice)
+    ...(offered.length && next
+      ? [
+          {
+            id: "where-next",
+            label: "Where next",
+            slide: "Where next",
+            backdrop: opening,
+            title: "Where next",
+            content: (
+              <WhereNext
+                choices={[
+                  ...offered.map((x) => ({
+                    id: x.id,
+                    title: x.title,
+                    kind: "A side stop",
+                    minutes: x.minutes,
+                  })),
+                  {
+                    id: next.id,
+                    title: next.title,
+                    kind: `On the road · Stop ${next.n}`,
+                    minutes: next.minutes,
+                    road: true,
+                    stop: next.n,
+                    sketch: nextSession?.sketch,
+                  },
+                ]}
+              />
+            ),
+            action: closeAction,
+          },
+        ]
+      : []),
     // A road stop ends on Reflect: its button starts the move to the next
     // stop through the board (path-step-transition). Only a side stop keeps
     // a Next step, back to the road.

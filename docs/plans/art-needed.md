@@ -653,3 +653,4 @@ Slots in content/deep-dives/abraham.json, shown as hatched placeholders until fi
 - legacy-father-of-many.inserts.0: Isaac and Ishmael at the mouth of the cave, heads bowed (Batch sketch)
 - sound-widget.moods: a painted medallion for each of the 11 music moods in data/audio/moods.json (tender, peace, wonder, journey, conflict, dread, grief, night, holy, joy, court), for the corner sound widget's now-playing medallion and mood chips; a music glyph stands in (Batch sketch)
 - whole-story exiles-in-babylon sketch (/art/paths/sketch/exiles-in-babylon.webp): redraw with all three friends, Shadrach, Meshach and Abednego, standing before the golden statue (Dan 3:12); today it shows two (slide-art-fit, 2026-12-22) (Batch sketch)
+- side stops' own sketches (/art/paths/sketch/<id>.webp) for the 11 Whole Story side stops, so the Where next cards show a picture, not the slot (Job first: job-and-the-whirlwind); needed by side-stop-handoff-choice

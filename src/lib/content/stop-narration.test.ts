@@ -801,7 +801,7 @@ describe("a close that points to a side stop offers the choice (side-stop-handof
       last: false,
       offers,
       ideas: [],
-    })?.reflect ?? [];
+    })?.[offers ? "where-next" : "reflect"] ?? [];
 
   it("waits for the reader's choice after the handoff, on every stop with a side stop", () => {
     expect(after.length).toBe(9);
@@ -816,6 +816,26 @@ describe("a close that points to a side stop offers the choice (side-stop-handof
       const text = said.stops[stop]?.handoff ?? "";
       expect(text, stop).toMatch(/choose where to go next/i);
       expect(text, stop).toMatch(/go straight on/i);
+    }
+  });
+  it("keeps the handoff off Reflect where the stop offers a side stop", () => {
+    for (const stop of after) {
+      const reflect =
+        stopScript({
+          path: "whole-story",
+          stop,
+          arcEnds: false,
+          last: false,
+          offers: true,
+          ideas: [],
+        })?.reflect ?? [];
+      expect(
+        reflect.some(
+          (p) =>
+            p.kind === "clip" && p.src.split("?")[0].endsWith("--handoff.mp3"),
+        ),
+        stop,
+      ).toBe(false);
     }
   });
   it("changes nothing on a stop with no side stop", () => {

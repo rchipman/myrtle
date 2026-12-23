@@ -99,35 +99,6 @@ export function GoOnButton({ go }: { go: GoOn }) {
   );
 }
 
-/**
- * A side stop offered at the close of the road stop it branches from, beside
- * "On to stop N": the reader chooses (side-stop-handoff-choice). Optional as
- * ever, never counted; the stop's narrator stops where it is.
- */
-export function SideStopButton({
-  id,
-  title,
-  minutes,
-}: {
-  id: string;
-  title: string;
-  minutes: number;
-}) {
-  return (
-    <Link
-      href={`/path/${id}`}
-      data-side-stop={id}
-      className={`${buttonClass("secondary")} max-sm:px-3 max-sm:py-1`}
-    >
-      <span>
-        <span className="max-sm:sr-only">Side stop: </span>
-        {title}
-        <span className="max-sm:sr-only"> · {minutes} min</span>
-      </span>
-    </Link>
-  );
-}
-
 /** The last stop of a path: the way out of it. */
 export function FinishButton({ href }: { href: string }) {
   return (
