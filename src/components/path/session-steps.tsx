@@ -548,13 +548,10 @@ export function SessionSteps({
                 {here.pin}
               </div>
             )}
-            {/* A pinned step starts from the top, so no gap opens under its pin. */}
-            <div
-              className={cn(
-                "mx-auto flex w-full max-w-2xl flex-1 flex-col px-5 pb-10 sm:px-7 md:px-0 lg:px-8",
-                here.pin ? "justify-start" : "justify-center",
-              )}
-            >
+            {/* The body centres in the space under the pin (or the bar), and
+                a step taller than the card starts from the top and scrolls:
+                the wrapper grows with its content, so centring never clips. */}
+            <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0 lg:px-8">
               <header className="pt-(--space-3)">
                 <h1
                   className={cn(
