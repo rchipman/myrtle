@@ -17,6 +17,14 @@ import { usePath, usePathProgress } from "./path-context";
 export const placeName = (s: string) =>
   s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
 
+/** What a stop's stamp card calls its stamp: "Next stamp" only for the first
+ * stop not yet stamped; an Explorer who opens a later stop first sees "This
+ * stop's stamp" (step-stamp-label). */
+export function stampName(got: boolean, id: string, firstOpen?: string) {
+  if (got) return "Stamped";
+  return id === firstOpen ? "Next stamp" : "This stop's stamp";
+}
+
 /** The path's passport pages as the reader has them, and their stamp count. */
 export function usePathArcs() {
   const path = usePath();
@@ -70,6 +78,7 @@ export function StepStamp({
   if (!at) return null;
   const { arc, stop } = at;
   const name = placeName(stop.place);
+  const firstOpen = arcs?.flatMap((a) => a.stops).find((x) => !x.got)?.id;
   return (
     <div
       className={cn(
@@ -95,7 +104,7 @@ export function StepStamp({
       </span>
       <p className="type-ui-caption text-ink-muted">
         <span className="text-ink">
-          {stop.got ? `Stamped: ${name}` : "Next stamp"}
+          {stop.got ? `Stamped: ${name}` : stampName(false, stop.id, firstOpen)}
         </span>
         {!stop.got && (
           <>
