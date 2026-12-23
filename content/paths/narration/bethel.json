@@ -1,101 +1,116 @@
 {
   "path": "bethel",
   "status": "draft",
-  "award": "You followed one hill town from Jacob's dream to Josiah's broken altar, through tears, warnings and a new name. Bethel means house of God, and God met people there. Here is your award.",
+  "award": "That brings you to the end of the Bethel path. You've stayed with one town through seven stops and many centuries, in its good days and its bad ones. Thank you for walking it. Here is your award.",
+  "options": "Before we start, you can choose what the narration includes. The switches are on the screen. Follow along marks the words as I read them. Captions put my own words over the slide. Pictures described is where I tell you about a picture and how it bears on the story. Asides are the world around the story. And you can hide artworks that show the body. Everything is on to begin with. Change what you like now, or any time in Settings, and press play when you are ready.",
+  "check": "A few questions on that one. Answer them, then press play to go on.",
+  "checkExplorer": "If you'd like to test yourself, the questions are here. For now, let's keep going.",
+  "review": "Before we go on, a quick look back. These questions come from earlier stops. Answer them, then press play.",
+  "reflectStop": "Take a moment with that question. When you're ready, press play.",
+  "asides": {
+    "world": [
+      "First, a little background on the time and the place.",
+      "Here is some of what lies behind this part of the story.",
+      "Before we read on, a few notes that help with this one.",
+      "Now a look around, at the land and the people in it.",
+      "It helps to know how things stood in the country just then.",
+      "Let's step back for a moment and take in the wider scene."
+    ]
+  },
   "stops": {
     "a-dream-at-bethel": {
-      "welcome": "Hello, and welcome to the Bethel path. We will follow one hill town north of Jerusalem through the Bible, from a runaway's dream to a king who breaks its altar. Its name means house of God, and our story begins with how it got that name.",
-      "picture": "The sketch shows Jacob asleep on the rocky ground, his head on a stone and his staff beside him. Above him a great stairway climbs into the clouds, and angels go up and down it toward the light.",
+      "welcome": "Welcome to the Bethel path. We'll stay with a single town the whole way and watch the centuries go by. There are seven stops, and you can take them at your own pace.",
+      "picture": "In our sketch Jacob lies asleep on the rocky ground, his head on a stone and his staff beside him. Above him a great stairway climbs into the clouds, and angels go up and down it toward the light.",
       "leadIns": {
-        "Gen 28:19": "In the morning, Jacob sets up the stone he slept on as a pillar and pours oil over it. Then he gives this place a new name. Listen to Genesis chapter 28, verse 19.",
-        "Gen 28:12": "Jacob is on the run from his brother Esau, heading for Haran. The sun sets, so he sleeps in the open with a stone under his head, and he dreams. Listen to Genesis chapter 28, verse 12.",
-        "Gen 28:15": "At the top of the ladder the LORD speaks to Jacob. He gives him the promise made to Abraham and Isaac, of land and children, and then adds something just for him. Listen to Genesis chapter 28, verse 15.",
-        "Gen 28:16-17": "The dream is over. Alone on the hillside in the dark, Jacob wakes up and thinks about everything God has said to him. Listen to Genesis chapter 28, verses 16 to 17."
+        "Gen 28:19": "Morning comes, and the place gets its name. Genesis chapter 28, verse 19, remembers the older name too.",
+        "Gen 28:12": "Genesis chapter 28, verse 12, takes us into the dream. Notice where the ladder stands, and how far up it goes.",
+        "Gen 28:15": "God has more to give than land and children. In Genesis chapter 28, verse 15, count the things he says he will do for Jacob.",
+        "Gen 28:16-17": "Then Jacob wakes. His first words are in Genesis chapter 28, verses 16 and 17, and he finds two ways to describe the spot where he slept."
       },
-      "quizIntro": "Let's see what you remember about Jacob's dream.",
-      "modeOffer": "You've seen Jacob asleep on a stone, and the ladder with angels going up and down.",
-      "explorerRecap": "Bethel is a hill town north of Jerusalem. Abram camped near it and built an altar there to call on the LORD. Two generations later his grandson Jacob ran from his brother Esau and slept near the town, called Luz back then, with a stone for a pillow. He dreamed of a stairway to heaven with angels on it, and God promised to be with him. Jacob woke afraid, set his stone up as a pillar, and called the place Bethel, house of God.",
-      "handoff": "Next, Jacob comes home after many years away, and God sends him back up to the place of his dream."
+      "quizIntro": "Let's see what stayed with you from that night on the hill.",
+      "modeOffer": "You've heard Jacob's dream, and the promise that came with it.",
+      "explorerRecap": "Jacob wasn't looking for God that night. He stopped because the sun had gone down. He leaves with a promise to lean on: God will go with him, and God will bring him back. Hold on to that last part.",
+      "handoff": "Jacob left this hill alone. When we meet him next he has a whole household with him, and they have some things to leave behind."
     },
     "israel-at-bethel": {
-      "welcome": "Welcome back. Jacob has been away for twenty years, working for his uncle Laban in Haran. Now he is home in Canaan with a large family and many flocks, and he still carries the vow he made at Bethel as a young man on the run.",
-      "picture": "The sketch shows Jacob, grey-bearded now, pouring oil from a jar over a tall standing stone. A small stone altar smokes nearby, and his household gathers around with their sheep, goats and loaded donkeys.",
+      "welcome": "Good to see you again. This is the second stop on the Bethel path, and Jacob is an older man now.",
+      "picture": "Here is Jacob with a grey beard, pouring oil from a jar over a tall standing stone. A small stone altar smokes nearby, and his household gathers around with their sheep, goats and loaded donkeys.",
       "leadIns": {
-        "Gen 35:15": "Jacob has set up a stone pillar where God spoke with him, and poured out a drink offering and oil on it. Now he names the place once more. Listen to Genesis chapter 35, verse 15.",
-        "Gen 35:3": "God has told Jacob to go up to Bethel and build an altar. Jacob tells his household to throw away their foreign gods, wash and change their clothes, and explains why. Listen to Genesis chapter 35, verse 3.",
-        "Gen 35:10": "Jacob's household has arrived at Bethel, and he has built an altar there. Now God appears to him again, blesses him, and speaks about his name. Listen to Genesis chapter 35, verse 10.",
-        "Gen 35:11-12": "At Bethel, God has just told Jacob that his name will be Israel. Then God goes on to say who he is and what he will give. Listen to Genesis chapter 35, verses 11 to 12."
+        "Gen 35:15": "The stone is up, and the oil is poured. One thing is left to do, and Genesis chapter 35, verse 15, tells it in a single line.",
+        "Gen 35:3": "Jacob owes his family a reason for the journey. In Genesis chapter 35, verse 3, listen to how he describes the God he is going to meet.",
+        "Gen 35:10": "Jacob was first called Israel after the night he wrestled at the Jabbok. In Genesis chapter 35, verse 10, God gives him the name again.",
+        "Gen 35:11-12": "God goes straight on. Genesis chapter 35, verses 11 and 12, looks far past Jacob, to people not yet born."
       },
-      "quizIntro": "A few questions about Jacob's return to Bethel.",
-      "explorerRecap": "After trouble at Shechem, God told Jacob to go up to Bethel and build an altar. First his household handed over their foreign gods and earrings, and Jacob buried them under an oak. At Bethel he built an altar to the God who had answered him in his distress. God met him again there, named him Israel, and promised him nations, kings and the land given to Abraham. Jacob set up a stone pillar and poured a drink offering and oil on it.",
-      "handoff": "Next, many generations on, the tribes named for Jacob's sons come to Bethel in a time of shame and sorrow."
+      "quizIntro": "A short quiz now, on Jacob's second visit.",
+      "explorerRecap": "God said he would bring Jacob back, and he has. The first time, Jacob came to this hill afraid of his brother. This time he came because God called him, and he left his family's idols in the ground on the way. The promise he carries is bigger now too. It has kings in it.",
+      "handoff": "We turn now to the book of Judges. The tribes are at war with one of their own, and they bring their tears to Bethel."
     },
     "weeping-at-bethel": {
-      "welcome": "Welcome back. Centuries have passed since Jacob. His sons' families are now the twelve tribes of Israel, settled in the land, and Bethel sits on the border between Benjamin and Ephraim. There is no king yet, and these are dark days.",
-      "picture": "The sketch shows the people of Israel sitting in the dust at Bethel. Men who have laid down their shields and spears hide their faces and weep, while a priest stands at a smoking altar beside them.",
+      "welcome": "This is the third stop, and the hardest one on the path. Pause whenever you need to. Many generations have passed since Jacob.",
+      "picture": "The people of Israel sit in the dust at Bethel. Men have laid down their shields and spears, and they hide their faces and weep. A priest stands beside them at a smoking altar.",
       "leadIns": {
-        "Judg 20:26": "Israel has gone to war against the tribe of Benjamin and been beaten twice at Gibeah, losing thousands of men. Now the whole army turns back toward Bethel. Listen to Judges chapter 20, verse 26.",
-        "Judg 19:30": "Men of Gibeah, in Benjamin, have abused a travelling Levite's concubine through the night, and she has died. The Levite sends a terrible sign of the crime to every tribe of Israel. Listen to Judges chapter 19, verse 30.",
-        "Judg 21:3": "Israel has won the war, but the tribe of Benjamin is nearly wiped out. The people come to Bethel and sit before God until evening, weeping bitterly. Listen to Judges chapter 21, verse 3.",
-        "Judg 21:25": "The war is over, and Israel has found wives for Benjamin's survivors by force. Each man goes home to his own tribe, and the book of Judges comes to its end. Listen to Judges chapter 21, verse 25."
+        "Judg 20:26": "This takes us back to the middle of the war, just after Israel's second defeat. Judges chapter 20, verse 26, shows what the people did when they got here.",
+        "Judg 19:30": "Word of the crime has reached every tribe. Judges chapter 19, verse 30, gives their answer, and it ends with three things to do.",
+        "Judg 21:3": "The fighting is over, and the winners are the ones in tears. In Judges chapter 21, verse 3, they bring God a question.",
+        "Judg 21:25": "Judges has said these words before. Here, in chapter 21, verse 25, they are the last line of the book."
       },
-      "quizIntro": "Let's see what you remember about the tribes at Bethel.",
-      "explorerRecap": "In the days of the judges, men of Gibeah in Benjamin committed a terrible crime against a Levite's concubine, and she died. The other tribes demanded the guilty men, Benjamin refused, and civil war broke out. Israel went up to Bethel to ask God who should lead. Twice they lost. Then everyone came to Bethel to weep, fast and offer sacrifices. Israel won, but one tribe was nearly gone. In those days there was no king, and everyone did as he saw fit.",
-      "handoff": "Next, a prophet makes Bethel one of the towns on his yearly round, and sets up a stone to remember God's help."
+      "quizIntro": "When you're ready, here are some questions about the war and what led to it.",
+      "explorerRecap": "This is a hard story to come away from. A woman was abused and died, and the war that followed nearly ended a whole tribe. Israel brought two questions to Bethel. Before the fighting, they asked which tribe should lead. Afterward, they asked God why it had happened at all.",
+      "handoff": "The road to Samuel runs past a captured ark and a fallen idol. That's where we pick up the story."
     },
     "samuels-circuit": {
-      "welcome": "Welcome back. We are in the days of Samuel, the prophet raised at Shiloh. The Philistines captured the ark of God and then sent it home, and now all Israel mourns and seeks the LORD. Samuel is about to call them back.",
-      "picture": "The sketch shows old Samuel, white-haired, riding a donkey along a stony hill road on his yearly circuit. Elders walk behind him, and a stone building stands on a terraced hill above them.",
+      "welcome": "You've reached the fourth stop, the middle of the path. After the war with Benjamin, this one has some good news in it.",
+      "picture": "Samuel is old and white-haired here, riding a donkey along a stony hill road. Elders walk behind him, and a stone building stands on the terraced hill above them.",
       "leadIns": {
-        "1 Sam 7:16": "Samuel has called Israel back to the LORD, and the Philistines have been driven off. Now he serves as Israel's judge for the rest of his life. Listen to First Samuel chapter 7, verse 16.",
-        "1Sam 5:4": "The Philistines have captured the ark and set it beside the statue of their god Dagon in Ashdod. One morning Dagon is found fallen on his face. They set him back up. Listen to First Samuel chapter 5, verse 4.",
-        "1Sam 7:12": "At Mizpah, Samuel is offering a lamb when the Philistines attack. The LORD thunders against them, and they flee in confusion before Israel. Listen to First Samuel chapter 7, verse 12.",
-        "1Sam 7:3": "The ark has been at Kiriath-jearim for twenty years, and all Israel mourns and seeks the LORD. Samuel speaks to the whole nation. Listen to First Samuel chapter 7, verse 3."
+        "1 Sam 7:16": "Here is the route itself, in First Samuel chapter 7, verse 16. Samuel didn't wait for people to come to him.",
+        "1Sam 5:4": "Dagon has fallen once already, and been put back in his place. First Samuel chapter 5, verse 4, is the second morning.",
+        "1Sam 7:12": "The battle is over, and Samuel wants it remembered. In First Samuel chapter 7, verse 12, listen for the two small words, thus far.",
+        "1Sam 7:3": "Twenty years is a long time to mourn. In First Samuel chapter 7, verse 3, Samuel tells the people what coming back to the LORD will ask of them."
       },
-      "quizIntro": "A few questions about Samuel and the stone of help.",
-      "explorerRecap": "The Philistines took the ark, but their god Dagon fell before it, and sickness followed it from town to town, so they sent it home. Years later Samuel called Israel to put away foreign gods and serve the LORD only. When the Philistines attacked at Mizpah, the LORD thundered and they fled. Samuel set up a stone and called it Ebenezer, stone of help. Every year after that he judged Israel at Bethel, Gilgal and Mizpah, then went home to Ramah.",
-      "handoff": "Next, the northern tribes have a king of their own, and he has plans for Bethel."
+      "quizIntro": "See what you recall about the ark, the idol and the stone.",
+      "explorerRecap": "Dagon could not stay standing beside the ark, and Israel had idols of its own to put away. When the people turned back, help came. Samuel's stone marked the help they had already been given. Then he kept going, year after year, and Bethel was on his way.",
+      "handoff": "The first king of the north is Jeroboam. He has a worry, and Bethel is part of his answer."
     },
     "calves-at-bethel": {
-      "welcome": "Welcome back. Israel is a kingdom now, but after Solomon it has split in two. Jeroboam rules the northern tribes, while the temple stands in Jerusalem, in the southern kingdom of Judah. Bethel lies right on the edge between them.",
-      "picture": "The sketch shows King Jeroboam on a hilltop at Bethel, raising his arm toward a golden calf on a stone base. A fire burns on the altar beside him, and people carrying lambs gather below to worship.",
+      "welcome": "Here we are at stop five, in the book of First Kings. The town hasn't moved, but now a king decides what it is for.",
+      "picture": "On a hilltop at Bethel, King Jeroboam raises his arm toward a golden calf on a stone base. A fire burns on the altar beside him, and people carrying lambs gather below.",
       "leadIns": {
-        "1 Kgs 12:29": "Jeroboam has made two golden calves and told his people that going up to Jerusalem is too much for them. Now he chooses where the calves will stand. Listen to First Kings chapter 12, verse 29.",
-        "1Kgs 12:28": "The kingdom has split, and Jeroboam fears that if his people keep going to the temple in Jerusalem, their hearts will turn back to David's line. He takes advice and acts. Listen to First Kings chapter 12, verse 28.",
-        "1Kgs 12:29-30": "Jeroboam has shown his people two golden calves and said, here are your gods who brought you out of Egypt. Now hear where he puts them, and what it leads to. Listen to First Kings chapter 12, verses 29 to 30.",
-        "1Kgs 13:2": "Jeroboam stands beside his new altar at Bethel to burn incense. Suddenly a man of God arrives from Judah, sent by the word of the LORD, and cries out. Listen to First Kings chapter 13, verse 2."
+        "1 Kgs 12:29": "Two shrines, one at each end of the kingdom. First Kings chapter 12, verse 29, names Bethel first.",
+        "1Kgs 12:28": "The king takes advice, and then he speaks to the people. In First Kings chapter 12, verse 28, notice how thoughtful he makes it sound.",
+        "1Kgs 12:29-30": "Now the calves are put in place. First Kings chapter 12, verses 29 and 30, adds the writer's own verdict, and it is short.",
+        "1Kgs 13:2": "The man of God has come from Judah, and he doesn't start with the king. In First Kings chapter 13, verse 2, he speaks to the altar."
       },
-      "quizIntro": "Let's see what you remember about Jeroboam's calves.",
-      "explorerRecap": "When the kingdom split, Jeroboam feared his people would go back to David's line if they kept worshipping in Jerusalem. So he made two golden calves, set one at Bethel and one at Dan, and told the people these were the gods who brought them out of Egypt. He chose his own priests and his own feast day, and the Bible calls it a sin. Then a man of God from Judah cried out against the altar at Bethel, naming a future king, Josiah.",
-      "handoff": "Next, generations later, a herdsman from Judah walks north to Bethel with a hard word for the king's shrine."
+      "quizIntro": "Now some questions on Jeroboam and what he made.",
+      "explorerRecap": "Jacob set up a stone here because God had met him. Jeroboam set up a calf because he was afraid. There was still an altar, with priests and a feast, but the king had picked them all himself. And on the day he stood there to burn incense, he was told how it would end.",
+      "handoff": "Amos is next. He looks after a flock for a living, and he is on his way to the king's shrine."
     },
     "amos-at-bethel": {
-      "welcome": "Welcome back. It is about seven hundred and sixty years before Jesus. A second king named Jeroboam rules the north, the land is rich, and Bethel's altars are busy with sacrifices. But the needy are being crushed, and God is sending a warning.",
-      "picture": "The sketch shows the priest Amaziah at the shrine of Bethel, a golden calf in the doorway behind him. He points Amos away, while Amos, a herdsman with a staff and a bag, raises his hand to answer.",
+      "welcome": "Welcome to the sixth stop, where two prophets have something to say about Bethel. We'll hear from Amos first, and then from Hosea.",
+      "picture": "Amaziah the priest stands at the shrine, with a golden calf in the doorway behind him, and points Amos away. Amos has a herdsman's staff and bag, and he raises his hand to answer.",
       "leadIns": {
-        "Amos 7:13": "Amaziah, the priest of Bethel, has told Amos to run back to Judah and earn his bread there. Then he says why Amos must leave Bethel for good. Listen to Amos chapter 7, verse 13.",
-        "Amos 7:14": "Amaziah has ordered Amos out of Bethel, as if he prophesied for a living. Amos, standing at the king's own shrine, answers the priest. Listen to Amos chapter 7, verse 14.",
-        "Amos 7:12": "Amos has warned that God will rise against King Jeroboam's house with the sword, and that Israel will go into exile. Amaziah, the priest of Bethel, reports him to the king, then turns on Amos. Listen to Amos chapter 7, verse 12.",
-        "Amos 7:15": "Amos has told Amaziah he was no prophet and no prophet's son, only a herdsman who tended sycamore fig trees. Now he says how that changed. Listen to Amos chapter 7, verse 15.",
-        "Hos 4:6": "In the same years, the prophet Hosea speaks to the northern kingdom. He turns to the priests, who were meant to teach God's law to the people. Listen to Hosea chapter 4, verse 6.",
-        "Hos 4:1": "Hosea's fourth chapter opens like a courtroom. The prophet calls the people of Israel to hear the charge God brings against them. Listen to Hosea chapter 4, verse 1.",
-        "Hos 7:11": "Hosea describes Israel, also called Ephraim, mixing with the nations and growing weak without noticing. Still they do not turn back to the LORD. Listen to Hosea chapter 7, verse 11."
+        "Amos 7:13": "Back to Amos, and the order that shut him out. Bethel means house of God, so listen in Amos chapter 7, verse 13, for whose house the priest says it is.",
+        "Amos 7:14": "The reply begins with what Amos is not. Then, in the same breath, Amos chapter 7, verse 14, tells us his real work.",
+        "Amos 7:12": "The message to the king has gone. In Amos chapter 7, verse 12, Amaziah speaks to the prophet himself. Listen for what he thinks Amos came for.",
+        "Amos 7:15": "So what is a herdsman doing at the king's shrine? Amos chapter 7, verse 15, gives the only reason he has.",
+        "Hos 4:6": "The charge now turns toward the priests. In Hosea chapter 4, verse 6, what they have done to God's teaching comes back on them.",
+        "Hos 4:1": "The court is in session. Hosea chapter 4, verse 1, names three things God looked for in the land and did not find.",
+        "Hos 7:11": "Hosea chapter 7, verse 11, gives us a bird that can't settle. Listen for where it flies, and think of who it never calls."
       },
-      "quizIntro": "A few questions about Amos, Hosea and the king's sanctuary.",
-      "explorerRecap": "Under Jeroboam the Second, the north grew rich, and Bethel's altars were busy. But Amos, a herdsman from Judah, warned that God would judge Bethel and send Israel into exile. Amaziah, the priest of Bethel, told him to go home and never prophesy there again, because it was the king's sanctuary. Amos answered that the LORD had taken him from his flock. In the same years Hosea said God's people were destroyed for lack of knowledge, and named Beth-aven, house of wickedness, which most read as Bethel.",
-      "handoff": "Next, the last stop: a king from Judah comes to Bethel, and an old word spoken at its altar comes due."
+      "quizIntro": "Let's stay with Amos and Amaziah for a few questions.",
+      "explorerRecap": "Amos was told to leave, but his warning stayed. Hosea saw the same trouble from another side: there were priests and sacrifices in plenty, and the people still did not know God. Jacob had called this place the house of God. Hosea thought it had earned a different name.",
+      "handoff": "One stop is left. It begins in Jerusalem, with repairs to the temple and a surprising find."
     },
     "josiah-at-bethel": {
-      "welcome": "Welcome back. Assyria has carried the northern kingdom into exile, just as Amos warned. About a hundred years later, a king named Josiah rules in Jerusalem, and workers are repairing the temple. Something is about to be found there.",
-      "picture": "The sketch shows King Josiah's men pulling down the altar at Bethel with hammers and bars while the king looks on. A tall wooden pole burns in a fire beside them, and a crowd watches.",
+      "welcome": "This is the last stop on the Bethel path. We've seen the altar go up, and we've heard the warnings against it. Now we'll find out what becomes of it.",
+      "picture": "King Josiah looks on while his men break up the altar with hammers and bars. A tall wooden pole burns in a fire beside them, and a crowd watches.",
       "leadIns": {
-        "2 Kgs 23:15": "Josiah has read the book of the law to his people and cleared idols out of Judah. Now he goes north to Bethel, to the altar Jeroboam built long ago. Listen to Second Kings chapter 23, verse 15.",
-        "2Kgs 22:8": "In the eighteenth year of his reign, Josiah sends Shaphan the scribe to the temple in Jerusalem to pay the workers repairing it. The high priest Hilkiah has news. Listen to Second Kings chapter 22, verse 8.",
-        "2Kgs 23:25": "Josiah has torn down idols and high places, from Jerusalem to Bethel, and kept a great Passover. The writer of Kings now sums up his reign. Listen to Second Kings chapter 23, verse 25.",
-        "2Kgs 23:3": "Josiah gathers the elders, priests, prophets and all the people at the temple in Jerusalem, and reads them every word of the book that was found. Listen to Second Kings chapter 23, verse 3."
+        "2 Kgs 23:15": "And so to Bethel. In Second Kings chapter 23, verse 15, the altar comes down, and Jeroboam is named one more time.",
+        "2Kgs 22:8": "Shaphan came to the temple about the builders' pay. In Second Kings chapter 22, verse 8, he is handed something else.",
+        "2Kgs 23:25": "Remember the line that followed king after king, about the sins of Jeroboam. Second Kings chapter 23, verse 25, has a very different line for Josiah.",
+        "2Kgs 23:3": "The reading is finished, and now the king gives his answer. In Second Kings chapter 23, verse 3, notice who makes the promise with him."
       },
-      "quizIntro": "Let's see what you remember about Josiah and the altar.",
-      "explorerRecap": "During repairs to the temple, the high priest found the book of the law, and King Josiah tore his clothes when he heard it read. He read it to all the people and made a covenant to follow the LORD with all his heart. Then he cleared out idols and went north to Bethel. He pulled down Jeroboam's altar and burned bones on it, as the man of God from Judah had said, but spared that man's tomb. After the exile, men of Bethel came home.",
+      "quizIntro": "These are the last questions of the path, on Josiah and the book.",
+      "explorerRecap": "Josiah heard the book and wept, and then he got to work. He made his promise in front of everyone, and it took him as far as Bethel. The word spoken against that altar had waited through many kings, and in his day it came true.",
       "handoff": "That is Bethel's whole story, from a runaway's dream to a broken altar. Scholars, the path test is waiting; Explorers, your passport is full."
     }
   }
