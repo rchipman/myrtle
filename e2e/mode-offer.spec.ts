@@ -17,6 +17,10 @@ test("no mode chosen: the first checkpoint offers the choice, once", async ({
 }) => {
   await page.goto(`${STOP}#check-1`);
   await expect(page.locator("[data-mode-offer]:visible")).toBeVisible();
+  // Continue waits for the choice, as it waits for an answer
+  await expect(
+    page.locator('[data-mode-offer][data-flow-wait="1"]:visible'),
+  ).toHaveCount(1);
   await page.getByRole("button", { name: "Take the Scholar’s path" }).click();
   await expect(page.locator("[data-mode-offer]:visible")).toHaveCount(0);
   expect(await parts(page)).toContain("check-1");

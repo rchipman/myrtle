@@ -15,6 +15,7 @@ import Link from "@/components/myrtle/link";
 import {
   useEffect,
   useId,
+  useRef,
   useState,
   type MouseEvent,
   type ReactNode,
@@ -28,6 +29,7 @@ import { cardMomentKey, countWord } from "@/components/progress/moments";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { CheckRunner, type CheckItem } from "./check-runner";
 import type { CardFaceDisplay } from "@/lib/card-faces";
+import { useFlowTarget } from "@/lib/flow";
 import { clearReturn, getReturn, setReturn } from "@/lib/path-return";
 import {
   useJourney,
@@ -212,8 +214,21 @@ export function IdeaCheckpoint({
  * The words are Rob's, shortened; the narrator waits here for the choice.
  */
 function ModeOffer() {
+  const root = useRef<HTMLElement>(null);
+  // Continue waits for the choice, as it waits for an answer
+  useFlowTarget(root, {
+    more: true,
+    wait: true,
+    back: false,
+    label: "Choose",
+    go: () => {},
+  });
   return (
-    <section data-mode-offer className="mx-auto max-w-prose text-pretty">
+    <section
+      ref={root}
+      data-mode-offer
+      className="mx-auto max-w-prose text-pretty"
+    >
       <p className="type-ui-label text-ink-muted">A challenge for you</p>
       <p className="mt-(--space-3) font-reading text-lg leading-relaxed">
         If you&rsquo;d like to earn the gilt stamp in your passport for this

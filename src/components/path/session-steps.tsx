@@ -34,7 +34,7 @@ import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { stopFinishedKey } from "@/lib/progress/path";
-import { stepsForMode } from "@/lib/progress/checkpoints";
+import { showsCheckpoints, stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
@@ -160,13 +160,15 @@ export function SessionSteps({
         )
         .map((s) => s.id),
     );
+  // only the mode's turning matters to the parts, not every progress write
+  const explorer = !!progress && !showsCheckpoints(progress);
   const steps = useMemo(
     () =>
       stepsForMode(
         skipped ? allSteps.filter((s) => !skipped.includes(s.id)) : allSteps,
-        progress,
+        { mode: explorer ? { mode: "explorer", at: 0 } : null },
       ),
-    [allSteps, skipped, progress],
+    [allSteps, skipped, explorer],
   );
   const reviewShown = steps.some((s) => s.id === "review");
   const following = useFollowAlong();
@@ -204,10 +206,16 @@ export function SessionSteps({
     const fromHash = () => {
       const id = decodeURIComponent(location.hash.slice(1));
       let i = steps.findIndex((s) => s.id === id);
-      // A link to a step this stop skipped lands on the one after it.
-      if (i < 0 && skipped?.includes(id)) {
+      // A link to a step this stop left out (a Review not due, a checkpoint
+      // an Explorer doesn't see) lands on the one after it, and the hash
+      // follows.
+      if (i < 0) {
         const at = allSteps.findIndex((s) => s.id === id);
-        i = steps.findIndex((s) => allSteps.indexOf(s) > at);
+        if (at >= 0) {
+          i = steps.findIndex((s) => allSteps.indexOf(s) > at);
+          if (i >= 0)
+            history.replaceState(history.state, "", `#${steps[i].id}`);
+        }
       }
       if (i >= 0) setIndex(i);
     };
