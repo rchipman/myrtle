@@ -255,7 +255,8 @@ export function StopNarrator({
   // the reader has: the stop's name, play and pause, and the road's next
   // and previous stop
   useEffect(() => {
-    if (!playing || !("mediaSession" in navigator)) return;
+    // from the first Play until the stop goes: a paused stop keeps its Play
+    if (!heard || !road.length || !("mediaSession" in navigator)) return;
     const media = navigator.mediaSession;
     media.metadata = new MediaMetadata({ title: label, artist: "Myrtle" });
     const handlers: [MediaSessionAction, () => void][] = [
@@ -268,7 +269,7 @@ export function StopNarrator({
     return () => {
       for (const [a] of handlers) media.setActionHandler(a, null);
     };
-  }, [playing, label]);
+  }, [heard, label, road.length]);
   // a stop with no road after it (a side stop) just ends
   const goOnRef = useRef<() => void>(() => setPlaying(false));
   useEffect(() => {

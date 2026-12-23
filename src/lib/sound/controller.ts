@@ -199,7 +199,16 @@ export function audioContext() {
  * running is wrong. */
 const wantsSound = () => {
   const s = getSound();
-  return !!s.now?.playing || !!s.beds?.playing;
+  // a stop's own beds under its deck are not claimed (useBoardSound), but
+  // their layers are set: sound is meant while a layer plays, unless paused
+  // all
+  return (
+    !s.held &&
+    (!!s.now?.playing ||
+      !!s.beds?.playing ||
+      !!s.layers.music ||
+      !!s.layers.sound)
+  );
 };
 
 /**

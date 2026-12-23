@@ -295,3 +295,15 @@ describe("the audio context keeps going under a locked screen (sound-beds-screen
     expect(quiet.resume).not.toHaveBeenCalled();
   });
 });
+
+describe("a stop's own beds keep the context awake", () => {
+  it("counts a playing bed layer, not while paused all", () => {
+    const c = { state: "suspended", resume: vi.fn(() => Promise.resolve()) };
+    setLayer("music", "bed.mp3");
+    resumeWhenNeeded(c as unknown as Parameters<typeof resumeWhenNeeded>[0]);
+    expect(c.resume).toHaveBeenCalledTimes(1);
+    pauseAll();
+    resumeWhenNeeded(c as unknown as Parameters<typeof resumeWhenNeeded>[0]);
+    expect(c.resume).toHaveBeenCalledTimes(1);
+  });
+});
