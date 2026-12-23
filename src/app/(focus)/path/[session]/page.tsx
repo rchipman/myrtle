@@ -839,7 +839,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           )}
         </>
       ),
-      action: side || offered ? undefined : closeAction,
+      action: side || offered.length ? undefined : closeAction,
     },
     // a close that offers a side stop ends on one more slide: a card for
     // each side stop and one for the road on (side-stop-handoff-choice)

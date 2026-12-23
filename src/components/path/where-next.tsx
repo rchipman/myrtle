@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
 import { ArrowRight, ImageIcon } from "lucide-react";
@@ -30,45 +32,72 @@ export function WhereNext({ choices }: { choices: WhereNextChoice[] }) {
     >
       {choices.map((c) => (
         <li key={c.id} className="contents">
-          <Link
-            href={`/path/${c.id}`}
-            data-side-stop={c.road ? undefined : c.id}
-            data-road-on={c.road ? "" : undefined}
-            className="group flex flex-col gap-(--space-3) rounded-lg outline-none focus-visible:outline-2 focus-visible:outline-focus"
-          >
-            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg mask-b-from-70%">
-              {c.sketch ? (
-                <Image
-                  src={c.sketch.src}
-                  alt={c.sketch.alt}
-                  fill
-                  sizes="(min-width: 48rem) 26rem, 100vw"
-                  className="object-cover"
-                />
-              ) : (
-                <div
-                  className="art-placeholder grid h-full w-full place-items-center"
-                  data-standin="hatched"
-                >
-                  <ImageIcon aria-hidden className="size-6 text-ink-muted" />
-                </div>
-              )}
-            </div>
-            <div>
-              <p className="type-kicker text-ink">
-                {c.kind} · {c.minutes} min
-              </p>
-              <p className="font-reading text-2xl font-medium group-hover:underline">
-                {c.title}
-              </p>
-              <p className="mt-(--space-1) inline-flex items-center gap-1 type-ui-body font-medium text-ink">
-                {c.road ? `On to stop ${c.stop}` : "Take the side stop"}
-                <ArrowRight aria-hidden className="size-4" />
-              </p>
-            </div>
-          </Link>
+          {c.road ? (
+            // the road on goes the way the footer's button goes: the deck
+            // slides down and the board takes over
+            <button
+              type="button"
+              onClick={() =>
+                document
+                  .querySelector<HTMLButtonElement>("[data-go-on]")
+                  ?.click()
+              }
+              data-road-on=""
+              className="group flex w-full flex-col text-left gap-(--space-3) rounded-lg outline-none focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <Card c={c} />
+            </button>
+          ) : (
+            <Link
+              href={`/path/${c.id}`}
+              data-side-stop={c.id}
+              className="group flex w-full flex-col text-left gap-(--space-3) rounded-lg outline-none focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <Card c={c} />
+            </Link>
+          )}
         </li>
       ))}
     </ul>
+  );
+}
+
+function Card({ c }: { c: WhereNextChoice }) {
+  return (
+    <>
+      <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg mask-b-from-70%">
+        {c.sketch && (
+          <div data-ai-art-main className="absolute inset-0">
+            <Image
+              src={c.sketch.src}
+              alt={c.sketch.alt}
+              fill
+              sizes="(min-width: 48rem) 26rem, 100vw"
+              className="object-cover"
+            />
+          </div>
+        )}
+        {/* no sketch yet, or the reader has AI art off */}
+        <div
+          data-ai-art-alt={c.sketch ? "" : undefined}
+          className="art-placeholder absolute inset-0 grid place-items-center"
+          data-standin="hatched"
+        >
+          <ImageIcon aria-hidden className="size-6 text-ink-muted" />
+        </div>
+      </div>
+      <div>
+        <p className="type-kicker text-ink">
+          {c.kind} · {c.minutes} min
+        </p>
+        <p className="font-reading text-2xl font-medium group-hover:underline">
+          {c.title}
+        </p>
+        <p className="mt-(--space-1) inline-flex items-center gap-1 type-ui-body font-medium text-ink">
+          {c.road ? `On to stop ${c.stop}` : "Take the side stop"}
+          <ArrowRight aria-hidden className="size-4" />
+        </p>
+      </div>
+    </>
   );
 }
