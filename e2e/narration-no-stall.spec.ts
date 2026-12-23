@@ -31,14 +31,15 @@ for (const width of [390, 1280]) {
         const play = HTMLMediaElement.prototype.play;
         HTMLMediaElement.prototype.play = function () {
           if (this.src.includes("/audio/paths/")) w.__voice = this;
-          // the readings come from another host than Myrtle's own audio
           // the narrator's own clips at speed, so the reading comes soon
           if (this.src.includes("/audio/paths/")) {
             this.playbackRate = 8;
             this.addEventListener("playing", () => (this.playbackRate = 8));
           }
-          const reading =
-            !!this.src && new URL(this.src).origin !== location.origin;
+          // the readings: another host's chapter files, or Myrtle's mirror of them
+          const reading = /openbible\.com|archive\.org|\/readings\//.test(
+            this.src,
+          );
           if (reading) {
             w.__tries++;
             if (w.__mode === "refuse")
@@ -69,7 +70,9 @@ for (const width of [390, 1280]) {
       await expect(
         page.locator('[data-listen] button[aria-label="Pause"]'),
       ).toBeVisible();
-      await expect(page.getByText("Tap to go on")).toHaveCount(0);
+      await expect(
+        page.getByText("Tap to go on").filter({ visible: true }),
+      ).toHaveCount(0);
     });
 
     test("a refused reading holds on it with Tap to go on, and Play starts it", async ({
@@ -97,7 +100,9 @@ for (const width of [390, 1280]) {
       await expect
         .poll(() => page.evaluate(() => (window as unknown as W).__tries))
         .toBeGreaterThan(tries);
-      await expect(page.getByText("Tap to go on")).toHaveCount(0);
+      await expect(
+        page.getByText("Tap to go on").filter({ visible: true }),
+      ).toHaveCount(0);
     });
   });
 }

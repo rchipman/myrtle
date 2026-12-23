@@ -329,6 +329,8 @@ export function StopNarrator({
     if (p && p.kind !== "pause") {
       const src = new URL(mediaUrl(p.src), location.href).href;
       if (el.src !== src) el.src = src;
+      // a file that failed to load is asked for again
+      else if (el.error) el.load();
       void el.play().catch(() => {});
     }
     // one voice at a time: whatever else was playing stops
@@ -518,9 +520,20 @@ export function StopNarrator({
     const begin = async (retry: boolean): Promise<void> => {
       try {
         if (el.readyState < 1)
-          await new Promise<void>((done) => {
-            const loaded = () => done();
-            offMeta = () => el.removeEventListener("loadedmetadata", loaded);
+          await new Promise<void>((done, fail) => {
+            const loaded = () => {
+              window.clearTimeout(t);
+              done();
+            };
+            // a file that never answers holds on this part, not for ever
+            const t = window.setTimeout(() => {
+              el.removeEventListener("loadedmetadata", loaded);
+              fail(new Error("no metadata"));
+            }, 15000);
+            offMeta = () => {
+              window.clearTimeout(t);
+              el.removeEventListener("loadedmetadata", loaded);
+            };
             el.addEventListener("loadedmetadata", loaded, { once: true });
           });
         if (gone) return;
@@ -908,7 +921,7 @@ export function StopNarrator({
   const [caption, setCaption] = useState<Caption | null>(null);
   if (waiting && caption?.id !== captionId)
     setCaption({ id: captionId, text: "Tap to go on" });
-  if (frameClip && captionOn && caption?.id !== captionId)
+  if (!waiting && frameClip && captionOn && caption?.id !== captionId)
     setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });
 
   // a picture's part (slide-art-fullscreen): the picture rises full screen
