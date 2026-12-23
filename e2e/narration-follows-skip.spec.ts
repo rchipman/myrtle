@@ -109,3 +109,45 @@ test("paused, a skip is not played until Play, which starts on the card shown", 
   // Play starts on the second card's own words
   await expect.poll(time, { timeout: 5_000 }).toBeGreaterThan(20);
 });
+
+test("Back into an idea left on its last card takes the voice to that card's words", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await chooseMode(page, "scholar");
+  await page.addInitScript(() => {
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      if (this.src.includes("/audio/paths/"))
+        (window as unknown as { __voice: HTMLMediaElement }).__voice = this;
+      return play.call(this);
+    };
+  });
+  await page.goto("/path/flood-and-tower#read-1");
+  await page.waitForTimeout(2500);
+  const voice = () =>
+    page.evaluate(() => {
+      const v = (window as unknown as { __voice: HTMLMediaElement }).__voice;
+      return { s: v.currentTime, src: v.src.split("/").pop()!.split("?")[0] };
+    });
+  await page.locator('[data-listen] button[aria-label="Play"]').click();
+  await expect
+    .poll(async () => (await voice()).s, { timeout: 30_000 })
+    .toBeGreaterThan(1);
+  // the reader reads on to the last card, then past it to the questions
+  for (let i = 0; i < 3; i++) {
+    await page
+      .getByRole("button", { name: /^Next card/ })
+      .last()
+      .click();
+    await page.waitForTimeout(300);
+  }
+  await page.getByRole("button", { name: /^Continue/ }).click();
+  await expect(page.getByText("Earn the card").first()).toBeVisible();
+  await page.getByRole("button", { name: "Back", exact: true }).click();
+  // the idea's last card (its reading) is showing again: the voice is on
+  // that slide's own first line, not the idea's clip
+  await expect
+    .poll(async () => (await voice()).src, { timeout: 5_000 })
+    .toContain("lead-in-gen-9-13-15");
+});

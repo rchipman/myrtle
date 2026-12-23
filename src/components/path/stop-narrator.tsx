@@ -59,6 +59,8 @@ import { setWordBoxes } from "@/lib/word-light";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
+/** The clock, for timestamps read in effects and handlers. */
+const nowMs = () => Date.now();
 /** A breath between one step and the next (path-narration-pauses). */
 const GAP_MS = 1200;
 /** How long the reader's own scrolling holds the page still. */
@@ -584,25 +586,24 @@ export function StopNarrator({
   // or Back, a swipe, the dots, a key) takes the voice to that slide's own
   // first line, playing or paused (paused, Play then starts there)
   const narratorTurned = useRef(0);
-  const sawAt = useRef({ index, at: flow?.at });
-  useEffect(() => {
-    const was = sawAt.current;
-    sawAt.current = { index, at: flow?.at };
-    const at = flow?.at;
-    if (at === undefined || was.at === at) return;
-    // a new step starts at its first part; arriving part-way into a deck
-    // (Back from the step after) goes to the slide shown
-    if (was.index !== index ? at === 0 : false) return;
-    if (was.index === index && was.at === undefined) return;
+  const sawAt = useRef(flow?.at);
+  const flowAtNow = useRef(flow?.at);
+  const arrivedAt = useRef(0);
+  const seekedAt = useRef(0);
+  function markSeek() {
+    seekedAt.current = nowMs();
+  }
+  /** The voice goes to the first words of the card the reader is on. */
+  function followCard(at: number, was: number) {
     // the narrator's own turn: to the card the voice is on, or on the way
     // there; anything else is the reader's
-    const turning = Date.now() - narratorTurned.current < 1500;
+    const turning = nowMs() - narratorTurned.current < 1500;
     if (
       at === want ||
       (turning &&
         want >= 0 &&
-        at >= Math.min(was.at ?? at, want) &&
-        at <= Math.max(was.at ?? at, want))
+        at >= Math.min(was, want) &&
+        at <= Math.max(was, want))
     )
       return;
     const step = document.getElementById(stepIds[index] ?? "");
@@ -613,13 +614,43 @@ export function StopNarrator({
     rewound.current = false;
     intoFor.current = `${index}|${hit.part}|${take + 1}`;
     intoRef.current = hit.ms;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- the reader's move takes the voice with it
     setInto(hit.ms);
     setPart(hit.part);
     setTake((n) => n + 1);
+  }
+  const followRef = useRef(followCard);
+  useEffect(() => {
+    flowAtNow.current = flow?.at;
+    followRef.current = followCard;
+  });
+  // arriving at a step: it starts at its first part; but a deck kept on a
+  // card from before (Back from the step after) is followed to that card
+  // once the page has published the step's own position, never over a part
+  // just picked from the list
+  useEffect(() => {
+    arrivedAt.current = nowMs();
+    sawAt.current = flow?.at;
+    const t = window.setTimeout(() => {
+      const at = flowAtNow.current;
+      if (at && nowMs() - seekedAt.current > 1500) followRef.current(at, at);
+    }, 350);
+    return () => window.clearTimeout(t);
+    // once for each step shown
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index]);
+  // a move within the step
+  useEffect(() => {
+    const was = sawAt.current;
+    const at = flow?.at;
+    sawAt.current = at;
+    if (at === undefined || was === undefined || was === at) return;
+    // a step's arrival settles first; a pick from the list is its own move
+    if (nowMs() - arrivedAt.current < 400) return;
+    if (nowMs() - seekedAt.current < 1500) return;
+    followCard(at, was);
     // the reader's move, once
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, flow?.at]);
+  }, [flow?.at]);
   useEffect(() => {
     // a step whose slides are a deck: an idea, or Where with its readings
     if (!playing || !/^(read-|where$)/.test(stepIds[index] ?? "")) return;
@@ -633,10 +664,10 @@ export function StopNarrator({
     // it only ever turns on, unless the reader takes the voice back; a card
     // the reader has turned ahead to stays
     if (flow.at < want && flow.more) {
-      narratorTurned.current = Date.now();
+      narratorTurned.current = nowMs();
       turn(1);
     } else if (flow.at > want && flow.back && rewound.current) {
-      narratorTurned.current = Date.now();
+      narratorTurned.current = nowMs();
       turn(-1);
     } else {
       aim.reached = true;
@@ -842,6 +873,7 @@ export function StopNarrator({
   // left behind
   useEffect(() => {
     if (!seek || seek.n === seekDone.current) return;
+    markSeek();
     const at = seek.name
       ? partsOf(seek.step).findIndex(
           (p) =>
