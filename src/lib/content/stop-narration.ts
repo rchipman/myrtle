@@ -440,11 +440,7 @@ export function stopScript({
           ]
         : [{ kind: "pause" as const, ms: THINK_MS }]),
       ...(arcEnds && arc ? clip(`_path/arc-${arc}`) : []),
-      ...(last
-        ? clip("_path/award")
-        : side || offers
-          ? []
-          : say("handoff")),
+      ...(last ? clip("_path/award") : side || offers ? [] : say("handoff")),
     ],
     // a close that offers a side stop reads the offer over the Where next
     // slide and waits for the reader to choose (side-stop-handoff-choice)
