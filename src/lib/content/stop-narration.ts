@@ -341,6 +341,9 @@ export function stopScript({
     pics.flatMap((p) => {
       // the opening's two views are each told, the player plays the one shown
       if (!(p.src in art) || (told.has(p.src) && !p.view)) return [];
+      // a faceless stand-in medallion is never described
+      // (narration-no-medallion-descriptions)
+      if (/\/art\/portraits\/placeholder-/.test(p.src)) return [];
       told.add(p.src);
       return say(artKey(p.src), {
         picture: p.src,
