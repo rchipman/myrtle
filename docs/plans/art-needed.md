@@ -547,6 +547,8 @@ there has none. Beyond ideas share that file but are not counted here.
 
 Exodus to Deuteronomy: Commons had no fitting free picture for these chapters (law lists, censuses, borders). Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown. Num 33, Deut 2, Deut 14 and Deut 22 have a Commons pick that Commons throttled (HTTP 429) on every retry: re-run `scripts/assets/slot-pictures.ts` on the numbers and deuteronomy picks before painting those.
 
+Held back, 8 chapters: Gen 46, Exod 1, 15, 33, 34, Lev 23, Num 13, 14 have a picture picked (public/art/chapters/gen-46.webp and exod-15.webp are on disk, not in git), but it would reach a Whole Story slide that has no written or voiced art part yet (slide-art-narration test). They ship with the path-slide-pictures-* items.
+
 | Chapter | Brief |
 | --- | --- |
 | Exod 21 | A servant going free in the seventh year at a tent door, his master handing him a bundle (21:2); ox in a pen behind |
