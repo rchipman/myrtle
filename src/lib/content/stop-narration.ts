@@ -217,6 +217,9 @@ const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+/** a portrait medallion, in the round frame */
+const MEDALLION = /\/art\/portraits\/[^?]*-medallion/;
+
 /** A slide picture's part, by its file: `/art/paths/sketch/x.webp` is
  * `art-paths-sketch-x` (narrate.mjs names it the same). */
 export const artKey = (src: string) =>
@@ -344,9 +347,9 @@ export function stopScript({
     pics.flatMap((p) => {
       // the opening's two views are each told, the player plays the one shown
       if (!(p.src in art) || (told.has(p.src) && !p.view)) return [];
-      // a faceless stand-in medallion is never described
-      // (narration-no-medallion-descriptions)
-      if (/\/art\/portraits\/placeholder-/.test(p.src)) return [];
+      // no medallion is ever described, faceless or stand-in: a real-face one
+      // gets its own part (narration-likeness-faces; narration-medallion-lines-fix)
+      if (MEDALLION.test(p.src)) return [];
       told.add(p.src);
       // art the AI-art setting hides is told only with it on: the sketches,
       // portraits and stand-ins, whichever view the opening has

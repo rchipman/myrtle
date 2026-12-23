@@ -15,7 +15,7 @@ import { artKey, type NarrationPart } from "./stop-narration";
  * after the words on its card, and each maker's note is said once a path.
  */
 const PATH = "whole-story";
-const STAND_IN = /\/art\/portraits\/placeholder-/;
+const MEDALLION = /\/art\/portraits\/[^?]*-medallion/;
 const json = <T>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
 const narration = json<{
   stops: Record<string, { art?: Record<string, string> }>;
@@ -76,9 +76,8 @@ describe(
           for (const c of clips(parts))
             if (c.picture) told.set(c.picture, told.get(c.picture) ?? step);
         for (const p of pics) {
-          // a faceless stand-in medallion has no part
-          // (narration-no-medallion-descriptions)
-          if (STAND_IN.test(p.src)) continue;
+          // no medallion has a part (narration-medallion-lines-fix)
+          if (MEDALLION.test(p.src)) continue;
           if (!narration.stops[stop]?.art?.[p.src])
             gaps.push(`${stop} ${p.src}: unwritten`);
           else if (!manifest[`${stop}/${artKey(p.src)}`])
@@ -97,25 +96,22 @@ describe(
       expect(gaps).toEqual([]);
     });
 
-    it("never describes a stand-in medallion, always a real portrait's", () => {
+    it("never describes a medallion, faceless or stand-in", () => {
       const played: string[] = [];
-      const missing: string[] = [];
-      for (const { stop, found, script } of all) {
+      const kept: string[] = [];
+      for (const { stop, script } of all)
         for (const parts of Object.values(script))
           for (const c of clips(parts))
-            if (c.picture && STAND_IN.test(c.picture))
+            if (c.picture && MEDALLION.test(c.picture))
               played.push(`${stop} ${c.picture}`);
-        const told = new Set(
-          Object.values(script).flatMap((parts) =>
-            clips(parts).flatMap((c) => (c.picture ? [c.picture] : [])),
-          ),
-        );
-        for (const p of slidePictures(found.session, script))
-          if (/\/art\/portraits\/(sketch|stage)-.*-medallion/.test(p.src))
-            if (!told.has(p.src)) missing.push(`${stop} ${p.src}`);
-      }
+      for (const [stop, v] of Object.entries(narration.stops))
+        for (const [src, text] of Object.entries(v.art ?? {})) {
+          if (MEDALLION.test(src)) kept.push(`${stop} ${src}`);
+          if (/faceless medallion/i.test(text))
+            kept.push(`${stop} ${src} says it`);
+        }
       expect(played).toEqual([]);
-      expect(missing).toEqual([]);
+      expect(kept).toEqual([]);
     });
 
     it("tells a picture after the words on its card", () => {
@@ -125,9 +121,10 @@ describe(
           ? `picture ${c.picture.split("/").pop()}`
           : c.src.split("/").pop(),
       );
-      // the idea's medallion after the idea; a reading's picture after it
+      // the idea's medallion is not told (narration-medallion-lines-fix); a
+      // reading's picture is, after its verses
       const idea = read.findIndex((x) => x?.startsWith("_idea--"));
-      expect(read[idea + 1]).toMatch(/^picture /);
+      expect(read[idea + 1]).not.toMatch(/^picture /);
       const verses = script["read-1"].findIndex(
         (p) => p.kind === "verses" && p.ref === "Gen 1:1-3",
       );
