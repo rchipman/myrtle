@@ -399,9 +399,6 @@ export function StopNarrator({
   // the step's end reads the page as it is then: a checkpoint's questions
   // are known only once its step shows
   const nextStepRef = useRef(() => {});
-  useEffect(() => {
-    nextStepRef.current = nextStep;
-  });
   function nextStep() {
     const id = stepIds[index];
     // the Scholar answers the questions before going on; every reader
@@ -418,6 +415,9 @@ export function StopNarrator({
     if (index < stepIds.length - 1) go(index + 1);
     else goOnRef.current();
   }
+  useEffect(() => {
+    nextStepRef.current = nextStep;
+  });
 
   // play the part where the player is
   useEffect(() => {
