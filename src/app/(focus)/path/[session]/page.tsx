@@ -859,6 +859,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                     title: x.title,
                     kind: "A side stop",
                     minutes: x.minutes,
+                    sketch:
+                      x.sketch && isVisible(x.sketch) ? x.sketch : undefined,
                   })),
                   {
                     id: next.id,
