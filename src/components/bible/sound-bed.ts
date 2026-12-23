@@ -245,9 +245,21 @@ export function useSoundBed({
 
   const me = useRef<symbol>(null);
   me.current ??= Symbol(kind);
+  // the stretch's own clip carries its mood list, which a stand-in lacks
+  const stretchRef = useRef(stretch);
+  useEffect(() => {
+    stretchRef.current = stretch;
+  });
+  const seenTake = useRef(take);
 
   useEffect(() => {
     const self = me.current!; // the next chapter's reading has begun: this page has the bed now
+    // the widget's own beds don't take the layer back from a page that has
+    // it since, on a level or mute change: only a new take (carry, pick) does
+    const retake = take !== seenTake.current;
+    seenTake.current = take;
+    if (!carries && playing && !retake && owner[kind] && owner[kind] !== self)
+      return;
     if (playing) {
       handing[kind] = undefined;
       owner[kind] = self;
@@ -310,7 +322,10 @@ export function useSoundBed({
       if (until <= Date.now()) {
         // still playing as the page goes: the corner widget carries it on
         const id = lastClip[kind];
-        const clip = id ? known.get(id) : undefined;
+        const own = id ? known.get(id) : undefined;
+        // a rotated-in piece carries the stretch's mood list on
+        const list = own?.list ?? stretchRef.current?.list;
+        const clip = own && (list ? { ...own, list } : own);
         if (carries && clip && carrier && owner[kind] === me.current) {
           handing[kind] = Date.now() + HANDOFF_MS;
           carrier(kind, clip);

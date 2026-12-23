@@ -6,6 +6,7 @@ import {
   bedsPlaying,
   claim,
   claimBeds,
+  ownsBeds,
   releaseBeds,
   resumeWhenNeeded,
   toggleBeds,
@@ -184,6 +185,16 @@ describe("who plays the beds", () => {
     expect(getSound().beds?.playing).toBe(true);
     releaseBeds(widget);
     expect(getSound().beds).toBeUndefined();
+  });
+  it("a player knows whether the pill is still its own", () => {
+    const board = beds("Stop 1");
+    const widget = beds("Genesis 1");
+    claimBeds(board);
+    expect(ownsBeds(board)).toBe(true);
+    claimBeds(widget);
+    expect(ownsBeds(board)).toBe(false);
+    claimBeds(board);
+    expect(ownsBeds(board)).toBe(true);
   });
   it("a new label goes with the next word from its player", () => {
     const board = beds("Stop 1");

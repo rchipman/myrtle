@@ -209,13 +209,11 @@ export function SoundWidget() {
     soundCtl.audioContext();
     if (clip && s.mix[kind] === 0) soundCtl.setLevel(kind, 0.7);
     // the other layer keeps what plays now (a page's, or the widget's own)
-    const playing = {
-      music: knownClip(s.layers.music),
-      sound: knownClip(s.layers.sound),
-    };
+    // (paused, no layer plays: the widget's own selection stands)
     setCarry((c) => ({
       ...c,
-      ...playing,
+      music: knownClip(s.layers.music) ?? c.music,
+      sound: knownClip(s.layers.sound) ?? c.sound,
       [kind]: clip,
       from: s.beds?.href ? { label: s.beds.label, href: s.beds.href } : c.from,
       on: true,

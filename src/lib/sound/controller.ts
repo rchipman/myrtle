@@ -306,6 +306,11 @@ export function claimBeds(p: BedsPlayer, on = true) {
   return () => releaseBeds(p);
 }
 
+/** Whether this player is the one the pill drives now. */
+export function ownsBeds(p: BedsPlayer) {
+  return bedsBy === p;
+}
+
 export function releaseBeds(p: BedsPlayer) {
   if (bedsBy !== p) return;
   bedsBy = null;

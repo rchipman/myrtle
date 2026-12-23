@@ -175,8 +175,12 @@ export function useBoardSound(
       soundCtl.claimBeds(p, on);
     }
     player.current.label = label ?? "";
+    // a pick in the widget took the pill; a new stop's beds are the board's
+    // again, so the pill pauses what is audible
+    if (on && hasBeds && !soundCtl.ownsBeds(player.current))
+      soundCtl.claimBeds(player.current, true);
     soundCtl.bedsPlaying(player.current, on && hasBeds);
-  }, [claimed, label, on, hasBeds]);
+  }, [claimed, label, on, hasBeds, sound?.music?.id, sound?.scene?.id]);
   // Next keeps a board it leaves mounted but hidden, running this cleanup
   // as it hides and the claim above again as it shows: the player is
   // forgotten here, so a board shown again claims the widget afresh
