@@ -142,6 +142,10 @@ export function StopNarrator({
   // how far into the part, in ms; a restart of the same part bumps `take`
   const [into, setInto] = useState(0);
   const [take, setTake] = useState(0);
+  // the part the browser would not play (narration-stalls-mid-stop): the
+  // caption band says to tap, and Play starts this same part
+  const [blocked, setBlocked] = useState("");
+  const warmed = useRef<HTMLAudioElement | null>(null);
   const intoRef = useRef(0);
   // which part and take intoRef was last written for: a part starts part-way
   // only from its own place (a pause, then Play), never from a late tick of
@@ -331,6 +335,7 @@ export function StopNarrator({
     const now = soundCtl.getSound().now;
     if (now?.playing && !ours(now)) soundCtl.toggle();
     soundCtl.claim(player.current!);
+    setBlocked("");
     setPlaying(true);
     setHeard(true);
   }
@@ -473,12 +478,78 @@ export function StopNarrator({
     const stopAt = p.kind === "verses" ? p.end / 1000 : Infinity;
     if (el.src !== src) el.src = src;
     el.volume = Math.min(1, voiceLevel);
-    const seek = () => {
-      el.currentTime = at;
-      void el.play().catch(() => setPlaying(false));
+    // a part change never ends in a pause the reader didn't ask for
+    // (narration-stalls-mid-stop): this effect's own part is waited on until
+    // its file has the place and enough data, played, and an AbortError (a
+    // reload or seek cutting in, a far chapter file still loading) is tried
+    // once more. A refusal that stays (the browser wanting a tap, a reading
+    // that will not load) pauses on this part and says so in the caption
+    // band; Play then starts this same part, and none is skipped.
+    let gone = false;
+    const note = (what: string, e: unknown) =>
+      console.warn(`narrator ${what}:`, (e as Error)?.name ?? e, {
+        part: p.kind,
+        before: parts[part - 1]?.kind,
+        after: parts[part + 1]?.kind,
+      });
+    const giveUp = (e: unknown) => {
+      if (gone) return;
+      note("held on a part", e);
+      setBlocked(partKey);
+      setPlaying(false);
     };
-    if (el.readyState >= 1) seek();
-    else el.addEventListener("loadedmetadata", seek, { once: true });
+    const ready = () =>
+      new Promise<void>((done) => {
+        const ok = () => el.readyState >= 3 && !el.seeking;
+        if (ok()) return done();
+        const events = ["canplay", "seeked", "loadeddata"];
+        const finish = () => {
+          window.clearTimeout(t);
+          for (const ev of events) el.removeEventListener(ev, check);
+          done();
+        };
+        const check = () => ok() && finish();
+        // play() itself waits for data: past a slow load, try it anyway
+        const t = window.setTimeout(finish, 8000);
+        for (const ev of events) el.addEventListener(ev, check);
+        offReady = finish;
+      });
+    let offReady = () => {};
+    const begin = async (retry: boolean): Promise<void> => {
+      try {
+        if (el.readyState < 1)
+          await new Promise<void>((done) => {
+            const loaded = () => done();
+            offMeta = () => el.removeEventListener("loadedmetadata", loaded);
+            el.addEventListener("loadedmetadata", loaded, { once: true });
+          });
+        if (gone) return;
+        if (Math.abs(el.currentTime - at) > 0.05) el.currentTime = at;
+        await ready();
+        if (gone) return;
+        await el.play();
+      } catch (e) {
+        if (gone) return;
+        if (retry && (e as Error)?.name === "AbortError") {
+          note("play interrupted, trying again", e);
+          return begin(false);
+        }
+        giveUp(e);
+      }
+    };
+    let offMeta = () => {};
+    void begin(true);
+    // the reading after this part's file, warmed while this plays
+    const next = parts.slice(part + 1).find((q) => q.kind !== "pause");
+    if (next?.kind === "verses") {
+      const warm = new URL(mediaUrl(next.src), location.href).href;
+      if (warm !== src && warmed.current?.src !== warm) {
+        const a = new Audio();
+        a.preload = "auto";
+        a.src = warm;
+        warmed.current = a;
+      }
+    }
     const tick = () => {
       // a late tick after the part ended must not set the next part's start
       if (ended) return;
@@ -490,13 +561,16 @@ export function StopNarrator({
         onEnd();
       }
     };
-    // a clip that will not load is passed over, not waited on
-    const skip = () => onEnd();
+    // a narrator clip that will not load is passed over, not waited on; a
+    // reading that will not is held on, never skipped
+    const skip = (e: Event) => (p.kind === "verses" ? giveUp(e) : onEnd());
     el.addEventListener("timeupdate", tick);
     el.addEventListener("ended", onEnd);
     el.addEventListener("error", skip);
     return () => {
-      el.removeEventListener("loadedmetadata", seek);
+      gone = true;
+      offMeta();
+      offReady();
       el.removeEventListener("timeupdate", tick);
       el.removeEventListener("ended", onEnd);
       el.removeEventListener("error", skip);
@@ -823,9 +897,17 @@ export function StopNarrator({
   // the narrator's frame, which the slide doesn't show, as a caption over
   // it (narration-captions); the last one kept while the band sinks away
   const frameClip = p?.kind === "clip" && p.caption ? p : undefined;
-  const captionOn = captions && heard && !!frameClip;
-  const captionId = frameClip ? `${index}|${saidAt}|${frameClip.src}` : "";
+  // a part held on (the browser would not play it): its band says to tap
+  const waiting = blocked === partKey;
+  const captionOn = waiting || (captions && heard && !!frameClip);
+  const captionId = waiting
+    ? `blocked|${partKey}`
+    : frameClip
+      ? `${index}|${saidAt}|${frameClip.src}`
+      : "";
   const [caption, setCaption] = useState<Caption | null>(null);
+  if (waiting && caption?.id !== captionId)
+    setCaption({ id: captionId, text: "Tap to go on" });
   if (frameClip && captionOn && caption?.id !== captionId)
     setCaption({ id: captionId, text: frameClip.text, words: frameClip.words });
 
