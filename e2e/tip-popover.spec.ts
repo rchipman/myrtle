@@ -26,4 +26,10 @@ test("opening the sound menu hides the sound button's tip", async ({
   await page.mouse.move(0, 0);
   await button.hover();
   await expect(page.getByRole("tooltip")).toHaveCount(0);
+  // moving straight from a neighbour's tip back to it leaves no tip up
+  const next = page.locator("button[data-tip]:visible").nth(1);
+  await next.hover();
+  await expect(page.getByRole("tooltip")).toBeVisible();
+  await button.hover();
+  await expect(page.getByRole("tooltip")).toHaveCount(0);
 });

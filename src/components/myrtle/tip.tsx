@@ -32,7 +32,9 @@ const NOTE: Record<TipTone, string> = {
 function opensOpenPopover(mark: HTMLElement) {
   const id = mark.getAttribute("popovertarget");
   const pop = id ? document.getElementById(id) : null;
-  return !!pop?.matches(":popover-open");
+  // Safari before 17 has no :popover-open and throws on it
+  if (!pop?.showPopover) return false;
+  return pop.matches(":popover-open");
 }
 
 type Shown = { text: string; note?: string; tone: TipTone; rect: DOMRect };
@@ -61,7 +63,13 @@ export function TipLayer() {
       );
       if (!mark) return;
       const text = mark.dataset.tip;
-      if (!text || opensOpenPopover(mark)) return;
+      if (!text) return;
+      if (opensOpenPopover(mark)) {
+        // moving straight from another tip to this button: that one goes
+        setTip(null);
+        setAt(null);
+        return;
+      }
       setTip({
         text,
         note: mark.dataset.tipNote,
