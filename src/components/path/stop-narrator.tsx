@@ -201,6 +201,17 @@ export function StopNarrator({
     setInto(0);
   }
 
+  // the reader's choice of a mode while the offer is said takes the offer
+  // out of the parts: what plays starts again from the step's first part
+  // (narration-quiz-invite-voice)
+  const [wasUnchosen, setWasUnchosen] = useState(unchosen);
+  if (wasUnchosen !== unchosen) {
+    setWasUnchosen(unchosen);
+    setPart(0);
+    setInto(0);
+    setTake((t) => t + 1);
+  }
+
   // the stop's whole length and how far through it, for the ring
   const lengths = stepIds.map((_, i) =>
     partsOf(i).reduce((t, p) => t + length(p), 0),

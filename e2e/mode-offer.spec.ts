@@ -83,3 +83,35 @@ test("a Scholar is not told the offer", async ({ page }) => {
   const played = await playedAtCheck(page);
   expect(played.some((s) => s.includes("modeoffer"))).toBe(false);
 });
+
+for (const choice of ["Take the Scholar’s path", "Just explore"]) {
+  test(`choosing "${choice}" while the offer is said stops it`, async ({
+    page,
+  }) => {
+    // the media elements the narrator makes, kept to see which are playing
+    await page.addInitScript(() => {
+      const w = window as unknown as { __els: Set<HTMLMediaElement> };
+      w.__els = new Set();
+      HTMLMediaElement.prototype.play = new Proxy(
+        HTMLMediaElement.prototype.play,
+        {
+          apply(target, el: HTMLMediaElement, args) {
+            w.__els.add(el);
+            return Reflect.apply(target, el, args);
+          },
+        },
+      );
+    });
+    const offerPlaying = () =>
+      page.evaluate(() =>
+        [...(window as unknown as { __els: Set<HTMLMediaElement> }).__els].some(
+          (a) => !a.paused && a.currentSrc.includes("modeoffer"),
+        ),
+      );
+    await page.goto(`${STOP}#check-1`);
+    await page.locator('[data-listen] button[aria-label="Play"]').click();
+    await expect.poll(offerPlaying).toBe(true);
+    await page.getByRole("button", { name: choice }).click();
+    await expect.poll(offerPlaying).toBe(false);
+  });
+}
