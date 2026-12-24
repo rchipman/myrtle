@@ -73,25 +73,29 @@ describe(
       return { stop, script, further };
     });
 
-    // Held until the 116 parts are fact checked and voiced: they are
-    // written, waiting in the data root (sweep/go-further-pictures-narrated,
-    // merge.mjs folds them in). Turn this on with them.
-    it.skip("tells every Go further picture after the section the sheet sets it by", () => {
+    it("tells every Go further picture after the section the sheet sets it by", () => {
       const gaps: string[] = [];
       let n = 0;
       for (const { stop, script, further } of all)
         further.forEach((imgs, i) => {
           const step = `further-${i + 1}`;
           const parts = script[step] ?? [];
+          // a clip's file name, without its ?v= hash
           const src = (p: NarrationPart) =>
-            p.kind === "clip" ? p.src.split("/").pop() : undefined;
+            p.kind === "clip"
+              ? p.src.split("?")[0].split("/").pop()
+              : undefined;
           // the lead-ins into the passage and into Evidence (or the hand-off)
+          // (_further/<idea>/passage.mp3, or <stop>--passage.mp3)
           const passage = parts.findIndex((p) =>
-            src(p)?.endsWith("--passage.mp3"),
+            /(^|--)passage\.mp3$/.test(src(p) ?? ""),
           );
           const after = parts.findIndex((p) =>
-            /--(evidence|handoff)\.mp3$/.test(src(p) ?? ""),
+            /(^|--)(evidence|handoff)\.mp3$/.test(src(p) ?? ""),
           );
+          // a Go further whose passage lead-in isn't voiced yet (Ruth's,
+          // 2026-12-24) is placed by the sheet alone: no order to check
+          const ordered = passage >= 0 && after >= 0;
           imgs.forEach((img, j) => {
             if (MEDALLION.test(img.src)) return;
             n++;
@@ -106,9 +110,9 @@ describe(
             if (at < 0) return gaps.push(`${where}: not told`);
             // the first after More to know, before the passage; the second
             // after the passage, before Evidence
-            if (j === 0 && passage >= 0 && at > passage)
+            if (ordered && j === 0 && at > passage)
               gaps.push(`${where}: after the passage`);
-            if (j === 1 && (at < passage || at > after))
+            if (ordered && j === 1 && (at < passage || at > after))
               gaps.push(`${where}: not after the passage`);
             const c = parts[at] as Clip;
             if (!c.aside) gaps.push(`${where}: not an aside`);
