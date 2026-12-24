@@ -364,7 +364,7 @@ export function DiveNarrator({
           moved={take}
           clock={captionClock}
         />
-        <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 px-1.5 py-1 font-ui shadow-raised backdrop-blur-sm">
+        <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-rule bg-surface-raised px-1.5 py-1 font-ui shadow-raised">
           <PlayRing
             playing={playing}
             done={done}
