@@ -15,6 +15,9 @@ import { unrespell } from "@/lib/pronounce";
 export type Lit = {
   at: Said;
   verse?: number;
+  /** The verse's chapter in a quote that crosses chapters (0 for its
+   * first): see NarrationPart's `run`. */
+  run?: number;
   /** The word being said: its index in the clip's words, or in the verse's. */
   word?: number;
 };
@@ -55,6 +58,7 @@ export function litAt(
   return {
     at: at.at ?? part.at,
     verse: at.v,
+    ...(part.run !== undefined && { run: part.run }),
     ...(word >= 0 && { word }),
   };
 }
@@ -62,7 +66,34 @@ export function litAt(
 /** The same lit part, as one string, to tell when it changes (the word
  * left out: it moves many times a second and is lit apart). */
 export const litKey = (lit: Lit | null) =>
-  lit ? `${lit.at}#${lit.verse ?? ""}` : "";
+  lit ? `${lit.at}#${lit.run ?? ""}:${lit.verse ?? ""}` : "";
+
+/**
+ * A verse's pieces on the page (data-v, SpeechText) under `root`. In a
+ * quote that crosses chapters the verse numbers start again in each, so
+ * with a `run` only the pieces in that chapter count: a chapter begins
+ * where a quote's verse numbers fall back.
+ */
+export function versePieces(
+  root: HTMLElement,
+  verse: number,
+  run?: number,
+): HTMLElement[] {
+  if (run === undefined)
+    return [...root.querySelectorAll<HTMLElement>(`[data-v="${verse}"]`)];
+  // each translation's quote counts its chapters apart
+  const quotes = [...root.querySelectorAll<HTMLElement>("blockquote")];
+  return (quotes.length ? quotes : [root]).flatMap((q) => {
+    let at = 0;
+    let last = 0;
+    return [...q.querySelectorAll<HTMLElement>("[data-v]")].filter((el) => {
+      const v = Number(el.dataset.v);
+      if (v < last) at++;
+      last = v;
+      return at === run && v === verse;
+    });
+  });
+}
 
 /** A word as the page shows it: letters and digits, apostrophes inside, and
  * a hyphen (plain, non-breaking or soft) joining letters into one word, as

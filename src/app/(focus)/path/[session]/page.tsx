@@ -27,7 +27,7 @@ import {
   verseView,
 } from "@/components/myrtle/idea-cards";
 import { Fragment, type ReactNode } from "react";
-import { hasFurther } from "@/lib/idea-cards";
+import { hasFurther, readsInScripture } from "@/lib/idea-cards";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { PassageReader } from "@/components/myrtle/passage-reader";
 import { ReadMark, ReadTracker } from "@/components/progress/reading";
@@ -362,7 +362,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               title: "Go further",
               crumb: `Idea ${i + 1} of ${ideas.length} · Go further`,
               // Read it in Scripture in the footer's centre (Rob, 2026-12-18)
-              foot: k.book === "ruth" && (
+              foot: readsInScripture(k) && (
                 <ReadItInScriptureButton refs={k.whereToRead} />
               ),
               content: (
@@ -375,7 +375,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                     notes={notes}
                     nested
                     open
-                    scriptureReader={k.book === "ruth"}
+                    scriptureReader={readsInScripture(k)}
                     // none the stop has already shown
                     // (go-further-no-repeat-pictures)
                     pictures={pictures.further[i]}

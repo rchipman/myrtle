@@ -184,3 +184,12 @@ export const hasFurther = (idea: {
   idea.whereToRead.length > 0 ||
   idea.deeper.length > 0 ||
   idea.claims.length > 0;
+
+/**
+ * Whether a Path stop's Go further sends its passages to Read it in
+ * Scripture (the Ruth pilot, read-it-in-scripture) in place of laying them
+ * open: then the sheet shows only links to them, and the narrator, who
+ * reads only what is shown, leaves them out (go-further-narrated).
+ */
+export const readsInScripture = (idea: { book: string }) =>
+  idea.book === "ruth";

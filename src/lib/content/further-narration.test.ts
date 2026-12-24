@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
-import { hasFurther } from "@/lib/idea-cards";
+import { hasFurther, readsInScripture } from "@/lib/idea-cards";
 import { kept } from "@/lib/narration-options";
 import { findSession, visiblePath } from "./paths";
 import { scriptFor } from "./path-scripts";
@@ -22,6 +22,29 @@ const on = { pictureTalk: true, asides: true };
 const off = { pictureTalk: true, asides: false };
 const at = (p: NarrationPart) => (p.kind === "pause" ? undefined : p.at);
 
+// A passage across chapters (flood-and-covenant's Gen 6:9-9:17) lights
+// every chapter's verses: each window names its chapter, as the page's
+// verse numbers start again in each, and no verse is left dark because
+// its number was read in a chapter before.
+describe("a Go further passage across chapters", () => {
+  it("lights every chapter, each by its place in the quote", () => {
+    const parts = passageReadings("Gen 6:9-9:17");
+    expect(parts.map((p) => p.kind === "verses" && [p.ref, p.run])).toEqual([
+      ["Gen 6:9-22", 0],
+      ["Gen 7:1-24", 1],
+      ["Gen 8:1-22", 2],
+      ["Gen 9:1-17", 3],
+    ]);
+    for (const p of parts)
+      if (p.kind === "verses")
+        expect(p.times?.every((t) => t.at !== null)).toBe(true);
+  });
+  it("leaves a one-chapter passage as it was", () => {
+    const [p] = passageReadings("Gen 22:1-19");
+    expect(p.kind === "verses" && p.run).toBeUndefined();
+  });
+});
+
 describe("a Whole Story Go further is read aloud as shown", () => {
   it.each(stops)("%s", (id) => {
     const found = findSession(id)!;
@@ -41,11 +64,15 @@ describe("a Whole Story Go further is read aloud as shown", () => {
         expect.arrayContaining([
           ...k.deeper.map((_, n) => `further:deeper-${n + 1}`),
           ...evidenceOrder(k.claims).map((_, n) => `further:claim-${n + 1}`),
-          ...k.whereToRead
+          ...(readsInScripture(k) ? [] : k.whereToRead)
             .filter((r) => passageReadings(r).length)
             .map((r) => `verse:${r}`),
         ]),
       );
+      // where the sheet shows only links to its passages (the Ruth
+      // pilot), none is read: every word heard is on the page
+      if (readsInScripture(k))
+        expect(heard.some((p) => p.kind === "verses")).toBe(false);
       // every passage plays in full, chapter by chapter
       for (const r of k.whereToRead)
         expect(passageReadings(r).length, r).toBeGreaterThan(0);

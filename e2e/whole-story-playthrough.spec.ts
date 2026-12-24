@@ -53,6 +53,9 @@ type Probe = {
   failed: string[];
   /** The readings seen with a verse lit in view while they played. */
   verseLit: Record<string, true>;
+  /** How far the voice has played, in s, so a long reading (Genesis 27,
+   * 23 s at 16 times) is not taken for a silence. */
+  played: number;
 };
 
 const road = path.sessions.map((s) => s.id);
@@ -84,6 +87,15 @@ const norm = (s: string) =>
       SPOKEN_BOOK_NUMBER,
       (_, n: string, book: string) => `${BOOK_NUMBER[n]} ${book}`,
     )
+    // a reference as the voice says it ("chapter 11, verse 9", "1 to 19")
+    // and the page prints it ("11:9", "1-19")
+    .replace(/\b(chapters?|verses?) (?=\d)/g, "")
+    .replace(/\b(\d+) to (?=\d)/g, "$1 ")
+    // what the voice spells out: "St Paul", "Jeroboam II", "King Jr"
+    .replace(/\bst\b/g, "saint")
+    .replace(/\bjr\b/g, "junior")
+    .replace(/\biii\b/g, "the third")
+    .replace(/\bii\b/g, "the second")
     .trim();
 /**
  * A clip's first words, as the page prints them. The voiced script respells
@@ -106,9 +118,26 @@ const opening = (key: string) => {
   return (best.length ? best : [""]).slice(0, 5).join(" ");
 };
 
+/**
+ * A narration clip by its path under the path's folder (a Go further's
+ * reading sits in a folder of its own: _further--<idea>/deeper-1.mp3,
+ * go-further-narrated), anything else by its file.
+ */
+const clipName = (s: string) => {
+  const f = s.split("?")[0];
+  const under = f.match(/\/audio\/paths\/[^/]+\/(.+)$/)?.[1];
+  return decodeURIComponent(under ?? f.split("/").pop()!);
+};
+
 async function playStop(page: Page, stop: string, preset?: string) {
   await page.addInitScript(() => {
-    const probe: Probe = { heard: [], ended: [], failed: [], verseLit: {} };
+    const probe: Probe = {
+      heard: [],
+      ended: [],
+      failed: [],
+      verseLit: {},
+      played: 0,
+    };
     (window as unknown as { __probe: Probe }).__probe = probe;
     // the breaths, the slide moves and the deck's landing, cut short
     const later = window.setTimeout.bind(window);
@@ -135,6 +164,7 @@ async function playStop(page: Page, stop: string, preset?: string) {
     let voice: HTMLMediaElement | null = null;
     setInterval(() => {
       if (!voice || voice.paused) return;
+      probe.played = voice.currentTime;
       const lit = [
         ...document.querySelectorAll(
           "[data-said][data-now], [data-said] [data-now]",
@@ -160,11 +190,12 @@ async function playStop(page: Page, stop: string, preset?: string) {
         // view, or (a line of the narrator's own) shown in the caption;
         // looked at twice, as a reading's first verse lights on a tick
         const look = () => {
-          const lit = [
+          const marked = [
             ...document.querySelectorAll<HTMLElement>(
               "[data-said][data-now], .narr-band[data-shown] .atlas-cinema-line",
             ),
-          ].filter(inView);
+          ];
+          const lit = marked.filter(inView);
           const verses = [
             // a verse of a passage, or a one-verse card's whole verse
             ...document.querySelectorAll(
@@ -173,7 +204,21 @@ async function playStop(page: Page, stop: string, preset?: string) {
           ].filter(inView);
           h.verse ||= verses.length > 0;
           h.lit ||= lit.length > 0 || h.verse;
-          h.text += ` ${lit.map((e) => e.textContent).join(" ")}`;
+          // the words as the word light counts them: a Then & Now chip's
+          // label for screen readers, a note mark and the like left out
+          // (stop-narrator's NOT_TEXT)
+          const shown = (e: HTMLElement) => {
+            const c = e.cloneNode(true) as HTMLElement;
+            for (const x of c.querySelectorAll(
+              'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only',
+            ))
+              x.remove();
+            return c.textContent;
+          };
+          // the words lit anywhere: a short line far down a Go further
+          // (an Evidence line after its passage) is over at 16 times speed
+          // before the scroll to it lands; being in view is the `lit` check
+          h.text += ` ${marked.map(shown).join(" ")}`;
         };
         later(look, 150);
         later(look, 600);
@@ -234,12 +279,15 @@ async function playStop(page: Page, stop: string, preset?: string) {
   const resumes: string[] = [];
   let quiet = Date.now();
   let count = 0;
+  let played = 0;
   for (;;) {
     await page.waitForTimeout(500);
     const p = await probe();
     if (p.ended.some((s) => s.split("?")[0].endsWith(handoff))) break;
-    if (voiced(p).length !== count) {
+    // quiet: no new part begun, and the voice not moving on in this one
+    if (voiced(p).length !== count || p.played !== played) {
       count = voiced(p).length;
+      played = p.played;
       quiet = Date.now();
     }
     // a reader still to choose is offered the Scholar's path or to explore,
@@ -252,7 +300,7 @@ async function playStop(page: Page, stop: string, preset?: string) {
     }
     // the player waits for the reader: press Play, as a reader would
     if (await playButton.isVisible()) {
-      const last = voiced(p).at(-1)!.src.split("/").pop()!.split("?")[0];
+      const last = clipName(voiced(p).at(-1)!.src);
       resumes.push(last);
       if (resumes.length > 8)
         throw new Error(
@@ -268,14 +316,7 @@ async function playStop(page: Page, stop: string, preset?: string) {
       );
   }
   const p = await probe();
-  // a narration clip by its path under the path's folder (a Go further's
-  // reading sits in a folder of its own: _further--<idea>/deeper-1.mp3,
-  // go-further-narrated), anything else by its file
-  const name = (s: string) => {
-    const f = s.split("?")[0];
-    const under = f.match(/\/audio\/paths\/[^/]+\/(.+)$/)?.[1];
-    return decodeURIComponent(under ?? f.split("/").pop()!);
-  };
+  const name = clipName;
   // a clip's play and the seek after it each fire "playing": one part,
   // lit if either saw it lit
   const parts = (heard: Heard[]) =>
@@ -347,8 +388,9 @@ async function playStop(page: Page, stop: string, preset?: string) {
   const summary = {
     stop,
     further: narr
-      // the invitations: a Go further read aloud is in its own folder
-      .filter((h) => /^_further--[^/]+\.mp3$/.test(name(h.src)))
+      // the invitations: the short one when Asides are off, the one that
+      // leads into the reading (in the Go further's own folder) when on
+      .filter((h) => /^_further--[^/]+(\.mp3|\/invite\.mp3)$/.test(name(h.src)))
       .map((h) => `${name(h.src)} ${h.hash}`),
     clips: narr.length,
     readings: readings.length,
@@ -421,8 +463,8 @@ test("a Go further invitation waits for Play, 1280", async ({ page }) => {
   expect(s.wrongWords).toEqual([]);
   // both ideas' cards are in: each invitation is said, and waits for Play
   const both = [
-    "_further--leave-your-country.mp3",
-    "_further--binding-of-isaac.mp3",
+    "_further--leave-your-country/invite.mp3",
+    "_further--binding-of-isaac/invite.mp3",
   ];
   expect(s.further.map((f) => f.split(" ")[0])).toEqual(both);
   expect(s.resumes).toEqual([...both, reflectStop("abrahams-call")]);

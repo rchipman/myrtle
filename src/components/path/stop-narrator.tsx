@@ -47,6 +47,7 @@ import {
   litAt,
   litKey,
   SHOWN_WORD,
+  versePieces,
   type Lit,
 } from "@/lib/path-follow";
 import { NarrationCaption, type Caption } from "./narration-caption";
@@ -811,9 +812,7 @@ export function StopNarrator({
     const quiet = cur?.kind === "clip" && !!cur.caption;
     for (const block of blocks) {
       const verses =
-        now.verse === undefined
-          ? []
-          : [...block.querySelectorAll<HTMLElement>(`[data-v="${now.verse}"]`)];
+        now.verse === undefined ? [] : versePieces(block, now.verse, now.run);
       const words = !quiet && !verses.length && litInPlace(block, cur);
       if (!quiet)
         block.setAttribute(
@@ -1243,9 +1242,7 @@ export function wordRanges(
   // turning into view, and a translation switched mid-verse is followed
   const verseNodes = () => {
     let spans = blocks
-      .flatMap((b) => [
-        ...b.querySelectorAll<HTMLElement>(`[data-v="${now.verse}"]`),
-      ])
+      .flatMap((b) => versePieces(b, now.verse!, now.run))
       .filter(bsb);
     // a quote of one verse has no verse marks: its passage is the verse
     if (!spans.length)

@@ -5,7 +5,7 @@
  */
 import "server-only";
 import { isValidRef } from "@/lib/bible/reference";
-import { hasFurther } from "@/lib/idea-cards";
+import { hasFurther, readsInScripture } from "@/lib/idea-cards";
 import { isWorkQuote } from "./schema";
 import { visiblePath, type FoundSession } from "./paths";
 import { furtherPictures, stopPictures } from "./slide-pictures";
@@ -23,6 +23,7 @@ export const scriptIdea = (k: Idea): ScriptIdea => ({
     !isWorkQuote(q) && isValidRef(q.ref) ? [q.ref] : [],
   ),
   further: hasFurther(k),
+  ...(readsInScripture(k) && { furtherShowsPassages: false }),
 });
 
 /** A stop's script, as its page asks for it. */

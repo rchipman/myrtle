@@ -148,6 +148,10 @@ export type NarrationPart =
       at?: Said;
       /** A passage in a Go further read aloud: left out with the asides. */
       aside?: true;
+      /** Which chapter of a quote that crosses chapters this window reads
+       * (0 for its first): its verse numbers repeat in the others, so the
+       * page's verse is found by chapter as well as number. */
+      run?: number;
       /** Each verse's window in the reading, in ms, and the quote showing
        * it where that isn't `at` (a window read across two cards), or null
        * where no quote on the page shows it. */
@@ -550,7 +554,12 @@ export function stopScript({
           );
         return out;
       };
-      const passage = (k.whereToRead ?? []).flatMap(passageReadings);
+      // only the passages the sheet lays open (not where they open in
+      // Read it in Scripture), as the narrator reads only what is shown
+      const passage =
+        k.furtherShowsPassages === false
+          ? []
+          : (k.whereToRead ?? []).flatMap(passageReadings);
       const section = (lead: string, parts: NarrationPart[]) =>
         parts.length ? [...clip(`${key}/${lead}`), ...parts] : [];
       // each picture told where the sheet shows it, after More to know and
@@ -601,15 +610,11 @@ export function passageReadings(ref: string): NarrationPart[] {
       last.verses.push(v.verse);
     else chapters.push({ book: v.book, chapter: v.chapter, verses: [v.verse] });
   }
-  const lit = new Set<number>();
-  return chapters.flatMap((c): NarrationPart[] => {
+  return chapters.flatMap((c, run): NarrationPart[] => {
     const sub = `${c.book} ${c.chapter}:${c.verses[0]}-${c.verses.at(-1)}`;
     const heard = quoteListen(sub, "BSB");
     if (!heard) return [];
-    const times = verseTimes(sub)?.map((t) =>
-      lit.has(t.v) ? { ...t, at: null } : t,
-    );
-    c.verses.forEach((v) => lit.add(v));
+    const times = verseTimes(sub);
     return [
       {
         kind: "verses",
@@ -618,6 +623,8 @@ export function passageReadings(ref: string): NarrationPart[] {
         end: heard.end,
         ref: sub,
         at: `verse:${ref}`,
+        // Gen 8:1 is lit in Genesis 8, not on Gen 7:1 above it
+        ...(chapters.length > 1 && { run }),
         ...(times && { times }),
       },
     ];
@@ -633,6 +640,9 @@ export type ScriptIdea = {
   quotes?: string[];
   /** It has a Go further (hasFurther). */
   further?: boolean;
+  /** False where Go further shows only links to its passages (they open
+   * in Read it in Scripture, readsInScripture): none is read aloud there. */
+  furtherShowsPassages?: false;
 };
 
 /** The scripture an idea's deck shows: its own verses, else its quote cards. */
