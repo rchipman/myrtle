@@ -16,15 +16,22 @@ export const SLACK_SHARE = 0.1;
 /** True silence at each end, so one clip never clicks into the next. */
 export const PAD_MS = 120;
 
-/** How long a clip of these words should run, give or take. A respelling
- * joined by hyphens (Berean-Standard-Bible, content/pronounce.json) is said
- * as its words, so each counts. */
+/** A respelling of capitalised words joined by hyphens, said as its words
+ * (Berean-Standard-Bible, content/pronounce.json); never es-Safi, well-known
+ * or YAH-weh, each said as one. */
+const JOINED_WORDS = /^\p{Lu}\p{Ll}+(?:-\p{Lu}\p{Ll}+)+\p{P}*$/u;
+
+/** How long a clip of these words should run, give or take. */
 export const expectedMs = (text) =>
   Math.round(
     (text
       .trim()
-      .split(/\s+|(?<=\p{L})-(?=\p{L})/u)
-      .filter(Boolean).length /
+      .split(/\s+/)
+      .filter(Boolean)
+      .reduce(
+        (n, w) => n + (JOINED_WORDS.test(w) ? w.split("-").length : 1),
+        0,
+      ) /
       WORDS_PER_SEC) *
       1000,
   );

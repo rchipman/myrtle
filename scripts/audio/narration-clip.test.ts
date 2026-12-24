@@ -26,6 +26,10 @@ describe("narration clip guard", () => {
     expect(expectedMs("The Berean-Standard-Bible has it")).toBe(
       Math.round((6 / 2.6) * 1000),
     );
+    // and only that: a hyphenated word or a syllable respelling is one
+    expect(
+      expectedMs("Tell es-Safi, a well-known YAH-weh, King-James-Version."),
+    ).toBe(Math.round((8 / 2.6) * 1000));
   });
   it("keeps a clip that runs as long as its words", () => {
     expect(tooLong(9800, line)).toBeNull();
