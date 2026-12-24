@@ -82,6 +82,9 @@ function hostOf(range: Range): HTMLElement | undefined {
   return host instanceof HTMLElement ? host : undefined;
 }
 
+const borderRight = (el: HTMLElement) =>
+  parseFloat(getComputedStyle(el).borderRightWidth) || 0;
+
 function draw(name: string, range: Range, host: HTMLElement) {
   for (const old of host.querySelectorAll(`:scope > [data-lit="${name}"]`))
     old.remove();
@@ -100,12 +103,13 @@ function draw(name: string, range: Range, host: HTMLElement) {
     // Only the pad is given up, never the word: measured from the padding
     // box, as the box is placed.
     const x = at.left + host.clientLeft;
+    // unrounded (clientWidth rounds, and a block as wide as its words, a
+    // heading in a row, ends a fraction past it)
+    const inner = at.width - host.clientLeft - borderRight(host);
     const word = [r.left - x, r.right - x];
-    const from = word[0] >= 0 ? Math.max(0, word[0] - pad) : word[0] - pad;
+    const from = word[0] >= -0.5 ? Math.max(0, word[0] - pad) : word[0] - pad;
     const to =
-      word[1] <= host.clientWidth
-        ? Math.min(host.clientWidth, word[1] + pad)
-        : word[1] + pad;
+      word[1] <= inner + 0.5 ? Math.min(inner, word[1] + pad) : word[1] + pad;
     box.style.left = `${from + host.scrollLeft}px`;
     box.style.top = `${r.top - at.top - host.clientTop + host.scrollTop}px`;
     box.style.width = `${to - from}px`;

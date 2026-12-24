@@ -13,7 +13,7 @@ import { diveLines, slug } from "../scripts/audio/dive-lines.mjs";
  *
  * The whole of each sitting, played through at speed with Play pressed at
  * each wait (the quiz's invitation, an interactive part):
- *   DIVE_PLAYTHROUGH=1 [DIVE_WIDTH=390] npx playwright test dive-narration --global-timeout 0
+ *   DIVE_PLAYTHROUGH=1 [DIVE_WIDTH=390] [DIVE_ONLY=moses/the-world] npx playwright test dive-narration --global-timeout 0
  */
 test.use({
   launchOptions: { args: ["--autoplay-policy=no-user-gesture-required"] },
@@ -116,8 +116,11 @@ test("a whole sitting plays through, waiting at each quiz", async ({
     if (/held on a part/.test(m.text())) held.push(m.text());
   });
   const outside: string[] = [];
+  // DIVE_ONLY=moses/the-readings,abraham/the-world: those sittings alone
+  const only = process.env.DIVE_ONLY?.split(",");
   for (const dive of DIVES)
     for (const s of sittings(dive)) {
+      if (only && !only.includes(`${dive}/${s.id}`)) continue;
       await page.goto(`/deep-dives/${dive}/${s.id}`);
       const ring = page.locator(
         '[role="progressbar"][aria-label="Where in this sitting"]',
@@ -144,12 +147,16 @@ test("a whole sitting plays through, waiting at each quiz", async ({
               const host = b.parentElement!;
               const h = host.getBoundingClientRect();
               const left = h.left + host.clientLeft;
+              const right =
+                h.right - parseFloat(getComputedStyle(host).borderRightWidth);
               const r = b.getBoundingClientRect();
-              return (
-                r.left < left - 0.01 || r.right > left + host.clientWidth + 0.01
-              );
+              return r.left < left - 0.01 || r.right > right + 0.01;
             })
-            .map((b) => b.parentElement!.textContent!.slice(0, 40)),
+            .map((b) => {
+              const h = b.parentElement!.getBoundingClientRect();
+              const r = b.getBoundingClientRect();
+              return `${b.parentElement!.textContent!.slice(0, 40)} (box ${r.left.toFixed(1)} to ${r.right.toFixed(1)}, block ${h.left.toFixed(1)} to ${h.right.toFixed(1)})`;
+            }),
         );
         outside.push(...out.map((t) => `${dive}/${s.id}: ${t}`));
         await page.waitForTimeout(500);
