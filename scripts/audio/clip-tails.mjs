@@ -101,9 +101,11 @@ function encode(samples, file) {
   renameSync(`${file}.part`, file);
 }
 
+// a folder's clips and those in its folders (a Go further read aloud is
+// _further--<idea>/deeper-1.mp3, go-further-narrated)
 const mp3s = (dir) =>
   existsSync(dir)
-    ? readdirSync(dir)
+    ? readdirSync(dir, { recursive: true })
         .filter((f) => f.endsWith(".mp3"))
         .sort()
         .map((f) => path.join(dir, f))
@@ -160,14 +162,17 @@ for (const id of paths) {
   const words = existsSync(wordsFile)
     ? JSON.parse(readFileSync(wordsFile, "utf8"))
     : null;
-  // a clip's key in the manifest, by its file
+  // a clip's key in the manifest, by its file under the path's folder (a
+  // Go further's deeper-1.mp3 is one in each idea's folder)
+  const dir = clipDir(id);
+  const under = (src) => src.split(`/${path.basename(dir)}/`).pop();
   const keyOf = new Map(
-    Object.entries(manifest ?? {}).map(([k, c]) => [path.basename(c.src), k]),
+    Object.entries(manifest ?? {}).map(([k, c]) => [under(c.src), k]),
   );
-  for (const file of mp3s(clipDir(id)))
+  for (const file of mp3s(dir))
     run(file, (length) => {
       // every clip: changed, or already shaped by a run that stopped
-      const key = keyOf.get(path.basename(file));
+      const key = keyOf.get(path.relative(dir, file));
       if (!key) return;
       manifest[key].ms = length;
       if (words?.[key]) fitWords(words[key], length);

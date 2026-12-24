@@ -11,14 +11,18 @@ import { usePrefs } from "@/lib/prefs";
 export type NarrationChoices = {
   /** The pictures' parts (and their full screen view). */
   pictureTalk: boolean;
-  /** The world around the story and the spotlight, with their lead-ins. */
+  /** The world around the story, the spotlight and a Go further read
+   * aloud, with their lead-ins. */
   asides: boolean;
 };
 
 export function kept(p: NarrationPart, choices: NarrationChoices): boolean {
-  if (p.kind !== "clip") return true;
-  if (!choices.pictureTalk && p.picture) return false;
+  if (p.kind === "pause") return true;
+  // a Go further's passage is an aside too (go-further-narrated)
   if (!choices.asides && p.aside) return false;
+  if (p.kind !== "clip") return true;
+  if (choices.asides && p.noAsides) return false;
+  if (!choices.pictureTalk && p.picture) return false;
   return true;
 }
 

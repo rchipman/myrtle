@@ -486,7 +486,15 @@ function GoFurther({
             </h3>
             <div className="prose-myrtle">
               {idea.deeper.map((_, i) => (
-                <p key={i}>{deeper(i)}</p>
+                // each paragraph lit as the narrator reads it
+                // (go-further-narrated)
+                <p
+                  key={i}
+                  className="now-verse"
+                  data-said={`further:deeper-${i + 1}`}
+                >
+                  {deeper(i)}
+                </p>
               ))}
             </div>
           </section>
@@ -497,7 +505,7 @@ function GoFurther({
             <h3 id={h("where-to-read")} className={head}>
               Read the passage
             </h3>
-            <PassageReader refs={idea.whereToRead} open />
+            <PassageReader refs={idea.whereToRead} open said />
           </section>
         )}
         {picture(pictures[1])}
@@ -507,8 +515,12 @@ function GoFurther({
               Evidence
             </h3>
             <ul className="space-y-(--space-5)">
-              {evidenceOrder(idea.claims).map((c) => (
-                <li key={c.text}>
+              {evidenceOrder(idea.claims).map((c, n) => (
+                <li
+                  key={c.text}
+                  className="now-verse"
+                  data-said={`further:claim-${n + 1}`}
+                >
                   <ClaimLine claim={c} notes={notes} />
                 </li>
               ))}

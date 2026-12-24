@@ -81,10 +81,14 @@ describe("spoken: page text for the narrator's ear", () => {
     expect(misread(spoken("Mt. Sinai, e.g. at dawn"))).toEqual(["Mt.", "e.g."]);
   });
   it("names a king's numeral it left, not the pronoun (narration-pipeline-checks)", () => {
-    expect(misread(spoken("Xerxes I. ruled, then Louis XIV"))).toEqual([
-      "Xerxes I",
+    expect(misread(spoken("Pepi I. ruled, then Louis XIV"))).toEqual([
+      "Pepi I",
       "Louis XIV",
     ]);
+    // a ruler named in REGNAL's list is said anywhere (go-further-narrated)
+    expect(spoken("under Artaxerxes I. Shalmaneser V took; Benedict XVI")).toBe(
+      "under Artaxerxes the First. Shalmaneser the Fifth took; Benedict the Sixteenth",
+    );
     // made words, or the pronoun
     expect(
       misread(spoken("Sargon II came. Then I, Daniel, saw. Here I am")),

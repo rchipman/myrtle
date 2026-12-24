@@ -17,7 +17,9 @@
  *   the idea has a Go further it is its own step after the quiz, open to
  *   every reader: where its invitation is voiced, the narrator says what the
  *   passage holds and waits for Play (path-narration-go-further-pause,
- *   go-further-for-everyone).
+ *   go-further-for-everyone). Where its reading is voiced, Play then reads
+ *   it as shown, an aside (go-further-narrated): More to know, the
+ *   passages chapter by chapter, Evidence, each led into, then a hand-off.
  * - See it: the caption under the place, then the place's verse, when a
  *   lead-in names it.
  * - Spotlight: the narrator's own words on the person, place, theme or fact
@@ -48,7 +50,7 @@
 import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { parseRef, type Range } from "@/lib/bible/reference";
+import { expandRef, parseRef, type Range } from "@/lib/bible/reference";
 import { bookIndex } from "@/lib/bible/books";
 import { unrespellClip } from "@/lib/pronounce";
 import { quoteListen } from "./quote-listen";
@@ -68,6 +70,9 @@ export type Said =
   | "see-it"
   /** An idea's Go further, on its checkpoint once the card is earned. */
   | "further"
+  /** A block of it read aloud (go-further-narrated): `deeper-<n>`, a
+   * paragraph of More to know, or `claim-<n>`, a line of Evidence. */
+  | `further:${string}`
   | `verse:${string}`
   /** A reading's lead-in, printed on the reading's slide (mock B). */
   | `lead:${string}`
@@ -115,9 +120,12 @@ export type NarrationPart =
       card?: number;
       /** That picture's nudity swap, if it has one. */
       pictureSwap?: string;
-      /** An aside (the world, the spotlight): a reader may turn them off
-       * (narration-options). */
+      /** An aside (the world, the spotlight, a Go further read aloud): a
+       * reader may turn them off (narration-options). */
       aside?: true;
+      /** Said only with the asides off: a Go further's invitation to read
+       * it yourself, where it is read aloud with them on. */
+      noAsides?: true;
       /** Only while this view of the opening shows: its sketch with AI
        * art on ("ai"), its painting with it off ("plain"). */
       view?: "ai" | "plain";
@@ -138,6 +146,8 @@ export type NarrationPart =
       ref: string;
       /** The quote on the page that shows these verses. */
       at?: Said;
+      /** A passage in a Go further read aloud: left out with the asides. */
+      aside?: true;
       /** Each verse's window in the reading, in ms, and the quote showing
        * it where that isn't `at` (a window read across two cards), or null
        * where no quote on the page shows it. */
@@ -327,7 +337,7 @@ export function stopScript({
   // in turn, by the stop's place, so no two stops in a row say the same
   // (path-narration-aside-leadins)
   const asideOf = (p: NarrationPart): NarrationPart =>
-    p.kind === "clip" ? { ...p, aside: true } : p;
+    p.kind === "pause" ? p : { ...p, aside: true };
   const place = pathStopIds(path).indexOf(stop);
   const aside = (kind: string, parts: NarrationPart[]): NarrationPart[] => {
     if (!parts.length) return parts;
@@ -515,15 +525,48 @@ export function stopScript({
     // Go further is its own step after the quiz, open to every reader: the
     // invitation into it, and a stop for the reader (go-further-for-everyone)
     if (k.further) {
-      const further = clip(`_further/${k.id}`, {
-        at: "further",
-        further: k.id,
-      });
+      // where it is read aloud (go-further-narrated), its own invitation,
+      // then after Play every section as shown: More to know, the passage,
+      // Evidence, each led into, and the hand-off on. An aside: with the
+      // asides off the invitation says to read it yourself, and nothing is
+      // read.
+      const key = `_further/${k.id}`;
+      const read = !!m[`${key}/invite`];
+      const invite = [
+        ...clip(key, {
+          at: "further",
+          further: k.id,
+          ...(read && { noAsides: true as const }),
+        }),
+        ...(read
+          ? clip(`${key}/invite`, { at: "further", further: k.id, aside: true })
+          : []),
+      ];
+      const blocks = (kind: string) => {
+        const out: NarrationPart[] = [];
+        for (let n = 1; m[`${key}/${kind}-${n}`]; n++)
+          out.push(
+            ...clip(`${key}/${kind}-${n}`, { at: `further:${kind}-${n}` }),
+          );
+        return out;
+      };
+      const passage = (k.whereToRead ?? []).flatMap(passageReadings);
+      const section = (lead: string, parts: NarrationPart[]) =>
+        parts.length ? [...clip(`${key}/${lead}`), ...parts] : [];
+      const reading = read
+        ? [
+            ...section("more", blocks("deeper")),
+            ...section("passage", passage),
+            ...section("evidence", blocks("claim")),
+            ...clip(`${key}/handoff`),
+          ].map(asideOf)
+        : [];
       script[`further-${i + 1}`] = [
-        ...further,
-        ...(further.length
+        ...invite,
+        ...(invite.length
           ? [{ kind: "pause" as const, ms: 0, wait: true as const }]
           : []),
+        ...reading,
       ];
     }
   });
@@ -535,6 +578,45 @@ export function stopScript({
   );
   for (const step of Object.keys(script)) script[step] = breathe(script[step]);
   return script;
+}
+
+/**
+ * A Go further's passage as the chapter readers read it (go-further-narrated):
+ * one reading a chapter, since a reading is one chapter's file, all on the
+ * passage's quote (`verse:<ref>`). A verse number the passage has already
+ * read in an earlier chapter is read but not lit: the quote marks its verses
+ * by number alone, so it would light the earlier one too.
+ */
+export function passageReadings(ref: string): NarrationPart[] {
+  const chapters: Array<{ book: string; chapter: number; verses: number[] }> =
+    [];
+  for (const v of parseRef(ref) ? expandRef(ref) : []) {
+    const last = chapters.at(-1);
+    if (last?.book === v.book && last.chapter === v.chapter)
+      last.verses.push(v.verse);
+    else chapters.push({ book: v.book, chapter: v.chapter, verses: [v.verse] });
+  }
+  const lit = new Set<number>();
+  return chapters.flatMap((c): NarrationPart[] => {
+    const sub = `${c.book} ${c.chapter}:${c.verses[0]}-${c.verses.at(-1)}`;
+    const heard = quoteListen(sub, "BSB");
+    if (!heard) return [];
+    const times = verseTimes(sub)?.map((t) =>
+      lit.has(t.v) ? { ...t, at: null } : t,
+    );
+    c.verses.forEach((v) => lit.add(v));
+    return [
+      {
+        kind: "verses",
+        src: heard.src,
+        start: heard.start,
+        end: heard.end,
+        ref: sub,
+        at: `verse:${ref}`,
+        ...(times && { times }),
+      },
+    ];
+  });
 }
 
 /** A stop's idea, as the script places readings by it. */
@@ -680,7 +762,10 @@ const SHOWN = new Set([
  * spotlight, an arc's close, the award and the hand-off.
  */
 export function isCaption(key: string) {
-  const [owner, part = ""] = key.split("/");
+  const [owner, part = "", block = ""] = key.split("/");
+  // a Go further's paragraphs and Evidence lines are read as shown
+  // (go-further-narrated); its invitation, lead-ins and hand-off are frame
+  if (owner === "_further") return !/^(deeper|claim)-\d+$/.test(block);
   return owner !== "_idea" && !SHOWN.has(part);
 }
 

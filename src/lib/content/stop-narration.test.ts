@@ -639,7 +639,14 @@ describe("the invitation into Go further (path-narration-go-further-pause)", () 
       at: "further",
       caption: true,
     });
-    expect(further.at(-1)).toMatchObject({ kind: "pause", wait: true });
+    // it waits for Play after the invitation; where its reading is voiced
+    // (go-further-narrated) the reading follows the wait, every part an aside
+    const wait = further.findIndex((p) => p.kind === "pause" && p.wait);
+    expect(wait).toBeGreaterThan(0);
+    expect(
+      further.slice(wait + 1).every((p) => p.kind === "pause" || p.aside),
+    ).toBe(true);
+    expect(further.slice(wait + 1).some((p) => p.kind === "clip")).toBe(true);
   });
 
   it("no step for an idea with no Go further, none voiced for one whose invitation isn't", () => {

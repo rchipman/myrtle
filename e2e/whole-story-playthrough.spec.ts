@@ -268,8 +268,14 @@ async function playStop(page: Page, stop: string, preset?: string) {
       );
   }
   const p = await probe();
-  const name = (s: string) =>
-    decodeURIComponent(s.split("/").pop()!.split("?")[0]);
+  // a narration clip by its path under the path's folder (a Go further's
+  // reading sits in a folder of its own: _further--<idea>/deeper-1.mp3,
+  // go-further-narrated), anything else by its file
+  const name = (s: string) => {
+    const f = s.split("?")[0];
+    const under = f.match(/\/audio\/paths\/[^/]+\/(.+)$/)?.[1];
+    return decodeURIComponent(under ?? f.split("/").pop()!);
+  };
   // a clip's play and the seek after it each fire "playing": one part,
   // lit if either saw it lit
   const parts = (heard: Heard[]) =>
@@ -341,7 +347,8 @@ async function playStop(page: Page, stop: string, preset?: string) {
   const summary = {
     stop,
     further: narr
-      .filter((h) => name(h.src).startsWith("_further--"))
+      // the invitations: a Go further read aloud is in its own folder
+      .filter((h) => /^_further--[^/]+\.mp3$/.test(name(h.src)))
       .map((h) => `${name(h.src)} ${h.hash}`),
     clips: narr.length,
     readings: readings.length,

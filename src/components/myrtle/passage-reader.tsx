@@ -21,6 +21,7 @@ export function PassageReader({
   refs,
   open = false,
   flat = false,
+  said = false,
 }: {
   refs: string[];
   /** Kept for callers; no longer needed now the switch is site-wide. */
@@ -30,6 +31,9 @@ export function PassageReader({
   open?: boolean;
   /** Folded away without a panel of its own, inside a slide. */
   flat?: boolean;
+  /** Laid open where the narrator reads it (a Path's Go further,
+   * go-further-narrated): each passage marked `verse:<ref>` to be lit. */
+  said?: boolean;
 }) {
   const passages = refs.map((ref) => {
     const label = isValidRef(ref) ? formatRef(ref) : ref;
@@ -45,12 +49,13 @@ export function PassageReader({
   if (open) {
     // in the given order: each run of quoted passages one stack, a reference
     // with no text listed where it falls
-    const runs: (string | QuoteView[])[] = [];
+    const runs: (string | Array<QuoteView & { at: string }>)[] = [];
     for (const p of passages) {
       const last = runs.at(-1);
-      if (!p.quote) runs.push(p.ref);
-      else if (Array.isArray(last)) last.push(p.quote);
-      else runs.push([p.quote]);
+      const quote = p.quote && { ...p.quote, at: `verse:${p.ref}` };
+      if (!quote) runs.push(p.ref);
+      else if (Array.isArray(last)) last.push(quote);
+      else runs.push([quote]);
     }
     return (
       <div className="space-y-4">
@@ -61,6 +66,7 @@ export function PassageReader({
             <QuoteStack
               key={i}
               quotes={run}
+              said={said ? run.map((q) => q.at) : undefined}
               className="max-w-(--read-measure)"
             />
           ),

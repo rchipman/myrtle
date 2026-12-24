@@ -66,10 +66,11 @@ export const litKey = (lit: Lit | null) =>
 
 /** A word as the page shows it: letters and digits, apostrophes inside, and
  * a hyphen (plain, non-breaking or soft) joining letters into one word, as
- * the clip timings keep "seventy-five" and "go-between". En and em dashes
- * still separate. */
+ * the clip timings keep "seventy-five" and "go-between". A hyphen before a
+ * digit separates: a verse range, "42:1-4", is said "1 to 4" (go-further-
+ * narrated). En and em dashes still separate. */
 export const SHOWN_WORD =
-  /[\p{L}\p{N}'’]+(?:[-\u2011\u00AD][\p{L}\p{N}'’]+)*/gu;
+  /[\p{L}\p{N}'’]+(?:[-\u2011\u00AD](?=[\p{L}'’])[\p{L}\p{N}'’]+)*/gu;
 
 /** A word as compared between what is said and what is shown: lower case,
  * letters and digits only (curly and straight apostrophes alike dropped). */

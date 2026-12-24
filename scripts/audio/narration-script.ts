@@ -57,11 +57,18 @@ const rank = (id: string) => {
 function label(p: Extract<NarrationPart, { kind: "clip" }>) {
   const file = p.src
     .split("/")
-    .pop()!
+    .slice(-2)
+    .join("/")
     .replace(/\.mp3(\?.*)?$/, "");
-  const [owner, part] = file.split("--");
+  // a Go further read aloud is a folder of its own: _further--<idea>/claim-2
+  // (go-further-narrated); anything else is <owner>--<part> in the path's
+  const [dir, base] = file.split("/");
+  const further = dir.startsWith("_further--");
+  const [owner, part] = further
+    ? [dir.split("--")[0], `${dir.split("--")[1]}, ${base}`]
+    : base.split("--");
   const who =
-    owner === "_idea"
+    owner === "_idea" || (further && /^(deeper|claim)-\d+$/.test(base))
       ? "Slide text"
       : p.picture
         ? `Picture (${p.picture}${p.view ? `, AI art ${p.view === "ai" ? "on" : "off"} only` : ""})`
@@ -74,7 +81,12 @@ function label(p: Extract<NarrationPart, { kind: "clip" }>) {
         : "";
   const fresh = p.welcome ? " (only when arriving fresh)" : "";
   const earned = p.further ? " (once the card is earned)" : "";
-  return `**${who}: ${part}**${mode}${fresh}${earned}`;
+  const asides = p.aside
+    ? " (with Asides on)"
+    : p.noAsides
+      ? " (with Asides off)"
+      : "";
+  return `**${who}: ${part}**${mode}${fresh}${earned}${asides}`;
 }
 
 const out: string[] = [

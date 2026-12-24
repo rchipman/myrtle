@@ -10,7 +10,8 @@
  *   narrator passes the card in silence), and a lead-in whose ref doesn't
  *   parse (never played).
  * - word light: each `_idea/<id>` clip's timed words against the idea's body
- *   as the page shows it (alignWords, as the player matches them); a clip
+ *   (and each `_further/<id>/deeper-n` and `claim-n` against its Go further
+ *   block) as the page shows it (alignWords, as the player matches them); a clip
  *   under 80% of the body's words matched can't light the text it reads.
  *
  *   npx tsx --conditions=react-server scripts/audio/narration-keys.ts <path|--all> [--json] [--prune]
@@ -30,7 +31,8 @@ import { pathScripts } from "../../src/lib/content/path-scripts";
 import { leadInGaps, type Timed } from "../../src/lib/content/stop-narration";
 import { stripCites } from "../../src/lib/content/footnotes";
 import { findSession } from "../../src/lib/content/paths";
-import { alignWords } from "../../src/lib/path-follow";
+import { alignWords, SHOWN_WORD } from "../../src/lib/path-follow";
+import { evidenceOrder } from "../../src/lib/content/footnotes";
 
 /** Under this share of the body's words matched, a clip's word light fails. */
 export const MIN_MATCHED = 0.8;
@@ -60,16 +62,20 @@ export function narratedPaths(root = process.cwd()) {
     : [];
 }
 
-/** The words a page shows for a paragraph: cites, links and emphasis out. */
+/** The words a page shows for a paragraph that its clip reads: cites, links,
+ * emphasis and a bracketed reference out (spoken() leaves those unsaid: "(1
+ * Cor 10:7)"), each word as the player splits them (SHOWN_WORD: a hyphen
+ * joins "Amel-Marduk" into one). */
 const shownWords = (paragraphs: string[]) =>
   paragraphs
     .map((p) =>
       stripCites(p)
         .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+        .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
         .replace(/\*+/g, ""),
     )
     .join(" ")
-    .match(/[\p{L}\p{N}'’]+/gu) ?? [];
+    .match(SHOWN_WORD) ?? [];
 
 /** The share of `shown` words a clip's `said` words light, in order. */
 export function matchedShare(said: string[], shown: string[]) {
@@ -130,6 +136,29 @@ export function pathReport(path: string, root = process.cwd()): PathReport {
       const matched = matchedShare(said, shownWords(k.body));
       if (matched < MIN_MATCHED)
         wordLight.push({ key, matched: Math.round(matched * 100) / 100 });
+      // its Go further read aloud (go-further-narrated): each More to know
+      // paragraph and Evidence line against the block the page shows
+      const blocks = [
+        ...k.deeper.map((d, i) => [`deeper-${i + 1}`, [d]] as const),
+        ...evidenceOrder(k.claims).map(
+          (c, i) =>
+            [
+              `claim-${i + 1}`,
+              [c.text, ...c.positions.flatMap((x) => [x.label, x.text])],
+            ] as const,
+        ),
+      ];
+      for (const [block, text] of blocks) {
+        const fk = `_further/${k.id}/${block}`;
+        const fc = m[fk];
+        if (!fc) continue;
+        const heard = (timed[fk] ?? []).map(([from, to]) =>
+          fc.text.slice(from, to),
+        );
+        const share = matchedShare(heard, shownWords([...text]));
+        if (share < MIN_MATCHED)
+          wordLight.push({ key: fk, matched: Math.round(share * 100) / 100 });
+      }
     }
   return { path, unplayed, leadIns, wordLight };
 }

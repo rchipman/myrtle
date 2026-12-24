@@ -196,6 +196,37 @@ function lines() {
       ? idea.title
       : `${idea.title}.`;
     add(`_idea/${id}`, [title, ...(idea.body ?? [])].join(" "));
+    // its Go further read aloud, where the narration file has its lines
+    // (go-further-narrated): the invitation, each section's lead-in and the
+    // hand-off as written; More to know's paragraphs and each Evidence line
+    // (its debated positions after it, each by its label) as shown, in the
+    // page's Evidence order (sourced claims first, evidenceOrder)
+    const fr = n.furtherRead?.[id];
+    if (!fr) continue;
+    // its footnote marks are the page's superscripts, never said
+    const bare = (t) => t.replace(/\[\^[^\]]+\]/g, "");
+    add(`_further/${id}/invite`, fr.invite);
+    for (const part of ["more", "passage", "evidence", "handoff"])
+      add(`_further/${id}/${part}`, fr[part]);
+    (idea.deeper ?? []).forEach((t, i) =>
+      add(`_further/${id}/deeper-${i + 1}`, bare(t)),
+    );
+    const claims = idea.claims ?? [];
+    const sourced = (c) =>
+      (c.sources ?? []).length > 0 ||
+      (c.positions ?? []).some((p) => (p.sources ?? []).length > 0);
+    [...claims.filter(sourced), ...claims.filter((c) => !sourced(c))].forEach(
+      (c, i) =>
+        add(
+          `_further/${id}/claim-${i + 1}`,
+          bare(
+            [
+              c.text,
+              ...(c.positions ?? []).map((p) => `${p.label}: ${p.text}`),
+            ].join(" "),
+          ),
+        ),
+    );
   }
   return out;
 }

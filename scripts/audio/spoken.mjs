@@ -76,6 +76,7 @@ const ORDINAL = {
   VI: "Sixth",
   VII: "Seventh",
   VIII: "Eighth",
+  XVI: "Sixteenth",
 };
 const CARDINAL = {
   I: "One",
@@ -91,8 +92,10 @@ const PAPYRUS =
   /\b(Anastasi|Harris|Westcar|Chester Beatty) (VIII|VII|VI|IV|V|III|II|I)\b/g;
 // II and up are never words; I and V only where no word could be (Then I
 // went, but Xerxes I, who)
+// a ruler's I or V anywhere: these names never stand before the pronoun
+// (Artaxerxes I, Shalmaneser V: go-further-narrated), and a pope's XVI
 const REGNAL =
-  /\b([A-Z][a-z]+) (VIII|VII|VI|IV|III|II\b|(?:I|V)(?=,\s+(?:an?\s+|the\s+)?(?:who|king|son|grandson|daughter)\b|\s+(?:of|ruled)\b|\)))/g;
+  /\b([A-Z][a-z]+) (XVI\b|VIII|VII|VI|IV|III|II\b|(?<=\b(?:Artaxerxes|Shalmaneser|Xerxes|Darius|Cyrus|Sargon|Ptolemy|Antiochus|Seleucus|Ramesses|Thutmose|Nebuchadnezzar) )(?:I|V)\b|(?:I|V)(?=,\s+(?:an?\s+|the\s+)?(?:who|king|son|grandson|daughter)\b|\s+(?:of|ruled)\b|\)))/g;
 const NUMBERED_BOOK =
   /\b([123]) (Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras)\b/g;
 const UNITS = { km: "kilometres", mi: "miles", m: "metres", ft: "feet" };
