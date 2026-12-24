@@ -26,6 +26,8 @@ import { chapterBeds } from "./sound-beds";
 export type QuoteListen = {
   src: string;
   narrator: string;
+  /** Raised to the narrator's level by this, in dB (narrators.ts). */
+  gainDb?: number;
   /** The window to play in the file, in ms. */
   start: number;
   end: number;
@@ -54,6 +56,7 @@ export function quoteListen(
   return {
     src: audio.src,
     narrator: audio.narrator,
+    ...(audio.gainDb && { gainDb: audio.gainDb }),
     start: verses[0].start,
     end: verses[verses.length - 1].end,
     verse: start.verse,

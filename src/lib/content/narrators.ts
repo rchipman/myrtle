@@ -25,18 +25,50 @@ export type Narrator = {
   ai: boolean;
   /** Where its timings are kept, under data/audio/. */
   dir: string;
+  /** How far its readings are raised (or lowered) to play as loud as the
+   * narrator, in dB (narrator-reader-loudness-match): the narrator's median
+   * EBU R128 loudness less this voice's, over ten chapters across both
+   * testaments (scripts/audio/reader-loudness.mjs). */
+  gainDb: number;
 };
 
+/*
+ * Gains measured 2026-12-24 against the narrator's -17.5 LUFS (Sulafat, ten
+ * clips): Bob Souer -20.0, Sophia -21.4, David -15.8, Arabella -24.8,
+ * Frederick Surrey -22.9, Michael Armenta -23.2, Sophia (KJV) -22.9.
+ */
 export const NARRATORS: readonly Narrator[] = [
-  { id: "souer", version: "BSB", name: "Bob Souer", ai: false, dir: "bsb" },
-  { id: "sophia", version: "BSB", name: "Sophia", ai: true, dir: "bsb-sophia" },
-  { id: "david", version: "BSB", name: "David", ai: true, dir: "bsb-david" },
+  {
+    id: "souer",
+    version: "BSB",
+    name: "Bob Souer",
+    ai: false,
+    dir: "bsb",
+    gainDb: 2.5,
+  },
+  {
+    id: "sophia",
+    version: "BSB",
+    name: "Sophia",
+    ai: true,
+    dir: "bsb-sophia",
+    gainDb: 3.9,
+  },
+  {
+    id: "david",
+    version: "BSB",
+    name: "David",
+    ai: true,
+    dir: "bsb-david",
+    gainDb: -1.8,
+  },
   {
     id: "arabella",
     version: "BSB",
     name: "Arabella",
     ai: true,
     dir: "bsb-arabella",
+    gainDb: 7.3,
   },
   {
     id: "frederick-surrey",
@@ -44,6 +76,7 @@ export const NARRATORS: readonly Narrator[] = [
     name: "Frederick Surrey",
     ai: true,
     dir: "bsb-frederick-surrey",
+    gainDb: 5.4,
   },
   {
     id: "armenta",
@@ -51,8 +84,16 @@ export const NARRATORS: readonly Narrator[] = [
     name: "Michael Armenta",
     ai: false,
     dir: "kjv",
+    gainDb: 5.6,
   },
-  { id: "sophia", version: "KJV", name: "Sophia", ai: true, dir: "kjv-sophia" },
+  {
+    id: "sophia",
+    version: "KJV",
+    name: "Sophia",
+    ai: true,
+    dir: "kjv-sophia",
+    gainDb: 5.4,
+  },
 ];
 
 export function narratorsOf(version: Version): Narrator[] {
@@ -74,6 +115,15 @@ export function narratorById(
   id: string,
 ): Narrator | undefined {
   return narratorsOf(version).find((n) => n.id === id);
+}
+
+/**
+ * How far a reading by this reader is raised to the narrator's level, in dB:
+ * found by name, as a reading names its reader. A reader not listed here
+ * (another LibriVox reader standing in) plays as it is.
+ */
+export function readerGainDb(version: Version, narrator: string): number {
+  return narratorsOf(version).find((n) => n.name === narrator)?.gainDb ?? 0;
 }
 
 /** The listener's pick for a version, kept per device. */

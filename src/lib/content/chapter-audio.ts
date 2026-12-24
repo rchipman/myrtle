@@ -15,6 +15,7 @@ import {
   fallbackNarrator,
   narratorById,
   narratorsOf,
+  readerGainDb,
   type Narrator,
   type Version,
 } from "./narrators";
@@ -34,6 +35,9 @@ export type ChapterAudio = {
   /** Said under the player: why this chapter has another reader (the
    * LibriVox KJV reading skips it, so another LibriVox reader stands in). */
   note?: string;
+  /** How far the player raises it to the narrator's level, in dB
+   * (narrators.ts, narrator-reader-loudness-match); absent when 0. */
+  gainDb?: number;
   /** The chapter's window in the file, in ms, when the file holds more. */
   start?: number;
   end?: number;
@@ -87,6 +91,17 @@ export function chapterAudio(
   osis: string,
   chapter: number,
   version: Version = "BSB",
+  voice?: string,
+): ChapterAudio | undefined {
+  const audio = reading(osis, chapter, version, voice);
+  const gainDb = audio && readerGainDb(version, audio.narrator);
+  return gainDb ? { ...audio, gainDb } : audio;
+}
+
+function reading(
+  osis: string,
+  chapter: number,
+  version: Version,
   voice?: string,
 ): ChapterAudio | undefined {
   const own = defaultNarrator(version);

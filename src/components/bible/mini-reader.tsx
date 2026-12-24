@@ -59,6 +59,7 @@ import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 import { mediaUrl } from "@/lib/media";
+import { levelReading, readingAudio } from "@/lib/sound/reader-level";
 
 type Piece = { src: string; start: number; end: number; at: number };
 
@@ -121,9 +122,10 @@ export function MiniReader() {
   function setLevel(layer: keyof Mix, v: number) {
     soundCtl.setLevel(layer, v);
   }
+  const gainDb = chapter?.audio.gainDb;
   useEffect(() => {
-    if (el.current) el.current.volume = voiceLevel;
-  }, [voiceLevel]);
+    if (el.current) levelReading(el.current, gainDb, voiceLevel);
+  }, [voiceLevel, gainDb, chapter]);
   const music = useSoundBed({
     kind: "music",
     beds: beds.filter((b) => b.clip.kind === "music"),
@@ -141,8 +143,6 @@ export function MiniReader() {
 
   /** Play chapter c from ms on its clock. */
   function load(c: MiniChapter, at: number, speed?: number, play = true) {
-    const a = (el.current ??= new Audio());
-    const rate = speed ?? (a.playbackRate || 1);
     const ps = piecesOf(c);
     const k = Math.max(
       0,
@@ -150,8 +150,12 @@ export function MiniReader() {
     );
     part.current = k;
     const src = new URL(mediaUrl(ps[k].src), location.href).href;
+    // asked with CORS where its host sends it, so it can be raised
+    // (reader-level.ts); one routed for another host's file is replaced
+    const a = (el.current = readingAudio(el.current, src));
+    const rate = speed ?? (a.playbackRate || 1);
     if (a.src !== src) a.src = src;
-    a.volume = soundCtl.level("voice");
+    levelReading(a, c.audio.gainDb, soundCtl.level("voice"));
     a.playbackRate = rate;
     const go = () => {
       a.currentTime = (ps[k].start + at - ps[k].at) / 1000;

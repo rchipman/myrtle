@@ -30,6 +30,7 @@ import {
 } from "@/components/path/stop-narrator";
 import type { NarrationPart } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
+import { sittingLevels } from "@/lib/sound/reader-level";
 import { kept } from "@/lib/narration-options";
 import { litAt } from "@/lib/path-follow";
 import {
@@ -108,6 +109,19 @@ export function DiveNarrator({
   }, [playing]);
   const mix = soundCtl.useSound();
   const voiceLevel = soundCtl.level("voice", mix);
+  // the narrator and the readers as loud as each other: on this one element
+  // a reader can't be raised, so the clips play softer by the widest gap
+  // (narrator-reader-loudness-match, reader-level.ts)
+  const sitting = sittingLevels(
+    parts.map((p) => (p.kind === "verses" ? p.gainDb : 0)),
+  );
+  const levelOf = (p?: NarrationPart) =>
+    Math.min(
+      1,
+      voiceLevel *
+        (p?.kind === "verses" ? sitting.reading(p.gainDb) : sitting.narrator),
+    );
+  const partLevel = levelOf(parts[part]);
   // something else started (a quote's Listen): the sitting pauses
   const elsewhere =
     !!mix.now && !(mix.now.source === "dive" && mix.now.label === label);
@@ -174,7 +188,7 @@ export function DiveNarrator({
     const at = ((p.kind === "verses" ? p.start : 0) + from) / 1000;
     const stopAt = p.kind === "verses" ? p.end / 1000 : Infinity;
     if (el.src !== src) el.src = src;
-    el.volume = Math.min(1, voiceLevel);
+    el.volume = levelOf(p);
     let gone = false;
     let offMeta = () => {};
     const begin = async () => {
@@ -236,8 +250,8 @@ export function DiveNarrator({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [playing, part, take]);
   useEffect(() => {
-    voice().volume = Math.min(1, voiceLevel);
-  }, [voiceLevel]);
+    voice().volume = partLevel;
+  }, [partLevel]);
 
   // what is being read stays in view: the page's block, or the block a
   // caption leads into

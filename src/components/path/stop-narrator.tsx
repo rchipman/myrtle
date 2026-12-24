@@ -32,6 +32,7 @@ import { readerMode } from "@/lib/progress/rules";
 import type { FlowSnapshot } from "@/lib/flow";
 import type { NarrationPart, StopScript } from "@/lib/content/stop-narration";
 import { mediaUrl } from "@/lib/media";
+import { sittingLevels } from "@/lib/sound/reader-level";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
 import {
   useAiArt,
@@ -193,6 +194,14 @@ export function StopNarrator({
     return unbreathed(all);
   };
   const parts = partsOf(index);
+  // the narrator and the readers as loud as each other: on this one element
+  // a reader can't be raised, so the stop's clips play softer by the widest
+  // gap (narrator-reader-loudness-match, reader-level.ts)
+  const sitting = sittingLevels(
+    Object.values(script)
+      .flat()
+      .map((p) => (p.kind === "verses" ? p.gainDb : 0)),
+  );
 
   // a path with no options line of its own: the panel on the first slide was
   // there, and Play counts as having seen it (narration-options)
@@ -400,6 +409,15 @@ export function StopNarrator({
 
   const mix = soundCtl.useSound();
   const voiceLevel = soundCtl.level("voice", mix);
+  /** What a part plays at: the voice level, its reader's or the narrator's
+   * share of it. */
+  const levelOf = (p?: NarrationPart) =>
+    Math.min(
+      1,
+      voiceLevel *
+        (p?.kind === "verses" ? sitting.reading(p.gainDb) : sitting.narrator),
+    );
+  const partLevel = levelOf(parts[part]);
   // and when something else starts (a quote's Listen), the stop pauses
   const elsewhere = !!mix.now && !ours(mix.now);
   useEffect(() => {
@@ -484,7 +502,7 @@ export function StopNarrator({
     const at = ((p.kind === "verses" ? p.start : 0) + from) / 1000;
     const stopAt = p.kind === "verses" ? p.end / 1000 : Infinity;
     if (el.src !== src) el.src = src;
-    el.volume = Math.min(1, voiceLevel);
+    el.volume = levelOf(p);
     // a part change never ends in a pause the reader didn't ask for
     // (narration-stalls-mid-stop): this effect's own part is waited on until
     // its file has the place and enough data, played, and an AbortError (a
@@ -600,8 +618,8 @@ export function StopNarrator({
 
   useEffect(() => {
     const voiceEl = voiceIfMade();
-    if (voiceEl) voiceEl.volume = Math.min(1, voiceLevel);
-  }, [voiceLevel]);
+    if (voiceEl) voiceEl.volume = partLevel;
+  }, [partLevel]);
 
   // an idea's cards turn as its clip goes: card k for its share of the step
   const stepDone = lengths[index]

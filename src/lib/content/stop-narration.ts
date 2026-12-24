@@ -144,6 +144,10 @@ export type NarrationPart =
       start: number;
       end: number;
       ref: string;
+      /** How far the reader is under the narrator, in dB (narrators.ts):
+       * the player plays the sitting's clips that much softer
+       * (narrator-reader-loudness-match). */
+      gainDb?: number;
       /** The quote on the page that shows these verses. */
       at?: Said;
       /** A passage in a Go further read aloud: left out with the asides. */
@@ -425,6 +429,7 @@ export function stopScript({
                   src: heard.src,
                   start: heard.start,
                   end: heard.end,
+                  ...(heard.gainDb && { gainDb: heard.gainDb }),
                   ref,
                   at,
                   ...(times && { times }),
@@ -624,6 +629,7 @@ export function passageReadings(ref: string): NarrationPart[] {
         src: heard.src,
         start: heard.start,
         end: heard.end,
+        ...(heard.gainDb && { gainDb: heard.gainDb }),
         ref: sub,
         at: `verse:${ref}`,
         // Gen 8:1 is lit in Genesis 8, not on Gen 7:1 above it

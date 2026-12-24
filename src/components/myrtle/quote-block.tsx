@@ -16,6 +16,7 @@ import { VerseLink, VerseRule } from "./verse-rule";
 import { TranslationSwitch, useTranslation } from "./translation-switch";
 import { TextNoteMark } from "./text-note";
 import { mediaUrl, onMediaHost } from "@/lib/media";
+import { levelReading, readingAudio } from "@/lib/sound/reader-level";
 
 export type QuoteView = {
   ref: string;
@@ -105,6 +106,8 @@ function Words({ v }: { v: NonNullable<QuoteView["alt"]> }) {
 export type Listen = {
   src: string;
   narrator: string;
+  /** Raised to the narrator's level by this, in dB (narrators.ts). */
+  gainDb?: number;
   start: number;
   end: number;
   verse: number;
@@ -349,8 +352,8 @@ export function ListenButton({
   // the narrator turned all the way down would leave nothing to hear
   const voice = sounds.muted ? 0 : sounds.mix.voice > 0 ? sounds.mix.voice : 1;
   useEffect(() => {
-    if (el.current) el.current.volume = voice;
-  }, [voice]);
+    if (el.current) levelReading(el.current, listen.gainDb, voice);
+  }, [voice, listen.gainDb]);
 
   // what plays is the controller's, so the widget can pause a quote
   const ctl = useRef<soundCtl.Player | null>(null);
@@ -367,9 +370,12 @@ export function ListenButton({
     // an iPhone opens audio only inside the tap
     music.prime();
     sound.prime();
-    const a = (el.current ??= new Audio());
+    const file = new URL(mediaUrl(listen.src), location.href).href;
+    // at the narrator's level, raised where its host sends CORS
+    // (reader-level.ts)
+    const a = (el.current = readingAudio(el.current, file));
     a.preload = "auto";
-    a.volume = voice;
+    levelReading(a, listen.gainDb, voice);
     const from = listen.start / 1000;
     const to = listen.end / 1000;
     a.ontimeupdate = () => {
@@ -382,7 +388,6 @@ export function ListenButton({
       a.currentTime = from;
       void a.play().catch(stop);
     };
-    const file = new URL(mediaUrl(listen.src), location.href).href;
     if (!a.src.startsWith(file)) {
       a.src = `${file}#t=${from},${to}`;
       a.addEventListener("loadedmetadata", go, { once: true });

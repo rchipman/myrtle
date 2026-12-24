@@ -132,6 +132,7 @@ export function diveScript(
           src: heard.src,
           start: heard.start,
           end: heard.end,
+          ...(heard.gainDb && { gainDb: heard.gainDb }),
           ref: l.plays,
           at: quoteSaid(owner, l.plays),
           ...(times && { times }),

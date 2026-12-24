@@ -83,6 +83,7 @@ import { PANEL_INSET, PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
 import { mediaUrl, onMediaHost } from "@/lib/media";
+import { levelReading, readingCrossOrigin } from "@/lib/sound/reader-level";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
 import { setWordBoxes, setWordLight } from "@/lib/word-light";
 
@@ -394,10 +395,12 @@ export function ReadAlong({
   const setLevel = soundCtl.setLevel;
   const voiceLevel = soundCtl.level("voice", sounds);
   const [bedVerse, setBedVerse] = useState(-1);
-  // the narrator's own volume (Safari on iPhone keeps it at full)
+  // the narrator's own volume (Safari on iPhone keeps it at full; a gain
+  // node holds it there), at the narrator's level (reader-level.ts)
   useEffect(() => {
-    for (const el of els.current) if (el) el.volume = voiceLevel;
-  }, [voiceLevel, version]);
+    for (const el of els.current)
+      if (el) levelReading(el, audio.gainDb, voiceLevel);
+  }, [voiceLevel, version, audio.gainDb]);
   const musicBeds = beds.filter((b) => b.clip.kind === "music");
   const soundBeds = beds.filter((b) => b.clip.kind === "sound");
   // through the countdown the bed plays on, into the next chapter, and
@@ -1025,6 +1028,8 @@ export function ReadAlong({
                 ? `${mediaUrl(p.src)}#t=${p.start / 1000}`
                 : mediaUrl(p.src)
             }
+            // asked with CORS where its host sends it, so it can be raised
+            crossOrigin={readingCrossOrigin(mediaUrl(p.src))}
             preload="none"
             onPlay={(e) => {
               if (!mine(e)) return;
