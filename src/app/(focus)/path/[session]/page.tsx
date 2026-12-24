@@ -64,6 +64,7 @@ import {
   sessionIds,
   visiblePaths,
 } from "@/lib/content/paths";
+import { ideaBackdrop, stopPictures } from "@/lib/content/slide-pictures";
 import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
 import { stepLeads, stepReadings } from "@/lib/content/stop-narration";
 import { scriptFor } from "@/lib/content/path-scripts";
@@ -93,7 +94,6 @@ import {
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
 import { eraSceneId, sceneSrc } from "@/lib/scenes";
-import { ideaPictures } from "@/lib/idea-art";
 import { ERAS } from "@/lib/story";
 import { backdropOf } from "@/components/myrtle/art-swap";
 import { prerenderFew } from "@/lib/prerender";
@@ -376,9 +376,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                     nested
                     open
                     scriptureReader={k.book === "ruth"}
-                    pictures={ideaPictures(k.book, k.id, k.whereToRead).flatMap(
-                      (a) => (a.image ? [a.image] : []),
-                    )}
+                    // none the stop has already shown
+                    // (go-further-no-repeat-pictures)
+                    pictures={pictures.further[i]}
                   />
                 </div>
               ),
@@ -394,9 +394,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // idea's painting (its checkpoint keeps it), the place, back to the opening
   // picture to reflect, and a glimpse of the next session's first idea.
   const ideaArt = (k: { book: string; id: string; whereToRead?: string[] }) =>
-    backdropOf(
-      ideaPictures(k.book, k.id, k.whereToRead).find((a) => a.image)?.image,
-    );
+    backdropOf(ideaBackdrop(k));
   const sketch =
     session.sketch && isVisible(session.sketch) ? session.sketch : undefined;
   // with AI art on, the step's sketch is behind the card too (Rob,
@@ -459,6 +457,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
   // (path-slides-follow-narration), narration on or off.
   // (path-scripts.ts: the narration checks build it the same way)
   const script = scriptFor(found);
+  // No picture shows twice on a stop (go-further-no-repeat-pictures)
+  const pictures = stopPictures(session, script, fact?.image);
   const readings = (step: string) =>
     script ? stepReadings(script[step]) : undefined;
   const whereReadings = readings("where") ?? [];
@@ -645,6 +645,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 paired
                 readings={readings(`read-${i + 1}`)}
                 leads={leads(`read-${i + 1}`)}
+                shownArt={pictures.shownBefore(i)}
               />
             </ReadTracker>
             {read(k).sources.length > 0 && (
@@ -720,7 +721,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
             slide: fact ? fact.title : entityView!.name,
             title: fact ? "Did you know?" : entityView!.name,
             content: fact ? (
-              <FactSpotlight view={factView(fact)} img={fact.image} />
+              <FactSpotlight view={factView(fact)} img={pictures.spotlight} />
             ) : (
               <div className="flex flex-col items-center gap-(--space-6) text-center sm:flex-row sm:items-start sm:text-left">
                 <Link

@@ -543,6 +543,25 @@ stretch or a repeat, each named in its book's commit. Four still have none:
 under its `<book>/<idea>` key in content/art/ideas.json; an idea with no key
 there has none. Beyond ideas share that file but are not counted here.
 
+## Whole Story Go further parts with no picture (go-further-no-repeat-pictures, 2026-12-24)
+
+A Go further now shows only pictures its stop hasn't shown (Rob,
+2026-12-23: "make sure no images repeat there"): 85 of the 155 it used to
+show were repeats, most of them the painting faded behind the idea's own
+Read step. Of the path's 81 Go further parts, these 5 have nothing fresh
+left (the idea's own art and its passages' chapter pictures are all on the
+stop already), so they show text only. A Commons picture added to the
+idea's slots in content/art/ideas.json, or to a chapter it sends the reader
+to, fills each.
+
+| Stop | Idea | Moment wanted |
+| --- | --- | --- |
+| when-the-judges-ruled | judges/the-cycle-of-the-judges | Israel crying out under an oppressor, and a judge raised up (Judg 2:16-19) |
+| wisdom-and-a-temple | 1-kings/an-understanding-heart | Solomon at Gibeon asking for a listening heart (1 Kgs 3:5-9) |
+| wisdom-and-a-temple | 1-kings/building-the-temple | Stone dressed at the quarry, the house built without the sound of iron (1 Kgs 6:7) |
+| the-wisdom-books | proverbs/the-beginning-of-knowledge | A father teaching his son at a city gate or a scribe's school, a scroll between them (Prov 1:7-8) |
+| all-things-new | revelation/a-new-heaven-and-a-new-earth | The holy city coming down, the river of life and its tree (Rev 21-22) |
+
 ## Chapter panels with no outside picture (placeholder-fill-law, 2026-12-22)
 
 Exodus to Deuteronomy: Commons had no fitting free picture for these chapters (law lists, censuses, borders). Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown. Num 33, Deut 2, Deut 14 and Deut 22 have a Commons pick that Commons throttled (HTTP 429) on every retry: re-run `scripts/assets/slot-pictures.ts` on the numbers and deuteronomy picks before painting those.

@@ -92,6 +92,10 @@ export type IdeaCardsProps = {
   /** Each reading's lead-in as the narrator says it, printed on its slide
    * (mock B). */
   leads?: Record<string, string>;
+  /** Pictures the stop has already shown (its opening, earlier decks): a
+   * reading's card leaves them out rather than show one twice
+   * (go-further-no-repeat-pictures; slidePictures works out the same). */
+  shownArt?: readonly string[];
   className?: string;
 };
 
@@ -175,6 +179,7 @@ export function IdeaCards({
   paired = false,
   readings,
   leads,
+  shownArt: alreadyShown = [],
   className,
 }: IdeaCardsProps) {
   const further = withFurther && hasFurther(idea);
@@ -201,7 +206,7 @@ export function IdeaCards({
   const images = assignCardImages(cards, art);
   // a reading's card the idea's own art doesn't reach shows its chapter's
   // outside picture, once a deck (every panel has imagery)
-  const shownArt = new Set<string>();
+  const shownArt = new Set<string>(alreadyShown);
   const chapterPictures = cards.map((c, i) => {
     if (c.kind !== "verse" || images[i]) return undefined;
     const at = parseRef(c.ref)?.ranges[0]?.start;

@@ -8,14 +8,16 @@
  * The narration places each picture's part by it (stop-narration.ts,
  * placePictures); src/lib/content/slide-fit.test.ts holds every one to a fit
  * line. The spotlight's picture is the slide's only one, so it needs no
- * place worked out here.
+ * place worked out here. `stopPictures` (below) keeps every picture of
+ * the stop to one showing, Go further's included.
  */
 import "server-only";
 import { isValidRef, parseRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
 import { chapterArt } from "@/lib/chapter-art";
+import { ideaPictures } from "@/lib/idea-art";
 import { assignCardImages, readAlongCards } from "@/lib/idea-cards";
-import { isWorkQuote } from "./schema";
+import { isWorkQuote, type BookArtImage } from "./schema";
 import type { FoundSession } from "./paths";
 import { taggedEntities } from "./site-content";
 import { stepReadings, type StopScript } from "./stop-narration";
@@ -51,6 +53,11 @@ export function slidePictures(
       ...(picture.swap && { swap: picture.swap.src }),
       ...(both && { view: "plain" }),
     });
+  // a chapter picture shows once a stop: not again on a later deck, nor
+  // when the opening shows it (go-further-no-repeat-pictures)
+  const shown = new Set(
+    out.flatMap((p) => [p.src, ...(p.swap ? [p.swap] : [])]),
+  );
   session.ideaViews.forEach((k, i) => {
     const step = `read-${i + 1}`;
     const deck = readAlongCards(
@@ -74,7 +81,6 @@ export function slidePictures(
         k.verses?.[0],
       ),
     );
-    const shown = new Set<string>();
     deck.forEach((c, n) => {
       let src = images[n]?.src;
       let swap: string | undefined;
@@ -104,4 +110,83 @@ export function slidePictures(
     });
   });
   return out;
+}
+
+const srcs = (p: { src: string; swap?: string }) =>
+  p.swap ? [p.src, p.swap] : [p.src];
+
+/** The painting behind an idea's Read step (and its checkpoint): the first
+ * of its pictures. */
+export const ideaBackdrop = (k: {
+  book: string;
+  id: string;
+  whereToRead?: string[];
+}) => ideaPictures(k.book, k.id, k.whereToRead).find((a) => a.image)?.image;
+
+/**
+ * Every picture a Path stop shows, each once (go-further-no-repeat-pictures,
+ * Rob 2026-12-23: "make sure no images repeat there - I saw the same
+ * painting as earlier in go further"). The page and its test both build
+ * from this:
+ * - `slides`: the opening and the idea decks (slidePictures);
+ * - `shownBefore(i)`: what the opening and the first i decks show, which
+ *   deck i + 1 leaves off its reading cards (IdeaCards' `shownArt`);
+ * - `spotlight`: the fact's picture, unless a deck has shown it;
+ * - `further[i]`: idea i's Go further pictures, none shown anywhere above,
+ *   behind a Read step (ideaBackdrop: faded, but there to see) or on an
+ *   earlier Go further: the idea's own art (ideaPictures), then
+ *   the outside picture of each chapter it sends the reader to, up to the
+ *   two the open sheet sets between its sections. With nothing fresh left
+ *   it gets none, and its Go further is text only.
+ *
+ * A person's medallion on each of their ideas is their face, as a chip is,
+ * not a picture shown twice: it stays on each deck.
+ */
+export function stopPictures(
+  session: Session,
+  script: StopScript | undefined,
+  fact?: BookArtImage,
+) {
+  const slides = slidePictures(session, script);
+  const shownBefore = (i: number) =>
+    slides
+      .filter((p) => p.step === "where" || +p.step.slice("read-".length) <= i)
+      .flatMap(srcs);
+  const shown = new Set(slides.flatMap(srcs));
+  const spotlight =
+    fact &&
+    !srcs({ src: fact.src, swap: fact.swap?.src }).some((x) => shown.has(x))
+      ? fact
+      : undefined;
+  if (spotlight) shown.add(spotlight.src);
+  for (const k of session.ideaViews) {
+    const behind = ideaBackdrop(k);
+    if (behind)
+      srcs({ src: behind.src, swap: behind.swap?.src }).forEach((x) =>
+        shown.add(x),
+      );
+  }
+  const further = session.ideaViews.map((k) => {
+    const candidates = [
+      ...ideaPictures(k.book, k.id, k.whereToRead).flatMap((a) =>
+        a.image ? [a.image] : [],
+      ),
+      ...k.whereToRead.flatMap((ref) =>
+        (parseRef(ref)?.ranges ?? []).flatMap((r) => {
+          const img = chapterArt(r.start.book, r.start.chapter);
+          return img ? [img] : [];
+        }),
+      ),
+    ];
+    const picked: BookArtImage[] = [];
+    for (const img of candidates) {
+      if (picked.length === 2) break;
+      const own = srcs({ src: img.src, swap: img.swap?.src });
+      if (own.some((x) => shown.has(x))) continue;
+      own.forEach((x) => shown.add(x));
+      picked.push(img);
+    }
+    return picked;
+  });
+  return { slides, shownBefore, spotlight, further };
 }
