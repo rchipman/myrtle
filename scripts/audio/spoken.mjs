@@ -6,10 +6,19 @@ import { readFileSync } from "node:fs";
 // one way to say each name (narration-names-consistent): content/speech/
 // pronounce.json
 const SAY = JSON.parse(readFileSync("content/pronounce.json", "utf8")).say;
+// an initialism (YHWH, BSB: go-further-initialisms-said) is keyed in capitals
+// and matched only so, never the word it spells ("net", "Net")
+const isCaps = (k) => /^[A-Z]+$/.test(k);
 const NAME_SAY = new RegExp(
-  `\\b(${Object.keys(SAY).join("|")})(?=\\b|['’]s\\b)`,
+  `\\b(${Object.keys(SAY)
+    .filter((k) => !isCaps(k))
+    .join("|")})(?=\\b|['’]s\\b)`,
   "gi",
 );
+const SAY_CAPS = Object.keys(SAY).filter(isCaps);
+const CAPS_SAY = SAY_CAPS.length
+  ? new RegExp(`\\b(${SAY_CAPS.join("|")})\\b`, "g")
+  : /(?!)/g;
 
 /**
  * The names the narrator says two ways, swapped for the respelling that
@@ -18,7 +27,9 @@ const NAME_SAY = new RegExp(
  * Run on what `spoken` returns.
  */
 export const pronounced = (text) =>
-  text.replace(NAME_SAY, (m) => SAY[m.toLowerCase()].say);
+  text
+    .replace(NAME_SAY, (m) => SAY[m.toLowerCase()].say)
+    .replace(CAPS_SAY, (m) => SAY[m].say);
 
 /**
  * Markdown and bracketed references out, and for the ear (narration-all-
@@ -176,7 +187,11 @@ export function misread(text) {
     ...[...text.matchAll(CAPS)].filter(
       // (a numeral is ROMAN_LEFT's to name)
       (m) =>
-        !CAPS_OK.has(m[0]) && !/^[IVXLC]+$/.test(m[0]) && !inCapsRun(text, m),
+        !CAPS_OK.has(m[0]) &&
+        !/^[IVXLC]+$/.test(m[0]) &&
+        !inCapsRun(text, m) &&
+        // an initialism pronounce.json respells is said its way
+        !(isCaps(m[0]) && SAY[m[0]]),
     ),
     ...text.matchAll(/[&%§°+=#@~<>×/\\|]/g),
   ]

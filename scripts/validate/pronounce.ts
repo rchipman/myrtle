@@ -44,6 +44,16 @@ export function checkPronounce(): Issue[] {
     if (!f.endsWith(".json") || f.endsWith(".words.json")) continue;
     const clips = read(`${dir}/${f}`) as Record<string, { text?: string }>;
     for (const [key, c] of Object.entries(clips)) {
+      // an initialism with a respelling (YHWH, BSB) is never sent as letters
+      // (go-further-initialisms-said)
+      for (const m of (c.text ?? "").matchAll(/\b[A-Z]{2,}\b/g))
+        if (table.say[m[0]])
+          issues.push({
+            file: `${dir}/${f}`,
+            path: key,
+            level: "error",
+            message: `says ${m[0]} letter by letter, which ${FILE} respells as ${table.say[m[0]].say}: voice the clip again`,
+          });
       const flagged = new Set<string>();
       for (const m of (c.text ?? "").matchAll(/\b[A-Z][a-z]+(?:['’]s)?\b/g)) {
         const w = m[0].toLowerCase().replace(/['’]s$/, "");

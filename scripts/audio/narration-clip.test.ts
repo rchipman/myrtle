@@ -22,6 +22,11 @@ describe("narration clip guard", () => {
   it("expects about 2.6 words a second", () => {
     expect(expectedMs(line)).toBe(Math.round((24 / 2.6) * 1000));
   });
+  it("counts each word of a hyphen-joined respelling (go-further-initialisms-said)", () => {
+    expect(expectedMs("The Berean-Standard-Bible has it")).toBe(
+      Math.round((6 / 2.6) * 1000),
+    );
+  });
   it("keeps a clip that runs as long as its words", () => {
     expect(tooLong(9800, line)).toBeNull();
   });

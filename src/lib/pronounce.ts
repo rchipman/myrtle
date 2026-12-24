@@ -9,7 +9,8 @@ import table from "../../content/pronounce.json";
 const BACK = new Map(
   Object.entries(table.say).map(([name, v]) => [
     v.say.toLowerCase(),
-    name.charAt(0).toUpperCase() + name.slice(1),
+    // an initialism is keyed as the page writes it (YHWH, BSB)
+    /^[A-Z]+$/.test(name) ? name : name.charAt(0).toUpperCase() + name.slice(1),
   ]),
 );
 const RESPELT = new RegExp(

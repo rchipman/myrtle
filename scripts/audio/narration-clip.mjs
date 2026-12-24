@@ -16,10 +16,17 @@ export const SLACK_SHARE = 0.1;
 /** True silence at each end, so one clip never clicks into the next. */
 export const PAD_MS = 120;
 
-/** How long a clip of these words should run, give or take. */
+/** How long a clip of these words should run, give or take. A respelling
+ * joined by hyphens (Berean-Standard-Bible, content/pronounce.json) is said
+ * as its words, so each counts. */
 export const expectedMs = (text) =>
   Math.round(
-    (text.trim().split(/\s+/).filter(Boolean).length / WORDS_PER_SEC) * 1000,
+    (text
+      .trim()
+      .split(/\s+|(?<=\p{L})-(?=\p{L})/u)
+      .filter(Boolean).length /
+      WORDS_PER_SEC) *
+      1000,
   );
 
 /**

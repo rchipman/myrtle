@@ -125,4 +125,14 @@ describe("pronounced: one way to say a name", () => {
       "Aaron and Bethel, a Babelfish",
     );
   });
+  it("says an initialism its decided way, and only in capitals (go-further-initialisms-said)", () => {
+    expect(pronounced("in the BSB and the KJV, the NET Bible's notes")).toBe(
+      "in the Berean-Standard-Bible and the King-James-Version, the Nett Bible's notes",
+    );
+    expect(pronounced("four letters (YHWH), names ALWT and WLT")).toBe(
+      "four letters (YAH-weh), names AL-wat and WAH-lat",
+    );
+    expect(pronounced("a fishing net, the Net")).toBe("a fishing net, the Net");
+    expect(misread("the BSB and the NET Bible")).toEqual([]);
+  });
 });
