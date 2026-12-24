@@ -1,177 +1,191 @@
 {
   "path": "pauls-journeys",
   "status": "draft",
-  "award": "From a blinding light on the Damascus road to an open door in a rented house in Rome, you followed Paul across the roads and seas of the Roman world. Here is your award.",
+  "award": "Twelve stops, by road and by sea. You saw the light that stopped Saul in his tracks, and you've kept him company through riots, letters, trials and a winter storm, all the way to Rome. Here is your award.",
+  "options": "Before we start, you can choose what the narration includes. The switches are on the screen. Follow along marks the words as I read them. Captions put my own words over the slide. Pictures described is where I tell you about a picture and how it bears on the story. Asides are the world around the story. And you can hide artworks that show the body. Everything is on to begin with. Change what you like now, or any time in Settings, and press play when you are ready.",
+  "check": "A few questions on that one. Answer them, then press play to go on.",
+  "checkExplorer": "If you'd like to test yourself, the questions are here. For now, let's keep going.",
+  "review": "Before we go on, a quick look back. These questions come from earlier stops. Answer them, then press play.",
+  "reflectStop": "Take a moment with that question. When you're ready, press play.",
+  "asides": {
+    "world": [
+      "Let's look around for a moment at the world Paul was traveling through.",
+      "Here is some background that Paul's friends would have known already.",
+      "Before we read, a little about the time and the place.",
+      "Now let's leave the story for a minute and see what lay around it.",
+      "It helps to know something of how things worked in the Roman world."
+    ]
+  },
   "stops": {
     "damascus-road-light": {
-      "welcome": "Here is where Paul's long journey begins, in Jerusalem, a few years after Jesus rose. A young man named Saul, from Tarsus, is fierce against the followers of Jesus. He is about to set off for Damascus to arrest them, and he has no idea what is waiting on the road.",
-      "picture": "The sketch shows Saul on the road to Damascus, thrown to the ground as a light from heaven flashes around him. His companions stand by, stunned, hearing a sound but seeing no one.",
+      "welcome": "Welcome to Paul's Journeys. Over twelve stops we'll travel with one man, on Roman roads and across the sea, all the way to Rome. When we first meet him he goes by the name of Saul, and he is no friend of the church.",
+      "picture": "Saul is down on the road, one arm raised against a blaze of light from the sky. The men with him stand back among the donkeys and camels, and the walls of Damascus are not far ahead.",
       "leadIns": {
-        "Acts 9:3": "A few years after Jesus rose, Saul sets out from Jerusalem with letters from the high priest, to arrest any followers of the Way he finds in Damascus. He is almost there. Listen to Acts chapter 9, verse 3.",
-        "Acts 9:3-5": "Near Damascus, a light from heaven flashes around Saul. He falls to the ground, and a voice speaks his name twice. Listen to Acts chapter 9, verses 3 to 5.",
-        "Acts 9:18": "Saul has been blind for three days in Damascus. The Lord sends a frightened disciple named Ananias to a house on Straight Street to lay hands on him. Listen to Acts chapter 9, verse 18.",
-        "Acts 9:31": "Saul preaches boldly, first in Damascus and then in Jerusalem, where Barnabas vouches for him. When some try to kill him, the believers send him home to Tarsus. Listen to Acts chapter 9, verse 31.",
-        "Gal 1:8": "Years later, Paul writes to the churches of Galatia. He is amazed that they are turning so quickly to a different message, and he does not soften his words. Listen to Galatians chapter 1, verse 8.",
-        "Gal 1:15-16": "Paul tells the Galatians where his message came from. Once he tried to destroy the church. Then God, who set him apart from birth, stepped in. Listen to Galatians chapter 1, verses 15 to 16.",
-        "Gal 1:23": "After three years, Paul visits Jerusalem for fifteen days, then works in Syria and Cilicia. The churches of Judea have never seen his face, but they hear about him. Listen to Galatians chapter 1, verse 23."
+        "Acts 9:3": "We heard this verse as the story opened. Here it is once more, Acts chapter 9, verse 3, this time for the place. Notice how close to the city he had come.",
+        "Acts 9:3-5": "Now the moment itself. In Acts chapter 9, verses 3 to 5, Saul is asked a question, and he answers it with one of his own.",
+        "Acts 9:18": "Three days have gone by, and Ananias has laid his hands on Saul. In Acts chapter 9, verse 18, everything happens quickly: first his eyes, then his feet, then the water.",
+        "Acts 9:31": "And what about the church he meant to destroy? Acts chapter 9, verse 31, tells us how it is doing now. Listen for the word peace.",
+        "Gal 1:8": "Paul feels strongly about this. In Galatians chapter 1, verse 8, notice that he puts himself under the same warning as everyone else.",
+        "Gal 1:15-16": "Next he explains where his message came from. In verses 15 and 16, listen for how far back God's choice of him goes, and what it was for.",
+        "Gal 1:23": "Most believers in Judea had never seen Paul's face. Verse 23 is the report that was going around about him."
       },
-      "quizIntro": "Let's see what you remember about the Damascus road.",
-      "modeOffer": "You've followed Saul to Damascus, and the light that stopped him on the road.",
-      "explorerRecap": "Saul was on his way to arrest believers when Jesus stopped him in a flash of light and asked, why do you persecute me? Blind for three days, he was healed when Ananias, frightened but obedient, laid hands on him. Saul was baptized and began preaching the message he had come to stamp out. Later, writing to the Galatians, he insisted his gospel came straight from Jesus. After Arabia and three years, he finally went up to Jerusalem.",
-      "handoff": "Next, years pass, and a man named Barnabas goes looking for Saul."
+      "quizIntro": "Let's see what stayed with you from the road.",
+      "modeOffer": "Saul set out to make arrests, and he has ended up on the other side.",
+      "explorerRecap": "Two books tell us about the same change. Acts shows it from the outside, with a light, a voice, and a frightened man sent to help. Galatians is Paul himself, looking back and saying that his message was given to him by Jesus. They agree on the surprise: the man who tried to destroy the church now speaks for it.",
+      "handoff": "Back in Tarsus, Saul drops out of sight for some years. Next, somebody remembers him."
     },
     "barnabas-finds-saul": {
-      "welcome": "Let's pick up the story some years later. Saul has been working quietly in Tarsus and the lands of Syria and Cilicia. Meanwhile, believers scattered by persecution have reached Antioch, the great city of Syria, and something new is happening there.",
-      "picture": "The sketch shows Barnabas and Saul teaching together in Antioch. Jews and Greeks sit side by side in the crowd, listening, in the city where the disciples were first called Christians.",
+      "welcome": "Hello again. This stop takes us north into Syria, to a city where the church is about to try something new.",
+      "picture": "Barnabas and Saul stand side by side with open scrolls, teaching a ring of listeners, women and men, young and old. Behind them a street lined with columns runs off through Antioch, busy with porters and a loaded cart.",
       "leadIns": {
-        "Acts 11:26": "The church in Jerusalem sends Barnabas, the Son of Encouragement, to Antioch. Seeing so many new believers, he goes to Tarsus to find Saul and bring him back. Listen to Acts chapter 11, verse 26.",
-        "Acts 11:20-21": "Believers scattered after Stephen was stoned to death travel as far as Antioch in Syria. Most of them speak only to Jews. But some try something new. Listen to Acts chapter 11, verses 20 to 21."
+        "Acts 11:26": "Barnabas has gone to Tarsus to look for his man. Acts chapter 11, verse 26, brings the two of them back to this city, and ends with a name that is still in use.",
+        "Acts 11:20-21": "The new step is taken by people whose names Acts never gives us. In chapter 11, verses 20 and 21, notice where they come from, and who they decide to talk to."
       },
-      "quizIntro": "A few questions about Barnabas and Antioch.",
-      "explorerRecap": "Antioch was one of the greatest cities of the Roman world, where Jews and Greeks already met in the streets. When believers there began telling Greeks about Jesus, many believed. Jerusalem sent Barnabas, whose name means Son of Encouragement. He went to Tarsus, found Saul, and brought him back. For a whole year they taught together, and in Antioch the disciples were first called Christians. When famine threatened, the church sent help to Judea with Barnabas and Saul.",
-      "handoff": "Next, the Holy Spirit sets Barnabas and Saul apart, and they sail out from Antioch."
+      "quizIntro": "Time for some questions on Antioch and its new church.",
+      "explorerRecap": "The church at Antioch wasn't planned in Jerusalem. It began with people driven from their homes who kept on talking about Jesus. Barnabas was glad when he saw it, and he didn't keep the work to himself. He went and found the man others had been afraid of, and by the end of this stop the two of them are trusted with a gift for Judea.",
+      "handoff": "So far, Saul has gone where other people took him. Next, he and Barnabas put out to sea, and the first of the long journeys begins."
     },
     "cyprus-and-galatia": {
-      "welcome": "Good to have you here again. We are back in Antioch, around the year 46, where the church is worshiping and fasting. The Holy Spirit is about to send Barnabas and Saul out on the first of the great journeys, by sea and then up into the hills.",
-      "picture": "The sketch shows Paul and Barnabas at Lystra, a hill town, where a crowd is trying to honor them as gods. A priest has brought bulls, and the two men are rushing to stop him.",
+      "welcome": "Welcome aboard. It is around the year 46, and we have a long way to go, first over water and then up into the hills.",
+      "picture": "At Lystra, a man who had never walked is striding across the square toward Paul. Barnabas holds up both hands to stop what is coming, because a priest is leading out bulls hung with garlands.",
       "leadIns": {
-        "Acts 14:8": "Paul and Barnabas reach Lystra, a hill town in Galatia. There, among the crowd listening to Paul, sits a man who has never walked. Listen to Acts chapter 14, verse 8.",
-        "Acts 13:2": "In the church at Antioch, prophets and teachers are worshiping and fasting together. Then the Holy Spirit speaks to them. Listen to Acts chapter 13, verse 2.",
-        "Acts 13:47": "In Pisidian Antioch, nearly the whole city comes to hear Paul and Barnabas, and some of the synagogue leaders turn against them. So the two quote the prophet Isaiah. Listen to Acts chapter 13, verse 47.",
-        "Acts 14:15": "In Lystra, the lame man walks, and the crowd cries out that the gods have come down. They call Barnabas Zeus and Paul Hermes. The two tear their clothes and rush in. Listen to Acts chapter 14, verse 15."
+        "Acts 14:8": "The trouble over the bulls began with one man, here in Lystra. Acts chapter 14, verse 8, introduces him. Notice how long he had been this way.",
+        "Acts 13:2": "It starts while the church is at prayer. In Acts chapter 13, verse 2, the Spirit asks for two people by name.",
+        "Acts 13:47": "In Pisidian Antioch, some of the leaders have turned against them. Paul and Barnabas explain what they will do now in Acts chapter 13, verse 47, and they borrow the words from Isaiah.",
+        "Acts 14:15": "The priest has his bulls ready at Lystra. What Paul and Barnabas shout as they run in is in chapter 14, verse 15. Listen for what they say about themselves."
       },
-      "quizIntro": "Ready for a few questions about the first journey?",
-      "explorerRecap": "Sent out by the Holy Spirit, Barnabas and Saul sailed to Cyprus, where the Roman governor believed. From then on Saul goes by his other name, Paul. They climbed inland to Pisidian Antioch, Iconium, Lystra and Derbe, starting at the synagogue wherever they could. When some opposed them, they turned to the Gentiles. In Lystra the crowd called them gods, then turned and stoned Paul and left him for dead. But he got up and went on.",
-      "handoff": "Next, a big question splits the church, and the apostles meet in Jerusalem to settle it."
+      "quizIntro": "How well did you follow the first journey? Try these.",
+      "explorerRecap": "The first journey sets a pattern. Paul goes to his own people first, and when some of them turn him away he speaks to anyone who will listen. In every place some believe and others are angry. Lystra shows how fast a crowd can change its mind, and Paul goes back there all the same.",
+      "handoff": "The news is good, but it raises a question. Next, the church has to decide what it will ask of all these new believers."
     },
     "the-question-at-jerusalem": {
-      "welcome": "Here we are back in Antioch, around the year 48, with a serious argument on our hands. Some teachers from Judea are saying Gentile believers must be circumcised and keep the law of Moses to be saved. Paul and Barnabas disagree sharply, and the church sends them to Jerusalem.",
-      "picture": "The sketch shows the council at Jerusalem. The apostles and elders gather to listen and argue, with Peter, Paul, Barnabas and James at the center, deciding how Gentiles may follow Jesus.",
+      "welcome": "Come in and find a seat. At the heart of this stop is a meeting, held around the year 48, and what it decides will matter in every town Paul visits from now on.",
+      "picture": "The room is full. Elders sit along the stone walls while an old man in white stands to speak, and Paul faces him in a blue cloak. At a small table, a scribe is already writing something down.",
       "leadIns": {
-        "Acts 15:4": "Teachers from Judea have told Gentile believers in Antioch they must be circumcised to be saved. After a sharp debate, Paul and Barnabas travel to Jerusalem. Listen to Acts chapter 15, verse 4.",
-        "Acts 15:11": "The apostles and elders meet. After much debate, Peter stands up. He reminds them that God gave the Holy Spirit to Gentiles just as he did to them. Listen to Acts chapter 15, verse 11.",
-        "Acts 15:19-20": "Paul and Barnabas tell of the signs God did among the Gentiles. Then James, the brother of Jesus, gives his judgment. Listen to Acts chapter 15, verses 19 to 20.",
-        "Acts 15:28": "The Jerusalem church writes a letter for the Gentile believers and sends it to Antioch with Judas Barsabbas and Silas. Here is the heart of it. Listen to Acts chapter 15, verse 28.",
-        "Gal 2:3": "Writing to the Galatians, Paul remembers going up to Jerusalem with Barnabas and with Titus, a Greek believer. What the leaders did about Titus said a great deal. Listen to Galatians chapter 2, verse 3.",
-        "Gal 2:9": "Paul tells how James, Peter and John, the pillars of the Jerusalem church, received him and Barnabas. Listen to Galatians chapter 2, verse 9.",
-        "Gal 2:10": "The leaders in Jerusalem agree that Paul will go to the Gentiles. They ask only one thing more of him. Listen to Galatians chapter 2, verse 10."
+        "Acts 15:4": "This is where they brought the argument to be settled. Acts chapter 15, verse 4, is the arrival. Notice how Paul and Barnabas are received, and what they talk about first.",
+        "Acts 15:11": "Peter has been telling the meeting what happened at Cornelius's house. He sums it up in Acts chapter 15, verse 11. Listen for who is being compared with whom.",
+        "Acts 15:19-20": "When the stories have been told, James speaks. Verses 19 and 20 are his ruling: first what he doesn't want to do to the Gentiles, and then a short list of what he asks.",
+        "Acts 15:28": "Then it all goes into a letter. In verse 28, notice who the writers say was with them in the decision.",
+        "Gal 2:3": "Titus had a lot riding on that private meeting. Galatians chapter 2, verse 3, says how it turned out for him.",
+        "Gal 2:9": "Now for the handshake. Cephas, in Galatians chapter 2, verse 9, is Peter. Listen for how they share out the work.",
+        "Gal 2:10": "There was one request before they parted. It comes in verse 10, and Paul will still be busy with it several stops from now."
       },
-      "quizIntro": "Let's check what stuck from the council.",
-      "explorerRecap": "This was no small question. Circumcision and the law of Moses marked out God's people, and some believers said Gentiles must keep them too. In Jerusalem, Peter said God saves Gentiles by grace through faith, just as he saves Jews. James gave his judgment: do not make it hard for Gentiles who turn to God. They were asked to keep only a few basic rules. A letter went back to Antioch, and the church there rejoiced.",
-      "handoff": "Next, Paul sets out again, and a vision in the night calls him across the sea to Macedonia."
+      "quizIntro": "The meeting is over. Here are some questions on what it decided.",
+      "explorerRecap": "Acts gives us an open meeting, and Galatians a private one. In both, the leaders in Jerusalem trust what God has been doing among the Gentiles. Nobody has to become a Jew first in order to follow Jesus. Paul will carry that news with him on every road from here.",
+      "handoff": "The visit Paul has in mind will turn into something much bigger. Next, he comes to the edge of the sea, and someone on the far side is asking for help."
     },
     "come-over-to-macedonia": {
-      "welcome": "Let's take up the road again, around the year 49. Paul and Barnabas have parted ways after a sharp disagreement over Mark. Paul now travels with Silas, and young Timothy has joined them at Lystra. Their plans keep being blocked, until they reach the port of Troas.",
-      "picture": "The sketch shows Lydia by the river at Philippi, a dealer in purple cloth, listening to Paul at the place of prayer. Soon she will open her home to the travelers.",
+      "welcome": "Good to have you along. It is around the year 49, and before this stop is over, Paul will be in Europe, and in jail.",
+      "picture": "By the river outside Philippi, Paul sits with a scroll in his hand, talking with a few people on the grass. Lydia is the one in purple. Close by, women are rinsing cloth, and more of it hangs up to dry.",
       "leadIns": {
-        "Acts 16:12": "Paul and his companions sail from Troas and reach Philippi, a Roman colony in Macedonia. On the Sabbath they go out to the river, looking for a place of prayer. Listen to Acts chapter 16, verse 12.",
-        "Acts 16:9": "Blocked by the Spirit from preaching in Asia and from entering Bithynia, Paul and his companions go down to the port of Troas. That night, Paul sees a vision. Listen to Acts chapter 16, verse 9.",
-        "Acts 16:25-26": "In Philippi, Paul and Silas have been beaten and thrown into prison, their feet fastened in the stocks. It is midnight. Listen to Acts chapter 16, verses 25 to 26.",
-        "Acts 16:30-31": "The earthquake has thrown open every door. The jailer, sure his prisoners have escaped, is about to take his own life, until Paul calls out that they are all still there. Listen to Acts chapter 16, verses 30 to 31."
+        "Acts 16:12": "The man in the vision asked for help in Macedonia, and here is where they went. Acts chapter 16, verse 12, tells us what sort of city it was.",
+        "Acts 16:9": "Paul has come down to the coast at Troas, and he hasn't been able to go the way he planned. In Acts chapter 16, verse 9, he finds out where he is needed.",
+        "Acts 16:25-26": "Paul and Silas have been beaten, and their feet are in the stocks. In verses 25 and 26, notice who is listening to them before the ground begins to shake.",
+        "Acts 16:30-31": "The jailer comes in trembling, and finds that nobody has run away. Verses 30 and 31 are his question and their reply. Listen for who else the reply takes in."
       },
-      "quizIntro": "Ready for a few questions about Philippi?",
-      "explorerRecap": "At Troas, Paul saw a man of Macedonia in a vision, pleading, come over and help us. So the gospel crossed into Europe. Right here, the story starts to say we, as if the writer has joined the team. At Philippi, a Roman colony, Lydia, a dealer in purple cloth, believed and opened her home. Then Paul and Silas were beaten and jailed. At midnight they were praying and singing when an earthquake shook the prison open, and the jailer and his household believed.",
-      "handoff": "Next, the road leads west to Thessalonica, where a mob says these men have turned the world upside down."
+      "quizIntro": "See what you can recall from Philippi, by the river and behind bars.",
+      "explorerRecap": "Think of the people Paul met in this one city: a cloth trader, a slave girl, a jailer. One meeting led to an open house, one to a beating, and one to a baptism in the middle of the night. Remember them. When Paul is in chains again, near the end of this path, he'll write to the church in Philippi.",
+      "handoff": "So they are on the road again. Three cities come next, and each one hears Paul in its own way."
     },
     "the-world-upside-down": {
-      "welcome": "Here we are, around the year 50, following Paul and Silas along the great Roman road to Thessalonica. In each city some people welcome them and others stir up trouble. Before long, Paul will find himself alone in Athens, the city of philosophers.",
-      "picture": "The sketch shows Paul at the Areopagus in Athens, the rock of Ares. He stands before the city's thinkers, pointing toward an altar to an unknown god, while they listen, some curious and some scornful.",
+      "welcome": "Glad you're here. We have a good stretch of Greece to cover, around the year 50, and it takes us as far as Athens.",
+      "picture": "Paul stands on a low rock in Athens with one arm stretched out. Men in pale robes have gathered to hear him, a few with a hand to the chin. There is a plain stone altar in front of him, and temples crown the hill behind.",
       "leadIns": {
-        "Acts 17:22": "In Athens, a city full of idols, Paul debates in the marketplace every day. The philosophers bring him to the Areopagus to explain his new teaching. Listen to Acts chapter 17, verse 22.",
-        "Acts 17:23": "Paul tells the Athenians that, walking through their city, he found one altar with a surprising inscription. He begins there. Listen to Acts chapter 17, verse 23.",
-        "Acts 17:27-28": "Paul tells the Athenians that the God who made the world needs nothing from human hands. He made all peoples so that they would seek him. Listen to Acts chapter 17, verses 27 to 28.",
-        "Acts 17:32": "Paul ends by telling the Athenians that God will judge the world by a man he raised from the dead. That is too much for some of his listeners. Listen to Acts chapter 17, verse 32."
+        "Acts 17:22": "The philosophers of this city wanted Paul to explain himself. His opening words are in Acts chapter 17, verse 22. Notice what he says he has seen in them.",
+        "Acts 17:23": "Paul has been walking around with his eyes open. In Acts chapter 17, verse 23, he tells the council what he found, and makes it his starting point.",
+        "Acts 17:27-28": "Paul goes on to say what God made people for. Listen in verses 27 and 28 for how near God is, and for the words that belong to Greek poets.",
+        "Acts 17:32": "Then Paul speaks of a man raised from the dead. Verse 32 is how that goes down, and his listeners don't all agree."
       },
-      "quizIntro": "Let's see what you remember from Thessalonica to Athens.",
-      "explorerRecap": "In Thessalonica, Paul reasoned in the synagogue for three Sabbaths, and Jews, Greeks and leading women believed. A mob dragged his host Jason before the officials, shouting that these men had turned the world upside down. In Berea, people checked the Scriptures every day. In Athens, Paul stood before the Areopagus and spoke about their altar to an unknown god. Some mocked, but Dionysius, Damaris and others believed.",
-      "handoff": "Next, Paul reaches Corinth, meets a tentmaking couple, and stays a year and a half."
+      "quizIntro": "Here are a few on the road to Athens, and the speech Paul gave there.",
+      "explorerRecap": "Paul starts from wherever his listeners are. In a synagogue he opens the Scriptures, and in Athens he begins with an altar and a poem. But he always comes round to Jesus, raised from the dead. Some people laugh or make trouble, and some want to hear more.",
+      "handoff": "Up to now, Paul has kept moving from town to town. Next, he finds work, and friends, and a reason to stay."
     },
     "eighteen-months-in-corinth": {
-      "welcome": "Let's pick up the journey in Corinth, around the year 50. It is a busy port city, full of traders and travelers. Paul arrives alone, worried about the young church he left behind in Thessalonica, and he needs work to pay his way.",
-      "picture": "The sketch shows the tentmakers of Corinth. Paul, Priscilla and Aquila sit together in a workshop, cutting and stitching, talking as they work, with the busy city just beyond the door.",
+      "welcome": "Pull up a stool. We're in Corinth now, around the year 50, and for once Paul is in no hurry to leave.",
+      "picture": "Three people sit stitching in an open workshop: Paul, then Priscilla in blue, then Aquila in his leather apron. There are rolls of cloth and hides all around them, and the street outside is full of people talking.",
       "leadIns": {
-        "Acts 18:11": "In Corinth, Paul faces opposition in the synagogue. Then the Lord speaks to him one night in a vision: do not be afraid, keep on speaking. Listen to Acts chapter 18, verse 11.",
-        "Acts 18:2-3": "Paul arrives in Corinth and meets a Jewish couple who have just come from Italy, because the emperor Claudius has ordered all Jews to leave Rome. Listen to Acts chapter 18, verses 2 to 3.",
-        "Acts 18:26": "Apollos, an eloquent Jew from Alexandria, comes to Ephesus and speaks boldly about Jesus, though he knows only John's baptism. Priscilla and Aquila hear him. Listen to Acts chapter 18, verse 26.",
-        "Rom 16:3-5": "Years later, Paul ends his letter to the Romans with greetings to friends. At the top of the list are two old coworkers from Corinth. Listen to Romans chapter 16, verses 3 to 5.",
-        "1Thess 3:6": "Paul has been anxious for the believers in Thessalonica, so he sent Timothy back to check on them. Now Timothy returns to Corinth. Listen to First Thessalonians chapter 3, verse 6.",
-        "1Thess 3:8": "Timothy's good news pours relief into Paul, after all his troubles. He writes to the Thessalonians and tells them what it means to him. Listen to First Thessalonians chapter 3, verse 8."
+        "Acts 18:11": "Paul had been afraid in this city, until the Lord spoke to him one night in a vision. Acts chapter 18, verse 11, shows what he did about it.",
+        "Acts 18:2-3": "This is how the friendship began. In Acts chapter 18, verses 2 and 3, listen for what had brought the couple to Corinth, and what they and Paul had in common.",
+        "Acts 18:26": "Over in Ephesus, Apollos is speaking in the synagogue. Chapter 18, verse 26, shows how the couple help him. Notice that they wait until they have him to themselves.",
+        "Rom 16:3-5": "Paul didn't forget them. In Romans chapter 16, verses 3 to 5, he uses Priscilla's shorter name, Prisca, and he says why so many people are grateful to the two of them.",
+        "1Thess 3:6": "We can hear about it from Paul himself. As he writes First Thessalonians chapter 3, verse 6, Timothy has only just walked back in.",
+        "1Thess 3:8": "Two verses later, he says what the news has done for him. Verse 8 is short, and it sounds like a man breathing out at last."
       },
-      "quizIntro": "Ready for a few questions about Corinth?",
-      "explorerRecap": "In Corinth, Paul found Aquila and Priscilla, Jews forced out of Rome, and worked beside them making tents. Later they took the gifted preacher Apollos aside and explained the way of God more fully. Timothy came back with good news: the church in Thessalonica was standing firm, and Paul felt he could live again. His letter to them may be the oldest of his letters we have, unless Galatians is earlier. The Lord told him to keep speaking, and he stayed a year and a half.",
-      "handoff": "Next, two years in Ephesus, and a riot that fills the theater."
+      "quizIntro": "Before Timothy arrives, some questions about the tentmakers.",
+      "explorerRecap": "This is a quieter Paul. He sits at a workbench, and he frets over a church he had to leave behind. He leans on people here: on Priscilla and Aquila for a home, and on Timothy for news. And because he couldn't be in two places at once, he wrote letters, and we can still read them.",
+      "handoff": "Paul told the people of Ephesus he would come back if God was willing. Next, he does, and the whole city hears about it."
     },
     "two-years-in-ephesus": {
-      "welcome": "Welcome back to the road. After a trip east, Paul has come back through Galatia and Phrygia to Ephesus, the leading city of the province of Asia, home to the great temple of Artemis. He will stay here longer than anywhere else on his journeys.",
-      "picture": "The sketch shows the riot in the theater at Ephesus. A great crowd fills the stone seats, fists raised, shouting for their goddess, while two of Paul's companions are caught in the middle.",
+      "welcome": "Welcome to Ephesus. We're in the early 50s now, in a city that is very proud of its goddess, and Paul is about to make his longest stay so far.",
+      "picture": "You're looking down into the theater, where rows and rows of people are shaking their fists. A man on the steps holds up two little silver shrines. Far below, someone in white raises both arms to the crowd.",
       "leadIns": {
-        "Acts 19:10": "In Ephesus, Paul teaches in the synagogue for three months. When some resist, he moves to the lecture hall of Tyrannus and teaches there every day. Listen to Acts chapter 19, verse 10.",
-        "Acts 19:26": "A silversmith named Demetrius makes little shrines of the goddess Artemis. He gathers the other craftsmen and warns them that Paul is bad for business. Listen to Acts chapter 19, verse 26.",
-        "Acts 19:34": "A mob rushes into the theater, dragging two of Paul's companions. Most of them do not even know why they are there. Then they find out someone is a Jew. Listen to Acts chapter 19, verse 34.",
-        "Acts 20:35": "Later, at the harbor of Miletus, Paul says goodbye to the elders of Ephesus. He reminds them how he worked to support himself, and he quotes Jesus. Listen to Acts chapter 20, verse 35.",
-        "1Cor 16:2": "From Ephesus, Paul writes to the church in Corinth about the collection for God's people in Jerusalem. He gives them a simple plan. Listen to First Corinthians chapter 16, verse 2.",
-        "1Cor 16:13-14": "Near the end of his letter to the Corinthians, Paul gathers everything up into a few short commands. Listen to First Corinthians chapter 16, verses 13 to 14.",
-        "1Cor 16:9": "Paul tells the Corinthians his travel plans. He will come to them after passing through Macedonia, but not yet, and he says why. Listen to First Corinthians chapter 16, verse 9."
+        "Acts 19:10": "Paul stayed in one place, but the message didn't. In Acts chapter 19, verse 10, listen for how far it had traveled from this city.",
+        "Acts 19:26": "This is Demetrius, talking to the other craftsmen. He means Acts chapter 19, verse 26, as a complaint, but listen to how much he says Paul has done.",
+        "Acts 19:34": "In the theater, a Jewish man named Alexander tries to speak. Verse 34 is what happens when the crowd finds out who he is.",
+        "Acts 20:35": "The goodbye at Miletus comes later on. In Acts chapter 20, verse 35, Paul reminds the elders how hard he worked, and leaves them with a saying of Jesus.",
+        "1Cor 16:2": "Remember the request about the poor, back in Jerusalem? Paul hasn't forgotten it. In First Corinthians chapter 16, verse 2, notice how simple his plan is.",
+        "1Cor 16:13-14": "Near the end come some short commands, one after another. Verses 13 and 14 have five of them, and the last one covers all the rest.",
+        "1Cor 16:9": "Why stay on in Ephesus? In verse 9 Paul gives two reasons, and many people would have taken the second as a reason to go."
       },
-      "quizIntro": "Let's see what stuck from Ephesus.",
-      "explorerRecap": "Paul taught daily in the hall of Tyrannus for two years, until people across the province of Asia had heard the message. From Ephesus he wrote to the Corinthians: stand firm, do everything in love, and set money aside each week for the poor in Jerusalem. A great door had opened, he said, and there were many against him. Then the silversmith Demetrius stirred up a riot, and for about two hours the theater rang with shouts: great is Artemis of the Ephesians!",
-      "handoff": "Next, Paul writes ahead to Rome, a church he has never visited."
+      "quizIntro": "The theater has emptied. Let's go back over what happened.",
+      "explorerRecap": "In Ephesus the message reached into everyday life. People burned their scrolls of magic, and the shrine makers feared for their trade. Paul had written of an open door and of many who opposed him, and he found both. What he asked of his friends in Corinth was to stand firm, and to be loving about it.",
+      "handoff": "Paul leaves Ephesus with two things on his mind: a gift to collect, and a city he has never seen. Next, he writes to the believers in Rome."
     },
     "a-letter-ahead-to-rome": {
-      "welcome": "Let's carry on, around the year 55. After the riot, Paul has left Ephesus for Macedonia, restless until Titus brings good news from Corinth. He is gathering a gift for the poor in Jerusalem, and he is already dreaming of Rome, and even Spain.",
-      "picture": "The sketch shows Paul's farewell at Miletus. The elders of Ephesus kneel and pray with him on the shore, weeping, sure they will never see his face again, while a ship waits in the harbor.",
+      "welcome": "There's a lot of mail in this stop. It covers about two years, from around 55 to 57, and it ends beside a harbor with a hard goodbye.",
+      "picture": "Paul kneels on the harbor stones at Miletus with his hands pressed together, and the elders of Ephesus bend over him, their hands on his shoulders. Right behind them is the ship, with its crew already at work.",
       "leadIns": {
-        "Acts 20:17": "Sailing east toward Jerusalem, Paul stops at the harbor town of Miletus. He does not have time to go to Ephesus, so he sends for its church leaders to come to him. Listen to Acts chapter 20, verse 17.",
-        "2Cor 8:9": "Paul writes to the Corinthians about the gift they began a year ago for the poor in Jerusalem. He does not command them. Instead, he points to Jesus. Listen to Second Corinthians chapter 8, verse 9.",
-        "2Cor 9:7": "Paul reminds the Corinthians that whoever sows generously will reap generously. Then he tells them the kind of giving God loves. Listen to Second Corinthians chapter 9, verse 7.",
-        "2Cor 9:15": "Paul has said that the Corinthians' gift will meet real needs and overflow in thanks to God. He ends this part of his letter with thanks of his own. Listen to Second Corinthians chapter 9, verse 15.",
-        "Rom 1:16-17": "Paul writes from Greece to the believers in Rome, a church he has never visited. Early in the letter, he states his theme. Listen to Romans chapter 1, verses 16 to 17.",
-        "Rom 1:16": "Here is the theme of Paul's letter to the Romans, in a single sentence. Gospel means good news, and Paul says what it can do. Listen to Romans chapter 1, verse 16."
+        "Acts 20:17": "On the way to Jerusalem, Paul's ship puts in here. Acts chapter 20, verse 17, tells us who he sent for. Ephesus was some way off, so they had to come to him.",
+        "2Cor 8:9": "Paul wants the Corinthians to finish their gift, so he tells them about Jesus. In Second Corinthians chapter 8, verse 9, listen for the words rich and poor, and how they change places.",
+        "2Cor 9:7": "How much should each person give? Second Corinthians chapter 9, verse 7, leaves that up to them. Paul cares more about the spirit it is given in.",
+        "2Cor 9:15": "After two chapters on giving, Paul finishes with one line of thanks. As you hear verse 15, ask yourself which gift he means.",
+        "Rom 1:16-17": "Here is the theme as Paul puts it, in Romans chapter 1, verses 16 and 17. Listen for the old words from Habakkuk at the end.",
+        "Rom 1:16": "Now the first of those two verses again, on its own. In Romans chapter 1, verse 16, listen for the word everyone."
       },
-      "quizIntro": "A few questions about Paul's letters to Corinth and Rome.",
-      "explorerRecap": "Paul cared deeply about a gift from the Gentile churches for the poor believers in Jerusalem. He told the Corinthians that Christ, though rich, became poor for their sake, and that God loves a cheerful giver. Then, spending three months in Greece, he wrote to the church in Rome. He was not ashamed of the gospel, he said, because it is God's power to save everyone who believes, Jew and Greek alike. At Miletus he said a tearful goodbye.",
-      "handoff": "Next, Paul reaches Jerusalem with the gift, and is arrested in the temple."
+      "quizIntro": "Let's pause over the collection. Some questions are ready for you.",
+      "explorerRecap": "The gift and the letter to Rome have something in common. With one, Paul asks Gentile churches to look after Jewish believers far away in Jerusalem. With the other, he tells Jews and Greeks in Rome that the same good news is for them all. Both are ways of holding one church together.",
+      "handoff": "Paul has had his warnings, and he goes on anyway. Next, we walk into Jerusalem with him."
     },
     "bound-in-jerusalem": {
-      "welcome": "Here we are, around the year 57, as Paul heads for Jerusalem with the gift. Along the way, friends beg him not to go. A prophet warns him that he will be bound there. Paul says he is ready even to die for the name of the Lord Jesus.",
-      "picture": "The sketch shows Paul appealing to Caesar at Caesarea. He stands before the Roman governor, a prisoner in chains, speaking up as a Roman citizen for his right to be heard by the emperor.",
+      "welcome": "The journeys Paul chose for himself end here. It is around the year 57, and after this stop he'll be traveling under guard.",
+      "picture": "Paul stands before the governor at Caesarea with one hand raised, and a chain hangs from his wrist. The governor looks down from a high seat, with soldiers around him. Behind Paul, his accusers are making their case.",
       "leadIns": {
-        "Acts 25:11": "Paul has been held in Caesarea for two years. A new governor, Festus, suggests sending him to Jerusalem for trial, where his enemies plan to ambush him. Paul answers. Listen to Acts chapter 25, verse 11.",
-        "Acts 21:13": "In Caesarea, the prophet Agabus ties his own hands and feet with Paul's belt, to show what will happen to Paul in Jerusalem. Everyone weeps and begs him not to go. Listen to Acts chapter 21, verse 13.",
-        "Acts 23:11": "Paul has been arrested in the temple and has faced the council in Jerusalem. That night, alone in the Roman barracks, he has a visitor. Listen to Acts chapter 23, verse 11.",
-        "Acts 26:28-29": "In Caesarea, Paul tells his story to King Agrippa. The governor cries that Paul's learning has driven him mad, but Paul turns to the king. Listen to Acts chapter 26, verses 28 to 29."
+        "Acts 25:11": "Two years of waiting come to a head in this city. In Acts chapter 25, verse 11, Paul says what he is willing to face, and then speaks the four words that will send him to Rome.",
+        "Acts 21:13": "Agabus has shown them all what is coming, and everyone is in tears. Paul answers his friends in Acts chapter 21, verse 13, and it isn't easy for him.",
+        "Acts 23:11": "The hearing before the council has ended in uproar, and Paul is back in the barracks. Acts chapter 23, verse 11, comes in the night. He is told to be brave, and he is told why.",
+        "Acts 26:28-29": "King Agrippa has listened to the whole story. Now, in chapter 26, verses 28 and 29, the king makes a remark, and Paul answers him with his chains still on."
       },
-      "quizIntro": "Let's check what you remember about Paul's arrest.",
-      "explorerRecap": "In Jerusalem, men from Asia saw Paul in the temple and cried that he had brought Greeks inside. A crowd dragged him out and tried to kill him, until Roman soldiers seized him. That night the Lord stood near him: take courage, you must testify in Rome too. When a plot against his life came to light, he was sent to the governor Felix, who kept him two years. When Festus took over, Paul said, I appeal to Caesar.",
-      "handoff": "Next, Paul sails for Italy as a prisoner, and a winter storm catches the ship."
+      "quizIntro": "Court is out for now, so here are some questions about the arrest and the hearings.",
+      "explorerRecap": "Nearly everyone in this stop has some power over Paul: a mob, a commander, two governors, a king. What Paul has is his citizenship, his story, and a promise given to him at night. He tells the story to whoever is in front of him. And the promise is that Rome will hear it too.",
+      "handoff": "There will be no going free, then. Next, he has a sea to cross, and winter is coming on."
     },
     "the-grain-ship": {
-      "welcome": "Let's go down to the sea. Paul is sailing for Italy as a prisoner, guarded by a centurion named Julius. At Myra they have boarded a grain ship from Alexandria. The sailing season is nearly over, and Paul has already warned them it will be dangerous.",
-      "picture": "The sketch shows the shipwreck on Malta. The ship breaks apart on a sandbar while people swim or cling to planks through the waves, heading for the shore, where every one of them will land safe.",
+      "welcome": "Hold on tight for this one. It is about the year 59, and we're going to sea with Paul and two hundred and seventy-five others.",
+      "picture": "The ship is breaking up on the rocks, and people are struggling ashore with planks to help them. On the beach a big fire is burning, and Paul walks toward it with his arms full of sticks while soldiers look on.",
       "leadIns": {
-        "Acts 28:1": "The ship has broken up on a sandbar, and all two hundred and seventy-six people on board have reached the shore, soaked and cold. Now they learn where they are. Listen to Acts chapter 28, verse 1.",
-        "Acts 27:23-24": "For days a fierce northeaster has driven the ship, and no one has eaten. All hope of being saved is gone. Then Paul stands up among them. Listen to Acts chapter 27, verses 23 to 24.",
-        "Acts 28:5": "On Malta, the islanders light a fire in the rain. As Paul adds sticks to it, a viper comes out from the heat and fastens on his hand. Listen to Acts chapter 28, verse 5.",
-        "Acts 28:30-31": "At last Paul reaches Rome. He lives under guard and meets the Jewish leaders there. Acts ends its story with these words. Listen to Acts chapter 28, verses 30 to 31."
+        "Acts 28:1": "They came ashore here without knowing where they were. In Acts chapter 28, verse 1, they find out.",
+        "Acts 27:23-24": "The storm has been blowing for days when Paul gets to his feet. In Acts chapter 27, verses 23 and 24, he tells them who came to him in the night, and how many lives he was promised.",
+        "Acts 28:5": "The viper is hanging from Paul's hand, and the islanders are watching to see him fall. Acts chapter 28, verse 5, takes one short sentence to say what he does.",
+        "Acts 28:30-31": "Verses 30 and 31 are the very last lines of Acts. We'll look around Rome properly at the next stop, but listen now for how Paul treats the people who come to see him."
       },
-      "quizIntro": "A few questions about the storm and the shipwreck.",
-      "explorerRecap": "The sailing season was late, and Paul warned the crew, but they sailed on anyway. A fierce northeaster drove the ship for days until all hope was gone. Then Paul stood up: an angel had told him that everyone aboard would live, and that he must stand before Caesar. The ship broke up, but all two hundred and seventy-six people reached shore. On Malta, the islanders lit a fire, and Paul shook off a viper unharmed.",
-      "handoff": "For the last step, Paul walks the final miles to Rome, and believers come out to meet him."
+      "quizIntro": "Now that everyone is dry, some questions about the voyage.",
+      "explorerRecap": "No one on that ship had to listen to a prisoner, and when he first warned them, they didn't. By the end, everyone who sailed with him was alive on the beach, just as he had told them. Paul had been promised that he would stand before Caesar. Neither the sea nor the snake could change that.",
+      "handoff": "The winter passes, and there is one more stretch of road to walk. Next stop, Rome."
     },
     "rome-at-last": {
-      "welcome": "Here we are at the last stop of Paul's journeys. The ship has landed at Puteoli in Italy, and Paul is walking the last miles along the Appian Way. Believers from Rome come out to meet him, and he thanks God and takes courage.",
-      "picture": "The sketch shows Paul under guard in Rome, in his rented house. A soldier stands by the door, but the door is open, and visitors come and go to hear him teach.",
+      "welcome": "This is our twelfth and last stop, and it is about the year 60. Paul has hoped to see Rome for a long time. He arrives as a prisoner, and he still has plenty to say.",
+      "picture": "Paul stands at a table with a chain on his wrist and a finger on an open scroll, while a young man beside him writes. Visitors sit and listen. A soldier has a stool by the door, and the door has been left open.",
       "leadIns": {
-        "Acts 28:16": "The ship has landed in Italy, and believers have come out to meet Paul on the road. At last he enters the great city. Listen to Acts chapter 28, verse 16.",
-        "Phil 1:12": "Paul writes to his friends in Philippi while he is in chains. Where he wrote it is debated; tradition says Rome. He wants them to know something surprising. Listen to Philippians chapter 1, verse 12.",
-        "Phil 1:21": "Paul does not know whether he will live or die. Either way, he hopes Christ will be honored. Then comes one of his best known lines. Listen to Philippians chapter 1, verse 21.",
-        "Phil 1:23": "Paul feels pulled two ways. The church still needs him, but he longs for something else. Listen to Philippians chapter 1, verse 23.",
-        "2Tim 4:7": "The letter called Second Timothy pictures Paul's last days in Rome, though many scholars think it was written later in his name. Paul looks back over his whole life. Listen to Second Timothy chapter 4, verse 7.",
-        "2Tim 4:6": "In Second Timothy, Paul knows he will die soon. He compares his life to wine poured out beside an altar. Listen to Second Timothy chapter 4, verse 6.",
-        "2Tim 4:17": "At his first hearing before a Roman court, Paul says, no one stood with him. Everyone deserted him. But he was not alone. Listen to Second Timothy chapter 4, verse 17."
+        "Acts 28:16": "He had written to the believers here, and now he can meet them. The arrival is a single sentence, Acts chapter 28, verse 16. Notice the small freedom Paul is given.",
+        "Phil 1:12": "This letter goes to Philippi, the city of Lydia and the jailer. In Philippians chapter 1, verse 12, Paul tells his friends there what good has come of his chains.",
+        "Phil 1:21": "He doesn't know which way his case will go. Verse 21 is only a few words long, and it looks both ways.",
+        "Phil 1:23": "Then he admits which he would rather have. In verse 23, listen for the word torn.",
+        "2Tim 4:7": "Now he looks back over the whole road. Verse 7 says it three ways, and one of them is a race.",
+        "2Tim 4:6": "It is debated whether Paul wrote this letter or someone else did, later, in his name. The voice in it is calm. In Second Timothy chapter 4, verse 6, he speaks as someone who knows his time is short.",
+        "2Tim 4:17": "When Paul first stood up in court, every friend had left him. In Second Timothy chapter 4, verse 17, he says who stayed, and what it was for."
       },
-      "quizIntro": "One last quiz for Paul's journeys. Let's see what stuck.",
-      "explorerRecap": "In Rome, Paul lived two full years in a rented house with a soldier to guard him, welcoming all who came and teaching boldly. That is where Acts ends. In chains, he wrote that his troubles had helped the gospel spread, and that for him, to live is Christ and to die is gain. Scripture does not tell us what came after. In Second Timothy, he says he has fought the good fight, finished the race, and kept the faith.",
+      "quizIntro": "We've nearly finished. Try these questions on the letter to Philippi.",
+      "explorerRecap": "Paul can't go out to the churches any more, but people come to him, and his letters do the traveling. From chains he writes about joy, and about a race that is run. He once left Jerusalem to silence the followers of Jesus. In Rome he is one of them, and still talking.",
       "handoff": "Paul's road is complete, and so is yours. Scholars, the path test is waiting; Explorers, your passport is full."
     }
   }

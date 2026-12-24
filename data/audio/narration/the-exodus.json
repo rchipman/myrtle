@@ -343,15 +343,45 @@
  },
  "_path/award": {
   "src": "/audio/paths/the-exodus/_path--award.mp3",
-  "hash": "5c5b8f648c09a0ab",
-  "ms": 12200,
-  "text": "You crossed the sea, stood at the mountain, wandered the forty years, and looked across the Jordan with Moses. Every step of the way, God went ahead. Here is your award."
+  "hash": "35422ece750ffe82",
+  "ms": 19867,
+  "text": "Nineteen stops, and you've walked every one: across the dry seabed, past the smoking mountain, through the long wilderness and up to the last lookout. You began with a baby in a basket, and you stayed until that baby was an old man looking out over the land. Here is your award."
+ },
+ "_path/check": {
+  "src": "/audio/paths/the-exodus/_path--check.mp3",
+  "hash": "c883e7f994f96d93",
+  "ms": 4344,
+  "text": "A few questions on that one. Answer them, then press play to go on."
+ },
+ "_path/check-explorer": {
+  "src": "/audio/paths/the-exodus/_path--check-explorer.mp3",
+  "hash": "5c076edbe13d12f9",
+  "ms": 4524,
+  "text": "If you'd like to test yourself, the questions are here. For now, let's keep going."
  },
  "_path/lesson": {
   "src": "/audio/paths/the-exodus/_path--lesson.mp3",
   "hash": "3ad2e971385ef93b",
   "ms": 29440,
   "text": "As Exodus to Deuteronomy tell it, God hears a people groaning in slavery, brings them out through the sea, and at Sinai gives them his words and a tent to live among them. They make a golden calf there. When they refuse to enter the land, Numbers says that generation will die in the wilderness. Their children are brought to its edge, where an old Moses tells it all again to people who were children or not yet born at Sinai."
+ },
+ "_path/options": {
+  "src": "/audio/paths/the-exodus/_path--options.mp3",
+  "hash": "48270cdcd1d190de",
+  "ms": 29086,
+  "text": "Before we start, you can choose what the narration includes. The switches are on the screen. Follow along marks the words as I read them. Captions put my own words over the slide. Pictures described is where I tell you about a picture and how it bears on the story. Asides are the world around the story. And you can hide artworks that show the body. Everything is on to begin with. Change what you like now, or any time in Settings, and press play when you are ready."
+ },
+ "_path/reflect-stop": {
+  "src": "/audio/paths/the-exodus/_path--reflect-stop.mp3",
+  "hash": "d1669d00dab5bd3b",
+  "ms": 3743,
+  "text": "Take a moment with that question. When you're ready, press play."
+ },
+ "_path/review": {
+  "src": "/audio/paths/the-exodus/_path--review.mp3",
+  "hash": "94cdc0f6735db8ef",
+  "ms": 7106,
+  "text": "Before we go on, a quick look back. These questions come from earlier stops. Answer them, then press play."
  },
  "a-tent-and-a-calf/bridge-after": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--bridge-after.mp3",
@@ -367,75 +397,81 @@
  },
  "a-tent-and-a-calf/explorerrecap": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--explorerrecap.mp3",
-  "hash": "9443462428e631b2",
-  "ms": 28760,
-  "text": "On the mountain, God gave Moses the plan for the tabernacle, a tent where he would live among his people, with the ark at its heart. But below, the people made a golden calf and worshiped it. Moses broke the tablets, then pleaded with God to forgive them. When Moses asked to see God's glory, God passed by and called himself compassionate and gracious, slow to anger. At last the tent was built, and God's glory filled it."
+  "hash": "90a88e7eb36163da",
+  "ms": 13847,
+  "text": "Israel's promise was broken before Moses was even down again. It could have ended there. Instead he prayed, God showed mercy, and the tent went up after all, in the middle of the camp that had let him down."
  },
  "a-tent-and-a-calf/handoff": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--handoff.mp3",
-  "hash": "d4a3c39f9457f4f0",
-  "ms": 6340,
-  "text": "Next, the book of Leviticus opens from inside the tent, with offerings and priests."
+  "hash": "0610760e70a6aefc",
+  "ms": 5343,
+  "text": "From inside that tent, God begins to speak. That's where Leviticus starts."
  },
  "a-tent-and-a-calf/lead-in-exod-25-22": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-25-22.mp3",
-  "hash": "746fa2d80074c53e",
-  "ms": 13200,
-  "text": "On Sinai, God tells Moses to make a gold cover for the ark, with two golden cherubim spreading their wings over it. Then he says what it is for. Listen to Exodus chapter 25, verse 22."
+  "hash": "4271c151171412c1",
+  "ms": 6465,
+  "text": "The lid of the ark is for more than keeping it shut. Verse 22 tells Moses what will happen there."
  },
  "a-tent-and-a-calf/lead-in-exod-25-8": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-25-8.mp3",
-  "hash": "1d391eaac8fa822a",
-  "ms": 14600,
-  "text": "During Moses' forty days on Mount Sinai, God asks for willing gifts of gold, yarn, wood, oil and gems, to build something special. Listen to Exodus chapter 25, verse 8."
+  "hash": "821025716f3b3c0a",
+  "ms": 8246,
+  "text": "God could have asked Israel to visit him on the mountain. In Exodus chapter 25, verse 8, he says what he wants instead."
  },
  "a-tent-and-a-calf/lead-in-exod-32-31-32": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-32-31-32.mp3",
-  "hash": "76eba59c0de36d1d",
-  "ms": 11140,
-  "text": "The day after the golden calf, Moses goes back up to the LORD to plead for the people. He offers something costly. Listen to Exodus chapter 32, verses 31 to 32."
+  "hash": "744031ea8cd06281",
+  "ms": 9766,
+  "text": "Moses makes no excuses for the people when he goes back to God. In verses 31 and 32, listen for what he is ready to give up."
  },
  "a-tent-and-a-calf/lead-in-exod-32-4": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-32-4.mp3",
-  "hash": "e0ee8cf12b3dae3d",
-  "ms": 11839,
-  "text": "Moses has been gone so long that the people at the foot of the mountain ask Aaron to make them gods. Aaron collects their gold earrings. Listen to Exodus chapter 32, verse 4."
+  "hash": "73084bca0cc8ffa3",
+  "ms": 8446,
+  "text": "Down in the camp, the gold is already melting. As you hear chapter 32, verse 4, notice who gets the credit for the escape from Egypt."
  },
  "a-tent-and-a-calf/lead-in-exod-33-19": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-33-19.mp3",
-  "hash": "fbc542d3ef690f42",
-  "ms": 12940,
-  "text": "Moses asks to see God's glory. No one can see God's face and live, so God will hide Moses in a cleft of the rock as he passes. Listen to Exodus chapter 33, verse 19."
+  "hash": "4ec0534f7b8de44c",
+  "ms": 8345,
+  "text": "Moses has asked for a great deal. In Exodus chapter 33, verse 19, hear what God agrees to show him."
  },
  "a-tent-and-a-calf/lead-in-exod-34-6-7": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-34-6-7.mp3",
-  "hash": "d8f3bfb54794eee0",
-  "ms": 11597,
-  "text": "On Sinai, the LORD comes down in a cloud and passes before Moses. As he passes, he calls out who he is. Listen to Exodus chapter 34, verses 6 to 7."
+  "hash": "1e5e8996b0fe08c5",
+  "ms": 9267,
+  "text": "Here is God speaking his own name, in chapter 34, verses 6 and 7. The words run long on mercy, and they don't leave out justice."
  },
  "a-tent-and-a-calf/lead-in-exod-40-34": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-40-34.mp3",
-  "hash": "fa902ed2b1cf127c",
-  "ms": 10360,
-  "text": "At last the tabernacle is built and set up at Sinai, just as God planned it. Moses has finished the work. Listen to Exodus chapter 40, verse 34."
+  "hash": "b3be18044a15968b",
+  "ms": 13065,
+  "text": "The tent stood in the camp at Sinai, in full view of the people who had given so much to build it. Exodus chapter 40, verse 34, is the moment the cloud came down."
  },
  "a-tent-and-a-calf/lead-in-exod-40-38": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--lead-in-exod-40-38.mp3",
-  "hash": "22dadc6f86f0acc5",
-  "ms": 12680,
-  "text": "The tabernacle is filled with God's glory. From now on, Israel travels only when the cloud lifts. This is how the book of Exodus ends. Listen to Exodus chapter 40, verse 38."
+  "hash": "947a42035081c9e9",
+  "ms": 7646,
+  "text": "These are the last words of Exodus, chapter 40, verse 38. Listen for how many people could see the cloud."
  },
  "a-tent-and-a-calf/picture": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--picture.mp3",
-  "hash": "e765e1c3417d6d5c",
-  "ms": 10418,
-  "text": "The sketch shows the golden calf. The people feast and dance around the calf Aaron made from their gold earrings, while the smoke of Mount Sinai still hangs over the camp."
+  "hash": "e32de98b8302e127",
+  "ms": 16948,
+  "text": "A golden calf stands on a pile of stones, with people dancing around it and Aaron beside it in white. Up on the path, Moses has stopped with the stone tablets under his arm. Poles and cloth lie on the ground nearby, as if waiting to become a tent."
  },
  "a-tent-and-a-calf/quizintro": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--quizintro.mp3",
-  "hash": "482c4188701f352a",
-  "ms": 2940,
-  "text": "Let's see what stuck from the tent and the calf."
+  "hash": "b775e22cce6f7ac6",
+  "ms": 3923,
+  "text": "Let's test what you remember about the tent and what goes inside it."
+ },
+ "a-tent-and-a-calf/recap": {
+  "src": "/audio/paths/the-exodus/a-tent-and-a-calf--recap.mp3",
+  "hash": "13067a7c4fa33acb",
+  "ms": 12706,
+  "text": "While Moses is on the mountain receiving plans for God's tent, the people make a golden calf. God's anger burns, Moses pleads, and God's goodness passes by."
  },
  "a-tent-and-a-calf/reflect": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--reflect.mp3",
@@ -443,11 +479,17 @@
   "ms": 6639,
   "text": "God shows Moses his goodness right after the people's worst failure. What does that say about him?"
  },
+ "a-tent-and-a-calf/see-it": {
+  "src": "/audio/paths/the-exodus/a-tent-and-a-calf--see-it.mp3",
+  "hash": "fd087f6725506209",
+  "ms": 6966,
+  "text": "The finished tabernacle, filled with the glory of the LORD so that even Moses could not go in."
+ },
  "a-tent-and-a-calf/welcome": {
   "src": "/audio/paths/the-exodus/a-tent-and-a-calf--welcome.mp3",
-  "hash": "768fc3ad7b80e7e1",
-  "ms": 13819,
-  "text": "Here we are at the foot of Sinai. Moses has gone up the mountain for forty days to receive God's plans for a tent, a place where God will live among his people. Down below, the people are growing restless."
+  "hash": "1c00c793b311c964",
+  "ms": 7686,
+  "text": "There are two stories at this stop, one up on the mountain and one down in the camp. They are going on at the same time."
  },
  "at-the-mountain/bridge-after": {
   "src": "/audio/paths/the-exodus/at-the-mountain--bridge-after.mp3",
@@ -463,69 +505,75 @@
  },
  "at-the-mountain/explorerrecap": {
   "src": "/audio/paths/the-exodus/at-the-mountain--explorerrecap.mp3",
-  "hash": "7e55e38fb3a056c6",
-  "ms": 30100,
-  "text": "At Sinai, God reminded Israel that he had carried them on eagles' wings, and called them to be a kingdom of priests and a holy nation. Then, in thunder and fire, he gave the Ten Commandments: the first group about loving him, the second about loving neighbors. They begin, I brought you out of Egypt. Laws for daily life protected the stranger, the widow and the orphan. The people promised to obey, and the covenant was sealed with blood."
+  "hash": "cff428abed310449",
+  "ms": 12847,
+  "text": "Notice the order things came in. The rescue was first, and the laws came after. When Israel was asked, the answer was a wholehearted yes. Hold on to that yes as we go to the next stop."
  },
  "at-the-mountain/handoff": {
   "src": "/audio/paths/the-exodus/at-the-mountain--handoff.mp3",
-  "hash": "cab26ec3d936cc73",
-  "ms": 5700,
-  "text": "Next, God shows Moses the plan for a tent where he will live among his people."
+  "hash": "500967b5273f3ceb",
+  "ms": 7886,
+  "text": "Moses is called up again, and he will be gone for forty days. That turns out to be a long time to wait."
  },
  "at-the-mountain/lead-in-exod-19-20": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-19-20.mp3",
-  "hash": "8c41a267d004a87f",
-  "ms": 11959,
-  "text": "On the third morning at Sinai, thunder, lightning, smoke and the blast of a ram's horn fill the air. The whole mountain shakes. Listen to Exodus chapter 19, verse 20."
+  "hash": "439acf880cce2fe4",
+  "ms": 11667,
+  "text": "This is Sinai on the third morning, with thunder overhead and the ground shaking. In Exodus chapter 19, verse 20, notice who comes down, and who goes up."
  },
  "at-the-mountain/lead-in-exod-19-4": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-19-4.mp3",
-  "hash": "65e27e9d54cf2354",
-  "ms": 11500,
-  "text": "Israel has camped before Mount Sinai. Moses goes up to God, and God gives him a message for the people, reminding them how they got here. Listen to Exodus chapter 19, verse 4."
+  "hash": "d51d015d9ec3861c",
+  "ms": 9006,
+  "text": "Before he asks for anything, God looks back. Exodus chapter 19, verse 4, gives Israel a picture to remember their escape by."
  },
  "at-the-mountain/lead-in-exod-19-5-6": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-19-5-6.mp3",
-  "hash": "76d5e186114e7b42",
-  "ms": 10260,
-  "text": "At Sinai, God tells Israel what he wants them to be, if they keep his covenant. Listen to Exodus chapter 19, verses 5 to 6."
+  "hash": "3d24168939b28568",
+  "ms": 7546,
+  "text": "Verses 5 and 6 are the offer itself. Listen for the word if, and then for what Israel would become."
  },
  "at-the-mountain/lead-in-exod-20-12": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-20-12.mp3",
-  "hash": "367b7df9582e4c2d",
-  "ms": 10060,
-  "text": "The first commandments are about loving God. Now they turn to life with other people, starting at home. Listen to Exodus chapter 20, verse 12."
+  "hash": "f31aae0b7d44c697",
+  "ms": 6406,
+  "text": "Most of the ten say what not to do. Verse 12 says what to do, and it comes with a promise."
  },
  "at-the-mountain/lead-in-exod-20-2-3": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-20-2-3.mp3",
-  "hash": "6f7e06759c86fc53",
-  "ms": 11760,
-  "text": "From Mount Sinai, God speaks the Ten Commandments to all Israel. Notice how they begin, with what God has already done. Listen to Exodus chapter 20, verses 2 to 3."
+  "hash": "605c54588238d2c1",
+  "ms": 9506,
+  "text": "You may know these commandments as a list of rules. In Exodus chapter 20, verses 2 and 3, listen for what comes before the first rule."
  },
  "at-the-mountain/lead-in-exod-22-21": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-22-21.mp3",
-  "hash": "68732c5cff2d7fe6",
-  "ms": 11740,
-  "text": "In the laws given at Sinai, God speaks up for those with no one to protect them: the foreigner, the widow and the orphan. Listen to Exodus chapter 22, verse 21."
+  "hash": "878ae18a22a6b981",
+  "ms": 6005,
+  "text": "Some laws have a memory inside them. Chapter 22, verse 21, is one of those."
  },
  "at-the-mountain/lead-in-exod-24-7-8": {
   "src": "/audio/paths/the-exodus/at-the-mountain--lead-in-exod-24-7-8.mp3",
-  "hash": "20ca535ab60cf7a4",
-  "ms": 13280,
-  "text": "At the foot of Sinai, Moses builds an altar with twelve pillars. He reads God's laws to the people, and the covenant is sealed. Listen to Exodus chapter 24, verses 7 to 8."
+  "hash": "e582ddee37899ddf",
+  "ms": 7964,
+  "text": "Now hear the moment itself, with the people's answer and the blood that seals it. It's in Exodus chapter 24, verses 7 and 8."
  },
  "at-the-mountain/picture": {
   "src": "/audio/paths/the-exodus/at-the-mountain--picture.mp3",
-  "hash": "8535e3407bd04898",
-  "ms": 10520,
-  "text": "The sketch shows Israel at Mount Sinai. The people wait at the foot of the mountain, held back from its slopes, while smoke and fire wrap the peak above them."
+  "hash": "700ca96e4564b6f0",
+  "ms": 17541,
+  "text": "A dark storm hangs over the peak, with fire breaking through at the top. Moses is starting up the path alone, staff in hand. Below him, behind a line of stones, a great crowd stands and waits, with tents stretching away on both sides."
  },
  "at-the-mountain/quizintro": {
   "src": "/audio/paths/the-exodus/at-the-mountain--quizintro.mp3",
-  "hash": "7a8730794845cf76",
-  "ms": 2280,
-  "text": "A few questions about Mount Sinai."
+  "hash": "322df41f9a2f70aa",
+  "ms": 3621,
+  "text": "Questions next, about God's offer to Israel."
+ },
+ "at-the-mountain/recap": {
+  "src": "/audio/paths/the-exodus/at-the-mountain--recap.mp3",
+  "hash": "3796e6503f78d847",
+  "ms": 10126,
+  "text": "Three months after leaving Egypt, Israel camps at Sinai. God reminds them how he carried them on eagles' wings, and gives them his words."
  },
  "at-the-mountain/reflect": {
   "src": "/audio/paths/the-exodus/at-the-mountain--reflect.mp3",
@@ -533,11 +581,17 @@
   "ms": 4860,
   "text": "Which of the Ten Commandments do you find hardest to keep, and why?"
  },
+ "at-the-mountain/see-it": {
+  "src": "/audio/paths/the-exodus/at-the-mountain--see-it.mp3",
+  "hash": "72ceb01c14c48538",
+  "ms": 6225,
+  "text": "Mount Sinai, wrapped in smoke and fire, where God gave Israel the Ten Commandments."
+ },
  "at-the-mountain/welcome": {
   "src": "/audio/paths/the-exodus/at-the-mountain--welcome.mp3",
-  "hash": "b1cc2dbc53341def",
-  "ms": 14700,
-  "text": "Let's go to the mountain. Three months after leaving Egypt, Israel has reached Sinai and set up camp before it. Here God will speak to his people and give them his words, and the mountain itself will shake."
+  "hash": "aa1780245cda28b3",
+  "ms": 7524,
+  "text": "Remember the mountain where the bush burned? Moses has come back to it, and this time he has brought everyone."
  },
  "be-holy/bridge-after": {
   "src": "/audio/paths/the-exodus/be-holy--bridge-after.mp3",
@@ -553,63 +607,69 @@
  },
  "be-holy/explorerrecap": {
   "src": "/audio/paths/the-exodus/be-holy--explorerrecap.mp3",
-  "hash": "cc819a43aae87d1b",
-  "ms": 28380,
-  "text": "Israel must not eat blood, because the life is in the blood, and God gave it on the altar to make atonement. At the heart of Leviticus comes the call: be holy, because I am holy. In chapter 19, holiness means honest scales, fair wages, and no mocking the deaf or tripping the blind. It also gives the command love your neighbor as yourself. The same chapter says to love the foreigner as yourself too."
+  "hash": "3c057e30dd0dcf2a",
+  "ms": 12666,
+  "text": "Holiness turned out to be close to home. It was in the wages you paid, the scales you used, and the corner of a field you left for someone else. And it took in the people nearby, wherever they were born."
  },
  "be-holy/handoff": {
   "src": "/audio/paths/the-exodus/be-holy--handoff.mp3",
-  "hash": "c9db294febf1dc8e",
-  "ms": 6200,
-  "text": "Next, holiness gets a calendar: weekly rest, yearly feasts, and the Jubilee."
+  "hash": "be5305e8feba986f",
+  "ms": 8266,
+  "text": "So far we've heard about a holy people. Next come holy days, and a whole year set aside for freedom."
  },
  "be-holy/lead-in-lev-17-11": {
   "src": "/audio/paths/the-exodus/be-holy--lead-in-lev-17-11.mp3",
-  "hash": "f1157d3b25b5a227",
-  "ms": 10560,
-  "text": "God tells Israel that no one, Israelite or foreigner, may eat blood. Then he gives the reason. Listen to Leviticus chapter 17, verse 11."
+  "hash": "d8663657df2f4b94",
+  "ms": 7867,
+  "text": "Why such a strict rule? God explains it in Leviticus chapter 17, verse 11, and the answer has to do with the altar."
  },
  "be-holy/lead-in-lev-17-13": {
   "src": "/audio/paths/the-exodus/be-holy--lead-in-lev-17-13.mp3",
-  "hash": "ec8622cea000cdb0",
-  "ms": 12020,
-  "text": "The rule about blood reaches even into hunting. A hunter who catches an animal or a bird to eat must do one thing first. Listen to Leviticus chapter 17, verse 13."
+  "hash": "869c8aa5de14c7fd",
+  "ms": 7106,
+  "text": "The rule went along on the hunt too. In verse 13, notice who it covers, and the last thing the hunter has to do."
  },
  "be-holy/lead-in-lev-19-14": {
   "src": "/audio/paths/the-exodus/be-holy--lead-in-lev-19-14.mp3",
-  "hash": "a0760c00bc8a2f8d",
-  "ms": 12497,
-  "text": "What does holiness look like? In Leviticus, it means honest scales, fair wages, and care for people who cannot protect themselves. Listen to Leviticus chapter 19, verse 14."
+  "hash": "7ee5263ab1fce63a",
+  "ms": 10027,
+  "text": "A deaf person can't hear an insult, and a blind person can't see who tripped them. It would be easy to think that no one knows. But listen to how verse 14 ends."
  },
  "be-holy/lead-in-lev-19-18": {
   "src": "/audio/paths/the-exodus/be-holy--lead-in-lev-19-18.mp3",
-  "hash": "9f91047fdab43969",
-  "ms": 12020,
-  "text": "God forbids Israel to take revenge or hold a grudge against their own people. Then he gives a command Jesus would later call one of the greatest. Listen to Leviticus chapter 19, verse 18."
+  "hash": "29aec94830b199b1",
+  "ms": 8486,
+  "text": "The famous line is only part of a longer sentence. In Leviticus chapter 19, verse 18, hear what comes before it."
  },
  "be-holy/lead-in-lev-19-2": {
   "src": "/audio/paths/the-exodus/be-holy--lead-in-lev-19-2.mp3",
-  "hash": "a79804b02d218ff7",
-  "ms": 11120,
-  "text": "God tells Moses to speak to the whole community of Israel, not just the priests. Here is the call at the heart of Leviticus. Listen to Leviticus chapter 19, verse 2."
+  "hash": "021fd4053441bea0",
+  "ms": 6284,
+  "text": "As Leviticus chapter 19, verse 2, begins, listen for how many people this is meant for."
  },
  "be-holy/lead-in-lev-19-34": {
   "src": "/audio/paths/the-exodus/be-holy--lead-in-lev-19-34.mp3",
-  "hash": "98c9a9b044dc06b6",
-  "ms": 12220,
-  "text": "Israel knows what it is to be foreigners, because they were foreigners in Egypt. So God tells them how to treat the foreigners living among them. Listen to Leviticus chapter 19, verse 34."
+  "hash": "5f5e37b2ebc38cd0",
+  "ms": 7125,
+  "text": "Does neighbor mean only people like us? Verse 34, a little further on, doesn't leave room for that."
  },
  "be-holy/picture": {
   "src": "/audio/paths/the-exodus/be-holy--picture.mp3",
-  "hash": "f785c6922eb28411",
-  "ms": 9438,
-  "text": "The sketch shows loving your neighbor at harvest. A farmer leaves the edges of his field uncut, so the poor and the foreigner can gather the grain left behind."
+  "hash": "99dd897473a9c1ba",
+  "ms": 12525,
+  "text": "It's harvest time, and the field is gold. Two women kneel to gather what the reapers have left, with a small child between them. A man in a striped robe stands by with his hand held out, as if to welcome them."
  },
  "be-holy/quizintro": {
   "src": "/audio/paths/the-exodus/be-holy--quizintro.mp3",
-  "hash": "cd8ec10fce295780",
-  "ms": 2780,
-  "text": "Ready for a few questions about holiness?"
+  "hash": "43802edc4084992a",
+  "ms": 2701,
+  "text": "Here are your questions about blood and life."
+ },
+ "be-holy/recap": {
+  "src": "/audio/paths/the-exodus/be-holy--recap.mp3",
+  "hash": "8e67ff0dc7e29ba4",
+  "ms": 9765,
+  "text": "At the heart of Leviticus is one command: be holy, because God is holy. It reaches into blood and food, and into how you treat your neighbor."
  },
  "be-holy/reflect": {
   "src": "/audio/paths/the-exodus/be-holy--reflect.mp3",
@@ -619,9 +679,9 @@
  },
  "be-holy/welcome": {
   "src": "/audio/paths/the-exodus/be-holy--welcome.mp3",
-  "hash": "3c974d6668c2db36",
-  "ms": 17100,
-  "text": "Let's go to the very center of Leviticus. Israel is still camped at Sinai, and God gives one command that reaches into everything: be holy, because I am holy. It touches blood and food, fields and wages, and how you treat your neighbor."
+  "hash": "b5cef4a012c925b3",
+  "ms": 5405,
+  "text": "We've reached the middle of Leviticus. You may know one line from this stop by heart already."
  },
  "breaking-camp/bridge-after": {
   "src": "/audio/paths/the-exodus/breaking-camp--bridge-after.mp3",
@@ -637,93 +697,99 @@
  },
  "breaking-camp/explorerrecap": {
   "src": "/audio/paths/the-exodus/breaking-camp--explorerrecap.mp3",
-  "hash": "cceb85745529c23f",
-  "ms": 31700,
-  "text": "Israel was counted and set in its camp at Sinai, with God's tent always in the middle. God gave the priests a blessing to speak: the LORD bless you and keep you. A version on two tiny silver scrolls is often called the oldest Bible text yet found. When the cloud lifted, Israel moved, keeping God's pace. But soon the people wept for Egypt's fish and onions, and Miriam and Aaron spoke against Moses. God said he spoke with Moses face to face."
+  "hash": "bd52a733d14685df",
+  "ms": 14485,
+  "text": "Everything was ready: the count, the banners, the blessing, the cloud to follow. And within days, people were crying for cucumbers. Leaving Egypt behind is going to take longer than the walk."
  },
  "breaking-camp/handoff": {
   "src": "/audio/paths/the-exodus/breaking-camp--handoff.mp3",
-  "hash": "e73551937def7758",
-  "ms": 5200,
-  "text": "Next, Israel reaches the edge of the promised land and sends in twelve spies."
+  "hash": "7e74856249a1cb54",
+  "ms": 5379,
+  "text": "The land itself is not far off now, and someone has to go and look at it."
  },
  "breaking-camp/lead-in-num-1-46": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-1-46.mp3",
-  "hash": "d39a2752d24c9b73",
-  "ms": 11520,
-  "text": "Numbers opens with Moses and Aaron counting the men of Israel aged twenty and older, tribe by tribe. Here is the total. Listen to Numbers chapter 1, verse 46."
+  "hash": "f082635cc8a3b5c8",
+  "ms": 10047,
+  "text": "At the bottom of the long list there is a total. It's in Numbers chapter 1, verse 46, and it counts only the men who could fight."
  },
  "breaking-camp/lead-in-num-10-11-12": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-10-11-12.mp3",
-  "hash": "5f2bcb74dc59a8b9",
-  "ms": 13940,
-  "text": "It is the second year after the exodus. Israel has camped at Sinai for almost a year. Then, one day, the cloud over the tabernacle moves. Listen to Numbers chapter 10, verses 11 to 12."
+  "hash": "4f1d6ee2ac93289a",
+  "ms": 10607,
+  "text": "This is where Israel had stayed all those months. Numbers chapter 10, verses 11 and 12, gives the exact day they left, and the place where the cloud came down again."
  },
  "breaking-camp/lead-in-num-10-35": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-10-35.mp3",
-  "hash": "19e81061cce69c8b",
-  "ms": 12160,
-  "text": "Israel has set out from the mountain of the LORD, with the ark going ahead to find a resting place. Whenever it sets out, Moses says a prayer. Listen to Numbers chapter 10, verse 35."
+  "hash": "cc881e0ddd6f8077",
+  "ms": 6405,
+  "text": "Moses' prayer for setting out is in chapter 10, verse 35. It has the sound of a battle in it."
  },
  "breaking-camp/lead-in-num-11-29": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-11-29.mp3",
-  "hash": "5129d3b3b411fc8e",
-  "ms": 12759,
-  "text": "God puts his Spirit on seventy elders, and they prophesy. When two men prophesy in the camp, Joshua wants Moses to stop them. Listen to Numbers chapter 11, verse 29."
+  "hash": "37fc3a0c4b7c8fc2",
+  "ms": 7482,
+  "text": "Joshua is worried for Moses' honor. Moses is not. His reply, in verse 29, turns into a wish."
  },
  "breaking-camp/lead-in-num-11-5-6": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-11-5-6.mp3",
-  "hash": "9e0cef7e85d19366",
-  "ms": 12440,
-  "text": "On the march, the people grow tired of manna, the bread that falls with the dew each night. They start to remember Egypt very differently. Listen to Numbers chapter 11, verses 5 to 6."
+  "hash": "3fce7c64dc8d7d11",
+  "ms": 9498,
+  "text": "Hunger does odd things to the memory. In Numbers chapter 11, verses 5 and 6, listen to the menu, and think about what they leave out."
  },
  "breaking-camp/lead-in-num-12-3": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-12-3.mp3",
-  "hash": "3847415cb39ecdbb",
-  "ms": 11020,
-  "text": "At Hazeroth, Miriam and Aaron criticize their brother Moses over his Cushite wife, and ask whether God speaks only through him. Listen to Numbers chapter 12, verse 3."
+  "hash": "200ef330461bc8e8",
+  "ms": 9420,
+  "text": "Here the book stops to say something about Moses himself. It's in Numbers chapter 12, verse 3, and it may be why we never hear him defend himself."
  },
  "breaking-camp/lead-in-num-12-8": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-12-8.mp3",
-  "hash": "a2c26f173995b1aa",
-  "ms": 12160,
-  "text": "God calls Moses, Aaron and Miriam to the tent and comes down in a pillar of cloud. He tells Aaron and Miriam how Moses is different. Listen to Numbers chapter 12, verse 8."
+  "hash": "be352104170224e8",
+  "ms": 7245,
+  "text": "So God answers for him. In verse 8, listen for what sets Moses apart, and for the question at the end."
  },
  "breaking-camp/lead-in-num-2-2": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-2-2.mp3",
-  "hash": "28a5bfb1aad9b468",
-  "ms": 11418,
-  "text": "At Sinai, God tells Moses and Aaron how the tribes are to camp, each under its own banner. Notice what stands in the middle. Listen to Numbers chapter 2, verse 2."
+  "hash": "cd8ff44bfa90c7c1",
+  "ms": 7583,
+  "text": "Imagine looking down on the camp from above. In chapter 2, verse 2, notice what all those banners are gathered around."
  },
  "breaking-camp/lead-in-num-6-24-26": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-6-24-26.mp3",
-  "hash": "5adb3da73339d07c",
-  "ms": 16200,
-  "text": "God gives Moses words for Aaron and his sons to speak over Israel. A version of these lines on two tiny silver scrolls, found in Jerusalem, is often called the oldest Bible text yet found. Listen to Numbers chapter 6, verses 24 to 26."
+  "hash": "28ccfb774f915588",
+  "ms": 8886,
+  "text": "People still speak these words over one another today. As you hear Numbers chapter 6, verses 24 to 26, let them be for you."
  },
  "breaking-camp/lead-in-num-6-27": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-6-27.mp3",
-  "hash": "7e938af32aece85d",
-  "ms": 9540,
-  "text": "God has given the priests a blessing to speak over Israel. Then he tells them what speaking it really does. Listen to Numbers chapter 6, verse 27."
+  "hash": "8692e8b79bcfd8a6",
+  "ms": 8306,
+  "text": "There is one more line, and it's easy to miss. In verse 27, God says what the priests are really doing."
  },
  "breaking-camp/lead-in-num-9-18": {
   "src": "/audio/paths/the-exodus/breaking-camp--lead-in-num-9-18.mp3",
-  "hash": "d70dfd6a67120703",
-  "ms": 11640,
-  "text": "From the day the tabernacle is set up, a cloud covers it by day and looks like fire by night. It tells Israel when to travel. Listen to Numbers chapter 9, verse 18."
+  "hash": "8bf96c944fb33174",
+  "ms": 7142,
+  "text": "No one in this camp could say how long they would be staying. Numbers chapter 9, verse 18, shows how they lived with that."
  },
  "breaking-camp/picture": {
   "src": "/audio/paths/the-exodus/breaking-camp--picture.mp3",
-  "hash": "b888dd8f9a8dca13",
-  "ms": 10160,
-  "text": "The sketch shows Israel breaking camp when the cloud lifts. Tents come down, the tribes form up under their banners, and the ark goes ahead as the long march begins."
+  "hash": "267f29aeb4fdc114",
+  "ms": 15488,
+  "text": "The cloud rises high above the tabernacle, and the whole camp is on the move. Men carry the covered ark on poles, others take down their tents, and colored banners stretch back into the distance, with sheep and donkeys in among the people."
  },
  "breaking-camp/quizintro": {
   "src": "/audio/paths/the-exodus/breaking-camp--quizintro.mp3",
-  "hash": "aadb62fbeea22a35",
-  "ms": 2540,
-  "text": "Let's check what you remember about breaking camp."
+  "hash": "ff0cd12b92073aca",
+  "ms": 3684,
+  "text": "Before we go further, some questions on the count and the camp."
+ },
+ "breaking-camp/recap": {
+  "src": "/audio/paths/the-exodus/breaking-camp--recap.mp3",
+  "hash": "fb5b15dd0edfff8d",
+  "ms": 11007,
+  "text": "Numbers opens a year after the exodus. Israel is counted, blessed and set in order, and then the cloud lifts. The march begins, and so does the complaining."
  },
  "breaking-camp/reflect": {
   "src": "/audio/paths/the-exodus/breaking-camp--reflect.mp3",
@@ -731,11 +797,17 @@
   "ms": 6118,
   "text": "Israel moved only when the cloud moved. Is there somewhere you are waiting for God's timing?"
  },
+ "breaking-camp/see-it": {
+  "src": "/audio/paths/the-exodus/breaking-camp--see-it.mp3",
+  "hash": "3f317d242c1259a7",
+  "ms": 5706,
+  "text": "The Wilderness of Sinai, where Israel camped for almost a year before the cloud lifted."
+ },
  "breaking-camp/welcome": {
   "src": "/audio/paths/the-exodus/breaking-camp--welcome.mp3",
-  "hash": "11af0b16da5455fa",
-  "ms": 14940,
-  "text": "Let's turn to the book of Numbers. It is a year since the exodus, and Israel is still camped at Sinai. The people are counted, blessed and set in order. Soon the cloud will lift, the march will begin, and so will the complaining."
+  "hash": "d82795e5768bfa18",
+  "ms": 9667,
+  "text": "Israel has been at Sinai for the better part of a year. There is a good deal to do before anyone can leave, and not everyone will be happy once they do."
  },
  "clean-and-holy/bridge-after": {
   "src": "/audio/paths/the-exodus/clean-and-holy--bridge-after.mp3",
@@ -751,69 +823,75 @@
  },
  "clean-and-holy/explorerrecap": {
   "src": "/audio/paths/the-exodus/clean-and-holy--explorerrecap.mp3",
-  "hash": "a8d3adc5ebeb5065",
-  "ms": 28520,
-  "text": "Leviticus sorts animals into clean and unclean, and the reason it gives is holiness: be holy, because I am holy. A person with a skin disease had to live outside the camp, crying unclean, and the priest went out to them. Once a year, on the Day of Atonement, the high priest carried blood into the Most Holy Place, and a goat carried the people's sins into the wilderness. Hebrews says Jesus went in once, for all."
+  "hash": "d6f2b851309fd1c5",
+  "ms": 15308,
+  "text": "Being unclean could keep a person away from the tent, or even out of the camp. Again and again, though, Leviticus gives a way back. Once a year that way was opened for everyone, and Hebrews says Jesus has opened it for good."
  },
  "clean-and-holy/handoff": {
   "src": "/audio/paths/the-exodus/clean-and-holy--handoff.mp3",
-  "hash": "51ad14fd9bb6e7cd",
-  "ms": 5840,
-  "text": "Next, the heart of Leviticus: be holy, and love your neighbor as yourself."
+  "hash": "c873e733f7214c03",
+  "ms": 8361,
+  "text": "Being made clean is only the beginning. Next, God tells the whole community what a holy life looks like on an ordinary day."
  },
  "clean-and-holy/lead-in-heb-9-12": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-heb-9-12.mp3",
-  "hash": "501871bb50e0a9d3",
-  "ms": 11800,
-  "text": "Once a year, the high priest carried blood into the Most Holy Place. The letter to the Hebrews looks back at that day and sees Jesus. Listen to Hebrews chapter 9, verse 12."
+  "hash": "72ed32b3aec30cad",
+  "ms": 8226,
+  "text": "The writer of Hebrews has that same day in mind. In Hebrews chapter 9, verse 12, listen for the words once for all."
  },
  "clean-and-holy/lead-in-lev-11-3": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-lev-11-3.mp3",
-  "hash": "c0b0a53e834b9dc8",
-  "ms": 13260,
-  "text": "At Sinai, God tells Moses and Aaron which land animals Israel may eat. Camels, rabbits and pigs are unclean. Here is the rule. Listen to Leviticus chapter 11, verse 3."
+  "hash": "2063fc6e9f894d8e",
+  "ms": 7521,
+  "text": "Here is the rule for land animals, in Leviticus chapter 11, verse 3. Each one has two tests to pass."
  },
  "clean-and-holy/lead-in-lev-11-44": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-lev-11-44.mp3",
-  "hash": "454a0a43f13c676e",
-  "ms": 11340,
-  "text": "God has told Israel which creatures they may eat and which they may not. Now he gives the reason behind it all. Listen to Leviticus chapter 11, verse 44."
+  "hash": "7d351f5475053f9b",
+  "ms": 6685,
+  "text": "A rule like that makes you want to ask why. The reason comes near the end of the chapter, in verse 44."
  },
  "clean-and-holy/lead-in-lev-13-46": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-lev-13-46.mp3",
-  "hash": "fd0946265ff03ae3",
-  "ms": 14340,
-  "text": "A person with an infectious skin disease must wear torn clothes, cover the mouth, and call out, unclean, unclean! Then comes the hardest part. Listen to Leviticus chapter 13, verse 46."
+  "hash": "8407fdb55565312a",
+  "ms": 8486,
+  "text": "These rules were hard on the person who was ill. Leviticus chapter 13, verse 46, is a short verse, and a lonely one."
  },
  "clean-and-holy/lead-in-lev-16-21": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-lev-16-21.mp3",
-  "hash": "46409afeda38e071",
-  "ms": 10152,
-  "text": "On the Day of Atonement, Aaron lays both hands on the head of the live goat. Listen to what he does next. Listen to Leviticus chapter 16, verse 21."
+  "hash": "bf7ed204c764cd62",
+  "ms": 9086,
+  "text": "Aaron has a great deal to say over the second goat. In Leviticus chapter 16, verse 21, hear what he confesses, and for whom."
  },
  "clean-and-holy/lead-in-lev-16-21-22": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-lev-16-21-22.mp3",
-  "hash": "959dba5355deb8b1",
-  "ms": 13480,
-  "text": "Once a year, on the Day of Atonement, the high priest makes Israel clean before God. There are two goats. Here is what happens to the second. Listen to Leviticus chapter 16, verses 21 to 22."
+  "hash": "363c45bde7568fc0",
+  "ms": 11346,
+  "text": "You've heard the first of these two verses already. Now Leviticus chapter 16, verses 21 and 22, follows the goat all the way out here, to the end of its journey."
  },
  "clean-and-holy/lead-in-mark-1-41": {
   "src": "/audio/paths/the-exodus/clean-and-holy--lead-in-mark-1-41.mp3",
-  "hash": "aee6c3627de50cf4",
-  "ms": 13440,
-  "text": "Centuries later in Galilee, a man with a skin disease, the kind that kept people outside the camp, kneels before Jesus and begs to be made clean. Listen to Mark chapter 1, verse 41."
+  "hash": "31ffa02386481fa0",
+  "ms": 11627,
+  "text": "Now set that beside a day in Galilee, when a man with a skin disease knelt in front of Jesus. In Mark chapter 1, verse 41, notice what Jesus does before he speaks."
  },
  "clean-and-holy/picture": {
   "src": "/audio/paths/the-exodus/clean-and-holy--picture.mp3",
-  "hash": "3a16648dce7a65c8",
-  "ms": 11520,
-  "text": "Picture the wilderness outside the camp at Sinai, empty and dry. On the Day of Atonement, a man leads a goat out into it, and the goat carries Israel's sins away."
+  "hash": "0ade62307b1bca14",
+  "ms": 15226,
+  "text": "The high priest, all in white, rests both hands on the head of a goat. A young man holds its rope, ready to lead it out. People stand watching on either side, and beyond the white curtains are tents, camels and open desert."
  },
  "clean-and-holy/quizintro": {
   "src": "/audio/paths/the-exodus/clean-and-holy--quizintro.mp3",
-  "hash": "d164cdb67ff378fa",
-  "ms": 3560,
-  "text": "Let's see what you remember about clean and unclean."
+  "hash": "06c120009162cb8c",
+  "ms": 3362,
+  "text": "Now a few questions on clean and unclean."
+ },
+ "clean-and-holy/recap": {
+  "src": "/audio/paths/the-exodus/clean-and-holy--recap.mp3",
+  "hash": "5420f443bbde9242",
+  "ms": 8726,
+  "text": "Leviticus sorts the world into clean and unclean, and gives one day each year when the whole people is made clean before God."
  },
  "clean-and-holy/reflect": {
   "src": "/audio/paths/the-exodus/clean-and-holy--reflect.mp3",
@@ -821,11 +899,17 @@
   "ms": 5120,
   "text": "What would it feel like to hear that every wrong you had done was carried far away?"
  },
+ "clean-and-holy/see-it": {
+  "src": "/audio/paths/the-exodus/clean-and-holy--see-it.mp3",
+  "hash": "56f824fad3b7050f",
+  "ms": 4644,
+  "text": "The wilderness outside the camp, where the goat carried Israel's sins away."
+ },
  "clean-and-holy/welcome": {
   "src": "/audio/paths/the-exodus/clean-and-holy--welcome.mp3",
-  "hash": "24336cf6680b4e77",
-  "ms": 17560,
-  "text": "Here we are, still at Sinai, deep in the book of Leviticus. Some of its laws sound strange to us, about animals and skin and goats. But underneath them all runs one idea: God is holy, and he wants his people to be holy too."
+  "hash": "691ad49659475ae9",
+  "ms": 10686,
+  "text": "Some of the laws at this stop may sound strange. They touch on food, on sickness, and on a goat led out into the desert. Listen for what they have in common."
  },
  "edge-of-the-promise/bridge-after": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--bridge-after.mp3",
@@ -841,69 +925,75 @@
  },
  "edge-of-the-promise/explorerrecap": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--explorerrecap.mp3",
-  "hash": "428b06d311e94789",
-  "ms": 25280,
-  "text": "On the plains of Moab, five sisters asked for their dead father's land, though he had no sons. God said they were right, and the law changed. Facing his own death, Moses asked God for a leader, so the people would not be like sheep without a shepherd. God named Joshua, a man with the Spirit. And six cities were set apart where someone who killed by accident could flee and be safe."
+  "hash": "1cfb4f85c96f99c6",
+  "ms": 14627,
+  "text": "Three times at this stop, someone without much protection was looked after: daughters with no brother, a people about to lose their leader, and a person running for their life. That says something about the land God had in mind."
  },
  "edge-of-the-promise/handoff": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--handoff.mp3",
-  "hash": "f0e9a9cc28c2eeef",
-  "ms": 5480,
-  "text": "Next, Moses gathers the people and tells the whole story of the road again."
+  "hash": "361fa69b0f157d9d",
+  "ms": 5865,
+  "text": "Before anyone crosses, Moses has something to say. It takes him most of a book."
  },
  "edge-of-the-promise/lead-in-num-27-17": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-27-17.mp3",
-  "hash": "c8ae21e3afffc9ba",
-  "ms": 9760,
-  "text": "God tells Moses he will soon die. So Moses asks God for someone to lead the people after him. Listen to Numbers chapter 27, verse 17."
+  "hash": "fe2cc0d9238b0811",
+  "ms": 9339,
+  "text": "Moses was a shepherd once, out in Midian. You can hear it in Numbers chapter 27, verse 17, when he tells God what the people will need."
  },
  "edge-of-the-promise/lead-in-num-27-18": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-27-18.mp3",
-  "hash": "a9ce7233239b590a",
-  "ms": 9980,
-  "text": "Moses has asked God for a leader, so the people will not be like sheep without a shepherd. God names the man. Listen to Numbers chapter 27, verse 18."
+  "hash": "fd1057aacd7b6819",
+  "ms": 6221,
+  "text": "God has someone ready. Verse 18 gives his name, and says what kind of man he is."
  },
  "edge-of-the-promise/lead-in-num-27-4": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-27-4.mp3",
-  "hash": "a38bb3fc2d338272",
-  "ms": 11559,
-  "text": "Zelophehad has died with no sons, only five daughters. They come to Moses and the leaders at the tent, and they speak up. Listen to Numbers chapter 27, verse 4."
+  "hash": "5555068ffba05d94",
+  "ms": 9447,
+  "text": "It took courage to stand up in front of the whole assembly. In Numbers chapter 27, verse 4, the sisters speak for their father, and then for themselves."
  },
  "edge-of-the-promise/lead-in-num-27-7": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-27-7.mp3",
-  "hash": "f61ca2dc213c889c",
-  "ms": 8600,
-  "text": "Moses brings the five sisters' case before the LORD. Here is God's answer. Listen to Numbers chapter 27, verse 7."
+  "hash": "3113eca8f67b587f",
+  "ms": 6386,
+  "text": "They are waiting for an answer, and it comes from God. Verse 7 gives them more than a polite hearing."
  },
  "edge-of-the-promise/lead-in-num-35-11": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-35-11.mp3",
-  "hash": "ebf5cd7bccdb9b19",
-  "ms": 10300,
-  "text": "God tells Moses that when Israel enters the land, some towns are to be set apart for anyone who kills someone by accident. Listen to Numbers chapter 35, verse 11."
+  "hash": "ba29c5186f86603a",
+  "ms": 7606,
+  "text": "An accident can end one life and ruin another. Numbers chapter 35, verse 11, makes a place to run to."
  },
  "edge-of-the-promise/lead-in-num-35-34": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-35-34.mp3",
-  "hash": "f3ea73c17a50dd4c",
-  "ms": 10620,
-  "text": "God has given laws about murder and the cities of refuge. He ends by reminding Israel whose land it is. Listen to Numbers chapter 35, verse 34."
+  "hash": "135479c38853d937",
+  "ms": 7226,
+  "text": "All these laws rest on one thing about the land. God says it in verse 34, the last line of the chapter."
  },
  "edge-of-the-promise/lead-in-num-36-13": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--lead-in-num-36-13.mp3",
-  "hash": "371e7421eb4895b3",
-  "ms": 13106,
-  "text": "The book of Numbers closes with Israel camped on the plains of Moab by the Jordan, across from JAIR-ih-koh, waiting to enter the land. Listen to Numbers chapter 36, verse 13."
+  "hash": "471869d4c065cf04",
+  "ms": 12106,
+  "text": "This is where the book of Numbers stops, within reach of the far bank. Its last verse, chapter 36, verse 13, says where Israel was when these laws were given."
  },
  "edge-of-the-promise/picture": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--picture.mp3",
-  "hash": "2f06861ee4481fc5",
-  "ms": 10060,
-  "text": "The sketch shows the daughters of Zelophehad. Five sisters stand together at the entrance of the tent before Moses and the leaders, asking for their father's land."
+  "hash": "99187c9bcbcdb9a2",
+  "ms": 13728,
+  "text": "Five sisters stand at the opening of a great tent, and one of them is speaking, with a hand on her heart. Facing them are Moses, a priest in white, and other leaders of Israel. A river winds through the hills behind."
  },
  "edge-of-the-promise/quizintro": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--quizintro.mp3",
-  "hash": "2a223c15caf8a086",
-  "ms": 3120,
-  "text": "Let's check what stuck at the edge of the promise."
+  "hash": "5237ef43b03eb8fe",
+  "ms": 2882,
+  "text": "Let's go over the sisters' case with some questions."
+ },
+ "edge-of-the-promise/recap": {
+  "src": "/audio/paths/the-exodus/edge-of-the-promise--recap.mp3",
+  "hash": "c75102de82a1b4a8",
+  "ms": 10320,
+  "text": "Forty years are over. A new generation is counted on the plains of Moab, five sisters win their father's land, and Moses names the man who will lead after him."
  },
  "edge-of-the-promise/reflect": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--reflect.mp3",
@@ -911,11 +1001,17 @@
   "ms": 6440,
   "text": "Moses asked for a shepherd for the people before he thought of himself. Who has shepherded you?"
  },
+ "edge-of-the-promise/see-it": {
+  "src": "/audio/paths/the-exodus/edge-of-the-promise--see-it.mp3",
+  "hash": "51e6b2d5559ad6cb",
+  "ms": 5622,
+  "text": "The Jordan River, the last border between Israel and the land God promised."
+ },
  "edge-of-the-promise/welcome": {
   "src": "/audio/paths/the-exodus/edge-of-the-promise--welcome.mp3",
-  "hash": "b4acfff95a4c977d",
-  "ms": 12820,
-  "text": "Let's stand by the Jordan. The forty years are over, and a new generation is counted on the plains of Moab. Before they cross, five brave sisters will ask for their rights, and Moses will ask God for someone to lead after him."
+  "hash": "7f2df13ce74ffa9b",
+  "ms": 10142,
+  "text": "People are getting ready for life across the river. There are questions to settle first: who will have a share, who will lead, and who will be safe."
  },
  "feasts-and-freedom/bridge-after": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--bridge-after.mp3",
@@ -931,63 +1027,69 @@
  },
  "feasts-and-freedom/explorerrecap": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--explorerrecap.mp3",
-  "hash": "983884c66c8ab593",
-  "ms": 28440,
-  "text": "Leviticus 23 sets Israel's calendar, starting with the weekly Sabbath rest. At the Feast of Booths, people lived in shelters to remember the road out of Egypt. Every fiftieth year a horn sounded for the Jubilee. Liberty was proclaimed and family land went home, because the land belonged to the LORD. Leviticus ends its laws with blessings, warnings and a promise. Even in exile, God would remember his covenant and walk among his people."
+  "hash": "8af4700e432881e8",
+  "ms": 14165,
+  "text": "Each of these was a chance to stop, remember and begin again: the seventh day, the yearly feasts, the fiftieth year. And the promise at the end holds even for people who have thrown all of it away."
  },
  "feasts-and-freedom/handoff": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--handoff.mp3",
-  "hash": "b49cfe8530afd7ff",
-  "ms": 6100,
-  "text": "Next, the book of Numbers begins, the cloud lifts, and Israel breaks camp at last."
+  "hash": "24064910075b7887",
+  "ms": 6746,
+  "text": "That brings us to the end of Leviticus. After all this time beside the mountain, Israel is about to move."
  },
  "feasts-and-freedom/lead-in-lev-23-2": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--lead-in-lev-23-2.mp3",
-  "hash": "1eebbea2648917a5",
-  "ms": 10220,
-  "text": "God tells Moses to announce his appointed feasts to Israel. The first one comes not once a year but every week. Listen to Leviticus chapter 23, verse 2."
+  "hash": "71ae0cf7e31e9d73",
+  "ms": 7426,
+  "text": "Whose feasts are these? Listen for the answer in Leviticus chapter 23, verse 2, and for what Israel is to do with them."
  },
  "feasts-and-freedom/lead-in-lev-23-43": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--lead-in-lev-23-43.mp3",
-  "hash": "909d9334b18a0802",
-  "ms": 11640,
-  "text": "At the Feast of Booths, after the harvest, Israel lives for seven days in shelters made of branches. God tells them why. Listen to Leviticus chapter 23, verse 43."
+  "hash": "3138b0a66a8692f3",
+  "ms": 8046,
+  "text": "Why would anyone leave a good house to live under branches for a week? Verse 43 of the same chapter explains."
  },
  "feasts-and-freedom/lead-in-lev-25-10": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--lead-in-lev-25-10.mp3",
-  "hash": "68f531562952c92d",
-  "ms": 12680,
-  "text": "After seven sets of seven years, a horn sounds on the Day of Atonement. The fiftieth year begins, the year of Jubilee. Listen to Leviticus chapter 25, verse 10."
+  "hash": "a2b2cb61294315f3",
+  "ms": 9526,
+  "text": "Imagine that your family lost its farm years ago. Then the horn sounds. Hear Leviticus chapter 25, verse 10, as that family would."
  },
  "feasts-and-freedom/lead-in-lev-25-23": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--lead-in-lev-25-23.mp3",
-  "hash": "43cf347a52aee1d1",
-  "ms": 11300,
-  "text": "In the Jubilee year, family land goes back home. God explains why land in Israel can never be sold forever. Listen to Leviticus chapter 25, verse 23."
+  "hash": "1d855548ba0314d0",
+  "ms": 6365,
+  "text": "Behind the Jubilee is a question about who owns the ground. God settles it in verse 23."
  },
  "feasts-and-freedom/lead-in-lev-26-12": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--lead-in-lev-26-12.mp3",
-  "hash": "734242c86f43297c",
-  "ms": 12880,
-  "text": "As Leviticus nears its end, God promises rain, good harvests and peace if Israel obeys. Then he promises something greater still. Listen to Leviticus chapter 26, verse 12."
+  "hash": "560f337d8bb7bd67",
+  "ms": 9046,
+  "text": "Rain, harvests and peace are good gifts. Leviticus chapter 26, verse 12, promises something better than any of them."
  },
  "feasts-and-freedom/lead-in-lev-26-44": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--lead-in-lev-26-44.mp3",
-  "hash": "8d04253629047748",
-  "ms": 11260,
-  "text": "Leviticus warns that if Israel turns away, they will be scattered into exile. But even then, God makes them a promise. Listen to Leviticus chapter 26, verse 44."
+  "hash": "a0d65b396d93b2ae",
+  "ms": 6945,
+  "text": "The warnings in this chapter are severe. But listen for the word yet, at the start of verse 44."
  },
  "feasts-and-freedom/picture": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--picture.mp3",
-  "hash": "175431749d4e48a1",
-  "ms": 10660,
-  "text": "The sketch shows the Jubilee. A ram's horn sounds across the land, liberty is proclaimed, and families walk home to their own family land."
+  "hash": "bc735c095f9190d3",
+  "ms": 17627,
+  "text": "A man in white stands on a rooftop, blowing a long horn over the town. Below him a family comes in through the stone gate with packs on their backs. There are shelters of branches on the roofs, and out in the fields a man throws his arms wide to greet two people coming home."
  },
  "feasts-and-freedom/quizintro": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--quizintro.mp3",
-  "hash": "7b1480fd5fe3e126",
-  "ms": 3540,
-  "text": "Ready for a few questions about feasts and the Jubilee?"
+  "hash": "21a31a45392d1b77",
+  "ms": 2280,
+  "text": "See how well you know Israel's calendar."
+ },
+ "feasts-and-freedom/recap": {
+  "src": "/audio/paths/the-exodus/feasts-and-freedom--recap.mp3",
+  "hash": "d2a7a447d391437d",
+  "ms": 10487,
+  "text": "Holiness also has a calendar: weekly rest, yearly feasts and every fiftieth year a Jubilee, when land goes home and slaves go free."
  },
  "feasts-and-freedom/reflect": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--reflect.mp3",
@@ -997,9 +1099,9 @@
  },
  "feasts-and-freedom/welcome": {
   "src": "/audio/paths/the-exodus/feasts-and-freedom--welcome.mp3",
-  "hash": "825dcab7210f964a",
-  "ms": 15040,
-  "text": "Here we are, near the end of Leviticus. Holiness is not only about what you eat or how you treat your neighbor. It also shapes your time: a day of rest each week, feasts through the year, and a great year of freedom every fifty years."
+  "hash": "6486089b2dd3905e",
+  "ms": 10247,
+  "text": "Leviticus is nearly finished, and now it turns to time. There are days to rest, days to feast, and one year that many people would see only once."
  },
  "from-the-mountaintop/bridge-after": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--bridge-after.mp3",
@@ -1015,81 +1117,87 @@
  },
  "from-the-mountaintop/explorerrecap": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--explorerrecap.mp3",
-  "hash": "a722831f5e14edd7",
-  "ms": 27140,
-  "text": "Moses told Israel that God's word was not far off in heaven, but near, in their mouths and hearts. He set life and death before them and said, choose life. He handed the people to Joshua with a charge: be strong and courageous, for God will never leave you. Then Moses climbed Mount Nebo and saw the whole promised land, though he would not enter it. He died in Moab, and Joshua led on."
+  "hash": "7dd9b9b97ac0f86f",
+  "ms": 15228,
+  "text": "Moses ends his life outside the land, but not outside God's care. The word is close by, the LORD is going ahead with Joshua, and the people have heard all they need to choose well. What Moses began, someone else will finish."
  },
  "from-the-mountaintop/lead-in-deut-30-14": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-30-14.mp3",
-  "hash": "57898ab568108d31",
-  "ms": 10880,
-  "text": "Moses tells Israel that God's command is not too hard or far away. It is not up in heaven or across the sea. Listen to Deuteronomy chapter 30, verse 14."
+  "hash": "609dacd7273458ed",
+  "ms": 5722,
+  "text": "No one has to go on a quest to find God's word. Verse 14 says where it is."
  },
  "from-the-mountaintop/lead-in-deut-30-19": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-30-19.mp3",
-  "hash": "ebc5b7ef052e0502",
-  "ms": 13460,
-  "text": "Near the end of his speeches, Moses calls heaven and earth as witnesses. He sets two paths before Israel and urges them to choose. Listen to Deuteronomy chapter 30, verse 19."
+  "hash": "576d210ab01c16f6",
+  "ms": 8804,
+  "text": "This is the choice the whole book has been moving toward. In verse 19, Moses calls his witnesses, and then he pleads."
  },
  "from-the-mountaintop/lead-in-deut-30-6": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-30-6.mp3",
-  "hash": "0f5d7a6eea3e7822",
-  "ms": 13380,
-  "text": "Moses looks ahead to a time after Israel has been scattered among the nations. If they return to God with all their heart, God will do something. Listen to Deuteronomy chapter 30, verse 6."
+  "hash": "f4dd3e930cc84c6e",
+  "ms": 9066,
+  "text": "Earlier, Moses told the people to change their own hearts. In Deuteronomy chapter 30, verse 6, notice who does it now."
  },
  "from-the-mountaintop/lead-in-deut-31-23": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-31-23.mp3",
-  "hash": "8488da49ea194b33",
-  "ms": 12100,
-  "text": "With Moses' death near, God meets Moses and Joshua at the tent in a pillar of cloud. Then God speaks to Joshua himself. Listen to Deuteronomy chapter 31, verse 23."
+  "hash": "1ee741241e37fd72",
+  "ms": 5885,
+  "text": "Joshua has heard it from Moses. In verse 23, he hears it from God."
  },
  "from-the-mountaintop/lead-in-deut-31-6": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-31-6.mp3",
-  "hash": "61b66a80c63d83b0",
-  "ms": 12220,
-  "text": "Moses, now one hundred and twenty years old, tells Israel that God and Joshua will go ahead of them. He gives them a charge. Listen to Deuteronomy chapter 31, verse 6."
+  "hash": "9ef6aa214aac9560",
+  "ms": 8985,
+  "text": "The man who led them for forty years is not going with them. Deuteronomy chapter 31, verse 6, tells the people who is."
  },
  "from-the-mountaintop/lead-in-deut-31-8": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-31-8.mp3",
-  "hash": "4a2a9645a00196d9",
-  "ms": 10800,
-  "text": "Moses tells Israel he will not cross the Jordan with them. Before all the people, he turns to Joshua with a promise. Listen to Deuteronomy chapter 31, verse 8."
+  "hash": "fc5e5633710e1011",
+  "ms": 7966,
+  "text": "Then Moses turns to Joshua, with everyone watching. Verse 8 is almost the same promise, given now to one man."
  },
  "from-the-mountaintop/lead-in-deut-34-1": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-34-1.mp3",
-  "hash": "f9f3d95d572dcee8",
-  "ms": 12587,
-  "text": "Moses' work is done. He climbs from the plains of Moab to the top of Mount Nebo, facing JAIR-ih-koh, and God shows him something. Listen to Deuteronomy chapter 34, verse 1."
+  "hash": "aadc89711998fe75",
+  "ms": 8967,
+  "text": "From up here Moses could see a very long way. Deuteronomy chapter 34, verse 1, begins the list of what God showed him."
  },
  "from-the-mountaintop/lead-in-deut-34-4": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-34-4.mp3",
-  "hash": "5ccc296dda2c5306",
-  "ms": 12269,
-  "text": "From the top of Mount Nebo, Moses sees the whole land, from Gilead to Dan to the Negev. God speaks to him. Listen to Deuteronomy chapter 34, verse 4."
+  "hash": "56982c4d8aa3b4e6",
+  "ms": 11047,
+  "text": "Abraham was promised this land hundreds of years before. In Deuteronomy chapter 34, verse 4, God lets Moses see it, and tells him the hard part too."
  },
  "from-the-mountaintop/lead-in-deut-34-5-6": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-34-5-6.mp3",
-  "hash": "d8e5ce8331ffe781",
-  "ms": 11780,
-  "text": "Moses, the servant of the LORD, has seen the promised land with his own eyes. Now his long journey comes to its end. Listen to Deuteronomy chapter 34, verses 5 to 6."
+  "hash": "5ba83db445f84183",
+  "ms": 6705,
+  "text": "Verses 5 and 6 are quiet ones. Listen for what Moses is called, and for who buries him."
  },
  "from-the-mountaintop/lead-in-deut-34-7": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--lead-in-deut-34-7.mp3",
-  "hash": "1e65585bdf69ba3f",
-  "ms": 12540,
-  "text": "Moses has died in Moab, and no one knows where his grave is. Deuteronomy remembers what he was like at the very end. Listen to Deuteronomy chapter 34, verse 7."
+  "hash": "f921a3e8be6ff236",
+  "ms": 6500,
+  "text": "For most of us, old age is a slow fading. Verse 7 says how it was for Moses."
  },
  "from-the-mountaintop/picture": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--picture.mp3",
-  "hash": "c328b05bc9ac1dbf",
-  "ms": 10320,
-  "text": "The sketch shows Moses on Mount Nebo. The old leader stands alone on the summit, looking out across the Jordan at the whole promised land spread out below him."
+  "hash": "8adc9fd19ba7d92b",
+  "ms": 13988,
+  "text": "Moses stands alone at the top of the mountain, with his back to us and his staff in his hand. The sun is low. Below him there are palm trees in the valley, and then hills beyond hills, all the way to the horizon."
  },
  "from-the-mountaintop/quizintro": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--quizintro.mp3",
-  "hash": "e14d9ebedd59f26f",
-  "ms": 3840,
-  "text": "One last quiz for the Exodus. Let's see what stuck."
+  "hash": "896bdfc6bcecd18e",
+  "ms": 4858,
+  "text": "Here come the last questions of the road, starting with the choice Moses sets out."
+ },
+ "from-the-mountaintop/recap": {
+  "src": "/audio/paths/the-exodus/from-the-mountaintop--recap.mp3",
+  "hash": "39a078483e57642a",
+  "ms": 13522,
+  "text": "Moses sets life and death before the people and urges them to choose life. He hands the leadership to Joshua, climbs Mount Nebo, sees the land he will not enter, and dies there."
  },
  "from-the-mountaintop/reflect": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--reflect.mp3",
@@ -1097,11 +1205,17 @@
   "ms": 7660,
   "text": "Moses saw the promise from far off and trusted it anyway. What promise are you still waiting to see?"
  },
+ "from-the-mountaintop/see-it": {
+  "src": "/audio/paths/the-exodus/from-the-mountaintop--see-it.mp3",
+  "hash": "f120f79ecb143fe6",
+  "ms": 4823,
+  "text": "Mount Nebo, where Moses looked across the Jordan at the promised land."
+ },
  "from-the-mountaintop/welcome": {
   "src": "/audio/paths/the-exodus/from-the-mountaintop--welcome.mp3",
-  "hash": "4f580ffb4c2098e0",
-  "ms": 14840,
-  "text": "Here we are at the last stop of the Exodus. Moses is one hundred and twenty years old. He has given his final words to Israel. Now he has one last choice to set before them, and one last mountain to climb."
+  "hash": "12e119cbd79f7d94",
+  "ms": 12487,
+  "text": "This is our last stop, and Moses is coming to the end of his life. He has a few more things to say, to the people and to Joshua, and then he will leave the camp and climb."
  },
  "hear-o-israel/bridge-after": {
   "src": "/audio/paths/the-exodus/hear-o-israel--bridge-after.mp3",
@@ -1117,99 +1231,105 @@
  },
  "hear-o-israel/explorerrecap": {
   "src": "/audio/paths/the-exodus/hear-o-israel--explorerrecap.mp3",
-  "hash": "9d0e949957c03f0e",
-  "ms": 27900,
-  "text": "Hear, O Israel: the LORD is one, so love him with all your heart, soul and strength. Jesus called this the greatest commandment. Moses told Israel that God did not choose them for their size or their goodness, but because he loved them and kept his promise. He fed them with manna to teach that people live by every word from God, and Jesus answered the tempter with that line. God asks for a whole heart, and for love of the foreigner."
+  "hash": "5eee338445fc18b7",
+  "ms": 14147,
+  "text": "Everything at this stop comes back to love. God loved first, before Israel had done anything to earn it. What he asks for is love in return, the kind that remembers him when the table is full, and makes room at it for a stranger."
  },
  "hear-o-israel/handoff": {
   "src": "/audio/paths/the-exodus/hear-o-israel--handoff.mp3",
-  "hash": "c9d58a203104d843",
-  "ms": 5120,
-  "text": "Next, Moses sets out what life should look like once Israel is in the land."
+  "hash": "317e05fbdf99fe23",
+  "ms": 7326,
+  "text": "Love has to show up somewhere. Next, Moses gets down to debts, kings and harvest baskets."
  },
  "hear-o-israel/lead-in-deut-10-12": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-10-12.mp3",
-  "hash": "c210d0eaf40dcd38",
-  "ms": 10320,
-  "text": "Moses sums it all up. After everything, what does the LORD really ask of Israel? Listen to Deuteronomy chapter 10, verse 12."
+  "hash": "2d3090ab67293325",
+  "ms": 8687,
+  "text": "After all that history, Moses makes it simple. As you hear Deuteronomy chapter 10, verse 12, count the things God asks for."
  },
  "hear-o-israel/lead-in-deut-10-16": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-10-16.mp3",
-  "hash": "c8bc720d01376a1a",
-  "ms": 12740,
-  "text": "God wants more than outward signs. Circumcision marked every Israelite man, but Moses says God is after something deeper. Listen to Deuteronomy chapter 10, verse 16."
+  "hash": "8d3a1db6cfa93501",
+  "ms": 7006,
+  "text": "Verse 16 takes a mark on the body and moves it to the heart. It has a word for stubborn people, too."
  },
  "hear-o-israel/lead-in-deut-10-18-19": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-10-18-19.mp3",
-  "hash": "97b732544a3dd278",
-  "ms": 12496,
-  "text": "Moses describes the great God who rules over all. Then he tells Israel what that great God does, and what they must do too. Listen to Deuteronomy chapter 10, verses 18 to 19."
+  "hash": "063c25e2edf5c4b0",
+  "ms": 7444,
+  "text": "What does a God this great care about? Verses 18 and 19 tell us, and then ask Israel to do the same."
  },
  "hear-o-israel/lead-in-deut-6-4-5": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-6-4-5.mp3",
-  "hash": "662e94705cc71aea",
-  "ms": 11520,
-  "text": "Moses gives Israel the words later known as the Shema. Centuries later, Jesus called this the greatest commandment. Listen to Deuteronomy chapter 6, verses 4 to 5."
+  "hash": "0c9c604694c3038f",
+  "ms": 10307,
+  "text": "These words are called the Shema, from the Hebrew for hear. Deuteronomy chapter 6, verses 4 and 5, begins with who God is, and then says how to answer him."
  },
  "hear-o-israel/lead-in-deut-6-6-7": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-6-6-7.mp3",
-  "hash": "f063eaafbdf8c817",
-  "ms": 11320,
-  "text": "Moses has told Israel to love the LORD with all their heart, soul and strength. Now he tells them where these words belong. Listen to Deuteronomy chapter 6, verses 6 to 7."
+  "hash": "bfb6f7979a2bca26",
+  "ms": 6626,
+  "text": "Verses 6 and 7 follow a family through a whole day. Listen for the places where the words turn up."
  },
  "hear-o-israel/lead-in-deut-7-7": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-7-7.mp3",
-  "hash": "db4a7e6500a9a0b9",
-  "ms": 10880,
-  "text": "Moses tells Israel they are a people holy to the LORD, chosen out of all the peoples. But he makes sure they know why. Listen to Deuteronomy chapter 7, verse 7."
+  "hash": "1544ebf475d7807a",
+  "ms": 8887,
+  "text": "It would be natural to think that God picked the strongest. Deuteronomy chapter 7, verse 7, says how Israel really compared."
  },
  "hear-o-israel/lead-in-deut-7-8": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-7-8.mp3",
-  "hash": "4fbc4c2ba64c3b40",
-  "ms": 10460,
-  "text": "God did not choose Israel because they were many, for they were the fewest of all. So why did he choose them? Listen to Deuteronomy chapter 7, verse 8."
+  "hash": "808039eea912938c",
+  "ms": 5741,
+  "text": "So why them? Verse 8 has the answer, and it's a very old promise."
  },
  "hear-o-israel/lead-in-deut-8-17-18": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-8-17-18.mp3",
-  "hash": "51e2f3e3cb4f3366",
-  "ms": 12740,
-  "text": "Moses warns Israel that wealth in the new land may make them proud and forgetful. He tells them what to remember. Listen to Deuteronomy chapter 8, verses 17 to 18."
+  "hash": "be3a40087283b88f",
+  "ms": 9067,
+  "text": "Being full can be harder than being hungry. In verses 17 and 18, Moses imagines what a well-fed person might say, and then answers it."
  },
  "hear-o-israel/lead-in-deut-8-3": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-8-3.mp3",
-  "hash": "d7c5f38ffb600e02",
-  "ms": 12340,
-  "text": "Moses reminds Israel of the forty years in the wilderness, when they were hungry and God fed them with manna. He tells them what it was for. Listen to Deuteronomy chapter 8, verse 3."
+  "hash": "50b45f766a093010",
+  "ms": 6825,
+  "text": "Manna filled them, and it taught them something too. Deuteronomy chapter 8, verse 3, gives the lesson."
  },
  "hear-o-israel/lead-in-deut-9-6": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-deut-9-6.mp3",
-  "hash": "41f7da0fc2236349",
-  "ms": 11760,
-  "text": "As Israel gets ready to face the tall sons of Anak, Moses says God will go ahead of them like a fire. But they must not get proud. Listen to Deuteronomy chapter 9, verse 6."
+  "hash": "306a504976d93eb9",
+  "ms": 7003,
+  "text": "In case anyone is still feeling proud, Moses tries once more. Chapter 9, verse 6, is blunt."
  },
  "hear-o-israel/lead-in-mark-12-29-30": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-mark-12-29-30.mp3",
-  "hash": "f9e341317d9dd7d8",
-  "ms": 13660,
-  "text": "Centuries later in Jerusalem, a scribe asks Jesus which commandment is the most important of all. Jesus answers with the words of Moses. Listen to Mark chapter 12, verses 29 to 30."
+  "hash": "0b9b0d77fc5bc3a2",
+  "ms": 11147,
+  "text": "In Jerusalem, a scribe has a question for Jesus. As you hear Mark chapter 12, verses 29 and 30, see if you can catch the word Jesus adds to the ones Moses used."
  },
  "hear-o-israel/lead-in-matt-4-4": {
   "src": "/audio/paths/the-exodus/hear-o-israel--lead-in-matt-4-4.mp3",
-  "hash": "9c2c8ab2a226698f",
-  "ms": 13500,
-  "text": "Right after his baptism, Jesus fasts forty days in the wilderness. The tempter tells him to turn stones into bread. Jesus answers with Moses' words. Listen to Matthew chapter 4, verse 4."
+  "hash": "3bb0be1e78ad43df",
+  "ms": 9907,
+  "text": "Jesus had gone forty days without food when he was dared to make some out of stones. In Matthew chapter 4, verse 4, he reaches for something Moses said."
  },
  "hear-o-israel/picture": {
   "src": "/audio/paths/the-exodus/hear-o-israel--picture.mp3",
-  "hash": "08f0b44df3041f35",
-  "ms": 9720,
-  "text": "The sketch shows a father teaching the Shema at home. He sits with his children by the doorway of their house, teaching them the words, the LORD is one."
+  "hash": "a34b4201ab54f124",
+  "ms": 12787,
+  "text": "A father sits on the doorstep in the evening, talking with his son and daughter. One of his hands rests on the doorpost. Inside the house, a woman is busy by lamplight, with bread on the table."
  },
  "hear-o-israel/quizintro": {
   "src": "/audio/paths/the-exodus/hear-o-israel--quizintro.mp3",
-  "hash": "b3536b2f435f9794",
-  "ms": 2160,
-  "text": "Let's see what stuck from the Shema."
+  "hash": "3e7553e6e7dd7f76",
+  "ms": 2879,
+  "text": "Here's a short quiz on the great command."
+ },
+ "hear-o-israel/recap": {
+  "src": "/audio/paths/the-exodus/hear-o-israel--recap.mp3",
+  "hash": "06446f4eb9893e27",
+  "ms": 15307,
+  "text": "At the heart of Moses' words is one call: the LORD is one, so love him with everything you have. He reminds Israel they were chosen out of love, not because they were great, and that people live on every word from God."
  },
  "hear-o-israel/reflect": {
   "src": "/audio/paths/the-exodus/hear-o-israel--reflect.mp3",
@@ -1219,9 +1339,9 @@
  },
  "hear-o-israel/welcome": {
   "src": "/audio/paths/the-exodus/hear-o-israel--welcome.mp3",
-  "hash": "c0ad1b82374cfb3e",
-  "ms": 15380,
-  "text": "Let's listen closely now. On the plains of Moab, Moses comes to the heart of everything he wants to say. The LORD is one, so love him with all you have. And never forget that you were chosen because you were loved."
+  "hash": "00d6cbef3850e49b",
+  "ms": 7325,
+  "text": "If you remember one line from Moses, let it be the one at this stop. It's short enough for a child to learn."
  },
  "laws-for-the-land/bridge-after": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--bridge-after.mp3",
@@ -1237,105 +1357,111 @@
  },
  "laws-for-the-land/explorerrecap": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--explorerrecap.mp3",
-  "hash": "ed603a83a15c8a05",
-  "ms": 31139,
-  "text": "Every seventh year, debts were canceled, a servant went free after six years of work, and Moses told Israel to keep lending to the poor anyway. Their king must not pile up horses, wives or gold, and he must copy the law by hand and read it all his life. With the first fruit of the harvest, each Israelite would tell the story of Egypt as their own, then share the feast. And from two facing mountains, Israel would hear blessing and curse."
+  "hash": "1536db6ccc28f62b",
+  "ms": 14725,
+  "text": "An open hand, a humble king, a basket and a story: memory runs through all of it. People who know they were once slaves have a reason to treat others well. And the two mountains are there to say that it matters which way they go."
  },
  "laws-for-the-land/handoff": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--handoff.mp3",
-  "hash": "69d455d6bd79f5ac",
-  "ms": 6880,
-  "text": "For the last step, Moses says goodbye, climbs Mount Nebo, and looks across at the promised land."
+  "hash": "2b10a812b82fac4b",
+  "ms": 4124,
+  "text": "There's only one stop left, and for Moses it's uphill."
  },
  "laws-for-the-land/lead-in-deut-11-29": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-11-29.mp3",
-  "hash": "72a5a9911487babd",
-  "ms": 12620,
-  "text": "Moses sets a blessing and a curse before Israel. Once they cross the Jordan, they are to proclaim them from two mountains facing each other at Shechem. Listen to Deuteronomy chapter 11, verse 29."
+  "hash": "ea61df237fea4025",
+  "ms": 9665,
+  "text": "Before Israel had ever set foot here, Moses gave each of these mountains something to say. It's in Deuteronomy chapter 11, verse 29."
  },
  "laws-for-the-land/lead-in-deut-15-11": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-15-11.mp3",
-  "hash": "b072b3fea28a6b98",
-  "ms": 10560,
-  "text": "Moses tells Israel to keep lending to the poor, even when the year for canceling debts is close. Then he says why. Listen to Deuteronomy chapter 15, verse 11."
+  "hash": "0ca7bbd62d5a680e",
+  "ms": 3418,
+  "text": "The verse is honest about how long this will be needed."
  },
  "laws-for-the-land/lead-in-deut-15-15": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-15-15.mp3",
-  "hash": "8d9825abd66be753",
-  "ms": 12260,
-  "text": "A Hebrew servant must go free in the seventh year, and not empty handed. Moses tells Israel what to remember when they set a servant free. Listen to Deuteronomy chapter 15, verse 15."
+  "hash": "258a5448cc37e6fe",
+  "ms": 6626,
+  "text": "When a servant goes free with his arms full, the master has something to remember. It's in verse 15."
  },
  "laws-for-the-land/lead-in-deut-15-7-8": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-15-7-8.mp3",
-  "hash": "7587969177f67e5e",
-  "ms": 14000,
-  "text": "Every seventh year, debts in Israel are canceled. Moses knows some people will stop lending as that year draws near. He tells them not to. Listen to Deuteronomy chapter 15, verses 7 to 8."
+  "hash": "9f78c1597ee076a8",
+  "ms": 7678,
+  "text": "Giving takes the heart as well as the hand. Listen for both in Deuteronomy chapter 15, verses 7 and 8."
  },
  "laws-for-the-land/lead-in-deut-17-17": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-17-17.mp3",
-  "hash": "4d61619373b42ffe",
-  "ms": 10160,
-  "text": "Israel's future king may not pile up horses. Moses names two more things the king must not pile up. Listen to Deuteronomy chapter 17, verse 17."
+  "hash": "691a763b148f8fc5",
+  "ms": 7986,
+  "text": "Power tempts people to collect things. Deuteronomy chapter 17, verse 17, tells a king where to stop."
  },
  "laws-for-the-land/lead-in-deut-17-18": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-17-18.mp3",
-  "hash": "a85a9184e9cad7d2",
-  "ms": 10700,
-  "text": "Moses looks ahead to a day when Israel will want a king like other nations. That king must do something no other king does. Listen to Deuteronomy chapter 17, verse 18."
+  "hash": "80a8c3d36d3c2961",
+  "ms": 4784,
+  "text": "Next comes the king's homework. In verse 18, notice who has to do the writing."
  },
  "laws-for-the-land/lead-in-deut-17-20": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-17-20.mp3",
-  "hash": "aab5d2c8a40b2ed1",
-  "ms": 11440,
-  "text": "Israel's king must copy the law by hand and read it all his life. Moses explains what that daily reading is for. Listen to Deuteronomy chapter 17, verse 20."
+  "hash": "a7078836de8fec70",
+  "ms": 5805,
+  "text": "All that copying and reading is meant to do something to him. Verse 20 says what."
  },
  "laws-for-the-land/lead-in-deut-26-11": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-26-11.mp3",
-  "hash": "8e493530dbe8eba1",
-  "ms": 11140,
-  "text": "The first fruits have been given, and the story has been told. Now comes the feast, and Moses says who is invited. Listen to Deuteronomy chapter 26, verse 11."
+  "hash": "b385c62478239598",
+  "ms": 7586,
+  "text": "Last of all comes the joy, and it isn't for one family alone. Listen for the guest list in verse 11."
  },
  "laws-for-the-land/lead-in-deut-26-5": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-26-5.mp3",
-  "hash": "e2d08c7ea05c155c",
-  "ms": 11060,
-  "text": "Once Israel is settled in the land, each family will bring a basket of its first harvest to God. And they will say these words. Listen to Deuteronomy chapter 26, verse 5."
+  "hash": "92ddb3b82b66f3e4",
+  "ms": 8646,
+  "text": "The farmer has brought his basket, and now he has a speech to make. Deuteronomy chapter 26, verse 5, is how it opens."
  },
  "laws-for-the-land/lead-in-deut-26-8-9": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-26-8-9.mp3",
-  "hash": "a4e153fc81fa55e1",
-  "ms": 12420,
-  "text": "With the first fruits in their basket, each Israelite tells the story of Egypt as their own story. Here is how it ends. Listen to Deuteronomy chapter 26, verses 8 to 9."
+  "hash": "0fc65ba784b2dc40",
+  "ms": 8206,
+  "text": "The story goes on through slavery, to the day everything changed. In verses 8 and 9, listen for the word us."
  },
  "laws-for-the-land/lead-in-deut-27-26": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-27-26.mp3",
-  "hash": "8b1200329daf20dd",
-  "ms": 15600,
-  "text": "Moses gives the curses the Levites will call out at Mount Ebal, on secret idols, cheating the weak and more. After each one, the people say amen. Listen to Deuteronomy chapter 27, verse 26."
+  "hash": "02030ce30d259de5",
+  "ms": 8906,
+  "text": "The last curse at Mount Ebal gathers up all the others. In Deuteronomy chapter 27, verse 26, the people answer it with one word."
  },
  "laws-for-the-land/lead-in-deut-28-2-3": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-28-2-3.mp3",
-  "hash": "1633fa84b63d8a5f",
-  "ms": 10440,
-  "text": "Moses tells Israel what keeping the covenant will bring in the new land, in the city and in the field. Listen to Deuteronomy chapter 28, verses 2 to 3."
+  "hash": "cba413fba4453375",
+  "ms": 8104,
+  "text": "Now for the other mountain. Chapter 28, verses 2 and 3, makes blessing sound like something that runs after you and catches up."
  },
  "laws-for-the-land/lead-in-deut-28-65": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--lead-in-deut-28-65.mp3",
-  "hash": "ebdb943c7410f0f2",
-  "ms": 11700,
-  "text": "Moses ends the curses with a warning of exile. If Israel turns away, they will be scattered among the nations. Listen to Deuteronomy chapter 28, verse 65."
+  "hash": "e58f8d6991cf3c15",
+  "ms": 8146,
+  "text": "The warning at the end is heavy, so take it slowly. Verse 65 describes people far from home who cannot rest."
  },
  "laws-for-the-land/picture": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--picture.mp3",
-  "hash": "5f931e6b5b7df2aa",
-  "ms": 12380,
-  "text": "The sketch shows a family bringing first fruits. Parents and children carry a basket of their first harvest to God's chosen place, ready to tell the story of how God set them free."
+  "hash": "043a9c2846d1769c",
+  "ms": 16588,
+  "text": "A family has come to a stone altar with the best of their harvest. The children help to lift a basket of grapes, figs, pomegranates and wheat, and a priest in white reaches out to take it. One green mountain rises on the left, and a bare, rocky one on the right."
  },
  "laws-for-the-land/quizintro": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--quizintro.mp3",
-  "hash": "887034deb0906cd9",
-  "ms": 2540,
-  "text": "A few questions about life in the land."
+  "hash": "b957f92cac50f4ed",
+  "ms": 3782,
+  "text": "Let's see what you picked up about lending and letting go."
+ },
+ "laws-for-the-land/recap": {
+  "src": "/audio/paths/the-exodus/laws-for-the-land--recap.mp3",
+  "hash": "b812c594c440c284",
+  "ms": 15028,
+  "text": "Moses sets out what life should look like in the land. Open your hand to the poor. Let the king read the law every day. Bring your first fruits with your family's story. And remember two mountains, one for blessing and one for curse."
  },
  "laws-for-the-land/reflect": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--reflect.mp3",
@@ -1343,11 +1469,17 @@
   "ms": 6760,
   "text": "Israel brought its first fruits with a story of what God had done for them. What are you thankful for right now?"
  },
+ "laws-for-the-land/see-it": {
+  "src": "/audio/paths/the-exodus/laws-for-the-land--see-it.mp3",
+  "hash": "82eb7df5882d74f2",
+  "ms": 6065,
+  "text": "Mount Gerizim, the mountain of blessing, facing Mount Ebal across the valley at Shechem."
+ },
  "laws-for-the-land/welcome": {
   "src": "/audio/paths/the-exodus/laws-for-the-land--welcome.mp3",
-  "hash": "076f3878fe6bfec7",
-  "ms": 17239,
-  "text": "Here we are on the plains of Moab, with the promised land in sight across the river. Moses now paints a picture of life on the other side: open hands for the poor, a king who reads God's law every day, and two mountains facing each other."
+  "hash": "3992ac6717ddf364",
+  "ms": 10007,
+  "text": "Moses is thinking about years he will never see. He pictures lenders and kings and farmers at harvest, and he has something to say to each of them."
  },
  "let-my-people-go/bridge-after": {
   "src": "/audio/paths/the-exodus/let-my-people-go--bridge-after.mp3",
@@ -1363,51 +1495,57 @@
  },
  "let-my-people-go/explorerrecap": {
   "src": "/audio/paths/the-exodus/let-my-people-go--explorerrecap.mp3",
-  "hash": "bd3376cf14071371",
-  "ms": 28280,
-  "text": "Moses told Pharaoh, let my people go. Pharaoh said he did not know the LORD and made the slaves work harder. Plague after plague fell on Egypt, so that all would know the LORD, but Pharaoh's heart stayed hard. Then came the night of the Passover. Each family killed a lamb and marked its doorframe with the blood, and God passed over the marked houses. Christians read Jesus as the Passover lamb, as Paul wrote to the Corinthians."
+  "hash": "ecca5386876df70d",
+  "ms": 11347,
+  "text": "Israel did not fight its way out. Each family was asked to trust what God had said, mark the door, and be dressed to go. Their children would be asking about that night for generations."
  },
  "let-my-people-go/handoff": {
   "src": "/audio/paths/the-exodus/let-my-people-go--handoff.mp3",
-  "hash": "4ca44ccb143211ed",
-  "ms": 6500,
-  "text": "Next, Israel leaves Egypt in a hurry, with Pharaoh's chariots close behind and the sea ahead."
+  "hash": "1bb809f86d404f48",
+  "ms": 4583,
+  "text": "Soon Israel is on the road, and the road comes to the edge of the sea."
  },
  "let-my-people-go/lead-in-1cor-5-7": {
   "src": "/audio/paths/the-exodus/let-my-people-go--lead-in-1cor-5-7.mp3",
-  "hash": "acf8535968d97f0f",
-  "ms": 13080,
-  "text": "Centuries later, Paul writes to the church in Corinth. He warns that a little leaven spreads through the whole batch of dough, and points to Jesus. Listen to First Corinthians chapter 5, verse 7."
+  "hash": "54d47b3594cd5deb",
+  "ms": 10487,
+  "text": "Paul is writing to the church in Corinth, and he has the Passover on his mind: the bread without yeast, and the lamb. First Corinthians chapter 5, verse 7, has both."
  },
  "let-my-people-go/lead-in-exod-12-13": {
   "src": "/audio/paths/the-exodus/let-my-people-go--lead-in-exod-12-13.mp3",
-  "hash": "8181305ce7ec2329",
-  "ms": 14000,
-  "text": "After plague after plague, God gives Moses and Aaron the first Passover. Each household kills a lamb, puts its blood on the doorframe, and eats in haste. Listen to Exodus chapter 12, verse 13."
+  "hash": "1089ce96e70ac934",
+  "ms": 9666,
+  "text": "In their houses in Egypt that night, Israel's families had a promise to hold on to. It's in Exodus chapter 12, verse 13, and it begins with a sign."
  },
  "let-my-people-go/lead-in-exod-5-1-2": {
   "src": "/audio/paths/the-exodus/let-my-people-go--lead-in-exod-5-1-2.mp3",
-  "hash": "a992cce8508ae4a1",
-  "ms": 12380,
-  "text": "Moses and Aaron stand before Pharaoh in Egypt. They bring God's message: let Israel go to hold a feast in the wilderness. Listen to Exodus chapter 5, verses 1 to 2."
+  "hash": "3e482c71c51d924b",
+  "ms": 10847,
+  "text": "Two brothers stand in front of a king. Exodus chapter 5, verses 1 and 2, gives their request and his reply. Notice the question Pharaoh asks about God."
  },
  "let-my-people-go/lead-in-exod-7-5": {
   "src": "/audio/paths/the-exodus/let-my-people-go--lead-in-exod-7-5.mp3",
-  "hash": "12443f42dcd69d27",
-  "ms": 11400,
-  "text": "Pharaoh has refused. God tells Moses that he will harden Pharaoh's heart and multiply his signs in Egypt, and says why. Listen to Exodus chapter 7, verse 5."
+  "hash": "8f7e4d3d6e60db7e",
+  "ms": 7546,
+  "text": "Pharaoh said he did not know who the LORD was. In chapter 7, verse 5, God says how Egypt will find out."
  },
  "let-my-people-go/picture": {
   "src": "/audio/paths/the-exodus/let-my-people-go--picture.mp3",
-  "hash": "1ac65259772bc49e",
-  "ms": 12900,
-  "text": "Picture Egypt on the night of the first Passover. In house after house, families eat in haste, dressed to travel, and lamb's blood marks the doorframes of the houses God will pass over."
+  "hash": "eba07e59d6cf735a",
+  "ms": 14165,
+  "text": "Night has come down on an Egyptian street, with a great temple at the far end. A man reaches up with a bunch of leaves to mark the frame of a door in red. Inside, two people wait in the lamplight, staffs in hand."
  },
  "let-my-people-go/quizintro": {
   "src": "/audio/paths/the-exodus/let-my-people-go--quizintro.mp3",
-  "hash": "eb666d8c71ba1ae1",
-  "ms": 3560,
-  "text": "Ready for a few questions about the plagues and the Passover?"
+  "hash": "aad09a9ea63005a8",
+  "ms": 3360,
+  "text": "Now some questions about Pharaoh and the plagues."
+ },
+ "let-my-people-go/recap": {
+  "src": "/audio/paths/the-exodus/let-my-people-go--recap.mp3",
+  "hash": "887d5944648d70e3",
+  "ms": 9487,
+  "text": "Moses goes back to Egypt with God's demand. Pharaoh's heart stays hard through plague after plague, until the night of the Passover lamb."
  },
  "let-my-people-go/reflect": {
   "src": "/audio/paths/the-exodus/let-my-people-go--reflect.mp3",
@@ -1415,11 +1553,17 @@
   "ms": 8000,
   "text": "Jews still keep the Passover as if they themselves came out of Egypt. What story of rescue do you return to?"
  },
+ "let-my-people-go/see-it": {
+  "src": "/audio/paths/the-exodus/let-my-people-go--see-it.mp3",
+  "hash": "4d623d42e8a3bff8",
+  "ms": 7326,
+  "text": "Egypt on the night of the first Passover, when blood on the doorposts marked the houses God passed over."
+ },
  "let-my-people-go/welcome": {
   "src": "/audio/paths/the-exodus/let-my-people-go--welcome.mp3",
-  "hash": "f44a2262e9f27111",
-  "ms": 16320,
-  "text": "Good to have you back. Moses has returned to Egypt with his brother Aaron and a message from God. Pharaoh, the most powerful man in the land, is about to hear it, and he does not like it at all."
+  "hash": "6c73a468d6498886",
+  "ms": 9626,
+  "text": "Moses is in Egypt once more, this time with his brother beside him. They are about to ask Pharaoh for something he has no wish to give."
  },
  "offerings-and-priests/bridge-after": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--bridge-after.mp3",
@@ -1435,75 +1579,81 @@
  },
  "offerings-and-priests/explorerrecap": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--explorerrecap.mp3",
-  "hash": "ab21038f6d16e22b",
-  "ms": 31200,
-  "text": "Leviticus opens with offerings anyone could bring. A lamb, two birds, or for the poorest, a handful of flour, each came with the promise of forgiveness. But whoever cheated a neighbor had to repay in full and add a fifth before coming to the altar. Aaron and his sons were made priests, and fire from the LORD burned up the first offering. When Nadab and Abihu offered fire God had not commanded, fire consumed them, and Aaron was silent."
+  "hash": "e1b6209726d9e040",
+  "ms": 14727,
+  "text": "Two things are held together here. God's holiness is not to be treated lightly, and yet he makes a way to come near, with a lamb, a pair of birds or a little flour. And no gift makes up for a neighbor left cheated."
  },
  "offerings-and-priests/handoff": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--handoff.mp3",
-  "hash": "afe3da52c4db81a1",
-  "ms": 7400,
-  "text": "Next, Leviticus sorts the world into clean and unclean, and gives one great day for being made clean."
+  "hash": "539276fb2557f3ff",
+  "ms": 10808,
+  "text": "The priests have to teach Israel what is clean and what is not. Next we'll hear what that meant for a meal, for a sick man, and for one solemn day each year."
  },
  "offerings-and-priests/lead-in-lev-1-4": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-1-4.mp3",
-  "hash": "947c997a389c63cc",
-  "ms": 12600,
-  "text": "Leviticus opens with God speaking from the tent at Sinai about the burnt offering. Someone bringing a bull or a lamb does one thing first. Listen to Leviticus chapter 1, verse 4."
+  "hash": "978f5f574bad001c",
+  "ms": 8606,
+  "text": "In this book, worship uses the hands. Leviticus chapter 1, verse 4, tells what the worshiper does first, and what it is for."
  },
  "offerings-and-priests/lead-in-lev-10-10": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-10-10.mp3",
-  "hash": "6326117b3f075146",
-  "ms": 11400,
-  "text": "After the death of Nadab and Abihu, the LORD speaks to Aaron directly. Priests must not drink wine when they serve in the tent, and he says why. Listen to Leviticus chapter 10, verse 10."
+  "hash": "623d4b22cb0eb0bb",
+  "ms": 4964,
+  "text": "A priest's work needs a clear head. Verse 10 says what he has to be able to tell apart."
  },
  "offerings-and-priests/lead-in-lev-10-3": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-10-3.mp3",
-  "hash": "2ed805e90f02d9e3",
-  "ms": 14360,
-  "text": "On the day the priests begin their work, Aaron's sons Nadab and Abihu offer fire God had not commanded. Fire comes from the LORD, and they die. Listen to Leviticus chapter 10, verse 3."
+  "hash": "52aa0ccebf913fda",
+  "ms": 11806,
+  "text": "This is a hard part of the story. Aaron has just lost two of his sons. Leviticus chapter 10, verse 3, gives Moses' words to him, and then his response."
  },
  "offerings-and-priests/lead-in-lev-5-7": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-5-7.mp3",
-  "hash": "14a403d9bc3de11c",
-  "ms": 9640,
-  "text": "God makes room for the poor. Not everyone can afford a lamb for an offering, so God offers another way. Listen to Leviticus chapter 5, verse 7."
+  "hash": "aed4601bf993303d",
+  "ms": 5525,
+  "text": "Not every family had a lamb to spare. Chapter 5, verse 7, is for them."
  },
  "offerings-and-priests/lead-in-lev-6-13": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-6-13.mp3",
-  "hash": "60f766e29d2c6ae3",
-  "ms": 12300,
-  "text": "God gives the priests instructions for the burnt offering. Each morning a priest clears the ashes, and there is one fire that must never go out. Listen to Leviticus chapter 6, verse 13."
+  "hash": "4aa39b0d62842b70",
+  "ms": 8364,
+  "text": "One job was never finished. Leviticus chapter 6, verse 13, gives it to the priests in a single line."
  },
  "offerings-and-priests/lead-in-lev-6-5": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-6-5.mp3",
-  "hash": "ff7d0859e745b457",
-  "ms": 10740,
-  "text": "Cheating a neighbor, God says, is unfaithfulness to the LORD himself. So before the offering, there is something else to do. Listen to Leviticus chapter 6, verse 5."
+  "hash": "633d8f5d58f842ef",
+  "ms": 10404,
+  "text": "Say someone has cheated a neighbor, and now wants to put it right. Leviticus chapter 6, verse 5, is very practical. Listen for how much, and how soon."
  },
  "offerings-and-priests/lead-in-lev-9-24": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-lev-9-24.mp3",
-  "hash": "eb064ceb70ec5c67",
-  "ms": 12920,
-  "text": "Aaron and his sons have been made priests. On the eighth day, Aaron blesses the people, and he and Moses go into the tent and come out again. Listen to Leviticus chapter 9, verse 24."
+  "hash": "fa0bf09a9c103ab6",
+  "ms": 10706,
+  "text": "Stand in front of the altar for a moment, on the day Aaron first blessed the people there. In Leviticus chapter 9, verse 24, watch what the crowd does."
  },
  "offerings-and-priests/lead-in-matt-5-23-24": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--lead-in-matt-5-23-24.mp3",
-  "hash": "45cfb711db22f7cb",
-  "ms": 14020,
-  "text": "Centuries later, on a mountain in Galilee, Jesus teaches about anger and making peace. He says something about bringing a gift to the altar. Listen to Matthew chapter 5, verses 23 to 24."
+  "hash": "48dca48a521e9308",
+  "ms": 10125,
+  "text": "Jesus pictures someone already standing at the altar when a quarrel comes to mind. In Matthew chapter 5, verses 23 and 24, hear what he says to do with the gift."
  },
  "offerings-and-priests/picture": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--picture.mp3",
-  "hash": "d540a89ea14fd8da",
-  "ms": 12140,
-  "text": "The sketch shows fire from the LORD at the tabernacle. Flames blaze up from the altar before the tent, consuming the first offering, and the people fall facedown before it."
+  "hash": "29ea1d844ba8d42c",
+  "ms": 14327,
+  "text": "Fire towers over the altar in front of the tent. Aaron stands beside it in the blue robe and breastpiece of the high priest, his hands lifted, with Moses next to him. All around them the people have bowed low to the ground."
  },
  "offerings-and-priests/quizintro": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--quizintro.mp3",
-  "hash": "b1751cf6ebfb0ad2",
-  "ms": 2860,
-  "text": "A few questions about offerings and priests."
+  "hash": "bb8850100c170202",
+  "ms": 2337,
+  "text": "Time for some questions on the offerings."
+ },
+ "offerings-and-priests/recap": {
+  "src": "/audio/paths/the-exodus/offerings-and-priests--recap.mp3",
+  "hash": "f0f10cb3ae17b641",
+  "ms": 11967,
+  "text": "The tabernacle stands, filled with God's glory. Now Leviticus opens from inside it: how a sinful people can come near a holy God, and the priests who serve him."
  },
  "offerings-and-priests/reflect": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--reflect.mp3",
@@ -1511,11 +1661,17 @@
   "ms": 6120,
   "text": "The offerings came in sizes rich and poor could afford. What does that tell you about who is welcome?"
  },
+ "offerings-and-priests/see-it": {
+  "src": "/audio/paths/the-exodus/offerings-and-priests--see-it.mp3",
+  "hash": "dd3b353dbd509f65",
+  "ms": 6386,
+  "text": "The altar before the Tent of Meeting, where fire from the LORD consumed the first offering."
+ },
  "offerings-and-priests/welcome": {
   "src": "/audio/paths/the-exodus/offerings-and-priests--welcome.mp3",
-  "hash": "ec7bf18d396b21cf",
-  "ms": 16220,
-  "text": "Let's step inside the camp at Sinai. The tabernacle stands, filled with God's glory. Now the book of Leviticus asks a big question: how can a people who sin come near a God who is holy? It begins with offerings."
+  "hash": "11a864a1dfe9c89c",
+  "ms": 8626,
+  "text": "We've turned the page into Leviticus, a book that many readers hurry past. Go slowly here. It is about how to come close to God."
  },
  "remember-the-road/bridge-after": {
   "src": "/audio/paths/the-exodus/remember-the-road--bridge-after.mp3",
@@ -1531,87 +1687,93 @@
  },
  "remember-the-road/explorerrecap": {
   "src": "/audio/paths/the-exodus/remember-the-road--explorerrecap.mp3",
-  "hash": "676891b84ece6ad5",
-  "ms": 29120,
-  "text": "Horeb to Kadesh Barnea was only an eleven day walk, but it took Israel forty years to reach the Jordan. On the edge of the land, Moses told their children why, and how God had carried them like a son. At Horeb they heard God's voice from the fire but saw no form, so they must never make an image of him. Moses repeated the Ten Commandments and said the covenant was made with them, all of them alive that day."
+  "hash": "a7a7b7f538881cbe",
+  "ms": 12166,
+  "text": "There are two ways to tell this story. One is a list of wrong turns. The other is a father carrying his child. Moses tells both, and he wants Israel to hold on to the second."
  },
  "remember-the-road/handoff": {
   "src": "/audio/paths/the-exodus/remember-the-road--handoff.mp3",
-  "hash": "ea102aa195fb1135",
-  "ms": 6060,
-  "text": "Next, the heart of Moses' words: hear, O Israel, the LORD is one."
+  "hash": "4c4ebc27f59c6176",
+  "ms": 5204,
+  "text": "All of that has been leading to a few words that Israel would never stop saying."
  },
  "remember-the-road/lead-in-deut-1-19": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-1-19.mp3",
-  "hash": "9d082b38135bc049",
-  "ms": 11140,
-  "text": "Moses remembers out loud how Israel crossed the wilderness and reached Kadesh Barnea, at the edge of the promised land. Listen to Deuteronomy chapter 1, verse 19."
+  "hash": "e3b96b7f4d5395b9",
+  "ms": 9787,
+  "text": "Moses could still picture the road that led to this place. He describes it in Deuteronomy chapter 1, verse 19, and he doesn't make it sound easy."
  },
  "remember-the-road/lead-in-deut-1-2": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-1-2.mp3",
-  "hash": "5607394486a1a643",
-  "ms": 12060,
-  "text": "Deuteronomy opens with Moses speaking to all Israel east of the Jordan, in the fortieth year. But first it notes how far it really is from Horeb. Listen to Deuteronomy chapter 1, verse 2."
+  "hash": "bd81186c648ed0a9",
+  "ms": 7586,
+  "text": "The second verse of the book looks like a note for travelers. As you hear Deuteronomy chapter 1, verse 2, keep the number in mind."
  },
  "remember-the-road/lead-in-deut-1-30-31": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-1-30-31.mp3",
-  "hash": "39b0b39d3f257669",
-  "ms": 14420,
-  "text": "Moses reminds the people how, at Kadesh Barnea, they refused to go in, frightened of tall people and walled cities. He tells them what they forgot. Listen to Deuteronomy chapter 1, verses 30 to 31."
+  "hash": "bf2079b199512ff4",
+  "ms": 9286,
+  "text": "Moses repeats what he told their parents on the day they were too afraid to go on. In verses 30 and 31, listen for the father and his son."
  },
  "remember-the-road/lead-in-deut-2-7": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-2-7.mp3",
-  "hash": "ecef0a5122ad7c25",
-  "ms": 11760,
-  "text": "Moses recalls the long years of wandering around Mount Seir. He reminds the people how God cared for them the whole time. Listen to Deuteronomy chapter 2, verse 7."
+  "hash": "daaedcdcc9f5e766",
+  "ms": 7486,
+  "text": "You might expect Moses to speak only of what those years cost. Chapter 2, verse 7, says something else about them."
  },
  "remember-the-road/lead-in-deut-4-12": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-4-12.mp3",
-  "hash": "f6e04f535f423da7",
-  "ms": 10356,
-  "text": "Moses tells Israel never to forget the day they stood at Horeb, when the mountain blazed with fire and God spoke. Listen to Deuteronomy chapter 4, verse 12."
+  "hash": "d06116fa37d5e75b",
+  "ms": 7546,
+  "text": "He wants them to remember that day with their ears. In verse 12, notice what they heard, and what they did not see."
  },
  "remember-the-road/lead-in-deut-4-35": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-4-35.mp3",
-  "hash": "78bd7f0748b73f1d",
-  "ms": 11800,
-  "text": "Moses asks Israel whether any people has ever heard God's voice from the fire and lived, or been taken out of another nation. Listen to Deuteronomy chapter 4, verse 35."
+  "hash": "916b71fca9b5c05f",
+  "ms": 6566,
+  "text": "All that fire and thunder was for a purpose. Verse 35 says what Israel was meant to learn from it."
  },
  "remember-the-road/lead-in-deut-4-7": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-4-7.mp3",
-  "hash": "72d20a23563be9e8",
-  "ms": 11380,
-  "text": "Moses urges Israel to keep God's laws exactly, because they will show the nations Israel's wisdom. Then he asks a question. Listen to Deuteronomy chapter 4, verse 7."
+  "hash": "fe294ecaab749c16",
+  "ms": 10847,
+  "text": "Moses asks his listeners a question, and he already knows the answer. It's in Deuteronomy chapter 4, verse 7, and it's about how near a god can be."
  },
  "remember-the-road/lead-in-deut-5-15": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-5-15.mp3",
-  "hash": "7d27f58b6a565e0d",
-  "ms": 11040,
-  "text": "Moses repeats the Ten Commandments to the new generation. This time, the Sabbath rest comes with a reason to remember. Listen to Deuteronomy chapter 5, verse 15."
+  "hash": "c437f38ac62c345d",
+  "ms": 7246,
+  "text": "The Sabbath is for resting, and it's also for remembering. Verse 15 says what to remember."
  },
  "remember-the-road/lead-in-deut-5-29": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-5-29.mp3",
-  "hash": "6007b87fc92a5a14",
-  "ms": 13280,
-  "text": "Moses recalls how the people, terrified by God's voice from the fire, begged him to listen for them. God heard, and he said something tender. Listen to Deuteronomy chapter 5, verse 29."
+  "hash": "b9d74661ad6d427a",
+  "ms": 7504,
+  "text": "God has heard the people's promise. In verse 29, we hear what he hopes for them, and how far ahead he is thinking."
  },
  "remember-the-road/lead-in-deut-5-3": {
   "src": "/audio/paths/the-exodus/remember-the-road--lead-in-deut-5-3.mp3",
-  "hash": "083af690d568a3e0",
-  "ms": 12980,
-  "text": "Moses gathers all Israel to hear the law again. Most of them were children at Horeb, or not yet born. He tells them who the covenant was made with. Listen to Deuteronomy chapter 5, verse 3."
+  "hash": "520abb3815f313c5",
+  "ms": 7966,
+  "text": "Listen for how Moses brings his hearers into it. Deuteronomy chapter 5, verse 3, leaves no one standing outside."
  },
  "remember-the-road/picture": {
   "src": "/audio/paths/the-exodus/remember-the-road--picture.mp3",
-  "hash": "9957f42171667445",
-  "ms": 12840,
-  "text": "The sketch shows Moses retelling the journey. The old leader stands before a new generation, most of them children at Sinai or not yet born, and tells them the story of the long road."
+  "hash": "aa0c41ae761751e6",
+  "ms": 15568,
+  "text": "Moses leans on his staff with one hand held out. Families sit on the ground around him, with children in among the grown-ups. Behind him a road winds away through dry hills, and beside it a river runs past green land."
  },
  "remember-the-road/quizintro": {
   "src": "/audio/paths/the-exodus/remember-the-road--quizintro.mp3",
-  "hash": "1a90e295824f1b79",
-  "ms": 2760,
-  "text": "A few questions about Moses' retelling."
+  "hash": "056a05aff0e590c3",
+  "ms": 4584,
+  "text": "Eleven days and forty years: here are some questions on both."
+ },
+ "remember-the-road/recap": {
+  "src": "/audio/paths/the-exodus/remember-the-road--recap.mp3",
+  "hash": "57723ff90d812e44",
+  "ms": 12187,
+  "text": "Israel camps on the plains of Moab, ready to cross the Jordan. Before they go, an old Moses tells the whole story again to a generation who were children at Sinai or not yet born."
  },
  "remember-the-road/reflect": {
   "src": "/audio/paths/the-exodus/remember-the-road--reflect.mp3",
@@ -1619,11 +1781,17 @@
   "ms": 8180,
   "text": "Moses retold the story so a new generation would know it was theirs too. Which part of your story do you want the next generation to know?"
  },
+ "remember-the-road/see-it": {
+  "src": "/audio/paths/the-exodus/remember-the-road--see-it.mp3",
+  "hash": "7cc07a5f592f6740",
+  "ms": 5685,
+  "text": "Kadesh Barnea, where the people turned back in fear and the forty years began."
+ },
  "remember-the-road/welcome": {
   "src": "/audio/paths/the-exodus/remember-the-road--welcome.mp3",
-  "hash": "b936ac8dc4f7b3d5",
-  "ms": 16500,
-  "text": "Here we are, beginning the book of Deuteronomy. Israel is camped on the plains of Moab, ready to cross the Jordan. Before they go, an old Moses stands up to tell the whole story again, for people who were children at Sinai or not yet born."
+  "hash": "d608615e777c2674",
+  "ms": 9465,
+  "text": "Deuteronomy is mostly one man talking. Moses is near the end of his life, and he wants the people in front of him to know where they have come from."
  },
  "slaves-in-egypt/bridge-after": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--bridge-after.mp3",
@@ -1633,57 +1801,63 @@
  },
  "slaves-in-egypt/explorerrecap": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--explorerrecap.mp3",
-  "hash": "2e663fc1f215bd19",
-  "ms": 27614,
-  "text": "A new Pharaoh who did not know Joseph was afraid of the growing Israelites. He made them slaves and forced them to build his store cities. Then he ordered the baby boys killed. Two midwives who feared God refused, and the boys lived. One Hebrew mother set her son in a basket among the reeds of the Nile. Pharaoh's daughter drew him out and named him Moses. Years later he fled to Midian, and God heard his people's cry."
+  "hash": "cccb56e76445b4b2",
+  "ms": 13827,
+  "text": "God has not spoken a word yet in Exodus. Other people have been doing the brave things: two midwives, a mother, a sister, even a princess. But he has heard, and from here on he begins to act."
  },
  "slaves-in-egypt/handoff": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--handoff.mp3",
-  "hash": "d58c2f75b9a2ac78",
-  "ms": 6400,
-  "text": "Next, Moses is keeping sheep near a mountain when a bush catches fire and does not burn up."
+  "hash": "408aa113a735c8ea",
+  "ms": 7645,
+  "text": "When we meet Moses again he is a shepherd, a long way from Egypt, and something on the hillside is on fire."
  },
  "slaves-in-egypt/lead-in-exod-1-17": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--lead-in-exod-1-17.mp3",
-  "hash": "ff28a7a1232fe383",
-  "ms": 11678,
-  "text": "Pharaoh orders two Hebrew midwives, Shiphrah and Puah, to kill every baby boy at birth. Now the midwives must choose whom to obey. Listen to Exodus chapter 1, verse 17."
+  "hash": "d4f46465a02314a4",
+  "ms": 11666,
+  "text": "The most powerful man in Egypt has given an order, and two women have to decide what to do with it. In Exodus chapter 1, verse 17, notice why they choose as they do."
  },
  "slaves-in-egypt/lead-in-exod-1-8": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--lead-in-exod-1-8.mp3",
-  "hash": "accb241b68c6b052",
-  "ms": 10760,
-  "text": "Jacob's family has grown into a great people in Egypt. Then a new king comes to power, and he is afraid of them. Listen to Exodus chapter 1, verse 8."
+  "hash": "932ce320065fc3d1",
+  "ms": 9238,
+  "text": "All of this trouble began in Egypt with a change of ruler. Go back to Exodus chapter 1, verse 8, for the one sentence that starts it."
  },
  "slaves-in-egypt/lead-in-exod-2-10": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--lead-in-exod-2-10.mp3",
-  "hash": "8a86b829dcaa98ac",
-  "ms": 13600,
-  "text": "A Levite mother hides her baby son, then sets him in a basket among the Nile reeds. Pharaoh's daughter finds him, and his own mother nurses him. Listen to Exodus chapter 2, verse 10."
+  "hash": "036d23ae8ddff4d7",
+  "ms": 11182,
+  "text": "For a while the baby is safe at home, and his own mother is paid to nurse him. Exodus chapter 2, verse 10, is the day she gives him back, and the day he gets his name."
  },
  "slaves-in-egypt/lead-in-exod-2-24-25": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--lead-in-exod-2-24-25.mp3",
-  "hash": "5fff7619547694fe",
-  "ms": 12740,
-  "text": "Years later, Moses has fled to Midian. The king of Egypt dies, but the Israelites still groan in slavery, and they cry out. Listen to Exodus chapter 2, verses 24 to 25."
+  "hash": "50d3338237463ea9",
+  "ms": 8526,
+  "text": "Pharaoh's daughter heard one child crying. In verses 24 and 25, someone hears a whole people. Count the things God does."
  },
  "slaves-in-egypt/modeoffer": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--modeoffer.mp3",
-  "hash": "19ac07dafa80a48e",
-  "ms": 33969,
-  "text": "You've seen Israel enslaved in Egypt, and a baby drawn from the water. Now we have a challenge for you. If you'd like to earn the gilt stamp in your passport for this stop and every other, take the Scholar's path: a few questions at each idea, to hold on to what you're learning. Answer them right and the gilt is yours, and you can always come back and try again. Or you can simply explore. You'll collect a traveller's stamp at each stop, and we'll track your progress either way. Choose below. You can change it any time in Settings, under Questions."
+  "hash": "bf1cb4eb7fc25986",
+  "ms": 32369,
+  "text": "You've met two midwives who would not do what Pharaoh told them. Now we have a challenge for you. If you'd like to earn the gilt stamp in your passport for this stop and every other, take the Scholar's path: a few questions at each idea, to hold on to what you're learning. Answer them right and the gilt is yours, and you can always come back and try again. Or you can simply explore. You'll collect a traveller's stamp at each stop, and we'll track your progress either way. Choose below. You can change it any time in Settings, under Questions."
  },
  "slaves-in-egypt/picture": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--picture.mp3",
-  "hash": "4ed1818e571bb8a8",
-  "ms": 10960,
-  "text": "The sketch shows Moses drawn from the water. A Hebrew baby lies in a basket among the reeds of the Nile, and Pharaoh's daughter reaches out to lift him from the river."
+  "hash": "daf7276304d9d307",
+  "ms": 12600,
+  "text": "Three women in white stand in the shallows of the Nile, lifting a basket with a baby inside. A girl watches from the reeds. Across the water, men are bending over bricks."
  },
  "slaves-in-egypt/quizintro": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--quizintro.mp3",
-  "hash": "e27a88517bbbdd59",
-  "ms": 3360,
-  "text": "Let's see what you remember about Israel in Egypt."
+  "hash": "f0c8292d63cda8a5",
+  "ms": 3622,
+  "text": "First, a few questions on the midwives and the king."
+ },
+ "slaves-in-egypt/recap": {
+  "src": "/audio/paths/the-exodus/slaves-in-egypt--recap.mp3",
+  "hash": "5e5685c14fffd33f",
+  "ms": 11447,
+  "text": "Genesis ended with Jacob's family safe in Egypt. Generations later a new king is afraid of them. Two midwives defy him, and a baby is drawn out of the Nile."
  },
  "slaves-in-egypt/reflect": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--reflect.mp3",
@@ -1691,11 +1865,17 @@
   "ms": 5640,
   "text": "The midwives feared God more than the king. Where does that kind of courage come from?"
  },
+ "slaves-in-egypt/see-it": {
+  "src": "/audio/paths/the-exodus/slaves-in-egypt--see-it.mp3",
+  "hash": "8879f9099497ab33",
+  "ms": 6125,
+  "text": "Egypt, where Jacob's family grew into a people, and then into a nation of slaves."
+ },
  "slaves-in-egypt/welcome": {
   "src": "/audio/paths/the-exodus/slaves-in-egypt--welcome.mp3",
-  "hash": "81e6ce7ad3ef21df",
-  "ms": 16240,
-  "text": "Here is where the great escape begins. Genesis ended with Jacob's family safe in Egypt, fed by Joseph. But generations have passed, Joseph is long forgotten, and his people have become slaves. Their story is about to change."
+  "hash": "c7dc9f89ee9e0514",
+  "ms": 12167,
+  "text": "Welcome to the Exodus. Over nineteen stops we'll travel from the brickyards of Egypt to a mountaintop above the Jordan, through four books of the Bible. The road starts with a family in trouble."
  },
  "the-burning-bush/bridge-after": {
   "src": "/audio/paths/the-exodus/the-burning-bush--bridge-after.mp3",
@@ -1711,45 +1891,51 @@
  },
  "the-burning-bush/explorerrecap": {
   "src": "/audio/paths/the-exodus/the-burning-bush--explorerrecap.mp3",
-  "hash": "4e4d9f20d29bbb82",
-  "ms": 25320,
-  "text": "At Horeb, the mountain of God, Moses saw a bush on fire that did not burn up. God called to him from the flames and told him he stood on holy ground. God had seen his people's suffering in Egypt, and he was sending Moses to Pharaoh to bring them out. When Moses asked his name, God said, I am who I am. And he made a promise: I will surely be with you."
+  "hash": "9ee737251e9ff705",
+  "ms": 13326,
+  "text": "Moses came here with a flock, and he leaves with a task he did not want. What he has to go on is a name, and a promise that God will be with him. Keep this mountain in mind. He will be back, and not alone."
  },
  "the-burning-bush/handoff": {
   "src": "/audio/paths/the-exodus/the-burning-bush--handoff.mp3",
-  "hash": "2d72bd8b363272b6",
-  "ms": 5060,
-  "text": "Next, Moses goes back to Egypt and tells Pharaoh: let my people go."
+  "hash": "2306dfdc72e10e24",
+  "ms": 5265,
+  "text": "The shepherd has to face a king, and the king is not going to listen."
  },
  "the-burning-bush/lead-in-exod-3-1-2": {
   "src": "/audio/paths/the-exodus/the-burning-bush--lead-in-exod-3-1-2.mp3",
-  "hash": "a485f4f96cd92b42",
-  "ms": 10840,
-  "text": "Moses is tending his father-in-law Jethro's flock near Horeb, the mountain of God. Something strange catches his eye. Listen to Exodus chapter 3, verses 1 to 2."
+  "hash": "49447585cbe62af7",
+  "ms": 8524,
+  "text": "The sheep are what brought Moses to this mountain. Exodus chapter 3, verses 1 and 2, goes back to the moment just before God spoke."
  },
  "the-burning-bush/lead-in-exod-3-14": {
   "src": "/audio/paths/the-exodus/the-burning-bush--lead-in-exod-3-14.mp3",
-  "hash": "f3730f7f1f8ff41d",
-  "ms": 11820,
-  "text": "God is sending Moses to Egypt. But Moses worries: when the Israelites ask who sent him, what name should he give? God answers. Listen to Exodus chapter 3, verse 14."
+  "hash": "919ccbea2b214cad",
+  "ms": 9047,
+  "text": "Moses wants a name he can take back to Egypt. The answer comes in verse 14. It is short and strange, so listen closely."
  },
  "the-burning-bush/lead-in-exod-3-7": {
   "src": "/audio/paths/the-exodus/the-burning-bush--lead-in-exod-3-7.mp3",
-  "hash": "93846b11e1b9bb65",
-  "ms": 12320,
-  "text": "God has told Moses to take off his sandals, because he stands on holy ground. From the burning bush, God tells him what he has seen in Egypt. Listen to Exodus chapter 3, verse 7."
+  "hash": "8d166f9863291ab9",
+  "ms": 10445,
+  "text": "God speaks first about the people Moses left behind. In Exodus chapter 3, verse 7, listen for what God has seen, and what he has heard."
  },
  "the-burning-bush/picture": {
   "src": "/audio/paths/the-exodus/the-burning-bush--picture.mp3",
-  "hash": "c72c122b39988b8a",
-  "ms": 11700,
-  "text": "The sketch shows the bush that did not burn. Flames rise from a desert bush on the slopes of the mountain of God, and Moses, shepherd's staff in hand, turns aside to look."
+  "hash": "471c401048ee0323",
+  "ms": 13187,
+  "text": "Moses kneels on the rocks with one arm raised to shield his eyes. Beside him the bush is full of flame, and his sandals lie on the ground. Below the red cliffs, his sheep go on grazing."
  },
  "the-burning-bush/quizintro": {
   "src": "/audio/paths/the-exodus/the-burning-bush--quizintro.mp3",
-  "hash": "cb65bb2b605966ab",
-  "ms": 2300,
-  "text": "A few questions about the burning bush."
+  "hash": "44819da3ac089627",
+  "ms": 4583,
+  "text": "How much do you remember from the holy ground? Here are your questions."
+ },
+ "the-burning-bush/recap": {
+  "src": "/audio/paths/the-exodus/the-burning-bush--recap.mp3",
+  "hash": "25f91eb2ab9b2f77",
+  "ms": 10644,
+  "text": "Moses has fled Egypt and spent years keeping sheep in Midian. At the mountain of God a bush burns without burning up, and a voice calls his name."
  },
  "the-burning-bush/reflect": {
   "src": "/audio/paths/the-exodus/the-burning-bush--reflect.mp3",
@@ -1757,11 +1943,17 @@
   "ms": 4520,
   "text": "God tells Moses his name before he sends him. Why might that matter?"
  },
+ "the-burning-bush/see-it": {
+  "src": "/audio/paths/the-exodus/the-burning-bush--see-it.mp3",
+  "hash": "b9890e12077bcb3f",
+  "ms": 4985,
+  "text": "Horeb, the mountain of God, where Moses would later bring the people to meet him."
+ },
  "the-burning-bush/welcome": {
   "src": "/audio/paths/the-exodus/the-burning-bush--welcome.mp3",
-  "hash": "be975eef81340cf0",
-  "ms": 13880,
-  "text": "Let's pick up the story in the wilderness of Midian. Moses has fled Egypt and spent years as a shepherd, tending his father-in-law's flock. He has no idea that God is about to call him by name."
+  "hash": "10b127c039f1c96e",
+  "ms": 6765,
+  "text": "We're out in the wilderness now, with one man and a flock of sheep. It begins as an ordinary day's work."
  },
  "the-seer-and-the-star/bridge-after": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--bridge-after.mp3",
@@ -1777,63 +1969,69 @@
  },
  "the-seer-and-the-star/explorerrecap": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--explorerrecap.mp3",
-  "hash": "4079e5ccdfb0a2ce",
-  "ms": 28440,
-  "text": "Balak, king of Moab, hired the seer Balaam to curse Israel. On the way, Balaam's donkey saw the angel of the LORD before he did, and when Balaam beat her, she spoke. Balaam was told to say only God's words. Three times Balak led him up to look at Israel, and three times Balaam could only bless. God is not a man who lies, he said. Then he saw a star coming from Jacob, far off and not yet near."
+  "hash": "b2ebde4f0eedb3d4",
+  "ms": 15944,
+  "text": "Israel does nothing at all in this story. A king schemes, a seer climbs hill after hill, and every curse comes out as a blessing. God was guarding the camp all along, and far off in the distance there is a star."
  },
  "the-seer-and-the-star/handoff": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--handoff.mp3",
-  "hash": "76c9e357cbecb7c8",
-  "ms": 6040,
-  "text": "Next, Israel waits at the edge of the promise, and Moses names a new leader."
+  "hash": "43c9197f6e6afd46",
+  "ms": 5184,
+  "text": "From the hilltops we go back down to the camp, where five sisters have something to ask."
  },
  "the-seer-and-the-star/lead-in-num-22-1": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--lead-in-num-22-1.mp3",
-  "hash": "0859122f1408e8e2",
-  "ms": 11520,
-  "text": "The forty years are nearly over, and Israel has reached the edge of Moab. King Balak watches them and is terrified. Listen to Numbers chapter 22, verse 1."
+  "hash": "43851ea3f985f92f",
+  "ms": 10047,
+  "text": "These plains by the river are where Israel had pitched its tents, and where Balak looked down and grew afraid. Numbers chapter 22, verse 1, brings them here."
  },
  "the-seer-and-the-star/lead-in-num-22-28": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--lead-in-num-22-28.mp3",
-  "hash": "23fdd99ec49dad65",
-  "ms": 14500,
-  "text": "Balaam is riding to Moab when the angel of the LORD blocks the road with a sword. Only his donkey sees the angel, and Balaam beats her three times. Listen to Numbers chapter 22, verse 28."
+  "hash": "406d458cc5589e58",
+  "ms": 9286,
+  "text": "Balaam has lost his patience. The question in Numbers chapter 22, verse 28, is a fair one, and it comes from under his own saddle."
  },
  "the-seer-and-the-star/lead-in-num-22-38": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--lead-in-num-22-38.mp3",
-  "hash": "fe887ac2731034d3",
-  "ms": 10859,
-  "text": "Balaam finally arrives at Moab's border, and King Balak asks why he was so slow to come. Balaam warns him. Listen to Numbers chapter 22, verse 38."
+  "hash": "33bff3b62d4c1514",
+  "ms": 8225,
+  "text": "Balak has been waiting for his seer, and he isn't pleased about the delay. In verse 38, Balaam has something awkward to tell him."
  },
  "the-seer-and-the-star/lead-in-num-23-19": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--lead-in-num-23-19.mp3",
-  "hash": "5969cce20bd43ceb",
-  "ms": 12380,
-  "text": "Balak takes Balaam to a mountaintop to try again to curse Israel. But Balaam opens his mouth and says something else about God. Listen to Numbers chapter 23, verse 19."
+  "hash": "2ca71044a4730cbd",
+  "ms": 10563,
+  "text": "Balak seems to hope that a different hilltop will bring a different answer. Numbers chapter 23, verse 19, tells him what kind of God he is dealing with."
  },
  "the-seer-and-the-star/lead-in-num-24-17": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--lead-in-num-24-17.mp3",
-  "hash": "e9a8cc7959400ec1",
-  "ms": 10580,
-  "text": "Balaam has blessed Israel three times. Now he speaks another vision, about something far off in the future. Listen to Numbers chapter 24, verse 17."
+  "hash": "a7a521c4d99a744d",
+  "ms": 11445,
+  "text": "Now Balaam looks past the tents, and past his own lifetime. In verse 17, notice how far away he says it is. It's a war song too, so the last line is fierce."
  },
  "the-seer-and-the-star/lead-in-num-24-5": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--lead-in-num-24-5.mp3",
-  "hash": "e42214c82f9bd0ad",
-  "ms": 11300,
-  "text": "On another mountaintop, Balaam looks down at Israel's tents spread out below, and the Spirit of God comes on him. Listen to Numbers chapter 24, verse 5."
+  "hash": "a1b36c3c9b4d6c69",
+  "ms": 7664,
+  "text": "The king wanted a curse. Chapter 24, verse 5, is what he got, and it's close to a love song."
  },
  "the-seer-and-the-star/picture": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--picture.mp3",
-  "hash": "4c377989e174d491",
-  "ms": 12300,
-  "text": "The sketch shows Balaam's donkey. On a narrow road, the donkey stops and turns her head, seeing the angel of the LORD with a sword, while Balaam, who sees nothing, is about to beat her."
+  "hash": "95c252e5e6096bd4",
+  "ms": 19248,
+  "text": "On a narrow path between stone walls, a donkey has lain down under her rider. Balaam has his stick raised over her. In front of them stands the angel, shining white, and Balaam hasn't seen him. Low in the evening sky there is one bright star."
  },
  "the-seer-and-the-star/quizintro": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--quizintro.mp3",
-  "hash": "180e8dc9f9c241aa",
-  "ms": 2160,
-  "text": "Ready for a few questions about Balaam?"
+  "hash": "1d9311f6b779d80d",
+  "ms": 3743,
+  "text": "Questions about Balaam and his donkey come next."
+ },
+ "the-seer-and-the-star/recap": {
+  "src": "/audio/paths/the-exodus/the-seer-and-the-star--recap.mp3",
+  "hash": "f65c7468efa3c395",
+  "ms": 10528,
+  "text": "A new generation reaches the plains of Moab. The king of Moab is afraid and hires a famous seer to curse them, but God has other words for him to say."
  },
  "the-seer-and-the-star/reflect": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--reflect.mp3",
@@ -1841,11 +2039,17 @@
   "ms": 6600,
   "text": "A donkey saw what a famous prophet missed. When have you missed what was right in front of you?"
  },
+ "the-seer-and-the-star/see-it": {
+  "src": "/audio/paths/the-exodus/the-seer-and-the-star--see-it.mp3",
+  "hash": "f7e0dd152a85bacc",
+  "ms": 6826,
+  "text": "The plains of Moab, across the Jordan from JAIR-ih-koh, where Israel camped at the end of the wilderness years."
+ },
  "the-seer-and-the-star/welcome": {
   "src": "/audio/paths/the-exodus/the-seer-and-the-star--welcome.mp3",
-  "hash": "d964b35cad8d927b",
-  "ms": 17048,
-  "text": "Here we are on the plains of Moab, across the Jordan from JAIR-ih-koh. A new generation has nearly finished the forty years. But Balak, the king of Moab, is terrified of them, and he sends far away for a famous seer to curse them."
+  "hash": "870fa223a2a87b6f",
+  "ms": 7806,
+  "text": "For a while now the story leaves Israel's camp and follows a stranger on the road to Moab. Keep an eye on his donkey."
  },
  "through-the-sea/bridge-after": {
   "src": "/audio/paths/the-exodus/through-the-sea--bridge-after.mp3",
@@ -1861,75 +2065,81 @@
  },
  "through-the-sea/explorerrecap": {
   "src": "/audio/paths/the-exodus/through-the-sea--explorerrecap.mp3",
-  "hash": "3e623865250a7748",
-  "ms": 32597,
-  "text": "With the sea ahead and chariots behind, Moses told the people to stand firm, because the LORD would fight for them. A strong east wind blew all night, and Israel crossed on dry ground. Miriam led the women in a song of victory. In the wilderness God gave bread from heaven, water from the rock, and later a bronze snake lifted up for healing. In John's Gospel, Jesus points to himself in the bread and the snake, and Paul says the rock was Christ. And Jethro taught Moses to share the load."
+  "hash": "49a93f2aa3d22691",
+  "ms": 13367,
+  "text": "At the sea, Israel had only to be still. After that there was more to learn: to gather bread each morning, to look up and live, and to share the work. God looked after them through all of it."
  },
  "through-the-sea/handoff": {
   "src": "/audio/paths/the-exodus/through-the-sea--handoff.mp3",
-  "hash": "e4462eaf932935a3",
-  "ms": 5040,
-  "text": "Next, three months out of Egypt, Israel camps at the foot of Mount Sinai."
+  "hash": "0aa43c897591875b",
+  "ms": 4683,
+  "text": "The next camp is at the foot of a mountain. Moses has been there before."
  },
  "through-the-sea/lead-in-exod-14-13-14": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-exod-14-13-14.mp3",
-  "hash": "5bd9c4383a7cad52",
-  "ms": 12300,
-  "text": "Trapped between Pharaoh's army and the sea, the terrified Israelites blame Moses for bringing them out to die. Moses answers them. Listen to Exodus chapter 14, verses 13 to 14."
+  "hash": "a0ac828361a2e53a",
+  "ms": 11347,
+  "text": "There is nowhere left to run, and the people are blaming Moses. Exodus chapter 14, verses 13 and 14, is what he says back. Notice how little he asks them to do."
  },
  "through-the-sea/lead-in-exod-14-21-22": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-exod-14-21-22.mp3",
-  "hash": "0197d0cd3beb5d8f",
-  "ms": 14940,
-  "text": "The pillar of cloud has moved behind Israel to block the Egyptian army. Now Moses stretches his hand over the sea, and a strong east wind blows all night. Listen to Exodus chapter 14, verses 21 to 22."
+  "hash": "968330e2f93ef93d",
+  "ms": 12286,
+  "text": "Come back to the sea for a moment, and to that one long night. Exodus chapter 14, verses 21 and 22, tells what the wind did, and what Israel walked between."
  },
  "through-the-sea/lead-in-exod-15-21": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-exod-15-21.mp3",
-  "hash": "8aa8a0781f372730",
-  "ms": 12580,
-  "text": "Israel is safe on the far shore. Miriam the prophetess, Aaron's sister, takes a tambourine and leads the women in dancing and song. Listen to Exodus chapter 15, verse 21."
+  "hash": "0ac9879a7a9f0009",
+  "ms": 9466,
+  "text": "Singing is one of the first things Israel does as a free people. Miriam's song, in chapter 15, verse 21, is short enough to remember."
  },
  "through-the-sea/lead-in-exod-18-17-18": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-exod-18-17-18.mp3",
-  "hash": "897651446225bcc0",
-  "ms": 13577,
-  "text": "Moses' father-in-law Jethro visits the camp. He watches Moses judge the people alone from morning to evening, and he speaks up. Listen to Exodus chapter 18, verses 17 to 18."
+  "hash": "55875324f6a4732d",
+  "ms": 9407,
+  "text": "Sometimes it takes a visitor to see the problem. Jethro puts it plainly to Moses in Exodus chapter 18, verses 17 and 18."
  },
  "through-the-sea/lead-in-exod-18-21": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-exod-18-21.mp3",
-  "hash": "fd98d62686585d00",
-  "ms": 10540,
-  "text": "Jethro has warned Moses that the work is too heavy for one man. Now he gives his advice about who should share it. Listen to Exodus chapter 18, verse 21."
+  "hash": "f6d8485bd51d0657",
+  "ms": 6005,
+  "text": "He doesn't leave it at that. In verse 21, Jethro says what to look for in the people who will help."
  },
  "through-the-sea/lead-in-john-3-14-15": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-john-3-14-15.mp3",
-  "hash": "8a14aaae8183c9d1",
-  "ms": 13379,
-  "text": "Long after the wilderness, a Pharisee named Nicodemus comes to Jesus at night in Jerusalem. Jesus reminds him of the bronze snake Moses lifted up. Listen to John chapter 3, verses 14 to 15."
+  "hash": "1272c6dc8f289ab8",
+  "ms": 9406,
+  "text": "Nicodemus was a teacher in Israel, and he would have known that story well. In John chapter 3, verses 14 and 15, Jesus tells him where it was pointing."
  },
  "through-the-sea/lead-in-john-6-35": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-john-6-35.mp3",
-  "hash": "28895b9380284030",
-  "ms": 11440,
-  "text": "In Capernaum, a crowd reminds Jesus that their ancestors ate manna, bread from heaven, in the wilderness. Jesus answers them. Listen to John chapter 6, verse 35."
+  "hash": "ac35f867a7f5833a",
+  "ms": 11866,
+  "text": "The day after he fed a great crowd with a few loaves, people ask Jesus for bread from heaven. His answer, in John chapter 6, verse 35, is about more than their next meal."
  },
  "through-the-sea/lead-in-num-21-8": {
   "src": "/audio/paths/the-exodus/through-the-sea--lead-in-num-21-8.mp3",
-  "hash": "eafa482764c990ba",
-  "ms": 13420,
-  "text": "Years later, going around Edom, the people grumble about the food, and venomous snakes bite many of them. When they confess, God tells Moses what to do. Listen to Numbers chapter 21, verse 8."
+  "hash": "81c34387fe15f2db",
+  "ms": 10387,
+  "text": "The cure for the snakebites was an odd one. God gives it to Moses in Numbers chapter 21, verse 8, and all it asks of anyone is a look."
  },
  "through-the-sea/picture": {
   "src": "/audio/paths/the-exodus/through-the-sea--picture.mp3",
-  "hash": "8fe9e2dbc7c03606",
-  "ms": 11200,
-  "text": "Picture the sea Israel crossed, called the Red Sea or the Sea of Reeds. A path of dry ground runs between walls of water. No one knows for sure where the crossing was."
+  "hash": "9217a7fb3c31fe10",
+  "ms": 17848,
+  "text": "The waves curl up high on both sides, and a long line of people walks between them with their goats and sheep. Moses stands on a rock with his staff. Far behind, across the water, there is a column of fire and cloud, and there are chariots on the shore."
  },
  "through-the-sea/quizintro": {
   "src": "/audio/paths/the-exodus/through-the-sea--quizintro.mp3",
-  "hash": "f28fc865c97fac5a",
-  "ms": 2360,
-  "text": "Let's check what you remember about the crossing."
+  "hash": "efe7956320e6b4c2",
+  "ms": 3142,
+  "text": "Here are some questions on that night at the sea."
+ },
+ "through-the-sea/recap": {
+  "src": "/audio/paths/the-exodus/through-the-sea--recap.mp3",
+  "hash": "2b4c4f39b8bbfab1",
+  "ms": 9467,
+  "text": "Israel leaves Egypt in a hurry, and Pharaoh's army follows. With the sea ahead and chariots behind, God makes a way through the water."
  },
  "through-the-sea/reflect": {
   "src": "/audio/paths/the-exodus/through-the-sea--reflect.mp3",
@@ -1937,11 +2147,17 @@
   "ms": 6340,
   "text": "Free at last, the people soon miss Egypt. Why is freedom sometimes harder than it looks?"
  },
+ "through-the-sea/see-it": {
+  "src": "/audio/paths/the-exodus/through-the-sea--see-it.mp3",
+  "hash": "90d5a2a98e02f775",
+  "ms": 7104,
+  "text": "The sea Israel crossed, the Red Sea or Sea of Reeds. No one knows for sure where the crossing was."
+ },
  "through-the-sea/welcome": {
   "src": "/audio/paths/the-exodus/through-the-sea--welcome.mp3",
-  "hash": "7f50afeae3d7f76e",
-  "ms": 12720,
-  "text": "Here we are on the road out of Egypt. Israel has left in a hurry, free at last. But Pharaoh has changed his mind, and his army is coming after them. Ahead of them lies nothing but water."
+  "hash": "cf99ebbca30224e2",
+  "ms": 6860,
+  "text": "The slaves are free, and walking. This stop goes a long way, from the water's edge to a busy camp in the desert."
  },
  "twelve-spies/bridge-after": {
   "src": "/audio/paths/the-exodus/twelve-spies--bridge-after.mp3",
@@ -1957,63 +2173,69 @@
  },
  "twelve-spies/explorerrecap": {
   "src": "/audio/paths/the-exodus/twelve-spies--explorerrecap.mp3",
-  "hash": "015800d9f14592a1",
-  "ms": 28900,
-  "text": "Twelve spies saw the same rich land, flowing with milk and honey. Ten saw giants and felt like grasshoppers beside them. Only Caleb and Joshua saw a God who was with them. The people wept all night and wanted to go back to Egypt. God was ready to destroy them, but Moses begged him to pardon them, and he did. Yet that generation would wander forty years, one for each day the spies were gone."
+  "hash": "3b913a6e221d0816",
+  "ms": 13007,
+  "text": "One night of fear cost Israel forty years. Even so, God did not give up on them. He pardoned them, and the promise passed to their children, the very ones they had been so afraid for."
  },
  "twelve-spies/handoff": {
   "src": "/audio/paths/the-exodus/twelve-spies--handoff.mp3",
-  "hash": "875c85d267322d0c",
-  "ms": 7760,
-  "text": "Next, the forty years in the wilderness: a rebellion, a rock struck in anger, and a bronze snake."
+  "hash": "d15fe9eb6369759b",
+  "ms": 6686,
+  "text": "The way in is closed for now. Our next stop covers nearly forty years, and they are hard ones."
  },
  "twelve-spies/lead-in-num-13-26": {
   "src": "/audio/paths/the-exodus/twelve-spies--lead-in-num-13-26.mp3",
-  "hash": "180e6f935a8ddd26",
-  "ms": 12319,
-  "text": "Twelve scouts have spent forty days exploring the land of Canaan. Now they come back to Kadesh in the Wilderness of Paran, carrying fruit. Listen to Numbers chapter 13, verse 26."
+  "hash": "1cdf003110830eeb",
+  "ms": 10005,
+  "text": "Kadesh is where the scouts came home, and where everyone saw the fruit for the first time. Numbers chapter 13, verse 26, describes the day."
  },
  "twelve-spies/lead-in-num-13-33": {
   "src": "/audio/paths/the-exodus/twelve-spies--lead-in-num-13-33.mp3",
-  "hash": "c2b998434c610ae6",
-  "ms": 11420,
-  "text": "Caleb urges the people to go up and take the land. But the other scouts spread a frightening report about who lives there. Listen to Numbers chapter 13, verse 33."
+  "hash": "f30d9323918b6a6e",
+  "ms": 7746,
+  "text": "The ten are no longer talking about grapes. In Numbers chapter 13, verse 33, listen for how they see themselves."
  },
  "twelve-spies/lead-in-num-14-19": {
   "src": "/audio/paths/the-exodus/twelve-spies--lead-in-num-14-19.mp3",
-  "hash": "4acbd00f7a454e30",
-  "ms": 11280,
-  "text": "God tells Moses he will destroy the people for their unbelief. Moses pleads for them, reminding God that he is slow to anger. Listen to Numbers chapter 14, verse 19."
+  "hash": "678f6fc00ddd6673",
+  "ms": 10927,
+  "text": "Moses could have said yes, and let God start again with his own family. In Numbers chapter 14, verse 19, hear what he asks for, and what he is counting on."
  },
  "twelve-spies/lead-in-num-14-20": {
   "src": "/audio/paths/the-exodus/twelve-spies--lead-in-num-14-20.mp3",
-  "hash": "bf24906beed6c3f6",
-  "ms": 11400,
-  "text": "Moses has asked God to forgive the people, just as he has forgiven them ever since Egypt. Here is God's answer. Listen to Numbers chapter 14, verse 20."
+  "hash": "9259f6aedf9bab53",
+  "ms": 3842,
+  "text": "This verse is very short. It's the answer Moses was hoping for."
  },
  "twelve-spies/lead-in-num-14-34": {
   "src": "/audio/paths/the-exodus/twelve-spies--lead-in-num-14-34.mp3",
-  "hash": "94a6082d9cb7441a",
-  "ms": 11760,
-  "text": "God forgives, but none of the adults who refused will see the land, except Caleb and Joshua. He tells them how long they will wander. Listen to Numbers chapter 14, verse 34."
+  "hash": "045f6983c8fc8486",
+  "ms": 8303,
+  "text": "Being forgiven doesn't undo what happened. In verse 34, forty days become the measure of something much longer."
  },
  "twelve-spies/lead-in-num-14-8-9": {
   "src": "/audio/paths/the-exodus/twelve-spies--lead-in-num-14-8-9.mp3",
-  "hash": "eab06ddccb2daae0",
-  "ms": 10620,
-  "text": "The people weep all night and talk of going back to Egypt. Joshua and Caleb plead with them. Listen to Numbers chapter 14, verses 8 to 9."
+  "hash": "6d869b88d189773b",
+  "ms": 8466,
+  "text": "Joshua and Caleb walked the same hills and saw the same walls. In chapter 14, verses 8 and 9, notice where they begin."
  },
  "twelve-spies/picture": {
   "src": "/audio/paths/the-exodus/twelve-spies--picture.mp3",
-  "hash": "952472e5f80d3da3",
-  "ms": 9940,
-  "text": "The sketch shows the spies returning to Kadesh. Two of them carry a huge cluster of grapes on a pole between them, while the crowd waits to hear what they found."
+  "hash": "b824b57e298a485e",
+  "ms": 16988,
+  "text": "Two men walk through the crowd with a pole across their shoulders, and one enormous bunch of grapes hanging from it. Baskets of fruit stand beside the well. Behind them two others lift their hands high, as if calling to the people, while some in the crowd hang back."
  },
  "twelve-spies/quizintro": {
   "src": "/audio/paths/the-exodus/twelve-spies--quizintro.mp3",
-  "hash": "c305a69663666f6f",
-  "ms": 2780,
-  "text": "A few questions about the twelve spies."
+  "hash": "8c2f72a5583ce4b3",
+  "ms": 4064,
+  "text": "What do you remember about the scouts and their report? Let's find out."
+ },
+ "twelve-spies/recap": {
+  "src": "/audio/paths/the-exodus/twelve-spies--recap.mp3",
+  "hash": "48e81ab984b0d45d",
+  "ms": 9146,
+  "text": "Israel reaches the edge of the promised land. Twelve men go in to look. Ten come back afraid, and the whole people loses its nerve."
  },
  "twelve-spies/reflect": {
   "src": "/audio/paths/the-exodus/twelve-spies--reflect.mp3",
@@ -2021,11 +2243,17 @@
   "ms": 6300,
   "text": "Ten spies saw giants; two saw God. What makes the difference in what we see?"
  },
+ "twelve-spies/see-it": {
+  "src": "/audio/paths/the-exodus/twelve-spies--see-it.mp3",
+  "hash": "9aec5c48d119a86b",
+  "ms": 4898,
+  "text": "Kadesh, the oasis south of Canaan where the spies brought back their report."
+ },
  "twelve-spies/welcome": {
   "src": "/audio/paths/the-exodus/twelve-spies--welcome.mp3",
-  "hash": "6c295c05cec9fde9",
-  "ms": 13157,
-  "text": "Here we are at Kadesh, an oasis at the southern edge of the promised land. After all the miles from Egypt, the land God promised lies just ahead. Twelve men are about to go in and see what it is like."
+  "hash": "9b5d0b2d3675dde8",
+  "ms": 8166,
+  "text": "Everything since Egypt has been leading here. The land is close enough to see for themselves, and a few of them are about to."
  },
  "wilderness-years/bridge-after": {
   "src": "/audio/paths/the-exodus/wilderness-years--bridge-after.mp3",
@@ -2041,81 +2269,87 @@
  },
  "wilderness-years/explorerrecap": {
   "src": "/audio/paths/the-exodus/wilderness-years--explorerrecap.mp3",
-  "hash": "a6abbb48f10d7421",
-  "ms": 29460,
-  "text": "Korah challenged Moses and Aaron, and the ground opened. Then Aaron's dry staff budded, blossomed and grew almonds overnight, to show whom God had chosen. At Kadesh, Miriam died. When there was no water, God told Moses to speak to the rock, but Moses struck it twice in anger. Water gushed out, but Moses would not enter the land. When snakes bit the grumbling people, whoever looked at the bronze snake on a pole lived."
+  "hash": "faed1d0d9e3a1a73",
+  "ms": 16067,
+  "text": "A whole generation is passing. Miriam is gone, then Aaron, and Moses knows he won't lead them in. But there was water when they were thirsty, and healing for anyone who looked, and the children of these years are nearly ready to go on."
  },
  "wilderness-years/handoff": {
   "src": "/audio/paths/the-exodus/wilderness-years--handoff.mp3",
-  "hash": "76f881579b7c775f",
-  "ms": 6580,
-  "text": "Next, a king hires a famous seer to curse Israel, and the seer's donkey speaks."
+  "hash": "d3725f49021e95e8",
+  "ms": 7226,
+  "text": "The wandering is almost done. But the king of Moab has been watching, and he has sent for help."
  },
  "wilderness-years/lead-in-john-3-14": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-john-3-14.mp3",
-  "hash": "60310fff2328b2e5",
-  "ms": 11240,
-  "text": "Centuries later, a Pharisee named Nicodemus comes to Jesus at night. Jesus points him back to the bronze snake in the wilderness. Listen to John chapter 3, verse 14."
+  "hash": "218d97663350d7ce",
+  "ms": 10907,
+  "text": "Many centuries later, Jesus used this story to explain himself. John chapter 3, verse 14, sets the snake and the Son of Man side by side."
  },
  "wilderness-years/lead-in-num-16-48": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-16-48.mp3",
-  "hash": "b0a72f499fcd8ef3",
-  "ms": 13220,
-  "text": "Korah has led a rebellion against Moses and Aaron, and the ground has opened. Now the people blame Moses and Aaron, and a plague breaks out. Listen to Numbers chapter 16, verse 48."
+  "hash": "c1190bc04cba5c32",
+  "ms": 11566,
+  "text": "Aaron could have stayed out of the way. These were the people who had been blaming him. Numbers chapter 16, verse 48, says where he stood instead, and what came of it."
  },
  "wilderness-years/lead-in-num-17-8": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-17-8.mp3",
-  "hash": "a45170b552751bdc",
-  "ms": 12080,
-  "text": "To end the grumbling, God has each tribal leader's staff placed in the tent overnight, with Aaron's name on the staff for Levi. Listen to Numbers chapter 17, verse 8."
+  "hash": "5032e4c4c5e62bad",
+  "ms": 7791,
+  "text": "A staff is only a dry stick. In chapter 17, verse 8, see how much happens to Aaron's in one night."
  },
  "wilderness-years/lead-in-num-20-1": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-20-1.mp3",
-  "hash": "765b9eaa11072f8d",
-  "ms": 12400,
-  "text": "Near the end of the forty years, the whole people of Israel arrive in the Wilderness of Zin and stay at Kadesh. There, they lose someone. Listen to Numbers chapter 20, verse 1."
+  "hash": "2a427de286ce8e35",
+  "ms": 11127,
+  "text": "We've been to Kadesh before, on the day the scouts came back. Numbers chapter 20, verse 1, brings Israel here again, and records a loss in very few words."
  },
  "wilderness-years/lead-in-num-20-11": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-20-11.mp3",
-  "hash": "21d4bea761c981f7",
-  "ms": 11820,
-  "text": "Moses gathers the people before the rock. But instead of speaking to it as God said, he calls them rebels and raises his staff. Listen to Numbers chapter 20, verse 11."
+  "hash": "652ceea0e8792c3e",
+  "ms": 8446,
+  "text": "Moses has buried his sister, and now he has lost his temper. In verse 11, compare what he does with what he was told."
  },
  "wilderness-years/lead-in-num-20-12": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-20-12.mp3",
-  "hash": "a3d25fce8de00020",
-  "ms": 11860,
-  "text": "Water has gushed from the rock at Kadesh. But Moses did not do as God told him, and God has something to say to Moses and Aaron. Listen to Numbers chapter 20, verse 12."
+  "hash": "d9bf7ffac40518dc",
+  "ms": 6742,
+  "text": "The people get their water all the same. Verse 12 is for Moses and Aaron, and it must have been hard to hear."
  },
  "wilderness-years/lead-in-num-20-8": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-20-8.mp3",
-  "hash": "5a96804526832700",
-  "ms": 12060,
-  "text": "At Kadesh there is no water, and the people quarrel with Moses. Moses and Aaron fall facedown at the tent, and God gives them instructions. Listen to Numbers chapter 20, verse 8."
+  "hash": "0a358646267a1901",
+  "ms": 8586,
+  "text": "The next part turns on what God says here, so listen carefully. Numbers chapter 20, verse 8, tells Moses what to do with the rock."
  },
  "wilderness-years/lead-in-num-21-8": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-21-8.mp3",
-  "hash": "4e46ae7202a633f9",
-  "ms": 13260,
-  "text": "Going around Edom, the people grow impatient and complain about the food. Venomous snakes bite many of them. When they confess, God answers. Listen to Numbers chapter 21, verse 8."
+  "hash": "d190124bfc6e9242",
+  "ms": 11187,
+  "text": "We met this snake once already, a good many stops ago. Numbers chapter 21, verse 8, is its own place in the story, and it starts with God's instructions."
  },
  "wilderness-years/lead-in-num-21-9": {
   "src": "/audio/paths/the-exodus/wilderness-years--lead-in-num-21-9.mp3",
-  "hash": "d6bd5fddb6815ad8",
-  "ms": 9240,
-  "text": "God has told Moses to make a snake and put it on a pole. Moses obeys. Listen to Numbers chapter 21, verse 9."
+  "hash": "fbeb50b0082b2112",
+  "ms": 5199,
+  "text": "This time Moses does just as he is told. Verse 9 says how it turned out."
  },
  "wilderness-years/picture": {
   "src": "/audio/paths/the-exodus/wilderness-years--picture.mp3",
-  "hash": "8d9e33572bd5abe2",
-  "ms": 13100,
-  "text": "The sketch shows the wilderness years. A bronze snake stands on a pole beside the camp, and water gushes from the rock, as it did at Kadesh in the Wilderness of Zin, where Miriam died and was buried."
+  "hash": "17b08944e62d9303",
+  "ms": 17263,
+  "text": "On one side of the camp, a bronze snake is twisted around a tall pole, and a few people look up at it. On the other, water pours from the rock and is caught in jars. Moses stands between them with his staff, and a long line of people stretches away behind him."
  },
  "wilderness-years/quizintro": {
   "src": "/audio/paths/the-exodus/wilderness-years--quizintro.mp3",
-  "hash": "7d8bb8994a0878f4",
-  "ms": 2380,
-  "text": "Let's see what you remember from the wilderness."
+  "hash": "86df2531d2425945",
+  "ms": 3964,
+  "text": "A few questions now on Korah, and on Aaron's staff."
+ },
+ "wilderness-years/recap": {
+  "src": "/audio/paths/the-exodus/wilderness-years--recap.mp3",
+  "hash": "ae9c7fccf3c3b41e",
+  "ms": 10206,
+  "text": "The generation that refused the land wanders until it dies. There is rebellion, a rock struck in anger, and a bronze snake lifted up for healing."
  },
  "wilderness-years/reflect": {
   "src": "/audio/paths/the-exodus/wilderness-years--reflect.mp3",
@@ -2123,10 +2357,16 @@
   "ms": 5360,
   "text": "Jesus said he would be lifted up like the bronze snake. What do you think he meant?"
  },
+ "wilderness-years/see-it": {
+  "src": "/audio/paths/the-exodus/wilderness-years--see-it.mp3",
+  "hash": "3f4bf01c81233218",
+  "ms": 3943,
+  "text": "Kadesh, where Miriam died and Moses struck the rock."
+ },
  "wilderness-years/welcome": {
   "src": "/audio/paths/the-exodus/wilderness-years--welcome.mp3",
-  "hash": "760cc4278a337891",
-  "ms": 16740,
-  "text": "Let's walk into the long wilderness years. The generation that refused the promised land is wandering until it dies. There will be rebellion and grief, a rock struck in anger, and a strange bronze snake lifted up for healing."
+  "hash": "e07fe111438cd8d3",
+  "ms": 8186,
+  "text": "These are the years when Israel's children grew up in tents. Numbers tells us only a little about them, and most of it is trouble."
  }
 }
