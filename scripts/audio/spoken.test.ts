@@ -7,6 +7,12 @@ describe("spoken: page text for the narrator's ear", () => {
       "Mishnah, Pirkei Avot, chapter 1, mishnah 1.",
     );
   });
+  it("pauses at a verse line break set as a slash", () => {
+    expect(spoken("slew his son, / And half the seed")).toBe(
+      "slew his son, And half the seed",
+    );
+    expect(spoken("one by one / and")).toBe("one by one, and");
+  });
   it("says a papyrus's numeral as a number, a king's as an ordinal", () => {
     expect(
       spoken(

@@ -57,6 +57,9 @@ export function spoken(text) {
       // a distance the world paragraphs write short (narration-entity-
       // scripts): 30 km, 21 km (13 mi), 705 ft
       .replace(UNIT, (_, n, u) => `${n} ${(n === "1" ? UNIT_ONE : UNITS)[u]}`)
+      // a line break in quoted verse, set as a slash, is a pause (Owen's
+      // parable on the Abraham dive)
+      .replace(/,?\s+\/\s+(?=\w)/g, ", ")
       .replace(/\bJr\./g, "Junior")
       .replace(/\bSt\.? (?=[A-Z])/g, "Saint ")
       .replace(/\s+/g, " ")
