@@ -19,4 +19,9 @@ describe("a redrawn picture takes a new name (redrawn-art-new-name)", () => {
       refusal("A\tpublic/art/x-v2.webp\nD\tpublic/art/x.webp\n", "m"),
     ).toBeNull();
   });
+  it("also catches a type change", () => {
+    expect(changedInPlace("T\tpublic/art/x.webp\n")).toEqual([
+      "public/art/x.webp",
+    ]);
+  });
 });

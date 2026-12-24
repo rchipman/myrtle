@@ -19,7 +19,7 @@ export function changedInPlace(nameStatus) {
   return nameStatus
     .split("\n")
     .map((l) => l.split("\t"))
-    .filter(([s, f]) => s === "M" && IMAGE.test(f ?? ""))
+    .filter(([s, f]) => (s === "M" || s === "T") && IMAGE.test(f ?? ""))
     .map(([, f]) => f);
 }
 
@@ -38,7 +38,16 @@ export function refusal(nameStatus, message) {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const staged = execFileSync(
     "git",
-    ["diff", "--cached", "--name-status", "--no-renames", "--", "public/art"],
+    [
+      "-c",
+      "core.quotePath=false",
+      "diff",
+      "--cached",
+      "--name-status",
+      "--no-renames",
+      "--",
+      "public/art",
+    ],
     { encoding: "utf8" },
   );
   const out = refusal(staged, readFileSync(process.argv[2], "utf8"));
