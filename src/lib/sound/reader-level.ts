@@ -118,8 +118,9 @@ function route(el: HTMLMediaElement) {
         const w = wants.get(el);
         if (routed(el) || ctx.state !== "running" || !w || w.db <= 0) return;
         // asked without CORS, or a file from a host that sends none: as is
-        if (el.crossOrigin !== "anonymous" || !corsReading(el.currentSrc))
-          return;
+        // (currentSrc is empty until the file is picked: src says the same)
+        const src = el.currentSrc || el.src;
+        if (el.crossOrigin !== "anonymous" || !corsReading(src)) return;
         const node = ctx.createGain();
         ctx.createMediaElementSource(el).connect(node).connect(ctx.destination);
         nodes.set(el, node);

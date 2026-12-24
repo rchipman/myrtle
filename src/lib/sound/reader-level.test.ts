@@ -124,6 +124,14 @@ describe("reader-level", () => {
     expect(node.gain.value).toBeCloseTo(0.5 * fromDb(5.6), 5);
   });
 
+  it("routes a file set just before its play, before currentSrc is filled", async () => {
+    const el = element(ARMENTA, "anonymous");
+    (el as { currentSrc: string }).currentSrc = "";
+    levelReading(el, 5.6, 1);
+    await settle();
+    expect(routed(el)).toBe(true);
+  });
+
   it("never routes a file whose host sends no CORS: it plays as it is", async () => {
     const el = element(BOB, null);
     levelReading(el, 2.5, 1);
