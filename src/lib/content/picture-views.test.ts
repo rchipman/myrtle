@@ -53,10 +53,9 @@ describe("each view of a stop's opening hears the picture it shows", () => {
           wrong.push(
             `${s.id} ${view}: hears ${heard[0].picture ?? "the line"}`,
           );
-        // a stop with no picture part voiced is passed over until it is
-        // (path-narration-every-slide); one view voiced and not the other is
-        // the mismatch this guards
-        if (!heard.length && where.some(isPicture))
+        // every view that shows a picture hears one: a part unwritten or
+        // unvoiced is as much a gap as one for the other view
+        if (!heard.length)
           wrong.push(`${s.id} ${view}: hears nothing for ${shown}`);
       }
     }
