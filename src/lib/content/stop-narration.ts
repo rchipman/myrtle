@@ -383,6 +383,11 @@ export function stopScript({
     );
   // where a picture is told, the opening's short picture line gives way
   const opening = tell(picturesOn("where"));
+  // an opening whose only picture is its sketch shows none with AI art off,
+  // so its short picture line is said with AI art on only
+  // (narration-picture-both-views)
+  const lead = picturesOn("where");
+  const sketchOnly = lead.length > 0 && lead.every((p) => p.view === "ai");
 
   const placed = placeLeadIns(leadIns, ideas, seeRef);
   const leadInto = (step: string): NarrationPart[] =>
@@ -433,7 +438,12 @@ export function stopScript({
       // for them to choose (narration-options)
       ...(place === 0 && !side ? optionsLine : []),
       ...say("arcintro", { at: "opening" }),
-      ...(opening.length ? [] : say("picture", { at: "opening" })),
+      ...(opening.length
+        ? []
+        : say("picture", {
+            at: "opening",
+            ...(sketchOnly && { view: "ai" as const }),
+          })),
       // the opening paragraph as written, for every reader, lit as heard
       // (path-narration-opening-read)
       ...say("recap", { at: "opening" }),

@@ -10,7 +10,6 @@
   "stops": {
     "a-child-is-promised": {
       "welcome": "Welcome to the Christmas Story. Over thirteen stops we'll go from an old promise to a crowded little town, and on to what it all means. There is no manger yet, only a prophet with something to say.",
-      "picture": "Isaiah stands on a rooftop with a scroll in his hand, pointing toward a bright patch of sky. Smoke rises from the hills behind him, and in the street below, people stop and look up.",
       "leadIns": {
         "Isa 9:6": "Now the reason for the light. In verse 6, listen for the names, and remember that they belong to a newborn.",
         "Isa 9:2": "Isaiah chapter 9, verse 2, describes people who can't see where they are going. Notice that he speaks of the light as if it had already come."
@@ -18,11 +17,14 @@
       "quizIntro": "First, a few questions on Isaiah's promise.",
       "modeOffer": "You've heard the promise that this whole path is waiting for.",
       "explorerRecap": "Isaiah offers people in real trouble a birth, where they might have expected an army. Keep two things from this stop with you, the light and the throne of David. Both will come back, in the mouths of people who have waited a long time to see them.",
-      "handoff": "At the next stop we'll meet that king, and he is in no mood to ask God for anything."
+      "handoff": "At the next stop we'll meet that king, and he is in no mood to ask God for anything.",
+      "art": {
+        "/art/paths/sketch/a-child-is-promised.webp": "Here is Myrtle's own sketch for this stop. Isaiah stands on a rooftop with a scroll in his hand, pointing toward a bright patch of sky. Smoke rises from the hills behind him, and in the street below, people stop and look up. A prophet speaking hope into a dark time.",
+        "/art/paths/a-child-is-promised.webp": "The painting on this slide is The Prophet Isaiah, by Antonio Balestra, from the eighteenth century. Balestra was a painter from Verona, in northern Italy. The old prophet, white-bearded and hooded, turns to look up at a winged child who points to the sky, while his hand rests on a book. The promise comes from above, and Isaiah writes it down."
+      }
     },
     "immanuel-and-bethlehem": {
       "welcome": "Good to have you here for the second stop. We are still with the prophets, and Jerusalem is under threat.",
-      "picture": "In this sketch Isaiah has come out to meet the king, with a young boy holding his hand. King Ahaz stands across from them in a red cloak and a crown, his men close around him, and water runs from a channel at their feet.",
       "leadIns": {
         "Mic 5:2": "Micah speaks to the town itself, as if it could hear him. In Micah chapter 5, verse 2, listen for how small it is, and how far back its ruler's story goes.",
         "Isa 7:14": "Ahaz has just said no to a sign. Isaiah chapter 7, verse 14, is the answer he gets anyway, and the name is the heart of it.",
@@ -30,11 +32,14 @@
       },
       "quizIntro": "Now some questions on Ahaz and the sign he didn't want.",
       "explorerRecap": "Ahaz wanted soldiers, and he was given a name. The sign spoke to his own frightened days, and Matthew found that it still had something to say when Jesus was born. God with us is a promise for people who are afraid.",
-      "handoff": "Our next stop opens on an ordinary day of work for one old priest. It won't stay ordinary."
+      "handoff": "Our next stop opens on an ordinary day of work for one old priest. It won't stay ordinary.",
+      "art": {
+        "/art/paths/sketch/immanuel-and-bethlehem.webp": "This picture is one of Myrtle's own sketches. Isaiah has come out to meet the king, with a young boy holding his hand. King Ahaz stands across from them in a red cloak and a crown, his men close around him, and water runs from a channel at their feet. The frightened king is being offered a sign.",
+        "/art/paths/immanuel-and-bethlehem.webp": "The picture on this slide is Bethlehem, April sixth, 1839, a lithograph by David Roberts and Louis Haghe, from 1843. Roberts was a Scottish painter who toured Egypt and the Holy Land, and Haghe turned his drawings into prints. Pale stone houses crowd a ridge above a golden valley, and two men rest on a rocky path. This is the small town Micah named."
+      }
     },
     "a-silent-priest": {
       "welcome": "Hello, and welcome. Here the Christmas story moves into the Gospel of Luke, and into the temple in Jerusalem.",
-      "picture": "Smoke curls up from the golden altar, and a lampstand glows against the wall. Zechariah has a hand to his mouth, because someone in white is standing on the other side. Through the doorway you can see people outside in the sun.",
       "leadIns": {
         "Luke 1:8-11": "Let's go back to how that day began. Luke chapter 1, verses 8 to 11, takes us inside with Zechariah, while everyone else waits out in the court.",
         "Luke 1:13": "The angel's first words are meant to calm him. In Luke chapter 1, verse 13, the news is for Elizabeth too, and the child already has a name.",
@@ -42,11 +47,14 @@
       },
       "quizIntro": "Let's see what you remember from inside the temple.",
       "explorerRecap": "Zechariah had every reason to think the time for a child had passed. He finds it hard to believe good news even when an angel brings it, and the promise goes ahead all the same. He will have months of quiet to think it over.",
-      "handoff": "This time there will be no altar and no crowd, just a young woman and a greeting that troubles her."
+      "handoff": "This time there will be no altar and no crowd, just a young woman and a greeting that troubles her.",
+      "art": {
+        "/art/paths/sketch/a-silent-priest.webp": "Here is Myrtle's own sketch for this stop. Smoke curls up from the golden altar, and a lampstand glows against the wall. Zechariah has a hand to his mouth, because someone in white is standing on the other side. Through the doorway you can see people outside in the sun, waiting while the old priest is struck silent.",
+        "/art/paths/a-silent-priest.webp": "The fresco on this slide is The Angel Appears to Zacharias, by Domenico Ghirlandaio, painted between 1486 and 1490 in a chapel in Florence. Ghirlandaio ran a busy Florentine workshop, and the young Michelangelo trained there. At a golden altar under a great arch, an angel in a golden robe reaches toward the old priest, while rows of Florentines in red stand by. Heaven breaks into an ordinary day of temple duty."
+      }
     },
     "let-it-be": {
       "welcome": "Welcome to Nazareth. We've left the great temple behind for a small town up in Galilee, and this stop belongs to Mary.",
-      "picture": "Mary sits on the step of a stone house, a water jar beside her, one hand raised in surprise. Gabriel stands across the yard in white, holding out his hand to her, and the hills climb behind them.",
       "leadIns": {
         "Luke 1:26": "One verse gives us the month, the messenger and the town. It is Luke chapter 1, verse 26.",
         "Luke 1:30-31": "Mary is wondering what this greeting could mean. Gabriel answers her in Luke chapter 1, verses 30 and 31, and he calls her by name.",
@@ -54,55 +62,70 @@
       },
       "quizIntro": "Time for some questions on Gabriel's visit to Mary.",
       "explorerRecap": "Mary is told something she can't fully understand. She is honest enough to ask about it, and brave enough to agree. Nobody in Nazareth knows yet, but there is one person who might believe her.",
-      "handoff": "The next house we visit has two unborn children in it, and one of them is about to kick."
+      "handoff": "The next house we visit has two unborn children in it, and one of them is about to kick.",
+      "art": {
+        "/art/paths/sketch/let-it-be.webp": "This picture is one of Myrtle's own sketches. Mary sits on the step of a stone house, a water jar beside her, one hand raised in surprise. Gabriel stands across the yard in white, holding out his hand to her, and the hills climb behind them. A young woman in an ordinary village, about to say yes.",
+        "/art/chapters/luke-1.webp": "The painting on this slide is The Annunciation, made in 1898 by Henry Ossawa Tanner. Tanner was an African American painter from Pennsylvania who studied with Thomas Eakins and made his career in Paris. Mary sits on the edge of her bed in a plain room, hands folded, looking up at a tall column of golden light. There is no winged figure, only the light, and her quiet face as she listens."
+      }
     },
     "two-mothers-and-a-song": {
       "welcome": "Glad you're here. Mary has been traveling, and at this stop she reaches the one house where she won't have to explain herself.",
-      "picture": "The two women hold each other by the arms in the courtyard, Mary in a blue cloak and Elizabeth in red. An old man stands watching from the doorway behind them. He may be Zechariah, who still can't say a word.",
       "leadIns": {
         "Luke 1:42": "Mary has only said hello. Luke chapter 1, verse 42, is Elizabeth's reply, and she doesn't say it quietly.",
         "Luke 1:52-53": "This is the middle of Mary's song. In verses 52 and 53, count how many people change places."
       },
       "quizIntro": "Here are some questions on the visit and the song.",
       "explorerRecap": "Neither of these women has any power in the world, and yet they are the first to celebrate. Mary sings as if the great change has already happened, though her child isn't born yet. That is how sure she is of the one who promised.",
-      "handoff": "There is a baby to be named at our next stop, and the family thinks it has already been decided."
+      "handoff": "There is a baby to be named at our next stop, and the family thinks it has already been decided.",
+      "art": {
+        "/art/paths/sketch/two-mothers-and-a-song.webp": "Here is Myrtle's own sketch for this stop. The two women hold each other by the arms in a courtyard, Mary in a blue cloak and Elizabeth in red. An old man watches from the doorway behind them, perhaps Zechariah, who still can't say a word. Two mothers meet, and joy comes before the song.",
+        "/art/paths/two-mothers-and-a-song.webp": "The painting on this slide is The Visitation, by Domenico Ghirlandaio, from 1491. Mary, in a deep blue cloak, bends down to embrace the older Elizabeth, who kneels and looks up into her face. Both wear golden haloes, and through the arch behind them a hill town rises against the mountains. The older woman honors the younger one, just as this stop tells it."
+      }
     },
     "his-name-is-john": {
       "welcome": "Welcome in. You're joining a family party in the hill country, with a new baby and a small argument about his name.",
-      "picture": "Friends and family crowd around as a woman holds the newborn. Old Zechariah sits on a stool with the writing tablet on his knees, his face lifted and his hands open. It looks like the moment his words come back.",
       "leadIns": {
         "Luke 1:63-64": "Everyone is watching the old man's hand. Luke chapter 1, verses 63 and 64, tells us what he writes, and what he does with his first breath of speech.",
         "Luke 1:78-79": "His song ends by looking toward the morning. As you hear verses 78 and 79, think back to Isaiah, and the people walking in the dark."
       },
       "quizIntro": "A few questions now, on the day the baby got his name.",
       "explorerRecap": "Zechariah went into his silence with a doubt, and he comes out of it with a song. The naming is a small act of trust: he writes what the angel told him, whatever the family expected. His son's work will be to get people ready for someone else.",
-      "handoff": "Joseph is about to have the worst news of his life, and then a night that changes how he sees it."
+      "handoff": "Joseph is about to have the worst news of his life, and then a night that changes how he sees it.",
+      "art": {
+        "/art/paths/sketch/his-name-is-john.webp": "This picture is one of Myrtle's own sketches. Friends and family crowd around as a woman holds the newborn. Old Zechariah sits on a stool with the writing tablet on his knees, his face lifted and his hands open. It looks like the moment his voice comes back, and his first words are praise.",
+        "/art/paths/his-name-is-john.webp": "The painting on this slide is The Birth and Naming of Saint John the Baptist, by Sano di Pietro, from around 1450 to 1460. Sano di Pietro was a painter of Siena, in Tuscany. Elizabeth rests in a curtained bed, while below her the old priest writes on a small tablet. Nearby a woman holds the swaddled baby, and another brings a basin. The name is written before it is spoken."
+      }
     },
     "josephs-dream": {
       "welcome": "Hello again. This is the seventh stop, and we change storytellers here. Matthew has the story now, and he keeps close to Joseph.",
-      "picture": "Joseph lies asleep on a rooftop mat under the stars, his tools set down beside him. An angel stands over him in a ring of light, one hand raised, and the town is dark below.",
       "leadIns": {
         "Matt 1:21": "The angel has told Joseph not to be afraid. In Matthew chapter 1, verse 21, he is given a job to do, and the reason for the name comes with it.",
         "Matt 1:24": "Joseph never speaks in this story. Verse 24 tells us what he does when morning comes."
       },
       "quizIntro": "What stayed with you from Joseph's night? Here are some questions.",
       "explorerRecap": "Joseph was already trying to be kind before the angel came. The dream asks more of him: to stay, and to call this child his own. He gives Mary a home and Jesus a family line, and we never hear him say a thing about it.",
-      "handoff": "From one man's quiet night, we go out to the roads, where everyone has been told to travel."
+      "handoff": "From one man's quiet night, we go out to the roads, where everyone has been told to travel.",
+      "art": {
+        "/art/paths/sketch/josephs-dream.webp": "Here is Myrtle's own sketch for this stop. Joseph lies asleep on a rooftop mat under the stars, his tools set down beside him. An angel stands over him in a ring of light, one hand raised, and the town is dark below. A working man, given a hard choice, hears God in his sleep.",
+        "/art/chapters/matt-1.webp": "The painting on this slide is The Dream of Saint Joseph, by Georges de La Tour, from around 1640. La Tour worked in Lorraine, in France, and is known for quiet scenes lit by a single candle. Here an old Joseph sleeps in his chair, a book on his lap, while a young angel lit by the flame lifts one hand and reaches toward him with the other. The message comes in the dark."
+      }
     },
     "no-room": {
       "welcome": "You've arrived at the night itself. We're in Luke's Gospel again, and Joseph and Mary have a long road behind them.",
-      "picture": "Lamplight fills a room where animals are kept. Mary sits in the straw with her newborn, and Joseph stands by the manger holding a small flame. Up the steps the house is packed with people, and a starry sky shows through the open door.",
       "leadIns": {
         "Luke 2:4": "The place matters because of an old family tie. In Luke chapter 2, verse 4, listen for the name of the king whose town this is.",
         "Luke 2:7": "Luke tells the birth in a single verse, with no angels in it and no crowd. Here is Luke chapter 2, verse 7."
       },
       "quizIntro": "Before we leave Bethlehem, some questions on the journey and the birth.",
       "explorerRecap": "The emperor counts his people and never hears about this birth. The child promised a throne has a feeding trough for a bed, and his mother does what any mother would, wrapping him up warm. Luke doesn't explain it. He lets us look.",
-      "handoff": "We won't have to go far. The news is about to reach people who were awake and working."
+      "handoff": "We won't have to go far. The news is about to reach people who were awake and working.",
+      "art": {
+        "/art/paths/sketch/no-room.webp": "This picture is one of Myrtle's own sketches. Lamplight fills a room where animals are kept. Mary sits in the straw with her newborn, and Joseph stands by the manger holding a small flame. Up the steps the house is packed with people, and a starry sky shows through the open door. The crowded town leaves only this lower room.",
+        "/art/paths/no-room.webp": "The painting on this slide is The Census at Bethlehem, made in 1566 by Pieter Bruegel the Elder. Bruegel was a Flemish painter known for busy village scenes full of ordinary people. Here Bethlehem is a snowy Flemish village. A woman in a blue cloak rides a donkey past loaded wagons, while a crowd presses at an inn door to be counted. Mary arrives unnoticed among everyone else."
+      }
     },
     "shepherds-and-angels": {
       "welcome": "Welcome. It is still the same night, and we're just outside the town, in the open, with the sheep.",
-      "picture": "Three shepherds, one of them holding a lamb, stand among their sheep as the clouds break open with light. The sky above them is crowded with angels. Far across the valley, one small light glows at the edge of the town.",
       "leadIns": {
         "Luke 2:14": "One angel is suddenly a multitude. Verse 14 is their song, and it takes in heaven and earth together.",
         "Luke 2:10-11": "These people are badly frightened. In Luke chapter 2, verses 10 and 11, notice who the angel says the news is for, and when it happened.",
@@ -110,22 +133,28 @@
       },
       "quizIntro": "Let's look back at that night in the fields with a few questions.",
       "explorerRecap": "The greatest news in Luke's story goes first to the night shift. The shepherds go and see for themselves, and then they tell everyone. Mary holds on to it quietly. There is room in this story for both.",
-      "handoff": "Two people in the city have been watching for this child for a very long time."
+      "handoff": "Two people in the city have been watching for this child for a very long time.",
+      "art": {
+        "/art/paths/sketch/shepherds-and-angels.webp": "Here is Myrtle's own sketch for this stop. Three shepherds, one of them holding a lamb, stand among their sheep as the clouds break open with light. The sky above them is crowded with angels. Far across the valley, one small light glows at the edge of the town, where the child lies.",
+        "/art/chapters/luke-2.webp": "The painting on this slide is Angels Announcing the Birth of Christ to the Shepherds, made in 1639 by Govert Flinck. Flinck was a Dutch painter who trained with Rembrandt in Amsterdam. Angels pour out of a burst of light in the night sky, while on the dark hillside below shepherds shrink back among their cattle, sheep and a dog. Glory breaks into the plainest of places."
+      }
     },
     "simeon-and-anna": {
       "welcome": "Good to have you with us at the tenth stop. The baby is only a few weeks old, and his parents have brought him to Jerusalem.",
-      "picture": "Simeon, white-bearded, holds the baby close and lifts his eyes. Mary and Joseph stand beside him, Joseph with a small cage of birds for the offering. Anna leans in from the right, her hands stretched out toward the child.",
       "leadIns": {
         "Luke 2:30-32": "Simeon is speaking to God, with the child in his arms. In Luke chapter 2, verses 30 to 32, listen for how wide he says this light will shine.",
         "Luke 2:38": "Then Anna walks up, at just the right moment. Verse 38 tells us who she wants to share this with."
       },
       "quizIntro": "Your turn: a few questions on two people who waited.",
       "explorerRecap": "Simeon and Anna have spent years hoping, and when the day comes they recognize a baby in the arms of a poor couple. Simeon's joy is honest too. He tells Mary that this will hurt. The light has come, and not everyone will welcome it.",
-      "handoff": "Simeon said this light would reach the nations, and some of them are already on the road."
+      "handoff": "Simeon said this light would reach the nations, and some of them are already on the road.",
+      "art": {
+        "/art/paths/sketch/simeon-and-anna.webp": "This picture is one of Myrtle's own sketches. Simeon, white-bearded, holds the baby close and lifts his eyes. Mary and Joseph stand beside him, Joseph with a small cage of birds for the offering. Anna leans in from the right, her hands stretched out toward the child. Two faithful old people see what they have waited for.",
+        "/art/paths/simeon-and-anna.webp": "The painting on this slide is Simeon and Anna in the Temple, by Rembrandt, from around 1627. Rembrandt van Rijn worked in Leiden and then Amsterdam, and is known for the way he used light and shadow. In a shaft of light, the old man kneels with the baby in his arms, Anna stands behind him with both hands raised, and Mary and Joseph kneel close by. Long waiting turns to thanks."
+      }
     },
     "wise-men-and-a-star": {
       "welcome": "Welcome back to Matthew's Gospel. There are strangers in Jerusalem, and they've asked the wrong king a very awkward question.",
-      "picture": "A bright star hangs right over the roof of a plain house. Mary sits in the doorway with the child on her lap, and three men in rich robes kneel in front of her, holding out their gifts. Their camels wait in the yard.",
       "leadIns": {
         "Matt 2:1": "They came to this city first, which makes sense if you're looking for a king. Matthew chapter 2, verse 1, sets the time and the place.",
         "Matt 2:2": "Here is the question that upset a city. In Matthew chapter 2, verse 2, the visitors say what they saw, and what they have come to do.",
@@ -133,11 +162,14 @@
       },
       "quizIntro": "Some questions next, on the Magi and King Herod.",
       "explorerRecap": "The people with the scrolls knew where to look, and Matthew doesn't say that any of them went. The ones who went were foreigners with a star and a question. They came looking for a king, found a small child in a house, and knelt down anyway.",
-      "handoff": "The next journey starts in the middle of the night, with no time to wait for morning."
+      "handoff": "The next journey starts in the middle of the night, with no time to wait for morning.",
+      "art": {
+        "/art/paths/sketch/wise-men-and-a-star.webp": "Here is Myrtle's own sketch for this stop. A bright star hangs right over the roof of a plain house. Mary sits in the doorway with the child on her lap, and three men in rich robes kneel in front of her, holding out their gifts. Their camels wait in the yard. Strangers from far away come to worship.",
+        "/art/paths/wise-men-and-a-star.webp": "The painting on this slide is The Journey of the Magi, by James Tissot, from around 1894. Tissot was a French painter who travelled in the Holy Land and spent his later years painting the life of Christ. Three riders in yellow cloaks lead a long caravan of camels down a bare, winding valley. These strangers have come a long way to find the child."
+      }
     },
     "egypt-then-nazareth": {
       "welcome": "This is the twelfth stop, and there is danger in it. A powerful man is frightened of a little child.",
-      "picture": "The road runs on through bare hills under the stars. Mary rides a donkey with the child held close, and Joseph walks in front, leading it by the rope. Far behind them there are palm trees and a strip of green by the water.",
       "leadIns": {
         "Matt 2:14": "Here is that night journey once more, just the one verse, Matthew chapter 2, verse 14. Joseph is told to go, and he goes.",
         "Matt 2:14-15": "Now hear where Matthew puts that line. In Matthew chapter 2, verses 14 and 15, it comes at the very end.",
@@ -145,11 +177,14 @@
       },
       "quizIntro": "When you're ready, some questions on the escape to Egypt.",
       "explorerRecap": "This is a hard part of Christmas, and Matthew doesn't leave it out. There are mothers in Bethlehem who lose their sons, and a family that has to run. He sets it beside Israel's own long story, where God stayed with his people in Egypt and brought them home.",
-      "handoff": "Our last stop has no road in it at all, only the oldest beginning there is."
+      "handoff": "Our last stop has no road in it at all, only the oldest beginning there is.",
+      "art": {
+        "/art/paths/sketch/egypt-then-nazareth.webp": "This picture is one of Myrtle's own sketches. The road runs on through bare hills under the stars. Mary rides a donkey with the child held close, and Joseph walks in front, leading it by the rope. Far behind them there are palm trees and a strip of green by the water. A family on the run, as Israel once was.",
+        "/art/paths/egypt-then-nazareth.webp": "The fresco on this slide is The Flight into Egypt, by Giotto, from around 1305, in the Scrovegni Chapel in Padua. Giotto was a Florentine painter, and his frescoes cover the walls of this chapel. Mary rides a grey donkey with the child in her arms. Joseph walks ahead, a young man leads the way, and an angel above points them on through the rocky hills."
+      }
     },
     "the-word-became-flesh": {
       "welcome": "Welcome to the last stop of the Christmas Story. We've heard what happened that night. Now John's Gospel tells us who it happened to.",
-      "picture": "We are looking down on a sleeping town, with olive trees around it and dawn just starting at the edge of the sky. The only bright spot is a small cave, where Mary and Joseph bend over the child.",
       "leadIns": {
         "John 1:14": "Everything so far has been far away and very large. Verse 14 brings it down to our street.",
         "John 1:1": "John chapter 1, verse 1, opens with the same three words as the book of Genesis. Listen for how many times he says the Word.",
@@ -157,7 +192,11 @@
       },
       "quizIntro": "One last set of questions, on how John begins.",
       "explorerRecap": "Luke gave us a manger and Matthew gave us a star. John gives us the reason they matter to Christians: the one who made the world came to live in it, as one of us. The baby and the beginning belong to the same story.",
-      "handoff": "That is the whole Christmas story. Scholars, the path test is waiting; Explorers, your passport is full and ready to admire."
+      "handoff": "That is the whole Christmas story. Scholars, the path test is waiting; Explorers, your passport is full and ready to admire.",
+      "art": {
+        "/art/paths/sketch/the-word-became-flesh.webp": "Here is Myrtle's own sketch for this stop. We are looking down on a sleeping town, with olive trees around it and dawn just starting at the edge of the sky. The only bright spot is a small cave, where Mary and Joseph bend over the child. The Word has come to live among us in one small, lit place.",
+        "/art/chapters/john-1.webp": "The picture on this slide is a manuscript: Papyrus sixty-six, one of the oldest copies of John's Gospel, written around the year two hundred and now kept in Geneva. A thick stack of brown papyrus leaves, ragged at the edges, lies on a black ground, its top page closely written in Greek capitals. These are among the earliest surviving pages of the Gospel this stop is reading."
+      }
     }
   }
 }

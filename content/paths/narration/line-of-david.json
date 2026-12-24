@@ -19,7 +19,6 @@
   "stops": {
     "obed-is-born": {
       "welcome": "Welcome to the Line of David. Over thirteen stops we'll follow one family, from a newborn in a farming town to the last page of the Bible. It begins quietly, with a grandmother and a baby.",
-      "picture": "Naomi sits on a bench outside a stone house, with the baby in her lap and Ruth close beside her. The neighbor women have gathered round, and sheaves of grain lean against the wall.",
       "leadIns": {
         "Ruth 4:17": "This is the town where our road starts, so hear its naming day once more. Ruth chapter 4, verse 17, covers three generations in two short sentences.",
         "Ruth 4:14-15": "Naomi once told the women of this town that she had come home empty. Ruth chapter 4, verses 14 and 15, is what they say to her now. Listen for how they speak of Ruth.",
@@ -30,11 +29,14 @@
       "quizIntro": "Let's see what you remember about Naomi and the baby.",
       "modeOffer": "You've heard how Naomi's empty hands were filled, and met the baby this whole path grows from.",
       "explorerRecap": "So this family's story starts with loss, and with a foreign woman who would not leave. The people at the gate could not have known they were blessing the great-grandmother of a king. Keep Bethlehem in mind, too. This path will come back to it.",
-      "handoff": "When we return to Bethlehem, Obed's son is an old man, and a prophet is on his way with a horn of oil."
+      "handoff": "When we return to Bethlehem, Obed's son is an old man, and a prophet is on his way with a horn of oil.",
+      "art": {
+        "/art/paths/sketch/obed-is-born.webp": "Here is Myrtle's own sketch for this stop. Naomi sits on a bench outside a stone house, with the baby in her lap and Ruth close beside her. The neighbor women have gathered round, one pointing to the child, and sheaves of grain lean against the wall. This baby is Obed, the first link in the line to David.",
+        "/art/paths/obed-is-born.webp": "The painting on this slide is Boaz Assumes the Legacy of Elimelech, by Jan Victors, from about 1651 to 1653. Victors was a Dutch painter in Amsterdam who painted many scenes from the Old Testament. At the city gate, Boaz in a purple robe and turban sits among the elders while a kinsman in blue hands over his shoe. Ruth stands at the right in a red gown. The deal at the gate makes the marriage that gives Naomi a grandson."
+      }
     },
     "jesses-youngest": {
       "welcome": "Here is the second stop on David's line. We meet David himself this time, though at first nobody thinks to mention him.",
-      "picture": "Old Samuel tips a horn of oil over a boy who kneels with his shepherd's staff, his sheep close behind him. Off to one side stand Jesse and the older brothers, watching.",
       "leadIns": {
         "1 Sam 16:13": "Before any cave or crown, there was this house in Bethlehem. Here is First Samuel chapter 16, verse 13, once more. Notice how soon Samuel is on the road again.",
         "1Sam 16:7": "The eldest son is standing right there, and Samuel has all but made up his mind. God's reply, in First Samuel chapter 16, verse 7, sets two ways of seeing side by side.",
@@ -46,11 +48,14 @@
       },
       "quizIntro": "Now for some questions about Samuel's visit to Jesse.",
       "explorerRecap": "David is chosen long before he is crowned. The oil marks him for a throne, but another man is still sitting on it, and David will not take it by force. He waits for God to give what God has promised.",
-      "handoff": "The waiting ends at our next stop, in a hill town called Hebron."
+      "handoff": "The waiting ends at our next stop, in a hill town called Hebron.",
+      "art": {
+        "/art/paths/sketch/jesses-youngest.webp": "This picture is one of Myrtle's own sketches. Old Samuel tips a horn of oil over a boy who kneels with his shepherd's staff, his sheep close behind him. Off to one side stand Jesse and the older brothers, watching. The youngest, left out with the flock, is the one God chose.",
+        "/art/paths/jesses-youngest.webp": "The painting on this slide is The Anointing of David by Samuel, by Félix-Joseph Barrias, from 1842. Barrias was a French painter who won the Prix de Rome, the leading prize for young artists in France. Samuel in a white robe raises his horn of oil over the boy David, who bows his head in a green kilt. Jesse sits at the left, and the older sons look on. The least likely son is the one anointed."
+      }
     },
     "king-of-all-israel": {
       "welcome": "The shepherd boy is a grown man now, and the crown is close. This stop has two cities in it, first Hebron and then Jerusalem.",
-      "picture": "David dances with his arms in the air, a red cloak left lying on the road. Behind him, men in white carry the golden ark on poles, and people play and clap all the way up to the city gate.",
       "leadIns": {
         "2 Sam 5:3": "Go back to Hebron for a moment, before Jerusalem was his. In Second Samuel chapter 5, verse 3, notice what the king and the elders do before anyone pours the oil.",
         "2Sam 5:2": "The northern tribes give David their reasons in Second Samuel chapter 5, verse 2. The last of them is something God had said about a shepherd.",
@@ -61,7 +66,11 @@
       },
       "quizIntro": "How well do you know David's road to the crown? Here are a few questions.",
       "explorerRecap": "David started with one tribe and waited for the rest to come to him. Now there is one king and one capital, with the ark of God inside it. The shepherd has a whole people to look after.",
-      "handoff": "Next, a prophet tells the king yes, and by the next day he has to come back with a different answer."
+      "handoff": "Next, a prophet tells the king yes, and by the next day he has to come back with a different answer.",
+      "art": {
+        "/art/paths/sketch/king-after-gods-heart.webp": "Here is one of Myrtle's own sketches. David dances with his arms in the air, a red cloak left lying on the road. Behind him, men in white carry the golden ark on poles, and people play harps and drums and clap all the way up to the city gate. The ark is coming up to the City of David.",
+        "/art/paths/king-of-all-israel.webp": "The picture on this slide is David as King of Israel, an engraving from 1575, from a printed book about David's life. David sits crowned and enthroned in armour, and a kneeling man holds out the keys of the city to him. Soldiers stand guard behind, a mother holds her child, and troops march past a town in the distance. The tribes come and hand him the kingdom."
+      }
     },
     "a-house-forever": {
       "welcome": "This stop is the heart of the path. Everything that follows, king after king, leans on one promise God makes here.",
@@ -80,7 +89,6 @@
     },
     "solomon-on-the-throne": {
       "welcome": "God has promised David a son on his throne, but David has several sons. At this stop one of them is chosen, and there isn't much time.",
-      "picture": "Solomon stands on a platform in a purple robe, his arms spread wide, on the day the temple is dedicated. Priests climb toward a doorway full of bright cloud, and people kneel all around. When this stop begins, that day is still years away.",
       "leadIns": {
         "1 Kgs 1:39": "So the oil was poured here, by the water below the city. As First Kings chapter 1, verse 39, comes round again, notice where Zadok fetched that oil from.",
         "1Kgs 1:5": "Adonijah doesn't wait to be asked. In First Kings chapter 1, verse 5, listen for who it is that says he will be king.",
@@ -92,11 +100,14 @@
       },
       "quizIntro": "Time for some questions on how Solomon became king.",
       "explorerRecap": "Solomon has the throne, and the temple stands, so two of David's great hopes have come true. But God's words to the new king had an if in them. Hold on to that as he grows older.",
-      "handoff": "The next stop opens with Solomon grown old, and before long a whole crowd is walking away from his son."
+      "handoff": "The next stop opens with Solomon grown old, and before long a whole crowd is walking away from his son.",
+      "art": {
+        "/art/paths/sketch/wisdom-and-a-temple.webp": "This stop's picture is one of Myrtle's own sketches. Solomon stands on a platform in a purple robe, his arms spread wide, on the day the temple is dedicated. Priests climb toward a doorway full of bright cloud, people kneel all around, and a great basin rests on bronze oxen. When this stop begins, that day is still years away.",
+        "/art/paths/solomon-on-the-throne.webp": "The picture on this slide is Solomon Anointed King, an engraving by Frans Floris, from the sixteenth century. Floris was a painter in Antwerp who had studied in Italy and led one of the busiest workshops of his day. Young Solomon kneels as an old man pours oil from a horn over his head, beside David's mule. Trumpeters blow their horns and the crowd raises its arms: David has kept his word."
+      }
     },
     "a-lamp-in-jerusalem": {
       "welcome": "Here the kingdom David built breaks in two. All the way through, keep an eye out for one small lamp.",
-      "picture": "Look for the clay lamp burning at King Rehoboam's feet. He stands stiffly above it in a red robe, while the men of the north turn away, and one of them shakes a fist. Behind the crowd, their tents are pitched below the hills.",
       "leadIns": {
         "1 Kgs 12:16": "First Kings remembers that day at Shechem in nearly the same words. As you hear chapter 12, verse 16, notice that the crowd turns its back on Jesse as well as David.",
         "1Kgs 11:4": "First Kings chapter 11, verse 4, measures Solomon against one other person. Listen for the name.",
@@ -108,11 +119,14 @@
       },
       "quizIntro": "Here's a short quiz on Solomon's last years.",
       "explorerRecap": "The promise has held, but only just. Ten tribes are gone, and so is the temple's gold, and David's grandson has a small kingdom left to rule. That is the lamp in Jerusalem: little, and still lit.",
-      "handoff": "The next danger comes from inside the palace, and someone will have to hide a baby."
+      "handoff": "The next danger comes from inside the palace, and someone will have to hide a baby.",
+      "art": {
+        "/art/paths/sketch/a-lamp-in-jerusalem.webp": "Here is Myrtle's own sketch for this stop. Look for the clay lamp burning at King Rehoboam's feet. He stands stiffly above it in a red robe, while the men of the north turn away, and one of them shakes a fist. Behind the crowd, their tents are pitched below the hills. Only the lamp of David's house stays lit.",
+        "/art/paths/a-lamp-in-jerusalem.webp": "The picture on this slide is Ahijah Tears His Cloak for Jeroboam, an engraving by Jan Luyken, from about 1712. Luyken was a Dutch poet and engraver in Amsterdam who made thousands of illustrations for books, the Bible among them. The long-bearded prophet holds out pieces of a torn cloak to young Jeroboam, a sword at his side, in a garden with mountains behind. Ten pieces mean ten tribes torn away."
+      }
     },
     "joash-hidden-in-the-temple": {
       "welcome": "Everything in this stop depends on one small boy, and on a few people who can keep a secret.",
-      "picture": "Jehoiada the priest lowers a crown onto a boy's head in the temple court. The child holds an open scroll, guards with spears stand all around him, and the people are clapping.",
       "leadIns": {
         "2 Kgs 11:12": "Stand in the temple courts for a moment, among the guards. Here is Second Kings chapter 11, verse 12, again. Listen for what the boy is given along with his crown.",
         "2Kgs 11:12": "Six years lie between that verse and this one. In verse 12, the secret comes out into the daylight.",
@@ -124,11 +138,14 @@
       },
       "quizIntro": "Let's go over what happened to Athaliah and Joash.",
       "explorerRecap": "David's whole line came down to one child, and an aunt and a priest kept him safe. He was rescued, though he did not stay faithful. As Chronicles tells it, what kept this family going was God's covenant with David, not the goodness of its kings.",
-      "handoff": "At the next stop, Isaiah looks at a tree stump and sees a king."
+      "handoff": "At the next stop, Isaiah looks at a tree stump and sees a king.",
+      "art": {
+        "/art/paths/sketch/joash-hidden-in-the-temple.webp": "This picture is one of Myrtle's own sketches. Jehoiada the priest lowers a crown onto a boy's head in the temple court. The child holds an open scroll, guards with spears and shields stand all around him, and the people are clapping. The one child left of David's line is king.",
+        "/art/paths/joash-hidden-in-the-temple.webp": "The picture on this slide is Athaliah Tears Her Clothes before the High Priest, a woodcut from the sixteenth century. Its maker is not known. In a pillared hall, the child king Joash sits crowned on his throne with the high priest beside him. Queen Athaliah lurches forward, tearing at her robes, and at the left a guard raises a sword. Her plot to end David's line has failed."
+      }
     },
     "a-shoot-from-the-stump": {
       "welcome": "More than a century has passed since the boy king was crowned. This time the danger comes from outside, and the hope comes from a prophet.",
-      "picture": "Isaiah stands on a flat rooftop with a scroll in one hand, pointing to where the sky is growing light. Smoke rises in the distance behind him, and in the street below, people stop to look up.",
       "leadIns": {
         "Isa 11:1": "Isaiah spoke in Jerusalem, but his poem looks back to Bethlehem, and to David's father. It opens with a stump, in Isaiah chapter 11, verse 1, and then something moves.",
         "Isa 11:6": "The poem leaves the poor and their judge, and goes out among the animals. In Isaiah chapter 11, verse 6, picture each pair as you hear it, and see who is leading them.",
@@ -139,11 +156,14 @@
       },
       "quizIntro": "Here are a few questions on Isaiah's poem.",
       "explorerRecap": "A stump looks like the end of a tree, but Isaiah saw life in the roots. Hezekiah was a good king, and the temple was open again. Still, the poem describes a peace that no king of his day could bring, and people went on waiting for it.",
-      "handoff": "Before Jerusalem falls, one more good king will hear an old book read aloud. The lamp is getting low."
+      "handoff": "Before Jerusalem falls, one more good king will hear an old book read aloud. The lamp is getting low.",
+      "art": {
+        "/art/paths/sketch/a-child-is-promised.webp": "Here is one of Myrtle's own sketches. Isaiah stands on a flat rooftop with a scroll in one hand, pointing to where the sky is growing light. Smoke rises in the distance behind him, and in the street below, people stop to look up. Even in dark days, the prophet points to a king to come.",
+        "/art/paths/a-shoot-from-the-stump.webp": "The picture on this slide is The Tree of Jesse, an engraving by Israhel van Meckenem, from about 1480 to 1500. Van Meckenem was a German goldsmith and engraver, one of the busiest printmakers of his century. Jesse lies asleep at the bottom, and from him grows a tangle of curling vines full of crowned kings, David with his harp among them. Mary and the child sit at the top. It is Isaiah's shoot from the stump of Jesse."
+      }
     },
     "the-lamp-burns-low": {
       "welcome": "This is the darkest stop on the path. It starts with a king who does his best, and it ends in a foreign city.",
-      "picture": "A long line of people walks away from Jerusalem, carrying bundles and holding children by the hand, with soldiers marching alongside. Behind them the walls are broken, and smoke climbs over the city.",
       "leadIns": {
         "2 Kgs 25:27": "We are in Babylon now, far from David's city. Listen to Second Kings chapter 25, verse 27, again. After thirty-seven years as a prisoner, Jehoiachin is still called king of Judah.",
         "2Chr 34:15": "Hilkiah makes his discovery in the middle of repair work. In Second Chronicles chapter 34, verse 15, he passes on the news, and the book with it.",
@@ -155,11 +175,14 @@
       },
       "quizIntro": "Some questions now, on Josiah and the book.",
       "explorerRecap": "The throne is empty and the temple is burned. The last we see of David's house is a man eating at another king's table. It isn't much, but the writer of Kings chose to finish there, with David's heir alive.",
-      "handoff": "The next stop goes home with the exiles, to a ruined temple and a governor from David's family."
+      "handoff": "The next stop goes home with the exiles, to a ruined temple and a governor from David's family.",
+      "art": {
+        "/art/paths/sketch/both-kingdoms-fall.webp": "This stop's picture is one of Myrtle's own sketches. A long line of people walks away from Jerusalem, carrying bundles and holding children by the hand, with soldiers in bronze helmets marching alongside. Behind them the walls are broken, and smoke climbs over the city and the temple. No son of David is left on the throne.",
+        "/art/paths/the-lamp-burns-low.webp": "This picture is not a painting but a photograph of a Babylonian clay tablet, from about 580 BC. It is a broken brown tablet, pressed with rows of tiny wedge-shaped signs and held up on a clear stand. It lists rations given out in Babylon, and among the names is Jehoiachin, king of Judah. The captive king is fed, and the lamp is not out."
+      }
     },
     "zerubbabel-the-signet": {
       "welcome": "The road turns back to Jerusalem. The governor here is one of David's own family, but he has no crown to wear.",
-      "picture": "Zerubbabel leans over a scroll and presses his signet ring into a lump of clay. The prophet Haggai stands talking beside him, and behind them builders raise the temple walls, block by block.",
       "leadIns": {
         "Hag 2:23": "Here, where the temple was going up, the message ends with one man's name. Haggai chapter 2, verse 23, comes straight after the falling thrones.",
         "Ezra 3:11": "The singers take turns, one group answering the other. Ezra chapter 3, verse 11, has the words of their song, and the noise that follows it.",
@@ -170,7 +193,11 @@
       },
       "quizIntro": "Let's have a quick quiz on the new foundation.",
       "explorerRecap": "Zerubbabel never wore a crown, and once the temple is built we lose sight of him. But beside a half-built temple he was told that God had chosen him. David's family had not been forgotten, and the hope for a king stayed open.",
-      "handoff": "Next, the silence is broken in a small town in the north, where a young woman has a visitor."
+      "handoff": "Next, the silence is broken in a small town in the north, where a young woman has a visitor.",
+      "art": {
+        "/art/paths/sketch/zerubbabel-the-signet.webp": "Here is Myrtle's own sketch for this stop. Zerubbabel leans over a scroll and presses his signet ring into a lump of red clay. The prophet Haggai stands talking beside him, and behind them builders on scaffolds raise the temple walls, block by block. The ring is a sign that God has not let go of David's line.",
+        "/art/paths/zerubbabel-the-signet.webp": "The picture on this slide is Haggai before Zerubbabel and Joshua, a woodcut after Lucas Cranach the Younger, made between 1534 and 1600. Cranach the Younger ran his family's workshop in Wittenberg, which made woodcuts for printed Bibles. The prophet in a long robe stands and speaks to the governor and the high priest, seated under a great tree, with unfinished walls beside them and the city behind. Haggai stirs them up to build."
+      }
     },
     "son-of-david-born": {
       "welcome": "With this stop we step into the New Testament. Rome rules the land now, and David's family are ordinary people again.",
@@ -188,7 +215,6 @@
     },
     "hosanna-to-the-son-of-david": {
       "welcome": "This stop brings Jesus to David's own city. He has been teaching and healing, and people are asking who he really is.",
-      "picture": "Jesus rides a donkey down the hillside, with the walls and the temple of Jerusalem ahead of him. A woman spreads a cloak on the road, and all around her people wave palm branches.",
       "leadIns": {
         "Matt 21:9": "Picture this road full from side to side. In Matthew chapter 21, verse 9, the shouting comes from the people ahead of Jesus and the people behind him.",
         "Matt 21:5": "Matthew pauses the story to quote a prophet. In Matthew chapter 21, verse 5, listen for what kind of king is coming.",
@@ -198,7 +224,11 @@
       },
       "quizIntro": "Before we go on, a few questions about the ride into the city.",
       "explorerRecap": "The crowds call Jesus the Son of David, and he lets them. Then he asks a question that makes the title larger: how can David's son also be David's Lord? Psalm 110 adds one thing more, a king who is a priest as well.",
-      "handoff": "One stop is left. It is on a small island, and there the whole family line is gathered into a single name."
+      "handoff": "One stop is left. It is on a small island, and there the whole family line is gathered into a single name.",
+      "art": {
+        "/art/paths/sketch/hosanna.webp": "This picture is one of Myrtle's own sketches. Jesus rides a donkey down the hillside, with the walls and the temple of Jerusalem ahead of him. A woman spreads a cloak on the road, and all around her people wave palm branches. The crowd is hailing the Son of David.",
+        "/art/paths/hosanna-to-the-son-of-david.webp": "The picture on this slide is Jesus' Entry into Jerusalem, an outline print for colouring, made by L. Prang and Company of Boston in 1892. Louis Prang's firm was known for its colour printing, and for making Christmas cards popular in America. In brown lines, Jesus rides a donkey while a man spreads his cloak before him. One figure waves a cloth overhead, and a woman lifts a child to see. The king comes into his city."
+      }
     },
     "the-root-of-david": {
       "welcome": "This is the last stop on David's line. You have come a long way from that doorstep in Bethlehem.",

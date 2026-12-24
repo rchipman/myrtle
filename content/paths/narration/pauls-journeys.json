@@ -19,7 +19,6 @@
   "stops": {
     "damascus-road-light": {
       "welcome": "Welcome to Paul's Journeys. Over twelve stops we'll travel with one man, on Roman roads and across the sea, all the way to Rome. When we first meet him he goes by the name of Saul, and he is no friend of the church.",
-      "picture": "Saul is down on the road, one arm raised against a blaze of light from the sky. The men with him stand back among the donkeys and camels, and the walls of Damascus are not far ahead.",
       "leadIns": {
         "Acts 9:3": "We heard this verse as the story opened. Here it is once more, Acts chapter 9, verse 3, this time for the place. Notice how close to the city he had come.",
         "Acts 9:3-5": "Now the moment itself. In Acts chapter 9, verses 3 to 5, Saul is asked a question, and he answers it with one of his own.",
@@ -32,22 +31,28 @@
       "quizIntro": "Let's see what stayed with you from the road.",
       "modeOffer": "Saul set out to make arrests, and he has ended up on the other side.",
       "explorerRecap": "Two books tell us about the same change. Acts shows it from the outside, with a light, a voice, and a frightened man sent to help. Galatians is Paul himself, looking back and saying that his message was given to him by Jesus. They agree on the surprise: the man who tried to destroy the church now speaks for it.",
-      "handoff": "Back in Tarsus, Saul drops out of sight for some years. Next, somebody remembers him."
+      "handoff": "Back in Tarsus, Saul drops out of sight for some years. Next, somebody remembers him.",
+      "art": {
+        "/art/paths/sketch/damascus-road-light.webp": "Here is Myrtle's own sketch for this stop. Saul is down on the road, one arm raised against a blaze of light from the sky. The men with him stand back among the donkeys and camels, and the walls of Damascus are not far ahead. The man who came to arrest believers is stopped in his tracks.",
+        "/art/paths/damascus-road-light.webp": "The painting on this slide is The Conversion on the Way to Damascus, by Caravaggio, from 1600 to 1601. Caravaggio worked in Rome and is known for strong light against deep darkness, and this picture still hangs in the Roman church it was made for. Saul lies on his back in the dust, eyes shut and arms flung up, his sword beside him, while a great horse looms above. Struck down, he is about to be turned around."
+      }
     },
     "barnabas-finds-saul": {
       "welcome": "Hello again. This stop takes us north into Syria, to a city where the church is about to try something new.",
-      "picture": "Barnabas and Saul stand side by side with open scrolls, teaching a ring of listeners, women and men, young and old. Behind them a street lined with columns runs off through Antioch, busy with porters and a loaded cart.",
       "leadIns": {
         "Acts 11:26": "Barnabas has gone to Tarsus to look for his man. Acts chapter 11, verse 26, brings the two of them back to this city, and ends with a name that is still in use.",
         "Acts 11:20-21": "The new step is taken by people whose names Acts never gives us. In chapter 11, verses 20 and 21, notice where they come from, and who they decide to talk to."
       },
       "quizIntro": "Time for some questions on Antioch and its new church.",
       "explorerRecap": "The church at Antioch wasn't planned in Jerusalem. It began with people driven from their homes who kept on talking about Jesus. Barnabas was glad when he saw it, and he didn't keep the work to himself. He went and found the man others had been afraid of, and by the end of this stop the two of them are trusted with a gift for Judea.",
-      "handoff": "So far, Saul has gone where other people took him. Next, he and Barnabas put out to sea, and the first of the long journeys begins."
+      "handoff": "So far, Saul has gone where other people took him. Next, he and Barnabas put out to sea, and the first of the long journeys begins.",
+      "art": {
+        "/art/paths/sketch/barnabas-finds-saul.webp": "This picture is one of Myrtle's own sketches. Barnabas and Saul stand side by side with open scrolls, teaching a ring of listeners, women and men, young and old. Behind them a street lined with columns runs off through Antioch, busy with porters and a loaded cart. It is the year they teach the church together.",
+        "/art/paths/barnabas-finds-saul.webp": "The picture on this slide is Barnabas Brings Paul to the Apostles, an engraving by Cornelis Bos, from his Life of Paul, made in 1546. Bos was an engraver who worked in Antwerp and is best known for his ornament prints. Barnabas puts an arm around Paul's shoulder to bring him to the apostles. Through the doorway, a man is let down a city wall in a basket. Barnabas vouches for Saul when others are afraid."
+      }
     },
     "cyprus-and-galatia": {
       "welcome": "Welcome aboard. It is around the year 46, and we have a long way to go, first over water and then up into the hills.",
-      "picture": "At Lystra, a man who had never walked is striding across the square toward Paul. Barnabas holds up both hands to stop what is coming, because a priest is leading out bulls hung with garlands.",
       "leadIns": {
         "Acts 14:8": "The trouble over the bulls began with one man, here in Lystra. Acts chapter 14, verse 8, introduces him. Notice how long he had been this way.",
         "Acts 13:2": "It starts while the church is at prayer. In Acts chapter 13, verse 2, the Spirit asks for two people by name.",
@@ -56,7 +61,11 @@
       },
       "quizIntro": "How well did you follow the first journey? Try these.",
       "explorerRecap": "The first journey sets a pattern. Paul goes to his own people first, and when some of them turn him away he speaks to anyone who will listen. In every place some believe and others are angry. Lystra shows how fast a crowd can change its mind, and Paul goes back there all the same.",
-      "handoff": "The news is good, but it raises a question. Next, the church has to decide what it will ask of all these new believers."
+      "handoff": "The news is good, but it raises a question. Next, the church has to decide what it will ask of all these new believers.",
+      "art": {
+        "/art/paths/sketch/cyprus-and-galatia.webp": "Here is one of Myrtle's own sketches. At Lystra, a man who had never walked is striding across the square toward Paul. Barnabas holds up both hands to stop what is coming, because a priest is leading out bulls hung with garlands. The crowd wants to worship the men who brought the healing.",
+        "/art/paths/cyprus-and-galatia.webp": "This is Paul Heals a Lame Man at Lystra, an engraving by Cornelis Bos, also from The Life of Paul, made in 1546. Paul points down at a man on the ground who is pushing himself up on a crutch, with Barnabas close behind. Out in the square, men lead oxen with wreaths on their horns, and a crowd raises its arms. The town is ready to offer sacrifices to them."
+      }
     },
     "the-question-at-jerusalem": {
       "welcome": "Come in and find a seat. At the heart of this stop is a meeting, held around the year 48, and what it decides will matter in every town Paul visits from now on.",
@@ -76,7 +85,6 @@
     },
     "come-over-to-macedonia": {
       "welcome": "Good to have you along. It is around the year 49, and before this stop is over, Paul will be in Europe, and in jail.",
-      "picture": "By the river outside Philippi, Paul sits with a scroll in his hand, talking with a few people on the grass. Lydia is the one in purple. Close by, women are rinsing cloth, and more of it hangs up to dry.",
       "leadIns": {
         "Acts 16:12": "The man in the vision asked for help in Macedonia, and here is where they went. Acts chapter 16, verse 12, tells us what sort of city it was.",
         "Acts 16:9": "Paul has come down to the coast at Troas, and he hasn't been able to go the way he planned. In Acts chapter 16, verse 9, he finds out where he is needed.",
@@ -85,7 +93,11 @@
       },
       "quizIntro": "See what you can recall from Philippi, by the river and behind bars.",
       "explorerRecap": "Think of the people Paul met in this one city: a cloth trader, a slave girl, a jailer. One meeting led to an open house, one to a beating, and one to a baptism in the middle of the night. Remember them. When Paul is in chains again, near the end of this path, he'll write to the church in Philippi.",
-      "handoff": "So they are on the road again. Three cities come next, and each one hears Paul in its own way."
+      "handoff": "So they are on the road again. Three cities come next, and each one hears Paul in its own way.",
+      "art": {
+        "/art/paths/sketch/come-over-to-macedonia.webp": "This stop's picture is one of Myrtle's own sketches. By the river outside Philippi, Paul sits with a scroll in his hand, talking with a few people on the grass. Lydia is the one in purple. Close by, women are rinsing cloth, and more of it hangs up to dry. Here the good news first comes to Macedonia.",
+        "/art/paths/come-over-to-macedonia.webp": "The picture on this slide is Paul's Vision of the Man of Macedonia, an etching after Johann Jakob von Sandrart, from 1697. Paul lies propped on one elbow in a curtained bed, his head in his hand. Before him stands a young man wrapped in a glow of light, reaching out a hand. It is the vision at Troas that calls Paul across the sea."
+      }
     },
     "the-world-upside-down": {
       "welcome": "Glad you're here. We have a good stretch of Greece to cover, around the year 50, and it takes us as far as Athens.",
@@ -117,7 +129,6 @@
     },
     "two-years-in-ephesus": {
       "welcome": "Welcome to Ephesus. We're in the early 50s now, in a city that is very proud of its goddess, and Paul is about to make his longest stay so far.",
-      "picture": "You're looking down into the theater, where rows and rows of people are shaking their fists. A man on the steps holds up two little silver shrines. Far below, someone in white raises both arms to the crowd.",
       "leadIns": {
         "Acts 19:10": "Paul stayed in one place, but the message didn't. In Acts chapter 19, verse 10, listen for how far it had traveled from this city.",
         "Acts 19:26": "This is Demetrius, talking to the other craftsmen. He means Acts chapter 19, verse 26, as a complaint, but listen to how much he says Paul has done.",
@@ -129,11 +140,14 @@
       },
       "quizIntro": "The theater has emptied. Let's go back over what happened.",
       "explorerRecap": "In Ephesus the message reached into everyday life. People burned their scrolls of magic, and the shrine makers feared for their trade. Paul had written of an open door and of many who opposed him, and he found both. What he asked of his friends in Corinth was to stand firm, and to be loving about it.",
-      "handoff": "Paul leaves Ephesus with two things on his mind: a gift to collect, and a city he has never seen. Next, he writes to the believers in Rome."
+      "handoff": "Paul leaves Ephesus with two things on his mind: a gift to collect, and a city he has never seen. Next, he writes to the believers in Rome.",
+      "art": {
+        "/art/paths/sketch/two-years-in-ephesus.webp": "Here is Myrtle's own sketch for this stop. You're looking down into the theater, where rows and rows of people are shaking their fists. A man on the steps holds up two little silver shrines. Far below, someone in white raises both arms to the crowd. The silversmiths fear for their trade.",
+        "/art/paths/two-years-in-ephesus.webp": "The painting on this slide is Saint Paul Preaching at Ephesus, by Eustache Le Sueur, from 1649. Le Sueur was a painter in Paris and one of the founding members of the French Royal Academy of Painting and Sculpture. Paul in a red robe stands on the steps and points, while men carry armfuls of books to a heap on the paving, and one crouches to blow on the pile. In Ephesus, people burn their books of magic."
+      }
     },
     "a-letter-ahead-to-rome": {
       "welcome": "There's a lot of mail in this stop. It covers about two years, from around 55 to 57, and it ends beside a harbor with a hard goodbye.",
-      "picture": "Paul kneels on the harbor stones at Miletus with his hands pressed together, and the elders of Ephesus bend over him, their hands on his shoulders. Right behind them is the ship, with its crew already at work.",
       "leadIns": {
         "Acts 20:17": "On the way to Jerusalem, Paul's ship puts in here. Acts chapter 20, verse 17, tells us who he sent for. Ephesus was some way off, so they had to come to him.",
         "2Cor 8:9": "Paul wants the Corinthians to finish their gift, so he tells them about Jesus. In Second Corinthians chapter 8, verse 9, listen for the words rich and poor, and how they change places.",
@@ -144,11 +158,14 @@
       },
       "quizIntro": "Let's pause over the collection. Some questions are ready for you.",
       "explorerRecap": "The gift and the letter to Rome have something in common. With one, Paul asks Gentile churches to look after Jewish believers far away in Jerusalem. With the other, he tells Jews and Greeks in Rome that the same good news is for them all. Both are ways of holding one church together.",
-      "handoff": "Paul has had his warnings, and he goes on anyway. Next, we walk into Jerusalem with him."
+      "handoff": "Paul has had his warnings, and he goes on anyway. Next, we walk into Jerusalem with him.",
+      "art": {
+        "/art/paths/sketch/a-letter-ahead-to-rome.webp": "This picture is one of Myrtle's own sketches. Paul kneels on the harbor stones at Miletus with his hands pressed together, and the elders of Ephesus bend over him, their hands on his shoulders. Right behind them is the ship, with its crew already at work. It is a hard goodbye before Jerusalem.",
+        "/art/paths/a-letter-ahead-to-rome.webp": "The picture on this slide is The Apostle Paul Writing His Epistles, a drawing in brown and white chalk attributed to Jan Luyken. Luyken was a Dutch poet and engraver in Amsterdam who made thousands of illustrations for books. A bearded Paul looks up from his writing with a quill raised, an open book and an inkwell before him and a sword leaning behind. On this stop he writes ahead to Rome."
+      }
     },
     "bound-in-jerusalem": {
       "welcome": "The journeys Paul chose for himself end here. It is around the year 57, and after this stop he'll be traveling under guard.",
-      "picture": "Paul stands before the governor at Caesarea with one hand raised, and a chain hangs from his wrist. The governor looks down from a high seat, with soldiers around him. Behind Paul, his accusers are making their case.",
       "leadIns": {
         "Acts 25:11": "Two years of waiting come to a head in this city. In Acts chapter 25, verse 11, Paul says what he is willing to face, and then speaks the four words that will send him to Rome.",
         "Acts 21:13": "Agabus has shown them all what is coming, and everyone is in tears. Paul answers his friends in Acts chapter 21, verse 13, and it isn't easy for him.",
@@ -157,11 +174,14 @@
       },
       "quizIntro": "Court is out for now, so here are some questions about the arrest and the hearings.",
       "explorerRecap": "Nearly everyone in this stop has some power over Paul: a mob, a commander, two governors, a king. What Paul has is his citizenship, his story, and a promise given to him at night. He tells the story to whoever is in front of him. And the promise is that Rome will hear it too.",
-      "handoff": "There will be no going free, then. Next, he has a sea to cross, and winter is coming on."
+      "handoff": "There will be no going free, then. Next, he has a sea to cross, and winter is coming on.",
+      "art": {
+        "/art/paths/sketch/bound-in-jerusalem.webp": "Here is one of Myrtle's own sketches. Paul stands before the governor at Caesarea with one hand raised, and a chain hangs from his wrist. The governor looks down from a high seat, with soldiers around him, and ships wait in the harbor beyond. Behind Paul, his accusers are making their case. He is about to appeal to Caesar.",
+        "/art/paths/bound-in-jerusalem.webp": "The picture on this slide is The Arrest of Saint Paul, an engraving by Philip Galle after Jan van der Straet, from about the 1580s. Galle was an engraver and publisher in Antwerp, and van der Straet was a Flemish painter who worked mostly in Florence. Paul lies pinned on the temple steps under a heap of angry men, while soldiers with spears and halberds push in to seize him. The arrest saves his life."
+      }
     },
     "the-grain-ship": {
       "welcome": "Hold on tight for this one. It is about the year 59, and we're going to sea with Paul and two hundred and seventy-five others.",
-      "picture": "The ship is breaking up on the rocks, and people are struggling ashore with planks to help them. On the beach a big fire is burning, and Paul walks toward it with his arms full of sticks while soldiers look on.",
       "leadIns": {
         "Acts 28:1": "They came ashore here without knowing where they were. In Acts chapter 28, verse 1, they find out.",
         "Acts 27:23-24": "The storm has been blowing for days when Paul gets to his feet. In Acts chapter 27, verses 23 and 24, he tells them who came to him in the night, and how many lives he was promised.",
@@ -170,11 +190,14 @@
       },
       "quizIntro": "Now that everyone is dry, some questions about the voyage.",
       "explorerRecap": "No one on that ship had to listen to a prisoner, and when he first warned them, they didn't. By the end, everyone who sailed with him was alive on the beach, just as he had told them. Paul had been promised that he would stand before Caesar. Neither the sea nor the snake could change that.",
-      "handoff": "The winter passes, and there is one more stretch of road to walk. Next stop, Rome."
+      "handoff": "The winter passes, and there is one more stretch of road to walk. Next stop, Rome.",
+      "art": {
+        "/art/paths/sketch/the-grain-ship.webp": "This stop's picture is one of Myrtle's own sketches. The ship is breaking up on the rocks, and people are struggling ashore with planks to help them. On the beach a big fire is burning, and Paul walks toward it with his arms full of sticks while soldiers look on. Everyone aboard has reached land.",
+        "/art/paths/the-grain-ship.webp": "The picture on this slide is The Shipwreck of Paul at Malta, an etching by Willem Basse, from 1632 to 1634. A two-masted ship tips over on rocks in rough surf, while swimmers struggle through the waves. Up on the hillside, under a ruined tower, a crowd of survivors gathers. The ship is lost, but the people come safe to shore."
+      }
     },
     "rome-at-last": {
       "welcome": "This is our twelfth and last stop, and it is about the year 60. Paul has hoped to see Rome for a long time. He arrives as a prisoner, and he still has plenty to say.",
-      "picture": "Paul stands at a table with a chain on his wrist and a finger on an open scroll, while a young man beside him writes. Visitors sit and listen. A soldier has a stool by the door, and the door has been left open.",
       "leadIns": {
         "Acts 28:16": "He had written to the believers here, and now he can meet them. The arrival is a single sentence, Acts chapter 28, verse 16. Notice the small freedom Paul is given.",
         "Phil 1:12": "This letter goes to Philippi, the city of Lydia and the jailer. In Philippians chapter 1, verse 12, Paul tells his friends there what good has come of his chains.",
@@ -186,7 +209,11 @@
       },
       "quizIntro": "We've nearly finished. Try these questions on the letter to Philippi.",
       "explorerRecap": "Paul can't go out to the churches any more, but people come to him, and his letters do the traveling. From chains he writes about joy, and about a race that is run. He once left Jerusalem to silence the followers of Jesus. In Rome he is one of them, and still talking.",
-      "handoff": "Paul's road is complete, and so is yours. Scholars, the path test is waiting; Explorers, your passport is full."
+      "handoff": "Paul's road is complete, and so is yours. Scholars, the path test is waiting; Explorers, your passport is full.",
+      "art": {
+        "/art/paths/sketch/rome-at-last.webp": "Here is Myrtle's own sketch for this stop. Paul stands at a table with a chain on his wrist and a finger on an open scroll, while a young man beside him writes. Visitors sit and listen. A soldier has a stool by the door, and the door has been left open. Even in chains, Paul goes on teaching.",
+        "/art/paths/rome-at-last.webp": "The picture on this slide is Paul Arrives in Rome, an engraving by Philips Galle after Johannes Stradanus, from 1582. Paul raises his hands toward the believers who have come out to meet him, old and young, a mother with a child among them. Armoured guards stand at the left, and Rome's buildings rise behind. Seeing them, Paul thanks God and takes courage."
+      }
     }
   }
 }
