@@ -2,6 +2,15 @@ import { describe, expect, it } from "vitest";
 import { misread, pronounced, spoken } from "./spoken.mjs";
 
 describe("spoken: page text for the narrator's ear", () => {
+  it("says a papyrus's numeral as a number, a king's as an ordinal", () => {
+    expect(
+      spoken(
+        "One papyrus from the reign of Seti II, known as Anastasi V, holds",
+      ),
+    ).toBe(
+      "One papyrus from the reign of Seti the Second, known as Anastasi Five, holds",
+    );
+  });
   it("drops markdown and bracketed references", () => {
     expect(spoken("**Grace** came (John 1:17) to *us*.")).toBe(
       "Grace came to us.",

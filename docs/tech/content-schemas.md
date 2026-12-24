@@ -128,6 +128,21 @@ failures):
   it) builds each stop's script as its page does and names voiced clips no
   stop plays (`--prune` drops them), quote cards no lead-in reads, and idea
   clips whose word light matches under 80% of the page's words.
+- A deep dive's narration file (`content/deep-dives/narration/<dive>.json`)
+  holds the narrator's own lines too: per sitting `welcome` and `close`; per
+  section an optional `intro`, `inserts` (a lead by the insert's index:
+  required for primary sources, the dating chart, the family tree and the
+  gallery), `timeline`, `views`, `leadIns` (by ref) and `quizIntro`; and
+  `art`, a description per picture file by its src (a sketch, a painting and
+  its swap each have their own). `scripts/audio/dive-lines.mjs` lists every
+  clip in heard order, the page's text read word for word around them, and
+  marks where a Bible reading plays (`plays`) and where the narrator waits
+  (`waits`: answers or play). `narrate.mjs` voices it as `dive-<dive>` into
+  `public/audio/dives/<dive>/` (manifest `data/audio/narration/dive-<dive>.json`,
+  which `narration-keys.ts` leaves to the dive's player);
+  `scripts/audio/dive-narration-script.mjs` writes its script for Rob. A
+  papyrus's numeral is said as a number (`spoken.mjs`: Anastasi Five), a
+  king's as an ordinal. The clip-tails check covers `public/audio/dives`.
 
 ## Changing a schema
 

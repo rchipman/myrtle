@@ -32,6 +32,8 @@ export function spoken(text) {
       .replace(/\*(.+?)\*/g, "$1")
       .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
       .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
+      // a papyrus is numbered, not a king (Anastasi V: dive-narration)
+      .replace(PAPYRUS, (_, name, n) => `${name} ${CARDINAL[n]}`)
       .replace(REGNAL, (_, name, n) => `${name} the ${ORDINAL[n]}`)
       .replace(
         NUMBERED_BOOK,
@@ -66,6 +68,18 @@ const ORDINAL = {
   VII: "Seventh",
   VIII: "Eighth",
 };
+const CARDINAL = {
+  I: "One",
+  II: "Two",
+  III: "Three",
+  IV: "Four",
+  V: "Five",
+  VI: "Six",
+  VII: "Seven",
+  VIII: "Eight",
+};
+const PAPYRUS =
+  /\b(Anastasi|Harris|Westcar|Chester Beatty) (VIII|VII|VI|IV|V|III|II|I)\b/g;
 // II and up are never words; I and V only where no word could be (Then I
 // went, but Xerxes I, who)
 const REGNAL =

@@ -1,7 +1,7 @@
 /**
  * No narrator clip ends in the voice model's burst of static
- * (narration-clip-tail-static): every mp3 under public/audio/paths and
- * public/audio/names is judged by staticTail (scripts/audio/narration-clip.mjs).
+ * (narration-clip-tail-static): every mp3 under public/audio/paths,
+ * public/audio/dives (dive-narration) and public/audio/names is judged by staticTail (scripts/audio/narration-clip.mjs).
  * A clip's verdict is kept by its content hash, so a run decodes only new or
  * changed clips; the first run decodes them all (a few minutes).
  * Fix one with: npm run audio:clip-tails -- <path id> (or --all).
@@ -19,7 +19,7 @@ import { dirname, join, relative } from "node:path";
 import type { Issue } from "../../src/lib/content/load";
 import { CLIP_RATE, staticTail } from "../audio/narration-clip.mjs";
 
-const DIRS = ["public/audio/paths", "public/audio/names"];
+const DIRS = ["public/audio/paths", "public/audio/dives", "public/audio/names"];
 
 function mp3s(dir: string): string[] {
   if (!existsSync(dir)) return [];

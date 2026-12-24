@@ -36,6 +36,10 @@ import {
 } from "./narration-clip.mjs";
 
 const PATHS = "public/audio/paths";
+// a deep dive's clips, under the id dive-<dive> (narrate.mjs)
+const DIVES = "public/audio/dives";
+const clipDir = (id) =>
+  id.startsWith("dive-") ? path.join(DIVES, id.slice(5)) : path.join(PATHS, id);
 const NAMES = "public/audio/names";
 const args = process.argv.slice(2);
 const check = args.includes("--check");
@@ -105,11 +109,15 @@ const mp3s = (dir) =>
         .map((f) => path.join(dir, f))
     : [];
 
+const dirs = (root) =>
+  existsSync(root)
+    ? readdirSync(root, { withFileTypes: true })
+        .filter((d) => d.isDirectory())
+        .map((d) => d.name)
+        .sort()
+    : [];
 const paths = all
-  ? readdirSync(PATHS, { withFileTypes: true })
-      .filter((d) => d.isDirectory())
-      .map((d) => d.name)
-      .sort()
+  ? [...dirs(PATHS), ...dirs(DIVES).map((d) => `dive-${d}`)]
   : only;
 
 const ms = (n) => Math.round((n / CLIP_RATE) * 1000);
@@ -156,7 +164,7 @@ for (const id of paths) {
   const keyOf = new Map(
     Object.entries(manifest ?? {}).map(([k, c]) => [path.basename(c.src), k]),
   );
-  for (const file of mp3s(path.join(PATHS, id)))
+  for (const file of mp3s(clipDir(id)))
     run(file, (length) => {
       // every clip: changed, or already shaped by a run that stopped
       const key = keyOf.get(path.basename(file));

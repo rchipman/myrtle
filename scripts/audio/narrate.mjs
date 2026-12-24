@@ -15,6 +15,10 @@
 // stop where a stop has none (reflectStop), and each idea's invitation into
 // its Go further (further, by idea id).
 //
+// A deep dive is voiced the same way under the id dive-<dive> (dive-narration):
+// its lines come from dive-lines.mjs, its clips go to public/audio/dives/<dive>/
+// and its manifest to data/audio/narration/dive-<dive>.json.
+//
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
 //   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>[,<prefix>...]]
@@ -52,6 +56,7 @@ import {
   runLine,
 } from "./voicing-ledger.mjs";
 import { misread, pronounced, spoken } from "./spoken.mjs";
+import { diveLines } from "./dive-lines.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
@@ -71,6 +76,7 @@ const CHUNK = 40;
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const [cmd, pathId, ...rest] = process.argv.slice(2);
+const dive = pathId?.startsWith("dive-") ? pathId.slice(5) : null;
 if (!cmd || !pathId) {
   console.error("usage: narrate.mjs lines|submit|fetch <path> [...]");
   process.exit(1);
@@ -109,6 +115,7 @@ const MODE_OFFER_TAIL =
 
 /** Every line the path speaks, keyed `<stop>/<part>`, `_path/<part>`, `_idea/<id>`. */
 function lines() {
+  if (dive) return divesLines();
   const p = read(`content/paths/${pathId}.json`);
   const n = read(`content/paths/narration/${pathId}.json`);
   const out = [];
@@ -198,6 +205,21 @@ const hash = (t) =>
     .update(`${MODEL}|${VOICE}|${LEAD}|${t}`)
     .digest("hex")
     .slice(0, 16);
+/** A dive's lines, spoken as a path's are. */
+function divesLines() {
+  const missing = [];
+  const out = diveLines(dive, { missing }).map(({ key, text }) => ({
+    key,
+    said: spoken(text),
+    text: pronounced(spoken(text)),
+  }));
+  if (missing.length)
+    throw new Error(
+      `${pathId}: ${missing.length} narrator lines unwritten: ${missing.slice(0, 5).join(" ")}`,
+    );
+  return out;
+}
+
 const manifestFile = `data/audio/narration/${pathId}.json`;
 const manifest = () => (existsSync(manifestFile) ? read(manifestFile) : {});
 
@@ -367,7 +389,9 @@ async function fetchBatch(name, { only, because, item, paid }) {
   const byKey = new Map(lines().map((l) => [l.key, l]));
   const m = manifest();
   const tmp = mkdtempSync(path.join(os.tmpdir(), "narrate-"));
-  const dir = `public/audio/paths/${pathId}`;
+  const dir = dive
+    ? `public/audio/dives/${dive}`
+    : `public/audio/paths/${pathId}`;
   let saved = 0;
   const refused = [];
   try {
@@ -510,17 +534,19 @@ if (cmd === "lines" && rest.includes("--json")) {
   // what the stop scripts play against what is voiced: a reading no lead-in
   // reads, a voiced clip no stop plays, an idea clip the word light can't
   // follow (narration-pipeline-checks); the stop pages' own code, so run
-  // apart under the server condition
-  execFileSync(
-    "npx",
-    [
-      "tsx",
-      "--conditions=react-server",
-      "scripts/audio/narration-keys.ts",
-      pathId,
-    ],
-    { stdio: "inherit" },
-  );
+  // apart under the server condition (a dive's player checks its own:
+  // dive-narration-player)
+  if (!dive)
+    execFileSync(
+      "npx",
+      [
+        "tsx",
+        "--conditions=react-server",
+        "scripts/audio/narration-keys.ts",
+        pathId,
+      ],
+      { stdio: "inherit" },
+    );
 } else if (!key) {
   console.error("Set GEMINI_API_KEY (node --env-file=.env). Never commit it.");
   process.exit(1);
