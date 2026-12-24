@@ -553,10 +553,15 @@ export function stopScript({
       const passage = (k.whereToRead ?? []).flatMap(passageReadings);
       const section = (lead: string, parts: NarrationPart[]) =>
         parts.length ? [...clip(`${key}/${lead}`), ...parts] : [];
+      // each picture told where the sheet shows it, after More to know and
+      // after the passage (go-further-pictures-narrated)
+      const step = `further-${i + 1}`;
       const reading = read
         ? [
             ...section("more", blocks("deeper")),
+            ...tell(picturesOn(step, "deeper")),
             ...section("passage", passage),
+            ...tell(picturesOn(step, "passage")),
             ...section("evidence", blocks("claim")),
             ...clip(`${key}/handoff`),
           ].map(asideOf)

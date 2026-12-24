@@ -8,7 +8,8 @@ import { isValidRef } from "@/lib/bible/reference";
 import { hasFurther } from "@/lib/idea-cards";
 import { isWorkQuote } from "./schema";
 import { visiblePath, type FoundSession } from "./paths";
-import { slidePictures } from "./slide-pictures";
+import { furtherPictures, stopPictures } from "./slide-pictures";
+import { visibleFacts } from "./site-content";
 import { stopScript, type ScriptIdea, type StopScript } from "./stop-narration";
 
 type Idea = FoundSession["session"]["ideaViews"][number];
@@ -41,10 +42,22 @@ export function scriptFor({ path, session, n, side }: FoundSession) {
   };
   // the decks are laid out by the readings the script leads into, and each
   // slide picture's part is placed by its card (slide-art-narration): so
-  // the script once for the layout, then again with the pictures
+  // the script once for the layout, then again with the pictures. Each Go
+  // further's pictures are the ones the page shows there, so the stop's
+  // spotlight fact is looked up as the page does (go-further-pictures-
+  // narrated)
   const plain = stopScript(args);
   if (!plain) return plain;
-  return stopScript({ ...args, pictures: slidePictures(session, plain) });
+  const spot = session.spotlight;
+  const fact =
+    spot?.kind === "fact"
+      ? visibleFacts().find((f) => f.id === spot.id)
+      : undefined;
+  const { slides, further } = stopPictures(session, plain, fact?.image);
+  return stopScript({
+    ...args,
+    pictures: [...slides, ...furtherPictures(further)],
+  });
 }
 
 /** Every stop of a path, road then side, with its script and ideas. */

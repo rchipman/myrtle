@@ -30,8 +30,10 @@ export type SlidePicture = {
   src: string;
   /** Its nudity swap, shown to a reader who hides artworks with nudity. */
   swap?: string;
-  /** On a reading's card: the reading's ref. On an idea's first card: "idea". */
-  on?: "idea" | `verse:${string}`;
+  /** On a reading's card: the reading's ref. On an idea's first card:
+   * "idea". In a Go further (`further-<n>`): the section it follows, More
+   * to know ("deeper") or the passage ("passage"). */
+  on?: "idea" | `verse:${string}` | "deeper" | "passage";
   /** The opening's lead: the sketch shows with AI art on, the painting off. */
   view?: "ai" | "plain";
 };
@@ -189,4 +191,20 @@ export function stopPictures(
     return picked;
   });
   return { slides, shownBefore, spotlight, further };
+}
+
+/**
+ * Each Go further's pictures as the narration places them
+ * (go-further-pictures-narrated): the open sheet sets the first after More
+ * to know and the second after the passage, so each is told there.
+ */
+export function furtherPictures(further: BookArtImage[][]): SlidePicture[] {
+  return further.flatMap((imgs, i) =>
+    imgs.map((img, n) => ({
+      step: `further-${i + 1}`,
+      src: img.src,
+      ...(img.swap && { swap: img.swap.src }),
+      on: n === 0 ? ("deeper" as const) : ("passage" as const),
+    })),
+  );
 }
