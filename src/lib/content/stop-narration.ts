@@ -535,7 +535,10 @@ export function stopScript({
       // asides off the invitation says to read it yourself, and nothing is
       // read.
       const key = `_further/${k.id}`;
-      const read = !!m[`${key}/invite`];
+      // read aloud only where today's invitation is voiced too, so with the
+      // asides off the stop for Play never stands with nothing said before
+      // it (go-further-narrated-review)
+      const read = !!m[key] && !!m[`${key}/invite`];
       const invite = [
         ...clip(key, {
           at: "further",

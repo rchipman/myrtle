@@ -77,7 +77,17 @@ describe("a Whole Story Go further is read aloud as shown", () => {
       for (const r of k.whereToRead)
         expect(passageReadings(r).length, r).toBeGreaterThan(0);
       // the reading comes after the stop, the hand-off last
-      expect(parts.slice(0, wait).every((p) => p.kind !== "verses")).toBe(true);
+      // before Play only the invitations; every reading after it
+      expect(
+        parts
+          .slice(0, wait)
+          .every(
+            (p) => p.kind === "pause" || (p.kind === "clip" && !!p.further),
+          ),
+      ).toBe(true);
+      expect(
+        parts.slice(wait + 1).filter((p) => p.kind !== "pause").length,
+      ).toBe(heard.filter((p) => p.kind !== "pause").length - 1);
       const last = heard.at(-1)!;
       expect(last.kind === "clip" && last.src).toMatch(
         /\/_further--[^/]+\/handoff\.mp3/,

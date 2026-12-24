@@ -35,6 +35,9 @@ export function spoken(text) {
       // a papyrus is numbered, not a king (Anastasi V: dive-narration)
       .replace(PAPYRUS, (_, name, n) => `${name} ${CARDINAL[n]}`)
       .replace(REGNAL, (_, name, n) => `${name} the ${ORDINAL[n]}`)
+      // a book written short before its chapter and verse is said in full
+      // (Dan 3:23 is Daniel, not the name Dan: go-further-narrated-review)
+      .replace(BOOK_SHORT, (_, b) => BOOK_FULL[b.replace(".", "")])
       .replace(
         NUMBERED_BOOK,
         (_, n, book) => `${["First", "Second", "Third"][n - 1]} ${book}`,
@@ -98,6 +101,59 @@ const REGNAL =
   /\b([A-Z][a-z]+) (XVI\b|VIII|VII|VI|IV|III|II\b|(?<=\b(?:Artaxerxes|Shalmaneser|Xerxes|Darius|Cyrus|Sargon|Ptolemy|Antiochus|Seleucus|Ramesses|Thutmose|Nebuchadnezzar) )(?:I|V)\b|(?:I|V)(?=,\s+(?:an?\s+|the\s+)?(?:who|king|son|grandson|daughter)\b|\s+(?:of|ruled)\b|\)))/g;
 const NUMBERED_BOOK =
   /\b([123]) (Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras)\b/g;
+const BOOK_FULL = {
+  Gen: "Genesis",
+  Ex: "Exodus",
+  Exod: "Exodus",
+  Lev: "Leviticus",
+  Num: "Numbers",
+  Deut: "Deuteronomy",
+  Josh: "Joshua",
+  Judg: "Judges",
+  Sam: "Samuel",
+  Kgs: "Kings",
+  Chr: "Chronicles",
+  Neh: "Nehemiah",
+  Esth: "Esther",
+  Ps: "Psalm",
+  Prov: "Proverbs",
+  Eccl: "Ecclesiastes",
+  Isa: "Isaiah",
+  Jer: "Jeremiah",
+  Lam: "Lamentations",
+  Ezek: "Ezekiel",
+  Dan: "Daniel",
+  Hos: "Hosea",
+  Obad: "Obadiah",
+  Mic: "Micah",
+  Nah: "Nahum",
+  Hab: "Habakkuk",
+  Zeph: "Zephaniah",
+  Hag: "Haggai",
+  Zech: "Zechariah",
+  Mal: "Malachi",
+  Matt: "Matthew",
+  Mk: "Mark",
+  Lk: "Luke",
+  Jn: "John",
+  Rom: "Romans",
+  Cor: "Corinthians",
+  Gal: "Galatians",
+  Eph: "Ephesians",
+  Phil: "Philippians",
+  Col: "Colossians",
+  Thess: "Thessalonians",
+  Tim: "Timothy",
+  Heb: "Hebrews",
+  Jas: "James",
+  Pet: "Peter",
+  Rev: "Revelation",
+};
+// only before a chapter and verse, so the tribe of Dan stays Dan
+const BOOK_SHORT = new RegExp(
+  `\\b(${Object.keys(BOOK_FULL).join("|")})\\.?(?= \\d+:\\d+)`,
+  "g",
+);
 const UNITS = { km: "kilometres", mi: "miles", m: "metres", ft: "feet" };
 const UNIT_ONE = { km: "kilometre", mi: "mile", m: "metre", ft: "foot" };
 // the whole quantity, so 1 km is one kilometre and 21 km is not

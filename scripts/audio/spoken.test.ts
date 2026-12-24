@@ -48,6 +48,14 @@ describe("spoken: page text for the narrator's ear", () => {
       "In Second Kings chapter 17, verse 6 and Amos chapter 5, verses 24 to 27.",
     );
   });
+  it("says a book written short in full, only before a reference", () => {
+    expect(spoken("added after Dan 3:23; the tribe of Dan")).toBe(
+      "added after Daniel chapter 3, verse 23; the tribe of Dan",
+    );
+    expect(spoken("1 Cor. 13:4 and Ps 23:1")).toBe(
+      "First Corinthians chapter 13, verse 4 and Psalm 23, verse 1",
+    );
+  });
   it("says a range across chapters", () => {
     expect(spoken("John 7:53-8:11")).toBe(
       "John chapter 7, verse 53 to chapter 8, verse 11",
