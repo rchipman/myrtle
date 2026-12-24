@@ -19,7 +19,7 @@ import {
   type Caption,
 } from "@/components/path/narration-caption";
 import { NarratedPicture } from "@/components/path/narrated-picture";
-import { voice } from "@/components/path/narrator-voice";
+import { openVoice, voice } from "@/components/path/narrator-voice";
 import {
   keepInView,
   lightWord,
@@ -79,8 +79,9 @@ export function DiveNarrator({
   const [part, setPart] = useState(0);
   const [into, setInto] = useState(0);
   const [take, setTake] = useState(0);
-  // a picture the reader closed: the narrator has moved on from it
-  const [closed, setClosed] = useState(-1);
+  // a picture the reader closed, by part and take: the narrator has moved on
+  // from it, and Back to it opens it again
+  const [closed, setClosed] = useState("");
   const intoRef = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   useKeepScreenOn(playing);
@@ -115,6 +116,9 @@ export function DiveNarrator({
   }, [elsewhere]);
 
   function start() {
+    // an iPhone plays only an element first played inside a tap: open the
+    // narrator's here, before the part's own play() in an effect
+    openVoice();
     const now = soundCtl.getSound().now;
     if (now?.playing && now.source !== "dive") soundCtl.toggle();
     soundCtl.claim(player.current!);
@@ -171,12 +175,28 @@ export function DiveNarrator({
     if (el.src !== src) el.src = src;
     el.volume = Math.min(1, voiceLevel);
     let gone = false;
+    let offMeta = () => {};
     const begin = async () => {
       try {
+        // a file that failed loads again on the next Play
+        if (el.error) el.load();
         if (el.readyState < 1)
-          await new Promise((done) =>
-            el.addEventListener("loadedmetadata", done, { once: true }),
-          );
+          await new Promise<void>((done, fail) => {
+            const loaded = () => {
+              window.clearTimeout(t);
+              done();
+            };
+            // a file that never answers holds on this part, not for ever
+            const t = window.setTimeout(() => {
+              el.removeEventListener("loadedmetadata", loaded);
+              fail(new Error("no metadata"));
+            }, 15000);
+            offMeta = () => {
+              window.clearTimeout(t);
+              el.removeEventListener("loadedmetadata", loaded);
+            };
+            el.addEventListener("loadedmetadata", loaded, { once: true });
+          });
         if (gone) return;
         if (Math.abs(el.currentTime - at) > 0.05) el.currentTime = at;
         await el.play();
@@ -205,6 +225,7 @@ export function DiveNarrator({
     el.addEventListener("error", skip);
     return () => {
       gone = true;
+      offMeta();
       el.removeEventListener("timeupdate", tick);
       el.removeEventListener("ended", onEnd);
       el.removeEventListener("error", skip);
@@ -222,18 +243,21 @@ export function DiveNarrator({
   const now = parts[part];
   const heard = playing || into > 0;
   useEffect(() => {
-    if (!playing || !now || now.kind === "pause") return;
+    // Follow along off: the reader reads where they like
+    if (!following || !playing || !now || now.kind === "pause") return;
     const spot =
       now.kind === "clip" && now.caption ? now.near : (now.at ?? undefined);
     const el = blocksOf(spot)[0];
     if (el) keepInView(el);
     // once per part
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [playing, part, take]);
+  }, [playing, following, part, take]);
 
   // word by word, from the voice's own clock (the Path's word light)
   useEffect(() => {
-    if (!following || !heard || !now || now.kind === "pause") return;
+    // the sitting ended: no word left lit
+    if (!now) return unmark();
+    if (!following || !heard || now.kind === "pause") return;
     if (now.kind === "clip" && now.caption) return lightWord(undefined);
     const el = voice();
     let map: ReturnType<typeof wordRanges> | null = null;
@@ -281,7 +305,8 @@ export function DiveNarrator({
   const caption: Caption | null = clip
     ? { id: `${part}|${take}`, text: clip.text, words: clip.words }
     : null;
-  const pictureOn = !!clip?.picture && following && closed !== part && heard;
+  const pictureOn =
+    !!clip?.picture && following && closed !== `${part}|${take}` && heard;
   const captionClock = () =>
     playing ? voice().currentTime * 1000 : intoRef.current;
 
@@ -315,7 +340,7 @@ export function DiveNarrator({
         onPlay={start}
         onPause={() => setPlaying(false)}
         onClose={() => {
-          setClosed(part);
+          setClosed(`${part}|${take}`);
           on();
         }}
       />

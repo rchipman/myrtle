@@ -70,10 +70,10 @@ function pictureViews(dive: unknown) {
   const walk = (o: unknown) => {
     if (!o || typeof o !== "object") return;
     const a = o as Art;
-    if (a.sketch?.src && a.image?.src) {
-      out.set(a.sketch.src, { view: "ai" });
-      out.set(a.image.src, { view: "plain" });
-    }
+    // a sketch is Myrtle's own art, shown only with AI art on; a painting
+    // beside it stands in with it off (DiveArtFigure)
+    if (a.sketch?.src) out.set(a.sketch.src, { view: "ai" });
+    if (a.sketch?.src && a.image?.src) out.set(a.image.src, { view: "plain" });
     if (a.image?.swap?.src) {
       out.set(a.image.src, { ...out.get(a.image.src), modest: false });
       out.set(a.image.swap.src, { ...out.get(a.image.src), modest: true });
