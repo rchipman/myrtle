@@ -30,21 +30,24 @@ describe("narration keys both ways (narration-pipeline-checks)", () => {
     // a quote card that is also the See it verse can't be given a lead-in
     // (the card is silent): the only unread lead-ins allowed
     const silentCards = new Set([
-      "Luke 2:4",
-      "Gen 3:15",
-      "Exod 12:13",
-      "Num 21:8",
-      "Deut 18:15",
-      "2Sam 7:16",
-      "Zech 9:9",
-      "Rom 16:3-5",
+      "christmas/no-room/Luke 2:4",
+      "jesus-in-the-old-testament/the-first-promise/Gen 3:15",
+      "jesus-in-the-old-testament/the-passover-lamb/Exod 12:13",
+      "jesus-in-the-old-testament/in-the-wilderness/Num 21:8",
+      "jesus-in-the-old-testament/a-prophet-like-moses/Deut 18:15",
+      "jesus-in-the-old-testament/davids-son-on-davids-throne/2Sam 7:16",
+      "jesus-in-the-old-testament/the-king-on-a-donkey/Zech 9:9",
+      "the-exodus/let-my-people-go/Exod 12:13",
+      "women-of-the-bible/priscilla-teaches/Rom 16:3-5",
     ]);
     for (const path of paths) {
       const r = pathReport(path);
       r.leadIns = r.leadIns
         .map((g) => ({
           ...g,
-          unread: g.unread.filter((v) => !silentCards.has(v)),
+          unread: g.unread.filter(
+            (v) => !silentCards.has(`${path}/${g.stop}/${v}`),
+          ),
         }))
         .filter((g) => g.unread.length || g.unplaced.length);
       expect({ path, unplayed: r.unplayed }).toEqual({ path, unplayed: [] });

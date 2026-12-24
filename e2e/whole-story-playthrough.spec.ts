@@ -334,7 +334,7 @@ async function playStop(page: Page, stop: string, preset?: string) {
     (k) =>
       k !== painting &&
       !k.endsWith("/quizintro") &&
-      !k.endsWith("/modeoffer") &&
+      !(PATH !== "whole-story" && k.endsWith("/modeoffer")) &&
       !(k.includes("/lead-in-") && !leads.has(k)) &&
       !(stop === road.at(-1) && k.endsWith("/handoff")),
   );
