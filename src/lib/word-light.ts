@@ -97,11 +97,18 @@ function draw(name: string, range: Range, host: HTMLElement) {
     // kept inside the host at both ends: a word that starts or ends a line
     // sits on the column's edge, where a clipping column (the dive's
     // overflow-x-clip) would cut its round square (dive-narration-player)
-    const from = Math.max(0, r.left - at.left - pad);
-    const to = Math.min(at.width, r.right - at.left + pad);
+    // Only the pad is given up, never the word: measured from the padding
+    // box, as the box is placed.
+    const x = at.left + host.clientLeft;
+    const word = [r.left - x, r.right - x];
+    const from = word[0] >= 0 ? Math.max(0, word[0] - pad) : word[0] - pad;
+    const to =
+      word[1] <= host.clientWidth
+        ? Math.min(host.clientWidth, word[1] + pad)
+        : word[1] + pad;
     box.style.left = `${from + host.scrollLeft}px`;
-    box.style.top = `${r.top - at.top + host.scrollTop}px`;
-    box.style.width = `${Math.max(to - from, r.width)}px`;
+    box.style.top = `${r.top - at.top - host.clientTop + host.scrollTop}px`;
+    box.style.width = `${to - from}px`;
     box.style.height = `${r.height}px`;
     host.append(box);
   }

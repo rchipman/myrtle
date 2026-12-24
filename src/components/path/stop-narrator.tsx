@@ -1373,7 +1373,10 @@ export function keepInView(
         ),
       ) - 16
     : Infinity;
-  const bottom = Math.min(frame.bottom - (box ? 24 : 120), player);
+  // a short screen (a phone on its side) under a tall caption leaves no
+  // room clear of the player: the foot bar's reserve stands then
+  const reserve = frame.bottom - (box ? 24 : 120);
+  const bottom = player - top >= 120 ? Math.min(reserve, player) : reserve;
   const r = rect ?? el.getBoundingClientRect();
   if (r.top >= top && (r.bottom <= bottom || r.height > bottom - top)) return;
   const by = r.top - (top + (bottom - top) * 0.25);

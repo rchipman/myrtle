@@ -140,10 +140,13 @@ test("a whole sitting plays through, waiting at each quiz", async ({
             ),
           ]
             .filter((b) => {
+              // against the block's padding box, unrounded
               const host = b.parentElement!;
+              const h = host.getBoundingClientRect();
+              const left = h.left + host.clientLeft;
+              const r = b.getBoundingClientRect();
               return (
-                b.offsetLeft < 0 ||
-                b.offsetLeft + b.offsetWidth > host.clientWidth + 0.5
+                r.left < left - 0.01 || r.right > left + host.clientWidth + 0.01
               );
             })
             .map((b) => b.parentElement!.textContent!.slice(0, 40)),
