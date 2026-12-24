@@ -1346,7 +1346,13 @@ function cardOf(el: HTMLElement) {
  * only when it has left it, as the reader keeps its voice in view; up and
  * down only, so a deck's track never slides. Reduced motion: no glide.
  */
-export function keepInView(el: HTMLElement, rect?: DOMRect) {
+export function keepInView(
+  el: HTMLElement,
+  rect?: DOMRect,
+  /** A floating player the lines keep clear of, its caption included (the
+   * dive's pill), in place of the foot bar's fixed reserve. */
+  clearOf?: HTMLElement | null,
+) {
   let box: HTMLElement | null = el.parentElement;
   while (box) {
     const y = getComputedStyle(box).overflowY;
@@ -1360,7 +1366,14 @@ export function keepInView(el: HTMLElement, rect?: DOMRect) {
   };
   // clear of the top controls and the foot bar
   const top = frame.top + (box ? 24 : 96);
-  const bottom = frame.bottom - (box ? 24 : 120);
+  const player = clearOf
+    ? Math.min(
+        ...[clearOf, ...clearOf.querySelectorAll(".narr-band[data-shown]")].map(
+          (p) => p.getBoundingClientRect().top,
+        ),
+      ) - 16
+    : Infinity;
+  const bottom = Math.min(frame.bottom - (box ? 24 : 120), player);
   const r = rect ?? el.getBoundingClientRect();
   if (r.top >= top && (r.bottom <= bottom || r.height > bottom - top)) return;
   const by = r.top - (top + (bottom - top) * 0.25);

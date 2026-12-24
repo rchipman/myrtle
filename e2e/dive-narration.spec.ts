@@ -115,6 +115,7 @@ test("a whole sitting plays through, waiting at each quiz", async ({
   page.on("console", (m) => {
     if (/held on a part/.test(m.text())) held.push(m.text());
   });
+  const outside: string[] = [];
   for (const dive of DIVES)
     for (const s of sittings(dive)) {
       await page.goto(`/deep-dives/${dive}/${s.id}`);
@@ -130,6 +131,24 @@ test("a whole sitting plays through, waiting at each quiz", async ({
           await play(page).click();
         }
         if (await page.locator('[data-lit="follow-word"]').count()) lit++;
+        // the lit word's box stays inside its block, so a word at a line's
+        // start or end keeps both rounds (design round 1)
+        const out = await page.evaluate(() =>
+          [
+            ...document.querySelectorAll<HTMLElement>(
+              '[data-lit="follow-word"]',
+            ),
+          ]
+            .filter((b) => {
+              const host = b.parentElement!;
+              return (
+                b.offsetLeft < 0 ||
+                b.offsetLeft + b.offsetWidth > host.clientWidth + 0.5
+              );
+            })
+            .map((b) => b.parentElement!.textContent!.slice(0, 40)),
+        );
+        outside.push(...out.map((t) => `${dive}/${s.id}: ${t}`));
         await page.waitForTimeout(500);
       }
       expect(
@@ -144,4 +163,5 @@ test("a whole sitting plays through, waiting at each quiz", async ({
       console.log(`${dive}/${s.id}: ${waits} plays, ${lit} lit samples`);
     }
   expect(held).toEqual([]);
+  expect([...new Set(outside)]).toEqual([]);
 });

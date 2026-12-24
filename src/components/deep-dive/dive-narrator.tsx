@@ -249,7 +249,7 @@ export function DiveNarrator({
     const spot =
       now.kind === "clip" && now.caption ? now.near : (now.at ?? undefined);
     const el = blocksOf(spot)[0];
-    if (el) keepInView(el);
+    if (el) keepInView(el, undefined, bar.current);
     // once per part
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [playing, following, part, take]);
@@ -287,7 +287,7 @@ export function DiveNarrator({
       if (Math.abs(top - line) <= r.height / 2) return;
       line = top;
       const host = range.startContainer.parentElement;
-      if (host) keepInView(host, r);
+      if (host) keepInView(host, r, bar.current);
     };
     const frame = () => {
       id = requestAnimationFrame(frame);
@@ -376,6 +376,7 @@ export function DiveNarrator({
             nextLabel="On a part"
             where="Where in this sitting"
             time={`${clock(before + into)} of ${clock(total)}`}
+            big
           />
           {/* before the first Play, what the ring plays */}
           {!heard && (

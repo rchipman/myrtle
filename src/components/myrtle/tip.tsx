@@ -64,6 +64,13 @@ export function TipLayer() {
       if (!mark) return;
       const text = mark.dataset.tip;
       if (!text) return;
+      // a tap or click focuses its button too: only keyboard focus shows
+      // the tip, so none is left up after a tap (dive-narration-player)
+      if (
+        e.type === "focusin" &&
+        !(e.target as Element).matches?.(":focus-visible")
+      )
+        return;
       if (opensOpenPopover(mark)) {
         // moving straight from another tip to this button: that one goes
         setTip(null);

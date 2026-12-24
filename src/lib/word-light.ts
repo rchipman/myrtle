@@ -94,9 +94,14 @@ function draw(name: string, range: Range, host: HTMLElement) {
     box.dataset.lit = name;
     box.setAttribute("aria-hidden", "true");
     box.className = `read-lit read-lit-${name}`;
-    box.style.left = `${r.left - at.left + host.scrollLeft - pad}px`;
+    // kept inside the host at both ends: a word that starts or ends a line
+    // sits on the column's edge, where a clipping column (the dive's
+    // overflow-x-clip) would cut its round square (dive-narration-player)
+    const from = Math.max(0, r.left - at.left - pad);
+    const to = Math.min(at.width, r.right - at.left + pad);
+    box.style.left = `${from + host.scrollLeft}px`;
     box.style.top = `${r.top - at.top + host.scrollTop}px`;
-    box.style.width = `${r.width + 2 * pad}px`;
+    box.style.width = `${Math.max(to - from, r.width)}px`;
     box.style.height = `${r.height}px`;
     host.append(box);
   }

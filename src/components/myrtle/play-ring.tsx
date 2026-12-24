@@ -52,6 +52,7 @@ export function PlayRing({
   nextLabel,
   where,
   time,
+  big = false,
 }: {
   playing: boolean;
   /** How far through, 0 to 1. */
@@ -67,18 +68,24 @@ export function PlayRing({
   where: string;
   /** "1:02 of 4:10", read out and shown as the tip. */
   time: string;
+  /** 44px targets, the ring round them (a floating pill: the dive's). */
+  big?: boolean;
 }) {
+  const target = big ? "size-11" : undefined;
   return (
     <>
       {/* a step at a time: chevrons, not the bar-and-triangle of a track
           skip, which reads as "to the start" or "the next chapter" (Rob,
           2026-12-08) */}
-      <PlayButton label={prevLabel} onClick={onPrev}>
+      <PlayButton label={prevLabel} onClick={onPrev} className={target}>
         <ChevronLeft className="size-4" />
       </PlayButton>
       {/* the way through, as a ring round the play button (Rob, 2026-12-08) */}
       <span
-        className="relative grid size-10 shrink-0 place-items-center"
+        className={cn(
+          "relative grid shrink-0 place-items-center",
+          big ? "size-12" : "size-10",
+        )}
         data-tip={time}
       >
         {/* the ring's reading for screen readers beside Play, not around
@@ -122,11 +129,12 @@ export function PlayRing({
           label={playing ? "Pause" : "Play"}
           onClick={playing ? onPause : onPlay}
           strong
+          className={target}
         >
           {playing ? <Pause className="size-4" /> : <Play className="size-4" />}
         </PlayButton>
       </span>
-      <PlayButton label={nextLabel} onClick={onNext}>
+      <PlayButton label={nextLabel} onClick={onNext} className={target}>
         <ChevronRight className="size-4" />
       </PlayButton>
     </>
