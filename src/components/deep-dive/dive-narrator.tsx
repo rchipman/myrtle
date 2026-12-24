@@ -1,0 +1,357 @@
+"use client";
+/**
+ * A deep dive's sitting read aloud (dive-narration-player), with the Path's
+ * own parts: the play ring in Read's floating pill (PlayRing), the
+ * narrator's own words in the caption band (NarrationCaption), a picture
+ * described full screen (NarratedPicture), and the page's text lit word by
+ * word where it stands (the Path's word light: wordRanges, lightWord). The
+ * parts come from diveScript (lib/content/dive-narration.ts), in the order
+ * heard; after a quiz's invitation, and an interactive part's lead, the
+ * narrator waits for Play. The reader's Narration settings pick what is
+ * said, as on a Path: Pictures described, Captions, Follow along, and which
+ * of a picture's views shows (AI art, artworks with nudity).
+ */
+import { useEffect, useRef, useState } from "react";
+import { PlayRing } from "@/components/myrtle/play-ring";
+import { ListeningResting } from "@/components/myrtle/listening-resting";
+import {
+  NarrationCaption,
+  type Caption,
+} from "@/components/path/narration-caption";
+import { NarratedPicture } from "@/components/path/narrated-picture";
+import { voice } from "@/components/path/narrator-voice";
+import {
+  keepInView,
+  lightWord,
+  unbreathed,
+  unmark,
+  wordRanges,
+} from "@/components/path/stop-narrator";
+import type { NarrationPart } from "@/lib/content/stop-narration";
+import { mediaUrl } from "@/lib/media";
+import { kept } from "@/lib/narration-options";
+import { litAt } from "@/lib/path-follow";
+import {
+  useAiArt,
+  useCaptions,
+  useFollowAlong,
+  useHideNudity,
+  usePictureTalk,
+} from "@/lib/prefs";
+import * as soundCtl from "@/lib/sound/controller";
+import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
+
+const length = (p: NarrationPart) =>
+  p.kind === "verses" ? p.end - p.start : p.ms;
+
+const clock = (ms: number) => {
+  const s = Math.max(0, Math.round(ms / 1000));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+};
+
+const blocksOf = (at: string | undefined) =>
+  at ? [...document.querySelectorAll<HTMLElement>(`[data-said="${at}"]`)] : [];
+
+export function DiveNarrator({
+  parts: script,
+  label,
+}: {
+  parts: NarrationPart[];
+  /** The sitting, for what is playing ("The story · Moses"). */
+  label: string;
+}) {
+  const aiArt = useAiArt();
+  const hideNudity = useHideNudity();
+  const pictureTalk = usePictureTalk();
+  const captions = useCaptions();
+  const following = useFollowAlong();
+  const parts = unbreathed(
+    script.filter(
+      (p) =>
+        p.kind !== "clip" ||
+        ((!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&
+          (p.modest === undefined || p.modest === hideNudity) &&
+          kept(p, { pictureTalk, asides: true })),
+    ),
+  );
+
+  const [playing, setPlaying] = useState(false);
+  const [part, setPart] = useState(0);
+  const [into, setInto] = useState(0);
+  const [take, setTake] = useState(0);
+  // a picture the reader closed: the narrator has moved on from it
+  const [closed, setClosed] = useState(-1);
+  const intoRef = useRef(0);
+  const bar = useRef<HTMLDivElement>(null);
+  useKeepScreenOn(playing);
+  soundCtl.useOwnControls(bar);
+
+  const startNow = useRef(() => {});
+  const player = useRef<soundCtl.Player>(null);
+  player.current ??= {
+    source: "dive",
+    label,
+    play: () => startNow.current(),
+    pause: () => setPlaying(false),
+  };
+  useEffect(() => {
+    const p = player.current!;
+    return () => {
+      soundCtl.release(p);
+      unmark();
+    };
+  }, []);
+  useEffect(() => {
+    soundCtl.playing(player.current!, playing);
+  }, [playing]);
+  const mix = soundCtl.useSound();
+  const voiceLevel = soundCtl.level("voice", mix);
+  // something else started (a quote's Listen): the sitting pauses
+  const elsewhere =
+    !!mix.now && !(mix.now.source === "dive" && mix.now.label === label);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- following the controller, an outside store
+    if (elsewhere) setPlaying(false);
+  }, [elsewhere]);
+
+  function start() {
+    const now = soundCtl.getSound().now;
+    if (now?.playing && now.source !== "dive") soundCtl.toggle();
+    soundCtl.claim(player.current!);
+    // ended: from the top
+    if (part >= parts.length) restart(0);
+    // a wait: Play goes on from the part after it
+    else if (parts[part]?.kind === "pause" && parts[part].wait) {
+      intoRef.current = 0;
+      setInto(0);
+      setPart(part + 1);
+    }
+    setPlaying(true);
+  }
+  useEffect(() => {
+    startNow.current = start;
+  });
+  function restart(k: number) {
+    intoRef.current = 0;
+    setInto(0);
+    setPart(k);
+    setTake((n) => n + 1);
+  }
+
+  // play the part where the player is
+  useEffect(() => {
+    if (!playing) return;
+    const p = parts[part];
+    if (!p) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- the sitting has ended
+      setPlaying(false);
+      return;
+    }
+    let ended = false;
+    const onEnd = () => {
+      if (ended) return;
+      ended = true;
+      intoRef.current = 0;
+      setInto(0);
+      setPart((n) => n + 1);
+    };
+    if (p.kind === "pause" && p.wait) {
+      setPlaying(false);
+      return;
+    }
+    const from = intoRef.current;
+    if (p.kind === "pause") {
+      const t = window.setTimeout(onEnd, Math.max(0, p.ms - from));
+      return () => window.clearTimeout(t);
+    }
+    const el = voice();
+    const src = new URL(mediaUrl(p.src), location.href).href;
+    const at = ((p.kind === "verses" ? p.start : 0) + from) / 1000;
+    const stopAt = p.kind === "verses" ? p.end / 1000 : Infinity;
+    if (el.src !== src) el.src = src;
+    el.volume = Math.min(1, voiceLevel);
+    let gone = false;
+    const begin = async () => {
+      try {
+        if (el.readyState < 1)
+          await new Promise((done) =>
+            el.addEventListener("loadedmetadata", done, { once: true }),
+          );
+        if (gone) return;
+        if (Math.abs(el.currentTime - at) > 0.05) el.currentTime = at;
+        await el.play();
+      } catch (e) {
+        if (gone) return;
+        // the browser wants a tap, or the file will not play: hold here
+        console.warn("dive narrator held on a part:", (e as Error)?.name);
+        setPlaying(false);
+      }
+    };
+    void begin();
+    const tick = () => {
+      if (ended) return;
+      const t = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
+      intoRef.current = Math.max(0, t);
+      setInto(intoRef.current);
+      if (el.currentTime >= stopAt) {
+        el.pause();
+        onEnd();
+      }
+    };
+    // a narrator clip that will not load is passed over; a reading is held
+    const skip = () => (p.kind === "verses" ? setPlaying(false) : onEnd());
+    el.addEventListener("timeupdate", tick);
+    el.addEventListener("ended", onEnd);
+    el.addEventListener("error", skip);
+    return () => {
+      gone = true;
+      el.removeEventListener("timeupdate", tick);
+      el.removeEventListener("ended", onEnd);
+      el.removeEventListener("error", skip);
+      el.pause();
+    };
+    // a part plays once per take; the level follows below
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [playing, part, take]);
+  useEffect(() => {
+    voice().volume = Math.min(1, voiceLevel);
+  }, [voiceLevel]);
+
+  // what is being read stays in view: the page's block, or the block a
+  // caption leads into
+  const now = parts[part];
+  const heard = playing || into > 0;
+  useEffect(() => {
+    if (!playing || !now || now.kind === "pause") return;
+    const spot =
+      now.kind === "clip" && now.caption ? now.near : (now.at ?? undefined);
+    const el = blocksOf(spot)[0];
+    if (el) keepInView(el);
+    // once per part
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [playing, part, take]);
+
+  // word by word, from the voice's own clock (the Path's word light)
+  useEffect(() => {
+    if (!following || !heard || !now || now.kind === "pause") return;
+    if (now.kind === "clip" && now.caption) return lightWord(undefined);
+    const el = voice();
+    let map: ReturnType<typeof wordRanges> | null = null;
+    let mapped = "";
+    let shown: Range | undefined;
+    let line = -1;
+    let id = 0;
+    const paint = () => {
+      const ms = playing
+        ? el.currentTime * 1000 - (now.kind === "verses" ? now.start : 0)
+        : intoRef.current;
+      const lit = litAt(now, ms);
+      if (!lit) return;
+      const key = `${lit.at}#${lit.verse ?? ""}`;
+      if (key !== mapped) {
+        mapped = key;
+        map = wordRanges(now, lit, blocksOf(lit.at));
+      }
+      const range = lit.word === undefined ? undefined : map?.at(lit.word);
+      if (range === shown) return;
+      shown = range;
+      lightWord(range);
+      if (!range || !playing) return;
+      const r = range.getBoundingClientRect();
+      const top = Math.round(r.top + window.scrollY);
+      if (Math.abs(top - line) <= r.height / 2) return;
+      line = top;
+      const host = range.startContainer.parentElement;
+      if (host) keepInView(host, r);
+    };
+    const frame = () => {
+      id = requestAnimationFrame(frame);
+      paint();
+    };
+    id = requestAnimationFrame(playing ? frame : paint);
+    return () => cancelAnimationFrame(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [playing, following, heard, part, take]);
+  useEffect(() => {
+    if (!following) unmark();
+  }, [following]);
+
+  // the narrator's own words in the caption band, a picture full screen
+  const clip = now?.kind === "clip" && now.caption ? now : null;
+  const caption: Caption | null = clip
+    ? { id: `${part}|${take}`, text: clip.text, words: clip.words }
+    : null;
+  const pictureOn = !!clip?.picture && following && closed !== part && heard;
+  const captionClock = () =>
+    playing ? voice().currentTime * 1000 : intoRef.current;
+
+  // Back and On go by the parts that speak
+  const said = (k: number) => !!parts[k] && parts[k].kind !== "pause";
+  function back() {
+    let k = part - 1;
+    while (k >= 0 && !said(k)) k--;
+    restart(into > 2000 && said(part) ? part : Math.max(0, k));
+  }
+  function on() {
+    let k = part + 1;
+    while (k < parts.length && !said(k)) k++;
+    restart(Math.min(k, parts.length));
+  }
+
+  const lengths = parts.map(length);
+  const total = lengths.reduce((a, b) => a + b, 0);
+  const before = lengths.slice(0, part).reduce((a, b) => a + b, 0);
+  const done = total ? Math.min(1, (before + into) / total) : 0;
+
+  return (
+    <>
+      <NarratedPicture
+        src={pictureOn ? (clip?.picture ?? null) : null}
+        caption={captions ? caption : null}
+        shown={pictureOn}
+        playing={playing}
+        moved={take}
+        clock={captionClock}
+        onPlay={start}
+        onPause={() => setPlaying(false)}
+        onClose={() => {
+          setClosed(part);
+          on();
+        }}
+      />
+      <ListeningResting />
+      {/* Read's floating pill: the play ring between back and on */}
+      <div
+        ref={bar}
+        role="region"
+        aria-label="Sitting read aloud"
+        data-listen
+        className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
+      >
+        {/* the narrator's own words rise out of the pill's top edge, as on a
+            Path stop they rise out of its foot bar */}
+        <NarrationCaption
+          caption={caption}
+          shown={captions && !!caption && !pictureOn && heard}
+          playing={playing}
+          moved={take}
+          clock={captionClock}
+        />
+        <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-rule bg-surface-raised/95 px-1.5 py-1 font-ui shadow-raised backdrop-blur-sm">
+          <PlayRing
+            playing={playing}
+            done={done}
+            onPlay={start}
+            onPause={() => setPlaying(false)}
+            onPrev={back}
+            onNext={on}
+            prevLabel="Back a part"
+            nextLabel="On a part"
+            where="Where in this sitting"
+            time={`${clock(before + into)} of ${clock(total)}`}
+          />
+        </div>
+      </div>
+    </>
+  );
+}

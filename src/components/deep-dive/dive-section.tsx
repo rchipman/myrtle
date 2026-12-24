@@ -35,6 +35,7 @@ import {
   visibleIdeas,
 } from "@/lib/content/site-content";
 import { KICKER } from "@/lib/ui";
+import { quoteSaid } from "@/lib/content/dive-narration";
 
 export const LENS: Record<DeepDiveLens, { label: string; icon: LucideIcon }> = {
   biblical: { label: "In the Bible", icon: BookOpen },
@@ -88,6 +89,8 @@ export function DiveSection({
   });
   const sources = sourcesById(claimSourceIds(s.claims));
   const headingId = `${s.id}-heading`;
+  // what the narrator reads, marked for its word light (dive-narration-player)
+  const said = (part: string) => `dive:${s.id}/${part}`;
 
   return (
     <section
@@ -105,12 +108,13 @@ export function DiveSection({
           </span>
           <div className="min-w-0">
             <p className={KICKER_ROW}>
-              <span>
+              <span data-said={said("title")}>
                 Part {number} · {lens.label}
               </span>
             </p>
             <h2
               id={headingId}
+              data-said={said("title")}
               className="mt-1 font-read text-read-2 leading-read-tight font-medium text-balance"
             >
               {s.title}
@@ -126,22 +130,32 @@ export function DiveSection({
         <div className="mt-5 flow-root max-w-(--read-measure) font-read text-read-1 leading-read">
           {[...Array(body.length + 1).keys()].map((n) => (
             <div key={n} className="pt-4 first:pt-0">
-              {s.inserts
-                .filter((x) => x.after === n)
-                .map((x, j) => (
-                  <DiveInsertView key={j} insert={x} sources={allSources} />
-                ))}
-              {n < body.length && <p>{body[n]}</p>}
+              {s.inserts.map(
+                (x, j) =>
+                  x.after === n && (
+                    <DiveInsertView
+                      key={j}
+                      insert={x}
+                      sources={allSources}
+                      said={`${s.id}/insert-${j}`}
+                    />
+                  ),
+              )}
+              {n < body.length && (
+                <p data-said={said(`p-${n + 1}`)}>{body[n]}</p>
+              )}
             </div>
           ))}
         </div>
 
         {s.timeline && (
-          <DiveTimelineView timeline={s.timeline} sources={allSources} />
+          <div data-said={said("timeline")}>
+            <DiveTimelineView timeline={s.timeline} sources={allSources} />
+          </div>
         )}
 
         {s.views && s.views.length > 0 && (
-          <DiveViews views={s.views} sources={allSources} />
+          <DiveViews views={s.views} sources={allSources} said={s.id} />
         )}
 
         {s.quotes.length > 0 && (
@@ -151,6 +165,7 @@ export function DiveSection({
             {quoteRuns(s.quotes).map((run, i) => (
               <QuoteStack
                 key={i}
+                said={run.map((q) => quoteSaid(s.id, q.ref))}
                 className="max-w-(--read-measure)"
                 quotes={run.map((q) => ({
                   ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
@@ -215,7 +230,7 @@ export function DiveSection({
         )}
       </ReadingSurface>
 
-      <div className="mt-8">
+      <div className="mt-8" data-said={said("quiz")}>
         <Quiz
           quiz={{
             id: quiz,

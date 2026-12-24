@@ -13,16 +13,22 @@ import { PANEL_RAISED } from "@/lib/ui";
 export function DiveInsertView({
   insert,
   sources,
+  said,
 }: {
   insert: DiveInsert;
   sources: Map<string, Source>;
+  /** The insert's clip key, `<section>/insert-<n>`, to mark what is read
+   * aloud (dive-narration-player). */
+  said?: string;
 }): ReactNode {
+  const mark = (part = "") => (said ? `dive:${said}${part}` : undefined);
   const titles = (ids: string[]) =>
     ids.map((id) => sources.get(id)?.title ?? id).join(" · ");
   switch (insert.kind) {
     case "figure":
       return (
         <figure
+          data-said={mark()}
           className={cn(
             "my-8",
             insert.layout === "side" &&
@@ -34,14 +40,20 @@ export function DiveInsertView({
             shape="banner"
             className="[&_figcaption]:hidden"
           />
-          <figcaption className="pt-2 type-ui-caption text-ink-muted">
+          <figcaption
+            data-said={mark("-caption")}
+            className="pt-2 type-ui-caption text-ink-muted"
+          >
             {insert.caption} <DiveArtCredit art={insert.art} />
           </figcaption>
         </figure>
       );
     case "pull":
       return (
-        <blockquote className="my-10 border-y border-rule py-6 text-center">
+        <blockquote
+          data-said={mark()}
+          className="my-10 border-y border-rule py-6 text-center"
+        >
           <p className="font-read text-read-2 leading-read-tight font-medium text-balance">
             {insert.text}
           </p>
@@ -63,6 +75,7 @@ export function DiveInsertView({
         <div className="xl:relative xl:h-0">
           <aside
             data-margin-note
+            data-said={mark()}
             className={cn(
               PANEL_RAISED,
               "my-8 p-4 font-ui xl:absolute xl:top-1 xl:left-full xl:my-0 xl:ml-8 xl:w-52",
@@ -78,7 +91,10 @@ export function DiveInsertView({
       );
     case "primary":
       return (
-        <figure className="my-8 rounded-md border border-rule-strong bg-surface-sunken p-4 sm:p-5">
+        <figure
+          data-said={mark()}
+          className="my-8 rounded-md border border-rule-strong bg-surface-sunken p-4 sm:p-5"
+        >
           <p className="type-kicker text-ink">In their own words</p>
           <blockquote className="mt-2 font-read text-read-1 leading-read italic">
             {insert.text}
@@ -98,20 +114,26 @@ export function DiveInsertView({
       );
     case "dating":
       return (
-        <DiveDating
-          insert={insert}
-          sourceTitles={Object.fromEntries(
-            insert.positions
-              .flatMap((p) => p.sources)
-              .map((id) => [id, sources.get(id)?.title ?? id]),
-          )}
-        />
+        <div data-said={mark()}>
+          <DiveDating
+            insert={insert}
+            sourceTitles={Object.fromEntries(
+              insert.positions
+                .flatMap((p) => p.sources)
+                .map((id) => [id, sources.get(id)?.title ?? id]),
+            )}
+          />
+        </div>
       );
     case "tree":
-      return <DiveTree insert={insert} />;
+      return (
+        <div data-said={mark()}>
+          <DiveTree insert={insert} />
+        </div>
+      );
     case "gallery":
       return (
-        <div className="my-8 font-ui">
+        <div data-said={mark()} className="my-8 font-ui">
           <p className="type-kicker text-ink">{insert.title}</p>
           <ul className="mt-3 grid gap-4 sm:grid-cols-2">
             {insert.items.map((it, i) => (
@@ -121,10 +143,12 @@ export function DiveInsertView({
                   shape="card"
                   className="[&_figcaption]:hidden"
                 />
-                <p className="mt-2 text-xs text-ink-muted tabular-nums">
-                  {it.year}
-                </p>
-                <p className="text-sm leading-relaxed">{it.caption}</p>
+                <div data-said={mark(`-item-${i + 1}`)}>
+                  <p className="mt-2 text-xs text-ink-muted tabular-nums">
+                    {it.year}
+                  </p>
+                  <p className="text-sm leading-relaxed">{it.caption}</p>
+                </div>
                 {it.art.image && (
                   <p className="mt-1 type-ui-caption text-ink-muted">
                     <DiveArtCredit art={it.art} />

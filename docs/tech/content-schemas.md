@@ -143,6 +143,11 @@ failures):
   `scripts/audio/dive-narration-script.mjs` writes its script for Rob. A
   papyrus's numeral is said as a number (`spoken.mjs`: Anastasi Five), a
   king's as an ordinal. The clip-tails check covers `public/audio/dives`.
+  The sitting page plays it: `diveScript` (`src/lib/content/dive-narration.ts`)
+  turns the heard order into `stop-narration.ts`'s parts (its `Said` takes
+  `dive:<key>`, the block on the page that carries `data-said`; a clip may
+  carry `modest`, its picture's nudity view, and `near`, the block a caption
+  leads into), and `DiveNarrator` plays them.
 
 ## Changing a schema
 

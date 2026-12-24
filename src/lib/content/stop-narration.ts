@@ -70,7 +70,9 @@ export type Said =
   | "further"
   | `verse:${string}`
   /** A reading's lead-in, printed on the reading's slide (mock B). */
-  | `lead:${string}`;
+  | `lead:${string}`
+  /** A deep dive's block, by its clip key (dive-narration-player). */
+  | `dive:${string}`;
 
 /** A word as heard: [from, to) in its text, and its start and end in ms
  * (align-narration.py for a clip, align.py for a reading). */
@@ -119,6 +121,13 @@ export type NarrationPart =
       /** Only while this view of the opening shows: its sketch with AI
        * art on ("ai"), its painting with it off ("plain"). */
       view?: "ai" | "plain";
+      /** A deep dive's picture with a nudity swap: the original's part
+       * (false), said while artworks with nudity show, or the swap's (true),
+       * said while they are hidden (dive-narration-player). */
+      modest?: boolean;
+      /** Kept in view while a caption is said: the page block it leads into
+       * (a deep dive's lead-in, its quote; dive-narration-player). */
+      near?: Said;
     }
   | {
       kind: "verses";
@@ -727,7 +736,7 @@ export function stepLeads(parts: NarrationPart[] | undefined) {
  * Each verse's window in the chapter's reading, for a one-chapter ref, all
  * on the reading's own card.
  */
-function verseTimes(ref: string) {
+export function verseTimes(ref: string) {
   const r = parseRef(ref)?.ranges[0];
   if (!r || r.start.chapter !== r.end.chapter) return undefined;
   return chapterAudio(r.start.book, r.start.chapter, "BSB")

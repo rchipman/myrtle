@@ -71,7 +71,7 @@ const LAND_MS = 520;
 
 /** A step's parts less the breaths left with nothing to breathe between
  * (a welcome or another mode's clip left out beside them). */
-function unbreathed(parts: NarrationPart[]) {
+export function unbreathed(parts: NarrationPart[]) {
   return parts.filter(
     (p, i) =>
       p.kind !== "pause" ||
@@ -1119,7 +1119,7 @@ export function StopNarrator({
 }
 
 /** Takes every follow-along mark off the page. */
-function unmark() {
+export function unmark() {
   for (const el of document.querySelectorAll(
     "[data-said][data-now], [data-said] [data-v][data-now]",
   ))
@@ -1132,7 +1132,7 @@ const WORD = "follow-word";
 
 /** Lights one word, or none. Where the browser can't paint highlights the
  * block's wash stands alone. */
-function lightWord(range: Range | undefined) {
+export function lightWord(range: Range | undefined) {
   setWordBoxes(WORD, range);
 }
 
@@ -1167,7 +1167,7 @@ function textNodes(roots: HTMLElement[]) {
  * verse's, by their offsets in the verse's BSB text, as the reader finds
  * them. Nothing where the part has no timings: the block's mark stands.
  */
-function wordRanges(
+export function wordRanges(
   p: NarrationPart | undefined,
   now: Lit,
   blocks: HTMLElement[],
@@ -1346,7 +1346,7 @@ function cardOf(el: HTMLElement) {
  * only when it has left it, as the reader keeps its voice in view; up and
  * down only, so a deck's track never slides. Reduced motion: no glide.
  */
-function keepInView(el: HTMLElement, rect?: DOMRect) {
+export function keepInView(el: HTMLElement, rect?: DOMRect) {
   let box: HTMLElement | null = el.parentElement;
   while (box) {
     const y = getComputedStyle(box).overflowY;

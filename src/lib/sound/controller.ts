@@ -29,7 +29,7 @@ export type Mix = { voice: number; music: number; sound: number };
 export type Layer = keyof Mix;
 
 /** Who is speaking: each kind of player that claims the controller. */
-export type Source = "reader" | "mini" | "quote" | "path" | "library";
+export type Source = "reader" | "mini" | "quote" | "path" | "dive" | "library";
 
 export type Player = {
   source: Source;

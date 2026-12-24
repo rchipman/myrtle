@@ -35,6 +35,8 @@ import {
 } from "@/lib/content/site-content";
 import { chipParagraphs } from "@/lib/then-now";
 import { MarginNotes } from "@/components/deep-dive/margin-notes";
+import { DiveNarrator } from "@/components/deep-dive/dive-narrator";
+import { diveScript } from "@/lib/content/dive-narration";
 import {
   DiveSection,
   KICKER_ROW,
@@ -77,6 +79,8 @@ export function DivePage({
   const sittingIx = sittings?.findIndex((x) => x.id === sittingId) ?? -1;
   if (sittingId && sittingIx < 0) notFound();
   const sitting = sittings && sittingIx >= 0 ? sittings[sittingIx] : undefined;
+  // the sitting read aloud, once every clip of it is voiced (dive-narration-player)
+  const narration = sitting ? diveScript(dive.id, sitting.id) : undefined;
   const overview = !!sittings && !sitting;
   const shown = sitting
     ? dive.sections.filter((x) => sitting.sections.includes(x.id))
@@ -210,7 +214,10 @@ export function DivePage({
                       ` · Sitting ${sittingIx + 1} of ${sittings!.length} · ${sitting.minutes} minutes`}
                   </span>
                 </p>
-                <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
+                <h1
+                  data-said={sitting ? `dive:${sitting.id}/opening` : undefined}
+                  className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance"
+                >
                   {sitting ? sitting.title : subject.name}
                 </h1>
                 {(subject.say || subject.original) && (
@@ -223,7 +230,10 @@ export function DivePage({
                     )}
                   </p>
                 )}
-                <p className="mt-3 font-sans text-base text-ink-muted">
+                <p
+                  data-said={sitting ? `dive:${sitting.id}/opening` : undefined}
+                  className="mt-3 font-sans text-base text-ink-muted"
+                >
                   {sitting ? sitting.question : dive.dek}
                 </p>
                 {overview && dive.question && (
@@ -362,7 +372,12 @@ export function DivePage({
               aria-label="Sittings"
               className="mt-14 border-t border-rule pt-6 font-ui"
             >
-              <p className="text-sm text-ink-muted">{sitting.bridge}</p>
+              <p
+                data-said={`dive:${sitting.id}/bridge`}
+                className="text-sm text-ink-muted"
+              >
+                {sitting.bridge}
+              </p>
               <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
                 {sittingIx > 0 ? (
                   <Link
@@ -422,6 +437,12 @@ export function DivePage({
           )}
         </article>
         <MarginNotes />
+        {narration && (
+          <DiveNarrator
+            parts={narration}
+            label={`${sitting!.title} · ${subject.name}`}
+          />
+        )}
         {folio && overview && (
           <DiveFolioPanel
             sections={sectionRefs}

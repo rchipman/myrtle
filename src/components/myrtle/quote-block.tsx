@@ -186,8 +186,19 @@ export function QuoteStack({
   open?: boolean;
   className?: string;
 }) {
-  if (quotes.length === 1)
-    return <QuoteBlock quote={quotes[0]} open={open} className={className} />;
+  if (quotes.length === 1) {
+    const one = (
+      <QuoteBlock quote={quotes[0]} open={open} className={className} />
+    );
+    // marked for the follow-along like each passage of a stack
+    return said?.[0] ? (
+      <div className="now-verse" data-said={said[0]}>
+        {one}
+      </div>
+    ) : (
+      one
+    );
+  }
   return (
     <figure
       className={cn(
