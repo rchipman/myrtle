@@ -13,6 +13,7 @@
  */
 import { useEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
+import { SoundMix } from "@/components/bible/sound-mix";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
 import {
   NarrationCaption,
@@ -351,11 +352,12 @@ export function DiveNarrator({
         role="region"
         aria-label="Sitting read aloud"
         data-listen
-        className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
+        className="dive-player pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3"
       >
         {/* the narrator's own words rise out of the pill's top edge, as on a
             Path stop they rise out of its foot bar */}
         <NarrationCaption
+          tucked
           caption={caption}
           shown={captions && !!caption && !pictureOn && heard}
           playing={playing}
@@ -374,6 +376,25 @@ export function DiveNarrator({
             nextLabel="On a part"
             where="Where in this sitting"
             time={`${clock(before + into)} of ${clock(total)}`}
+          />
+          {/* before the first Play, what the ring plays */}
+          {!heard && (
+            <span className="pr-1 type-ui-label text-ink">
+              Listen to this sitting
+            </span>
+          )}
+          {/* the one sound menu, with Pause all (no beds under a dive) */}
+          <SoundMix
+            id="dive-sound"
+            heading="Under the sitting"
+            end
+            clear=".narr-band[data-shown] .atlas-cinema-line"
+            mix={mix.mix}
+            onLevel={soundCtl.setLevel}
+            music={false}
+            sound={false}
+            playing={heard}
+            follow
           />
         </div>
       </div>

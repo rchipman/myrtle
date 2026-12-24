@@ -2018,6 +2018,12 @@ html[data-atlas-cinema] .cinema-show {
    footer's top edge and clips there, so the band, tucked a full height down,
    is behind the footer until it rises, and sinks the same way. It may still
    fade. */
+/* A deep dive's player is a floating pill, not a full-width foot bar: the
+ * caption rises from its top edge with only its own band, no letterbox bar
+ * (dive-narration-player) */
+.dive-player .narr-band-bar {
+  display: none;
+}
 .narr-band-tuck {
   position: absolute;
   inset-inline: 0;
