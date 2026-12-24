@@ -20,6 +20,42 @@ describe("narration keys both ways (narration-pipeline-checks)", () => {
     expect(r.wordLight).toEqual([]);
   });
 
+  it("every narrated path voices no clip its stops don't play, reads every lead-in, and its idea clips' word light follows (narration-polish-rollout)", async () => {
+    const { readdirSync } = await import("node:fs");
+    const { pathReport } = await import("./narration-keys");
+    const paths = readdirSync("content/paths/narration")
+      .filter((f) => f.endsWith(".json"))
+      .map((f) => f.replace(/\.json$/, ""));
+    expect(paths).toHaveLength(18);
+    // a quote card that is also the See it verse can't be given a lead-in
+    // (the card is silent): the only unread lead-ins allowed
+    const silentCards = new Set([
+      "Luke 2:4",
+      "Gen 3:15",
+      "Exod 12:13",
+      "Num 21:8",
+      "Deut 18:15",
+      "2Sam 7:16",
+      "Zech 9:9",
+      "Rom 16:3-5",
+    ]);
+    for (const path of paths) {
+      const r = pathReport(path);
+      r.leadIns = r.leadIns
+        .map((g) => ({
+          ...g,
+          unread: g.unread.filter((v) => !silentCards.has(v)),
+        }))
+        .filter((g) => g.unread.length || g.unplaced.length);
+      expect({ path, unplayed: r.unplayed }).toEqual({ path, unplayed: [] });
+      expect({ path, leadIns: r.leadIns }).toEqual({ path, leadIns: [] });
+      expect({ path, wordLight: r.wordLight }).toEqual({
+        path,
+        wordLight: [],
+      });
+    }
+  });
+
   it("finds a voiced clip no stop plays", async () => {
     const { pathReport } = await import("./narration-keys");
     // the Whole Story's manifest with a lead-in take the script no longer

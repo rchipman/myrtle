@@ -1,24 +1,25 @@
 import { expect, test, type Page } from "@playwright/test";
 import { existsSync, readFileSync } from "node:fs";
 
+const PATH = process.env.PLAYTHROUGH_PATH ?? "whole-story";
 const json = <T>(file: string): T =>
   JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), "utf8"));
 const manifest = json<Record<string, { src: string; text?: string }>>(
-  "data/audio/narration/whole-story.json",
+  `data/audio/narration/${PATH}.json`,
 );
 type Stop = {
   id: string;
   sketch?: { src?: string };
   picture?: { src?: string };
 };
-const path = json<{ sessions: Stop[]; sideStops: Stop[] }>(
-  "content/paths/whole-story.json",
+const path = json<{ sessions: Stop[]; sideStops?: Stop[] }>(
+  `content/paths/${PATH}.json`,
 );
 
 /**
  * The Whole Story played through, every stop start to end
  * (whole-story-close-out). Long: about half an hour, so it runs only when
- * asked: PLAYTHROUGH=1 npx playwright test whole-story-playthrough
+ * asked (PLAYTHROUGH_PATH=<path> plays another path, narration-polish-rollout): PLAYTHROUGH=1 npx playwright test whole-story-playthrough
  * --global-timeout 0. PLAYTHROUGH_STOPS=a,b runs only those stops.
  *
  * Each stop opens fresh (an Explorer, nothing read), Play is pressed, and
@@ -55,12 +56,12 @@ type Probe = {
 };
 
 const road = path.sessions.map((s) => s.id);
-const side = path.sideStops.map((s) => s.id);
+const side = (path.sideStops ?? []).map((s) => s.id);
 const only = process.env.PLAYTHROUGH_STOPS?.split(",").filter(Boolean);
 const keys = Object.keys(manifest);
 const narration = json<{
   stops: Record<string, { leadIns?: Record<string, string> }>;
-}>("content/paths/narration/whole-story.json");
+}>(`content/paths/narration/${PATH}.json`);
 /** As narrate.mjs names a lead-in. */
 const slug = (s: string) =>
   s
@@ -200,6 +201,17 @@ async function playStop(page: Page, stop: string, preset?: string) {
     await page.waitForURL(`**/path/${stop}`);
   } else await page.goto(`/path/${stop}`);
   await page.waitForTimeout(1500);
+  // the Explorer's clips wait for a reader who has chosen a mode: another
+  // path's stop, opened fresh, still has none, so the Explorer is chosen first
+  if (PATH !== "whole-story") {
+    await page.evaluate(() => {
+      const v = JSON.parse(localStorage.getItem("myrtle-progress-2") ?? "{}");
+      v.mode = { mode: "explorer", at: Date.now(), seq: 99 };
+      localStorage.setItem("myrtle-progress-2", JSON.stringify(v));
+    });
+    await page.reload();
+    await page.waitForTimeout(1500);
+  }
   const playButton = page.locator('[data-listen] button[aria-label="Play"]');
 
   const probe = () =>
@@ -207,8 +219,8 @@ async function playStop(page: Page, stop: string, preset?: string) {
   // a stop ends on its hand-off; the road's last on the path's award
   const handoff =
     stop === road.at(-1)
-      ? "/whole-story/_path--award.mp3"
-      : `/whole-story/${stop}--handoff.mp3`;
+      ? `/${PATH}/_path--award.mp3`
+      : `/${PATH}/${stop}--handoff.mp3`;
   const voiced = (p: Probe) =>
     p.heard.filter((h) => !h.src.includes("/audio/beds/"));
   // Play, again if a tap landed before the page was ready: the voice has
@@ -311,7 +323,9 @@ async function playStop(page: Page, stop: string, preset?: string) {
   );
   // the opening's painting is told only with AI art off, where it shows in
   // place of the sketch (slide-art-narration)
-  const s = [...path.sessions, ...path.sideStops].find((x) => x.id === stop);
+  const s = [...path.sessions, ...(path.sideStops ?? [])].find(
+    (x) => x.id === stop,
+  );
   const painting =
     s?.sketch?.src && s.picture?.src
       ? `${stop}/art-${slug(s.picture.src.replace(/^\/art\//, "").replace(/\.\w+$/, ""))}`
@@ -320,6 +334,7 @@ async function playStop(page: Page, stop: string, preset?: string) {
     (k) =>
       k !== painting &&
       !k.endsWith("/quizintro") &&
+      !k.endsWith("/modeoffer") &&
       !(k.includes("/lead-in-") && !leads.has(k)) &&
       !(stop === road.at(-1) && k.endsWith("/handoff")),
   );
@@ -354,7 +369,12 @@ async function playStop(page: Page, stop: string, preset?: string) {
 
 for (const [width, stops] of [
   [1280, [...road, ...side]],
-  [390, ["in-the-beginning", "ruth-in-bethlehem", "he-is-risen"]],
+  [
+    390,
+    PATH === "whole-story"
+      ? ["in-the-beginning", "ruth-in-bethlehem", "he-is-risen"]
+      : [road[0], road[Math.floor(road.length / 2)], road.at(-1)!],
+  ],
 ] as const) {
   for (const stop of stops) {
     if (only && !only.includes(stop)) continue;
@@ -366,7 +386,9 @@ for (const [width, stops] of [
       expect(s.unlit).toEqual([]);
       expect(s.wrongWords).toEqual([]);
       expect(s.missing).toEqual([]);
-      expect(s.resumes).toContain(reflectStop(stop));
+      // a path that voices no reflect stop has nothing to wait on there
+      if (manifest[`${stop}/reflect-stop`] || manifest["_path/reflect-stop"])
+        expect(s.resumes).toContain(reflectStop(stop));
     });
   }
 }
@@ -381,7 +403,9 @@ function reflectStop(stop: string) {
 // Go further is open to every reader, so its invitation is said whether or
 // not the card is earned.
 test("a Go further invitation waits for Play, 1280", async ({ page }) => {
-  test.skip(!!only && !only.includes("abrahams-call"));
+  test.skip(
+    PATH !== "whole-story" || (!!only && !only.includes("abrahams-call")),
+  );
   test.setTimeout(10 * 60_000);
   await page.setViewportSize({ width: 1280, height: 900 });
   const s = await playStop(page, "abrahams-call", "passport-half");
@@ -400,7 +424,7 @@ test("a Go further invitation waits for Play, 1280", async ({ page }) => {
 // Every clip the path's manifest names is a file that is there, the Go
 // further invitations and the Scholar's lines too, which a fresh Explorer
 // never hears.
-test("every Whole Story clip is on disk", () => {
+test("every clip of the path is on disk", () => {
   const missing = Object.values(
     manifest as Record<string, { src: string }>,
   ).filter(
