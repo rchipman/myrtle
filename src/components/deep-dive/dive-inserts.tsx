@@ -3,6 +3,7 @@ import type { DiveInsert, Source } from "@/lib/content/schema";
 import { DiveArtCredit, DiveArtFigure } from "@/components/deep-dive/dive-art";
 import { DiveDating, DiveTree } from "@/components/deep-dive/dive-interactive";
 import { cn } from "@/lib/cn";
+import { treeFaces } from "@/lib/content/dive-tree";
 import { PANEL_RAISED } from "@/lib/ui";
 
 /**
@@ -128,7 +129,7 @@ export function DiveInsertView({
     case "tree":
       return (
         <div data-said={mark()}>
-          <DiveTree insert={insert} />
+          <DiveTree insert={insert} faces={treeFaces(insert)} />
         </div>
       );
     case "gallery":

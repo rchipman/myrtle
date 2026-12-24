@@ -5,6 +5,7 @@ import type { DiveInsert } from "@/lib/content/schema";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import { PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
+import { Portrait } from "@/components/myrtle/portrait";
 
 type Dating = Extract<DiveInsert, { kind: "dating" }>;
 type Tree = Extract<DiveInsert, { kind: "tree" }>;
@@ -91,8 +92,20 @@ export function DiveDating({
   );
 }
 
-/** A family tree that opens: tap a person for a line on them. */
-export function DiveTree({ insert }: { insert: Tree }) {
+/**
+ * A family tree that opens: tap a person for a line on them. Someone Myrtle
+ * has a medallion for wears it at the start of their pill, and larger beside
+ * their name once open (dive-tree-medallions, mock A); the rest keep a plain
+ * pill of the same height, so the rows keep an even beat.
+ */
+export function DiveTree({
+  insert,
+  faces = {},
+}: {
+  insert: Tree;
+  /** tree person id → portrait id (treeFaces in lib/content/dive-tree.ts) */
+  faces?: Record<string, string>;
+}) {
   const root =
     insert.people.find((p) => !p.parent && !p.spouse) ?? insert.people[0];
   const [openId, setOpenId] = useState<string>(root.id);
@@ -107,13 +120,16 @@ export function DiveTree({ insert }: { insert: Tree }) {
       type="button"
       onClick={() => setOpenId(p.id)}
       aria-pressed={openId === p.id}
+      data-tree-person={p.id}
       className={cn(
-        "rounded-md border px-2.5 py-1 text-left text-sm",
+        "inline-flex min-h-[2.375rem] items-center gap-2 rounded-md border px-2.5 py-1 text-left text-sm",
+        faces[p.id] && "pl-1.5",
         openId === p.id
           ? "border-ink bg-ink text-page"
           : "border-rule-strong bg-surface hover:bg-surface-sunken",
       )}
     >
+      {faces[p.id] && <Portrait id={faces[p.id]} size={28} accentRing alt="" />}
       {p.name}
     </button>
   );
@@ -153,9 +169,14 @@ export function DiveTree({ insert }: { insert: Tree }) {
       <div className="mt-4 grid gap-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <ul>{node(root.id)}</ul>
         <div aria-live="polite" className="sm:border-l sm:border-rule sm:pl-5">
-          <p className="font-read text-xl leading-tight font-medium">
-            {open.name}
-          </p>
+          <div className="flex items-center gap-4">
+            {faces[open.id] && (
+              <Portrait id={faces[open.id]} size={72} accentRing alt="" />
+            )}
+            <p className="font-read text-xl leading-tight font-medium">
+              {open.name}
+            </p>
+          </div>
           <p className="mt-2 text-base leading-relaxed">{open.text}</p>
           {open.refs.length > 0 && (
             <p className="mt-2 text-xs text-ink-muted">

@@ -1598,6 +1598,11 @@ export const DiveInsert = z.discriminatedUnion("kind", [
            * beside them, not under a parent. Set this or parent, not both.
            */
           spouse: Id.optional(),
+          /**
+           * Myrtle's person id, where it differs from this tree's id
+           * (Abram is `abraham`): their medallion shows beside the name.
+           */
+          person: Id.optional(),
           text: z.string().min(20).max(260),
           refs: z.array(Ref).default([]),
         }),
