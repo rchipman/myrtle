@@ -38,7 +38,9 @@ const sentence = (t) =>
 /**
  * The lines of a dive in heard order: [{ key, text, own, ...after }], `own`
  * true for the narrator's own words, false for text read off the page;
- * `picture` names the file a description is of (shown while it is heard),
+ * `picture` names the file a description is of (shown while it is heard)
+ * and `choice` the group its description is one of (the slot's other
+ * files: only the one shown is heard),
  * `plays` the Bible quote whose reading follows a lead-in, and `waits`
  * what the narrator waits for after the line: "answers" (a quiz) or "play"
  * (an interactive part the reader tries first).
@@ -55,8 +57,14 @@ export function diveLines(diveId, { missing } = {}) {
   };
   // prefix: `<sitting>/`, `<section>/`, or an insert's key and a dash
   const art = (prefix, a) => {
-    for (const src of artSrcs(a))
-      own(`${prefix}${artKey(src)}`, n.art?.[src], true, { picture: src });
+    const srcs = artSrcs(a);
+    for (const src of srcs)
+      own(`${prefix}${artKey(src)}`, n.art?.[src], true, {
+        picture: src,
+        // one picture shown of several (sketch, painting, swap): the
+        // reader's settings pick it, and only its description is heard
+        ...(srcs.length > 1 ? { choice: `${prefix}${artKey(srcs[0])}` } : {}),
+      });
   };
   const sections = new Map(d.sections.map((s) => [s.id, s]));
   d.sittings.forEach((si) => {
@@ -73,12 +81,15 @@ export function diveLines(diveId, { missing } = {}) {
       page(`${id}/title`, `Part ${num}. ${sentence(s.title)}`);
       own(`${id}/intro`, ns.intro, false);
       art(`${id}/`, s.art);
-      for (let p = 0; p <= s.body.length; p++) {
-        s.inserts.forEach((x, j) => {
+      // (the schema's defaults: a section may leave these out)
+      const body = s.body ?? [];
+      const inserts = s.inserts ?? [];
+      for (let p = 0; p <= body.length; p++) {
+        inserts.forEach((x, j) => {
           if (x.after !== p) return;
           insert(`${id}/insert-${j}`, x, ns.inserts?.[j]);
         });
-        if (p < s.body.length) page(`${id}/p-${p + 1}`, s.body[p]);
+        if (p < body.length) page(`${id}/p-${p + 1}`, body[p]);
       }
       if (s.timeline)
         own(`${id}/timeline`, ns.timeline, true, { waits: "play" });
@@ -88,7 +99,7 @@ export function diveLines(diveId, { missing } = {}) {
           page(`${id}/view-${i + 1}`, `${sentence(v.tradition)} ${v.text}`),
         );
       }
-      for (const q of s.quotes)
+      for (const q of s.quotes ?? [])
         own(`${id}/lead-in-${slug(q.ref)}`, ns.leadIns?.[q.ref], true, {
           plays: q.ref,
         });

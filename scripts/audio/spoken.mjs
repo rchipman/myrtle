@@ -39,6 +39,12 @@ export function spoken(text) {
         NUMBERED_BOOK,
         (_, n, book) => `${["First", "Second", "Third"][n - 1]} ${book}`,
       )
+      // the Mishnah counts chapters and mishnayot, not verses (Pirkei Avot
+      // 1:1: dive-narration)
+      .replace(
+        MISHNAH_REF,
+        (_, book, c, m) => `${book}, chapter ${c}, mishnah ${m}`,
+      )
       .replace(BARE_REF, (_, psalm, c, v, c2, v2) => {
         // a psalm is said by its number, not as a chapter (Psalm 76, verse 2)
         const at = psalm ? `${psalm}${c}` : `chapter ${c}`;
@@ -90,6 +96,7 @@ const UNITS = { km: "kilometres", mi: "miles", m: "metres", ft: "feet" };
 const UNIT_ONE = { km: "kilometre", mi: "mile", m: "metre", ft: "foot" };
 // the whole quantity, so 1 km is one kilometre and 21 km is not
 const UNIT = /(?<![\d.,])(\d[\d,]*(?:\.\d+)?) (km|mi|m|ft)\b(?!')/g;
+const MISHNAH_REF = /\b((?:Pirkei )?Avot) (\d+):(\d+)\b/g;
 // 5:24, 5:24-27, or across chapters 7:53-8:11
 const BARE_REF = /(Psalms? )?\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
 

@@ -25,13 +25,23 @@ const sittingOf = new Map(d.sittings.map((s, i) => [s.id, i + 1]));
 const sectionOf = new Map(d.sections.map((s) => [s.id, s]));
 
 const lines = diveLines(diveId);
-const ms = lines.reduce((a, l) => a + (voiced[l.key]?.ms ?? 0), 0);
+// a slot's pictures are alternatives (sketch, painting, swap): a reader
+// hears one, so the length counts the longest of each
+const longest = new Map();
+let ms = 0;
+for (const l of lines) {
+  const t = voiced[l.key]?.ms ?? 0;
+  if (l.choice) longest.set(l.choice, Math.max(longest.get(l.choice) ?? 0, t));
+  else ms += t;
+}
+for (const t of longest.values()) ms += t;
+const choices = (g) => lines.filter((l) => l.choice === g).length;
 const out = [
   `# ${d.id[0].toUpperCase()}${d.id.slice(1)}: deep dive narration script, in heard order`,
   "",
   "Every clip a reader hears on the dive's sitting pages, top to bottom (scripts/audio/dive-lines.mjs). **Narrator** is what the narrator adds (welcomes, picture descriptions, lead-ins, the quiz's invitation, the close); **Page** is the dive's own text, read word for word. [Verses] marks where the Bible reading plays in its own voice; [Waits] where the narrator stops until the reader answers or presses play.",
   "",
-  `Written by scripts/audio/dive-narration-script.mjs on ${new Date().toISOString().slice(0, 10)}: ${lines.length} clips, ${lines.filter((l) => l.own).length} the narrator's own, ${lines.filter((l) => voiced[l.key]).length} voiced, ${Math.round(ms / 60000)} minutes of audio.`,
+  `Written by scripts/audio/dive-narration-script.mjs on ${new Date().toISOString().slice(0, 10)}: ${lines.length} clips, ${lines.filter((l) => l.own).length} the narrator's own, ${lines.filter((l) => voiced[l.key]).length} voiced, up to ${Math.round(ms / 60000)} minutes heard (one description of each picture slot).`,
 ];
 let section = "";
 for (const l of lines) {
@@ -47,7 +57,7 @@ for (const l of lines) {
   }
   const who = l.own
     ? l.picture
-      ? `Narrator: picture (${l.picture})`
+      ? `Narrator: picture (${l.picture}${l.choice ? `; one of ${choices(l.choice)} for this slot, the one the reader's settings show` : ""})`
       : `Narrator: ${part}`
     : `Page: ${part}`;
   out.push("", `**${who}**`, "", l.text);

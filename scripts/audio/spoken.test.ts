@@ -2,6 +2,11 @@ import { describe, expect, it } from "vitest";
 import { misread, pronounced, spoken } from "./spoken.mjs";
 
 describe("spoken: page text for the narrator's ear", () => {
+  it("says a Mishnah reference by chapter and mishnah, not verse", () => {
+    expect(spoken("Mishnah, Pirkei Avot 1:1.")).toBe(
+      "Mishnah, Pirkei Avot, chapter 1, mishnah 1.",
+    );
+  });
   it("says a papyrus's numeral as a number, a king's as an ordinal", () => {
     expect(
       spoken(
