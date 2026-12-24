@@ -1,148 +1,162 @@
 {
   "path": "the-parables",
   "status": "draft",
-  "award": "Twelve stops and fifteen stories, from a sower by the lake to the talents on the Mount of Olives. You listened to them all, seeds and sheep, debts and barns and prayers. Here is your award.",
+  "award": "Twelve stops and fifteen stories. You've kept company with farmers and shepherds, a merchant with a pearl, a father who ran, and a man who asked only for mercy. Take the one that stays with you, and keep listening to it. Here is your award.",
+  "options": "Before we start, you can choose what the narration includes. The switches are on the screen. Follow along marks the words as I read them. Captions put my own words over the slide. Pictures described is where I tell you about a picture and how it bears on the story. Asides are the world around the story. And you can hide artworks that show the body. Everything is on to begin with. Change what you like now, or any time in Settings, and press play when you are ready.",
+  "check": "A few questions on that one. Answer them, then press play to go on.",
+  "checkExplorer": "If you'd like to test yourself, the questions are here. For now, let's keep going.",
+  "review": "Before we go on, a quick look back. These questions come from earlier stops. Answer them, then press play.",
+  "reflectStop": "Take a moment with that question. When you're ready, press play.",
+  "asides": {
+    "world": [
+      "Here is some background to help you hear the story as its first listeners might have.",
+      "Now a look at the world these stories came from.",
+      "Before the story itself, a few things that are good to know.",
+      "Let's stop for a moment and fill in what lies behind this one.",
+      "Some details here would have meant more to people then than they do to us."
+    ]
+  },
   "stops": {
     "the-sower": {
-      "welcome": "Here is where the stories begin, on the shore of the Sea of Galilee, sometime around the years 27 to 33. About a third of Jesus' recorded teaching comes in parables, short stories from farms, homes and markets. The first is about a farmer and his seed.",
-      "picture": "The sketch shows Jesus teaching from a boat. The crowd is so large that he sits in the boat on the water, while the people listen from the shore of the Sea of Galilee.",
+      "welcome": "Hello, and welcome to the parables. Over twelve stops we'll listen to stories Jesus told, about seeds and sheep, money and neighbors, and what God's kingdom is like. We begin in Galilee, sometime around the years 27 to 33.",
+      "picture": "Jesus sits in a small boat just off the shore, one hand held out as he talks. The crowd listens from the bank, some sitting, some standing. On the hillside behind them, a farmer walks his field scattering seed, with birds close behind him.",
       "leadIns": {
-        "Mark 4:1": "Beside the Sea of Galilee, a huge crowd gathers to hear Jesus. There are so many people that he has to find a new place to teach from. Listen to Mark chapter 4, verse 1.",
-        "Mark 4:30-32": "By the lake, Jesus has told the crowd about a farmer scattering seed. Now he looks for another picture of God's kingdom, a very small one. Listen to Mark chapter 4, verses 30 to 32.",
-        "Mark 4:31-32": "Jesus compares the kingdom of God to a mustard seed, the smallest seed a farmer would sow. Listen to what it becomes. Listen to Mark chapter 4, verses 31 to 32."
+        "Mark 4:1": "This is the lake where he told it. In Mark chapter 4, verse 1, listen for the word again. Jesus had taught beside this water before.",
+        "Mark 4:30-32": "Here is the smaller of the two stories, in Mark chapter 4, verses 30 to 32. Jesus starts with a question, as if he is looking for the right picture.",
+        "Mark 4:31-32": "Now hear the seed on its own. Mark chapter 4, verses 31 and 32, goes from the smallest thing to the largest. Listen for who comes to live there at the end."
       },
-      "quizIntro": "Let's see what you remember about the sower.",
-      "modeOffer": "You've heard the story of the sower, and why Jesus told stories of the kingdom.",
-      "explorerRecap": "From a boat on the Sea of Galilee, Jesus told of a farmer scattering seed. Some fell on the path, some on rock, some among thorns, and some on good soil, where it gave a huge crop, as much as a hundred times what was sown. Then came the mustard seed, the smallest of seeds, which grows into a plant big enough for birds to nest in. Both are stories about how God's kingdom grows.",
-      "handoff": "Next, by the same lake, an enemy sows weeds in a wheat field at night."
+      "quizIntro": "Let's see what took root.",
+      "modeOffer": "That's the first pair of stories, the farmer's field and the mustard seed.",
+      "explorerRecap": "Those were two stories about seed, and each has its own point. In the first, the same seed falls everywhere, and what matters is the ground it lands in. In the second, something very small ends up very big. Keep both in mind, because there is more planting to come.",
+      "handoff": "The next field has trouble in it. Someone has been there in the dark, sowing the wrong seed."
     },
     "weeds-and-wheat": {
-      "welcome": "Let's go back to the lake. The crowds are still gathered on the shore of the Sea of Galilee, and Jesus has another story about a field. This time, someone has been sowing trouble in the dark.",
-      "picture": "The sketch shows the weeds among the wheat. Weeds and wheat grow tall together in one field, so alike that the servants can barely tell them apart, while the owner tells them to wait.",
+      "welcome": "Good to have you here. We're still beside the water in Galilee, and still among farmers, but this story has an enemy in it.",
+      "picture": "The owner of the field stands in the ripe wheat with one hand raised, telling his workers to wait. They have come with sickles and baskets, and dark weeds are tangled through the grain in front of them.",
       "leadIns": {
-        "Matt 13:30": "By the sea, Jesus tells of an enemy who sows weeds in a man's wheat field. The servants want to pull them up right away, but the owner says no. Listen to Matthew chapter 13, verse 30.",
-        "Matt 13:43": "Later, in the house, the disciples ask Jesus to explain the story of the weeds. He says the field is the world and the harvest is the end of the age. Listen to Matthew chapter 13, verse 43."
+        "Matt 13:30": "The servants would like to start weeding at once. Matthew chapter 13, verse 30, is the owner's answer. Listen for what is to be collected first.",
+        "Matt 13:43": "Jesus finishes his explanation with a promise. In Matthew chapter 13, verse 43, he says what is ahead for the righteous, and then has a word for anyone listening."
       },
-      "quizIntro": "A few questions about the weeds and the wheat.",
-      "explorerRecap": "An enemy sowed weeds among the wheat at night. The weed is usually thought to be darnel, which looks much like wheat while it is young. The servants wanted to pull it up, but the owner said wait, or you will tear up the wheat too. Let both grow until the harvest, when they will finally be sorted. Later, in the house, Jesus explained it: the field is the world, and the harvest is the end of the age.",
-      "handoff": "Next, two of Jesus' shortest stories: a treasure in a field, and a pearl."
+      "quizIntro": "Time to sort out what you remember.",
+      "explorerRecap": "The owner knows what has been done to his field, and still he waits, for the sake of the wheat. The sorting will come, but the servants are not to do it now. Jesus kept the meaning for his disciples, once he had left the crowds and gone indoors.",
+      "handoff": "He has more to tell them there. Next come two very short stories, about people who find something worth all they own."
     },
     "treasure-and-pearl": {
-      "welcome": "Good to have you back. Jesus has gone indoors with his disciples, and now he tells two of his shortest stories, side by side. Each one is only a verse or two long, but each one asks a big question: what is worth everything you have?",
-      "picture": "The sketch shows the treasure hidden in a field. A man kneels in a field where he has just found buried treasure, his face full of joy, ready to sell everything he owns to buy that field.",
+      "welcome": "Come in and sit down. This is a stop about finding things, and its stories are so short that you could easily miss them.",
+      "picture": "Two men have each found something. One kneels with his pick beside a hole in the ground, where a cracked jar has spilled its silver coins. The other, in long robes, holds up a single pearl to look at it.",
       "leadIns": {
-        "Matt 13:44": "Indoors with his disciples, Jesus gives more pictures of the kingdom of heaven. The first is about a man who stumbles on something in a field. Listen to Matthew chapter 13, verse 44.",
-        "Matt 13:45-46": "Jesus pairs the hidden treasure with another story. This time a merchant is out searching for fine pearls, among the costliest jewels anyone could own. Listen to Matthew chapter 13, verses 45 to 46."
+        "Matt 13:44": "The whole of the first story fits into one verse, Matthew chapter 13, verse 44. Listen for the man's mood as he sells what he has.",
+        "Matt 13:45-46": "Nobody says the first man was looking for treasure. The merchant in Matthew chapter 13, verses 45 and 46, has been searching all along."
       },
-      "quizIntro": "Ready for a few questions about the treasure and the pearl?",
-      "explorerRecap": "A man found treasure buried in a field. He did not steal it. He hid it again and, full of joy, sold everything to buy the whole field. A merchant found a pearl of great value, a fortune in one hand, and he too sold all he had to buy it. Most readers take both stories to be about the worth of the kingdom of heaven, though a few read the merchant as Jesus himself.",
-      "handoff": "Next, on the road to Jerusalem, a lawyer asks Jesus, who is my neighbor?"
+      "quizIntro": "See what you can dig up from those stories.",
+      "explorerRecap": "One man comes across his treasure, and the other has been hunting for his. After that they do the same thing. Each gives up all he has for the one thing he has found, and the story never suggests it was a bad bargain.",
+      "handoff": "From here we leave the lake behind and take the road to Jerusalem. A man who knows the Law well has a question for Jesus, and the answer has a stranger in it."
     },
     "who-is-my-neighbor": {
-      "welcome": "Let's join Jesus on the road to Jerusalem. An expert in the law has come with a question about eternal life, and a second question hiding behind it: who exactly is my neighbor? Jesus answers with one of his best known stories.",
-      "picture": "The sketch shows the good Samaritan. On a rocky desert road, a Samaritan kneels beside a beaten stranger, binding his wounds, after a priest and a Levite have passed him by.",
+      "welcome": "Now we're on the road, and we'll be on it for a good part of this path. You may know this story already. Try to hear it as if it were new.",
+      "picture": "On a rocky road through the hills, a Samaritan kneels by a wounded man, pouring from a small flask onto his bandaged arm. A donkey waits beside them. Farther down the road are two more figures, the priest and the Levite who passed him by.",
       "leadIns": {
-        "Luke 10:30": "An expert in the law asks Jesus, who is my neighbor? Jesus answers with a story set on the steep, rocky road down from Jerusalem to Jericho. Listen to Luke chapter 10, verse 30.",
-        "Luke 10:33-34": "A priest has seen the beaten man and passed by on the other side. So has a Levite. Then a Samaritan comes down the road. Jews and Samaritans have long been bitter rivals. Listen to Luke chapter 10, verses 33 to 34.",
-        "Luke 10:36-37": "Jesus has finished the story of the Samaritan who stopped. Now he turns the lawyer's question around. Listen to Luke chapter 10, verses 36 to 37."
+        "Luke 10:30": "The story runs between two real cities. Luke chapter 10, verse 30, sets out from one of them, and within a sentence everything has gone wrong.",
+        "Luke 10:33-34": "Two men have seen him already and kept to the far side. Now, in Luke chapter 10, verses 33 and 34, a third man comes along. Count the things he does.",
+        "Luke 10:36-37": "Jesus hands the question back, turned around. In Luke chapter 10, verses 36 and 37, notice that the lawyer gives the right answer without saying the word Samaritan."
       },
-      "quizIntro": "Let's check what you remember about the good Samaritan.",
-      "explorerRecap": "A man going down from Jerusalem to Jericho was beaten by robbers and left half dead. A priest passed by, and so did a Levite. Some think they feared the man was dead, since touching a body would make them unclean. Then a Samaritan, from a people the Jews had long been rivals with, stopped, bound his wounds and paid for his care. Which one was a neighbor? Jesus said, go and do likewise.",
-      "handoff": "Next, a rich farmer builds bigger barns, and makes big plans."
+      "quizIntro": "The lawyer had his questions. Here are yours.",
+      "explorerRecap": "The lawyer wanted to know who counts as a neighbor. Jesus showed him someone being one, and chose a man from the other side of an old rivalry to do it. The story ends with something to do, and it is said to the lawyer himself.",
+      "handoff": "Next, someone in the crowd wants help with a family quarrel over money. What he gets is a story about a farmer with too much grain."
     },
     "rich-toward-god": {
-      "welcome": "Here we are again on the road to Jerusalem. A man in the crowd calls out to Jesus. He wants Jesus to make his brother share the family inheritance. Jesus will not settle the case, but he has a story about wanting more.",
-      "picture": "The sketch shows the rich man and his bigger barns. A farmer stands proudly before his new barns, piled high with grain, sure that he has enough stored away for many years.",
+      "welcome": "Glad you're here. This stop is about having plenty, and about a question that a full barn can't answer.",
+      "picture": "It is night, and a single star is out. A rich man in fine clothes lifts his cup beside a pile of full sacks. Behind him the new barns stand in their scaffolding, and two workers are still carrying more sacks.",
       "leadIns": {
-        "Luke 12:15": "A man in the crowd asks Jesus to make his brother share the family inheritance. Jesus will not judge the case. Instead, he gives a warning. Listen to Luke chapter 12, verse 15.",
-        "Luke 12:20-21": "A rich farmer has a bumper crop. He builds bigger barns and plans to take life easy for years. Then God speaks. Listen to Luke chapter 12, verses 20 to 21."
+        "Luke 12:15": "The warning comes before the story. In Luke chapter 12, verse 15, Jesus speaks to everyone there, not only to the man with the complaint.",
+        "Luke 12:20-21": "The farmer has finished talking to himself. In Luke chapter 12, verses 20 and 21, God speaks to him, and leaves him with one question."
       },
-      "quizIntro": "A few questions about the bigger barns.",
-      "explorerRecap": "A man wanted Jesus to make his brother share an inheritance. Jesus warned against every kind of greed instead. He told of a rich farmer who built bigger barns for his bumper crop and planned to take life easy. The farmer talked only to himself: my crops, my barns, my goods. Jesus does not say he was a thief. But that very night his life was required of him, and he was not rich toward God.",
-      "handoff": "Next, the Pharisees grumble, and Jesus tells of a shepherd searching for one lost sheep."
+      "quizIntro": "How much did you store up? Let's find out.",
+      "explorerRecap": "The farmer planned for years ahead, and it was the next few hours he had not thought about. In all his planning, we never hear him ask who else the grain might be for. Jesus leaves the brothers to settle their own case. He gives the rest of the crowd something to think about instead.",
+      "handoff": "The next stop starts with a complaint about the company Jesus keeps. He answers it with a sheep and a coin."
     },
     "one-lost-sheep": {
-      "welcome": "Let's pick up the story on the road. Tax collectors and sinners are crowding around to hear Jesus, and the Pharisees and scribes are grumbling: this man welcomes sinners and eats with them. So Jesus tells three stories about things that are lost.",
-      "picture": "The sketch shows the lost sheep and the lost coin, found. A shepherd carries a sheep home on his shoulders, and a woman holds up the silver coin she swept the house to find, both calling their friends to celebrate.",
+      "welcome": "Welcome back. Something goes missing in each story here, and someone goes looking for it. Notice what they do once it turns up.",
+      "picture": "On one side, a shepherd comes down the hill with a sheep across his shoulders. On the other, a woman stands in her doorway with a lamp in one hand and her coin in the other, and people crowd around the step to share her good news.",
       "leadIns": {
-        "Luke 15:4-5": "The Pharisees and scribes grumble that Jesus eats with sinners. So he asks them to imagine a shepherd with a hundred sheep, who loses one. Listen to Luke chapter 15, verses 4 to 5.",
-        "Luke 15:7": "The shepherd has found his lost sheep and called his friends and neighbors to celebrate. Now Jesus tells the grumblers what the story means. Listen to Luke chapter 15, verse 7.",
-        "Luke 15:10": "A woman has ten silver coins, perhaps her household's savings, and she loses one. She lights a lamp and sweeps the whole house until she finds it. Listen to Luke chapter 15, verse 10."
+        "Luke 15:4-5": "Jesus begins by asking his critics what they would do. In Luke chapter 15, verses 4 and 5, listen for how long the shepherd keeps looking.",
+        "Luke 15:7": "The sheep is home and the neighbors have been called. Now Luke chapter 15, verse 7, moves from one shepherd's joy to the joy of heaven.",
+        "Luke 15:10": "The coin has been found too, and Jesus ends its story in nearly the same way. In Luke chapter 15, verse 10, listen for where the joy is this time."
       },
-      "quizIntro": "Let's see what stuck from the lost sheep and coin.",
-      "explorerRecap": "When the Pharisees grumbled that Jesus ate with tax collectors and sinners, he told stories of things lost and found. A shepherd left the ninety nine to look for one lost sheep. A woman lit a lamp and swept her house for one silver coin. Each called friends and neighbors to celebrate. Heaven rejoices, Jesus said, over one sinner who repents. Many readers hear an echo of God as the shepherd searching for his flock.",
-      "handoff": "Next, the third story in the set, the longest: a son who leaves home, and a father who runs."
+      "quizIntro": "Now let's go looking for some answers.",
+      "explorerRecap": "First it was one in a hundred, then one in ten. Both times the search goes on until the lost thing is found, and the finder can't keep it quiet. That is how Jesus answers the grumbling about his dinner company. When even one person comes back, he says, heaven is glad.",
+      "handoff": "There is a third story still to come. This time, the one who is lost will have to decide to come home."
     },
     "the-father-runs": {
-      "welcome": "Here we are with the third of Jesus' stories about the lost, and the longest. The tax collectors are still listening, and the Pharisees are still grumbling. This time, what is lost is not a sheep or a coin. It is a son.",
-      "picture": "The sketch shows the father running to his lost son. An old man hurries down the road with his arms open wide, toward the younger son who has finally come home.",
+      "welcome": "Here is the story that the sheep and the coin were leading up to. There are two sons in it, so keep an eye on both.",
+      "picture": "The father is running, his robe flying out behind him, toward a son in torn clothes who has dropped to his knees. Servants follow with a robe, a ring and sandals. By the gate to the field, the older brother stands with his arms folded.",
       "leadIns": {
-        "Luke 15:20": "A younger son has asked for his share of the estate, left home, and wasted it all. Starving, he heads home, hoping only to be a hired hand. Listen to Luke chapter 15, verse 20.",
-        "Luke 15:24": "The father has embraced his son and called for the best robe and a feast. Now he tells his household why they are celebrating. Listen to Luke chapter 15, verse 24.",
-        "Luke 15:31-32": "The older brother hears the music and is angry. He will not go in to the feast. So his father comes out to plead with him. Listen to Luke chapter 15, verses 31 to 32."
+        "Luke 15:20": "The son has his speech ready. In Luke chapter 15, verse 20, listen for which of them sees the other first, and what he does next.",
+        "Luke 15:24": "The father has sent for the best of everything. Luke chapter 15, verse 24, gives his reason, and he says it in two different ways.",
+        "Luke 15:31-32": "The older brother has had his say, and it was an angry one. In Luke chapter 15, verses 31 and 32, the father gives the same reason as before, with one change. This son of mine is now this brother of yours."
       },
-      "quizIntro": "A few questions about the father and his sons.",
-      "explorerRecap": "A younger son asked for his share of the estate, left home and wasted it all. He ended up feeding pigs, about as low as a Jewish son could fall. Starving, he came home hoping only to be a hired hand. But his father saw him a long way off, ran to embrace him, and threw a feast. The older brother was angry and would not go in. Jesus never says whether he does.",
-      "handoff": "Next, back in Capernaum, Peter asks how many times he has to forgive."
+      "quizIntro": "While the music is still playing, here are a few questions.",
+      "explorerRecap": "The father goes out twice, once for each son. One comes back with nothing to offer, and finds he is still a son. The other has never been away, and when we last see him he is standing outside. The people who grumbled at Jesus may have heard themselves in him.",
+      "handoff": "Next we go back a little, to Galilee, where Peter would like to know when he can stop forgiving."
     },
     "seventy-seven-times": {
-      "welcome": "Let's step back in time a little, to Capernaum by the Sea of Galilee. Jesus and his disciples are in a house, and Peter has a question about forgiveness. How many times is enough? Jesus answers with a number, and then a story.",
-      "picture": "The sketch shows the unforgiving servant. A servant who has just been forgiven a huge debt grabs a fellow servant who owes him only a little, while others look on in shock.",
+      "welcome": "We've left the road for one stop, and we're in Capernaum, near the lake where this path began. Peter has been doing some counting.",
+      "picture": "There are two scenes here. In a pillared hall, a servant kneels with his hands together before the king. Then, outside, the same servant has a ragged man by the collar, while two others look on with their hands to their faces.",
       "leadIns": {
-        "Matt 17:24": "Jesus and his disciples have come back to Capernaum. There, the collectors of the temple tax come to Peter with a question about Jesus. Listen to Matthew chapter 17, verse 24.",
-        "Matt 18:21-22": "Peter comes to Jesus with a question. How often must he forgive a brother who wrongs him? He offers a number that sounds generous. Listen to Matthew chapter 18, verses 21 to 22.",
-        "Matt 18:33": "A servant has been forgiven a debt he could never repay. Then he has a fellow servant jailed over a small debt. The master calls him back. Listen to Matthew chapter 18, verse 33.",
-        "Matt 18:35": "The master has handed the unforgiving servant over to the jailers. Now Jesus tells Peter and the disciples what the story means for them. Listen to Matthew chapter 18, verse 35."
+        "Matt 17:24": "This is the town they had come back to. In Matthew chapter 17, verse 24, Peter is asked about another payment, the temple tax.",
+        "Matt 18:21-22": "Peter puts forward a number of his own, and he may have thought it generous. Matthew chapter 18, verses 21 and 22, has his number and then the one Jesus gives him.",
+        "Matt 18:33": "The king has heard what his servant did next. In Matthew chapter 18, verse 33, he puts it to him as a question.",
+        "Matt 18:35": "The story is over now, and Jesus speaks straight to his disciples. Listen for the last three words of Matthew chapter 18, verse 35, because they say what kind of forgiving he means."
       },
-      "quizIntro": "Let's check what you remember about forgiveness.",
-      "explorerRecap": "Peter asked whether forgiving seven times was enough. Jesus said seventy seven times, and some Bibles read seventy times seven. Then he told of a servant who owed ten thousand talents, more than anyone could earn in many lifetimes. His master forgave it all. But the servant went straight out and had a fellow servant jailed over about a hundred days' pay. Jesus tells Peter to forgive without keeping count.",
-      "handoff": "Next, on the road through Judea, workers hired late in the day get a full day's pay."
+      "quizIntro": "Peter liked to keep count, so here are some questions to count.",
+      "explorerRecap": "A king lets go of a debt too big to imagine, and the man he set free can't let go of a small one. That is what Jesus sets beside Peter's sum. In this story, forgiving someone else begins with remembering how much you have been forgiven.",
+      "handoff": "Then it's back to the road, and to a vineyard where the pay at the end of the day starts an argument."
     },
     "the-eleventh-hour": {
-      "welcome": "Here we are on the road again. Jesus has left Galilee for Judea, heading toward Jerusalem. Peter reminds him that the disciples have left everything to follow him. Jesus promises a reward, then says something puzzling: the first will be last, and the last first.",
-      "picture": "The sketch shows the workers in the vineyard. At the end of the day, the owner pays the men hired last a full day's wage, while those who worked since morning stand by, frowning.",
+      "welcome": "Welcome to the vineyard. Think of a long, hot day of work, and then of standing in line for your pay.",
+      "picture": "The sun is low over the vines. A man at a table drops silver coins into a worker's open hands, while the owner stands by in a red robe. The rest wait in line, and two of them have their arms folded.",
       "leadIns": {
-        "Matt 19:1": "Jesus has finished his teaching in Galilee. Now he sets out on the road that will lead him to Jerusalem. Listen to Matthew chapter 19, verse 1.",
-        "Matt 20:6-7": "A landowner has been hiring workers for his vineyard all day. Late in the afternoon, at about the eleventh hour, he goes back to the marketplace. Listen to Matthew chapter 20, verses 6 to 7.",
-        "Matt 20:15-16": "Every worker gets a denarius, a full day's wage, even those who worked only one hour. The ones who worked all day grumble. The owner answers. Listen to Matthew chapter 20, verses 15 to 16."
+        "Matt 19:1": "This is the country Jesus had come into when he told it. Matthew chapter 19, verse 1, marks the move, with Galilee now behind him.",
+        "Matt 20:6-7": "The working day is nearly over. In Matthew chapter 20, verses 6 and 7, the owner asks the men still standing there a question, and their answer is a sad one.",
+        "Matt 20:15-16": "The men who began at dawn have complained, and the owner has reminded them what they agreed to. Matthew chapter 20, verses 15 and 16, has his last two questions, and then a closing line from Jesus."
       },
-      "quizIntro": "A few questions about the workers in the vineyard.",
-      "explorerRecap": "A landowner hired workers through the day, some at dawn and some at the eleventh hour. The last men had stood in the marketplace all day because no one had hired them. At evening he paid them all a denarius, a full day's wage. Those who worked all day grumbled. Are you envious because I am generous? he asked. Readers have long struggled with this story, and many see in it a picture of grace freely given.",
-      "handoff": "Next, a rich man feasts every day, and a beggar lies at his gate."
+      "quizIntro": "Before you collect your pay, some questions.",
+      "explorerRecap": "Nobody in the story is cheated. The first men get what they were promised, and the last get a whole day's money for an hour. The trouble starts when they see each other's pay. The owner calls it being generous, and we never hear what the workers say to that.",
+      "handoff": "The next story has a gate in it. On one side is a man with everything, and on the other is a man with nothing."
     },
     "a-great-chasm": {
-      "welcome": "Let's go on down the road to Jerusalem. Some Pharisees who love money have been listening to Jesus, and now they are scoffing at him. So he tells them a story about a rich man, a poor man, and what happens after they die.",
-      "picture": "The sketch shows the rich man and Lazarus. A rich man dressed in purple feasts at his table, while just outside his gate a beggar named Lazarus lies hungry, with dogs nearby.",
+      "welcome": "This may be the most unsettling story on the path, because it keeps going after the people in it have died. We'll take it slowly.",
+      "picture": "Through an open gate you can see a rich man in purple, leaning back among the guests at his feast. Outside on the step lies Lazarus in worn clothes, propped against the wall, with two dogs beside him.",
       "leadIns": {
-        "Luke 16:25": "A rich man feasted every day while a beggar named Lazarus lay at his gate. Both have died. Now the rich man, in torment, calls out to Abraham. Listen to Luke chapter 16, verse 25.",
-        "Luke 16:31": "The rich man begs Abraham to send Lazarus to warn his five brothers. Abraham says they have Moses and the Prophets. The rich man says that is not enough. Listen to Luke chapter 16, verse 31."
+        "Luke 16:25": "The rich man has asked for a drop of water. In Luke chapter 16, verse 25, Abraham calls him child, and asks him to look back.",
+        "Luke 16:31": "The rich man is sure that a visitor from the dead would change his brothers' minds. Abraham has the final word, and it comes in Luke chapter 16, verse 31."
       },
-      "quizIntro": "Ready for a few questions about the rich man and Lazarus?",
-      "explorerRecap": "A rich man dressed in purple, a cloth so costly it marked the very rich, and he feasted every day. A beggar named Lazarus lay at his gate. Both died. Lazarus was carried to Abraham's side, a Jewish picture of comfort, while the rich man was in torment. A great chasm lay between them, and Moses and the Prophets were warning enough. Christians differ on whether this is a parable or a real event.",
-      "handoff": "Next, two men go up to the temple to pray, and only one goes home right with God."
+      "quizIntro": "Here are some questions from both sides of the gate.",
+      "explorerRecap": "In this story the poor man has a name, and the rich man is never given one. While they lived, only a gate stood between them. Afterward there is a gap that nobody can cross. The five brothers are still alive, though, and they already have what they need to hear.",
+      "handoff": "Two stops to go. The next takes us up to the temple, to listen in on two prayers."
     },
     "two-men-at-prayer": {
-      "welcome": "Here we are, not far now from Jerusalem. Jesus is speaking to some people who trust in their own goodness and look down on everyone else. His story takes them up to the temple, where two very different men have come to pray.",
-      "picture": "The sketch shows the Pharisee and the tax collector at prayer. In the temple court, one man stands tall and confident, while another stands far off, head bowed, beating his breast.",
+      "welcome": "Welcome. Jesus is still on his way to Jerusalem, but in this story he sends his listeners on ahead, into the temple courts.",
+      "picture": "In a wide stone court, a man in a striped prayer shawl stands with his face lifted and his hands raised. Well behind him, another man stands against a pillar with his head down and one hand on his chest.",
       "leadIns": {
-        "Luke 18:10": "Jesus speaks to some who trust in their own goodness and look down on others. His story begins in the temple in Jerusalem. Listen to Luke chapter 18, verse 10.",
-        "Luke 18:13": "The Pharisee has thanked God that he is not like other people, and listed his fasting and his giving. Now the tax collector prays. Listen to Luke chapter 18, verse 13.",
-        "Luke 18:14": "Two men have prayed in the temple, one proud and one asking only for mercy. Jesus tells his listeners which one went home right with God. Listen to Luke chapter 18, verse 14."
+        "Luke 18:10": "Here is the place itself, the temple in Jerusalem. The story opens in Luke chapter 18, verse 10, with two people arriving for the same reason.",
+        "Luke 18:13": "We've heard the longer prayer. In Luke chapter 18, verse 13, notice what the second man does with his eyes and his hands before he says anything.",
+        "Luke 18:14": "Now Jesus gives his verdict. Listen for the word justified, which means put right with God, in Luke chapter 18, verse 14."
       },
-      "quizIntro": "Let's see what stuck from the two men at prayer.",
-      "explorerRecap": "Two men went up to the temple to pray. The Pharisees were a respected movement, and many listeners may well have expected the Pharisee to be the good man. He thanked God he was not like other people and listed his fasting and giving. The tax collector, seen as a greedy partner of Rome, stood far off, beat his breast and asked only for mercy. He was the one who went home justified.",
-      "handoff": "For the last step, Jesus sits on the Mount of Olives in his final week and tells of the talents."
+      "quizIntro": "A long prayer, a short prayer, and now some questions.",
+      "explorerRecap": "One man told God about himself, and the other asked God for help. Jesus never says that the first man's list was untrue. But only one of them came asking for something, and he is the one who went home with it.",
+      "handoff": "There is one stop left. Jesus has reached the city, his death is only days away, and he has a story about what to do while you wait."
     },
     "well-done": {
-      "welcome": "Here we are at the last stop on the path of the parables. It is Jesus' final week, just days before the Passover. He sits on the Mount of Olives, and his disciples come to ask him about the end of the age.",
-      "picture": "The sketch shows the parable of the talents. A master returns from a journey, and two servants proudly show what they have earned, while a third holds out the single talent he buried out of fear.",
+      "welcome": "You've come to the last stop on this path. The stories began with a crowd beside a lake. They end with the disciples on a hill outside Jerusalem.",
+      "picture": "The master is home, sitting in his courtyard with the sun low behind him. One servant bends over full bags of money, with coins spread on the ground. Another holds out a single dirty bag, and he still has a shovel in his other hand.",
       "leadIns": {
-        "Matt 24:3": "It is Jesus' last week before the cross. He sits on the Mount of Olives, and his disciples come to him privately with a question about the future. Listen to Matthew chapter 24, verse 3.",
-        "Matt 25:21": "A master has trusted his servants with talents of silver before a long journey. One talent alone was a fortune. Now he is back, and the first servant reports. Listen to Matthew chapter 25, verse 21.",
-        "Matt 25:29": "The third servant buried his talent out of fear and gave it back untouched. The master orders it given to the one who has ten. Listen to Matthew chapter 25, verse 29."
+        "Matt 24:3": "This is the hill where he told it. In Matthew chapter 24, verse 3, the disciples ask Jesus when, and the talents are part of his long reply.",
+        "Matt 25:21": "The first servant was trusted with five talents, and he has brought back ten. In Matthew chapter 25, verse 21, listen for what he is invited into.",
+        "Matt 25:29": "The third servant's talent has gone to the man with ten. Matthew chapter 25, verse 29, gives the reason, and it is not an easy one to hear."
       },
-      "quizIntro": "One last quiz for the parables. Let's see what stuck.",
-      "explorerRecap": "On the Mount of Olives, in his final week, Jesus told his disciples to be ready. A master trusted his servants with talents of silver, each one worth some twenty years of a laborer's wages. Two put the money to work and heard, well done, good and faithful servant. The third buried his out of fear. Most readers hear a call to use what God has given until he returns.",
+      "quizIntro": "Time to settle accounts, with the last questions on the path.",
+      "explorerRecap": "One servant was given more than twice as much as the next, yet both hear exactly the same praise. The word the master uses for each of them is faithful. The third man kept his talent safe and gave it all back, but he had done nothing with it.",
       "handoff": "That is the last of the twelve stops. Scholars, the path test is waiting; Explorers, your passport is full."
     }
   }
