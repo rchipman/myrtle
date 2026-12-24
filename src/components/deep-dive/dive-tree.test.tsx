@@ -72,14 +72,32 @@ describe("a dive's family tree medallions", () => {
           ),
         )?.[1];
         expect(pill, p.id).toBeDefined();
+        // 28px: the face crop (Portrait takes it at 40px and under)
         if (faces[p.id])
           expect(pill, p.id).toContain(
-            encodeURIComponent(
-              portraitSrc(faces[p.id], "face").replace(/-face\.webp$/, ""),
-            ),
+            encodeURIComponent(portraitSrc(faces[p.id], "face")),
           );
         else expect(pill, p.id).not.toContain("<img");
       }
     }
+  });
+
+  it("shows the open person's medallion larger beside their name", () => {
+    // the tree opens on its root: a Moses-rooted cut of the Moses tree
+    const moses = trees.find((t) => t.dive === "moses")!.tree;
+    const cut = {
+      ...moses,
+      people: moses.people
+        .filter((p) => ["moses", "gershom", "eliezer"].includes(p.id))
+        .map((p) => (p.id === "moses" ? { ...p, parent: undefined } : p)),
+    };
+    const faces = treeFaces(cut);
+    const html = renderToStaticMarkup(<DiveTree insert={cut} faces={faces} />);
+    const panel = html.slice(html.indexOf('aria-live="polite"'));
+    // 72px: the small medallion file (96px and under)
+    expect(panel).toContain(
+      encodeURIComponent(portraitSrc(faces.moses, "medallion-sm")),
+    );
+    expect(panel).toContain('width="72"');
   });
 });
