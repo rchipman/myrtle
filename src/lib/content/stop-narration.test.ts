@@ -270,7 +270,7 @@ describe("follow along targets (path-narration-follow-along)", () => {
     );
   });
 
-  it("serves every narrated clip under its manifest hash, so a re-voiced clip is fetched fresh (see-it-clip-mismatch)", () => {
+  it("serves every narrated clip under its audio's version, so a new take of the same words is fetched fresh (see-it-clip-mismatch, release-2-review-code M3)", () => {
     const script = stopScript({
       path: "whole-story",
       stop: "abrahams-call",
@@ -282,7 +282,19 @@ describe("follow along targets (path-narration-follow-along)", () => {
       .flat()
       .filter((p) => p.kind === "clip");
     expect(clips.length).toBeGreaterThan(5);
-    for (const c of clips) expect(c.src).toMatch(/\.mp3\?v=[0-9a-f]{16}$/);
+    const manifest = JSON.parse(
+      readFileSync("data/audio/narration/whole-story.json", "utf8"),
+    ) as Record<string, { src: string; v?: string }>;
+    const version = new Map(Object.values(manifest).map((c) => [c.src, c.v]));
+    let versioned = 0;
+    for (const c of clips) {
+      const [file, v] = c.src.split("?v=");
+      // (a clip this test makes up has no audio, so no version of its own)
+      if (!version.get(file)) continue;
+      expect(v).toBe(version.get(file));
+      versioned++;
+    }
+    expect(versioned).toBeGreaterThan(5);
   });
 
   it("reads the opening paragraph for every reader, after the welcome's frame (path-narration-opening-read)", () => {

@@ -15,6 +15,21 @@ describe("diveScript: a deep dive's sitting read aloud", () => {
     );
   });
 
+  it("asks for each clip by its audio's version, so a new take is a new URL", async () => {
+    const { readFileSync } = await import("node:fs");
+    const m = JSON.parse(
+      readFileSync("data/audio/narration/dive-moses.json", "utf8"),
+    ) as Record<string, { src: string; hash: string; v: string }>;
+    const welcome = Object.values(m).find((c) =>
+      c.src.endsWith("/the-story--welcome.mp3"),
+    )!;
+    expect(welcome.v).toMatch(/^[0-9a-f]{12}$/);
+    const first = parts[0];
+    expect(first.kind === "clip" && first.src).toBe(
+      `${welcome.src}?v=${welcome.v}`,
+    );
+  });
+
   it("plays the reading after each lead-in, and waits after each quiz's invitation", () => {
     const leads = parts.flatMap((p, i) =>
       p.kind === "clip" && /--lead-in-/.test(p.src) ? [i] : [],

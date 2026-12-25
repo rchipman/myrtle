@@ -20,7 +20,7 @@
  * out in the order read, path-slides-follow-narration), and the page keeps
  * it in view unless the reader has just scrolled.
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
 import { SoundMix } from "@/components/bible/sound-mix";
 import { MusicNote } from "@/components/bible/music-note";
@@ -140,6 +140,10 @@ export function StopNarrator({
   const [onward, setOnward] = useState(false);
   const [playing, setPlaying] = useState(false);
   useKeepScreenOn(playing);
+  // Next keeps a page it leaves mounted but hidden and runs its effects again
+  // when it shows: the narrator stops as the page hides, so a stop shown
+  // again from Back never speaks, or goes on, by itself (release-2-review-code M1)
+  useLayoutEffect(() => () => setPlaying(false), []);
   const [part, setPart] = useState(0);
   // how far into the part, in ms; a restart of the same part bumps `take`
   const [into, setInto] = useState(0);
@@ -318,7 +322,9 @@ export function StopNarrator({
       },
     );
     goOnRef.current = () => {
-      if (!soundCtl.step(1)) setPlaying(false);
+      // taken on or not, this stop is done playing
+      soundCtl.step(1);
+      setPlaying(false);
     };
     // the queue is set once per stop; handOff reads the beds when called
     // eslint-disable-next-line react-hooks/exhaustive-deps

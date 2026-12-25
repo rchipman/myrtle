@@ -184,7 +184,14 @@ export type StopScript = Record<string, NarrationPart[]>;
 
 type Manifest = Record<
   string,
-  { src: string; hash: string; ms: number; text: string }
+  {
+    src: string;
+    hash: string;
+    /** the audio's own version (scripts/audio/clip-versions.mjs) */
+    v?: string;
+    ms: number;
+    text: string;
+  }
 >;
 
 /** How long Reflect's question is left to think about, where no reflect
@@ -327,7 +334,8 @@ export function stopScript({
       ? [
           {
             kind: "clip",
-            src: `${c.src}?v=${c.hash}`,
+            // a new take of the same words is a new URL (release-2-review-code M3)
+            src: `${c.src}?v=${c.v ?? c.hash}`,
             ms: c.ms,
             text: said.text,
             ...extra,

@@ -141,7 +141,8 @@ failures):
   marks where a Bible reading plays (`plays`) and where the narrator waits
   (`waits`: answers or play). `narrate.mjs` voices it as `dive-<dive>` into
   `public/audio/dives/<dive>/` (manifest `data/audio/narration/dive-<dive>.json`,
-  which `narration-keys.ts` leaves to the dive's player);
+  which `narration-keys.ts` leaves to the dive's player; each clip's `v` is
+  its audio's version, the `?v` the players ask by, `clip-versions.mjs`);
   `scripts/audio/dive-narration-script.mjs` writes its script for Rob. A
   papyrus's numeral is said as a number (`spoken.mjs`: Anastasi Five), a
   king's as an ordinal. The clip-tails check covers `public/audio/dives`.

@@ -12,15 +12,18 @@ import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 const IMAGE = /^public\/art\/.+\.(?:webp|jpe?g|png|gif|avif)$/i;
-const WHY = /^art-in-place:\s*\S/m;
+// the reason on the same line: a bare tag and the trailer below it is no reason
+const WHY = /^art-in-place:[ \t]*\S/m;
 
-/** The images a commit changes in place, from `git diff --name-status` text. */
+/** The images a commit changes in place, from `git diff --name-status -z`
+ * output (status and path each end in NUL, so no name is quoted). */
 export function changedInPlace(nameStatus) {
-  return nameStatus
-    .split("\n")
-    .map((l) => l.split("\t"))
-    .filter(([s, f]) => (s === "M" || s === "T") && IMAGE.test(f ?? ""))
-    .map(([, f]) => f);
+  const f = nameStatus.split("\0");
+  const out = [];
+  for (let i = 0; i + 1 < f.length; i += 2)
+    if ((f[i] === "M" || f[i] === "T") && IMAGE.test(f[i + 1]))
+      out.push(f[i + 1]);
+  return out;
 }
 
 /** Null if the commit is fine, else the refusal text. */
@@ -44,6 +47,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
       "diff",
       "--cached",
       "--name-status",
+      "-z",
       "--no-renames",
       "--",
       "public/art",

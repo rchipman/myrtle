@@ -74,6 +74,36 @@ describe("media named by content is in git (media-tracked-check)", () => {
     expect(untrackedMedia(root)).toEqual([]);
   });
 
+  it("reads the index it is given, as git commit -a's hook has it", () => {
+    const { root, git, put } = repo();
+    put("content/x.json", "{}");
+    git("add", "-A");
+    git(
+      "-c",
+      "user.email=t@example.com",
+      "-c",
+      "user.name=t",
+      "commit",
+      "-qm",
+      "x",
+    );
+    // commit -a: the edit naming an untracked clip is only in a temporary index
+    put("content/x.json", '{"src": "/audio/new.mp3"}');
+    const index = join(root, ".git/index.commit-a");
+    execFileSync("cp", [join(root, ".git/index"), index]);
+    execFileSync("git", ["add", "content/x.json"], {
+      cwd: root,
+      env: {
+        ...gitEnv(),
+        GIT_INDEX_FILE: index,
+      } as unknown as NodeJS.ProcessEnv,
+    });
+    expect(untrackedMedia(root, { staged: true })).toEqual([]);
+    expect(
+      untrackedMedia(root, { staged: true, index }).map((b) => b.file),
+    ).toEqual(["public/audio/new.mp3"]);
+  });
+
   it("--add stages every named file on disk past the exclude", () => {
     const { root, git, put } = repo();
     put("public/audio/a.mp3");

@@ -20,6 +20,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import prettier from "prettier";
 import { fetchCommons, sleep } from "./commons";
+import { divePictureSrc } from "./dive-picture-name";
 
 const WIDTH = 1600;
 
@@ -46,13 +47,6 @@ if (!listPath) {
 }
 const picks = JSON.parse(readFileSync(listPath, "utf8")) as Pick[];
 const root = process.cwd();
-
-/** "sections[3].inserts[0]" → its file name, "sections-3-inserts-0". */
-const slug = (where: string) =>
-  where
-    .replace(/[[\].]+/g, "-")
-    .replace(/-+$/, "")
-    .toLowerCase();
 
 /** The object at a slot, creating a section's new figure when asked. */
 function slotArt(dive: Record<string, unknown>, p: Pick) {
@@ -123,7 +117,8 @@ for (const p of picks) {
     console.log(`${p.dive} ${p.where}: has a picture, left alone`);
     continue;
   }
-  const src = `/art/dives/${p.dive}/${slug(p.where)}.webp`;
+  // the slot and the source file both name it (two picks never share one)
+  const src = divePictureSrc(p.dive, p.where, p.file);
   const out = path.join(root, "public", src);
   if (!dry && !existsSync(out)) {
     await fetchCommons(p.file, out, WIDTH);

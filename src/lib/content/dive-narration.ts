@@ -30,7 +30,14 @@ import {
 
 type Manifest = Record<
   string,
-  { src: string; hash: string; ms: number; text: string }
+  {
+    src: string;
+    hash: string;
+    /** the audio's own version (scripts/audio/clip-versions.mjs) */
+    v?: string;
+    ms: number;
+    text: string;
+  }
 >;
 
 type Line = {
@@ -114,7 +121,8 @@ export function diveScript(
     const said = unrespellClip(c.text, timed[l.key]);
     parts.push({
       kind: "clip",
-      src: `${c.src}?v=${c.hash}`,
+      // a new take of the same words is a new URL (release-2-review-code M3)
+      src: `${c.src}?v=${c.v ?? c.hash}`,
       ms: c.ms,
       text: said.text,
       ...(said.words?.length && { words: said.words }),

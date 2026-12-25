@@ -28,9 +28,11 @@
 //   CF_ZONE_ID, CF_API_TOKEN for the cache purge (a purge is skipped, with a
 //                            warning, when they are missing)
 
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
   existsSync,
+  lstatSync,
   mkdirSync,
   readdirSync,
   readFileSync,
@@ -42,6 +44,7 @@ import { extname, join, relative } from "node:path";
 import { r2 } from "./r2.mjs";
 import { mediaOrigins } from "./origins.mjs";
 import { artRoot } from "../art/art-root.mjs";
+import { gitEnv } from "../check/media-tracked.mjs";
 
 const ROOT = new URL("../../", import.meta.url).pathname;
 const DIRS = ["art", "audio"];
@@ -105,6 +108,39 @@ export function* walk(dir) {
  * What to upload: local files (key to MD5) against the bucket's (key to
  * ETag). Changed ones are also purged; files only in the bucket stay.
  */
+/**
+ * The media files on disk that git does not have at HEAD: changed, or not
+ * tracked at all (release-2-review-code M4). Other jobs voice and draw in
+ * the main checkout, and a slim worktree's folders are links to it, so the
+ * sync would send their unfinished takes to the live site. Ignored files
+ * count too: slim worktrees put both folders in the shared exclude list.
+ */
+export function uncommitted(root = ROOT) {
+  const linked = DIRS.filter((d) => {
+    const p = join(root, "public", d);
+    return existsSync(p) && lstatSync(p).isSymbolicLink();
+  }).map((d) => `public/${d} (a link to another checkout)`);
+  if (linked.length) return linked;
+  const git = (...args) =>
+    execFileSync(
+      "git",
+      ["-C", root, ...args, "--", ...DIRS.map((d) => `public/${d}`)],
+      {
+        // git as run in root, never the GIT_DIR a hook sets (pre-push runs
+        // the tests, and a temporary repo's git init once set core.bare on the real one)
+        env: gitEnv(),
+        encoding: "utf8",
+        maxBuffer: 1 << 28,
+      },
+    )
+      .split("\0")
+      .filter(Boolean);
+  return [
+    ...git("diff", "--name-only", "-z", "HEAD"),
+    ...git("ls-files", "--others", "-z"),
+  ].filter((f) => TYPES[extname(f).toLowerCase()]);
+}
+
 export function plan(local, remote) {
   const added = [];
   const changed = [];
@@ -188,13 +224,28 @@ async function main() {
   for (const f of ENV_FILES) {
     if (existsSync(join(ROOT, f))) process.loadEnvFile(join(ROOT, f));
   }
-  const base = (process.env.NEXT_PUBLIC_MEDIA_BASE ?? "").trim();
+  // no trailing slash: the purge URLs are base/key (Low 9)
+  const base = (process.env.NEXT_PUBLIC_MEDIA_BASE ?? "")
+    .trim()
+    .replace(/\/+$/, "");
   if (!base && !setup) {
     console.log(
       "media:sync: no media host set (NEXT_PUBLIC_MEDIA_BASE); nothing to upload",
     );
     return;
   }
+  // only what git has at HEAD goes up (a dry run says what it would send)
+  const loose = uncommitted();
+  if (loose.length && !dry) {
+    console.error(
+      `media:sync stopped: ${loose.length} media files are not as committed. Commit or remove them, or run this from a full checkout:\n  ${loose.slice(0, 10).join("\n  ")}`,
+    );
+    process.exit(1);
+  }
+  if (loose.length)
+    console.warn(
+      `media:sync --dry-run: ${loose.length} media files are not as committed; a real run stops`,
+    );
   const local = new Map();
   const files = new Map();
   for (const d of DIRS) {

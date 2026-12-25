@@ -47,6 +47,8 @@ import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { tooLong, voicedClip } from "./narration-clip.mjs";
+import { stamp } from "./clip-versions.mjs";
+import { sendBatches } from "./send-batches.mjs";
 import {
   AUDIO_TOKENS_PER_SEC,
   USD_PER_SEC,
@@ -300,31 +302,35 @@ async function submit() {
   }));
   // Batches of CHUNK clips: a whole path's audio comes back as nearly a
   // gigabyte of base64, more than one JSON string can hold.
-  const names = [];
-  for (let i = 0; i < requests.length; i += CHUNK) {
-    const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
-      method: "POST",
-      headers,
-      body: JSON.stringify({
-        batch: {
-          display_name: `myrtle-narration-${pathId}-${i / CHUNK + 1}`,
-          input_config: {
-            requests: { requests: requests.slice(i, i + CHUNK) },
+  const fetchLine = (names) =>
+    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${names.join(" ")} --for <item>`;
+  const names = await sendBatches(
+    Math.ceil(requests.length / CHUNK),
+    async (n) => {
+      const i = n * CHUNK;
+      const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
+        method: "POST",
+        headers,
+        body: JSON.stringify({
+          batch: {
+            display_name: `myrtle-narration-${pathId}-${n + 1}`,
+            input_config: {
+              requests: { requests: requests.slice(i, i + CHUNK) },
+            },
           },
-        },
-      }),
-    });
-    const job = await res.json();
-    if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
-    names.push(job.name);
-  }
+        }),
+      });
+      const job = await res.json();
+      if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
+      return job.name;
+    },
+    fetchLine,
+  );
   const e = estimate(ls);
   console.log(
     `${names.length} batches, ${ls.length} clips, ~${e.minutes} min, ~$${e.usd.toFixed(2)}`,
   );
-  console.log(
-    `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${names.join(" ")} --for <item>`,
-  );
+  console.log(fetchLine(names));
 }
 
 /** A flag's value (`--for x`), and the args without the flag and its value. */
@@ -531,6 +537,8 @@ async function fetchBatch(name, { only, because, item, paid }) {
       const sorted = Object.fromEntries(
         Object.entries(m).sort(([a], [b]) => a.localeCompare(b)),
       );
+      // a new take is a new URL (clip-versions)
+      stamp(sorted);
       mkdirSync(path.dirname(manifestFile), { recursive: true });
       writeFileSync(manifestFile, JSON.stringify(sorted, null, 1) + "\n");
     }

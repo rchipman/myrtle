@@ -34,6 +34,7 @@ import {
   shapeTail,
   staticTail,
 } from "./narration-clip.mjs";
+import { stamp } from "./clip-versions.mjs";
 
 const PATHS = "public/audio/paths";
 // a deep dive's clips, under the id dive-<dive> (narrate.mjs)
@@ -177,6 +178,8 @@ for (const id of paths) {
       manifest[key].ms = length;
       if (words?.[key]) fitWords(words[key], length);
     });
+  // a trimmed clip is a new URL (clip-versions)
+  if (!check && manifest) stamp(manifest);
   if (!check && manifest)
     writeFileSync(manifestFile, JSON.stringify(manifest, null, 1) + "\n");
   if (!check && words) writeFileSync(wordsFile, JSON.stringify(words) + "\n");

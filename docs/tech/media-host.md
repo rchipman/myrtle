@@ -31,7 +31,11 @@ served from Vercel as before.
   `--new-only` before the build (files no live page uses yet), then whole
   once every check has passed, so a failed release never changes what
   readers get. Purges still owed after a run that stopped part way are kept
-  in the data root (`media-purge-pending.json`) and sent next time.
+  in the data root (`media-purge-pending.json`) and sent next time. A run
+  (not `--dry-run`) stops when `public/art` or `public/audio` is not as
+  committed: a changed or untracked file (ignored ones too, as the shared
+  exclude hides them) or a slim worktree's link to another checkout, so no
+  other job's unfinished take reaches the live site (release-2-review-code).
 
 ## How it works
 
@@ -52,7 +56,11 @@ served from Vercel as before.
 5. File names aren't content-hashed (an art pass overwrites in place), so
    objects carry `Cache-Control: public, max-age=86400,
    stale-while-revalidate=604800`, and the sync purges each replaced file's
-   URL.
+   URL. Narrator clips are asked for as `<src>?v=<v>`, where `v` is the
+   start of the audio's git blob id (`data/audio/narration/*.json`, set by
+   `narrate.mjs`, `clip-tails.mjs` and `scripts/audio/clip-versions.mjs`,
+   checked in pre-commit), so a new take of the same words is a new URL that
+   no cache holds.
 
 ## Turning it on
 

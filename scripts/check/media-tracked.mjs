@@ -10,7 +10,7 @@
 //   node scripts/check/media-tracked.mjs        (pre-commit and validate run it)
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const MEDIA =
@@ -39,10 +39,16 @@ function files(dir, keep) {
   });
 }
 
-const git = (root, args, input) =>
+// the index to read, when it isn't the repo's own: `git commit -a` hands its
+// hooks a temporary one (GIT_INDEX_FILE), which gitEnv leaves out
+// (release-2-review-code, Low 6)
+const envFor = (index) =>
+  index ? { ...gitEnv(), GIT_INDEX_FILE: index } : gitEnv();
+
+const git = (root, args, input, index) =>
   execFileSync("git", args, {
     cwd: root,
-    env: gitEnv(),
+    env: envFor(index),
     input,
     encoding: "utf8",
     maxBuffer: 1 << 30,
@@ -55,7 +61,7 @@ const NAMER = /^(?:content\/.+\.(?:json|md|mdx|ya?ml)|data\/.+\.json)$/;
  * with `staged`, as the index holds them (what a commit will contain, so an
  * unstaged edit neither hides a broken name nor blocks a good commit).
  */
-function namers(root, staged) {
+function namers(root, staged, index) {
   if (!staged)
     return [
       ...files(join(root, "content"), (n) => /\.(json|md|mdx|ya?ml)$/.test(n)),
@@ -64,14 +70,19 @@ function namers(root, staged) {
       name: f.slice(root.length + 1),
       text: () => readFileSync(f, "utf8"),
     }));
-  const names = git(root, ["ls-files", "-z", "--", "content", "data"])
+  const names = git(
+    root,
+    ["ls-files", "-z", "--", "content", "data"],
+    undefined,
+    index,
+  )
     .split("\0")
     .filter((n) => NAMER.test(n));
   // one cat-file run for them all: "<sha> blob <size>\n<bytes>\n" each
   const out = Buffer.from(
     execFileSync("git", ["cat-file", "--batch"], {
       cwd: root,
-      env: gitEnv(),
+      env: envFor(index),
       input: names.map((n) => `:${n}`).join("\n") + "\n",
       maxBuffer: 1 << 30,
     }),
@@ -94,16 +105,27 @@ function namers(root, staged) {
 /**
  * Named media git isn't tracking: `{ file, named }`, where `named` is the
  * content or data file that names it, and `missing` when it isn't on disk.
- * `staged`: read the naming files as the index holds them (pre-commit).
+ * `staged`: read the naming files as the index holds them (pre-commit);
+ * `index`: that index's file, when it isn't the repo's own.
+ * @param {string} [root]
+ * @param {{ staged?: boolean, index?: string }} [opts]
  */
-export function untrackedMedia(root = process.cwd(), { staged = false } = {}) {
+export function untrackedMedia(
+  root = process.cwd(),
+  { staged = false, index = undefined } = {},
+) {
   const tracked = new Set(
-    git(root, ["ls-files", "-z", "--", "public/art", "public/audio"])
+    git(
+      root,
+      ["ls-files", "-z", "--", "public/art", "public/audio"],
+      undefined,
+      index,
+    )
       .split("\0")
       .filter(Boolean),
   );
   const out = new Map();
-  for (const f of namers(root, staged))
+  for (const f of namers(root, staged, index))
     for (const file of namedMedia(f.text()))
       if (!tracked.has(file) && !out.has(file))
         out.set(file, {
@@ -117,7 +139,13 @@ export function untrackedMedia(root = process.cwd(), { staged = false } = {}) {
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const args = process.argv.slice(2);
   const staged = args.includes("--staged");
-  const bad = untrackedMedia(process.cwd(), { staged });
+  // under the hook, the index the commit is made from (a relative path is
+  // the hook's own working directory's)
+  const index =
+    staged && process.env.GIT_INDEX_FILE
+      ? resolve(process.env.GIT_INDEX_FILE)
+      : undefined;
+  const bad = untrackedMedia(process.cwd(), { staged, index });
   const add = bad.filter((b) => !b.missing).map((b) => b.file);
   if (args.includes("--add") && add.length) {
     // the fix, run: every named file on disk, forced past the exclude

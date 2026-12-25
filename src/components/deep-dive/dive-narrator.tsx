@@ -11,7 +11,7 @@
  * said, as on a Path: Pictures described, Captions, Follow along, and which
  * of a picture's views shows (AI art, artworks with nudity).
  */
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
 import { SoundMix } from "@/components/bible/sound-mix";
 import { ListeningResting } from "@/components/myrtle/listening-resting";
@@ -87,6 +87,9 @@ export function DiveNarrator({
   const intoRef = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
   useKeepScreenOn(playing);
+  // a dive left while it plays is paused, not picked up again when Next
+  // shows its kept page (release-2-review-code M1)
+  useLayoutEffect(() => () => setPlaying(false), []);
   soundCtl.useOwnControls(bar);
 
   const startNow = useRef(() => {});

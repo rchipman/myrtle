@@ -54,3 +54,9 @@ fi
 if git diff --cached --name-only -- content data public/art public/audio | grep -q .; then
   node scripts/check/media-tracked.mjs --staged || exit 1
 fi
+# A new take of a clip is a new URL (release-2-review-code M3): each narrator
+# clip's ?v is its audio's git blob id, set by narrate.mjs and clip-tails.mjs
+# or by node scripts/audio/clip-versions.mjs. Checked against the index.
+if git diff --cached --name-only -- data/audio/narration public/audio/paths public/audio/dives | grep -q .; then
+  node scripts/audio/clip-versions.mjs --staged || exit 1
+fi
