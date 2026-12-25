@@ -3,7 +3,8 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { hasFurther, readsInScripture } from "@/lib/idea-cards";
 import { kept } from "@/lib/narration-options";
-import { findSession, visiblePath } from "./paths";
+import { existsSync } from "node:fs";
+import { findSession, visiblePath, visiblePaths } from "./paths";
 import { scriptFor } from "./path-scripts";
 import { passageReadings, type NarrationPart } from "./stop-narration";
 import { evidenceOrder } from "./footnotes";
@@ -15,9 +16,37 @@ import { evidenceOrder } from "./footnotes";
  * paragraphs, the passages, Evidence's lines), lit where the page shows
  * them, then hands on. With the asides off only today's invitation and its
  * stop are left.
+ *
+ * rollout-further-reflect (Rob, 2026-12-24: "these pages were not read on
+ * the how we got the bible narration"): every other path's Go furthers are
+ * read the same way, a group at a time; NOT_YET is the paths still to come
+ * (rollout-further-entity-paths, rollout-further-topics-a), and every path
+ * is in one list or the other.
  */
-const path = visiblePath("whole-story")!;
-const stops = [...path.sessions, ...path.sideStops].map((s) => s.id);
+const NOT_YET = [
+  "abraham",
+  "bethel",
+  "elijah",
+  "jerusalem",
+  "joseph",
+  "peter",
+  "the-ark",
+  "the-jordan",
+  "christmas",
+  "easter-week",
+  "line-of-david",
+  "the-parables",
+  "women-of-the-bible",
+];
+// every narrated path (a deep dive's narration is not a path's)
+const all = visiblePaths()
+  .map((p) => p.id)
+  .filter((id) => existsSync(`content/paths/narration/${id}.json`));
+const voiced = all.filter((id) => !NOT_YET.includes(id));
+const stops = voiced.flatMap((id) => {
+  const path = visiblePath(id)!;
+  return [...path.sessions, ...path.sideStops].map((s) => s.id);
+});
 const on = { pictureTalk: true, asides: true };
 const off = { pictureTalk: true, asides: false };
 const at = (p: NarrationPart) => (p.kind === "pause" ? undefined : p.at);
@@ -45,7 +74,14 @@ describe("a Go further passage across chapters", () => {
   });
 });
 
-describe("a Whole Story Go further is read aloud as shown", () => {
+describe("every path is read aloud or still to come", () => {
+  it("lists only paths there are", () => {
+    expect(NOT_YET.filter((id) => !all.includes(id))).toEqual([]);
+    expect(voiced).toContain("whole-story");
+  });
+});
+
+describe("a Path stop's Go further is read aloud as shown", () => {
   it.each(stops)("%s", (id) => {
     const found = findSession(id)!;
     const script = scriptFor(found)!;
@@ -98,5 +134,24 @@ describe("a Whole Story Go further is read aloud as shown", () => {
       );
       expect(plain.map((p) => p.kind)).toEqual(["clip", "pause"]);
     });
+  });
+});
+
+// Reflect, on every path: the bridge out, the question, and the stop that
+// waits for Play (rollout-further-reflect)
+describe("a Path stop's Reflect is read aloud", () => {
+  const every = all.flatMap((id) => {
+    const path = visiblePath(id)!;
+    return [...path.sessions, ...path.sideStops].map((s) => s.id);
+  });
+  it.each(every)("%s", (id) => {
+    const found = findSession(id)!;
+    const parts = scriptFor(found)!.reflect;
+    const clips = parts.filter((p) => p.kind === "clip");
+    if (found.session.reflect)
+      expect(clips.some((p) => at(p) === "reflect")).toBe(true);
+    if (found.session.bridge?.after)
+      expect(clips.some((p) => at(p) === "bridge-after")).toBe(true);
+    expect(parts.some((p) => p.kind === "pause" && p.wait)).toBe(true);
   });
 });
