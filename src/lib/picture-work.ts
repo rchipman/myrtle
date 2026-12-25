@@ -8,13 +8,16 @@
  * The key is the record's own name: a Commons file title, decoded, spaces as
  * underscores and case folded, so `File:A%20b.jpg` and `File:A_b.jpg` agree.
  * The whole title is kept, "?" included (Commons titles such as
- * "Toulouse(?)" carry one). A picture with no source is its own work.
+ * "Toulouse(?)" carry one). Only a Commons file names a work: a picture
+ * with no source, or one citing another page (a museum's collection, an
+ * article several pictures may share), is its own work.
  */
-const COMMONS = /^https?:\/\/commons\.wikimedia\.org\/wiki\//i;
+const COMMONS_FILE = /^https?:\/\/commons\.wikimedia\.org\/wiki\/(File:.+)$/i;
 
 export function workOf(img: { src: string; sourceUrl?: string }): string {
-  if (!img.sourceUrl) return img.src;
-  let name = img.sourceUrl.replace(COMMONS, "");
+  const file = img.sourceUrl?.match(COMMONS_FILE)?.[1];
+  if (!file) return img.src;
+  let name = file;
   try {
     name = decodeURIComponent(name);
   } catch {
