@@ -215,11 +215,13 @@ export function StampLeftLine({
 /**
  * The words for the slides a stop still asks for before its ink stamp, the
  * first one a tap away, or null when none are left
- * (stamp-needs-every-slide-read): "Read Genesis 6:5–6 to stamp this stop.",
- * "Read the 3 slides still unread, from Genesis 6:5–6, to stamp this stop."
+ * (stamp-needs-every-slide-read). What is done is counted, never what is
+ * left (RULES.md): "Read Genesis 6:5–6 to stamp this stop.", "3 of 16
+ * slides read. Read on from Genesis 6:5–6 to stamp this stop."
  */
 export function slidesLeft(
   unread: UnreadSlide[],
+  asked: number,
   go: (step: number, slide: number) => void,
 ): ReactNode | null {
   const first = unread[0];
@@ -238,14 +240,15 @@ export function slidesLeft(
     <>Read {link} to stamp this stop.</>
   ) : (
     <>
-      Read the {unread.length} slides still unread, from {link}, to stamp this
-      stop.
+      {asked - unread.length} of {asked} slides read. Read on from {link} to
+      stamp this stop.
     </>
   );
 }
 
 /**
- * On Reflect, while the stop has no stamp and slides it asks for are
+ * At the top of Reflect, in sight at any width, while the stop has no
+ * stamp and slides it asks for are
  * unread: one quiet line naming them, the first a tap away. On to stop N
  * still moves on. A stamped stop shows nothing; nothing before the records
  * load.
@@ -257,13 +260,16 @@ export function SlidesLeftLine({ session }: { session: string }) {
     (s) => s.id === session,
   );
   const words =
-    left && row && !row.complete && slidesLeft(left.unread, left.go);
+    left &&
+    row &&
+    !row.complete &&
+    slidesLeft(left.unread, left.asked, left.go);
   if (!words) return null;
   return (
     <p
       data-stamp-left
       data-slides-left
-      className="mt-(--space-6) type-ui-caption text-pretty text-ink-muted"
+      className="mb-(--space-4) type-ui-caption text-pretty text-ink-muted"
     >
       {words}
     </p>

@@ -53,26 +53,28 @@ describe("stampLeft", () => {
   });
 });
 
-// stamp-needs-every-slide-read: the line names the slides still unread
-// before the ink stamp, the first one a tap away.
+// stamp-needs-every-slide-read: the line counts the slides read and names
+// the first still unread before the ink stamp, a tap away.
 describe("slidesLeft", () => {
   const go = () => {};
   const u = (name: string, step = 0, slide = 0) => ({ step, slide, name });
 
   it("says nothing when every slide is read", () => {
-    expect(slidesLeft([], go)).toBeNull();
+    expect(slidesLeft([], 16, go)).toBeNull();
   });
 
   it("names a single slide left", () => {
-    expect(html(slidesLeft([u("Genesis 10:32", 4, 3)], go))).toBe(
+    expect(html(slidesLeft([u("Genesis 10:32", 4, 3)], 16, go))).toBe(
       'Read <button type="button" class="link-underline hover:text-ink">Genesis 10:32</button> to stamp this stop.',
     );
   });
 
-  it("counts several and names the first", () => {
-    const out = html(slidesLeft([u("A flood"), u("Genesis 6:5–6", 0, 1)], go))!;
+  it("counts what is read, never what is left, and names the first unread", () => {
+    const out = html(
+      slidesLeft([u("A flood"), u("Genesis 6:5–6", 0, 1)], 16, go),
+    )!;
     expect(out).toMatch(
-      /^Read the 2 slides still unread, from <button[^>]*>A flood<\/button>, to stamp this stop\.$/,
+      /^14 of 16 slides read\. Read on from <button[^>]*>A flood<\/button> to stamp this stop\.$/,
     );
   });
 });

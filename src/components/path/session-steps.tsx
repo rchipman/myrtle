@@ -39,6 +39,7 @@ import {
   NARRATED_MS,
   readDwellMs,
   slideReadKey,
+  slidesAsked,
   unreadSlides,
   wordCount,
 } from "@/lib/progress/slide-reads";
@@ -406,26 +407,26 @@ export function SessionSteps({
   }, [shownKey, unanswered, alreadyRead, index, slideAt, shownQuiz, narration]);
 
   // What the stop asks for before its stamp: every slide before Reflect.
+  const slideSteps = useMemo(
+    () =>
+      steps.map((s, i) => ({
+        id: s.id,
+        label: s.label,
+        names: parts[i]?.names?.map((n) => slideLabel(n, s.about ?? s.label)),
+        slides: slideCount(parts[i]),
+      })),
+    // parts is rebuilt each render from names; names is what changes
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [steps, names],
+  );
   const unread = useMemo(
     () =>
       session && progress
-        ? unreadSlides(
-            session,
-            steps.map((s, i) => ({
-              id: s.id,
-              label: s.label,
-              names: parts[i]?.names?.map((n) =>
-                slideLabel(n, s.about ?? s.label),
-              ),
-              slides: slideCount(parts[i]),
-            })),
-            progress.seen,
-          )
+        ? unreadSlides(session, slideSteps, progress.seen)
         : null,
-    // parts is rebuilt each render from names; names is what changes
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [session, progress, steps, names],
+    [session, progress, slideSteps],
   );
+  const asked = slidesAsked(slideSteps);
 
   // Reaching Reflect with every slide read finishes the stop: its ink
   // stamp, whichever mode the reader is in, with nothing to tap
@@ -477,7 +478,7 @@ export function SessionSteps({
 
   return (
     <ReviewShown.Provider value={reviewShown}>
-      <SlidesLeft.Provider value={unread ? { unread, go: pick } : null}>
+      <SlidesLeft.Provider value={unread ? { unread, asked, go: pick } : null}>
         <BedsHosted.Provider value={beds.started && (beds.music || beds.scene)}>
           <FocusCard
             className="session-focus"

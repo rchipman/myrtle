@@ -8,6 +8,8 @@ import type { UnreadSlide } from "@/lib/progress/slide-reads";
  * load, or outside a stop. SessionSteps provides it. */
 export const SlidesLeft = createContext<{
   unread: UnreadSlide[];
+  /** How many slides the stop asks for in all. */
+  asked: number;
   go: (step: number, slide: number) => void;
 } | null>(null);
 

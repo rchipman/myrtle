@@ -77,7 +77,11 @@ for (const width of [390, 1280]) {
     await expect.poll(async () => (await slide(page))[1]).toBeGreaterThan(1);
     await page.goto(`${STOP}#reflect`);
     const line = page.locator("[data-slides-left]");
-    await expect(line).toContainText(/slides still unread, from .*, to stamp/);
+    await expect(line).toContainText(
+      /of \d+ slides read\. Read on from .* to stamp/,
+    );
+    // at the top of Reflect, in sight without scrolling
+    await expect(line).toBeInViewport();
     expect(await stamped(page)).toBe(false);
     // its link turns the deck back to the first slide not read
     await line.getByRole("button").click();

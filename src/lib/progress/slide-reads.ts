@@ -60,6 +60,14 @@ export type UnreadSlide = {
   name: string;
 };
 
+/** How many slides the stop asks for: every slide before Reflect. */
+export function slidesAsked(steps: SlideStep[]): number {
+  const end = steps.findIndex((s) => s.id === "reflect");
+  return steps
+    .slice(0, Math.max(0, end))
+    .reduce((n, s) => n + Math.max(1, s.slides), 0);
+}
+
 /**
  * The slides asked for that are not yet read, in deck order: every slide of
  * every step before Reflect. With no Reflect in the list, none are asked for.

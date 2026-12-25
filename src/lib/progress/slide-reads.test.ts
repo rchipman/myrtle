@@ -3,6 +3,7 @@ import { SEEN_KEY_RE } from "./model";
 import {
   readDwellMs,
   slideReadKey,
+  slidesAsked,
   unreadSlides,
   wordCount,
 } from "./slide-reads";
@@ -94,5 +95,12 @@ describe("slide read marks", () => {
     expect(readDwellMs(50)).toBe(4000);
     expect(readDwellMs(1000)).toBe(12_000);
     expect(wordCount("  In the beginning — God  created ")).toBe(5);
+  });
+});
+
+describe("slidesAsked", () => {
+  it("counts every slide before Reflect", () => {
+    expect(slidesAsked(steps)).toBe(6);
+    expect(slidesAsked(steps.slice(0, 2))).toBe(0);
   });
 });

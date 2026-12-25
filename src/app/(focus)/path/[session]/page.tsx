@@ -793,6 +793,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       title: "A moment to reflect",
       content: (
         <>
+          {/* what the stamp still needs, first, in sight at any width */}
+          <SlidesLeftLine session={session.id} />
           {session.bridge?.after && (
             <div className="now-verse mb-(--space-4)" data-said="bridge-after">
               <p className="border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
@@ -829,7 +831,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               }}
             />
           )}
-          <SlidesLeftLine session={session.id} />
           {!side && (
             <StampLeftLine
               session={session.id}
