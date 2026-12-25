@@ -19,7 +19,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     alt: "Shepherds crowd round Mary and Joseph as the newborn Jesus lies glowing in the manger.",
     title: "Gerard van Honthorst, Adoration of the Shepherds, 1622",
     credit:
-      "Wallraf-Richartz-Museum, Cologne. Public domain, via Wikimedia Commons",
+      "Pomeranian State Museum, Greifswald. Public domain, via Wikimedia Commons",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Shepherds_(1622).jpg",
     focus: [0.55, 0.5],
