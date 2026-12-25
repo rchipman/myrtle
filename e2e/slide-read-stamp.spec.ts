@@ -111,7 +111,8 @@ for (const mode of ["explorer", "scholar"] as const) {
  * A key idea's card waits for its pages the same way
  * (idea-card-needs-every-card-read, Rob: "same for the card on an idea
  * deck"): paged through at speed, the last page offers no Take the card and
- * no questions, only the line; read, both are there.
+ * no questions, only the count and a way back to the first page not read;
+ * read, both are there.
  */
 const IDEA = "/read/ruth/open/boaz-notices";
 const forward = (page: Page) =>
@@ -146,8 +147,13 @@ for (const mode of ["explorer", "scholar"] as const) {
     await forward(page).first().waitFor();
     await pageThrough(page, 0);
     await expect(page.locator("[data-pages-left]")).toContainText(
-      /of \d+ pages read\. Read on from page \d+ to earn the card\./,
+      /^\d+ of \d+ pages read\. The card waits for them all\.$/,
     );
+    // the way on is a filled button to the first page not read
+    await page
+      .getByRole("button", { name: /^Read page \d+/ })
+      .click({ force: true });
+    await expect(page.getByText(/^Page 1 of \d+$/).first()).toBeAttached();
     await expect(
       page.getByRole("button", { name: "Take the card" }),
     ).toHaveCount(0);

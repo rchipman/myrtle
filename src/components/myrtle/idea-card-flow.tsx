@@ -14,7 +14,6 @@ import { readerMode } from "@/lib/progress/rules";
 import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
 import { slideReadKey, unreadIn } from "@/lib/progress/slide-reads";
 import { useReadMark } from "@/lib/progress/use-read-mark";
-import { readLeft } from "./read-left";
 import { buttonClass } from "@/components/myrtle/button";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
@@ -223,16 +222,7 @@ export function IdeaCardFlow({
     face && Q > 0 && !had && !!progress
       ? unreadPages.filter((u) => !(isPage && u.slide === step - 1))
       : [];
-  const readFirst =
-    pagesLeft.length > 0 &&
-    readLeft({
-      unread: pagesLeft,
-      asked: P,
-      done: P - unreadPages.length,
-      go: (_, slide) => go(slide + 1),
-      unit: "pages",
-      goal: "earn the card",
-    });
+  const readFirst = pagesLeft[0];
   const mayTake = canTake && !readFirst;
   /** Leaving the last page forward: it counts as read. */
   const leaveLast = () => {
@@ -312,14 +302,19 @@ export function IdeaCardFlow({
         primary("Next", () => go(step + 1))
       ) : Q > 0 ? (
         readFirst ? (
-          // the card waits for the pages: the same quiet line as a
-          // Path stop's Reflect, in the way forward's place
-          <p
-            data-pages-left
-            className="ml-auto max-w-sm text-right type-ui-caption text-pretty text-ink-muted"
-          >
-            {readFirst}
-          </p>
+          // the card waits for the pages: the way on is to the first page
+          // not read, the count quiet above it (design review: one filled
+          // action, never a link in a sentence)
+          <div className="ml-auto flex min-w-0 flex-col items-end gap-1 sm:flex-row sm:items-center sm:gap-4">
+            <p
+              data-pages-left
+              className="text-right type-ui-caption text-pretty text-ink-muted sm:max-w-56"
+            >
+              {P - unreadPages.length} of {P} pages read. The card waits for
+              them all.
+            </p>
+            {primary(`Read ${readFirst.name}`, () => go(readFirst.slide + 1))}
+          </div>
         ) : (
           primary("Check your understanding", () => {
             leaveLast();
