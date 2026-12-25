@@ -614,7 +614,7 @@ Held back, 8 chapters: Gen 46, Exod 1, 15, 33, 34, Lev 23, Num 13, 14 have a pic
 
 ## Chapter panels with no outside picture (placeholder-fill-history, 2026-12-25)
 
-Joshua to 2 Kings: Commons had no fitting free picture for these chapters, or only ones with bodies or killing. Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown.
+Joshua to Nehemiah: Commons had no fitting free picture for these chapters, or only ones with bodies or killing. Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown.
 
 Held back, 20 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam 21, 1 Kgs 5, 6, 7, 12, 18, 2 Kgs 14, 17, 23, 25, 1 Chr 20 have a picture picked for them, but each would reach a Whole Story slide or Go further that has no written or voiced art part yet (slide-art-narration test), as the law books' did. They ship with the path-slide-pictures-* items; the picks are in the data root's image-placeholder-sweep/picks.
 
@@ -640,6 +640,41 @@ Held back, 20 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam
 | 2 Kgs 8 | The Shunammite woman before the king with her son, Gehazi telling her story, her fields restored (8:5-6) |
 | 2 Kgs 9 | A young prophet pouring oil on Jehu's head in an inner room, then running out the door (9:6, 10); no killing shown |
 | 2 Kgs 16 | King Ahaz in Damascus studying the altar there and sending its plan home to Uriah the priest (16:10); the one picture found shows a child on a burning altar |
+| 1 Chr 2 | A scribe unrolling a long family scroll of Judah's clans by lamplight, names in columns |
+| 1 Chr 3 | David's sons in a row before the throne room at Hebron, youngest at the end |
+| 1 Chr 4 | Jabez praying alone on a hillside at dawn, his hands open (4:10) |
+| 1 Chr 5 | Reubenite and Gadite herdsmen grazing cattle across Gilead's wide pasture, Bashan's hills behind |
+| 1 Chr 7 | Archers of Benjamin and Ephraim's clan heads mustered by family under their banners |
+| 1 Chr 8 | Saul's family tree carved on a tablet at Gibeon, a bow and a lyre beside it |
+| 1 Chr 14 | David and his men waiting by the balsam trees for the sound of marching in their tops (14:15) |
+| 1 Chr 18 | Gold shields of Hadadezer's officers carried into Jerusalem and dedicated to the LORD (18:7-11) |
+| 1 Chr 19 | David's envoys sitting outside Jericho, waiting for their beards to grow back (19:5) |
+| 1 Chr 23 | Levites in their courses taking up the temple's work: gatekeepers, singers, bakers of the showbread |
+| 1 Chr 27 | David's twelve army divisions each on duty for its month, a captain at the head of each column |
+| 2 Chr 8 | Solomon's ships at Ezion-geber setting out for Ophir with Hiram's sailors (8:17-18) |
+| 2 Chr 11 | Levites leaving their fields in the north and walking south to Jerusalem with their families (11:14) |
+| 2 Chr 12 | Rehoboam's guards carrying bronze shields in place of the gold ones Shishak took (12:9-10) |
+| 2 Chr 13 | Abijah standing on Mount Zemaraim calling across to Jeroboam's army below (13:4) |
+| 2 Chr 14 | King Asa praying before battle with Zerah's vast army in the valley of Zephathah (14:10-11) |
+| 2 Chr 16 | Hanani the seer standing before King Asa, who turns from him in anger (16:7-10) |
+| 2 Chr 17 | Levites with the Book of the Law teaching people in a town square of Judah (17:9) |
+| 2 Chr 19 | Jehoshaphat appointing judges in a city gate, charging them to judge in the fear of the LORD (19:5-7) |
+| 2 Chr 21 | A letter from Elijah handed to King Jehoram on his throne (21:12) |
+| 2 Chr 24 | People dropping their gifts into a chest with a hole in its lid by the temple gate (24:8-10) |
+| 2 Chr 25 | Hired soldiers of Israel marching home from Judah, sent away by Amaziah (25:10) |
+| 2 Chr 27 | King Jotham building the Upper Gate of the temple, workmen on scaffolds (27:3) |
+| 2 Chr 29 | Priests carrying the temple's rubbish out to the Kidron valley as the doors stand open (29:16) |
+| 2 Chr 30 | Runners carrying Hezekiah's Passover letters from town to town, some laughed at, some welcomed (30:6-11) |
+| Ezra 2 | The returning families walking toward Jerusalem's ruins with their animals and goods (2:64-67) |
+| Ezra 4 | Builders setting down their tools on the half-built temple as a royal letter is read (4:23-24) |
+| Ezra 6 | The finished temple dedicated with joy, the people gathered in its court (6:15-16) |
+| Neh 10 | Leaders pressing their seals onto a written covenant, the people standing by (9:38-10:1) |
+| Neh 11 | Families casting lots, one in ten moving into Jerusalem's empty streets (11:1-2) |
+| 2 Chr 20 (idea: the-battle-is-gods) | Judah's singers marching ahead of the army at dawn |
+| 2 Chr 23 (idea: the-hidden-king) | A nurse hiding a baby prince in a room of the temple |
+| 2 Chr 29 (idea: hezekiah-opens-the-doors) | Hezekiah throwing open the temple doors in the first month of his reign |
+| 2 Chr 33 (idea: manasseh-humbles-himself) | Manasseh in chains in Babylon, praying |
+| Neh 13 (idea: nehemiah-comes-back) | Nehemiah coming back to Jerusalem after his time with the king |
 
 ## Done
 
