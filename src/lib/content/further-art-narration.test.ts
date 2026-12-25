@@ -31,6 +31,12 @@ const DESCRIBED_PATHS = [
   "peter",
   "the-ark",
   "the-jordan",
+  // topic-paths-further-pictures-described, first half (how-we-got-the-bible
+  // has no Go further pictures, so only its slides are checked)
+  "christmas",
+  "easter-week",
+  "jesus-in-the-old-testament",
+  "the-parables",
 ];
 /** Paths whose older picture parts (narration-picture-both-views) carry no
  * claims entry, so whether each says its maker's note is unknown: the

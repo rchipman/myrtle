@@ -27,6 +27,12 @@ const DESCRIBED_PATHS = [
   "peter",
   "the-ark",
   "the-jordan",
+  // topic-paths-further-pictures-described, first half
+  "christmas",
+  "easter-week",
+  "how-we-got-the-bible",
+  "jesus-in-the-old-testament",
+  "the-parables",
 ];
 /** Paths whose older picture parts (narration-picture-both-views) carry no
  * claims entry, so whether each says its maker's note is unknown: the
