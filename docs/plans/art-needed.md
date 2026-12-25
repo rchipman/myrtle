@@ -612,6 +612,29 @@ Held back, 8 chapters: Gen 46, Exod 1, 15, 33, 34, Lev 23, Num 13, 14 have a pic
 | Deut 30 | A mountain road with two paths, one into green fields, one into dry land; Moses' hand pointing to the open road |
 | Deut 33 | Moses on a height blessing the tribes, a line of twelve tents or banners below, his hands raised |
 
+## Chapter panels with no outside picture (placeholder-fill-history, 2026-12-25)
+
+Joshua to 2 Samuel: Commons had no fitting free picture for these chapters, or only ones with bodies or killing. Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown.
+
+Held back, 10 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam 21 have an idea picture picked for them, but each would reach a Whole Story slide or Go further that has no written or voiced art part yet (slide-art-narration test), as the law books' did. They ship with the path-slide-pictures-* items; the picks are in the data root's image-placeholder-sweep/picks.
+
+| Chapter | Brief |
+| --- | --- |
+| Josh 14 | Old Caleb, eighty-five and strong, standing before Joshua at Gilgal, pointing to the hill country of Hebron (14:10-12) |
+| Josh 22 | A great altar of stones on the Jordan's bank, the eastern tribes beside it and a delegation arriving across the river (22:10-12) |
+| Josh 23 | Joshua, very old, seated before Israel's elders and judges gathered round him, his hand raised as he charges them (23:2-6) |
+| Judg 10 | Israel's elders at Mizpah in Gilead, looking across to Ammon's tents on the far hills, an idol cast down at their feet (10:16-17) |
+| Judg 12 | A Jordan ford at dusk held by Gileadite men, one man stopped to say a word at the crossing (12:5-6); no killing shown |
+| 1 Sam 7 | Samuel setting up a standing stone between Mizpah and Shen, people gathered, a storm passing off over the hills (7:10-12) |
+| 1 Sam 11 | The people at Gilgal crowning Saul king with peace offerings, Jabesh's townsfolk among them, rejoicing (11:14-15) |
+| 1 Sam 12 | Old Samuel addressing the people in a wheat field at harvest while thunder clouds and rain roll in (12:16-18) |
+| 1 Sam 13 | Israelite farmers going down to a Philistine smithy to sharpen their ploughshares and mattocks (13:19-21) |
+| 1 Sam 15 | Samuel turning away and Saul grasping the hem of his robe as it tears (15:27-28); no Agag shown |
+| 1 Sam 29 | David and his men at the rear of the Philistine march at Aphek, turned back at dawn by Achish (29:10-11) |
+| 2 Sam 4 | Mephibosheth, five years old, carried in his nurse's arms as she hurries from the house (4:4); no killing shown |
+| 2 Sam 8 | King David at Jerusalem receiving gold and bronze tribute from distant kings' envoys, set apart for the LORD (8:10-11) |
+| 2 Sam 19 | Old Barzillai parting from David at the Jordan crossing, the king's household on the ferry behind (19:31-39) |
+
 ## Done
 
 | Picture | File |
