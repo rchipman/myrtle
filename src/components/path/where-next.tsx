@@ -2,7 +2,7 @@
 
 import Image from "@/components/myrtle/media-image";
 import Link from "@/components/myrtle/link";
-import { ArrowRight, ImageIcon } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export type WhereNextChoice = {
   id: string;
@@ -65,27 +65,22 @@ export function WhereNext({ choices }: { choices: WhereNextChoice[] }) {
 function Card({ c }: { c: WhereNextChoice }) {
   return (
     <>
-      <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg mask-b-from-70%">
-        {c.sketch && (
-          <div data-ai-art-main className="absolute inset-0">
-            <Image
-              src={c.sketch.src}
-              alt={c.sketch.alt}
-              fill
-              sizes="(min-width: 48rem) 26rem, 100vw"
-              className="object-cover"
-            />
-          </div>
-        )}
-        {/* no sketch yet, or the reader has AI art off */}
+      {/* the stop's sketch, or no band at all: never a slot waiting for
+          one, and none with AI art off (idea-page-no-empty-slot) */}
+      {c.sketch && (
         <div
-          data-ai-art-alt={c.sketch ? "" : undefined}
-          className="art-placeholder absolute inset-0 grid place-items-center"
-          data-standin="hatched"
+          data-ai-art-hide
+          className="relative aspect-[16/9] w-full overflow-hidden rounded-lg mask-b-from-70%"
         >
-          <ImageIcon aria-hidden className="size-6 text-ink-muted" />
+          <Image
+            src={c.sketch.src}
+            alt={c.sketch.alt}
+            fill
+            sizes="(min-width: 48rem) 26rem, 100vw"
+            className="object-cover"
+          />
         </div>
-      </div>
+      )}
       <div>
         <p className="type-kicker text-ink">
           {c.kind} · {c.minutes} min

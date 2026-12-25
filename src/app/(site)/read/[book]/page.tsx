@@ -334,13 +334,10 @@ export default async function BookOverviewPage({
               <ArtSwap img={img}>{(pic) => pic.title}</ArtSwap>
             </figcaption>
           </figure>
-        ) : (
-          <div
-            className="art-placeholder order-2 aspect-[4/3] self-center rounded-md lg:col-start-2 lg:row-start-1"
-            data-standin="hatched"
-            data-standin-for="book hero"
-          />
-        )}
+        ) : // no painting yet: nothing, not a slot waiting for one (Rob,
+        // 2026-12-25: "if there is no picture we dont want the layout to
+        // leave space for a placehodler")
+        null}
         <Rolodex
           items={shelf}
           current={at}

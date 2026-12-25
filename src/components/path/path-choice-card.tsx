@@ -1,7 +1,7 @@
 import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
 import Link from "@/components/myrtle/link";
-import { Headphones, ImageIcon } from "lucide-react";
+import { Headphones } from "lucide-react";
 import { PictureCredit } from "@/components/myrtle/outside-picture";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { PathCardPassport } from "@/components/path/path-card-passport";
@@ -83,15 +83,8 @@ export function PathChoiceCard({
           </figcaption>
         </figure>
       )}
-      {!scene && !plain && (
-        <div
-          className="art-placeholder scene-slot grid aspect-[1376/768] place-items-center"
-          data-standin="hatched"
-          data-standin-for={`path: ${path.id}`}
-        >
-          <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
-        </div>
-      )}
+      {/* no scene and no painting: the card starts at its words
+          (idea-page-no-empty-slot) */}
       <p className="type-kicker text-ink">
         {path.id === "whole-story"
           ? "The whole Bible"

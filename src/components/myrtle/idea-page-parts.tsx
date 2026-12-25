@@ -1,6 +1,5 @@
 import Image from "@/components/myrtle/media-image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
-import { ImageIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import type { ArtSlot } from "@/lib/book-art";
 import type { CardImage } from "@/lib/idea-cards";
@@ -52,8 +51,7 @@ export function IdeaPage({
 /**
  * A page's picture inside the idea card: a painting or photo across the top
  * of the page with its label and credit, an illustrated tile on its cream
- * canvas, or (until one is chosen) the quiet hatched placeholder that says
- * what will go there.
+ * canvas; nothing until one is chosen (no slot waits for it).
  */
 export function PagePicture({
   slot,
@@ -138,22 +136,9 @@ export function PagePicture({
         </div>
       </figure>
     );
-  if (!slot) return null;
-  return (
-    <figure
-      className={className}
-      data-standin="hatched"
-      data-standin-for={`idea: ${slot.brief}`}
-    >
-      <div
-        className={cn(frame, "art-placeholder grid place-items-center")}
-        data-tip={`Picture to come: ${slot.brief}`}
-      >
-        <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
-      </div>
-      <figcaption className="mt-1.5 type-ui-caption text-ink-muted">
-        <span className="text-ink">Picture to come.</span> {slot.brief}
-      </figcaption>
-    </figure>
-  );
+  // A slot with no picture yet shows nothing, and the page closes up
+  // around it (idea-page-no-empty-slot, Rob, 2026-12-25: "if there is no
+  // picture we dont want the layout to leave space for a placehodler"). The
+  // brief stays in content for a later fill.
+  return null;
 }

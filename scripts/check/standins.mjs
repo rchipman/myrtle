@@ -8,9 +8,13 @@
  * that set it. Painted stand-in medallions and the icons shown only with AI
  * art off are the design, so they carry no marker.
  *
- *   npm run check:standins -- --base http://127.0.0.1:3000 [--json out.json]
+ *   npm run check:standins -- --base http://127.0.0.1:3000 [--json out.json] [--slots] [--sample n]
  *
  * Lists each kind with its count and the first pages, and exits 1 on any.
+ * --slots fails only on an empty slot, hatched or empty, which no reader
+ * page may show (idea-page-no-empty-slot, Rob, 2026-12-25: "if there is no
+ * picture we dont want the layout to leave space for a placehodler"); a
+ * number or kind icon in a ring is a designed stand-in and is listed only.
  * The server HTML holds every slot, hidden ones too (the chapter panel is
  * closed until the reader opens it), so no browser is needed.
  */
@@ -23,6 +27,11 @@ const opt = (k, d) => {
 };
 const base = opt("--base", "http://127.0.0.1:3000").replace(/\/$/, "");
 const json = opt("--json");
+const slotsOnly = args.includes("--slots");
+// --sample n: the first n pages of each sitemap, for a quick look at every
+// kind of page (a dev server compiles each page on first visit)
+const sample = Number(opt("--sample", "0")) || Infinity;
+const SLOTS = new Set(["hatched", "empty"]);
 /** The <loc>s of a sitemap file on the server; a missing or empty one fails the check. */
 async function locs(file) {
   const res = await fetch(`${base}/${file}`);
@@ -40,7 +49,7 @@ async function locs(file) {
 // every sitemap the index lists, so a new kind is swept without a change here
 const urls = [];
 for (const file of await locs("sitemap.xml")) {
-  for (const path of await locs(file.slice(1))) {
+  for (const path of (await locs(file.slice(1))).slice(0, sample)) {
     urls.push(path);
     // an idea's open page (the reader, page by page) is not in the sitemap
     const idea =
@@ -82,4 +91,6 @@ if (json) writeFileSync(json, JSON.stringify(found, null, 1));
 console.log(
   `${urls.length} pages, ${found.length} stand-ins${failed ? `, ${failed} pages failed` : ""}`,
 );
-process.exit(found.length || failed ? 1 : 0);
+const failing = slotsOnly ? found.filter((f) => SLOTS.has(f.kind)) : found;
+if (slotsOnly) console.log(`${failing.length} empty slots`);
+process.exit(failing.length || failed ? 1 : 0);

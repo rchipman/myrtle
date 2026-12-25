@@ -14,7 +14,6 @@ import {
   Amphora,
   Coins,
   Flame,
-  ImageIcon,
   MapPin,
   Scale,
   ScrollText,
@@ -221,8 +220,8 @@ function standInKind(kind: string | undefined): PlaceholderKind {
  * For an entity without art yet: the stand-in medallion for its kind (an
  * unfinished, faceless painting, content/art/portraits.json `placeholder-*`).
  * Never a letter: the illuminated alphabet is for drop caps only (Rob,
- * 2026-12-07). If no stand-in is showable, the hatched slot every
- * picture-to-come shows (.art-placeholder), with a picture icon.
+ * 2026-12-07). If no stand-in is showable, nothing: no empty slot
+ * anywhere (idea-page-no-empty-slot, Rob, 2026-12-25).
  */
 export function PortraitPlaceholder({
   size,
@@ -255,22 +254,6 @@ export function PortraitPlaceholder({
         className={className}
       />
     );
-  return (
-    <span
-      aria-hidden
-      data-standin="icon"
-      data-standin-for={`portrait: ${kind ?? ""}`}
-      className={cn(
-        "art-placeholder inline-grid shrink-0 place-items-center rounded-full",
-        className,
-      )}
-      style={{ width: size, height: size }}
-    >
-      <ImageIcon
-        className="text-ink-muted/70"
-        style={{ width: size * 0.36, height: size * 0.36 }}
-        strokeWidth={1.5}
-      />
-    </span>
-  );
+  // no stand-in to show: nothing, never a slot (idea-page-no-empty-slot)
+  return null;
 }

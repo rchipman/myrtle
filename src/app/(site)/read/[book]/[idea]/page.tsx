@@ -326,7 +326,7 @@ export default async function Page({
               "overflow-hidden bg-surface-raised/90 backdrop-blur-[2px] max-lg:row-start-2 lg:sticky lg:top-24 lg:col-start-2 lg:row-span-2 lg:row-start-1",
             )}
           >
-            {(slot || tile) && (
+            {(slot?.image || tile) && (
               <PagePicture
                 slot={slot}
                 tile={tile}

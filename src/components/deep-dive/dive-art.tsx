@@ -1,5 +1,4 @@
 import Image from "@/components/myrtle/media-image";
-import { ImageIcon } from "lucide-react";
 import type { BookArtImage, DiveArt } from "@/lib/content/schema";
 import { getScene, sceneSrc } from "@/lib/scenes";
 import { cn } from "@/lib/cn";
@@ -34,7 +33,7 @@ const SIZES = (shape: Shape) =>
  * under it. With both, the
  * painting stands in for the scene when the reader turns AI art to sketches
  * or off (Rob, 2026-12-09: the dive was all hatched boxes in sketches mode).
- * With neither, a hatched placeholder says what the picture will show.
+ * With neither, nothing: the brief waits in content for a later fill.
  */
 export function DiveArtFigure({
   art,
@@ -60,36 +59,10 @@ export function DiveArtFigure({
     ROUND[shape],
   );
 
-  const slot = (
-    <div
-      className={cn(frame, "art-placeholder grid place-items-center")}
-      data-tip={`Picture to come: ${art.brief}`}
-    >
-      <ImageIcon aria-hidden className="size-8 text-ink-muted/60" />
-    </div>
-  );
-  if (!mine && !art.image)
-    return (
-      <figure
-        className={className}
-        data-standin="hatched"
-        data-standin-for={`dive: ${art.brief}`}
-      >
-        {slot}
-        {/* the hero's caption clears the portrait rising into its foot,
-            as the credit does below */}
-        {shape !== "card" && (
-          <figcaption
-            className={cn(
-              "pt-2 type-ui-caption text-ink-muted",
-              shape === "hero" && "pl-40 text-right",
-            )}
-          >
-            <span className="text-ink">Picture to come.</span> {art.brief}
-          </figcaption>
-        )}
-      </figure>
-    );
+  // No picture yet: nothing, and the layout closes up around it
+  // (idea-page-no-empty-slot, Rob, 2026-12-25: "if there is no picture we
+  // dont want the layout to leave space for a placehodler").
+  if (!mine && !art.image) return null;
 
   const painting = art.image && (
     <Painting img={art.image} shape={shape} frame={frame} preload={preload} />
@@ -124,11 +97,15 @@ export function DiveArtFigure({
       </div>
     </figure>
   );
-  // with AI art off, the painting stands in, else the hatched slot
-  return (
+  // with AI art off, the painting stands in; with none, the block goes
+  return painting ? (
     <div className={className}>
       <div data-ai-art-main>{sceneFigure}</div>
-      <div data-ai-art-alt>{painting || <figure>{slot}</figure>}</div>
+      <div data-ai-art-alt>{painting}</div>
+    </div>
+  ) : (
+    <div className={className} data-ai-art-hide>
+      {sceneFigure}
     </div>
   );
 }

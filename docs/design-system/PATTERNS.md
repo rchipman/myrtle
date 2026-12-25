@@ -76,7 +76,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **Myrtle's painted scene**: `SceneVignette` (myrtle/scene.tsx), the brushed rectangle that fades into the page, with `SceneCaption`. Pages: home, the reader, path steps. Specimen: #scenes.
 - **A picture from outside**: `OutsidePicture` with `PictureCredit` (myrtle/outside-picture.tsx), rounded, credited under it, with the lightbox button. Pages: deep dives, glossary, path steps. Specimen: #glossary-pages.
 - **A faint sketch behind a heading or beside a page**: `EraSketch` (myrtle/era-sketch.tsx) behind a heading, `SideSketch` (myrtle/side-sketch.tsx) beside a page, `TestBackdrop` (progress/test-parts.tsx) on tests. Pages: /support, /sources, tests, toasts. Specimen: #side-sketch.
-- **A picture to come**: `PortraitPlaceholder` (myrtle/portrait.tsx) and the hatched slot of `BookCover` (myrtle/book-cover.tsx). Pages: wherever art is missing. Specimen: #dropcaps.
+- **No picture yet**: nothing, and the layout closes up (idea-page-no-empty-slot): `PortraitPlaceholder` (myrtle/portrait.tsx) shows its kind's faceless stand-in medallion or nothing, and `BookCover` (myrtle/book-cover.tsx) and the idea, dive and path pictures draw nothing; the hatched fill is only for a picture that is there but hidden (AI art off, a failed load). Pages: wherever art is missing. Specimen: #dropcaps.
 
 ### Empty and loading states
 
@@ -173,7 +173,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/around-this-time.tsx`: `AroundThisTime`. The date card's one event from elsewhere, and Another.
 - `myrtle/art-settings.tsx`: `ArtSettingsControls`. The art settings on the Settings page.
 - `myrtle/art-swap.tsx`: `ArtSwap`. Swaps a picture tagged nudity for its swap when the reader hides them. Nothing of its own to see.
-- `myrtle/book-cover.tsx`: `BookCover`. A book's cover picture as a small framed thumbnail, hatched until it has one.
+- `myrtle/book-cover.tsx`: `BookCover`. A book's cover picture as a small framed thumbnail; nothing until it has one.
 - `myrtle/book-credits.tsx`: `BookCredits`. A book page's picture credits at its foot.
 - `myrtle/book-jump.tsx`: `BookJump`. A book overview's two ways in: chapters and key ideas.
 - `myrtle/book-progress.tsx`: `Meter`, `Jump`. A book's progress pieces on the spine card and the desk.
@@ -246,7 +246,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.
 - `myrtle/play-ring.tsx`: `PlayRing`, `PlayButton`. A player's play button in the ring of how far it has gone, between back and on chevrons: Read's docked controls, and a Path stop's narration.
-- `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; the hatched slot.
+- `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; its kind's stand-in, or nothing.
 - `myrtle/progress-bar.tsx`: `ProgressBar`. The one bar.
 - `myrtle/prose-text.tsx`: `ProseText`. An idea paragraph with its key phrase and dialogue set.
 - `myrtle/quiz-choice.tsx`: `QuizChoice`. An answer's states without colour.

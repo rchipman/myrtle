@@ -96,7 +96,8 @@ export default async function Page({
     const slot = slots[n];
     // Without a manifest entry, the idea's own tiles stand in, in turn.
     const tile = slot?.image ? undefined : tiles[n % Math.max(tiles.length, 1)];
-    return slot || tile ? (
+    // only a picture there is: the page closes up without one
+    return slot?.image || tile ? (
       <PagePicture slot={slot} tile={tile} preload={preload} wide={wide} />
     ) : null;
   };

@@ -447,10 +447,10 @@ export function Thumb({
   /** The head of its own sheet when its picture is too small for the hero band. */
   large?: boolean;
 }) {
+  // no picture: no empty ring (idea-page-no-empty-slot)
+  if (!e.image) return null;
   return (
     <span
-      data-standin={e.image ? undefined : "empty"}
-      data-standin-for={e.image ? undefined : "world event"}
       className={cn(
         "relative block shrink-0 overflow-hidden rounded-full border border-rule bg-surface-sunken",
         large ? "size-28" : small ? "size-10" : "size-14",
