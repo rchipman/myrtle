@@ -18,22 +18,44 @@ import { artKey, type NarrationPart } from "./stop-narration";
  * leave it out. Each maker's note is said once a path for a reader who
  * hears the Go furthers too.
  */
-const PATH = "whole-story";
+/** The paths whose Go further pictures are all told: the Whole Story, and
+ * the 8 person and place paths since entity-paths-pictures-described (the 9
+ * topic paths join as their gaps are filled, its part 2). */
+const DESCRIBED_PATHS = [
+  "whole-story",
+  "abraham",
+  "bethel",
+  "elijah",
+  "jerusalem",
+  "joseph",
+  "peter",
+  "the-ark",
+  "the-jordan",
+];
+/** Paths whose older picture parts (narration-picture-both-views) carry no
+ * claims entry, so whether each says its maker's note is unknown: the
+ * maker-note check skips them (entity-paths-pictures-described wrote the
+ * new parts on them to the order those older parts set). */
+const NOTES_UNKNOWN = [
+  "christmas",
+  "easter-week",
+  "how-we-got-the-bible",
+  "jesus-in-the-old-testament",
+  "line-of-david",
+  "pauls-journeys",
+  "the-exodus",
+  "the-parables",
+  "women-of-the-bible",
+];
 const MEDALLION = /\/art\/portraits\/[^?]*-medallion/;
 const json = <T>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
-const narration = json<{
-  stops: Record<string, { art?: Record<string, string> }>;
-}>(`content/paths/narration/${PATH}.json`);
-const manifest = json<Record<string, unknown>>(
-  `data/audio/narration/${PATH}.json`,
-);
-const notes = json<{
-  [PATH]: Record<string, { maker: string | null; note: boolean }>;
-}>("content/art/slide-art-claims.json")[PATH];
+const allNotes = json<
+  Record<string, Record<string, { maker: string | null; note: boolean }>>
+>("content/art/slide-art-claims.json");
 
 /** The road's stops, each side stop after the stop it leaves from. */
-function stops() {
-  const p = visiblePath(PATH)!;
+function stops(path: string) {
+  const p = visiblePath(path)!;
   return p.sessions.flatMap((s) => [
     s.id,
     ...p.sideStops.filter((x) => x.after === s.id).map((x) => x.id),
@@ -57,11 +79,18 @@ const heardOrder = (script: Record<string, NarrationPart[]>) => [
   "spotlight",
 ];
 
-describe(
-  "The Whole Story's Go further pictures are narrated",
+describe.each(DESCRIBED_PATHS)(
+  "%s: the Go further pictures are narrated",
   { timeout: 60_000 },
-  () => {
-    const all = stops().map((stop) => {
+  (PATH) => {
+    const narration = json<{
+      stops: Record<string, { art?: Record<string, string> }>;
+    }>(`content/paths/narration/${PATH}.json`);
+    const manifest = json<Record<string, unknown>>(
+      `data/audio/narration/${PATH}.json`,
+    );
+    const notes = allNotes[PATH] ?? {};
+    const all = stops(PATH).map((stop) => {
       const found = findSession(stop)!;
       const script = scriptFor(found)!;
       const spot = found.session.spotlight;
@@ -121,7 +150,7 @@ describe(
           });
         });
       expect(gaps).toEqual([]);
-      expect(n).toBeGreaterThan(100);
+      expect(n).toBeGreaterThan(PATH === "whole-story" ? 100 : 5);
     });
 
     it("leaves them out with Asides off or Pictures described off", () => {
@@ -142,36 +171,39 @@ describe(
         }
       expect(heard).toEqual([]);
       // with no Go further picture clips this would pass on nothing
-      expect(n).toBeGreaterThan(100);
+      expect(n).toBeGreaterThan(PATH === "whole-story" ? 100 : 5);
     });
 
-    it("says each maker's note once a path, Go furthers heard too", () => {
-      // a Go further part, heard only with the asides on, carries the note
-      // until every reader's view has met the maker on the way there; a
-      // note that meets a maker some views met already tells new things of
-      // them (the review agents check that)
-      const met = { ai: new Set<string>(), plain: new Set<string>() };
-      const wrong: string[] = [];
-      let checked = 0;
-      for (const { stop, script } of all)
-        for (const step of heardOrder(script))
-          for (const c of clips(script[step]).filter((c) => c.picture)) {
-            const n = notes[`${stop} ${c.picture}`];
-            if (!n?.maker) continue;
-            const views = c.view ? [c.view] : (["ai", "plain"] as const);
-            const unmet = views.filter((v) => !met[v].has(n.maker!));
-            if (step.startsWith("further-")) {
-              checked++;
-              if (n.note && !unmet.length)
-                wrong.push(`${stop} ${c.picture}: ${n.maker} again`);
-              if (!n.note && unmet.length)
-                wrong.push(`${stop} ${c.picture}: ${n.maker} unmet`);
+    it.skipIf(NOTES_UNKNOWN.includes(PATH))(
+      "says each maker's note once a path, Go furthers heard too",
+      () => {
+        // a Go further part, heard only with the asides on, carries the note
+        // until every reader's view has met the maker on the way there; a
+        // note that meets a maker some views met already tells new things of
+        // them (the review agents check that)
+        const met = { ai: new Set<string>(), plain: new Set<string>() };
+        const wrong: string[] = [];
+        let checked = 0;
+        for (const { stop, script } of all)
+          for (const step of heardOrder(script))
+            for (const c of clips(script[step]).filter((c) => c.picture)) {
+              const n = notes[`${stop} ${c.picture}`];
+              if (!n?.maker) continue;
+              const views = c.view ? [c.view] : (["ai", "plain"] as const);
+              const unmet = views.filter((v) => !met[v].has(n.maker!));
+              if (step.startsWith("further-")) {
+                checked++;
+                if (n.note && !unmet.length)
+                  wrong.push(`${stop} ${c.picture}: ${n.maker} again`);
+                if (!n.note && unmet.length)
+                  wrong.push(`${stop} ${c.picture}: ${n.maker} unmet`);
+              }
+              for (const v of views) met[v].add(n.maker);
             }
-            for (const v of views) met[v].add(n.maker);
-          }
-      expect(wrong).toEqual([]);
-      // Go further parts whose maker is known: none would pass on nothing
-      expect(checked).toBeGreaterThan(20);
-    });
+        expect(wrong).toEqual([]);
+        // Go further parts whose maker is known: none would pass on nothing
+        expect(checked).toBeGreaterThan(PATH === "whole-story" ? 20 : 2);
+      },
+    );
   },
 );

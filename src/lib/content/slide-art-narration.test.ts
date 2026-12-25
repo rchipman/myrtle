@@ -11,35 +11,58 @@ import { artKey, type NarrationPart } from "./stop-narration";
  * slide-art-narration (Rob, 2026-12-22: "for the image, we should say [who]
  * created it ... a small about them ... if same artist multiple times, dont
  * repeat ... and then describe hte painting and HOW IT RELATES TO THE
- * SLIDE"): every Whole Story slide picture has its part, voiced, placed
- * after the words on its card, and each maker's note is said once a path.
+ * SLIDE"): every slide picture on a path has its part, voiced, placed after
+ * the words on its card, and each maker's note is said once a path. The
+ * Whole Story first; the 8 person and place paths since
+ * entity-paths-pictures-described (Rob, 2026-12-25: "this picture didnt get
+ * described"). The 9 topic paths join as their gaps are filled (its part 2).
  */
-const PATH = "whole-story";
+const DESCRIBED_PATHS = [
+  "whole-story",
+  "abraham",
+  "bethel",
+  "elijah",
+  "jerusalem",
+  "joseph",
+  "peter",
+  "the-ark",
+  "the-jordan",
+];
+/** Paths whose older picture parts (narration-picture-both-views) carry no
+ * claims entry, so whether each says its maker's note is unknown: the
+ * maker-note check skips them (entity-paths-pictures-described wrote the
+ * new parts on them to the order those older parts set). */
+const NOTES_UNKNOWN = [
+  "christmas",
+  "easter-week",
+  "how-we-got-the-bible",
+  "jesus-in-the-old-testament",
+  "line-of-david",
+  "pauls-journeys",
+  "the-exodus",
+  "the-parables",
+  "women-of-the-bible",
+];
 const MEDALLION = /\/art\/portraits\/[^?]*-medallion/;
 const json = <T>(f: string) => JSON.parse(readFileSync(f, "utf8")) as T;
-const narration = json<{
-  stops: Record<string, { art?: Record<string, string> }>;
-}>(`content/paths/narration/${PATH}.json`);
-const manifest = json<Record<string, unknown>>(
-  `data/audio/narration/${PATH}.json`,
+type Notes = Record<
+  string,
+  {
+    maker: string | null;
+    note: boolean;
+    claims: { text: string; certainty: string; sources?: string[] }[];
+  }
+>;
+const allNotes = json<Record<string, Notes>>(
+  "content/art/slide-art-claims.json",
 );
-const notes = json<{
-  [PATH]: Record<
-    string,
-    {
-      maker: string | null;
-      note: boolean;
-      claims: { text: string; certainty: string; sources?: string[] }[];
-    }
-  >;
-}>("content/art/slide-art-claims.json")[PATH];
-const fit = json<Record<string, Record<string, { src: string }[]>>>(
+const allFit = json<Record<string, Record<string, { src: string }[]>>>(
   "content/art/slide-fit.json",
-)[PATH];
+);
 
 /** The road's stops, each side stop after the stop it leaves from. */
-function stops() {
-  const p = visiblePath(PATH)!;
+function stops(path: string) {
+  const p = visiblePath(path)!;
   return p.sessions.flatMap((s) => [
     s.id,
     ...p.sideStops.filter((x) => x.after === s.id).map((x) => x.id),
@@ -51,11 +74,19 @@ const clips = (parts: NarrationPart[] = []) =>
     (p): p is Extract<NarrationPart, { kind: "clip" }> => p.kind === "clip",
   );
 
-describe(
-  "The Whole Story's slide pictures are narrated",
+describe.each(DESCRIBED_PATHS)(
+  "%s: the slide pictures are narrated",
   { timeout: 60_000 },
-  () => {
-    const all = stops().map((stop) => {
+  (PATH) => {
+    const narration = json<{
+      stops: Record<string, { art?: Record<string, string> }>;
+    }>(`content/paths/narration/${PATH}.json`);
+    const manifest = json<Record<string, unknown>>(
+      `data/audio/narration/${PATH}.json`,
+    );
+    const notes = allNotes[PATH] ?? {};
+    const fit = allFit[PATH] ?? {};
+    const all = stops(PATH).map((stop) => {
       const found = findSession(stop)!;
       const script = scriptFor(found)!;
       return { stop, found, script };
@@ -114,30 +145,33 @@ describe(
       expect(kept).toEqual([]);
     });
 
-    it("tells a picture after the words on its card", () => {
-      const { script } = all.find((s) => s.stop === "in-the-beginning")!;
-      const read = clips(script["read-1"]).map((c) =>
-        c.picture
-          ? `picture ${c.picture.split("/").pop()}`
-          : c.src.split("/").pop(),
-      );
-      // the idea's medallion is not told (narration-medallion-lines-fix); a
-      // reading's picture is, after its verses
-      const idea = read.findIndex((x) => x?.startsWith("_idea--"));
-      expect(read[idea + 1]).not.toMatch(/^picture /);
-      const verses = script["read-1"].findIndex(
-        (p) => p.kind === "verses" && p.ref === "Gen 1:1-3",
-      );
-      const after = script["read-1"]
-        .slice(verses + 1)
-        .find((p) => p.kind === "clip") as Extract<
-        NarrationPart,
-        { kind: "clip" }
-      >;
-      expect(after.picture).toBe(
-        "/art/ideas/genesis/raphael-creation-of-the-animals.webp",
-      );
-    });
+    it.runIf(PATH === "whole-story")(
+      "tells a picture after the words on its card",
+      () => {
+        const { script } = all.find((s) => s.stop === "in-the-beginning")!;
+        const read = clips(script["read-1"]).map((c) =>
+          c.picture
+            ? `picture ${c.picture.split("/").pop()}`
+            : c.src.split("/").pop(),
+        );
+        // the idea's medallion is not told (narration-medallion-lines-fix); a
+        // reading's picture is, after its verses
+        const idea = read.findIndex((x) => x?.startsWith("_idea--"));
+        expect(read[idea + 1]).not.toMatch(/^picture /);
+        const verses = script["read-1"].findIndex(
+          (p) => p.kind === "verses" && p.ref === "Gen 1:1-3",
+        );
+        const after = script["read-1"]
+          .slice(verses + 1)
+          .find((p) => p.kind === "clip") as Extract<
+          NarrationPart,
+          { kind: "clip" }
+        >;
+        expect(after.picture).toBe(
+          "/art/ideas/genesis/raphael-creation-of-the-animals.webp",
+        );
+      },
+    );
 
     it("tells the opening's sketch with AI art on and its painting with it off, in place of the picture line", () => {
       for (const { stop, found, script } of all) {
@@ -160,47 +194,54 @@ describe(
       }
     });
 
-    it("says the note on each maker once a path, where the path first meets them", () => {
-      // by the readers who heard it: the opening's sketch is told with AI art
-      // on, its painting with it off, so a part both hear is a first meeting
-      // until both kinds of reader have met the maker
-      const met = { ai: new Set<string>(), plain: new Set<string>() };
-      const wrong: string[] = [];
-      for (const { stop, script } of all) {
-        // in the order the stop shows them: the opening, the decks, the spotlight
-        const steps = [
-          "where",
-          ...Object.keys(script)
-            .filter((s) => s.startsWith("read-"))
-            .sort(),
-          "spotlight",
-        ];
-        const told = steps
-          .flatMap((s) => clips(script[s]))
-          .filter((c) => c.picture);
-        for (const c of told) {
-          const n = notes[`${stop} ${c.picture}`];
-          if (!n?.maker) continue;
-          const views = c.view ? [c.view] : (["ai", "plain"] as const);
-          // each reader's own view is checked: a note repeats for one who
-          // has met the maker, and is missing for one who has not
-          const met1 = views.filter((v) => met[v].has(n.maker!));
-          if (n.note && met1.length)
-            wrong.push(`${stop} ${c.picture}: ${n.maker} again (${met1})`);
-          if (!n.note && met1.length < views.length)
-            wrong.push(`${stop} ${c.picture}: ${n.maker} unmet`);
-          for (const v of views) met[v].add(n.maker);
+    it.skipIf(NOTES_UNKNOWN.includes(PATH))(
+      "says the note on each maker once a path, where the path first meets them",
+      () => {
+        // by the readers who heard it: the opening's sketch is told with AI art
+        // on, its painting with it off, so a part both hear is a first meeting
+        // until both kinds of reader have met the maker
+        const met = { ai: new Set<string>(), plain: new Set<string>() };
+        const wrong: string[] = [];
+        for (const { stop, script } of all) {
+          // in the order the stop shows them: the opening, the decks, the spotlight
+          const steps = [
+            "where",
+            ...Object.keys(script)
+              .filter((s) => s.startsWith("read-"))
+              .sort(),
+            "spotlight",
+          ];
+          const told = steps
+            .flatMap((s) => clips(script[s]))
+            .filter((c) => c.picture);
+          for (const c of told) {
+            const n = notes[`${stop} ${c.picture}`];
+            if (!n?.maker) continue;
+            const views = c.view ? [c.view] : (["ai", "plain"] as const);
+            // each reader's own view is checked: a note repeats for one who
+            // has met the maker, and is missing for one who has not
+            const met1 = views.filter((v) => met[v].has(n.maker!));
+            if (n.note && met1.length)
+              wrong.push(`${stop} ${c.picture}: ${n.maker} again (${met1})`);
+            if (!n.note && met1.length < views.length)
+              wrong.push(`${stop} ${c.picture}: ${n.maker} unmet`);
+            for (const v of views) met[v].add(n.maker);
+          }
         }
-      }
-      // Two parts both views hear repeat a maker for the plain-view reader
-      // (the AI-art-on reader meets them there first). A shorter second
-      // introduction needs new writing and voicing: its own item
-      // (slide-art-narration-short-intros), so they are held here, not hidden.
-      expect(wrong).toEqual([
-        "coming-home /art/ideas/ezra/dore-cyrus-vessels.webp: Gustave Doré again (plain)",
-        "the-door-opens /art/ideas/acts/bruegel-conversion-of-paul.webp: Pieter Bruegel the Elder again (plain)",
-      ]);
-    });
+        // Two parts both views hear repeat a maker for the plain-view reader
+        // (the AI-art-on reader meets them there first). A shorter second
+        // introduction needs new writing and voicing: its own item
+        // (slide-art-narration-short-intros), so they are held here, not hidden.
+        expect(wrong).toEqual(
+          PATH !== "whole-story"
+            ? []
+            : [
+                "coming-home /art/ideas/ezra/dore-cyrus-vessels.webp: Gustave Doré again (plain)",
+                "the-door-opens /art/ideas/acts/bruegel-conversion-of-paul.webp: Pieter Bruegel the Elder again (plain)",
+              ],
+        );
+      },
+    );
 
     it("backs every claim outside scripture with a source", () => {
       const bare = Object.entries(notes).flatMap(([key, n]) =>

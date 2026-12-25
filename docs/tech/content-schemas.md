@@ -115,7 +115,8 @@ failures):
   `explorerRecap`, `spotlight`, `reflectStop`, `handoff`, and `art` (each
   slide picture's part, by its file, keyed `<stop>/art-<file>` when voiced;
   placed after its card's words by `src/lib/content/slide-pictures.ts`, its
-  maker, note and sourced claims in `content/art/slide-art-claims.json`;
+  maker, note and sourced claims in `content/art/slide-art-claims.json`
+  under the path's id, keyed `<stop> <file>`;
   a Go further's pictures too, told after More to know and after the
   passage as the sheet sets them, as an aside).
   The opening's `picture` line gives way where its picture has an `art`
