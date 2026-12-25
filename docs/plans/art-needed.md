@@ -614,9 +614,9 @@ Held back, 8 chapters: Gen 46, Exod 1, 15, 33, 34, Lev 23, Num 13, 14 have a pic
 
 ## Chapter panels with no outside picture (placeholder-fill-history, 2026-12-25)
 
-Joshua to 2 Samuel: Commons had no fitting free picture for these chapters, or only ones with bodies or killing. Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown.
+Joshua to 2 Kings: Commons had no fitting free picture for these chapters, or only ones with bodies or killing. Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown.
 
-Held back, 10 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam 21 have an idea picture picked for them, but each would reach a Whole Story slide or Go further that has no written or voiced art part yet (slide-art-narration test), as the law books' did. They ship with the path-slide-pictures-* items; the picks are in the data root's image-placeholder-sweep/picks.
+Held back, 20 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam 21, 1 Kgs 5, 6, 7, 12, 18, 2 Kgs 14, 17, 23, 25, 1 Chr 20 have a picture picked for them, but each would reach a Whole Story slide or Go further that has no written or voiced art part yet (slide-art-narration test), as the law books' did. They ship with the path-slide-pictures-* items; the picks are in the data root's image-placeholder-sweep/picks.
 
 | Chapter | Brief |
 | --- | --- |
@@ -634,6 +634,12 @@ Held back, 10 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam
 | 2 Sam 4 | Mephibosheth, five years old, carried in his nurse's arms as she hurries from the house (4:4); no killing shown |
 | 2 Sam 8 | King David at Jerusalem receiving gold and bronze tribute from distant kings' envoys, set apart for the LORD (8:10-11) |
 | 2 Sam 19 | Old Barzillai parting from David at the Jordan crossing, the king's household on the ferry behind (19:31-39) |
+| 1 Kgs 4 | A district governor's men unloading a month's grain, flour and sheep at Solomon's storehouse, scribes tallying (4:7, 22-23) |
+| 1 Kgs 15 | King Asa's men carrying a carved Asherah pole out to burn in the Kidron valley (15:13) |
+| 1 Kgs 16 | Omri buying the hill of Samaria from Shemer for two talents of silver, the bare hilltop behind them (16:24) |
+| 2 Kgs 8 | The Shunammite woman before the king with her son, Gehazi telling her story, her fields restored (8:5-6) |
+| 2 Kgs 9 | A young prophet pouring oil on Jehu's head in an inner room, then running out the door (9:6, 10); no killing shown |
+| 2 Kgs 16 | King Ahaz in Damascus studying the altar there and sending its plan home to Uriah the priest (16:10); the one picture found shows a child on a burning altar |
 
 ## Done
 
