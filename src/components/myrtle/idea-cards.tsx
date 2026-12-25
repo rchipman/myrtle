@@ -36,6 +36,7 @@ import { ReadingSurface } from "./reading-surface";
 import { OtherPassages } from "./read-it-in-scripture";
 import { SourcesList } from "./sources-list";
 import { evidenceOrder, type Notes } from "@/lib/content/footnotes";
+import { pictureKeys } from "@/lib/picture-work";
 
 export type IdeaCardsProps = {
   /** A book's idea, or a Beyond idea whose quotes may come from outside the Bible. */
@@ -92,8 +93,9 @@ export type IdeaCardsProps = {
   /** Each reading's lead-in as the narrator says it, printed on its slide
    * (mock B). */
   leads?: Record<string, string>;
-  /** Pictures the stop has already shown (its opening, earlier decks): a
-   * reading's card leaves them out rather than show one twice
+  /** Pictures the stop has already shown (its opening, earlier decks), by
+   * every key each is known by (picture-work.ts): a reading's card leaves
+   * them out rather than show one twice, in any of its files
    * (go-further-no-repeat-pictures; slidePictures works out the same). */
   shownArt?: readonly string[];
   className?: string;
@@ -211,8 +213,9 @@ export function IdeaCards({
     if (c.kind !== "verse" || images[i]) return undefined;
     const at = parseRef(c.ref)?.ranges[0]?.start;
     const img = at && chapterArt(at.book, at.chapter);
-    if (!img || shownArt.has(img.src)) return undefined;
-    shownArt.add(img.src);
+    const keys = img ? pictureKeys(img) : [];
+    if (!img || keys.some((k) => shownArt.has(k))) return undefined;
+    keys.forEach((k) => shownArt.add(k));
     return img;
   });
 

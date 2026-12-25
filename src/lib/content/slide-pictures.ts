@@ -17,6 +17,7 @@ import { ideaCardArt } from "@/lib/card-art";
 import { chapterArt } from "@/lib/chapter-art";
 import { ideaPictures } from "@/lib/idea-art";
 import { assignCardImages, readAlongCards } from "@/lib/idea-cards";
+import { pictureKeys } from "@/lib/picture-work";
 import { isWorkQuote, type BookArtImage } from "./schema";
 import type { FoundSession } from "./paths";
 import { taggedEntities } from "./site-content";
@@ -36,9 +37,15 @@ export type SlidePicture = {
   on?: "idea" | `verse:${string}` | "deeper" | "passage";
   /** The opening's lead: the sketch shows with AI art on, the painting off. */
   view?: "ai" | "plain";
+  /** Every key it is known by (picture-work.ts): its file, its swap's, and
+   * the work each was cut from, so a second file of one painting counts as
+   * shown (go-further-same-picture-two-files). Left out, its file alone. */
+  keys?: string[];
 };
 
 type Session = FoundSession["session"];
+
+const keysOf = (p: SlidePicture) => p.keys ?? [p.src];
 
 export function slidePictures(
   session: Session,
@@ -47,19 +54,24 @@ export function slidePictures(
   const out: SlidePicture[] = [];
   const { sketch, picture } = session;
   const both = !!sketch?.src && !!picture?.src;
-  if (sketch?.src) out.push({ step: "where", src: sketch.src, view: "ai" });
+  if (sketch?.src)
+    out.push({
+      step: "where",
+      src: sketch.src,
+      view: "ai",
+      keys: [sketch.src],
+    });
   if (picture?.src)
     out.push({
       step: "where",
       src: picture.src,
       ...(picture.swap && { swap: picture.swap.src }),
       ...(both && { view: "plain" }),
+      keys: pictureKeys(picture),
     });
-  // a chapter picture shows once a stop: not again on a later deck, nor
-  // when the opening shows it (go-further-no-repeat-pictures)
-  const shown = new Set(
-    out.flatMap((p) => [p.src, ...(p.swap ? [p.swap] : [])]),
-  );
+  // a chapter picture shows once a stop, in any of its files: not again on
+  // a later deck, nor when the opening shows it (go-further-no-repeat-pictures)
+  const shown = new Set(out.flatMap(keysOf));
   session.ideaViews.forEach((k, i) => {
     const step = `read-${i + 1}`;
     const deck = readAlongCards(
@@ -86,16 +98,18 @@ export function slidePictures(
     deck.forEach((c, n) => {
       let src = images[n]?.src;
       let swap: string | undefined;
+      let keys = src ? [src] : [];
       if (!src && c.kind === "verse") {
         const at = parseRef(c.ref)?.ranges[0]?.start;
         const img = at && chapterArt(at.book, at.chapter);
-        if (img && !shown.has(img.src)) {
+        if (img && !pictureKeys(img).some((x) => shown.has(x))) {
           src = img.src;
           swap = img.swap?.src;
+          keys = pictureKeys(img);
         }
       }
       if (!src) return;
-      shown.add(src);
+      keys.forEach((x) => shown.add(x));
       const on =
         c.kind === "body" && c.index === 0
           ? ("idea" as const)
@@ -108,14 +122,12 @@ export function slidePictures(
         src,
         ...(swap && { swap }),
         ...(on && { on }),
+        keys,
       });
     });
   });
   return out;
 }
-
-const srcs = (p: { src: string; swap?: string }) =>
-  p.swap ? [p.src, p.swap] : [p.src];
 
 /** The painting behind an idea's Read step (and its checkpoint): the first
  * of its pictures. */
@@ -153,20 +165,14 @@ export function stopPictures(
   const shownBefore = (i: number) =>
     slides
       .filter((p) => p.step === "where" || +p.step.slice("read-".length) <= i)
-      .flatMap(srcs);
-  const shown = new Set(slides.flatMap(srcs));
+      .flatMap(keysOf);
+  const shown = new Set(slides.flatMap(keysOf));
   const spotlight =
-    fact &&
-    !srcs({ src: fact.src, swap: fact.swap?.src }).some((x) => shown.has(x))
-      ? fact
-      : undefined;
-  if (spotlight) shown.add(spotlight.src);
+    fact && !pictureKeys(fact).some((x) => shown.has(x)) ? fact : undefined;
+  if (spotlight) pictureKeys(spotlight).forEach((x) => shown.add(x));
   for (const k of session.ideaViews) {
     const behind = ideaBackdrop(k);
-    if (behind)
-      srcs({ src: behind.src, swap: behind.swap?.src }).forEach((x) =>
-        shown.add(x),
-      );
+    if (behind) pictureKeys(behind).forEach((x) => shown.add(x));
   }
   const further = session.ideaViews.map((k) => {
     const candidates = [
@@ -183,7 +189,7 @@ export function stopPictures(
     const picked: BookArtImage[] = [];
     for (const img of candidates) {
       if (picked.length === 2) break;
-      const own = srcs({ src: img.src, swap: img.swap?.src });
+      const own = pictureKeys(img);
       if (own.some((x) => shown.has(x))) continue;
       own.forEach((x) => shown.add(x));
       picked.push(img);
@@ -205,6 +211,7 @@ export function furtherPictures(further: BookArtImage[][]): SlidePicture[] {
       src: img.src,
       ...(img.swap && { swap: img.swap.src }),
       on: n === 0 ? ("deeper" as const) : ("passage" as const),
+      keys: pictureKeys(img),
     })),
   );
 }
