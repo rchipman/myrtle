@@ -44,10 +44,12 @@ import {
   usePictureTalk,
 } from "@/lib/prefs";
 import {
-  alignWords,
+  alignTimed,
+  joinText,
   litAt,
   litKey,
   SHOWN_WORD,
+  TEXT_BLOCK,
   versePieces,
   type Lit,
 } from "@/lib/path-follow";
@@ -1195,7 +1197,7 @@ function textNodes(roots: HTMLElement[]) {
 
 /**
  * Where each word of the marked part sits on the page. A clip's words are
- * found among the block's own words in order (alignWords: the clip is the
+ * found among the block's own words in order (alignTimed: the clip is the
  * block as spoken, so a ref or note it leaves out is passed over); a
  * verse's, by their offsets in the verse's BSB text, as the reader finds
  * them. Nothing where the part has no timings: the block's mark stands.
@@ -1216,12 +1218,13 @@ export function wordRanges(
       [];
     for (const [bi, block] of blocks.entries()) {
       const nodes = textNodes([block]);
-      const starts: number[] = [];
-      let all = "";
-      for (const n of nodes) {
-        starts.push(all.length);
-        all += n.data;
-      }
+      // a label above its line is two words, not one run together
+      const { all, starts } = joinText(
+        nodes.map((n) => ({
+          data: n.data,
+          block: n.parentElement?.closest(TEXT_BLOCK),
+        })),
+      );
       const spot = (at: number): [Text, number] => {
         let i = starts.length - 1;
         while (i > 0 && starts[i] > at) i--;
@@ -1245,8 +1248,9 @@ export function wordRanges(
       }
     }
     const made: Range[] = [];
-    const map = alignWords(
-      p.words.map(([from, to]) => p.text.slice(from, to)),
+    const map = alignTimed(
+      p.text,
+      p.words,
       shown.map((w) => w.text),
     );
     // when each block's first word is said, in ms into the clip

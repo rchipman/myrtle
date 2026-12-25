@@ -103,6 +103,65 @@ export function versePieces(
 export const SHOWN_WORD =
   /[\p{L}\p{N}'’]+(?:[-\u2011\u00AD](?=[\p{L}'’])[\p{L}\p{N}'’]+)*/gu;
 
+/** The elements a block's words are laid out in, one under another: a word
+ * never runs from one into the next (word-light-possessives-hyphens). */
+export const TEXT_BLOCK =
+  "p, li, dt, dd, div, blockquote, figcaption, h1, h2, h3, h4, h5, h6, td, th";
+
+/**
+ * A block's text nodes as one string, and where each node starts in it. Two
+ * nodes in different text blocks (TEXT_BLOCK: a claim's badge above its
+ * line, a position's label above its view) are kept apart by a line break,
+ * though the markup puts no space between them: joined bare, "Both Joseph's"
+ * and "Both trace…" made one word, "Joseph'sBoth", and the line's first
+ * word never lit (word-light-possessives-hyphens). Nodes in one block (a
+ * drop cap's letter and the rest of its word) join as they are.
+ */
+export function joinText(nodes: readonly { data: string; block: unknown }[]) {
+  const starts: number[] = [];
+  let all = "";
+  nodes.forEach((n, i) => {
+    if (i > 0 && n.block !== nodes[i - 1].block) all += "\n";
+    starts.push(all.length);
+    all += n.data;
+  });
+  return { all, starts };
+}
+
+/**
+ * Which shown word each of a clip's timed words is (alignWords), where the
+ * timings may split one written word: the aligner times "Alcázar" as "Alc"
+ * and "zar", and could part "Luke's" or "son-in-law" the same way. Pieces
+ * with nothing but letters, apostrophes or hyphens between them are put back
+ * into the word they were cut from before matching, and each piece lights
+ * that whole word (word-light-possessives-hyphens).
+ */
+export function alignTimed(
+  text: string,
+  timed: readonly (readonly number[])[],
+  shown: readonly string[],
+) {
+  const whole: string[] = [];
+  const of: number[] = [];
+  let start = 0;
+  timed.forEach(([from, to], i) => {
+    const gap = i > 0 ? text.slice(timed[i - 1][1], from) : " ";
+    if (
+      i > 0 &&
+      timed[i - 1][1] <= from &&
+      /^[\p{L}\p{M}'’\-\u2011]*$/u.test(gap)
+    )
+      whole[whole.length - 1] = text.slice(start, to);
+    else {
+      start = from;
+      whole.push(text.slice(from, to));
+    }
+    of.push(whole.length - 1);
+  });
+  const map = alignWords(whole, shown);
+  return of.map((k) => map[k]);
+}
+
 /** A word as compared between what is said and what is shown: lower case,
  * letters and digits only (curly and straight apostrophes alike dropped). */
 export const plain = (w: string) =>
@@ -135,10 +194,16 @@ export function alignWords(said: readonly string[], shown: readonly string[]) {
   let j = 0;
   // a said word is matched only when passing over it would lose a match:
   // on a tie it is a word the page doesn't show here (a title read first
-  // that opens as the text does), and the page's word waits for its own
+  // that opens as the text does), and the page's word waits for its own.
+  // Likewise a shown word is taken only when passing over it would lose
+  // one: the same word shown earlier and not said (a claim's ref line,
+  // "Mark 1:21", above "Mark says…") is left dark, and the said word lights
+  // its own (word-light-possessives-hyphens)
   while (i < n && j < m) {
-    if (best[(i + 1) * w + j] === best[i * w + j]) i++;
-    else if (a[i] && a[i] === b[j]) out[i++] = j++;
+    const here = best[i * w + j];
+    if (best[(i + 1) * w + j] === here) i++;
+    else if (a[i] && a[i] === b[j] && best[i * w + j + 1] !== here)
+      out[i++] = j++;
     else j++;
   }
   return out;

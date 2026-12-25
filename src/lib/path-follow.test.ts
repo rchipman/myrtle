@@ -1,7 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { unrespell } from "@/lib/pronounce";
-import { alignWords, litAt, litKey, SHOWN_WORD, wordAt } from "./path-follow";
+import {
+  alignTimed,
+  alignWords,
+  joinText,
+  litAt,
+  litKey,
+  plain,
+  SHOWN_WORD,
+  wordAt,
+} from "./path-follow";
 import type { NarrationPart } from "@/lib/content/stop-narration";
 
 const clip: NarrationPart = {
@@ -257,5 +266,113 @@ describe("SHOWN_WORD", () => {
     expect(alignWords(["he", "was", "seventy-five", "then"], shown)).toEqual([
       0, 1, 2, 3,
     ]);
+  });
+});
+
+describe("a Go further's Evidence lights every word (word-light-possessives-hyphens)", () => {
+  type Claim = {
+    text: string;
+    certainty: string;
+    refs?: string[];
+    positions?: { label: string; text: string }[];
+  };
+  // where each idea's file is, by its id
+  const ideaFile = new Map<string, string>();
+  for (const book of readdirSync("content/books"))
+    if (existsSync(`content/books/${book}/ideas`))
+      for (const f of readdirSync(`content/books/${book}/ideas`))
+        ideaFile.set(
+          f.replace(/\.json$/, ""),
+          `content/books/${book}/ideas/${f}`,
+        );
+  /** A claim as ClaimLine lays it out: the badge and refs, the claim, then
+   * each position's label above its view, each in a block of its own. */
+  const laidOut = (c: Claim) => [
+    { data: c.certainty, block: 1 },
+    ...(c.refs?.length ? [{ data: c.refs.join("; "), block: 1 }] : []),
+    { data: c.text, block: 2 },
+    ...(c.positions ?? []).flatMap((p, i) => [
+      { data: p.label, block: 3 + 2 * i },
+      { data: p.text, block: 4 + 2 * i },
+    ]),
+  ];
+  const words = (s: string) => [...s.matchAll(SHOWN_WORD)].map((m) => m[0]);
+
+  for (const path of ["christmas", "whole-story"]) {
+    it(`on ${path}, the first word of each line too`, () => {
+      const dir = "data/audio/narration";
+      const manifest = JSON.parse(readFileSync(`${dir}/${path}.json`, "utf8"));
+      const timed = JSON.parse(
+        readFileSync(`${dir}/${path}.words.json`, "utf8"),
+      );
+      const dark: string[] = [];
+      let checked = 0;
+      for (const key of Object.keys(manifest)) {
+        const m = /^_further\/([^/]+)\/claim-\d+$/.exec(key);
+        const file = m && ideaFile.get(m[1]);
+        if (!file || !timed[key]) continue;
+        const text: string = manifest[key].text;
+        const claims: Claim[] = JSON.parse(readFileSync(file, "utf8")).claims;
+        const claim = claims.find((c) => text.includes(c.text));
+        if (!claim) continue;
+        const { all } = joinText(laidOut(claim));
+        const shown = words(all);
+        const lit = new Set(alignTimed(text, timed[key], shown));
+        // every word of the claim and its positions the clip says is lit
+        // (a ref in parentheses is left out, as the voice leaves it)
+        const told = [
+          claim.text,
+          ...(claim.positions ?? []).flatMap((p) => [p.label, p.text]),
+        ]
+          .join(" ")
+          .replace(/\([^)]*\)/g, "");
+        // the badge and refs above the claim are not said
+        const above = words(
+          joinText(laidOut(claim).filter((n) => n.block === 1)).all,
+        ).length;
+        // each told word, as often as it is told, has a lit word on the page
+        // (numbers and numerals are said as words, "two hundred")
+        const litCount = new Map<string, number>();
+        shown.forEach((w, k) => {
+          if (k >= above && lit.has(k))
+            litCount.set(plain(w), (litCount.get(plain(w)) ?? 0) + 1);
+        });
+        for (const w of words(told)) {
+          if (/\d|^[IVXL]+$/.test(w)) continue;
+          const n = litCount.get(plain(w)) ?? 0;
+          if (n > 0) litCount.set(plain(w), n - 1);
+          else dark.push(`${key}: ${w}`);
+        }
+        checked++;
+      }
+      expect(dark).toEqual([]);
+      expect(checked).toBeGreaterThan(path === "christmas" ? 10 : 50);
+    });
+  }
+
+  it("keeps a drop cap's letter with the rest of its word", () => {
+    const p = {};
+    const { all, starts } = joinText([
+      { data: "I", block: p },
+      { data: "n the beginning", block: p },
+    ]);
+    expect(words(all)).toEqual(["In", "the", "beginning"]);
+    expect(starts).toEqual([0, 1]);
+  });
+
+  it("parts a label from the line under it", () => {
+    const { all, starts } = joinText([
+      { data: "Both Joseph's", block: 1 },
+      { data: "Both trace Joseph's line", block: 2 },
+    ]);
+    expect(words(all)).toEqual([
+      "Both",
+      "Joseph's",
+      "Both",
+      "trace",
+      "Joseph's",
+      "line",
+    ]);
+    expect(starts).toEqual([0, 14]);
   });
 });
