@@ -7,6 +7,7 @@ import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import type { SessionProgress } from "@/lib/progress/path";
 import { usePathProgress } from "./path-context";
 import { useSlidesLeft } from "./slides-left";
+import { readLeft } from "@/components/myrtle/read-left";
 import type { UnreadSlide } from "@/lib/progress/slide-reads";
 import { readerMode } from "@/lib/progress/rules";
 import { buttonClass } from "@/components/myrtle/button";
@@ -213,37 +214,21 @@ export function StampLeftLine({
 }
 
 /**
- * The words for the slides a stop still asks for before its ink stamp, the
- * first one a tap away, or null when none are left
- * (stamp-needs-every-slide-read). What is done is counted, never what is
- * left (RULES.md): "Read Genesis 6:5–6 to stamp this stop.", "3 of 16
- * slides read. Read on from Genesis 6:5–6 to stamp this stop."
+ * The words for the slides a stop still asks for before its ink stamp
+ * (stamp-needs-every-slide-read): the shared line (myrtle/read-left).
  */
 export function slidesLeft(
   unread: UnreadSlide[],
   asked: number,
   go: (step: number, slide: number) => void,
 ): ReactNode | null {
-  const first = unread[0];
-  if (!first) return null;
-  // a button, not a #hash: the deck turns to the slide inside its step
-  const link = (
-    <button
-      type="button"
-      onClick={() => go(first.step, first.slide)}
-      className="link-underline hover:text-ink"
-    >
-      {first.name}
-    </button>
-  );
-  return unread.length === 1 ? (
-    <>Read {link} to stamp this stop.</>
-  ) : (
-    <>
-      {asked - unread.length} of {asked} slides read. Read on from {link} to
-      stamp this stop.
-    </>
-  );
+  return readLeft({
+    unread,
+    asked,
+    go,
+    unit: "slides",
+    goal: "stamp this stop",
+  });
 }
 
 /**

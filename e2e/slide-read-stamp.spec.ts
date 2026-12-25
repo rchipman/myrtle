@@ -106,3 +106,83 @@ for (const mode of ["explorer", "scholar"] as const) {
     await expect(page.locator("[data-slides-left]")).toHaveCount(0);
   });
 }
+
+/**
+ * A key idea's card waits for its pages the same way
+ * (idea-card-needs-every-card-read, Rob: "same for the card on an idea
+ * deck"): paged through at speed, the last page offers no Take the card and
+ * no questions, only the line; read, both are there.
+ */
+const IDEA = "/read/ruth/open/boaz-notices";
+const forward = (page: Page) =>
+  page.getByRole("button", {
+    name: /^(Start reading|Next|Check your understanding)/,
+  });
+
+async function pageThrough(page: Page, dwell: number) {
+  for (let guard = 0; guard < 20; guard++) {
+    if (await page.locator("[data-pages-left]").count()) return;
+    const go = forward(page).first();
+    if (!(await go.count())) return;
+    if (/Check your understanding/.test((await go.textContent()) ?? "")) return;
+    if (dwell) {
+      await page.clock.runFor(500);
+      await page.waitForTimeout(100);
+      await page.clock.runFor(dwell);
+    }
+    await go.click({ force: true });
+    await page.clock.runFor(300);
+  }
+}
+
+for (const mode of ["explorer", "scholar"] as const) {
+  test(`an idea paged through at speed earns no card, ${mode}, 390`, async ({
+    page,
+  }) => {
+    await page.clock.install();
+    await page.setViewportSize({ width: 390, height: 844 });
+    await chooseMode(page, mode);
+    await page.goto(IDEA);
+    await forward(page).first().waitFor();
+    await pageThrough(page, 0);
+    await expect(page.locator("[data-pages-left]")).toContainText(
+      /of \d+ pages read\. Read on from page \d+ to earn the card\./,
+    );
+    await expect(
+      page.getByRole("button", { name: "Take the card" }),
+    ).toHaveCount(0);
+    await expect(
+      page.getByRole("button", { name: /Check your understanding/ }),
+    ).toHaveCount(0);
+  });
+
+  test(`an idea read page by page offers its card, ${mode}, 1280`, async ({
+    page,
+  }) => {
+    await page.clock.install();
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await chooseMode(page, mode);
+    await page.goto(IDEA);
+    await forward(page).first().waitFor();
+    await pageThrough(page, 13_000);
+    await expect(page.locator("[data-pages-left]")).toHaveCount(0);
+    await expect(
+      page.getByRole("button", { name: /Check your understanding/ }),
+    ).toBeVisible();
+    if (mode === "explorer") {
+      await page
+        .getByRole("button", { name: "Take the card" })
+        .click({ force: true });
+      await expect
+        .poll(() =>
+          page.evaluate(() =>
+            JSON.stringify(
+              JSON.parse(localStorage.getItem("myrtle-progress-2") ?? "{}")
+                .takes ?? [],
+            ),
+          ),
+        )
+        .toContain("boaz-notices");
+    }
+  });
+}

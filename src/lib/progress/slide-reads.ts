@@ -22,9 +22,10 @@
  * Pure: session-steps passes the steps and the reader's `seen` marks.
  */
 
-/** The `seen` key that a stop's slide was read. */
-export const slideReadKey = (session: string, step: string, n: number) =>
-  `slide:${session}:${step}:${n}`;
+/** The `seen` key that a slide was read: a stop's (owner its id, step a
+ * step's id), or a key idea deck's page (owner the idea, step "page"). */
+export const slideReadKey = (owner: string, step: string, n: number) =>
+  `slide:${owner}:${step}:${n}`;
 
 /** A narrated slide counts after this long on screen. */
 export const NARRATED_MS = 1500;
@@ -78,12 +79,22 @@ export function unreadSlides(
   seen: Record<string, number>,
 ): UnreadSlide[] {
   const end = steps.findIndex((s) => s.id === "reflect");
-  if (end < 0) return [];
-  return steps.slice(0, end).flatMap((s, step) =>
+  return end < 0 ? [] : unreadIn(session, steps.slice(0, end), seen);
+}
+
+/**
+ * The slides of `steps` without a read mark, in order: the one rule a
+ * Path stop (above) and a key idea's deck (idea-card-needs-every-card-read)
+ * both ask by. `owner` is the stop's id, or the idea's.
+ */
+export function unreadIn(
+  owner: string,
+  steps: SlideStep[],
+  seen: Record<string, number>,
+): UnreadSlide[] {
+  return steps.flatMap((s, step) =>
     Array.from({ length: Math.max(1, s.slides) }, (_, slide) => slide)
-      .filter(
-        (slide) => !Object.hasOwn(seen, slideReadKey(session, s.id, slide)),
-      )
+      .filter((slide) => !Object.hasOwn(seen, slideReadKey(owner, s.id, slide)))
       .map((slide) => ({
         step,
         slide,

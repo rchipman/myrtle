@@ -12,6 +12,9 @@ import type { Source } from "@/lib/content/schema";
 import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
+import { slideReadKey, unreadIn } from "@/lib/progress/slide-reads";
+import { useReadMark } from "@/lib/progress/use-read-mark";
+import { readLeft } from "./read-left";
 import { buttonClass } from "@/components/myrtle/button";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
@@ -116,6 +119,15 @@ export function IdeaCardFlow({
   const qi = step - P - 1;
   const done = step === DONE;
 
+  // Each page of reading gets its read mark, as a Path stop's slides do
+  // (idea-card-needs-every-card-read): on screen long enough to read it.
+  const pageKey = (page: number) => slideReadKey(idea, "page", page - 1);
+  const page = useRef<HTMLDivElement>(null);
+  const seen = progress?.seen;
+  useReadMark(isPage && step > 0 ? pageKey(step) : null, () => page.current, {
+    read: isPage && step > 0 && !!seen?.[pageKey(step)],
+  });
+
   // Behind the card: this page's picture; a question shows the page that
   // holds its answer; the opening's picture otherwise.
   const bgStep = isPage ? step : (questions[qi]?.page ?? 0);
@@ -189,7 +201,45 @@ export function IdeaCardFlow({
     Q > 0 &&
     !!progress &&
     readerMode(progress) === "explorer";
+  // The card waits for every page before the one shown to be read: the way
+  // into the questions and Take the card show only then (Rob, 2026-12-25:
+  // "same for the card on an idea deck"). Moving on from the last page reads
+  // it. A card already had asks nothing.
+  const unreadPages = seen
+    ? unreadIn(
+        idea,
+        [
+          {
+            id: "page",
+            label: "page",
+            slides: P,
+            names: pages.map((_, i) => `page ${i + 1}`),
+          },
+        ],
+        seen,
+      )
+    : [];
+  const pagesLeft =
+    face && Q > 0 && !had && !!progress
+      ? unreadPages.filter((u) => !(isPage && u.slide === step - 1))
+      : [];
+  const readFirst =
+    pagesLeft.length > 0 &&
+    readLeft({
+      unread: pagesLeft,
+      asked: P,
+      done: P - unreadPages.length,
+      go: (_, slide) => go(slide + 1),
+      unit: "pages",
+      goal: "earn the card",
+    });
+  const mayTake = canTake && !readFirst;
+  /** Leaving the last page forward: it counts as read. */
+  const leaveLast = () => {
+    if (isPage && step === P && P > 0) markSeen([pageKey(P)]);
+  };
   const take = () => {
+    leaveLast();
     takeCard(idea);
     // this page celebrates it, as with the last right answer
     markSeen([`card:${idea}`]);
@@ -256,14 +306,30 @@ export function IdeaCardFlow({
   } else if (isPage) {
     if (step > 0) back = quiet("Previous page", () => go(step - 1));
     forward =
-      step === 0
-        ? primary("Start reading", () => go(1))
-        : step < P
-          ? primary("Next", () => go(step + 1))
-          : Q > 0
-            ? primary("Check your understanding", () => go(P + 1))
-            : primary("Finish", () => go(DONE));
-    if (step === P && canTake && face) forward = withTake(forward);
+      step === 0 ? (
+        primary("Start reading", () => go(1))
+      ) : step < P ? (
+        primary("Next", () => go(step + 1))
+      ) : Q > 0 ? (
+        readFirst ? (
+          // the card waits for the pages: the same quiet line as a
+          // Path stop's Reflect, in the way forward's place
+          <p
+            data-pages-left
+            className="ml-auto max-w-sm text-right type-ui-caption text-pretty text-ink-muted"
+          >
+            {readFirst}
+          </p>
+        ) : (
+          primary("Check your understanding", () => {
+            leaveLast();
+            go(P + 1);
+          })
+        )
+      ) : (
+        primary("Finish", () => go(DONE))
+      );
+    if (step === P && mayTake && face) forward = withTake(forward);
   } else if (!done) {
     back = quiet(qi === 0 ? "Back to the pages" : "Previous question", () =>
       go(step - 1),
@@ -274,7 +340,7 @@ export function IdeaCardFlow({
         () => go(step + 1),
       );
     // the card is still to be won here: an Explorer may simply take it
-    if (canTake && face && solved < Q) forward = withTake(forward);
+    if (mayTake && face && solved < Q) forward = withTake(forward);
   } else {
     const to = next ?? finish;
     onForward = () => router.push(to.href);
@@ -375,6 +441,7 @@ export function IdeaCardFlow({
         <CardPagesContext value={{ go, sources: sourcesPage }}>
           <div
             key={step}
+            ref={page}
             data-dir={dir}
             className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
           >

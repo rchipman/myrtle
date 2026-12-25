@@ -36,15 +36,13 @@ import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { stopFinishedKey } from "@/lib/progress/path";
 import {
-  NARRATED_MS,
-  readDwellMs,
   slideReadKey,
   slidesAsked,
   unreadSlides,
-  wordCount,
 } from "@/lib/progress/slide-reads";
 import { showsCheckpoints, stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
+import { useReadMark } from "@/lib/progress/use-read-mark";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { SlidesLeft } from "./slides-left";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
@@ -377,34 +375,26 @@ export function SessionSteps({
       ? flow.more || !!flow.wait
       : !!sections.current[index]?.querySelector("[data-flow]"));
   const alreadyRead = !!shownKey && !!progress?.seen[shownKey];
-  useEffect(() => {
-    if (!shownKey || unanswered || alreadyRead) return;
-    const sec = sections.current[index];
-    const card = shownQuiz
-      ? null
-      : sec?.querySelectorAll(
-          '[aria-roledescription="card deck"] [role="group"][data-slide-name]',
-        )[slideAt];
-    const now = soundCtl.getSound().now;
-    const wait =
-      narration && now?.source === "path" && now.playing
-        ? NARRATED_MS
-        : readDwellMs(wordCount((card ?? sec)?.textContent ?? ""));
-    // only while the page is in sight: a hidden tab starts the count again
-    // when it comes back
-    let t = 0;
-    const start = () => {
-      clearTimeout(t);
-      if (!document.hidden)
-        t = window.setTimeout(() => markSeen([shownKey]), wait);
-    };
-    start();
-    document.addEventListener("visibilitychange", start);
-    return () => {
-      clearTimeout(t);
-      document.removeEventListener("visibilitychange", start);
-    };
-  }, [shownKey, unanswered, alreadyRead, index, slideAt, shownQuiz, narration]);
+  useReadMark(
+    shownKey,
+    () => {
+      const sec = sections.current[index];
+      const card = shownQuiz
+        ? null
+        : sec?.querySelectorAll(
+            '[aria-roledescription="card deck"] [role="group"][data-slide-name]',
+          )[slideAt];
+      return card ?? sec;
+    },
+    {
+      hold: unanswered,
+      read: alreadyRead,
+      narrated: () => {
+        const now = soundCtl.getSound().now;
+        return !!narration && now?.source === "path" && !!now.playing;
+      },
+    },
+  );
 
   // What the stop asks for before its stamp: every slide before Reflect.
   const slideSteps = useMemo(
