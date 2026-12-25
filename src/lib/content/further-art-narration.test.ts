@@ -126,18 +126,23 @@ describe(
 
     it("leaves them out with Asides off or Pictures described off", () => {
       const heard: string[] = [];
+      let n = 0;
       for (const { stop, script } of all)
         for (const [step, parts] of Object.entries(script)) {
           if (!step.startsWith("further-")) continue;
-          for (const c of clips(parts))
+          for (const c of clips(parts)) {
+            if (!c.picture) continue;
+            n++;
             if (
-              c.picture &&
-              (kept(c, { asides: false, pictureTalk: true }) ||
-                kept(c, { asides: true, pictureTalk: false }))
+              kept(c, { asides: false, pictureTalk: true }) ||
+              kept(c, { asides: true, pictureTalk: false })
             )
               heard.push(`${stop} ${c.picture}`);
+          }
         }
       expect(heard).toEqual([]);
+      // with no Go further picture clips this would pass on nothing
+      expect(n).toBeGreaterThan(100);
     });
 
     it("says each maker's note once a path, Go furthers heard too", () => {
@@ -147,6 +152,7 @@ describe(
       // them (the review agents check that)
       const met = { ai: new Set<string>(), plain: new Set<string>() };
       const wrong: string[] = [];
+      let checked = 0;
       for (const { stop, script } of all)
         for (const step of heardOrder(script))
           for (const c of clips(script[step]).filter((c) => c.picture)) {
@@ -155,6 +161,7 @@ describe(
             const views = c.view ? [c.view] : (["ai", "plain"] as const);
             const unmet = views.filter((v) => !met[v].has(n.maker!));
             if (step.startsWith("further-")) {
+              checked++;
               if (n.note && !unmet.length)
                 wrong.push(`${stop} ${c.picture}: ${n.maker} again`);
               if (!n.note && unmet.length)
@@ -163,6 +170,8 @@ describe(
             for (const v of views) met[v].add(n.maker);
           }
       expect(wrong).toEqual([]);
+      // Go further parts whose maker is known: none would pass on nothing
+      expect(checked).toBeGreaterThan(20);
     });
   },
 );

@@ -420,9 +420,12 @@ for (const [width, stops] of [
   [1280, [...road, ...side]],
   [
     390,
-    PATH === "whole-story"
-      ? ["in-the-beginning", "ruth-in-bethlehem", "he-is-risen"]
-      : [road[0], road[Math.floor(road.length / 2)], road.at(-1)!],
+    // the stops asked for play at 390 too; else three along the road
+    only
+      ? only
+      : PATH === "whole-story"
+        ? ["in-the-beginning", "ruth-in-bethlehem", "he-is-risen"]
+        : [road[0], road[Math.floor(road.length / 2)], road.at(-1)!],
   ],
 ] as const) {
   for (const stop of stops) {
