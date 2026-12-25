@@ -12,7 +12,9 @@ export const metadata: Metadata = {
   description: "What Myrtle is working on, and what comes after.",
 };
 
-type Item = { what: string; more?: string; done?: boolean };
+/** done: ticked. underWay: started, not finished; one line saying how far,
+ * in counts, never a date (roadmap-page-release-2). */
+type Item = { what: string; more?: string; done?: boolean; underWay?: string };
 
 /** The first full release: docs/plans/mvp.md, in readers' words. */
 const FIRST: Item[] = [
@@ -33,7 +35,8 @@ const FIRST: Item[] = [
   },
   {
     what: "Choose your narrator",
-    more: "A default reader for each book, and other voices to pick from, human and AI, each labelled.",
+    more: "Seven voices across the two translations, two human and five AI, each labelled.",
+    done: true,
   },
   {
     what: "Music and scene sound for every book",
@@ -43,30 +46,38 @@ const FIRST: Item[] = [
   {
     what: "Paths",
     more: "The Whole Story from Genesis to Revelation, and 10 to 15 more, plus short paths that follow one person, place, idea or object through the Bible.",
+    underWay:
+      "the Whole Story and 9 more, plus 8 short paths, all read aloud. One more to reach 10.",
   },
   {
     what: "Where and why the Gospels differ",
     more: "The four accounts side by side, with what scholars say about why.",
+    done: true,
   },
   {
     what: "A note before the hardest chapters",
     more: "One line saying what happens and why the Bible tells it. You decide whether to read on.",
+    done: true,
   },
   {
     what: "The Atlas and the glossary filled out",
     more: "Every place, person and idea the site mentions, with a summary and a source.",
+    underWay: "835 entries, 420 with a full page, 277 places on the Atlas.",
   },
   {
     what: "Deep dives",
     more: "The 10 most important people, events and ideas, in depth.",
+    underWay: "2 of 10, Moses and Abraham, both read aloud.",
   },
   {
     what: "Fast pages",
     more: "Every page opens quickly, even on a phone with a weak signal.",
+    done: true,
   },
   {
     what: "Explorer and Scholar modes, and a Journal",
     more: "Read freely, or earn your way through. Keep your notes and highlights in one place.",
+    done: true,
   },
   {
     what: "Worlds",
@@ -113,6 +124,7 @@ const AFTER: Item[] = [
  */
 export default function RoadmapPage() {
   const done = FIRST.filter((i) => i.done).length;
+  const underWay = FIRST.filter((i) => i.underWay).length;
   return (
     <SideSketch
       src="/art/covers/sketch/wilderness.webp"
@@ -132,7 +144,8 @@ export default function RoadmapPage() {
         <section aria-labelledby="first" className="space-y-4">
           <SectionHeading id="first" title="The first full release" />
           <p className="font-ui text-ink-muted">
-            Target: early 2027. {done} of {FIRST.length} done.
+            Target: early 2027. {done} of {FIRST.length} done, {underWay} under
+            way.
           </p>
           <List items={FIRST} />
         </section>
@@ -166,7 +179,7 @@ function List({ items }: { items: Item[] }) {
             aria-hidden
             className={
               i.done
-                ? "mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-gilt text-on-ink"
+                ? "mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-ink text-on-ink"
                 : "mt-0.5 size-6 shrink-0 rounded-full border border-rule-strong"
             }
           >
@@ -179,6 +192,11 @@ function List({ items }: { items: Item[] }) {
             </p>
             {i.more && (
               <p className="mt-1 font-ui text-sm text-ink-muted">{i.more}</p>
+            )}
+            {i.underWay && (
+              <p className="mt-1 font-ui text-sm text-ink">
+                <span className="font-medium">Under way:</span> {i.underWay}
+              </p>
             )}
           </div>
         </li>
