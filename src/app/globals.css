@@ -3212,6 +3212,10 @@ html:has(dialog:modal) {
   width: 100%;
   aspect-ratio: 5 / 4;
 }
+/* no cover picture above it (idea-page-no-empty-slot): the title leads */
+.folio-body > .folio-title:first-child {
+  margin-top: 0;
+}
 .folio-title {
   margin-top: 6cqw;
   display: flex;

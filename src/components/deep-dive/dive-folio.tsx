@@ -119,23 +119,21 @@ export function DiveFolio({
             moves up (idea-page-no-empty-slot) */}
         {view.cover && (
           <div className="folio-pic art-placeholder">
-            {view.cover ? (
-              <Image
-                src={view.cover.src}
-                alt=""
-                // Myrtle's own picture goes with AI art off, leaving the hatching
-                data-ai-art-main={view.cover.ai ? "" : undefined}
-                fill
-                sizes={sizes}
-                // small, and at the foot of a phone's page: load it at once
-                // so the folio never shows its hatching to a fast scroll
-                loading="eager"
-                style={{
-                  objectPosition: `${view.cover.focus[0] * 100}% ${view.cover.focus[1] * 100}%`,
-                }}
-                className="object-cover"
-              />
-            ) : null}
+            <Image
+              src={view.cover.src}
+              alt=""
+              // Myrtle's own picture goes with AI art off, leaving the hatching
+              data-ai-art-main={view.cover.ai ? "" : undefined}
+              fill
+              sizes={sizes}
+              // small, and at the foot of a phone's page: load it at once
+              // so the folio never shows its hatching to a fast scroll
+              loading="eager"
+              style={{
+                objectPosition: `${view.cover.focus[0] * 100}% ${view.cover.focus[1] * 100}%`,
+              }}
+              className="object-cover"
+            />
           </div>
         )}
         <p className="folio-title">

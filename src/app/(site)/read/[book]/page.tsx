@@ -342,7 +342,11 @@ export default async function BookOverviewPage({
           items={shelf}
           current={at}
           kind="book"
-          className="order-4 mt-(--space-4) lg:col-start-2 lg:row-start-2"
+          // with no hero above it, the shelf takes the hero's row
+          className={cn(
+            "order-4 mt-(--space-4) lg:col-start-2",
+            img ? "lg:row-start-2" : "lg:row-start-1",
+          )}
         />
       </header>
 
