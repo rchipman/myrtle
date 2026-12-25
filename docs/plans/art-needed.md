@@ -676,6 +676,105 @@ Held back, 20 chapters: Josh 6, 24, Judg 2, 3, 6, Ruth 4, 1 Sam 8, 16, 17, 2 Sam
 | 2 Chr 33 (idea: manasseh-humbles-himself) | Manasseh in chains in Babylon, praying |
 | Neh 13 (idea: nehemiah-comes-back) | Nehemiah coming back to Jerusalem after his time with the king |
 
+## Chapter panels with no outside picture (placeholder-fill-wisdom-prophets, 2026-12-25)
+
+Job to Malachi: Commons had no fitting free picture for these chapters, or only ones with nudity, bodies or killing (21 Harley Psalter drawings were dropped for small nude figures or beheadings). Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown.
+
+Held back, 2 chapters: Ps 27 and Mic 5 have a picture picked for them, but each would reach a Whole Story Go further that has no written or voiced art part yet, as the history books' did. The picks are in the data root's image-placeholder-sweep/picks.
+
+| Chapter | Brief |
+| --- | --- |
+| Job 10 | A lump of wet clay on a potter's wheel in a dim workshop, Job sitting in the ashes beyond the open door (10:8-9) |
+| Job 17 | Job lying on a mat outside the town at nightfall, mockers' silhouettes at the gate, one last ember glowing beside him (17:2, 13) |
+| Job 18 | A lamp in a dark tent guttering out to a thread of smoke, a snare hidden in the grass beyond the door (18:5-6, 9) |
+| Job 20 | Spilled honey and butter on the table of an empty, half-fallen house, the morning fading like a dream (20:8, 17, 28) |
+| Job 21 | Children dancing to tambourine and flute in a rich man's courtyard, his fat cattle calving in the field behind (21:10-12) |
+| Job 22 | Gold nuggets lying among the stones of a dry ravine, a man kneeling by them in early morning light (22:24) |
+| Job 23 | Gold glowing white-hot in a refiner's crucible in a dark workshop, the dross skimmed off to one side (23:10) |
+| Job 24 | Poor families gathering wild plants in the desert at dawn, drenched by mountain rain, huddling against a rock for shelter (24:5, 8) |
+| Job 25 | The moon and a sky full of stars over a quiet desert camp, one small figure gazing up at them (25:5-6) |
+| Job 27 | Job sitting upright in the ashes before his three friends, hand on his chest, holding firm as an east wind bends the grass (27:5-6, 21) |
+| Job 30 | Jackals and ostriches crying in a moonlit wasteland, a lyre lying silent on a rock beside a lone mourner (30:29, 31) |
+| Job 31 | Job's door standing open to the road at evening, a traveler welcomed in, a poor man warmed by a fleece from his sheep (31:20, 32) |
+| Job 33 | A man asleep on his bed in a quiet room at night, a dream drawn as soft light drifting over him (33:15-16) |
+| Job 34 | Young Elihu standing to speak before seated elders at the town gate, Job silent on his ash heap nearby (34:1-2) |
+| Job 35 | A lone singer by a small fire under the night sky, high clouds drifting slowly across the stars (35:5, 10) |
+| Job 36 | Rain clouds gathering over the hills, drops drawn up from the sea, lightning flickering at their edges (36:27-30) |
+| Job 37 | Snow settling on a still valley, animals sheltering in their dens, golden light breaking from the north (37:6-8, 22) |
+| Ps 4 | A man lying down on a simple mat in a quiet house at night, the lamp out, asleep in peace (4:8) |
+| Ps 5 | A man at first light laying out his morning offering and watching the eastern sky, waiting (5:3) |
+| Ps 6 | A worn, sick man on his bed at night, his pillow wet with tears, a single lamp burning low (6:6) |
+| Ps 7 | A freshly dug pit in a field at dusk, the digger's own shovel lying at the bottom of it (7:15) |
+| Ps 9 | A hilltop stronghold above a valley at dusk, poor families climbing toward its open gate for refuge (9:9) |
+| Ps 10 | A man crouched hidden in tall grass near a village at dusk, watching a lone traveler on the road (10:8-9) |
+| Ps 16 | A cup on a low wall above surveyed boundary lines running through a pleasant green inheritance of fields (16:5-6) |
+| Ps 20 | War chariots and horses massed on a plain at dawn, a small crowd on a hill raising a banner (20:5, 7) |
+| Ps 21 | A gold crown being set on a young king's head in the palace hall, morning light through the doorway (21:3) |
+| Ps 26 | A man washing his hands in a bronze basin before walking around the altar in the temple court (26:6) |
+| Ps 28 | A man on a rocky outcrop lifting his hands toward the distant sanctuary, a flock grazing on the slope below (28:1-2, 9) |
+| Ps 30 | A man dancing in the morning light, his sackcloth thrown off and lying on the ground (30:5, 11) |
+| Ps 39 | A man sitting silent by a fire at night, his breath misting in the cold, his shadow passing on the wall (39:3, 5-6) |
+| Ps 40 | A man standing on a broad rock above a miry pit, mud on his feet, singing (40:2-3) |
+| Ps 44 | A grandfather telling children by lamplight what their fathers saw, a bow and sword hanging unused on the wall (44:1, 6) |
+| Ps 53 | A man alone on a rooftop at night turning his back on the stars, the city silent below (53:1-2) |
+| Ps 62 | A man resting in the shade of a great rock fortress, a leaning wall crumbling nearby (62:2-3) |
+| Ps 63 | David lying on his cloak under the stars in the Judean wilderness, dry hills all around him (63:1, 6) |
+| Ps 67 | Harvest fields gathered in under bright sun, people from many lands carrying sheaves together (67:4, 6) |
+| Ps 68 | A procession climbing to the sanctuary: singers in front, musicians behind, girls with tambourines between (68:24-25) |
+| Ps 70 | A poor man at a roadside, hands open, looking up the road as if for a runner bringing help (70:5) |
+| Ps 71 | A gray-haired old man telling stories to a circle of children in the evening (71:17-18) |
+| Ps 74 | Smashed carved panels of the sanctuary lying in ashes, an axe left beside them, smoke still rising (74:5-7) |
+| Ps 75 | A boaster on a hilltop raising a ram's horn high in pride as the sun sets behind him (75:4-5) |
+| Ps 76 | Broken bows, shields and swords piled on a hillside below Zion, warhorses standing still in the quiet morning (76:3, 6) |
+| Ps 77 | Footprints vanishing into the waves at dawn, a flock led along the shore by Moses and Aaron (77:19-20) |
+| Ps 79 | Jerusalem's walls and temple in rubble under a grey sky, a few survivors sifting through the stones (79:1) |
+| Ps 82 | An empty judge's seat in a council hall, a widow and an orphan waiting at the doorway (82:3-4) |
+| Ps 83 | Tumbleweed blowing across a plain before a gale, a fire racing over distant forested mountains (83:13-14) |
+| Ps 84 | A sparrow building her nest in the temple courtyard near the altar, morning sunlight on the stones (84:3) |
+| Ps 85 | New green shoots springing up from the ground, soft rain falling on a field from a parting sky (85:11-12) |
+| Ps 86 | A poor man kneeling on a flat roof at dawn, hands open, torches of ruthless men in the street below (86:1, 14) |
+| Ps 87 | Zion on its holy mountain, travelers from Egypt, Babylon and Cush at its gates, singers dancing by a spring (87:1, 4, 7) |
+| Ps 88 | A man alone in a dark room at night, his lamp out, an empty doorway where friends once stood (88:8, 18) |
+| Ps 90 | A meadow of grass fresh at morning and withered by evening under a low sun (90:5-6) |
+| Ps 91 | Chicks sheltering under a mother bird's wings in a nest in a rock cleft at dusk (91:4) |
+| Ps 93 | Great sea waves crashing and roaring against a rocky shore under a stormy sky (93:3-4) |
+| Ps 94 | A man's foot slipping on a steep scree path, his hand gripping a firm handhold of rock (94:18, 22) |
+| Ps 95 | Sheep resting in green pasture between the sea and the mountains, a shepherd's crook leaning on a rock (95:4-5, 7) |
+| Ps 96 | Forest trees swaying and fields bright with flowers, the sea roaring under a clear sky (96:11-12) |
+| Ps 97 | Mountains melting like wax under fire and lightning, dark storm clouds wrapped around the summit (97:2-5) |
+| Ps 99 | A pillar of cloud over the tabernacle in the wilderness, Moses and Aaron standing before it (99:6-7) |
+| Ps 100 | Crowds streaming through the city gates with thanksgiving, sheep grazing in the fields beyond the walls (100:3-4) |
+| Ps 101 | A king at the city gate in morning light, choosing faithful men to serve in his house (101:2, 6) |
+| Ps 103 | A father kneeling to lift his small child, the sun rising far to the east over a wide plain (103:12-13) |
+| Ps 107 | Sailors in a small ship on waves just stilled, a harbor ahead in evening light (107:29-30) |
+| Ps 109 | A thin, fasting man's long evening shadow fading on a wall, a locust shaken from his sleeve (109:23-24) |
+| Ps 112 | A man at his open door handing bread to the poor, his lamp shining into the dark street (112:4-5, 9) |
+| Ps 113 | A poor man lifted from a dusty ash heap to sit at a table with princes in a bright hall (113:7-8) |
+| Ps 115 | Silver and gold idols on a shelf with blank eyes and sealed mouths, dust settling on them (115:4-7) |
+| Ps 120 | A man in a black goat-hair tent of Kedar looking out at a hostile camp under a hard sky (120:5-7) |
+| Ps 128 | A family around a table, children like olive shoots, a vine heavy with grapes on the house wall (128:3) |
+| Ps 129 | Long plow furrows across a field, cut cords lying loose, grass withering on a flat rooftop (129:3-4, 6) |
+| Ps 131 | A weaned child resting quietly against its mother's shoulder in the evening (131:2) |
+| Ps 139 | A lone traveler at the far edge of the sea at dawn, light spreading like wings across the sky (139:9-10) |
+| Ps 140 | A hidden net and snare spread beside a path, a coiled snake in the grass nearby (140:3, 5) |
+| Ps 141 | Incense smoke rising from a small censer at evening, a man beside it with lifted hands (141:2) |
+| Ps 143 | A man with hands spread over cracked, parched earth, waiting for morning light (143:6, 8) |
+| Ps 144 | Full barns and flocks by the thousands in the fields, young people tall as carved palace pillars in a village (144:12-13) |
+| Ps 145 | Animals of the field and birds gathered at a spring at dawn, eating their food in due season (145:15-16) |
+| Ps 146 | A freed prisoner stepping out of an open prison gate into sunlight, a hungry family sharing bread nearby (146:7) |
+| Ps 147 | Young ravens calling in their nest, snow like wool and frost like ashes over a hillside (147:9, 16) |
+| Ps 148 | Sun, moon and stars over a sea of great creatures, mountains, fruit trees, and old and young together (148:3, 7-12) |
+| Prov 2 | A young man digging for hidden silver in a hillside by lamplight, his father watching from the path (2:4) |
+| Prov 4 | A path at dawn growing brighter toward full day, a second path branching off into deep shadow (4:18-19) |
+| Prov 5 | Fresh water being drawn from a family's own well in a quiet courtyard at evening (5:15) |
+| Prov 7 | A man watching through a lattice window at dusk as a young man walks down the street toward a corner house (7:6-8) |
+| Prov 23 | A purse of coins sprouting wings and flying off like an eagle over a ruler's laden table (23:1, 5) |
+| Prov 24 | A lazy man's vineyard overgrown with thorns and nettles, its stone wall broken down (24:30-31) |
+| Prov 25 | Golden apples set in a silver bowl on a table in afternoon light (25:11) |
+| Prov 28 | A lion lying boldly on a sunlit rock, while far below a man runs from no one (28:1) |
+| Prov 29 | A king sitting in judgment at the city gate, a poor woman being heard, people glad in the square (29:2, 14) |
+| Eccl 10 | Dead flies floating in a jar of perfume on a windowsill, a small bird perched on the sill outside (10:1, 20) |
+
 ## Done
 
 | Picture | File |
