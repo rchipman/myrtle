@@ -81,6 +81,9 @@ const BOOK_NUMBER: Record<string, string> = {
 };
 const norm = (s: string) =>
   s
+    // a reference in parentheses the voice leaves out, as spoken() does
+    // ("family line (1:1-17) is set out")
+    .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, " ")
     .replace(

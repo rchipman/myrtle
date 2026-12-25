@@ -19,21 +19,13 @@ import { evidenceOrder } from "./footnotes";
  *
  * rollout-further-reflect (Rob, 2026-12-24: "these pages were not read on
  * the how we got the bible narration"): every other path's Go furthers are
- * read the same way, a group at a time; NOT_YET is the paths still to come
- * (rollout-further-topics-a; the entity paths came in with
- * rollout-further-entity-paths), and every path is in one list or the other.
+ * read the same way, a group at a time (topics-b, then the entity paths,
+ * then topics-a with rollout-further-topics-a), so now every path.
  */
-const NOT_YET = [
-  "christmas",
-  "easter-week",
-  "line-of-david",
-  "the-parables",
-  "women-of-the-bible",
-];
-// every path a reader can open, so a path with no narration fails here
-// rather than slipping past both lists (rollout-further-reflect review)
+// every path a reader can open, so a new path with no narration fails here
+// rather than slipping past (rollout-further-reflect review)
 const all = visiblePaths().map((p) => p.id);
-const voiced = all.filter((id) => !NOT_YET.includes(id));
+const voiced = all;
 const stops = voiced.flatMap((id) => {
   const path = visiblePath(id)!;
   return [...path.sessions, ...path.sideStops].map((s) => s.id);
@@ -65,11 +57,11 @@ describe("a Go further passage across chapters", () => {
   });
 });
 
-describe("every path is read aloud or still to come", () => {
-  it("lists only paths there are", () => {
-    expect(NOT_YET.filter((id) => !all.includes(id))).toEqual([]);
+describe("every path is read aloud", () => {
+  it("checks all 18 paths", () => {
     expect(voiced).toContain("whole-story");
-    expect(new Set(NOT_YET).size).toBe(NOT_YET.length);
+    expect(voiced).toContain("women-of-the-bible");
+    expect(voiced.length).toBeGreaterThanOrEqual(18);
     // every path has a narration file
     expect(
       all.filter((id) => !existsSync(`content/paths/narration/${id}.json`)),
