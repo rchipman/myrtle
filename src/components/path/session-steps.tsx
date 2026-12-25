@@ -367,7 +367,14 @@ export function SessionSteps({
     ? slideReadKey(session, steps[index]?.id ?? "", slideAt)
     : null;
   const shownQuiz = !!steps[index]?.quiz;
-  const unanswered = !!shownQuiz && !!flow && (flow.more || !!flow.wait);
+  // Questions count once answered: through to their end with none waiting.
+  // Before their state is known (no snapshot yet) they wait too; a step of
+  // questions with nothing to step through counts by its time on screen.
+  const unanswered =
+    shownQuiz &&
+    (flow
+      ? flow.more || !!flow.wait
+      : !!sections.current[index]?.querySelector("[data-flow]"));
   const alreadyRead = !!shownKey && !!progress?.seen[shownKey];
   useEffect(() => {
     if (!shownKey || unanswered || alreadyRead) return;
@@ -382,8 +389,20 @@ export function SessionSteps({
       narration && now?.source === "path" && now.playing
         ? NARRATED_MS
         : readDwellMs(wordCount((card ?? sec)?.textContent ?? ""));
-    const t = window.setTimeout(() => markSeen([shownKey]), wait);
-    return () => clearTimeout(t);
+    // only while the page is in sight: a hidden tab starts the count again
+    // when it comes back
+    let t = 0;
+    const start = () => {
+      clearTimeout(t);
+      if (!document.hidden)
+        t = window.setTimeout(() => markSeen([shownKey]), wait);
+    };
+    start();
+    document.addEventListener("visibilitychange", start);
+    return () => {
+      clearTimeout(t);
+      document.removeEventListener("visibilitychange", start);
+    };
   }, [shownKey, unanswered, alreadyRead, index, slideAt, shownQuiz, narration]);
 
   // What the stop asks for before its stamp: every slide before Reflect.

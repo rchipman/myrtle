@@ -94,7 +94,8 @@ for (const mode of ["explorer", "scholar"] as const) {
     await page.setViewportSize({ width: 1280, height: 900 });
     await chooseMode(page, mode);
     await page.goto(STOP);
-    await expect.poll(async () => (await slide(page))[1]).toBeGreaterThan(1);
+    // hydrated: the deck marks its place only in the browser
+    await page.locator("[data-flow]").first().waitFor({ state: "attached" });
     await readThrough(page);
     await page.clock.runFor(1000);
     await expect.poll(() => stamped(page)).toBe(true);
