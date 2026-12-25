@@ -111,13 +111,15 @@ describe("spoken: page text for the narrator's ear", () => {
     ).toEqual([]);
   });
   it("names capitals that aren't words, and symbols", () => {
-    expect(misread("the seal reads YZBL, rich & poor, 50% of them")).toEqual([
-      "YZBL",
+    // (QZRN: an initialism pronounce.json has no way to say)
+    expect(misread("the seal reads QZRN, rich & poor, 50% of them")).toEqual([
+      "QZRN",
       "&",
       "%",
     ]);
-    // the divine name, the eras, a sign set in capitals
+    // the divine name, the eras, a sign set in capitals, a respelled seal
     expect(misread("the LORD in 586 BC: THE KING OF THE JEWS")).toEqual([]);
+    expect(misread("the seal reads YZBL")).toEqual([]);
   });
 });
 

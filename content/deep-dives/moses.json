@@ -183,7 +183,7 @@
               "name": "Amram",
               "parent": "kohath",
               "text": "Son of Kohath, husband of Jochebed and father of Aaron, Moses and Miriam. He lives 137 years.",
-              "refs": ["Exod 6:18-20"]
+              "refs": ["Exod 6:18-20", "Num 26:59"]
             },
             {
               "id": "jochebed",
@@ -197,7 +197,7 @@
               "name": "Miriam",
               "parent": "amram",
               "text": "The sister, called a prophetess, who leads the women in song at the sea. She later challenges Moses and dies at Kadesh.",
-              "refs": ["Exod 15:20-21", "Num 12:1-15", "Num 20:1"]
+              "refs": ["Num 26:59", "Exod 15:20-21", "Num 12:1-15", "Num 20:1"]
             },
             {
               "id": "aaron",
@@ -875,7 +875,7 @@
               "status": "draft"
             }
           },
-          "caption": "A wall painting in the tomb of the vizier Rekhmire at Thebes shows Syrian and Nubian workers making mud bricks under Egyptian overseers, for Amun's temple at Karnak. It dates from about 1450 to 1425 BC."
+          "caption": "A wall painting in the tomb of the vizier Rekhmire at Thebes shows Syrian and Nubian workers making mud bricks under Egyptian overseers, for Amun's temple at Karnak. It dates from about 1479 to 1425 BC."
         }
       ],
       "claims": [
@@ -1190,7 +1190,7 @@
       "body": [
         "Exodus says God did not lead Israel by the coast road, though it was shorter, because the people might meet war and turn back. They went by the wilderness toward Yam Suph. The Hebrew words mean sea of reeds. The Greek translators wrote Red Sea, and English Bibles followed. Proposals for the crossing run from the marshy lakes east of the Delta to the Gulf of Suez and the Gulf of Aqaba.",
         "The mountain has two names in the Bible, Sinai and Horeb, and few fixed points. Israel reaches it in the third month. It is close enough to Midian for Moses to graze Jethro's flock there. Deuteronomy puts it eleven days from Kadesh-barnea by the Mount Seir road. Paul speaks of Mount Sinai in Arabia but does not say where. Many read it as the Nabataean kingdom, which reached into the Sinai Peninsula, though the name could cover a wider region.",
-        "The traditional site is Jebel Musa, the mountain of Moses, 2,285 meters high in the south of the Sinai Peninsula. Christian monks settled around it, and in the 4th century the pilgrim Egeria described her climb. Between 548 and 565 the emperor Justinian built a walled monastery at its foot around a chapel of the burning bush. Now called Saint Catherine's, it is the oldest Christian monastery still lived in. No remains linked with the exodus have been found on the mountain.",
+        "The traditional site is Jebel Musa, the mountain of Moses, 2,285 meters high in the south of the Sinai Peninsula. Christian monks settled around it, and in the 4th century the pilgrim Egeria described her climb. Between 548 and 565 the emperor Justinian built a walled monastery at its foot around a chapel of the burning bush. Now called Saint Catherine's, it is among the oldest Christian monasteries still lived in. No remains linked with the exodus have been found on the mountain.",
         "Other candidates have their champions. The archaeologist Emmanuel Anati argues for Har Karkom, a ridge in the Negev covered with rock art and ancient shrines. Menashe Har-El proposed Mount Sin Bishar in western Sinai in 1983. Popular writers have pressed the case for Jabal al-Lawz in northwest Saudi Arabia, on the ground that Midian lay east of the Gulf of Aqaba. When scholars met in Israel in 2013 to debate Har Karkom and a site in Saudi Arabia, they reached no agreement.",
         "The Bible itself shows little interest in going back. Elijah flees to Horeb once, and after him no one in its pages returns. The tablets traveled in the ark, the ark came to rest in Jerusalem, and the law was read from a scroll wherever Israel lived. The grave of Moses was never marked either."
       ],
@@ -1229,10 +1229,11 @@
           "kind": "fact",
           "after": 4,
           "title": "Between Egypt and Arabia",
-          "text": "An early description outside the Bible comes from Josephus in the 1st century AD. He wrote that Moses went up a mountain that lay between Egypt and Arabia and was called Sinai, and that it was the highest in the region. Modern lists of candidates run to a dozen or more peaks in Egypt, Israel, Jordan and Saudi Arabia.",
+          "text": "An early description outside the Bible comes from Josephus in the 1st century AD. He called Sinai the highest of the mountains in that country, and he quotes the writer Apion placing it between Egypt and Arabia. Modern lists of candidates run to a dozen or more peaks in Egypt, Israel, Jordan and Saudi Arabia.",
           "sources": [
             "wikipedia-mount-sinai-bible",
-            "wikisource-whiston-antiquities-4"
+            "wikisource-whiston-antiquities-3",
+            "wikisource-whiston-against-apion-2"
           ]
         }
       ],
@@ -1253,7 +1254,7 @@
           "sources": ["wikipedia-yam-suph"]
         },
         {
-          "text": "Saint Catherine's Monastery was built between 548 and 565 by order of Justinian and is the oldest continuously inhabited Christian monastery.",
+          "text": "Saint Catherine's Monastery was built between 548 and 565 by order of Justinian and is among the oldest continuously inhabited Christian monasteries.",
           "certainty": "consensus",
           "sources": ["wikipedia-saint-catherines-monastery"]
         },
@@ -1673,7 +1674,7 @@
           "after": 2,
           "cite": "Qur'an 20:11-14",
           "edition": "tr. Marmaduke Pickthall, The Meaning of the Glorious Koran (1930)",
-          "text": "And when he reached it, he was called by name: O Moses! Lo! I, even I, am thy Lord, So take off thy shoes, for lo! thou art in the holy valley of Tuwa. And I have chosen thee, so hearken unto that which is inspired. Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
+          "text": "And when he reached it, he was called by name: O Moses! Lo! I, even I, am thy Lord, So take off thy shoes, for lo! thou art in the holy valley of Tuwa. And I have chosen thee, so hearken unto that which is inspired. Lo! I, even I, am Allah, There is no God save Me. So serve Me and establish worship for My remembrance.",
           "note": "Set this beside Exodus 3. The fire, the call by name and the sandals are shared. Where Exodus gives the name I AM and a mission to Pharaoh, the Qur'an gives first the oneness of God and the duty of prayer.",
           "sources": ["quran-pickthall"]
         },
@@ -1855,7 +1856,7 @@
           "kind": "fact",
           "after": 2,
           "title": "An eye for an eye, in Babylon and in Israel",
-          "text": "Hammurabi's laws were carved about 1750 BC on a stone now in the Louvre. Law 196 says a man who puts out the eye of another free man loses his own eye. For a commoner the next laws set a fine; for a slave, half his value. Exodus 21:23 to 25 names no ranks, and Leviticus 24:22 sets one law for foreigner and native. Exodus does treat slaves apart: a slave whose owner puts out an eye goes free (21:26).",
+          "text": "Hammurabi's laws were carved about 1754 BC on a stone now in the Louvre. Law 196 says a man who puts out the eye of another free man loses his own eye. For a commoner the next laws set a fine; for a slave, half his value. Exodus 21:23 to 25 names no ranks, and Leviticus 24:22 sets one law for foreigner and native. Exodus does treat slaves apart: a slave whose owner puts out an eye goes free (21:26).",
           "sources": [
             "avalon-code-of-hammurabi",
             "wikipedia-code-of-hammurabi",
@@ -1976,7 +1977,7 @@
       "ideas": ["exodus/let-my-people-go"],
       "body": [
         "The exodus has given later peoples a way to tell their own story. In 1776 a committee of the American Congress was asked to design a national seal. Benjamin Franklin proposed Moses standing on the shore with his hand stretched over the sea as Pharaoh drowned. Thomas Jefferson suggested the children of Israel led by the cloud and the pillar of fire. Congress set the design aside, but the colonists had already cast the British king as Pharaoh.",
-        "Enslaved African Americans read the same book from the other side. For them America was Egypt. The spiritual Go Down Moses was first written down in 1862 as a song of freed slaves at Fort Monroe in Virginia. Harriet Tubman, who escaped slavery and went back about thirteen times to lead some seventy people north, was called Moses. She told her biographer that she used the song as a signal on the road.",
+        "Enslaved African Americans read the same book from the other side. For them America was Egypt. The spiritual Go Down Moses was first written down in 1862 as a song of people who had escaped slavery to Fort Monroe in Virginia. Harriet Tubman, who escaped slavery and went back about thirteen times to lead some seventy people north, was called Moses. She told her biographer that she used the song as a signal on the road.",
         "In 1879 and 1880 thousands of Black Southerners, about 26,000 by one estimate, left for Kansas. They were called Exodusters, from the Exodus. On April 3, 1968, in Memphis, Martin Luther King Jr. ended a speech with the view from Nebo. He said he had been to the mountaintop and seen the promised land, and that he might not get there with his people. He was shot the next day.",
         "Jews have taken up the story too. From the 1960s to the 1980s, campaigners for Soviet Jews refused the right to leave marched under the words Let my people go. In Latin America in the 1970s, Catholic theologians such as Gustavo Gutiérrez read Exodus as a sign that God takes the side of the poor. Critics inside the churches reply that the story is about worship as well as freedom: let my people go, so that they may serve me."
       ],
@@ -2110,7 +2111,7 @@
       "lens": "impact",
       "title": "Moses in art",
       "body": [
-        "The oldest surviving cycle of Moses pictures was painted by Jews. At Dura-Europos, a frontier town on the Euphrates, a synagogue finished about the year 244 had its walls covered with scenes from the Bible. Moses appears seven times on the west wall alone, at the bush, at the sea and with the scroll of the law. Many had assumed that ancient Jews avoided such images. The paintings show that some pictured their story on the walls of a house of prayer.",
+        "The oldest surviving cycle of Moses pictures was painted by Jews. At Dura-Europos, a frontier town on the Euphrates, a synagogue finished about the year 244 had its walls covered with scenes from the Bible. Moses appears seven times on the west wall alone, at the bush, at the sea and, many think, with the scroll of the law. Many had assumed that ancient Jews avoided such images. The paintings show that some pictured their story on the walls of a house of prayer.",
         "The best-known Moses is Michelangelo's. Pope Julius II ordered a tomb in 1505, and the seated marble figure, 235 centimeters high, was carved about 1513 to 1515. It is in the church of San Pietro in Vincoli in Rome. The figure has two horns. Jerome's Latin Bible says the face of Moses was horned when he came down from Sinai. The Hebrew verb is related to the word for horn and is now usually taken to mean that his face sent out rays.",
         "Later ages made Moses over for their own uses. Rembrandt painted him lifting the tablets, and Victorian painters filled the Nile scenes with Egyptian detail. Arnold Schoenberg left an opera on Moses and Aaron unfinished. In 1956 the film The Ten Commandments drew huge crowds and shaped how many people picture the parting of the sea. Persian and other Islamic books show Musa as well, though many Muslims avoid images of the prophets."
       ],
@@ -2399,7 +2400,7 @@
             "year": 1862,
             "when": "1862",
             "title": "Go Down Moses in print",
-            "text": "The spiritual is published as the song of freed slaves at Fort Monroe, Virginia.",
+            "text": "The spiritual is published as the song of people who had escaped slavery to Fort Monroe, Virginia.",
             "certainty": "consensus",
             "sources": ["wikipedia-go-down-moses"]
           },
