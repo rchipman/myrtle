@@ -20,18 +20,10 @@ import { evidenceOrder } from "./footnotes";
  * rollout-further-reflect (Rob, 2026-12-24: "these pages were not read on
  * the how we got the bible narration"): every other path's Go furthers are
  * read the same way, a group at a time; NOT_YET is the paths still to come
- * (rollout-further-entity-paths, rollout-further-topics-a), and every path
- * is in one list or the other.
+ * (rollout-further-topics-a; the entity paths came in with
+ * rollout-further-entity-paths), and every path is in one list or the other.
  */
 const NOT_YET = [
-  "abraham",
-  "bethel",
-  "elijah",
-  "jerusalem",
-  "joseph",
-  "peter",
-  "the-ark",
-  "the-jordan",
   "christmas",
   "easter-week",
   "line-of-david",
