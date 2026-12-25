@@ -7,7 +7,9 @@
  * The rules (recorded in docs/DECISIONS.md):
  *  - A session carries two stamps, two finishes of one stamp (Rob,
  *    2026-12-22). The ink stamp, a traveller's, is given for finishing the
- *    stop: reaching its Reflect (a `stop:<path>:<session>` mark in `seen`),
+ *    stop: reaching its Reflect with every slide its mode asks for read
+ *    (a `stop:<path>:<session>` mark in `seen`, set by session-steps by
+ *    the rule in ./slide-reads.ts),
  *    or, as before, every idea read and every card collected, an Explorer's
  *    taken card too. The gilt stamp, a Scholar's, is laid over the ink one
  *    when every idea is read and every card is won by its questions

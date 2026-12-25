@@ -4,6 +4,7 @@ import {
   FinishButton,
   GoOnButton,
   ReviewFirstLink,
+  SlidesLeftLine,
   StampLeftLine,
 } from "@/components/path/go-on";
 import { WhereNext } from "@/components/path/where-next";
@@ -828,6 +829,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               }}
             />
           )}
+          <SlidesLeftLine session={session.id} />
           {!side && (
             <StampLeftLine
               session={session.id}

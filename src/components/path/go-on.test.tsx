@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import { stampLeft } from "./go-on";
+import { slidesLeft, stampLeft } from "./go-on";
 
 // reflect-stamp-whats-left: the line under Reflect names what a stop still
 // needs for its gilt stamp, by pathProgress's rule, and links to that step.
@@ -49,6 +49,30 @@ describe("stampLeft", () => {
     const out = html(stampLeft(row(["b", "c"], ["a"]), ideas))!;
     expect(out).toMatch(
       /^Read .*#read-2.*The ram.* and .*#read-3.*No card here.*, and win the card for .*#check-2.*The ram.* to gild this stop’s stamp\.$/,
+    );
+  });
+});
+
+// stamp-needs-every-slide-read: the line names the slides still unread
+// before the ink stamp, the first one a tap away.
+describe("slidesLeft", () => {
+  const go = () => {};
+  const u = (name: string, step = 0, slide = 0) => ({ step, slide, name });
+
+  it("says nothing when every slide is read", () => {
+    expect(slidesLeft([], go)).toBeNull();
+  });
+
+  it("names a single slide left", () => {
+    expect(html(slidesLeft([u("Genesis 10:32", 4, 3)], go))).toBe(
+      'Read <button type="button" class="link-underline hover:text-ink">Genesis 10:32</button> to stamp this stop.',
+    );
+  });
+
+  it("counts several and names the first", () => {
+    const out = html(slidesLeft([u("A flood"), u("Genesis 6:5–6", 0, 1)], go))!;
+    expect(out).toMatch(
+      /^Read the 2 slides still unread, from <button[^>]*>A flood<\/button>, to stamp this stop\.$/,
     );
   });
 });

@@ -6,6 +6,8 @@ import { useRouter as useNextRouter } from "next/navigation";
 import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import type { SessionProgress } from "@/lib/progress/path";
 import { usePathProgress } from "./path-context";
+import { useSlidesLeft } from "./slides-left";
+import type { UnreadSlide } from "@/lib/progress/slide-reads";
 import { readerMode } from "@/lib/progress/rules";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
@@ -192,16 +194,75 @@ export function StampLeftLine({
 }) {
   const p = usePathProgress();
   const progress = useProgress();
-  const words = stampLeft(
-    p?.sessions.find((s) => s.id === session),
-    ideas,
-  );
+  const left = useSlidesLeft();
+  const row = p?.sessions.find((s) => s.id === session);
+  const words = stampLeft(row, ideas);
+  // one ask at a time: the slides for the ink stamp come first
+  if (row && !row.complete && left?.unread.length) return null;
   // Only a Scholar is asked for the gilt; an Explorer's ink stamp is whole,
   // and the invitation to answer comes once, at the path's first questions.
   if (!words || !progress || readerMode(progress) !== "scholar") return null;
   return (
     <p
       data-stamp-left
+      className="mt-(--space-6) type-ui-caption text-pretty text-ink-muted"
+    >
+      {words}
+    </p>
+  );
+}
+
+/**
+ * The words for the slides a stop still asks for before its ink stamp, the
+ * first one a tap away, or null when none are left
+ * (stamp-needs-every-slide-read): "Read Genesis 6:5–6 to stamp this stop.",
+ * "Read the 3 slides still unread, from Genesis 6:5–6, to stamp this stop."
+ */
+export function slidesLeft(
+  unread: UnreadSlide[],
+  go: (step: number, slide: number) => void,
+): ReactNode | null {
+  const first = unread[0];
+  if (!first) return null;
+  // a button, not a #hash: the deck turns to the slide inside its step
+  const link = (
+    <button
+      type="button"
+      onClick={() => go(first.step, first.slide)}
+      className="link-underline hover:text-ink"
+    >
+      {first.name}
+    </button>
+  );
+  return unread.length === 1 ? (
+    <>Read {link} to stamp this stop.</>
+  ) : (
+    <>
+      Read the {unread.length} slides still unread, from {link}, to stamp this
+      stop.
+    </>
+  );
+}
+
+/**
+ * On Reflect, while the stop has no stamp and slides it asks for are
+ * unread: one quiet line naming them, the first a tap away. On to stop N
+ * still moves on. A stamped stop shows nothing; nothing before the records
+ * load.
+ */
+export function SlidesLeftLine({ session }: { session: string }) {
+  const left = useSlidesLeft();
+  const p = usePathProgress();
+  const row = [...(p?.sessions ?? []), ...(p?.sideStops ?? [])].find(
+    (s) => s.id === session,
+  );
+  const words =
+    left && row && !row.complete && slidesLeft(left.unread, left.go);
+  if (!words) return null;
+  return (
+    <p
+      data-stamp-left
+      data-slides-left
       className="mt-(--space-6) type-ui-caption text-pretty text-ink-muted"
     >
       {words}

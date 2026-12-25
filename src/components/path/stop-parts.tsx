@@ -75,6 +75,11 @@ export function entries(p: StopPart): Entry[] {
   }));
 }
 
+/** One slide's name for a reader: a reading's reference written out, an
+ * idea paragraph by the step's own name. */
+export const slideLabel = (name: string | undefined, step: string) =>
+  !name || name === "idea" ? step : isValidRef(name) ? formatRef(name) : name;
+
 /** How many slides a step holds: one unless it is a deck. */
 export const slideCount = (p: StopPart | undefined) =>
   Math.max(1, p?.names?.length ?? 1);
@@ -86,12 +91,16 @@ function PartsList({
   index,
   at,
   pick,
+  read,
 }: {
   parts: StopPart[];
   /** The step shown, and the slide shown in it. */
   index: number;
   at: number;
   pick: (step: number, slide: number) => void;
+  /** Whether a slide carries its read mark (stamp-needs-every-slide-read):
+   * given, a line is ticked once its slides are read, not for being passed. */
+  read?: (step: number, slide: number) => boolean;
 }) {
   return (
     <ol className="space-y-4">
@@ -112,7 +121,11 @@ function PartsList({
               <ol className="mt-1 space-y-0.5">
                 {lines.map((e, j) => {
                   const here = i === index && at >= e.at && at < e.to;
-                  const done = i < index || (i === index && at >= e.to);
+                  const done = read
+                    ? Array.from({ length: e.to - e.at }, (_, k) =>
+                        read(i, e.at + k),
+                      ).every(Boolean)
+                    : i < index || (i === index && at >= e.to);
                   const Mark = here
                     ? null
                     : done
@@ -149,7 +162,11 @@ function PartsList({
                           )}
                         </span>
                         <span className="min-w-0">{e.name}</span>
-                        {done && <span className="sr-only">(done)</span>}
+                        {done && (
+                          <span className="sr-only">
+                            {read ? "(read)" : "(done)"}
+                          </span>
+                        )}
                       </button>
                     </li>
                   );

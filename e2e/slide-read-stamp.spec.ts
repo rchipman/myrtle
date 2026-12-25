@@ -1,0 +1,103 @@
+import { expect, test, type Page } from "@playwright/test";
+import { chooseMode } from "./choose-mode";
+
+/**
+ * A stop's stamp needs every slide its mode asks for read
+ * (stamp-needs-every-slide-read, Rob, 2026-12-25: "skipping from the first
+ * slide to the end slide should not earn a stamp"). The page's clock is
+ * run forward on each slide, past the longest a slide asks a reader to
+ * stay (12 seconds), so the test doesn't wait for real.
+ * The fake clock holds animation frames too, so clicks skip the wait for a
+ * button to stand still.
+ */
+const SESSION = "flood-and-tower";
+const STOP = `/path/${SESSION}`;
+
+/** The `seen` marks the reader's records keep. */
+const seen = (page: Page) =>
+  page.evaluate(() => {
+    const raw = localStorage.getItem("myrtle-progress-2");
+    return Object.keys(
+      (raw && (JSON.parse(raw) as { seen?: object }).seen) || {},
+    );
+  });
+const stamped = async (page: Page) =>
+  (await seen(page)).some(
+    (k) => k.startsWith("stop:") && k.endsWith(`:${SESSION}`),
+  );
+
+const slide = async (page: Page) => {
+  const t = await page
+    .locator(".focus-card-head [aria-live]")
+    .first()
+    .textContent();
+  const m = /Slide (\d+) of (\d+)/.exec(t ?? "");
+  return m ? [Number(m[1]), Number(m[2])] : [0, 0];
+};
+
+/** Every slide in turn, each left on screen long enough, questions
+ * answered (the first choice: right or wrong, an answer is an answer). */
+async function readThrough(page: Page) {
+  for (let guard = 0; guard < 80; guard++) {
+    if (decodeURIComponent(new URL(page.url()).hash) === "#reflect") return;
+    const option = page
+      .locator(
+        "section[data-step]:is([id^=check-], #review):not([hidden]) button:visible",
+      )
+      .filter({ hasText: /^[ABCD][A-Z]/ });
+    const next = page.getByRole("button", {
+      name: /^(Next question|See how you did)/,
+    });
+    // a question waiting for its answer shows no way on until answered
+    if ((await option.count()) && !(await next.count()))
+      await option.first().click({ force: true });
+    if (await next.count()) {
+      await page.clock.runFor(500);
+      await next.first().click({ force: true });
+      continue;
+    }
+    // the deck settles its slide in a frame, then its timer starts: let
+    // both happen before the long run forward
+    await page.clock.runFor(500);
+    await page.waitForTimeout(100);
+    await page.clock.runFor(13_000);
+    await page.keyboard.press("ArrowRight");
+    await page.clock.runFor(300);
+  }
+  throw new Error("never reached Reflect");
+}
+
+for (const width of [390, 1280]) {
+  test(`skipping to the last slide earns no stamp and names what's left, ${width}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await chooseMode(page, "explorer");
+    await page.goto(STOP);
+    await expect.poll(async () => (await slide(page))[1]).toBeGreaterThan(1);
+    await page.goto(`${STOP}#reflect`);
+    const line = page.locator("[data-slides-left]");
+    await expect(line).toContainText(/slides still unread, from .*, to stamp/);
+    expect(await stamped(page)).toBe(false);
+    // its link turns the deck back to the first slide not read
+    await line.getByRole("button").click();
+    await expect.poll(async () => (await slide(page))[0]).toBe(1);
+  });
+}
+
+for (const mode of ["explorer", "scholar"] as const) {
+  test(`reading every slide earns the stamp, ${mode}, 1280`, async ({
+    page,
+  }) => {
+    test.setTimeout(240_000);
+    await page.clock.install();
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await chooseMode(page, mode);
+    await page.goto(STOP);
+    await expect.poll(async () => (await slide(page))[1]).toBeGreaterThan(1);
+    await readThrough(page);
+    await page.clock.runFor(1000);
+    await expect.poll(() => stamped(page)).toBe(true);
+    await expect(page.locator("[data-slides-left]")).toHaveCount(0);
+  });
+}

@@ -28,15 +28,24 @@ import {
   StopPartsAside,
   StopPartsSheet,
   slideCount,
+  slideLabel,
   type StopPart,
 } from "./stop-parts";
 import { buttonClass } from "@/components/myrtle/button";
 import { useProgress, useToday } from "@/lib/progress/hooks";
 import { dueQuestionKeys } from "@/lib/progress/rules";
 import { stopFinishedKey } from "@/lib/progress/path";
+import {
+  NARRATED_MS,
+  readDwellMs,
+  slideReadKey,
+  unreadSlides,
+  wordCount,
+} from "@/lib/progress/slide-reads";
 import { showsCheckpoints, stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
+import { SlidesLeft } from "./slides-left";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { NarrationOptionsPanel } from "./narration-options-panel";
 import { useBoardSound } from "./board-sound";
@@ -318,7 +327,16 @@ export function SessionSteps({
       requestAnimationFrame(() => sendFlowTo(sections.current[step], slide)),
     );
   }
-  const list = { parts, index, at: slideAt, pick };
+  // a slide is ticked in the list once read, not for being passed
+  const read =
+    session && progress
+      ? (i: number, slide: number) =>
+          Object.hasOwn(
+            progress.seen,
+            slideReadKey(session, steps[i]?.id ?? "", slide),
+          )
+      : undefined;
+  const list = { parts, index, at: slideAt, pick, read };
   /** The first step at its first slide: a Play from the board starts the
    * stop over, even on a page kept from an earlier visit. */
   function toTop() {
@@ -343,13 +361,63 @@ export function SessionSteps({
     count("path_step_done", { path: path.id, step: session });
   }, [index, total, path, session]);
 
-  // Reaching Reflect finishes the stop: its ink stamp, whichever mode the
-  // reader is in, with nothing to tap (passport-two-stamps).
-  const atReflect = steps[index]?.id === "reflect";
+  // Each slide's read mark: on screen long enough to read it, or for
+  // questions, answered (lib/progress/slide-reads.ts).
+  const shownKey = session
+    ? slideReadKey(session, steps[index]?.id ?? "", slideAt)
+    : null;
+  const shownQuiz = !!steps[index]?.quiz;
+  const unanswered = !!shownQuiz && !!flow && (flow.more || !!flow.wait);
+  const alreadyRead = !!shownKey && !!progress?.seen[shownKey];
   useEffect(() => {
-    if (atReflect && path && session)
+    if (!shownKey || unanswered || alreadyRead) return;
+    const sec = sections.current[index];
+    const card = shownQuiz
+      ? null
+      : sec?.querySelectorAll(
+          '[aria-roledescription="card deck"] [role="group"][data-slide-name]',
+        )[slideAt];
+    const now = soundCtl.getSound().now;
+    const wait =
+      narration && now?.source === "path" && now.playing
+        ? NARRATED_MS
+        : readDwellMs(wordCount((card ?? sec)?.textContent ?? ""));
+    const t = window.setTimeout(() => markSeen([shownKey]), wait);
+    return () => clearTimeout(t);
+  }, [shownKey, unanswered, alreadyRead, index, slideAt, shownQuiz, narration]);
+
+  // What the stop asks for before its stamp: every slide before Reflect.
+  const unread = useMemo(
+    () =>
+      session && progress
+        ? unreadSlides(
+            session,
+            steps.map((s, i) => ({
+              id: s.id,
+              label: s.label,
+              names: parts[i]?.names?.map((n) =>
+                slideLabel(n, s.about ?? s.label),
+              ),
+              slides: slideCount(parts[i]),
+            })),
+            progress.seen,
+          )
+        : null,
+    // parts is rebuilt each render from names; names is what changes
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [session, progress, steps, names],
+  );
+
+  // Reaching Reflect with every slide read finishes the stop: its ink
+  // stamp, whichever mode the reader is in, with nothing to tap
+  // (passport-two-stamps). Skipped slides hold it back
+  // (stamp-needs-every-slide-read); a stop already stamped keeps its mark.
+  const atReflect = steps[index]?.id === "reflect";
+  const allRead = !!unread && unread.length === 0;
+  useEffect(() => {
+    if (atReflect && allRead && path && session)
       markSeen([stopFinishedKey(path.id, session)]);
-  }, [atReflect, path, session]);
+  }, [atReflect, allRead, path, session]);
 
   const turn = (dir: 1 | -1) => sendFlow(sections.current[index], dir);
   const moreInside = !!flow?.more;
@@ -390,252 +458,258 @@ export function SessionSteps({
 
   return (
     <ReviewShown.Provider value={reviewShown}>
-      <BedsHosted.Provider value={beds.started && (beds.music || beds.scene)}>
-        <FocusCard
-          className="session-focus"
-          // on a path the passport is the award, not a book's deck (Rob,
-          // 2026-12-13); a session outside a path keeps the deck
-          corner={path ? <PathPassportButton /> : undefined}
-          deck={here.book ?? steps.find((st) => st.book)?.book}
-          label={title}
-          caption={
-            <span className="flex min-w-0 items-center gap-1.5">
-              {/* On a phone the step alone: the session's name is a step away. */}
-              <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
-                {index === 0 ? backLabel : title}
+      <SlidesLeft.Provider value={unread ? { unread, go: pick } : null}>
+        <BedsHosted.Provider value={beds.started && (beds.music || beds.scene)}>
+          <FocusCard
+            className="session-focus"
+            // on a path the passport is the award, not a book's deck (Rob,
+            // 2026-12-13); a session outside a path keeps the deck
+            corner={path ? <PathPassportButton /> : undefined}
+            deck={here.book ?? steps.find((st) => st.book)?.book}
+            label={title}
+            caption={
+              <span className="flex min-w-0 items-center gap-1.5">
+                {/* On a phone the step alone: the session's name is a step away. */}
+                <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
+                  {index === 0 ? backLabel : title}
+                </span>
+                <ChevronRight
+                  aria-hidden
+                  className="size-3 shrink-0 max-sm:hidden"
+                />
+                <span className="min-w-0 truncate text-ink">
+                  {here.crumb ?? here.label}
+                </span>
+                {here.mark}
               </span>
-              <ChevronRight
-                aria-hidden
-                className="size-3 shrink-0 max-sm:hidden"
-              />
-              <span className="min-w-0 truncate text-ink">
-                {here.crumb ?? here.label}
+            }
+            tools={<StopPartsSheet {...list} />}
+            aside={<StopPartsAside {...list} />}
+            // on a phone the bar says it; the count stays for screen readers
+            status={
+              <span className="max-sm:sr-only">
+                Slide {slidesBefore + slideAt + 1} of {slideTotal}
               </span>
-              {here.mark}
-            </span>
-          }
-          tools={<StopPartsSheet {...list} />}
-          aside={<StopPartsAside {...list} />}
-          // on a phone the bar says it; the count stays for screen readers
-          status={
-            <span className="max-sm:sr-only">
-              Slide {slidesBefore + slideAt + 1} of {slideTotal}
-            </span>
-          }
-          leave={{
-            href: backHref,
-            label: `Leave this step: back to ${backLabel}`,
-          }}
-          progress={{
-            count: total,
-            at: index,
-            label: "Parts of this step",
-            part:
-              flow?.count && flow.count > 1 && flow.at !== undefined
-                ? { at: flow.at, count: flow.count }
-                : undefined,
-            select: {
-              go,
-              name: (i) =>
-                `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
-            },
-            marked: (i) => !!steps[i].quiz,
-            slides: (i) => slideCount(parts[i]),
-          }}
-          backdrop={backdrop}
-          onForward={onForward}
-          onBack={onBack}
-          scroller={scroller}
-          fadeMore
-          footer={
-            // Back flush left, the card's one side action in the centre; on a
-            // phone a side action (data-side-action) leaves Back and Continue
-            // their arrows, labels kept for screen readers (Rob, 2026-12-18).
-            <div className="group/foot grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
-              {index > 0 || backInside ? (
-                <button
-                  type="button"
-                  onClick={() => (backInside ? turn(-1) : go(index - 1))}
-                  className={`${QUIET} -ml-3 min-w-11 justify-self-start`}
-                >
-                  <ArrowLeft aria-hidden className="size-4" />
-                  <span className={ARROW_ONLY}>Back</span>
-                </button>
-              ) : (
-                <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
-                  {overline}
-                </p>
-              )}
-              <span className="flex min-w-0 items-center gap-x-2 justify-self-center type-ui-caption sm:gap-x-4">
-                {narration && session && (
-                  <StopNarrator
-                    script={narration.script}
-                    beds={beds}
-                    road={narration.road}
-                    stepIds={steps.map((st) => st.id)}
-                    index={index}
-                    go={go}
-                    toTop={toTop}
-                    flow={flow}
-                    turn={turn}
-                    seek={seek}
-                    session={session}
-                    label={title}
-                  />
-                )}
-                {!narration && (beds.music || beds.scene) && (
-                  // a stop not read aloud: the levels alone, as on the board
-                  // (on the media host: rests with it, media-fail-soft)
-                  <span
-                    className="flex items-center font-ui"
-                    data-side-action
-                    data-listen
+            }
+            leave={{
+              href: backHref,
+              label: `Leave this step: back to ${backLabel}`,
+            }}
+            progress={{
+              count: total,
+              at: index,
+              label: "Parts of this step",
+              part:
+                flow?.count && flow.count > 1 && flow.at !== undefined
+                  ? { at: flow.at, count: flow.count }
+                  : undefined,
+              select: {
+                go,
+                name: (i) =>
+                  `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
+              },
+              marked: (i) => !!steps[i].quiz,
+              slides: (i) => slideCount(parts[i]),
+            }}
+            backdrop={backdrop}
+            onForward={onForward}
+            onBack={onBack}
+            scroller={scroller}
+            fadeMore
+            footer={
+              // Back flush left, the card's one side action in the centre; on a
+              // phone a side action (data-side-action) leaves Back and Continue
+              // their arrows, labels kept for screen readers (Rob, 2026-12-18).
+              <div className="group/foot grid w-full grid-cols-[auto_1fr_auto] items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
+                {index > 0 || backInside ? (
+                  <button
+                    type="button"
+                    onClick={() => (backInside ? turn(-1) : go(index - 1))}
+                    className={`${QUIET} -ml-3 min-w-11 justify-self-start`}
                   >
-                    <SoundMix
-                      id="stop-sound"
-                      heading="Under the stop"
-                      voice={false}
-                      end
-                      mix={beds.mix}
-                      onLevel={beds.setLevel}
-                      music={beds.music}
-                      sound={beds.scene}
-                      draft={beds.draft}
-                      playing={beds.started}
-                      bedsOn={beds.started}
-                      className="size-11"
-                    />
-                  </span>
-                )}
-                {!narration && beds.note && (
-                  <MusicNote
-                    piece={beds.note.piece}
-                    shown={beds.note.shown}
-                    className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
-                  />
-                )}
-                {here.foot}
-              </span>
-              {waiting ? null : moreInside ? (
-                <button
-                  type="button"
-                  onClick={() => {
-                    beds.start();
-                    turn(1);
-                  }}
-                  className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
-                >
-                  <span className={ARROW_ONLY}>
-                    {flow!.label}
-                    {flow!.sub && (
-                      <span className="text-on-ink/70 tabular-nums">
-                        {" "}
-                        · {flow!.sub}
-                      </span>
-                    )}
-                  </span>
-                  <ArrowRight aria-hidden className="size-4" />
-                </button>
-              ) : after ? (
-                <button
-                  type="button"
-                  onClick={() => {
-                    beds.start();
-                    go(index + 1);
-                  }}
-                  className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
-                >
-                  <span className={ARROW_ONLY}>
-                    Continue
-                    <span className="max-sm:sr-only">: {after.label}</span>
-                  </span>
-                  <ArrowRight aria-hidden className="size-4" />
-                </button>
-              ) : (
-                <span className="justify-self-end">{here.action}</span>
-              )}
-            </div>
-          }
-        >
-          {/* Centred in the card when the step is shorter than the card. */}
-          <div className="flex min-h-full flex-col">
-            {/* The first step's lead runs the card's full width from under the
-          progress bar (Rob, 2026-12-13: "bleed it into the top of the step
-          and be full width with a max height"). */}
-            {index === 0 && steps[0].lead && (
-              <div className="shrink-0">{steps[0].lead}</div>
-            )}
-            {here.pin && (
-              <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0 lg:px-8">
-                {here.pin}
-              </div>
-            )}
-            {/* The body centres in the space under the pin (or the bar), and
-                a step taller than the card starts from the top and scrolls:
-                the wrapper grows with its content, so centring never clips. */}
-            <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0 lg:px-8">
-              <header className="pt-(--space-3)">
-                <h1
-                  className={cn(
-                    "text-balance",
-                    index === 0 ? "text-center type-headline-m" : "sr-only",
-                  )}
-                >
-                  {title}
-                </h1>
-                {when && index === 0 && (
-                  <p className="mt-(--space-1) text-center type-ui-body text-ink-muted">
-                    {when}
+                    <ArrowLeft aria-hidden className="size-4" />
+                    <span className={ARROW_ONLY}>Back</span>
+                  </button>
+                ) : (
+                  <p className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 type-ui-caption text-ink-muted">
+                    {overline}
                   </p>
                 )}
-              </header>
-
-              {narration &&
-                index === 0 &&
-                narration.road[0]?.id === session && <NarrationOptionsPanel />}
-
-              {steps.map((s, i) => (
-                <section
-                  key={s.id}
-                  ref={(el) => {
-                    sections.current[i] = el;
-                  }}
-                  id={s.id}
-                  data-step
-                  hidden={i !== index}
-                  aria-labelledby={`${s.id}-h`}
-                  // scroll-mt: a #step anchor lands on the card's top, not 20px past it
-                  // (the header above the steps), so Go further, a long step, keeps its place
-                  className={cn(
-                    "step-in scroll-mt-5",
-                    index === 0 && "pt-(--space-4)",
+                <span className="flex min-w-0 items-center gap-x-2 justify-self-center type-ui-caption sm:gap-x-4">
+                  {narration && session && (
+                    <StopNarrator
+                      script={narration.script}
+                      beds={beds}
+                      road={narration.road}
+                      stepIds={steps.map((st) => st.id)}
+                      index={index}
+                      go={go}
+                      toTop={toTop}
+                      flow={flow}
+                      turn={turn}
+                      seek={seek}
+                      session={session}
+                      label={title}
+                    />
                   )}
-                >
-                  <h2
-                    id={`${s.id}-h`}
-                    ref={(el) => {
-                      headings.current[i] = el;
+                  {!narration && (beds.music || beds.scene) && (
+                    // a stop not read aloud: the levels alone, as on the board
+                    // (on the media host: rests with it, media-fail-soft)
+                    <span
+                      className="flex items-center font-ui"
+                      data-side-action
+                      data-listen
+                    >
+                      <SoundMix
+                        id="stop-sound"
+                        heading="Under the stop"
+                        voice={false}
+                        end
+                        mix={beds.mix}
+                        onLevel={beds.setLevel}
+                        music={beds.music}
+                        sound={beds.scene}
+                        draft={beds.draft}
+                        playing={beds.started}
+                        bedsOn={beds.started}
+                        className="size-11"
+                      />
+                    </span>
+                  )}
+                  {!narration && beds.note && (
+                    <MusicNote
+                      piece={beds.note.piece}
+                      shown={beds.note.shown}
+                      className="pointer-events-none fixed bottom-20 left-4 sm:absolute"
+                    />
+                  )}
+                  {here.foot}
+                </span>
+                {waiting ? null : moreInside ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      beds.start();
+                      turn(1);
                     }}
-                    tabIndex={-1}
+                    className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
+                  >
+                    <span className={ARROW_ONLY}>
+                      {flow!.label}
+                      {flow!.sub && (
+                        <span className="text-on-ink/70 tabular-nums">
+                          {" "}
+                          · {flow!.sub}
+                        </span>
+                      )}
+                    </span>
+                    <ArrowRight aria-hidden className="size-4" />
+                  </button>
+                ) : after ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      beds.start();
+                      go(index + 1);
+                    }}
+                    className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
+                  >
+                    <span className={ARROW_ONLY}>
+                      Continue
+                      <span className="max-sm:sr-only">: {after.label}</span>
+                    </span>
+                    <ArrowRight aria-hidden className="size-4" />
+                  </button>
+                ) : (
+                  <span className="justify-self-end">{here.action}</span>
+                )}
+              </div>
+            }
+          >
+            {/* Centred in the card when the step is shorter than the card. */}
+            <div className="flex min-h-full flex-col">
+              {/* The first step's lead runs the card's full width from under the
+          progress bar (Rob, 2026-12-13: "bleed it into the top of the step
+          and be full width with a max height"). */}
+              {index === 0 && steps[0].lead && (
+                <div className="shrink-0">{steps[0].lead}</div>
+              )}
+              {here.pin && (
+                <div className="mx-auto w-full max-w-2xl shrink-0 px-5 pt-(--space-2) sm:px-7 md:px-0 lg:px-8">
+                  {here.pin}
+                </div>
+              )}
+              {/* The body centres in the space under the pin (or the bar), and
+                a step taller than the card starts from the top and scrolls:
+                the wrapper grows with its content, so centring never clips. */}
+              <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-5 pb-10 sm:px-7 md:px-0 lg:px-8">
+                <header className="pt-(--space-3)">
+                  <h1
                     className={cn(
-                      "type-headline-m text-balance outline-none",
-                      s.quietTitle && "sr-only",
+                      "text-balance",
+                      index === 0 ? "text-center type-headline-m" : "sr-only",
                     )}
                   >
-                    {s.title}
-                  </h2>
-                  <div className={s.quietTitle ? undefined : "mt-(--space-5)"}>
-                    {s.content}
-                  </div>
-                </section>
-              ))}
-              <p aria-live="polite" className="sr-only">
-                Part {index + 1} of {total}: {here.label}
-              </p>
+                    {title}
+                  </h1>
+                  {when && index === 0 && (
+                    <p className="mt-(--space-1) text-center type-ui-body text-ink-muted">
+                      {when}
+                    </p>
+                  )}
+                </header>
+
+                {narration &&
+                  index === 0 &&
+                  narration.road[0]?.id === session && (
+                    <NarrationOptionsPanel />
+                  )}
+
+                {steps.map((s, i) => (
+                  <section
+                    key={s.id}
+                    ref={(el) => {
+                      sections.current[i] = el;
+                    }}
+                    id={s.id}
+                    data-step
+                    hidden={i !== index}
+                    aria-labelledby={`${s.id}-h`}
+                    // scroll-mt: a #step anchor lands on the card's top, not 20px past it
+                    // (the header above the steps), so Go further, a long step, keeps its place
+                    className={cn(
+                      "step-in scroll-mt-5",
+                      index === 0 && "pt-(--space-4)",
+                    )}
+                  >
+                    <h2
+                      id={`${s.id}-h`}
+                      ref={(el) => {
+                        headings.current[i] = el;
+                      }}
+                      tabIndex={-1}
+                      className={cn(
+                        "type-headline-m text-balance outline-none",
+                        s.quietTitle && "sr-only",
+                      )}
+                    >
+                      {s.title}
+                    </h2>
+                    <div
+                      className={s.quietTitle ? undefined : "mt-(--space-5)"}
+                    >
+                      {s.content}
+                    </div>
+                  </section>
+                ))}
+                <p aria-live="polite" className="sr-only">
+                  Part {index + 1} of {total}: {here.label}
+                </p>
+              </div>
             </div>
-          </div>
-        </FocusCard>
-      </BedsHosted.Provider>
+          </FocusCard>
+        </BedsHosted.Provider>
+      </SlidesLeft.Provider>
     </ReviewShown.Provider>
   );
 }
