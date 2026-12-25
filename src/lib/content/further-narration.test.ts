@@ -38,10 +38,9 @@ const NOT_YET = [
   "the-parables",
   "women-of-the-bible",
 ];
-// every narrated path (a deep dive's narration is not a path's)
-const all = visiblePaths()
-  .map((p) => p.id)
-  .filter((id) => existsSync(`content/paths/narration/${id}.json`));
+// every path a reader can open, so a path with no narration fails here
+// rather than slipping past both lists (rollout-further-reflect review)
+const all = visiblePaths().map((p) => p.id);
 const voiced = all.filter((id) => !NOT_YET.includes(id));
 const stops = voiced.flatMap((id) => {
   const path = visiblePath(id)!;
@@ -78,6 +77,11 @@ describe("every path is read aloud or still to come", () => {
   it("lists only paths there are", () => {
     expect(NOT_YET.filter((id) => !all.includes(id))).toEqual([]);
     expect(voiced).toContain("whole-story");
+    expect(new Set(NOT_YET).size).toBe(NOT_YET.length);
+    // every path has a narration file
+    expect(
+      all.filter((id) => !existsSync(`content/paths/narration/${id}.json`)),
+    ).toEqual([]);
   });
 });
 

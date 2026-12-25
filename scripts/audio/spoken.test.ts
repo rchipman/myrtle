@@ -48,6 +48,14 @@ describe("spoken: page text for the narrator's ear", () => {
       "In Second Kings chapter 17, verse 6 and Amos chapter 5, verses 24 to 27.",
     );
   });
+  it("says both numbers of a pair of numbered books", () => {
+    expect(spoken("Romans, 1 and 2 Corinthians, Galatians")).toBe(
+      "Romans, First and Second Corinthians, Galatians",
+    );
+    expect(spoken("Sirach and 1 and 2 Maccabees")).toBe(
+      "Sirach and First and Second Maccabees",
+    );
+  });
   it("says a book written short in full, only before a reference", () => {
     expect(spoken("added after Dan 3:23; the tribe of Dan")).toBe(
       "added after Daniel chapter 3, verse 23; the tribe of Dan",

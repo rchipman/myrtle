@@ -49,6 +49,12 @@ export function spoken(text) {
       // a book written short before its chapter and verse is said in full
       // (Dan 3:23 is Daniel, not the name Dan: go-further-narrated-review)
       .replace(BOOK_SHORT, (_, b) => BOOK_FULL[b.replace(".", "")])
+      // a pair of numbered books ("1 and 2 Corinthians") says both numbers
+      // in words, never "1 and Second" (rollout-further-reflect review)
+      .replace(
+        NUMBERED_PAIR,
+        (_, a, b, book) => `${NTH[a - 1]} and ${NTH[b - 1]} ${book}`,
+      )
       .replace(
         NUMBERED_BOOK,
         (_, n, book) => `${["First", "Second", "Third"][n - 1]} ${book}`,
@@ -110,8 +116,14 @@ const PAPYRUS =
 // (Artaxerxes I, Shalmaneser V: go-further-narrated), and a pope's XVI
 const REGNAL =
   /\b([A-Z][a-z]+) (XVI\b|VIII|VII|VI|IV|III|II\b|(?<=\b(?:Artaxerxes|Shalmaneser|Xerxes|Darius|Cyrus|Sargon|Ptolemy|Antiochus|Seleucus|Ramesses|Thutmose|Nebuchadnezzar) )(?:I|V)\b|(?:I|V)(?=,\s+(?:an?\s+|the\s+)?(?:who|king|son|grandson|daughter)\b|\s+(?:of|ruled)\b|\)))/g;
-const NUMBERED_BOOK =
-  /\b([123]) (Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras)\b/g;
+const NUMBERED_BOOKS =
+  "Samuel|Kings|Chronicles|Corinthians|Thessalonians|Timothy|Peter|John|Maccabees|Esdras";
+const NUMBERED_BOOK = new RegExp(`\\b([123]) (${NUMBERED_BOOKS})\\b`, "g");
+const NUMBERED_PAIR = new RegExp(
+  `\\b([123]) and ([123]) (${NUMBERED_BOOKS})\\b`,
+  "g",
+);
+const NTH = ["First", "Second", "Third"];
 const BOOK_FULL = {
   Gen: "Genesis",
   Ex: "Exodus",
