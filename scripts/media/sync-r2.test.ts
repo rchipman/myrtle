@@ -84,6 +84,8 @@ describe("media:sync sends only what git has", () => {
     writeFileSync(join(root, ".git/info/exclude"), "/public/audio/x.mp3\n");
     writeFileSync(join(root, "public/audio/x.mp3"), "excluded");
     writeFileSync(join(root, "public/art/.DS_Store"), "");
+    // a deletion sends nothing
+    rmSync(join(root, "public/art/b.webp"));
     expect(uncommitted(root).sort()).toEqual([
       "public/art/new.webp",
       "public/audio/paths/a.mp3",

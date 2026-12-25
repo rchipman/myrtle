@@ -136,7 +136,8 @@ export function uncommitted(root = ROOT) {
       .split("\0")
       .filter(Boolean);
   return [
-    ...git("diff", "--name-only", "-z", "HEAD"),
+    // (a file deleted here is sent by no one: it doesn't count)
+    ...git("diff", "--name-only", "-z", "--diff-filter=d", "HEAD"),
     ...git("ls-files", "--others", "-z"),
   ].filter((f) => TYPES[extname(f).toLowerCase()]);
 }

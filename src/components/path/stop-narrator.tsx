@@ -367,17 +367,27 @@ export function StopNarrator({
     intoRef.current = 0;
   }, [index]);
 
-  // arriving by itself from the stop before: play on
+  // arriving by itself from the stop before: play on. Kept until it plays,
+  // as Play from the board is: development mounts twice, and the hide
+  // cleanup above would pause a start made on the first mount
+  const arriving = useRef(false);
   useEffect(() => {
-    try {
-      if (sessionStorage.getItem(PLAY_ON) !== session) return;
-      sessionStorage.removeItem(PLAY_ON);
-    } catch {
-      return;
+    if (!arriving.current) {
+      try {
+        if (sessionStorage.getItem(PLAY_ON) !== session) return;
+        sessionStorage.removeItem(PLAY_ON);
+      } catch {
+        return;
+      }
+      arriving.current = true;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- sessionStorage is only readable after hydration
+      setOnward(true);
     }
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- sessionStorage is only readable after hydration
-    setOnward(true);
-    start();
+    const t = window.setTimeout(() => {
+      arriving.current = false;
+      startNow.current();
+    }, 0);
+    return () => window.clearTimeout(t);
     // once, on arrival
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

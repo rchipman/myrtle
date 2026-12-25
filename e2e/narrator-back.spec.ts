@@ -124,3 +124,50 @@ test("a stop that went on by itself does not go on again after Back", async ({
   expect(page.url()).not.toBe(next);
   await expect(page).toHaveURL(/\/path\/in-the-beginning/);
 });
+
+test("a stop that ends plays the next one by itself", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await chooseMode(page, "scholar");
+  await page.addInitScript(() => {
+    const heard: string[] = [];
+    (window as unknown as { __heard: string[] }).__heard = heard;
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      if (/\/audio\/paths\//.test(this.src)) this.playbackRate = 16;
+      this.addEventListener("playing", () =>
+        heard.push(this.src.split("/").pop()!),
+      );
+      return play.call(this);
+    };
+  });
+  await page.goto("/path/in-the-beginning#reflect");
+  await page.waitForTimeout(1500);
+  const playButton = page.locator('[data-listen] button[aria-label="Play"]');
+  await playButton.click();
+  await expect(
+    page.locator('[data-listen] button[aria-label="Pause"]'),
+  ).toBeVisible();
+  await playButton.click({ timeout: 60_000 });
+  // the next stop opens and its narrator starts with no tap (in development
+  // too, where React mounts each component twice)
+  await expect(page).toHaveURL(/\/path\/flood-and-tower/, { timeout: 60_000 });
+  await expect
+    .poll(
+      () =>
+        page.evaluate(() =>
+          (window as unknown as { __heard: string[] }).__heard.some((f) =>
+            f.startsWith("flood-and-tower--"),
+          ),
+        ),
+      { timeout: 20_000 },
+    )
+    .toBe(true);
+  // the narrator itself plays on, not only the first clip it started
+  await expect(
+    page.locator('[data-listen] button[aria-label="Pause"]'),
+  ).toBeVisible();
+  await page.waitForTimeout(1500);
+  await expect(
+    page.locator('[data-listen] button[aria-label="Pause"]'),
+  ).toBeVisible();
+});
