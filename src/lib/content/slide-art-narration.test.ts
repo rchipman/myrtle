@@ -36,6 +36,8 @@ const DESCRIBED_PATHS = [
   // topic-paths-further-pictures-rest
   "line-of-david",
   "women-of-the-bible",
+  // topic-paths-pictures-described-rest
+  "pauls-journeys",
 ];
 /** Paths whose older picture parts (narration-picture-both-views) carry no
  * claims entry, so whether each says its maker's note is unknown: the
