@@ -19,7 +19,12 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { findQuoteMismatch, passageText } from "../../src/lib/bible/text-core";
 import { BOOK_BY_OSIS, BOOKS, bookSlug } from "../../src/lib/bible/books";
-import { isValidRef, parseRef } from "../../src/lib/bible/reference";
+import {
+  expandRef,
+  isValidRef,
+  parseRef,
+  verseKey,
+} from "../../src/lib/bible/reference";
 import {
   loadContent,
   type Content,
@@ -673,6 +678,29 @@ export function validate(
     }
     k.quotes.forEach((q, i) => quote(k.file, `quotes.${i}`, q));
     k.whereToRead.forEach((r, i) => ref(k.file, `whereToRead.${i}`, r));
+    // Go further reads every passage aloud, so one held inside another of
+    // the same idea is heard twice (further-slide-text-fixes, idea-226:
+    // the-last-supper's Mark 14:17-21 after Mark 14:12-26)
+    const read = k.whereToRead.map((r) =>
+      isValidRef(r) ? new Set(expandRef(r).map(verseKey)) : undefined,
+    );
+    read.forEach((inner, i) => {
+      const j = read.findIndex(
+        (outer, j) =>
+          j !== i &&
+          inner &&
+          outer &&
+          // two identical passages: name the later one only
+          (outer.size > inner.size || j < i) &&
+          [...inner].every((v) => outer.has(v)),
+      );
+      if (j >= 0)
+        err(
+          k.file,
+          `whereToRead.${i}`,
+          `"${k.whereToRead[i]}" is inside "${k.whereToRead[j]}": Go further would read it twice`,
+        );
+    });
     k.verses?.forEach((r, i) => ref(k.file, `verses.${i}`, r));
     if (k.verses && k.verses.length > k.body.length)
       err(k.file, "verses", "one verse per body paragraph, at most");

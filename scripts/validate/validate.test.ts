@@ -253,6 +253,26 @@ describe("content validator", () => {
     });
     expect(errs.join()).toMatch(/whereToRead\.0: "Ruth 5:1" is not a valid/);
   });
+  it("rejects a passage held inside another of the same idea", () => {
+    const errs = run({
+      "books/ruth/ideas/loyal.json": {
+        ...IDEA,
+        whereToRead: ["Ruth 1:1-22", "Ruth 1:16-17"],
+      },
+    });
+    expect(errs.join()).toMatch(
+      /whereToRead\.1: "Ruth 1:16-17" is inside "Ruth 1:1-22"/,
+    );
+    // overlapping but neither inside the other is fine
+    expect(
+      run({
+        "books/ruth/ideas/loyal.json": {
+          ...IDEA,
+          whereToRead: ["Ruth 1:1-17", "Ruth 1:16-22"],
+        },
+      }),
+    ).toEqual([]);
+  });
   it("rejects unknown tags, sources, arcs and books", () => {
     const errs = run({
       "books/ruth/ideas/loyal.json": {
