@@ -33,6 +33,9 @@ const DESCRIBED_PATHS = [
   "how-we-got-the-bible",
   "jesus-in-the-old-testament",
   "the-parables",
+  // topic-paths-further-pictures-rest
+  "line-of-david",
+  "women-of-the-bible",
 ];
 /** Paths whose older picture parts (narration-picture-both-views) carry no
  * claims entry, so whether each says its maker's note is unknown: the
