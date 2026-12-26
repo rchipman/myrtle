@@ -7,7 +7,7 @@
  * The rules (recorded in docs/DECISIONS.md):
  *  - A session carries two stamps, two finishes of one stamp (Rob,
  *    2026-12-22). The ink stamp, a traveller's, is given for finishing the
- *    stop: reaching its Reflect with every slide its mode asks for read
+ *    stop: reaching its stamp slide with every slide its mode asks for read
  *    (a `stop:<path>:<session>` mark in `seen`, set by session-steps by
  *    the rule in ./slide-reads.ts),
  *    or, as before, every idea read and every card collected, an Explorer's

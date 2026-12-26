@@ -36,8 +36,12 @@ export type FocusProgress = {
   marked?: (i: number) => boolean;
   /** How many slides each segment holds (a narrated stop's steps, mock B):
    * a segment of more than one is that many short bars, always shown, so the
-   * bar has one bar per slide and fills only forward. */
+   * bar has one bar per slide. */
   slides?: (i: number) => number;
+  /** Whether a slide has been read (stamp-needs-every-slide-read): given, a
+   * slide's bar fills for being read, not for being passed, so one skipped
+   * shows as a gap, and the one on screen is full ink. */
+  read?: (i: number, slide: number) => boolean;
 };
 
 /**
@@ -171,11 +175,11 @@ export function FocusCard({
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  const { count, at, select, shortFrom, part, marked, slides } = progress;
+  const { count, at, select, shortFrom, part, marked, slides, read } = progress;
   // One segment: filled to `fill` (0 to 1), growing from the left. Steps done
   // are a softer ink; the one being read is full ink, a little thicker, on a
   // darker track, so it stands out from both sides.
-  const bar = (fill: number, active = false) => (
+  const bar = (fill: number, active = false, shown = active) => (
     <span
       className={cn(
         "block w-full overflow-hidden rounded-full transition-[height,background-color] duration-300 motion-reduce:transition-none",
@@ -187,7 +191,7 @@ export function FocusCard({
       <span
         className={cn(
           "block h-full origin-left rounded-full transition-[transform,background-color] duration-500 ease-out motion-reduce:transition-none",
-          active ? "bg-ink" : "bg-ink-muted/70",
+          shown ? "bg-ink" : "bg-ink-muted/70",
         )}
         style={{ transform: `scaleX(${arrived ? fill : 0})` }}
       />
@@ -203,29 +207,35 @@ export function FocusCard({
     const split = n > 1;
     const parts = part && i === at && !split ? part : null;
     const upTo = i < at ? n : i > at ? 0 : part && split ? part.at + 1 : 1;
+    const on = (j: number) => i === at && j === (split ? (part?.at ?? 0) : 0);
+    const filled = (j: number) => (read ? on(j) || read(i, j) : j < upTo);
+    const passed = read ? read(i, 0) : i < at;
     return (
       <span className="relative block w-full">
         {split ? (
           <span className="flex gap-0.5">
             {Array.from({ length: n }, (_, j) => (
               <span key={j} className="flex-1">
-                {bar(j < upTo ? 1 : 0, i === at)}
+                {bar(filled(j) ? 1 : 0, i === at, read ? on(j) : i === at)}
               </span>
             ))}
           </span>
         ) : (
-          bar(parts ? (parts.at + 1) / parts.count : i <= at ? 1 : 0, i === at)
+          bar(
+            parts ? (parts.at + 1) / parts.count : filled(0) ? 1 : 0,
+            i === at,
+          )
         )}
         {marked?.(i) && (
           // A milestone at the segment's end: pale until the reader is on the
-          // step's last part, then ink; filled once passed.
+          // step's last part, then ink; filled once passed (or once read).
           <span
             aria-hidden
             className={cn(
               "absolute top-1/2 right-0 -translate-y-1/2 rotate-45 rounded-[1px] border-[1.5px] transition-[width,height,background-color,border-color] duration-300 motion-reduce:transition-none",
               // As big again as the bar is thick: it grows with the current step.
               i === at ? "size-3" : "size-2",
-              i < at
+              passed && i !== at
                 ? "border-ink-muted bg-ink-muted"
                 : i === at && (!parts || parts.at === parts.count - 1)
                   ? "border-ink bg-surface-raised"

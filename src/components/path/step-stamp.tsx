@@ -15,9 +15,10 @@ import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import { usePath, usePathProgress } from "./path-context";
 
-/** "SINAI" as "Sinai": a stamp's place is set in capitals. */
+/** "SINAI" as "Sinai", "THE FATHER'S HOUSE" as "The Father's House": a
+ * stamp's place is set in capitals. */
 export const placeName = (s: string) =>
-  s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
+  s.toLowerCase().replace(/(?<![\w'’])\w/g, (c) => c.toUpperCase());
 
 /** What a stop's stamp card calls its stamp: "Next stamp" only for the first
  * stop not yet stamped; an Explorer who opens a later stop first sees "This

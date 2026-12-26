@@ -12,7 +12,7 @@ import {
   type ReactNode,
 } from "react";
 import { FocusCard } from "@/components/myrtle/focus-card";
-import { usePath } from "./path-context";
+import { usePath, usePathProgress } from "./path-context";
 import { PathPassportButton } from "./path-passport-button";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
@@ -28,7 +28,7 @@ import {
   StopPartsAside,
   StopPartsSheet,
   slideCount,
-  slideLabel,
+  unreadLines,
   type StopPart,
 } from "./stop-parts";
 import { buttonClass } from "@/components/myrtle/button";
@@ -37,14 +37,14 @@ import { dueQuestionKeys } from "@/lib/progress/rules";
 import { stopFinishedKey } from "@/lib/progress/path";
 import {
   slideReadKey,
-  slidesAsked,
-  unreadSlides,
+  STAMP_STEP,
+  stepsBeforeStamp,
 } from "@/lib/progress/slide-reads";
 import { showsCheckpoints, stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
 import { useReadMark } from "@/lib/progress/use-read-mark";
 import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
-import { SlidesLeft } from "./slides-left";
+import { SlidesLeft, stampWaits, type SlidesLeftValue } from "./slides-left";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { NarrationOptionsPanel } from "./narration-options-panel";
 import { useBoardSound } from "./board-sound";
@@ -154,6 +154,7 @@ export function SessionSteps({
 }) {
   const path = usePath();
   const progress = useProgress();
+  const standing = usePathProgress();
   const today = useToday();
   // Which skippable steps to leave out, fixed the first time the reader's
   // records are in; until then every step shows.
@@ -201,7 +202,16 @@ export function SessionSteps({
   const total = steps.length;
   // A sequence inside the step showing (cards, questions): Continue moves
   // through it first (lib/flow.ts).
-  const [flow, setFlow] = useState<FlowSnapshot | null>(null);
+  const [seenFlow, setSeenFlow] = useState<{
+    /** The step it was read from. */
+    at: number;
+    flow: FlowSnapshot | null;
+    /** The step holds a sequence, whether or not it has said its place. */
+    steps: boolean;
+  } | null>(null);
+  // the last step's place is never taken for the new one's
+  const flowHere = seenFlow?.at === index ? seenFlow : null;
+  const flow = flowHere?.flow ?? null;
   const sections = useRef<Array<HTMLElement | null>>([]);
 
   // Behind the card: this step's picture, or the last one before it.
@@ -264,7 +274,12 @@ export function SessionSteps({
   // place in the new one
   useLayoutEffect(() => {
     const sec = sections.current[index];
-    const read = () => setFlow(readFlow(sec));
+    const read = () =>
+      setSeenFlow({
+        at: index,
+        flow: readFlow(sec),
+        steps: !!sec?.querySelector("[data-flow]"),
+      });
     read();
     sec?.addEventListener(FLOW_CHANGE, read);
     return () => sec?.removeEventListener(FLOW_CHANGE, read);
@@ -272,10 +287,16 @@ export function SessionSteps({
 
   // The stop's slides, step by step, as its decks name them (mock B): read
   // from the page, so the list and the bar always match the cards shown.
-  const [names, setNames] = useState<Array<string[] | null>>([]);
+  const [named, setNamed] = useState<{
+    steps: SessionStep[];
+    names: Array<string[] | null>;
+  } | null>(null);
+  // names read for other steps (a mode just turned) say nothing of these
+  const names = named?.steps === steps ? named.names : null;
   useLayoutEffect(() => {
-    setNames(
-      steps.map((_, i) => {
+    setNamed({
+      steps,
+      names: steps.map((_, i) => {
         const cards = sections.current[i]?.querySelectorAll<HTMLElement>(
           '[aria-roledescription="card deck"] [role="group"][data-slide-name]',
         );
@@ -283,14 +304,14 @@ export function SessionSteps({
           ? [...cards].map((c) => c.dataset.slideName ?? "")
           : null;
       }),
-    );
+    });
   }, [steps]);
   const parts: StopPart[] = steps.map((s) => ({
     label: s.label,
     about: s.about,
     slide: s.slide,
     quiz: s.quiz,
-    names: names[steps.indexOf(s)] ?? null,
+    names: names?.[steps.indexOf(s)] ?? null,
   }));
   // the slide shown in the step: its deck's card
   const slideAt = parts[index]?.names ? (flow?.at ?? 0) : 0;
@@ -335,6 +356,32 @@ export function SessionSteps({
             slideReadKey(session, steps[i]?.id ?? "", slide),
           )
       : undefined;
+  // What the stop asks for before its stamp: every slide before Reflect. A
+  // stop already stamped has its reading; its questions wait for the gilt.
+  const asked = stepsBeforeStamp(steps);
+  const row = [
+    ...(standing?.sessions ?? []),
+    ...(standing?.sideStops ?? []),
+  ].find((s) => s.id === session);
+  const counted = (i: number, slide: number) =>
+    !!read?.(i, slide) ||
+    (!!row?.complete && (!!row.gilt || !steps[i]?.quiz)) ||
+    // Reflect and what follows it are not asked for: filled once passed
+    (i >= asked && i < index);
+  // (known once the decks have named their slides)
+  const left: Omit<SlidesLeftValue, "go"> | null =
+    read && names
+      ? {
+          marks: parts.slice(0, asked).flatMap((p, i) =>
+            Array.from({ length: slideCount(p) }, (_, slide) => ({
+              quiz: !!p.quiz,
+              read: counted(i, slide),
+            })),
+          ),
+          unread: unreadLines(parts.slice(0, asked), read),
+          stamped: !!row?.complete,
+        }
+      : null;
   const list = { parts, index, at: slideAt, pick, read };
   /** The first step at its first slide: a Play from the board starts the
    * stop over, even on a page kept from an earlier visit. */
@@ -346,17 +393,11 @@ export function SessionSteps({
   }
 
   // the last part of the step shown: one count a visit
-  const counted = useRef(false);
+  const said = useRef(false);
   useEffect(() => {
-    if (
-      index !== total - 1 ||
-      total < 1 ||
-      counted.current ||
-      !path ||
-      !session
-    )
+    if (index !== total - 1 || total < 1 || said.current || !path || !session)
       return;
-    counted.current = true;
+    said.current = true;
     count("path_step_done", { path: path.id, step: session });
   }, [index, total, path, session]);
 
@@ -371,9 +412,9 @@ export function SessionSteps({
   // questions with nothing to step through counts by its time on screen.
   const unanswered =
     shownQuiz &&
-    (flow
-      ? flow.more || !!flow.wait
-      : !!sections.current[index]?.querySelector("[data-flow]"));
+    (flow ? flow.more || !!flow.wait : !flowHere || flowHere.steps);
+  // the voice sets the pace of a slide it reads, from whenever it starts
+  const { now } = soundCtl.useSound();
   const alreadyRead = !!shownKey && !!progress?.seen[shownKey];
   useReadMark(
     shownKey,
@@ -389,45 +430,20 @@ export function SessionSteps({
     {
       hold: unanswered,
       read: alreadyRead,
-      narrated: () => {
-        const now = soundCtl.getSound().now;
-        return !!narration && now?.source === "path" && !!now.playing;
-      },
+      narrated: !!narration && now?.source === "path" && now.playing,
     },
   );
 
-  // What the stop asks for before its stamp: every slide before Reflect.
-  const slideSteps = useMemo(
-    () =>
-      steps.map((s, i) => ({
-        id: s.id,
-        label: s.label,
-        names: parts[i]?.names?.map((n) => slideLabel(n, s.about ?? s.label)),
-        slides: slideCount(parts[i]),
-      })),
-    // parts is rebuilt each render from names; names is what changes
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [steps, names],
-  );
-  const unread = useMemo(
-    () =>
-      session && progress
-        ? unreadSlides(session, slideSteps, progress.seen)
-        : null,
-    [session, progress, slideSteps],
-  );
-  const asked = slidesAsked(slideSteps);
-
-  // Reaching Reflect with every slide read finishes the stop: its ink
-  // stamp, whichever mode the reader is in, with nothing to tap
+  // Reaching the stamp slide with every slide read finishes the stop: its
+  // ink stamp, whichever mode the reader is in, with nothing to tap
   // (passport-two-stamps). Skipped slides hold it back
   // (stamp-needs-every-slide-read); a stop already stamped keeps its mark.
-  const atReflect = steps[index]?.id === "reflect";
-  const allRead = !!unread && unread.length === 0;
+  const stampDue =
+    steps[index]?.id === STAMP_STEP && !!left && left.unread.length === 0;
   useEffect(() => {
-    if (atReflect && allRead && path && session)
+    if (stampDue && path && session)
       markSeen([stopFinishedKey(path.id, session)]);
-  }, [atReflect, allRead, path, session]);
+  }, [stampDue, path, session]);
 
   const turn = (dir: 1 | -1) => sendFlow(sections.current[index], dir);
   const moreInside = !!flow?.more;
@@ -468,7 +484,7 @@ export function SessionSteps({
 
   return (
     <ReviewShown.Provider value={reviewShown}>
-      <SlidesLeft.Provider value={unread ? { unread, asked, go: pick } : null}>
+      <SlidesLeft.Provider value={left && { ...left, go: pick }}>
         <BedsHosted.Provider value={beds.started && (beds.music || beds.scene)}>
           <FocusCard
             className="session-focus"
@@ -516,10 +532,11 @@ export function SessionSteps({
               select: {
                 go,
                 name: (i) =>
-                  `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}`,
+                  `Part ${i + 1} of ${total}: ${steps[i].label}${steps[i].quiz ? " (questions)" : ""}${left && i < asked ? (Array.from({ length: slideCount(parts[i]) }).every((_, k) => counted(i, k)) ? ", read" : ", unread") : ""}`,
               },
               marked: (i) => !!steps[i].quiz,
               slides: (i) => slideCount(parts[i]),
+              read: session ? counted : undefined,
             }}
             backdrop={backdrop}
             onForward={onForward}
@@ -622,7 +639,9 @@ export function SessionSteps({
                       beds.start();
                       go(index + 1);
                     }}
-                    className={`${PRIMARY} ${ARROW_PAD} justify-self-end`}
+                    // the stamp slide's way back to what is unread is the
+                    // filled button: the way on goes quiet beside it
+                    className={`${here.id === STAMP_STEP && stampWaits(left) ? `${QUIET} whitespace-nowrap` : PRIMARY} ${ARROW_PAD} justify-self-end`}
                   >
                     <span className={ARROW_ONLY}>
                       Continue

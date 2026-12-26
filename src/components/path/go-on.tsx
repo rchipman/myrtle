@@ -6,8 +6,7 @@ import { useRouter as useNextRouter } from "next/navigation";
 import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import type { SessionProgress } from "@/lib/progress/path";
 import { usePathProgress } from "./path-context";
-import { useSlidesLeft } from "./slides-left";
-import type { UnreadSlide } from "@/lib/progress/slide-reads";
+import { stampWaits, useSlidesLeft } from "./slides-left";
 import { readerMode } from "@/lib/progress/rules";
 import { buttonClass } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
@@ -25,15 +24,22 @@ export type GoOn = {
   boardHref: string;
 };
 
+/** The way on is a quiet link while the stop's stamp still waits. */
+const useWayOnVariant = () =>
+  stampWaits(useSlidesLeft()) ? "quiet" : "primary";
+
 /** How long the deck takes to slide down. */
 const DOWN_MS = 420;
 
 /**
- * Reflect's main button. It starts the move to the next stop: the deck slides
+ * The stop's last button. It starts the move to the next stop: the deck slides
  * down, then the Path board takes over (PathJourney reads the flag). With
- * reduced motion the deck just gives way to the board.
+ * reduced motion the deck just gives way to the board. Quiet while the stop
+ * still has slides to read for its stamp: the way back to them is the filled
+ * button then (stamp-slide.tsx).
  */
 export function GoOnButton({ go }: { go: GoOn }) {
+  const variant = useWayOnVariant();
   const router = useRouter();
   const nextRouter = useNextRouter();
   const sliding = useRef<Animation | null>(null);
@@ -88,7 +94,7 @@ export function GoOnButton({ go }: { go: GoOn }) {
       // the stop's narrator carries on through it (stop-narrator.tsx)
       data-go-on={go.to.id}
       onPointerEnter={() => router.prefetch(go.boardHref)}
-      className={`${buttonClass()} whitespace-nowrap`}
+      className={`${buttonClass(variant)} whitespace-nowrap`}
     >
       <span>
         On to stop {go.to.n}
@@ -103,8 +109,9 @@ export function GoOnButton({ go }: { go: GoOn }) {
 
 /** The last stop of a path: the way out of it. */
 export function FinishButton({ href }: { href: string }) {
+  const variant = useWayOnVariant();
   return (
-    <Link href={href} className={`${buttonClass()} whitespace-nowrap`}>
+    <Link href={href} className={`${buttonClass(variant)} whitespace-nowrap`}>
       Finish the path
       <ArrowRight aria-hidden className="size-4" />
     </Link>
@@ -131,7 +138,7 @@ function andList(items: ReactNode[]): ReactNode[] {
 
 /**
  * The words for what a stop still needs before its gilt stamp (the ink one
- * is given on reaching Reflect), or null when it is gilt. The rule is
+ * is given on the stamp slide), or null when it is gilt. The rule is
  * pathProgress's (each idea read and its card won by its questions);
  * `ideas` are the stop's ideas in deck order, each
  * reached at #read-N, and its card at #check-N.
@@ -181,8 +188,8 @@ export function stampLeft(
 }
 
 /**
- * Above the way on: a quiet line when this stop isn't stamped yet, naming
- * what's left and linking to its step. "On to stop N" still moves on
+ * Under the stamp slide's stamp: a quiet line when it is not gilt yet,
+ * naming what's left and linking to its step. "On to stop N" still moves on
  * (reflect-stamp-whats-left). Nothing before the records load.
  */
 export function StampLeftLine({
@@ -198,7 +205,7 @@ export function StampLeftLine({
   const row = p?.sessions.find((s) => s.id === session);
   const words = stampLeft(row, ideas);
   // one ask at a time: the slides for the ink stamp come first
-  if (row && !row.complete && left?.unread.length) return null;
+  if (stampWaits(left)) return null;
   // Only a Scholar is asked for the gilt; an Explorer's ink stamp is whole,
   // and the invitation to answer comes once, at the path's first questions.
   if (!words || !progress || readerMode(progress) !== "scholar") return null;
@@ -206,70 +213,6 @@ export function StampLeftLine({
     <p
       data-stamp-left
       className="mt-(--space-6) type-ui-caption text-pretty text-ink-muted"
-    >
-      {words}
-    </p>
-  );
-}
-
-/**
- * The words for the slides a stop still asks for before its ink stamp, the
- * first one a tap away, or null when none are left
- * (stamp-needs-every-slide-read). What is done is counted, never what is
- * left (RULES.md): "Read Genesis 6:5–6 to stamp this stop.", "3 of 16
- * slides read. Read on from Genesis 6:5–6 to stamp this stop."
- */
-export function slidesLeft(
-  unread: UnreadSlide[],
-  asked: number,
-  go: (step: number, slide: number) => void,
-): ReactNode | null {
-  const first = unread[0];
-  if (!first) return null;
-  // a button, not a #hash: the deck turns to the slide inside its step
-  const link = (
-    <button
-      type="button"
-      onClick={() => go(first.step, first.slide)}
-      className="link-underline hover:text-ink"
-    >
-      {first.name}
-    </button>
-  );
-  return unread.length === 1 ? (
-    <>Read {link} to stamp this stop.</>
-  ) : (
-    <>
-      {asked - unread.length} of {asked} slides read. Read on from {link} to
-      stamp this stop.
-    </>
-  );
-}
-
-/**
- * At the top of Reflect, in sight at any width, while the stop has no
- * stamp and slides it asks for are
- * unread: one quiet line naming them, the first a tap away. On to stop N
- * still moves on. A stamped stop shows nothing; nothing before the records
- * load.
- */
-export function SlidesLeftLine({ session }: { session: string }) {
-  const left = useSlidesLeft();
-  const p = usePathProgress();
-  const row = [...(p?.sessions ?? []), ...(p?.sideStops ?? [])].find(
-    (s) => s.id === session,
-  );
-  const words =
-    left &&
-    row &&
-    !row.complete &&
-    slidesLeft(left.unread, left.asked, left.go);
-  if (!words) return null;
-  return (
-    <p
-      data-stamp-left
-      data-slides-left
-      className="mb-(--space-4) type-ui-caption text-pretty text-ink-muted"
     >
       {words}
     </p>

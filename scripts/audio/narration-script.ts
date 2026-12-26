@@ -43,8 +43,8 @@ const stepName = (id: string) =>
 
 /** Steps in the order the stop shows them (path/[session]/page.tsx): where,
  * each read and its check, see it, spotlight, review (when due), reflect,
- * and a side stop's next. */
-const LATER = ["see-it", "spotlight", "review", "reflect", "next"];
+ * the stamp, and a side stop's next. */
+const LATER = ["see-it", "spotlight", "review", "reflect", "stamp", "next"];
 const rank = (id: string) => {
   if (id === "where") return 0;
   const m = /^(read|check)-(\d+)$/.exec(id);

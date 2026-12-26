@@ -1869,7 +1869,7 @@ export default function DesignPage() {
           <Section
             id="path-step"
             title="Path step"
-            note="One step of a path, full screen: its reading and what goes with it, step by step, ending in the stamp for the passport. Live, so it is always current; here the Whole Story's first step."
+            note="One step of a path, full screen: its reading and what goes with it, step by step, ending on the slide that gives its stamp (StampSlide). Live, so it is always current; here the Whole Story's first step."
             height={120}
           >
             <ScreenSpecimen
@@ -1879,6 +1879,11 @@ export default function DesignPage() {
                   id: "beginning",
                   label: "In the beginning",
                   src: "/path/in-the-beginning",
+                },
+                {
+                  id: "stamp",
+                  label: "The stop's stamp",
+                  src: "/path/flood-and-tower#stamp",
                 },
               ]}
             />

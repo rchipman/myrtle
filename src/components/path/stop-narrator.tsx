@@ -20,6 +20,7 @@
  * out in the order read, path-slides-follow-narration), and the page keeps
  * it in view unless the reader has just scrolled.
  */
+import { STAMP_STEP } from "@/lib/progress/slide-reads";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { PlayRing } from "@/components/myrtle/play-ring";
 import { SoundMix } from "@/components/bible/sound-mix";
@@ -67,6 +68,9 @@ const PLAY_ON = "myrtle:path-play-on";
 const nowMs = () => Date.now();
 /** A breath between one step and the next (path-narration-pauses). */
 const GAP_MS = 1200;
+/** On the stamp slide the gap leaves the stamp its moment: this long for it to
+ * begin, then until the passport has set itself down. */
+const STAMP_GAP_MS = 2500;
 /** How long the reader's own scrolling holds the page still. */
 const HANDS_OFF_MS = 5000;
 
@@ -315,7 +319,7 @@ export function StopNarrator({
       (item) => {
         rememberPlayOn(item.id);
         beds.handOff();
-        // the next stop along the board, as Reflect's button goes
+        // the next stop along the board, as the stop's last button goes
         const button = document.querySelector<HTMLButtonElement>(
           `[data-go-on="${item.id}"]`,
         );
@@ -474,7 +478,14 @@ export function StopNarrator({
     if (!playing) return;
     const p = parts[part];
     if (!p) {
-      const t = window.setTimeout(() => nextStepRef.current(), GAP_MS);
+      const stamp = stepIds[index] === STAMP_STEP;
+      let t = 0;
+      const on = () => {
+        if (stamp && document.querySelector('[role="dialog"][aria-modal]'))
+          t = window.setTimeout(on, 500);
+        else nextStepRef.current();
+      };
+      t = window.setTimeout(on, stamp ? STAMP_GAP_MS : GAP_MS);
       return () => window.clearTimeout(t);
     }
     const from = intoFor.current === partKey ? intoRef.current : 0;

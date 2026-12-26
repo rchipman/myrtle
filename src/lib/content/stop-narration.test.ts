@@ -602,13 +602,13 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
   });
 
   it("stops after the Reflect question where the reflect stop is voiced, and waits for Play", () => {
-    const reflect = stopScript({
+    const { reflect, stamp } = stopScript({
       path: "whole-story",
       stop: "abrahams-call",
       arcEnds: false,
       last: false,
       ideas: [],
-    })!.reflect;
+    })!;
     const q = reflect.findIndex((p) => p.kind === "clip" && p.at === "reflect");
     expect(reflect.slice(q + 1, q + 4)).toMatchObject([
       { kind: "pause", ms: BREATH_MS, breath: true },
@@ -619,8 +619,9 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
     expect(reflect.some((p) => p.kind === "pause" && p.ms === 4000)).toBe(
       false,
     );
-    // and the hand-off still follows
-    expect(reflect.at(-1)).toMatchObject({
+    // and the hand-off follows on the stamp slide
+    expect(reflect.at(-1)).toMatchObject({ kind: "pause", wait: true });
+    expect(stamp.at(-1)).toMatchObject({
       kind: "clip",
       src: expect.stringMatching(/--handoff\.mp3\?v=/),
     });
@@ -755,6 +756,7 @@ describe("every slide a stop shows is narrated (path-narration-every-slide)", ()
       );
     expect(handoff(script.next)).toBe(true);
     expect(handoff(script.reflect)).toBe(false);
+    expect(handoff(script.stamp)).toBe(false);
   });
 
   it("gives each checkpoint one line for each reader: the stop's own opening first", () => {
@@ -822,7 +824,7 @@ describe("a close that points to a side stop offers the choice (side-stop-handof
       last: false,
       offers,
       ideas: [],
-    })?.[offers ? "where-next" : "reflect"] ?? [];
+    })?.[offers ? "where-next" : "stamp"] ?? [];
 
   it("waits for the reader's choice after the handoff, on every stop with a side stop", () => {
     expect(after.length).toBe(9);
@@ -839,17 +841,17 @@ describe("a close that points to a side stop offers the choice (side-stop-handof
       expect(text, stop).toMatch(/go straight on/i);
     }
   });
-  it("keeps the handoff off Reflect where the stop offers a side stop", () => {
+  it("keeps the handoff off Reflect and the stamp slide where the stop offers a side stop", () => {
     for (const stop of after) {
-      const reflect =
-        stopScript({
-          path: "whole-story",
-          stop,
-          arcEnds: false,
-          last: false,
-          offers: true,
-          ideas: [],
-        })?.reflect ?? [];
+      const script = stopScript({
+        path: "whole-story",
+        stop,
+        arcEnds: false,
+        last: false,
+        offers: true,
+        ideas: [],
+      });
+      const reflect = [...(script?.reflect ?? []), ...(script?.stamp ?? [])];
       expect(
         reflect.some(
           (p) =>

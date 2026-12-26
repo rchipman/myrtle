@@ -27,9 +27,11 @@
  * - Review, when it is due: a short line, then the player waits for the
  *   answers, in both reader modes, as at the Scholar's checkpoints.
  * - Reflect: the bridge out, the path's lesson at its end, the question and
- *   a moment to think, an arc's award where the arc ends, the hand-off.
+ *   a moment to think.
  *   Where the reflect stop is voiced, the narrator asks the reader to take
  *   their time and the player waits for Play in place of the moment.
+ * - Stamp, the slide after it: an arc's close where the arc ends, then the
+ *   path's award or the hand-off, over the way on.
  *   On a side stop the hand-off is said on its Next step, back to the road.
  *
  * Every step a stop shows has a part (path-narration-every-slide): each
@@ -498,6 +500,10 @@ export function stopScript({
             { kind: "pause" as const, ms: 0, wait: true as const },
           ]
         : [{ kind: "pause" as const, ms: THINK_MS }]),
+    ],
+    // the stamp slide (stamp-needs-every-slide-read): the arc's close, then
+    // the award or the hand-off, over the stamp and the way on
+    stamp: [
       ...(arcEnds && arc ? clip(`_path/arc-${arc}`) : []),
       ...(last ? clip("_path/award") : side || offers ? [] : say("handoff")),
     ],

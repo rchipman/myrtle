@@ -39,7 +39,12 @@ const slide = async (page: Page) => {
  * answered (the first choice: right or wrong, an answer is an answer). */
 async function readThrough(page: Page) {
   for (let guard = 0; guard < 80; guard++) {
-    if (decodeURIComponent(new URL(page.url()).hash) === "#reflect") return;
+    if (decodeURIComponent(new URL(page.url()).hash) === "#stamp") return;
+    // Reflect holds only the reflection
+    if (decodeURIComponent(new URL(page.url()).hash) === "#reflect")
+      await expect(
+        page.locator("#reflect").getByText(/slides|stamp/i),
+      ).toHaveCount(0);
     const option = page
       .locator(
         "section[data-step]:is([id^=check-], #review):not([hidden]) button:visible",
@@ -64,7 +69,7 @@ async function readThrough(page: Page) {
     await page.keyboard.press("ArrowRight");
     await page.clock.runFor(300);
   }
-  throw new Error("never reached Reflect");
+  throw new Error("never reached the stamp slide");
 }
 
 for (const width of [390, 1280]) {
@@ -75,16 +80,27 @@ for (const width of [390, 1280]) {
     await chooseMode(page, "explorer");
     await page.goto(STOP);
     await expect.poll(async () => (await slide(page))[1]).toBeGreaterThan(1);
-    await page.goto(`${STOP}#reflect`);
-    const line = page.locator("[data-slides-left]");
-    await expect(line).toContainText(
-      /of \d+ slides read\. Read on from .* to stamp/,
+    await page.goto(`${STOP}#stamp`);
+    const own = page.locator("[data-stamp-slide]");
+    await expect(own).toContainText("is not stamped yet");
+    await expect(own.locator("[data-slides-left]")).toContainText(
+      /You have read \d+ of \d+ slides/,
     );
-    // at the top of Reflect, in sight without scrolling
-    await expect(line).toBeInViewport();
+    const back = own.getByRole("button", { name: /^Pick up at/ });
+    await expect(back).toBeInViewport();
     expect(await stamped(page)).toBe(false);
-    // its link turns the deck back to the first slide not read
-    await line.getByRole("button").click();
+    // the ring and the bar at the top leave the same slides open
+    const open = await own.locator('[data-mark="unread"]').count();
+    const all = await own.locator("[data-mark]").count();
+    expect(open).toBeGreaterThan(1);
+    await expect(own.locator("[data-slides-left]")).toContainText(
+      `${all - open} of ${all} slides`,
+    );
+    await expect(
+      page.getByRole("button", { name: /^Part \d+ of \d+: .*, unread$/ }),
+    ).not.toHaveCount(0);
+    // its button turns the deck back to the first slide not read
+    await back.click();
     await expect.poll(async () => (await slide(page))[0]).toBe(1);
   });
 }
@@ -104,6 +120,12 @@ for (const mode of ["explorer", "scholar"] as const) {
     await page.clock.runFor(1000);
     await expect.poll(() => stamped(page)).toBe(true);
     await expect(page.locator("[data-slides-left]")).toHaveCount(0);
+    await expect(page.locator("[data-stamp-slide]")).toContainText(
+      "is stamped",
+    );
+    await expect(
+      page.locator('[data-stamp-slide] [data-mark="unread"]'),
+    ).toHaveCount(0);
   });
 }
 
@@ -124,7 +146,7 @@ test("questions left unanswered earn no stamp, scholar, 1280", async ({
   await page.locator("[data-flow]").first().waitFor({ state: "attached" });
   let skipped = 0;
   for (let guard = 0; guard < 80; guard++) {
-    if (decodeURIComponent(new URL(page.url()).hash) === "#reflect") break;
+    if (decodeURIComponent(new URL(page.url()).hash) === "#stamp") break;
     const asking = page.locator(
       "section[data-step]:is([id^=check-], #review):not([hidden])",
     );
@@ -150,12 +172,14 @@ test("questions left unanswered earn no stamp, scholar, 1280", async ({
     await page.clock.runFor(300);
   }
   expect(skipped).toBeGreaterThan(0);
-  // the stamp is only given at Reflect: a loop that stalled short of it
+  // the stamp is only given on its own slide: a loop that stalled short of it
   // would pass without testing the hold
-  expect(decodeURIComponent(new URL(page.url()).hash)).toBe("#reflect");
+  expect(decodeURIComponent(new URL(page.url()).hash)).toBe("#stamp");
   await page.clock.runFor(1000);
   expect(await stamped(page)).toBe(false);
-  await expect(page.locator("[data-slides-left]")).toContainText(/slides read/);
+  await expect(page.locator("[data-slides-left]")).toContainText(
+    /You have read \d+ of/,
+  );
 });
 
 /**

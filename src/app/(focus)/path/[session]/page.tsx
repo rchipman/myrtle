@@ -4,9 +4,10 @@ import {
   FinishButton,
   GoOnButton,
   ReviewFirstLink,
-  SlidesLeftLine,
   StampLeftLine,
 } from "@/components/path/go-on";
+import { STAMP_STEP } from "@/lib/progress/slide-reads";
+import { StampSlide } from "@/components/path/stamp-slide";
 import { WhereNext } from "@/components/path/where-next";
 import { canonical, describe } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
@@ -793,8 +794,6 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       title: "A moment to reflect",
       content: (
         <>
-          {/* what the stamp still needs, first, in sight at any width */}
-          <SlidesLeftLine session={session.id} />
           {session.bridge?.after && (
             <div className="now-verse mb-(--space-4)" data-said="bridge-after">
               <p className="border-l-2 border-rule pl-(--space-4) type-ui-body text-ink-muted italic">
@@ -831,6 +830,20 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               }}
             />
           )}
+        </>
+      ),
+    },
+    // the stop's stamp, on a slide of its own so it never stands in the
+    // way of the reflection (stamp-needs-every-slide-read); the last slide
+    // of most road stops, so the way on is here
+    {
+      id: STAMP_STEP,
+      label: "Your stamp",
+      slide: "The stamp for this stop",
+      title: "The stamp for this stop",
+      quietTitle: true,
+      content: (
+        <StampSlide session={session.id}>
           {!side && (
             <StampLeftLine
               session={session.id}
@@ -841,7 +854,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
               }))}
             />
           )}
-        </>
+        </StampSlide>
       ),
       action: side || offered.length ? undefined : closeAction,
     },
@@ -882,8 +895,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           },
         ]
       : []),
-    // A road stop ends on Reflect: its button starts the move to the next
-    // stop through the board (path-step-transition). Only a side stop keeps
+    // A road stop ends on its stamp, or Where next: the button there starts
+    // the move to the next stop through the board (path-step-transition). Only a side stop keeps
     // a Next step, back to the road.
     ...(side
       ? [

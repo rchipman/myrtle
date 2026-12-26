@@ -562,3 +562,30 @@ export function stepStop(
     null
   );
 }
+
+/**
+ * Any stop's own stamp, with its arc: a road stop's (stepStop), or a side
+ * stop's, which stands under the road stop it branches from, in order.
+ */
+export function stopStamp(
+  arcs: Arc[] | null | undefined,
+  path:
+    | {
+        sessions: { id: string }[];
+        sideStops?: { id: string; after: string }[];
+      }
+    | null
+    | undefined,
+  id: string,
+) {
+  if (!path) return null;
+  const side = path.sideStops?.find((x) => x.id === id);
+  if (!side) return stepStop(arcs, path.sessions, id);
+  const road = stepStop(arcs, path.sessions, side.after);
+  const n = path
+    .sideStops!.filter((x) => x.after === side.after)
+    .findIndex((x) => x.id === id);
+  const stop =
+    road?.stop.side?.find((x) => x.id === id) ?? road?.stop.side?.[n];
+  return road && stop ? { arc: road.arc, stop } : null;
+}

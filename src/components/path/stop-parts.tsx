@@ -75,6 +75,48 @@ export function entries(p: StopPart): Entry[] {
   }));
 }
 
+/** A line of the stop still unread, as the stamp slide lists it. */
+export type UnreadLine = {
+  /** The step, and the first slide of the line not read yet. */
+  step: number;
+  slide: number;
+  /** The step's name ("Read 2"), and the line's ("Three idea cards"). */
+  label: string;
+  name: string;
+  /** How many of its slides are unread. */
+  count: number;
+  quiz: boolean;
+};
+
+/** The lines with a slide not read, in order: the parts list's own lines,
+ * so the stamp slide and the list call each slide the same. */
+export function unreadLines(
+  parts: StopPart[],
+  read: (step: number, slide: number) => boolean,
+): UnreadLine[] {
+  return parts.flatMap((p, step) => {
+    const lines = entries(p);
+    return (
+      lines.length ? lines : [{ name: p.about ?? "", at: 0, to: 1 }]
+    ).flatMap((e) => {
+      const left = Array.from({ length: e.to - e.at }, (_, k) => e.at + k);
+      const unread = left.filter((slide) => !read(step, slide));
+      return unread.length
+        ? [
+            {
+              step,
+              slide: unread[0],
+              label: p.label,
+              name: e.name,
+              count: unread.length,
+              quiz: !!p.quiz,
+            },
+          ]
+        : [];
+    });
+  });
+}
+
 /** One slide's name for a reader: a reading's reference written out, an
  * idea paragraph by the step's own name. */
 export const slideLabel = (name: string | undefined, step: string) =>

@@ -16,8 +16,8 @@
  *    checks; a Review not due is left out). Reflect itself and what follows
  *    it are not asked for.
  *  - The ink stamp (lib/progress/path.ts, stopFinishedKey) is given on
- *    reaching Reflect only once every slide asked for is read. A stop
- *    already stamped keeps its stamp. Skipping ahead is never stopped.
+ *    the stamp slide, after Reflect, once every slide asked for is read. A
+ *    stop already stamped keeps its stamp. Skipping ahead is never stopped.
  *
  * Pure: session-steps passes the steps and the reader's `seen` marks.
  */
@@ -61,31 +61,24 @@ export type UnreadSlide = {
   name: string;
 };
 
-/** How many slides the stop asks for: every slide before Reflect. */
-export function slidesAsked(steps: SlideStep[]): number {
-  const end = steps.findIndex((s) => s.id === "reflect");
-  return steps
-    .slice(0, Math.max(0, end))
-    .reduce((n, s) => n + Math.max(1, s.slides), 0);
-}
+/** The step a stop's stamp is given on, after its Reflect. */
+export const STAMP_STEP = "stamp";
 
 /**
- * The slides asked for that are not yet read, in deck order: every slide of
- * every step before Reflect. With no Reflect in the list, none are asked for.
+ * How many of a stop's steps, from the first, its stamp asks for: every one
+ * before Reflect. With no Reflect in the list, none.
  */
-export function unreadSlides(
-  session: string,
-  steps: SlideStep[],
-  seen: Record<string, number>,
-): UnreadSlide[] {
-  const end = steps.findIndex((s) => s.id === "reflect");
-  return end < 0 ? [] : unreadIn(session, steps.slice(0, end), seen);
-}
+export const stepsBeforeStamp = (steps: { id: string }[]) =>
+  Math.max(
+    0,
+    steps.findIndex((s) => s.id === "reflect"),
+  );
 
 /**
- * The slides of `steps` without a read mark, in order: the one rule a
- * Path stop (above) and a key idea's deck (idea-card-needs-every-card-read)
- * both ask by. `owner` is the stop's id, or the idea's.
+ * The pages of a key idea's deck without a read mark, in order
+ * (idea-card-needs-every-card-read). `owner` is the idea's id. A Path stop's
+ * are named line by line as its parts list names them (stop-parts.tsx,
+ * unreadLines).
  */
 export function unreadIn(
   owner: string,

@@ -43,10 +43,10 @@ for (const width of [390, 1280]) {
       expect(outside).toBe(0);
     });
 
-    test("a stop with no side stop ends on Reflect", async ({ page }) => {
-      await page.goto("/path/in-the-beginning#reflect");
+    test("a stop with no side stop ends on its stamp", async ({ page }) => {
+      await page.goto("/path/in-the-beginning#stamp");
       await expect(page.locator("[data-where-next]")).toHaveCount(0);
-      // the road on stays Reflect's own button
+      // the road on is the stamp slide's own button
       await expect(page.locator("button[data-go-on]")).toHaveCount(1);
     });
   });
