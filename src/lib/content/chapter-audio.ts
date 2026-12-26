@@ -5,7 +5,8 @@
  * spoken intro, so its timings carry the window to play. openbible.com's AI
  * voices (narrators.ts) can read instead, where they are timed: the listener
  * picks one, or one stands in where the version's own reader has no reading.
- * The readings stream from their sites; nothing is hosted here.
+ * The timings name each reading's own site; the players ask mediaUrl for the
+ * media host's copy of it (readings-mirror-r2).
  */
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";

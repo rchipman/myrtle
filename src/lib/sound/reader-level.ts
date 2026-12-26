@@ -2,13 +2,15 @@
  * Every scripture reader as loud as the narrator (narrator-reader-loudness-match;
  * Rob, 2026-12-24: "can we boost bob on reading where sulafat is the main
  * speaker to match her volume?" then "what about michael?"). Each voice's
- * gain is in narrators.ts.
+ * gain is in narrators.ts. The media host's copies of the readings are made
+ * at the narrator's level already, so with the mirror on (readings-mirror-r2)
+ * every gain is 0 and nothing here is raised, routed or turned down; the
+ * rest is for readings that stream from their own sites.
  *
  * An element's volume only goes down, so a reader quieter than the narrator
  * is raised through a Web Audio gain node. That reads the file's samples,
  * which a browser allows only when the file's host sends CORS: archive.org
- * (Michael Armenta's KJV) and the media host's mirror of the readings do,
- * openbible.com (Bob Souer's BSB) doesn't. A file from a host that doesn't
+ * (Michael Armenta's KJV) does, openbible.com (Bob Souer's BSB) doesn't. A file from a host that doesn't
  * would play silence through the node, so it is never routed there: it
  * plays at full, and where the narrator's clips play beside it (a Path stop,
  * a deep dive, Go further) they play that much softer instead.
@@ -16,7 +18,6 @@
  * An element is routed only once the app's audio context is running (after
  * a tap), so a context the browser holds can't silence a reading either.
  */
-import { MEDIA_BASE } from "@/lib/media";
 import { audioContext } from "./controller";
 
 /** dB to an amplitude: -2 dB is 0.79. */
@@ -26,9 +27,9 @@ export const fromDb = (db: number) => 10 ** (db / 20);
  * archive.org's redirect to its file server sends it too). */
 const CORS_HOSTS = ["archive.org", "www.archive.org"];
 
-/** Can a reading's file be read through Web Audio: its host sends CORS. */
-export function corsReading(src: string, base: string = MEDIA_BASE): boolean {
-  if (base && src.startsWith(`${base}/readings/`)) return true;
+/** Can a reading's file be read through Web Audio: its host sends CORS. The
+ * media host's copies need no raising, so they are never asked for that way. */
+export function corsReading(src: string): boolean {
   try {
     return CORS_HOSTS.includes(new URL(src).hostname);
   } catch {

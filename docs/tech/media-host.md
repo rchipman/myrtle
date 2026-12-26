@@ -91,9 +91,19 @@ host too (readings-mirror-r2), so a busy month never leans on those sites.
 - `scripts/media/mirror-readings.mjs` (`npm run media:mirror-readings`)
   finds every reading URL in `data/audio` (about 2,000 files) and copies
   each once to `readings/<host><path>` in the bucket, with its source URL
-  and licence note as object metadata, two at a time; a file the bucket has
-  is skipped, so a stopped run just starts again. The word timings don't
-  change: the files are the same bytes.
+  and licence note as object metadata, two downloads at a time from each
+  site; a file the bucket has is skipped (`--redo` copies it again), so a
+  stopped run just starts again. Needs ffmpeg.
+- Each copy is re-encoded on the way: 64 kbps mono MP3 at 44.1 kHz, at the
+  narrator's -17.5 LUFS (`ebur128` measures, `loudnorm` makes it; true peak
+  -1.5 dBTP). A copy more than 1 LU off is refused, and a run that leaves the
+  bucket over 7 GB fails. The settings and the measured loudness are on the
+  object. The word timings don't change: a copy lines up with its source.
+  `node scripts/audio/reader-loudness.mjs --mirror` measures each voice's
+  copies against the narrator.
+- With the mirror on every reading is level already, so `readerGainDb`
+  (`src/lib/content/narrators.ts`) is 0: no gain node, and the narrator's
+  clips play at full beside a reading. Off, the per-voice gains apply.
 - `NEXT_PUBLIC_READINGS_MIRROR=1` (its own switch in `.env.production`, on
   only with a media host) makes `mediaUrl` in `src/lib/media.ts` map those
   URLs to the copies. Every reading player already calls it.
@@ -104,8 +114,9 @@ host too (readings-mirror-r2), so a busy month never leans on those sites.
   player has its own error, seek and play-promise handling, and a swapped
   source broke them. The host being down is media-fail-soft's job.
 - The credits keep naming the sources (they read the data's `source`, not
-  the URL). Once the mirror is on and checked, openbible.com and archive.org
-  can leave the CSP's media-src and `scripts/check/pages.json`'s hosts.
+  the URL). While the mirror is on, `next.config.ts` leaves openbible.com and
+  archive.org out of the CSP's media-src; `scripts/check/pages.json`'s hosts
+  drop them in the commit that turns it on.
 
 ## The guard
 

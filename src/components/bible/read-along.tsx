@@ -4,10 +4,11 @@
  * update as the person reads and we could highlight the words being read";
  * "a speaker bubble for dialogue ... at the bottom left").
  *
- * Bob Souer's public-domain reading of the BSB streams from openbible.com,
- * and a LibriVox reading of the KJV from archive.org, each version's player
- * acting only while its version is the one shown; the timings (src/lib/content/chapter-audio.ts) say when each word is
- * spoken. While it plays, the word being read is lit (the CSS Custom
+ * Bob Souer's public-domain reading of the BSB is from openbible.com, and a
+ * LibriVox reading of the KJV from archive.org (played from the media host's
+ * copies while the readings mirror is on), each version's player acting only
+ * while its version is the one shown; the timings
+ * (src/lib/content/chapter-audio.ts) say when each word is spoken. While it plays, the word being read is lit (the CSS Custom
  * Highlight API, so the chapter's markup is untouched), the text follows the
  * voice unless the reader has just scrolled, the panel marks who and what
  * belongs to the verse, and whoever is speaking shows at the bottom left.

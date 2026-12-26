@@ -100,8 +100,9 @@ export function r2({ accountId, accessKey, secretKey, bucket }) {
   }
 
   return {
-    /** Every object under a prefix: key to ETag (the MD5 of a plain PUT). */
-    async list(prefix) {
+    /** Every object under a prefix: key to ETag (the MD5 of a plain PUT).
+     * Given a `sizes` map, fills it with each key's bytes. */
+    async list(prefix, sizes) {
       const out = new Map();
       let token;
       do {
@@ -112,6 +113,7 @@ export function r2({ accountId, accessKey, secretKey, bucket }) {
           const key = decodeXml(/<Key>([\s\S]*?)<\/Key>/.exec(m[1])[1]);
           const etag = decodeXml(/<ETag>([\s\S]*?)<\/ETag>/.exec(m[1])[1]);
           out.set(key, etag.replace(/"/g, ""));
+          sizes?.set(key, Number(/<Size>(\d+)<\/Size>/.exec(m[1])?.[1] ?? 0));
         }
         token = /<IsTruncated>true<\/IsTruncated>/.test(xml)
           ? decodeXml(

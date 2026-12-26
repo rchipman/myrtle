@@ -12,9 +12,11 @@
  *
  * A voice plays a chapter only once its reading is timed for read-along
  * (scripts/audio/align.py --voice <id>), in data/audio/<dir>/<OSIS>/<ch>.json.
- * Untimed, it is not offered there. Nothing is hosted: the readings stream
- * from openbible.com.
+ * Untimed, it is not offered there. The readings stream from Myrtle's media
+ * host while the mirror is on (readings-mirror-r2), else from their own sites.
  */
+import { READINGS_MIRROR } from "@/lib/media";
+
 export type Version = "BSB" | "KJV";
 
 export type Narrator = {
@@ -120,9 +122,16 @@ export function narratorById(
 /**
  * How far a reading by this reader is raised to the narrator's level, in dB:
  * found by name, as a reading names its reader. A reader not listed here
- * (another LibriVox reader standing in) plays as it is.
+ * (another LibriVox reader standing in) plays as it is. The media host's
+ * copies are made at the narrator's level (scripts/media/mirror-readings.mjs),
+ * so with the mirror on nothing is raised: it would be raised twice.
  */
-export function readerGainDb(version: Version, narrator: string): number {
+export function readerGainDb(
+  version: Version,
+  narrator: string,
+  mirror: boolean = READINGS_MIRROR,
+): number {
+  if (mirror) return 0;
   return narratorsOf(version).find((n) => n.name === narrator)?.gainDb ?? 0;
 }
 

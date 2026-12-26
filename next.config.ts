@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 import { accountsOrigin } from "./src/lib/account/flag";
-import { MEDIA_BASE, MEDIA_DIRS } from "./src/lib/media";
+import { MEDIA_BASE, MEDIA_DIRS, READINGS_MIRROR } from "./src/lib/media";
 
 /**
  * What a page may load. Scripts and styles allow inline because Next.js
@@ -14,14 +14,19 @@ import { MEDIA_BASE, MEDIA_DIRS } from "./src/lib/media";
 const SUPABASE = accountsOrigin();
 // Art and Myrtle's own audio from the media host when one is set (media-to-r2).
 const MEDIA = MEDIA_BASE ? ` ${MEDIA_BASE}` : "";
+// The Bible readings: from the media host's copies while the mirror is on
+// (readings-mirror-r2), else Bob Souer's BSB from openbible.com and the KJV
+// from archive.org.
+const READINGS = READINGS_MIRROR
+  ? ""
+  : " https://openbible.com https://archive.org https://*.archive.org";
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   `img-src 'self' data: blob:${MEDIA}`,
   "font-src 'self' data:",
-  // Narration: Bob Souer's BSB from openbible.com, the KJV from archive.org.
-  `media-src 'self' blob: https://openbible.com https://archive.org https://*.archive.org${MEDIA}`,
+  `media-src 'self' blob:${READINGS}${MEDIA}`,
   `connect-src 'self' https://tiles.openfreemap.org https://elevation-tiles-prod.s3.amazonaws.com${SUPABASE ? ` ${SUPABASE}` : ""}`,
   "worker-src 'self' blob:",
   "object-src 'none'",

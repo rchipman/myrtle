@@ -67,6 +67,11 @@ describe("each reader's gain (narrator-reader-loudness-match)", () => {
     expect(readerGainDb("KJV", "Sophia")).toBe(5.4);
     expect(readerGainDb("KJV", "Another LibriVox reader")).toBe(0);
   });
+
+  it("raises nothing while the media host's level copies play", () => {
+    for (const n of NARRATORS)
+      expect(readerGainDb(n.version, n.name, true)).toBe(0);
+  });
 });
 
 describe("reader-level", () => {
@@ -80,11 +85,10 @@ describe("reader-level", () => {
     expect(corsReading(BOB)).toBe(false);
     expect(
       corsReading(
-        "https://media.example/readings/openbible.com/audio/souer/x.mp3",
-        "https://media.example",
+        "https://media.example/readings/archive.org/download/x/x.mp3",
       ),
-    ).toBe(true);
-    expect(corsReading("/audio/paths/x.mp3", "")).toBe(false);
+    ).toBe(false);
+    expect(corsReading("/audio/paths/x.mp3")).toBe(false);
     expect(readingCrossOrigin(ARMENTA)).toBe("anonymous");
     expect(readingCrossOrigin(BOB)).toBeUndefined();
   });

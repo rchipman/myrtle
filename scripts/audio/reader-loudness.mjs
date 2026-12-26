@@ -7,7 +7,11 @@
  * voice's median and the gain that brings it to the narrator's level; the
  * gains go in src/lib/content/narrators.ts by hand.
  *
- *   node scripts/audio/reader-loudness.mjs [--secs 180]
+ *   node scripts/audio/reader-loudness.mjs [--secs 180] [--mirror]
+ *
+ * --mirror measures the media host's copies instead, which are made at the
+ * narrator's level (scripts/media/mirror-readings.mjs), and fails if a voice's
+ * median is more than 1 LU from it.
  *
  * Reads the readings from their own sites (openbible.com, archive.org) and
  * the narrator's clips from public/audio. Needs ffmpeg.
@@ -16,11 +20,15 @@ import { execFile } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { promisify } from "node:util";
+import { keyFor } from "../media/mirror-readings.mjs";
 
 const run = promisify(execFile);
 const ROOT = process.cwd();
 const secsArg = process.argv.indexOf("--secs");
 const SECS = secsArg > 0 ? Number(process.argv[secsArg + 1]) : 180;
+
+const MIRROR = process.argv.includes("--mirror");
+const HOST = "https://media.myrtlebible.org";
 
 /** Ten chapters, five from each testament. */
 const CHAPTERS = [
@@ -134,7 +142,9 @@ await Promise.all(
     const each = await Promise.all(
       CHAPTERS.map(async ([o, c]) => {
         const w = at(o, c);
-        return w ? [`${o} ${c}`, await lufs(w.src, w.start)] : null;
+        if (!w) return null;
+        const src = MIRROR ? `${HOST}/${keyFor(w.src)}` : w.src;
+        return [`${o} ${c}`, await lufs(src, w.start)];
       }),
     );
     const got = each.filter((e) => e && e[1] != null);
@@ -153,3 +163,14 @@ for (const [name, r] of Object.entries(results)) {
   );
 }
 console.log(JSON.stringify(results, null, 1));
+if (MIRROR) {
+  const off = Object.entries(results).filter(
+    ([, r]) => r.median == null || Math.abs(r.median - target) > 1,
+  );
+  if (off.length) {
+    console.error(
+      `not within 1 LU of the narrator: ${off.map(([n]) => n).join(", ")}`,
+    );
+    process.exit(1);
+  }
+}

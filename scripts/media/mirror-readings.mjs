@@ -4,12 +4,19 @@
 // openbible.com or archive.org. Every reading URL in data/audio is fetched
 // once and stored at readings/<host><path>, with its source URL and licence
 // on the object; a key the bucket already has is skipped, so a stopped run
-// just starts again. The word timings stay as they are: the files are the
-// same bytes.
+// just starts again.
+//
+// Each file is made smaller and level on the way (Rob, 2026-12-26): 64 kbps
+// mono MP3 at 44.1 kHz, at the narrator's -17.5 LUFS (EBU R128, measured,
+// then ffmpeg's loudnorm, true peak -1.5 dBTP), so a reading and the narrator
+// play at one volume with no gain in the player. The settings and the measured
+// loudness are kept on the object. The words stay where the timings have them.
+// Needs ffmpeg.
 //
 //   npm run media:mirror-readings               copy what's missing
 //   npm run media:mirror-readings -- --dry-run  count what it would copy
 //   npm run media:mirror-readings -- --only souer  URLs containing "souer"
+//   npm run media:mirror-readings -- --redo  copy again what's there too
 //   npm run media:mirror-readings -- --if-on  only while the mirror is on
 //
 // Settings as media:sync reads them (R2_* in .env). Turn the mirror on with
@@ -21,14 +28,33 @@
 // has its own error, seek and play handling, and the host being down is
 // media-fail-soft's job.)
 
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { execFile } from "node:child_process";
+import {
+  existsSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
+import { availableParallelism, tmpdir } from "node:os";
 import { join } from "node:path";
+import { promisify } from "node:util";
 import { r2 } from "./r2.mjs";
 import { ENV_FILES } from "./sync-r2.mjs";
 
 const ROOT = new URL("../../", import.meta.url).pathname;
 export const HOSTS = ["openbible.com", "archive.org", "www.archive.org"];
 const PREFIX = "readings/";
+const run = promisify(execFile);
+
+/** What every copy is made to: the narrator's level (narrators.ts). */
+export const TARGET = { lufs: -17.5, peak: -1.5, kbps: 64, hz: 44100 };
+/** How far off the target a finished copy may be, in LU. */
+const TOLERANCE = 1;
+/** Rob, 2026-12-26: the whole bucket stays under R2's free 10 GB. */
+const BUCKET_MAX_GB = 7;
 
 /** Every reading file named in a JSON text: url to the note beside it. */
 export function readingUrls(json) {
@@ -61,6 +87,107 @@ export function keyFor(url) {
 
 /** S3 metadata takes plain ASCII: anything else is dropped. */
 export const ascii = (s) => s.replace(/[^\x20-\x7e]/g, "").slice(0, 500);
+
+/** Runs at most `n` jobs at once, the rest in the order they came. */
+export function turns(n) {
+  let free = n;
+  const waiting = [];
+  return async (job) => {
+    if (free > 0) free--;
+    else await new Promise((go) => waiting.push(go));
+    try {
+      return await job();
+    } finally {
+      const next = waiting.shift();
+      if (next) next();
+      else free++;
+    }
+  };
+}
+
+/** loudnorm's report, the last {...} ffmpeg prints. */
+export function loudnormReport(stderr) {
+  const m = /\{[^{}]*"input_i"[^{}]*\}/.exec(stderr);
+  if (!m) throw new Error("ffmpeg gave no loudness report");
+  return Object.fromEntries(
+    Object.entries(JSON.parse(m[0])).map(([k, v]) => [
+      k,
+      k === "normalization_type" ? v : Number(v),
+    ]),
+  );
+}
+
+/** The first pass, by ebur128's summary: loudnorm's own first pass measures
+ * the same four numbers in five times as long. */
+export function ebur128Report(stderr) {
+  const end = stderr.slice(stderr.lastIndexOf("Integrated loudness:"));
+  const [i, thresh, lra, peak] = [
+    /I:\s+(-?[\d.]+) LUFS/,
+    /Threshold:\s+(-?[\d.]+) LUFS/,
+    /LRA:\s+(-?[\d.]+) LU/,
+    /Peak:\s+(-?[\d.]+) dBFS/,
+  ].map((re) => Number(re.exec(end)?.[1] ?? NaN));
+  if ([i, thresh, lra, peak].some(Number.isNaN))
+    throw new Error("ffmpeg gave no loudness summary");
+  return {
+    input_i: i,
+    input_tp: peak,
+    input_lra: lra,
+    input_thresh: thresh,
+  };
+}
+
+/** The second pass's filter, from what the first measured. The range is let
+ * be as wide as the reading's own, so only a peak makes loudnorm limit. */
+export function loudnormFilter(m) {
+  const lra = Math.min(50, Math.max(11, Math.ceil(m.input_lra)));
+  return `loudnorm=I=${TARGET.lufs}:TP=${TARGET.peak}:LRA=${lra}:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:linear=true:print_format=json`;
+}
+
+async function fetchReading(url) {
+  const res = await fetch(url, {
+    headers: { "user-agent": "Myrtle media mirror" },
+  });
+  if (!res.ok) throw new Error(`${res.status}`);
+  const type = res.headers.get("content-type") ?? "";
+  if (!/audio|octet-stream/.test(type)) throw new Error(`not audio (${type})`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
+/** One reading re-encoded at the narrator's level, in its own folder. */
+async function level(bytes) {
+  const dir = mkdtempSync(join(tmpdir(), "myrtle-reading-"));
+  const from = join(dir, "in.mp3");
+  const to = join(dir, "out.mp3");
+  const ffmpeg = async (args) =>
+    (
+      await run("ffmpeg", ["-hide_banner", "-nostats", "-y", ...args], {
+        maxBuffer: 64 * 1024 * 1024,
+      })
+    ).stderr;
+  try {
+    writeFileSync(from, bytes);
+    const measured = ebur128Report(
+      await ffmpeg([
+        ...["-i", from, "-map", "0:a:0", "-ac", "1"],
+        ...["-af", "ebur128=peak=true:framelog=quiet", "-f", "null", "-"],
+      ]),
+    );
+    const made = loudnormReport(
+      await ffmpeg([
+        ...["-i", from, "-map", "0:a:0", "-ac", "1"],
+        ...["-af", loudnormFilter(measured), "-ar", String(TARGET.hz)],
+        ...["-c:a", "libmp3lame", "-b:a", `${TARGET.kbps}k`],
+        ...["-map_metadata", "-1", to],
+      ]),
+    );
+    if (!(Math.abs(made.output_i - TARGET.lufs) <= TOLERANCE))
+      throw new Error(`came out at ${made.output_i} LUFS`);
+    return { body: readFileSync(to), measured, made };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
 
 function* jsonFiles(dir) {
   for (const name of readdirSync(dir)) {
@@ -113,7 +240,7 @@ async function main() {
     secretKey: env.R2_SECRET_ACCESS_KEY,
     bucket: env.R2_BUCKET,
   });
-  const have = await bucket.list(PREFIX);
+  const have = argv.includes("--redo") ? new Map() : await bucket.list(PREFIX);
   // Distinct keys: www.archive.org and archive.org stay apart, as the
   // players ask for each by the URL in the data.
   const todo = [...urls].filter(([u]) => !have.has(keyFor(u)));
@@ -123,40 +250,49 @@ async function main() {
   if (dry) return;
   let done = 0;
   let failed = 0;
-  // Two at a time: these are other people's servers.
-  const queue = [...todo];
+  // Two downloads at a time from each site: these are other people's servers.
+  // The encoding is this Mac's own work, on half its cores.
+  const encode = turns(Math.max(2, Math.floor(availableParallelism() / 2)));
+  const site = (u) => new URL(u).hostname.replace(/^www\./, "");
+  const queues = Map.groupBy(todo, ([u]) => site(u));
   await Promise.all(
-    [0, 1].map(async () => {
-      for (let next = queue.shift(); next; next = queue.shift()) {
-        const [url, note] = next;
-        try {
-          const res = await fetch(url, {
-            headers: { "user-agent": "Myrtle media mirror" },
-          });
-          if (!res.ok) throw new Error(`${res.status}`);
-          const type = res.headers.get("content-type") ?? "";
-          if (!/audio|octet-stream/.test(type))
-            throw new Error(`not audio (${type})`);
-          await bucket.put(keyFor(url), Buffer.from(await res.arrayBuffer()), {
-            "content-type": "audio/mpeg",
-            "cache-control": "public, max-age=2592000",
-            "x-amz-meta-source": ascii(url),
-            "x-amz-meta-licence": ascii(note || "public domain"),
-          });
-          done++;
-          if (done % 50 === 0)
-            console.log(`  ${done} of ${todo.length} copied`);
-        } catch (e) {
-          failed++;
-          console.warn(`  skipped ${url}: ${e.message}`);
+    [...queues.values()].flatMap((queue) => {
+      const download = turns(2);
+      return Array.from({ length: 6 }, async () => {
+        for (let next = queue.shift(); next; next = queue.shift()) {
+          const [url, note] = next;
+          try {
+            const bytes = await download(() => fetchReading(url));
+            const { body, measured, made } = await encode(() => level(bytes));
+            await bucket.put(keyFor(url), body, {
+              "content-type": "audio/mpeg",
+              "cache-control": "public, max-age=2592000",
+              "x-amz-meta-source": ascii(url),
+              "x-amz-meta-licence": ascii(note || "public domain"),
+              "x-amz-meta-encoded": `mp3 ${TARGET.kbps} kbps mono ${TARGET.hz} Hz, ffmpeg libmp3lame`,
+              "x-amz-meta-loudness": `measured ${measured.input_i} LUFS ${measured.input_tp} dBTP, target ${TARGET.lufs} LUFS ${TARGET.peak} dBTP, made ${made.output_i} LUFS (ebur128, then loudnorm, ${made.normalization_type})`,
+            });
+            done++;
+            if (done % 50 === 0)
+              console.log(`  ${done} of ${todo.length} copied`);
+          } catch (e) {
+            failed++;
+            console.warn(`  skipped ${url}: ${e.message.slice(0, 300)}`);
+          }
         }
-      }
+      });
     }),
   );
   console.log(
     `media:mirror-readings: copied ${done}${failed ? `, ${failed} failed (run again to retry)` : ", nothing left to copy"}`,
   );
-  if (failed) process.exit(1);
+  const sizes = new Map();
+  await bucket.list("", sizes);
+  const gb = [...sizes.values()].reduce((a, b) => a + b, 0) / 1e9;
+  console.log(
+    `media:mirror-readings: the bucket holds ${sizes.size} files, ${gb.toFixed(2)} GB (kept under ${BUCKET_MAX_GB})`,
+  );
+  if (failed || gb > BUCKET_MAX_GB) process.exit(1);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
