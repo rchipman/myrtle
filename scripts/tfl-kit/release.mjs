@@ -112,14 +112,14 @@ function main(argv) {
   const heavy = ci ? null : heavyPath();
   if (!ci) {
     // Untracked files count too: one the steps import would pass here and fail in a checkout of the commit.
+    // Clear the stamp first: a dirty tree must not leave an older pass standing for this commit.
+    rmSync(stampFile, { force: true });
     const dirty = git("status", "--porcelain");
     if (dirty) {
       console.error("release: commit, stash or ignore your changes first; the stamp names a commit, so the tree must be that commit.");
       console.error(dirty.split("\n").slice(0, 10).map((l) => `  ${l}`).join("\n"));
       return FAIL;
     }
-    // A rerun that fails must not leave an older pass standing for the same commit.
-    rmSync(stampFile, { force: true });
     if (!heavy) console.log("release: no ~/Dev/studio/kit/heavy.mjs here, so the steps run without waiting for a turn.");
   }
   const sha = git("rev-parse", "HEAD");

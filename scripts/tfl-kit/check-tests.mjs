@@ -61,8 +61,9 @@ const BANDS = [
   [60, "acceptable"],
   [0, "below acceptable"],
 ];
-/** Rounding room on the coverage line, in points. */
-const SLACK = 0.1;
+/** Rounding room on the coverage line, in tenths of a point (compared as integers, never floats). */
+const SLACK_TENTHS = 1;
+const tenths = (x) => Math.round(x * 10);
 export const RUNNERS = ["vitest", "jest", "cargo"];
 
 /** Pure: which runner a repo uses. tests.json wins; then package.json, then Cargo.toml. */
@@ -143,7 +144,7 @@ export function judge({ exit, counts, failed, pct, mark, measured, e2eFailed = 0
   if (exit !== 0 && !failed.length) why.push(`the test run exited ${exit ?? "on a signal"} without naming a failed test`);
   if (e2eFailed) why.push("end-to-end tests");
   if (measured && pct == null) why.push("no coverage summary was written");
-  if (pct != null && mark != null && pct < mark - SLACK) why.push(`line coverage fell from ${mark}% to ${pct}%`);
+  if (pct != null && mark != null && tenths(pct) < tenths(mark) - SLACK_TENTHS) why.push(`line coverage fell from ${mark}% to ${pct}%`);
   return { code: why.length ? FAIL : PASS, why };
 }
 

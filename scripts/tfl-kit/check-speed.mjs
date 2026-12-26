@@ -59,6 +59,7 @@ import {
   mkdtempSync,
   readFileSync,
   rmSync,
+  statSync,
   writeFileSync,
 } from "node:fs";
 import { createServer, request } from "node:http";
@@ -110,6 +111,52 @@ if (!NODE && !existsSync(".next/BUILD_ID")) {
   process.exit(1);
 }
 
+
+// One check:speed at a time per port (status-page-speed-cold): a second run started beside the first
+// waits for it, where it used to fail on "port in use". The lock is a folder holding its owner's pid;
+// one whose owner is gone, or older than 20 minutes, is taken over. Released when this process exits.
+{
+  const lock = join(tmpdir(), `check-speed-${cfg.port}.lock`);
+  const alive = (pid) => {
+    try {
+      process.kill(pid, 0);
+      return true;
+    } catch (e) {
+      return e.code === "EPERM";
+    }
+  };
+  let told = false;
+  let held = false;
+  for (;;) {
+    try {
+      mkdirSync(lock);
+      writeFileSync(join(lock, "pid"), String(process.pid));
+      held = true;
+      break;
+    } catch (e) {
+      if (e.code !== "EEXIST") break; // can't lock: carry on, the port check still guards
+      let owner = 0;
+      let age = 0;
+      try {
+        age = Date.now() - statSync(lock).mtimeMs;
+        owner = Number(readFileSync(join(lock, "pid"), "utf8"));
+      } catch {}
+      // No pid yet (its owner died between mkdir and the write) is judged by age alone.
+      if ((owner && !alive(owner)) || age > (owner ? 20 * 60000 : 10_000)) rmSync(lock, { recursive: true, force: true });
+      else {
+        if (!told) console.log(`check:speed: another run holds port ${cfg.port}; waiting for it.`);
+        told = true;
+        await new Promise((r) => setTimeout(r, 1000));
+      }
+    }
+  }
+  // Release only a lock still ours: after 20 minutes another run may have taken it over.
+  process.on("exit", () => {
+    try {
+      if (held && readFileSync(join(lock, "pid"), "utf8") === String(process.pid)) rmSync(lock, { recursive: true, force: true });
+    } catch {}
+  });
+}
 
 // A server already on the port would answer for ours, warm and maybe another checkout's.
 await new Promise((resolve) => {
