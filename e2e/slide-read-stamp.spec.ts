@@ -108,6 +108,54 @@ for (const mode of ["explorer", "scholar"] as const) {
 }
 
 /**
+ * A question slide is read only once answered (question-slide-read-needs-
+ * answer, Rob: "Yes fix"): a Scholar reader who reads every other slide and
+ * leaves the questions on screen unanswered, then moves past them, earns no
+ * stamp; time on a question never counts.
+ */
+test("questions left unanswered earn no stamp, scholar, 1280", async ({
+  page,
+}) => {
+  test.setTimeout(240_000);
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await chooseMode(page, "scholar");
+  await page.goto(STOP);
+  await page.locator("[data-flow]").first().waitFor({ state: "attached" });
+  let skipped = 0;
+  for (let guard = 0; guard < 80; guard++) {
+    if (decodeURIComponent(new URL(page.url()).hash) === "#reflect") break;
+    const asking = page.locator(
+      "section[data-step]:is([id^=check-], #review):not([hidden])",
+    );
+    if (await asking.count()) {
+      // long on screen, never answered, then on to the next step
+      await page.clock.runFor(500);
+      await page.waitForTimeout(100);
+      await page.clock.runFor(13_000);
+      const next = await page.evaluate(() => {
+        const all = [...document.querySelectorAll("section[data-step]")];
+        const at = all.findIndex((s) => !s.hasAttribute("hidden"));
+        return all[at + 1]?.id;
+      });
+      skipped++;
+      await page.evaluate((id) => (location.hash = id), next);
+      await page.clock.runFor(300);
+      continue;
+    }
+    await page.clock.runFor(500);
+    await page.waitForTimeout(100);
+    await page.clock.runFor(13_000);
+    await page.keyboard.press("ArrowRight");
+    await page.clock.runFor(300);
+  }
+  expect(skipped).toBeGreaterThan(0);
+  await page.clock.runFor(1000);
+  expect(await stamped(page)).toBe(false);
+  await expect(page.locator("[data-slides-left]")).toContainText(/slides read/);
+});
+
+/**
  * A key idea's card waits for its pages the same way
  * (idea-card-needs-every-card-read, Rob: "same for the card on an idea
  * deck"): paged through at speed, the last page offers no Take the card and
