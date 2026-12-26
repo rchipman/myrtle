@@ -103,9 +103,6 @@ const LOAD = process.env.CHECK_SPEED_LOAD ? Number(process.env.CHECK_SPEED_LOAD)
 const BUSY = LOAD > cpus().length;
 // Busy: only the fixed 1800 ms line is judged, not a repo's own stricter limitMs.
 if (BUSY) limitMs = LINE_MS;
-const base = existsSync(BASELINE)
-  ? JSON.parse(readFileSync(BASELINE, "utf8"))
-  : {};
 if (!NODE && !existsSync(".next/BUILD_ID")) {
   console.error("check:speed needs a production build first (npm run build).");
   process.exit(1);
@@ -157,6 +154,11 @@ if (!NODE && !existsSync(".next/BUILD_ID")) {
     } catch {}
   });
 }
+
+// Read only once the lock is ours: a run that waited must see the baseline the one before it set (--update).
+const base = existsSync(BASELINE)
+  ? JSON.parse(readFileSync(BASELINE, "utf8"))
+  : {};
 
 // A server already on the port would answer for ours, warm and maybe another checkout's.
 await new Promise((resolve) => {
