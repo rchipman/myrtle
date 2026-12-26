@@ -260,7 +260,10 @@ export function LiftBook({
       window.matchMedia(`(max-width: ${SINGLE_BELOW - 1}px)`).matches;
     singleRef.current = one;
     setSingle(one);
-    const straight = !reduce() && isPhoneLift();
+    // not reduce(): a book opened by its hash is still set down as a phone's
+    const straight =
+      isPhoneLift() &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setPhone(straight);
     const to = one
       ? Math.min(last, openPage ?? Math.max(0, openAt * 2))
