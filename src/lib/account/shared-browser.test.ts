@@ -2,7 +2,8 @@
  * One browser, more than one account (accounts-review-fixes): what sync.ts
  * and client.ts do with this browser's progress when an account is deleted
  * and made again, and when two readers take turns. The real modules run
- * against the real migrations (the stand-in, as in sync-sql.test.ts); only
+ * against the real migrations (the stand-in, as in sync-sql.test.ts), sign-in
+ * open to all and then invite-only (account-invite-codes); only
  * supabase-js, the switch and the browser's own objects are stood in.
  */
 import { randomUUID } from "node:crypto";
@@ -23,8 +24,16 @@ let data: Map<string, string>;
 let session: { user: { id: string; email?: string } } | null;
 /** The most characters the browser stores; a write past it is refused. */
 let room = Infinity;
+/** Sign-in open to every reader, or (false) only with an invite code. */
+let open = true;
+/** The address this page is on. */
+let href = "https://myrtle.test/journey/settings";
+/** Whether the invite questions, which go by fetch, get an answer. */
+let reachable = true;
+const asked: string[] = [];
 
 async function rpc(name: string, args: Record<string, unknown> = {}) {
+  asked.push(name);
   const who = session?.user.id;
   const names = Object.keys(args);
   try {
@@ -62,6 +71,9 @@ vi.mock("@supabase/supabase-js", () => ({
 vi.mock("./flag", async (original) => ({
   ...(await original<typeof import("./flag")>()),
   ACCOUNTS: { url: "https://standin.test", key: "standin", open: true },
+  get accountsOpen() {
+    return open;
+  },
 }));
 
 /** A page just opened in this browser: every module afresh. */
@@ -116,6 +128,10 @@ beforeEach(() => {
   data = new Map();
   session = null;
   room = Infinity;
+  open = true;
+  reachable = true;
+  href = "https://myrtle.test/journey/settings";
+  asked.length = 0;
   const size = () =>
     [...data].reduce((n, [k, v]) => n + k.length + v.length, 0);
   vi.stubGlobal("localStorage", {
@@ -134,12 +150,27 @@ beforeEach(() => {
   });
   vi.stubGlobal("window", {
     localStorage,
+    get location() {
+      return { href };
+    },
     dispatchEvent: () => true,
     addEventListener: () => {},
     removeEventListener: () => {},
   });
   vi.stubGlobal("document", { documentElement: { dataset: {} } });
   vi.stubGlobal("navigator", { onLine: true });
+  vi.stubGlobal("history", {
+    state: null,
+    replaceState: (_: unknown, __: string, to: URL) => void (href = to.href),
+  });
+  vi.stubGlobal("fetch", async (url: string, init: { body: string }) => {
+    if (!reachable) throw new TypeError("Failed to fetch");
+    const r = await rpc(
+      url.split("/").pop()!,
+      JSON.parse(init.body) as Record<string, unknown>,
+    );
+    return { ok: !r.error, status: 200, json: async () => r.data };
+  });
   vi.stubGlobal(
     "StorageEvent",
     class {
@@ -322,5 +353,77 @@ describe("two readers taking turns", () => {
     room = Infinity;
     expect(texts(await syncedPage())).toEqual(["A's"]);
     expect(await inAccount()).toEqual(["A's"]);
+  });
+});
+
+describe("while sign-in is invite-only", () => {
+  /** A new code with room for `uses` accounts. */
+  async function invite(uses: number) {
+    const r = await db.query<{ code: string }>(
+      "select public.make_invite('test', $1, 30) as code",
+      [uses],
+    );
+    return r.rows[0].code;
+  }
+  const keep = (code: string, status = "open") =>
+    data.set("myrtle-invite", JSON.stringify({ code, status }));
+  const progressAsked = () => asked.filter((n) => n.endsWith("_progress"));
+
+  beforeEach(() => {
+    open = false;
+  });
+
+  it("syncs an account that claims a place, asking once a page", async () => {
+    keep(await invite(1));
+    await newAccount("a@example.com");
+    const p = await syncedPage();
+    await p.syncNow();
+    expect(asked.filter((n) => n === "claim_invite")).toHaveLength(1);
+  });
+
+  it("signs out an account without one, however the sync was asked for", async () => {
+    const code = await invite(1);
+    keep(code);
+    const a = await newAccount("a@example.com");
+    const p = await syncedPage();
+    // The same page, another account: the first one's place isn't theirs.
+    await newAccount("b@example.com");
+    asked.length = 0;
+    expect(await p.syncNow()).toEqual({ state: "off" });
+    expect(session).toBeNull();
+    expect(progressAsked()).toEqual([]);
+    expect(JSON.parse(data.get("myrtle-invite")!)).toMatchObject({
+      code,
+      status: "used-up",
+    });
+    // The first reader's account still signs in on a browser with no code.
+    data = new Map();
+    session = a;
+    await syncedPage();
+  });
+
+  it("waits, signed in, until the service can be asked", async () => {
+    keep(await invite(1));
+    await newAccount("a@example.com");
+    reachable = false;
+    const p = await page();
+    expect(await p.syncNow()).toMatchObject({ state: "refused" });
+    expect(session).not.toBeNull();
+    expect(progressAsked()).toEqual([]);
+    reachable = true;
+    expect(await p.syncNow()).toMatchObject({ state: "saved" });
+  });
+
+  it("checks a link just opened before it claims the code kept here", async () => {
+    keep("DEADC0DE", "unknown");
+    const code = await invite(1);
+    href += `?invite=${code}`;
+    await newAccount("a@example.com");
+    await syncedPage();
+    expect(href).not.toContain("invite");
+    expect(JSON.parse(data.get("myrtle-invite")!)).toMatchObject({
+      code,
+      status: "open",
+    });
   });
 });

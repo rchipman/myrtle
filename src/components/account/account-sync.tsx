@@ -8,8 +8,8 @@
  */
 import { useEffect } from "react";
 import { SESSION_KEY } from "@/lib/account/client";
-import { accountsOn, accountsOpen } from "@/lib/account/flag";
-import { inviteLetsIn, takeInviteFromUrl } from "@/lib/account/invite";
+import { accountsOn } from "@/lib/account/flag";
+import { takeInviteFromUrl } from "@/lib/account/invite";
 
 function signedInHere(): boolean {
   try {
@@ -31,25 +31,13 @@ export function AccountSync() {
     const start = () => {
       if (started) return;
       started = true;
-      void (async () => {
-        // Invite-only: the account must hold an invite before it syncs; one
-        // that can't claim a place is signed out here (account-invite-codes).
-        if (!accountsOpen) {
-          const sb = await import("@/lib/account/client").then((m) =>
-            m.supabase(),
-          );
-          const { data } = await sb.auth.getSession();
-          if (
-            data.session &&
-            !(await inviteLetsIn(data.session.access_token))
-          ) {
-            await sb.auth.signOut({ scope: "local" });
-            return;
-          }
-        }
-        const m = await import("@/lib/account/sync");
-        if (live) stop = m.startSync();
-      })().catch(() => undefined);
+      // While sign-in is invite-only each sync first asks whether the account
+      // holds an invite, and signs out one that doesn't (account-invite-codes).
+      void import("@/lib/account/sync")
+        .then((m) => {
+          if (live) stop = m.startSync();
+        })
+        .catch(() => undefined);
     };
     // Signed in from another tab (an email link opened there): start here too.
     const onStorage = (e: StorageEvent) => {

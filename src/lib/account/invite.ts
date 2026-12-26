@@ -135,19 +135,30 @@ async function rpc(fn: string, body: object, token?: string) {
   return STATUSES.includes(v as InviteStatus) ? (v as InviteStatus) : null;
 }
 
+let taking: Promise<boolean> | null = null;
+
 /**
  * A /join link's code, taken from the address on any page: checked, kept,
  * and taken out of the address once the service has answered. Unreachable,
- * it stays there, so opening the page again tries again.
+ * it stays there, so opening the page again tries again. False while a code
+ * still waits in the address; two callers at once share one question.
  */
-export async function takeInviteFromUrl(): Promise<void> {
-  if (!ACCOUNTS || accountsOpen) return;
+export function takeInviteFromUrl(): Promise<boolean> {
+  if (!ACCOUNTS || accountsOpen) return Promise.resolve(true);
   const raw = new URL(window.location.href).searchParams.get(INVITE_PARAM);
-  if (raw === null) return;
-  if ((await tryInviteCode(raw)) === null) return;
-  const url = new URL(window.location.href);
-  url.searchParams.delete(INVITE_PARAM);
-  history.replaceState(history.state, "", url);
+  if (raw === null) return Promise.resolve(true);
+  taking ??= tryInviteCode(raw)
+    .then((status) => {
+      if (status === null) return false;
+      const url = new URL(window.location.href);
+      url.searchParams.delete(INVITE_PARAM);
+      history.replaceState(history.state, "", url);
+      return true;
+    })
+    .finally(() => {
+      taking = null;
+    });
+  return taking;
 }
 
 /**
@@ -178,26 +189,36 @@ export function signInToCheck() {
   if (kept) writeInvite({ ...kept, returning: true });
 }
 
+/** The account this page has seen hold an invite, so it is asked once. */
+let letIn: string | null = null;
+
 /**
- * Whether this signed-in account may use sync while sign-in is
- * invite-only: its account claims the invite kept here (claim_invite counts
- * one place, once per account), or already holds one. An account with
- * neither is signed out on this browser, and the Account section says why.
- * Open to all, or with the service unreachable, it may.
+ * Whether this signed-in account may sync while sign-in is invite-only,
+ * asked by every sync before it reads or writes (sync.ts): the account
+ * claims the invite kept here (claim_invite counts one place, once per
+ * account), or already holds one. "out", it holds neither, and the Account
+ * section says why. "unknown", the service couldn't be asked: nothing syncs
+ * and nobody is signed out until it can. Open to all, everyone is in.
  */
-export async function inviteLetsIn(token: string): Promise<boolean> {
-  if (accountsOpen) return true;
+export async function inviteLetsIn(
+  account: string,
+  token: string,
+): Promise<"in" | "out" | "unknown"> {
+  if (accountsOpen || letIn === account) return "in";
+  // A link just opened here is checked first, so its code is the one claimed.
+  if (!(await takeInviteFromUrl())) return "unknown";
   const kept = readInvite();
   const status = await rpc(
     "claim_invite",
     { code: kept?.code ?? "" },
     token,
-  ).catch(() => "unreachable" as const);
-  if (status === "unreachable") return true;
+  ).catch(() => null);
+  if (status === null) return "unknown";
   if (status === "open") {
-    if (kept) writeInvite({ code: kept.code, status: "open" });
-    return true;
+    letIn = account;
+    if (kept) writeInvite({ code: kept.code, status });
+    return "in";
   }
-  writeInvite({ code: kept?.code ?? "", status: status ?? "unknown" });
-  return false;
+  writeInvite({ code: kept?.code ?? "", status });
+  return "out";
 }

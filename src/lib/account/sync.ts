@@ -34,6 +34,7 @@ import {
 import { applyPreference, THEME_STORAGE_KEY } from "@/lib/theme";
 import { TRANSLATION_STORAGE_KEY } from "@/lib/translation";
 import { supabase } from "./client";
+import { inviteLetsIn } from "./invite";
 import {
   canonical,
   joinJournal,
@@ -236,6 +237,15 @@ async function syncOnce(): Promise<void> {
     epoch === began &&
     (await sb.auth.getSession()).data.session?.user.id === me;
   setStatus({ state: "syncing" });
+  // While sign-in is invite-only, an account without an invite never syncs,
+  // whichever way the sync was asked for; it is signed out here.
+  const invited = await inviteLetsIn(me, s.session.access_token);
+  if (!(await same())) return;
+  if (invited === "unknown") return failed("invite not checked");
+  if (invited === "out") {
+    await sb.auth.signOut({ scope: "local" });
+    return setStatus({ state: "off" });
+  }
   for (let attempt = 0; attempt < 4; attempt++) {
     const pulled = await sb.rpc("pull_progress");
     if (!(await same())) return;
