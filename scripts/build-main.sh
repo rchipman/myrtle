@@ -9,8 +9,8 @@ set -e
 node scripts/content/lastmod.mjs
 git add data/lastmod.json data/published.json
 if ! git diff --cached --quiet -- data/lastmod.json data/published.json; then
-  # The commit-msg check wants a docs line: atlas-data.md names these files.
-  git commit --quiet -m "Content dates refreshed for the release (data/lastmod.json, data/published.json, build:main)" -m "docs: no change, the dates are data; atlas-data.md already says how they are made" -- data/lastmod.json data/published.json
+  # The commit-msg check wants a docs line: atlas-data.md covers all of data/.
+  git commit --quiet -m "Content dates refreshed for the release (data/lastmod.json, data/published.json, build:main)" -m "docs: no change, only regenerated dates; scripts/content/lastmod.mjs says how they are made" -- data/lastmod.json data/published.json
 fi
 sha=$(git rev-parse HEAD)
 # The status must move with each release: mark what shipped, list what's next
