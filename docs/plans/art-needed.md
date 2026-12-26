@@ -1010,7 +1010,7 @@ Slots in content/deep-dives/abraham.json, shown as hatched placeholders until fi
 
 ## Idea deck pages with no outside picture (idea-pictures-ws-b, 2026-12-26)
 
-Whole Story books B, so far Job, Amos and Isaiah (Psalms, Deuteronomy and Nehemiah follow): each deck page below had no openly licensed Commons picture that fits (searched by scene, a nearby moment, the place, then the object). The slot's own brief in content/art/ideas.json says the same; a Myrtle scene fills it. Six Isaiah pages Commons refused to search and three whose files it refused to send are not misses and are not listed. Picks held back because they would change a narrated path are in the data root, sweep/idea-deck-pictures/held.
+Whole Story books B (Job, Amos, Isaiah, Psalms, Deuteronomy and Nehemiah): each deck page below had no openly licensed Commons picture that fits (searched by scene, a nearby moment, the place, then the object). The slot's own brief in content/art/ideas.json says the same; a Myrtle scene fills it. Six Isaiah pages Commons refused to search and a few pages in these books whose files it refused to send are not misses and are not listed. Picks held back because they would change a narrated path are in the data root, sweep/idea-deck-pictures/held.
 
 | Idea | Moment wanted |
 | --- | --- |
@@ -1069,3 +1069,58 @@ Whole Story books B, so far Job, Amos and Isaiah (Psalms, Deuteronomy and Nehemi
 | isaiah/new-heavens-new-earth | An old man in a vineyard he planted, children playing nearby |
 | isaiah/new-heavens-new-earth | A wolf and a lamb eating together in a field |
 | isaiah/the-year-of-the-lords-favor | A man treading grapes alone in a winepress, red juice only |
+| psalms/the-gateway | Kings of the nations plotting at a long table, while far above them the sky is calm |
+| psalms/a-psalm-of-david | A Hebrew scroll of the Psalms, the small heading lines above each psalm picked out in the lamplight |
+| psalms/a-psalm-of-david | A temple choir: Levites with lyres and cymbals, a leader raising his hand |
+| psalms/a-psalm-of-david | A singer stopping mid-song, harp strings still ringing, as if the word Selah were a breath |
+| psalms/a-psalm-of-david | Two old Bibles side by side, Hebrew and Greek, open at different psalm numbers |
+| psalms/five-books-of-praise | A ruined royal palace in Jerusalem, a broken crown on the steps |
+| psalms/five-books-of-praise | Moses, old, on a hill at dusk, looking out over the wilderness |
+| psalms/how-long-o-lord | A woman kneeling in the dark who looks up as the first gray light comes through a window |
+| psalms/the-lord-is-my-shepherd | A traveler resting under a rock overhang while a storm passes, a bird sheltering under the same rock |
+| psalms/god-is-our-refuge | A quiet stream flowing through Jerusalem while armies gather outside the walls |
+| psalms/god-is-our-refuge | Broken spears and burned chariots in a field, the battle over |
+| psalms/until-i-entered-the-sanctuary | Well-fed proud men walking on ice that is starting to crack |
+| psalms/until-i-entered-the-sanctuary | The man inside the temple court, quiet, a hand holding his |
+| psalms/tell-the-next-generation | The Israelites crossing the sea on dry ground, walls of water on each side |
+| psalms/tell-the-next-generation | Exiles in a strange land looking west toward home |
+| psalms/create-in-me-a-clean-heart | A man walking out into sunlight, his shoulders lifted |
+| psalms/songs-of-ascents | Brothers sitting together at a meal at the end of the journey |
+| psalms/the-stone-the-builders-rejected | Builders tossing aside a stone that will become the cornerstone |
+| psalms/the-stone-the-builders-rejected | Apostles preaching in the temple courts, a scroll of Psalms open |
+| psalms/by-the-rivers-of-babylon | A woman at prayer, her fists unclenching as she hands her anger to God |
+| psalms/a-lamp-to-my-feet | The 22 letters of the Hebrew alphabet laid out like steps |
+| psalms/a-lamp-to-my-feet | A man mocked by rich officials, quietly reading a scroll |
+| psalms/forsaken-and-pierced | A crowd from every nation bowing in worship |
+| psalms/forsaken-and-pierced | Soldiers casting lots for a robe, seen from behind |
+| deuteronomy/eleven-days-forty-years | A desert track winding from a mountain toward distant green hills |
+| deuteronomy/open-your-hand | A farmer sharing grain with a poor man at his door |
+| deuteronomy/open-your-hand | A freed servant leaving with sheep, grain and wine |
+| deuteronomy/a-king-with-a-scroll | Rows of war horses and chariots beside heaps of gold |
+| deuteronomy/a-king-with-a-scroll | A king writing on a scroll while priests look on |
+| deuteronomy/a-wandering-aramean | A harvest meal shared with Levites, widows and foreigners |
+| deuteronomy/choose-life | Exiles returning home along a road toward distant hills |
+| nehemiah/the-wall-is-broken-down | Nehemiah sitting on the ground, weeping and fasting, then praying with his hands raised |
+| nehemiah/the-wall-is-broken-down | Nehemiah praying with the old promise to Moses in mind: scattered if unfaithful, gathered home if they return |
+| nehemiah/a-sword-at-their-side | Half the men building and half on guard, with a trumpeter at Nehemiah's side |
+| nehemiah/fifty-two-days | Nehemiah turning away messengers four times: “I am doing a great work.” |
+| nehemiah/fifty-two-days | Nehemiah refusing to hide in the temple while Shemaiah urges him to run |
+| nehemiah/the-outcry-of-the-poor | Poor families crying out about mortgaged fields, empty grain jars and daughters sold into slavery |
+| nehemiah/the-outcry-of-the-poor | Nehemiah facing the nobles and officials, who stand silent |
+| nehemiah/the-outcry-of-the-poor | Nehemiah shaking out the folds of his robe before the priests, the assembly answering “Amen.” |
+| nehemiah/the-outcry-of-the-poor | Nehemiah's table with 150 guests, paid for from his own pocket and not from the people's taxes |
+| nehemiah/the-joy-of-the-lord | The people standing, lifting their hands and answering “Amen, Amen,” then bowing with their faces to the ground |
+| nehemiah/the-joy-of-the-lord | People weeping while Nehemiah tells them to eat rich food, drink sweet wine and share with those who have nothing |
+| nehemiah/a-forgiving-god | The Levites on the steps, leading the long prayer |
+| nehemiah/a-forgiving-god | Israel's story in a row: Abraham, the Red Sea, Sinai, manna in the wilderness and the land |
+| nehemiah/two-great-choirs | One family in ten drawing lots to move into the nearly empty holy city |
+| nehemiah/two-great-choirs | The two choirs meeting at the house of God from opposite directions, Ezra leading one and Nehemiah following the other |
+| nehemiah/two-great-choirs | Great sacrifices, with women and children rejoicing so loudly that the sound carries far away |
+| nehemiah/nehemiah-comes-back | A large temple storeroom meant for grain, incense and tithes, now filled with Tobiah's furniture |
+| nehemiah/nehemiah-comes-back | Nehemiah throwing Tobiah's goods out of the room, while unpaid Levites head home to their fields |
+| nehemiah/nehemiah-comes-back | Nehemiah alone, praying “Remember me, O my God.” |
+| nehemiah/the-language-of-judah | A mother from Ashdod calling to her child in her own tongue, while Nehemiah looks on |
+| nehemiah/the-language-of-judah | Nehemiah rebuking men in the street, a hard and painful scene |
+| nehemiah/the-language-of-judah | The high priest's grandson, married to Sanballat's daughter, being driven away from the temple |
+| nehemiah/the-language-of-judah | Nehemiah closing the book with a prayer, the women and children unnamed behind him |
+| isaiah/light-to-the-nations | Paul and Barnabas speaking to a crowd in a city square |

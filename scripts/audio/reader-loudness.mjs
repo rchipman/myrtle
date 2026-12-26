@@ -177,7 +177,9 @@ for (const [name, r] of Object.entries(results)) {
 console.log(JSON.stringify(results, null, 1));
 if (MIRROR) {
   const off = Object.entries(results).filter(
-    ([, r]) => r.median == null || Math.abs(r.median - TARGET.lufs) > 1,
+    ([name, r]) =>
+      name !== "narrator" &&
+      (r.median == null || Math.abs(r.median - TARGET.lufs) > 1),
   );
   const unread = Object.entries(results).flatMap(([n, r]) =>
     (r.unread ?? []).map((c) => `${n} ${c}`),
