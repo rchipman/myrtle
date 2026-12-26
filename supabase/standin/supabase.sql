@@ -24,6 +24,9 @@ create table auth.sessions (
   user_id uuid not null references auth.users (id) on delete cascade,
   updated_at timestamptz
 );
+-- Supabase's own index (sessions_user_id_idx): without it Delete my account's
+-- cascade scans every session and check:db fails.
+create index sessions_user_id_idx on auth.sessions (user_id);
 create function auth.uid() returns uuid language sql stable as $$
   select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid
 $$;

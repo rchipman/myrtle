@@ -55,7 +55,7 @@
   ],
   "seed": {
     "readers": 10000,
-    "sql": "insert into auth.users (id) select gen_random_uuid() from generate_series(1, $1); insert into public.progress (id, rev, doc, settings, bytes) select id, 1, jsonb_build_object('v', 2, 'reads', (select jsonb_agg(jsonb_build_object('id', md5(id::text || g), 'seq', g, 'idea', 'idea-' || g, 'book', 'genesis', 'at', 1790000000000 + g, 'day', '2026-11-04')) from generate_series(1, 40) g)), '{}'::jsonb, 4000 from auth.users"
+    "sql": "insert into auth.users (id) select gen_random_uuid() from generate_series(1, $1); insert into auth.sessions (user_id, updated_at) select id, now() from auth.users; insert into public.progress (id, rev, doc, settings, bytes) select id, 1, jsonb_build_object('v', 2, 'reads', (select jsonb_agg(jsonb_build_object('id', md5(id::text || g), 'seq', g, 'idea', 'idea-' || g, 'book', 'genesis', 'at', 1790000000000 + g, 'day', '2026-11-04')) from generate_series(1, 40) g)), '{}'::jsonb, 4000 from auth.users"
   },
   "queries": {
     "load my progress": "select public.pull_progress()",
