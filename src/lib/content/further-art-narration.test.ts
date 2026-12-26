@@ -45,6 +45,10 @@ const DESCRIBED_PATHS = [
   // topic-paths-pictures-exodus-a and -b
   "the-exodus",
 ];
+/** Fewer Go further pictures than this on a path and the checks below
+ * would pass on almost nothing. */
+const FLOOR = (path: string) => (path === "whole-story" ? 90 : 4);
+
 /** Paths whose older picture parts (narration-picture-both-views) carry no
  * claims entry, so whether each says its maker's note is unknown: the
  * maker-note check skips them (entity-paths-pictures-described wrote the
@@ -163,7 +167,10 @@ describe.each(DESCRIBED_PATHS)(
           });
         });
       expect(gaps).toEqual([]);
-      expect(n).toBeGreaterThan(PATH === "whole-story" ? 100 : 5);
+      // a floor, so the check never passes on no pictures (95 on the Whole
+      // Story and 5 on Bethel since further-picture-by-verses dropped the
+      // chapter pictures from outside the verses read)
+      expect(n).toBeGreaterThan(FLOOR(PATH));
     });
 
     it("leaves them out with Asides off or Pictures described off", () => {
@@ -184,7 +191,7 @@ describe.each(DESCRIBED_PATHS)(
         }
       expect(heard).toEqual([]);
       // with no Go further picture clips this would pass on nothing
-      expect(n).toBeGreaterThan(PATH === "whole-story" ? 100 : 5);
+      expect(n).toBeGreaterThan(FLOOR(PATH));
     });
 
     it.skipIf(NOTES_UNKNOWN.includes(PATH))(

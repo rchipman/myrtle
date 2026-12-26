@@ -8,6 +8,8 @@ import { scriptFor } from "./path-scripts";
 import { ideaBackdrop, stopPictures } from "./slide-pictures";
 import { visibleFacts } from "./site-content";
 import { workOf } from "@/lib/picture-work";
+import { parseRef } from "@/lib/bible/reference";
+import { ideaPageArt } from "@/lib/idea-art";
 
 /**
  * go-further-no-repeat-pictures (Rob, 2026-12-23: "make sure no images
@@ -97,5 +99,63 @@ describe("a Whole Story stop shows each picture once", () => {
     );
     // the open sheet sets at most two pictures between its sections
     for (const imgs of further) expect(imgs.length).toBeLessThanOrEqual(2);
+  });
+});
+
+/**
+ * further-picture-by-verses (from idea-212): a Go further's chapter picture
+ * shows the passage read, not the chapter before it. Abraham's call reads
+ * Gen 11:27-12:9 and showed Bruegel's Tower of Babel (Gen 11:1-9). A chapter
+ * picture shows only where the verses it shows (its `verses`) meet a passage
+ * the idea sends the reader to, or, with none, where a passage starts its
+ * chapter; the idea's own art is its own. Read straight from content/.
+ */
+const chapterPictures = new Map(
+  Object.entries(
+    (
+      JSON.parse(readFileSync("content/art/chapters.json", "utf8")) as {
+        chapters: Record<string, { src: string; verses?: [number, number] }>;
+      }
+    ).chapters,
+  ).map(([chapter, img]) => [img.src, { chapter, verses: img.verses }]),
+);
+
+describe("a Whole Story Go further's chapter picture is from the verses read", () => {
+  it("abrahams-call shows no Babel", () => {
+    const found = findSession("abrahams-call")!;
+    const { further } = stopPictures(found.session, scriptFor(found));
+    expect(further.flat().map((img) => img.src)).not.toContain(
+      "/art/ideas/genesis/bruegel-babel.webp",
+    );
+  });
+
+  it.each(stops)("%s", (id) => {
+    const found = findSession(id)!;
+    const { session } = found;
+    const { further } = stopPictures(session, scriptFor(found));
+    const outside = session.ideaViews.flatMap((k, i) => {
+      const own = new Set(
+        ideaPageArt(k.book, k.id).flatMap((s) =>
+          s.image ? [s.image.src] : [],
+        ),
+      );
+      const ranges = k.whereToRead.flatMap(
+        (ref) => parseRef(ref)?.ranges ?? [],
+      );
+      return (further[i] ?? []).flatMap((img) => {
+        const pic = chapterPictures.get(img.src);
+        if (!pic || own.has(img.src)) return [];
+        const read = ranges.some((r) => {
+          if (`${r.start.book} ${r.start.chapter}` !== pic.chapter)
+            return false;
+          if (!pic.verses) return r.start.verse === 1;
+          const last =
+            r.end.chapter === r.start.chapter ? r.end.verse : Infinity;
+          return pic.verses[0] <= last && pic.verses[1] >= r.start.verse;
+        });
+        return read ? [] : [`${k.id}: ${pic.chapter} (${img.src})`];
+      });
+    });
+    expect(outside).toEqual([]);
   });
 });

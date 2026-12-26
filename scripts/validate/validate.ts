@@ -407,6 +407,14 @@ export function validate(
     else if (Number(n) > info.chapters)
       err(a.file, a.chapter, `${info.name} has ${info.chapters} chapters`);
     const at = `chapters.${a.chapter}`;
+    // the verses its scene shows (further-picture-by-verses) are in the chapter
+    const shows = a.image.verses;
+    if (info && shows && !isValidRef(`${a.chapter}:${shows[1]}`))
+      err(
+        a.file,
+        `${at}.verses`,
+        `${a.chapter} has no verse ${shows[1]} (verses: [first, last] of the scene)`,
+      );
     if (!fileExists(a.image.src))
       err(
         a.file,

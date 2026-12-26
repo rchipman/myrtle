@@ -50,6 +50,7 @@ import {
   CardArtManifest,
   BookArtManifest,
   ChapterArtManifest,
+  type ChapterArtImage,
   IdeaArtManifest,
   type BookArtImage,
   type CardTile,
@@ -110,7 +111,7 @@ export type Content = {
   cardArt: Located<{ key: string; tiles: CardTile[] }>[];
   /** Pictures for opened books, one entry per book (content/art/books.json). */
   bookArt: Located<{ book: string; slots: BookArtManifest["books"][string] }>[];
-  chapterArt: Located<{ chapter: string; image: BookArtImage }>[];
+  chapterArt: Located<{ chapter: string; image: ChapterArtImage }>[];
   ideaArt: Located<{
     idea: string;
     slots: { brief: string; image?: BookArtImage }[];

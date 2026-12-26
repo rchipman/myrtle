@@ -34,7 +34,11 @@ The main shapes:
 - `content/journey/stations.json` and `awards.json`: the rules the progress
   store is read against (see `progress-store.md`).
 - `content/art/*.json`: manifests of pictures (portraits, scenes, card tiles,
-  book, chapter and idea art).
+  book, chapter and idea art). A chapter picture may carry `verses`, the
+  `[first, last]` verses of the chapter its scene shows: a passage read is
+  given the picture of the chapter it starts in only where their verses
+  meet, and one with no `verses` only where the passage starts the chapter
+  (passageChapterArt in `src/lib/chapter-art.ts`).
 - `content/sources.json` and `content/sources/*.json`: every source, merged
   into one list. A claim or stat names a source by id, and the id must exist.
 - `content/event-sheets/<event id>.json`: a world event's one sheet

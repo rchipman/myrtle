@@ -14,7 +14,7 @@
 import "server-only";
 import { isValidRef, parseRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
-import { chapterArt } from "@/lib/chapter-art";
+import { chapterArt, passageChapterArt } from "@/lib/chapter-art";
 import { ideaPictures } from "@/lib/idea-art";
 import { assignCardImages, readAlongCards } from "@/lib/idea-cards";
 import { pictureKeys } from "@/lib/picture-work";
@@ -181,7 +181,7 @@ export function stopPictures(
       ),
       ...k.whereToRead.flatMap((ref) =>
         (parseRef(ref)?.ranges ?? []).flatMap((r) => {
-          const img = chapterArt(r.start.book, r.start.chapter);
+          const img = passageChapterArt(r);
           return img ? [img] : [];
         }),
       ),

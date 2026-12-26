@@ -1,7 +1,7 @@
 import manifest from "../../content/art/ideas.json";
 import { bookArt, type ArtSlot } from "./book-art";
 import { parseRef } from "./bible/reference";
-import { chapterArt } from "./chapter-art";
+import { passageChapterArt } from "./chapter-art";
 import { IdeaArtManifest } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
 
@@ -25,7 +25,8 @@ export function ideaPageArt(book: string, idea: string): ArtSlot[] {
 /**
  * An idea's pictures, never none (Rob, 2026-12-13: an idea with no art of
  * its own opened on a bare page): its own, else the outside picture of a
- * chapter in its own book that it sends the reader to (another book's can
+ * chapter in its own book that it sends the reader to from the chapter's
+ * start (passageChapterArt: no Babel for Gen 11:27; another book's can
  * miss the point: Gal 4's is Hagar), else its book's opening picture.
  */
 export function ideaPictures(
@@ -43,7 +44,7 @@ export function ideaPictures(
       const key = `${r.start.book} ${r.start.chapter}`;
       if (r.start.book !== osis || seen.has(key)) continue;
       seen.add(key);
-      const image = chapterArt(r.start.book, r.start.chapter);
+      const image = passageChapterArt(r);
       if (image) chapters.push({ brief: key, image });
     }
   }

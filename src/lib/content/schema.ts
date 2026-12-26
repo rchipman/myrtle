@@ -1900,6 +1900,20 @@ export const BookArtManifest = z.object({
 export type BookArtManifest = z.infer<typeof BookArtManifest>;
 
 /**
+ * A chapter's picture, with the verses of the chapter its scene shows
+ * (further-picture-by-verses): `[first, last]`, so a passage read from
+ * later in the chapter doesn't take it (no Babel, Gen 11:1-9, for Abram's
+ * call at 11:27). Left out, it stands for the chapter from its start.
+ */
+export const ChapterArtImage = BookArtImage.extend({
+  verses: z
+    .tuple([z.number().int().positive(), z.number().int().positive()])
+    .refine(([a, b]) => a <= b, "first verse after last")
+    .optional(),
+});
+export type ChapterArtImage = z.infer<typeof ChapterArtImage>;
+
+/**
  * An outside picture for one chapter of the Bible (content/art/chapters.json):
  * a public-domain painting, a photo of a statue or a manuscript, shown in the
  * reader's side panel when Myrtle has no painted scene for the chapter, and
@@ -1911,7 +1925,7 @@ export const ChapterArtManifest = z.object({
     z
       .string()
       .regex(/^[1-3]?[A-Z][A-Za-z]+ [1-9][0-9]*$/, 'a chapter, like "Gen 22"'),
-    BookArtImage,
+    ChapterArtImage,
   ),
 });
 export type ChapterArtManifest = z.infer<typeof ChapterArtManifest>;
