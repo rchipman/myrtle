@@ -836,7 +836,7 @@ Not fetched, 3 chapters: Isa 31 (an Amarna chariot relief), Isa 43 (a flash floo
 
 ## Idea deck pages with no outside picture (idea-pictures-ws-a, 2026-12-26)
 
-Whole Story books A (Mark, Acts, John, Jonah, Joshua, Judges, Esther, Malachi, Daniel): each deck page below had no openly licensed Commons picture that fits (searched by scene, a nearby moment, the place, then the object). The slot's own brief in content/art/ideas.json says the same; a Myrtle scene fills it. Ruth's pages and the rest of John's were throttled by Commons, not searched, so they are not listed here. Picks found but held back (they would change a narrated path's pictures) are in the data root, sweep/idea-deck-pictures/held, not here.
+Whole Story books A (Mark, Acts, John, Ruth, Jonah, Joshua, Judges, Esther, Malachi, Daniel): each deck page below had no openly licensed Commons picture that fits (searched by scene, a nearby moment, the place, then the object). The slot's own brief in content/art/ideas.json says the same; a Myrtle scene fills it. Picks found but held back (they would change a narrated path's pictures) are in the data root, sweep/idea-deck-pictures/held, not here.
 
 | Idea | Moment wanted |
 | --- | --- |
@@ -846,9 +846,26 @@ Whole Story books A (Mark, Acts, John, Jonah, Joshua, Judges, Esther, Malachi, D
 | acts/first-called-christians | Barnabas and Saul teaching a mixed crowd |
 | acts/first-called-christians | Gifts carried to Judea in a famine |
 | john/come-and-see | Jesus walking toward John at the Jordan, with a dove above him |
-| john/water-into-wine | Mary speaking to Jesus at the wedding, servants waiting nearby |
-| john/water-into-wine | The master of the banquet tasting the wine, the disciples looking on |
-| john/living-water | Water drawn up from a deep well in a bucket |
+| john/born-from-above | Wind blowing through trees and grasses on a hillside at night |
+| john/living-water | The woman hurrying into town, people coming out across the fields |
+| john/bread-of-life | A boy offering five barley loaves and two fish |
+| john/bread-of-life | Peter speaking to Jesus as other disciples walk away |
+| john/the-good-shepherd | A shepherd standing between his flock and a wolf |
+| john/the-way-the-truth-and-the-life | Thomas, puzzled, questioning Jesus at the table |
+| john/the-way-the-truth-and-the-life | A road winding toward a distant light at dawn |
+| john/the-way-the-truth-and-the-life | A dove above the disciples gathered in a quiet room |
+| john/it-is-finished | A soldier lifting a sponge on a hyssop stalk toward the cross |
+| ruth/where-you-go | The hills of Moab across the Jordan |
+| ruth/hesed | A gift given freely |
+| ruth/kinsman-redeemer | A widow and her husband's brother before the elders |
+| ruth/night-at-the-threshing-floor | Readers weighing a hard passage |
+| ruth/night-at-the-threshing-floor | Ruth leaving before dawn with the barley |
+| ruth/sandal-at-the-gate | An old custom, explained by the narrator |
+| ruth/a-son-for-naomi | The women of Bethlehem blessing Naomi |
+| ruth/a-son-for-naomi | Naomi's emptiness answered |
+| ruth/a-son-for-naomi | Full again |
+| ruth/line-to-david | Five women named in Matthew's genealogy |
+| ruth/line-to-david | Rabbis discussing the law |
 | joshua/strong-and-courageous | Joshua with an open scroll of the law, reading it by lamplight |
 | joshua/strong-and-courageous | Joshua giving orders to officers as the camp packs up for the crossing |
 | joshua/rahab-and-the-scarlet-cord | The spies hidden under stalks of flax on a flat roof while soldiers knock at the door below |
@@ -879,32 +896,22 @@ Whole Story books A (Mark, Acts, John, Jonah, Joshua, Judges, Esther, Malachi, D
 | judges/ehud-the-left-handed | Ehud blowing a ram's horn in the hill country of Ephraim, men gathering |
 | judges/ehud-the-left-handed | The fords of the Jordan held by Israelite men at sunset |
 | judges/deborah-and-barak | Iron chariots stuck in the mud beside a flooding stream, the Kishon, under rain. No bodies |
-| judges/deborah-and-barak | Jael standing at the door of her tent, inviting a weary man inside. No violence shown |
 | judges/the-song-of-deborah | Stars over the Kishon valley at night, the stream running high |
-| judges/the-fleece | A wet woolen fleece on a dry threshing floor at dawn, water wrung into a bowl |
-| judges/the-fleece | A dry fleece lying on ground covered in dew |
-| judges/the-fleece | Gideon looking out at the Midianite camp spread in the valley below |
 | judges/gideons-three-hundred | Clay jar shards and burnt-out torches on the ground at morning |
 | judges/the-lord-will-rule-over-you | Gideon in old age among his many sons |
 | judges/the-lord-will-rule-over-you | A gold ephod hanging in a dim room, people bowing before it |
 | judges/the-thornbush-king | A fortified tower on a hill, smoke rising from it, seen from a distance. No bodies |
-| judges/the-thornbush-king | A bramble bush on a dry hillside beside an olive, a fig and a vine |
 | judges/shibboleth | A man trying to say a word as guards listen closely |
 | judges/shibboleth | A row of simple tombs for the minor judges in green hill country |
 | judges/shibboleth | An ear of grain beside a flowing stream, both meanings of the word |
 | judges/a-nazirite-from-the-womb | A jar of wine set aside untouched beside a pair of shears that are never used |
 | judges/samson-and-delilah | Two great stone pillars in a Philistine temple, seen from below. No bodies |
-| judges/no-king-in-israel | A quiet town by springs at the foot of Mount Hermon |
 | judges/the-levite-and-his-concubine | A closed house door at night in a dark street. Nothing of the crime is shown |
-| judges/the-levite-and-his-concubine | The tribes gathered at Mizpah, standing as one in grief and anger |
 | esther/the-queen-who-said-no | Couriers setting out with the king's letters to every province, each in its own script and language |
 | esther/an-orphan-becomes-queen | The king's attendants gathering young women from the provinces into the harem at Susa under Hegai |
 | esther/an-orphan-becomes-queen | Hegai the eunuch favouring Esther and giving her seven maids and the best place in the harem |
 | esther/the-plot-at-the-gate | The royal scribes writing Mordecai's deed into the Book of the Chronicles, with no reward recorded |
 | esther/the-lot-is-cast | Haman casting the pur, the lot, before the king's officials to choose a day and a month |
-| esther/for-such-a-time-as-this | Esther's servant Hathach carrying messages between the queen and Mordecai at the king's gate |
-| esther/for-such-a-time-as-this | Mordecai answering Esther bluntly: if she stays silent, help will come from elsewhere, but she will perish |
-| esther/for-such-a-time-as-this | Jews fasting together in Susa while Esther and her maids fast in the palace |
 | esther/the-golden-scepter | Haman at home boasting to his wife Zeresh and his friends, with Mordecai still on his mind |
 | esther/the-golden-scepter | Zeresh and Haman's friends urging him to build something tall and ask the king for Mordecai's life |
 | esther/the-day-turned-around | Mordecai dictating a new decree to the royal scribes in every script, sealed with the king's ring |
@@ -924,7 +931,6 @@ Whole Story books A (Mark, Acts, John, Jonah, Joshua, Judges, Esther, Malachi, D
 | malachi/elijah-before-the-day | People saying it is futile to serve God, while the proud seem to prosper (Mal 3:14-15) |
 | malachi/elijah-before-the-day | A scroll of remembrance written before God with the names of those who feared him (Mal 3:16) |
 | malachi/elijah-before-the-day | Remember the law of Moses at Horeb: Mount Sinai, where the law was given (Mal 4:4) |
-| malachi/i-have-loved-you | A people asking back, How have you loved us? Returned exiles in poor Jerusalem, tired and doubtful (Doré's Nehemiah at the walls is the Whole Story's own picture at coming-home) |
 | daniel/the-most-high-rules | The great tree being cut down, leaving a stump bound with a band of iron and bronze |
 | daniel/the-lions-den | Royal officials whispering together as the king signs a decree with his seal |
 | daniel/the-ram-and-the-goat | The goat racing across the ground and trampling the ram |
@@ -936,6 +942,7 @@ Whole Story books A (Mark, Acts, John, Jonah, Joshua, Judges, Esther, Malachi, D
 | daniel/the-king-of-the-north | Soldiers desecrating the Jerusalem temple as faithful people stand against them |
 | daniel/the-king-of-the-north | A proud king's empty tent on a plain, his banners fallen |
 | daniel/those-who-sleep-in-the-dust | An old man rolling up and sealing a scroll |
+| malachi/i-have-loved-you | A people asking back, How have you loved us? Returned exiles in poor Jerusalem, tired and doubtful (Doré's Nehemiah at the walls is the Whole Story's own picture at coming-home) |
 
 ## Done
 
