@@ -150,6 +150,9 @@ test("questions left unanswered earn no stamp, scholar, 1280", async ({
     await page.clock.runFor(300);
   }
   expect(skipped).toBeGreaterThan(0);
+  // the stamp is only given at Reflect: a loop that stalled short of it
+  // would pass without testing the hold
+  expect(decodeURIComponent(new URL(page.url()).hash)).toBe("#reflect");
   await page.clock.runFor(1000);
   expect(await stamped(page)).toBe(false);
   await expect(page.locator("[data-slides-left]")).toContainText(/slides read/);
