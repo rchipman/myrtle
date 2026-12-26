@@ -715,6 +715,8 @@ export function undoImport(): UndoOutcome {
  */
 export function takeAccountCopy(incoming: ProgressState): boolean {
   if (!hasWindow()) return false;
+  const here = serialize(getProgress());
+  const was = { unsaved, v1Folded };
   // The version 1 key is the last reader's too: it would merge back in on
   // the next load. The caller has kept a copy of it all.
   let v1: string | null = null;
@@ -725,10 +727,16 @@ export function takeAccountCopy(incoming: ProgressState): boolean {
   v1Merged = false;
   v1Folded = null;
   if (write(normalize(incoming))) return true;
-  // Not stored: put the version 1 value back, so nothing of it is lost.
+  // Not stored: put the version 1 value back, so nothing of it is lost, and
+  // this page view's copy too, or it would go on showing (and next save) the
+  // account's as the last reader's.
   try {
     if (v1 !== null) localStorage.setItem(PROGRESS_V1_KEY, v1);
   } catch {}
+  memoryRaw = here;
+  ({ unsaved, v1Folded } = was);
+  cachedRaw = undefined;
+  window.dispatchEvent(new Event(CHANGE_EVENT));
   return false;
 }
 

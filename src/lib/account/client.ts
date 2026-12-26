@@ -16,6 +16,7 @@
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { ACCOUNTS } from "./flag";
 import {
+  hasEmail,
   SETTINGS_EDITED_KEY,
   SETTINGS_SYNCED_KEY,
   SYNC_OWNER_KEY,
@@ -115,10 +116,11 @@ export async function signOut(): Promise<AccountError | null> {
 
 /**
  * Deletes the account and every row of it, then signs this browser out. The
- * progress here stays, and belongs to no account any more: left marked as
- * the deleted one's, the next sign-in would put it aside as another
- * reader's. Unmarked after signing out, so a sync already under way can't
- * mark it again.
+ * progress here stays. Its owner record stays too when it holds the email's
+ * hash: that is how the same reader's next account takes it up, and how
+ * another reader's doesn't. With only the deleted account's id, which can
+ * never sign in again, nobody could, so it goes back to being this browser's
+ * own (after signing out, so a sync under way can't mark it again).
  */
 export async function deleteAccount(): Promise<AccountError | null> {
   const sb = await supabase();
@@ -126,12 +128,11 @@ export async function deleteAccount(): Promise<AccountError | null> {
   if (error) return { error: friendly(error.message) };
   await sb.auth.signOut({ scope: "local" });
   try {
-    for (const key of [
-      SYNC_OWNER_KEY,
-      SETTINGS_SYNCED_KEY,
-      SETTINGS_EDITED_KEY,
-    ])
-      localStorage.removeItem(key);
+    if (!hasEmail(localStorage.getItem(SYNC_OWNER_KEY)))
+      localStorage.removeItem(SYNC_OWNER_KEY);
+    // The next account's first sync here is a first sync.
+    localStorage.removeItem(SETTINGS_SYNCED_KEY);
+    localStorage.removeItem(SETTINGS_EDITED_KEY);
   } catch {}
   return null;
 }

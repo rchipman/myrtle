@@ -104,7 +104,7 @@ export const SETTINGS_SYNCED_KEY = "myrtle-settings-synced";
 export const SETTINGS_EDITED_KEY = "myrtle-settings-edited";
 /**
  * Whose account this browser's progress was last synced with: an owner
- * record (`ownerRecord`). Cleared by Delete my account.
+ * record (`ownerRecord`). It outlives Delete my account when it has an email.
  */
 export const SYNC_OWNER_KEY = "myrtle-sync-owner";
 /**
@@ -130,6 +130,9 @@ export async function ownerRecord(id: string, email?: string) {
   ).join("");
   return `${id} ${hex}`;
 }
+
+/** Whether an owner record can still find its reader once the account is gone. */
+export const hasEmail = (owner: string | null) => !!owner?.includes(" ");
 
 /** Whether two owner records are one reader: the same account, or the same email. */
 export function sameReader(a: string, b: string): boolean {

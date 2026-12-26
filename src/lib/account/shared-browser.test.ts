@@ -184,6 +184,22 @@ describe("an account deleted and made again", () => {
     expect(await inAccount()).toEqual(["kept"]);
   });
 
+  it("deleted here, then another reader signs in: they get none of it, and it waits", async () => {
+    await newAccount("ruth@example.com");
+    let p = await syncedPage();
+    p.saveReflection("ruth-1", "Ruth's");
+    await p.syncNow();
+    await p.deleteAccount();
+
+    await newAccount("boaz@example.com");
+    p = await syncedPage();
+    expect(texts(p)).toEqual([]);
+    expect(await inAccount()).toEqual([]);
+
+    await newAccount("ruth@example.com");
+    expect(texts(await syncedPage())).toEqual(["Ruth's"]);
+  });
+
   it("a failed delete leaves the account and its owner as they were", async () => {
     await newAccount("ruth@example.com");
     const p = await syncedPage();
@@ -299,6 +315,8 @@ describe("two readers taking turns", () => {
     p = await page();
     expect(await p.syncNow()).toMatchObject({ state: "refused" });
     expect([...data.keys()].join()).toContain("other-account");
+    // This page view too, not only the store: its next write would save it.
+    expect(texts(p)).toEqual(["A's"]);
     expect(data.get("myrtle-sync-owner")).toBe(owner);
     session = a;
     room = Infinity;
