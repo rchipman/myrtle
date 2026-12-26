@@ -834,6 +834,109 @@ Not fetched, 3 chapters: Isa 31 (an Amarna chariot relief), Isa 43 (a flash floo
 | Zech 3 | A high priest standing in filthy clothes as a clean turban is set on his head and clean robes are brought (3:3-5) |
 | Zech 7 | Men from Bethel standing before the priests at the temple with a question, a widow, an orphan and a foreigner waiting at the gate (7:2-3, 10) |
 
+## Idea deck pages with no outside picture (idea-pictures-ws-a, 2026-12-26)
+
+Whole Story books A (Mark, Acts, John, Jonah, Joshua, Judges, Esther, Malachi, Daniel): each deck page below had no openly licensed Commons picture that fits (searched by scene, a nearby moment, the place, then the object). The slot's own brief in content/art/ideas.json says the same; a Myrtle scene fills it. Ruth's pages and the rest of John's were throttled by Commons, not searched, so they are not listed here. Picks found but held back (they would change a narrated path's pictures) are in the data root, sweep/idea-deck-pictures/held, not here.
+
+| Idea | Moment wanted |
+| --- | --- |
+| mark/the-last-supper | Two disciples following a man carrying a jar of water through the city to the house with the upper room |
+| jonah/a-prayer-from-the-deep | A man sinking in deep water, waves above and seaweed around him |
+| jonah/the-city-that-turned | The king of Nineveh in sackcloth, seated in ashes, his robe and throne set aside |
+| acts/first-called-christians | Barnabas and Saul teaching a mixed crowd |
+| acts/first-called-christians | Gifts carried to Judea in a famine |
+| john/come-and-see | Jesus walking toward John at the Jordan, with a dove above him |
+| john/water-into-wine | Mary speaking to Jesus at the wedding, servants waiting nearby |
+| john/water-into-wine | The master of the banquet tasting the wine, the disciples looking on |
+| john/living-water | Water drawn up from a deep well in a bucket |
+| joshua/strong-and-courageous | Joshua with an open scroll of the law, reading it by lamplight |
+| joshua/strong-and-courageous | Joshua giving orders to officers as the camp packs up for the crossing |
+| joshua/rahab-and-the-scarlet-cord | The spies hidden under stalks of flax on a flat roof while soldiers knock at the door below |
+| joshua/holy-ground-at-gilgal | An empty manna field at dawn, people looking at bare ground |
+| joshua/devoted-to-destruction | Joshua standing over the burned ruins of a city, his face grave |
+| joshua/devoted-to-destruction | A rabbi and a church teacher each bent over a scroll of Joshua, far apart in time |
+| joshua/achans-sin | A heap of rocks in a dry valley at evening |
+| joshua/the-gibeonite-ruse | Joshua's army marching through the night from Gilgal toward Gibeon |
+| joshua/the-sun-stood-still | Hailstones falling on an army fleeing down the pass of Beth-horon |
+| joshua/the-sun-stood-still | Galileo at his desk with a telescope and an open Bible |
+| joshua/hazor-burned | Hazor's palace burning on its great mound |
+| joshua/hazor-burned | A list of thirty-one kings carved into a stone, read by a scribe |
+| joshua/calebs-mountain | Achsah riding a donkey to her father, pointing toward the springs |
+| joshua/calebs-mountain | Water from a spring running into a stone basin in dry land |
+| joshua/lots-at-shiloh | Surveyors walking the land with a map, three men from each tribe |
+| joshua/lots-at-shiloh | Joshua casting lots before the tent while leaders watch |
+| joshua/not-one-promise-failed | Levite families settling into a town with pasture land around it |
+| joshua/not-one-promise-failed | Israel's villages at peace among fields and olive trees |
+| joshua/the-altar-of-witness | A large altar built of stones beside the Jordan |
+| joshua/the-altar-of-witness | Phinehas and ten leaders face to face with the eastern tribes, talking, not fighting |
+| joshua/the-altar-of-witness | The leaders shaking hands as they part in peace |
+| joshua/as-for-me-and-my-house | A large standing stone under an oak beside the sanctuary |
+| joshua/as-for-me-and-my-house | A small burial cave in the hill country of Ephraim |
+| judges/thorns-in-your-sides | An Israelite village and a Canaanite town side by side in one valley |
+| judges/the-cycle-of-the-judges | A wheel of four scenes: worship of idols, foreign raiders, people crying out, a judge leading them |
+| judges/the-cycle-of-the-judges | Othniel at the head of his men, the hills of Judah behind him |
+| judges/the-cycle-of-the-judges | Israelite fields lying quiet in peace, with a farmer at his plough |
+| judges/ehud-the-left-handed | Ehud blowing a ram's horn in the hill country of Ephraim, men gathering |
+| judges/ehud-the-left-handed | The fords of the Jordan held by Israelite men at sunset |
+| judges/deborah-and-barak | Iron chariots stuck in the mud beside a flooding stream, the Kishon, under rain. No bodies |
+| judges/deborah-and-barak | Jael standing at the door of her tent, inviting a weary man inside. No violence shown |
+| judges/the-song-of-deborah | Stars over the Kishon valley at night, the stream running high |
+| judges/the-fleece | A wet woolen fleece on a dry threshing floor at dawn, water wrung into a bowl |
+| judges/the-fleece | A dry fleece lying on ground covered in dew |
+| judges/the-fleece | Gideon looking out at the Midianite camp spread in the valley below |
+| judges/gideons-three-hundred | Clay jar shards and burnt-out torches on the ground at morning |
+| judges/the-lord-will-rule-over-you | Gideon in old age among his many sons |
+| judges/the-lord-will-rule-over-you | A gold ephod hanging in a dim room, people bowing before it |
+| judges/the-thornbush-king | A fortified tower on a hill, smoke rising from it, seen from a distance. No bodies |
+| judges/the-thornbush-king | A bramble bush on a dry hillside beside an olive, a fig and a vine |
+| judges/shibboleth | A man trying to say a word as guards listen closely |
+| judges/shibboleth | A row of simple tombs for the minor judges in green hill country |
+| judges/shibboleth | An ear of grain beside a flowing stream, both meanings of the word |
+| judges/a-nazirite-from-the-womb | A jar of wine set aside untouched beside a pair of shears that are never used |
+| judges/samson-and-delilah | Two great stone pillars in a Philistine temple, seen from below. No bodies |
+| judges/no-king-in-israel | A quiet town by springs at the foot of Mount Hermon |
+| judges/the-levite-and-his-concubine | A closed house door at night in a dark street. Nothing of the crime is shown |
+| judges/the-levite-and-his-concubine | The tribes gathered at Mizpah, standing as one in grief and anger |
+| esther/the-queen-who-said-no | Couriers setting out with the king's letters to every province, each in its own script and language |
+| esther/an-orphan-becomes-queen | The king's attendants gathering young women from the provinces into the harem at Susa under Hegai |
+| esther/an-orphan-becomes-queen | Hegai the eunuch favouring Esther and giving her seven maids and the best place in the harem |
+| esther/the-plot-at-the-gate | The royal scribes writing Mordecai's deed into the Book of the Chronicles, with no reward recorded |
+| esther/the-lot-is-cast | Haman casting the pur, the lot, before the king's officials to choose a day and a month |
+| esther/for-such-a-time-as-this | Esther's servant Hathach carrying messages between the queen and Mordecai at the king's gate |
+| esther/for-such-a-time-as-this | Mordecai answering Esther bluntly: if she stays silent, help will come from elsewhere, but she will perish |
+| esther/for-such-a-time-as-this | Jews fasting together in Susa while Esther and her maids fast in the palace |
+| esther/the-golden-scepter | Haman at home boasting to his wife Zeresh and his friends, with Mordecai still on his mind |
+| esther/the-golden-scepter | Zeresh and Haman's friends urging him to build something tall and ask the king for Mordecai's life |
+| esther/the-day-turned-around | Mordecai dictating a new decree to the royal scribes in every script, sealed with the king's ring |
+| esther/the-day-turned-around | Jews gathering in their cities, ready to stand together against anyone who would harm them |
+| malachi/i-have-loved-you | Israel looking out beyond its borders and saying the LORD is great (Mal 1:5) |
+| malachi/where-is-my-honor | A son honoring his father and a servant his master, the picture God uses for honor (Mal 1:6) |
+| malachi/where-is-my-honor | Blind and lame animals brought to the altar, offerings no governor would accept (Mal 1:8) |
+| malachi/where-is-my-honor | A priest teaching the law at the gate, as the messenger of the LORD of Hosts (Mal 2:7) |
+| malachi/the-wife-of-your-youth | One Father, one Creator: the whole people of Judah gathered, called to keep faith with one another (Mal 2:10) |
+| malachi/the-wife-of-your-youth | Mixed marriages in Nehemiah's Jerusalem, the setting for the charge of marrying the daughter of a foreign god |
+| malachi/the-wife-of-your-youth | Tears on the altar: worshipers weeping because God no longer accepts their offerings (Mal 2:13) |
+| malachi/my-messenger | People asking, Where is the God of justice? (Mal 2:17) |
+| malachi/my-messenger | A messenger sent ahead to prepare the way, read by the Gospels as John the Baptist (Mal 3:1; Matt 11:10) |
+| malachi/my-messenger | Laborers waiting for their wages, widows and orphans and foreigners, the people God promises to defend (Mal 3:5) |
+| malachi/will-a-man-rob-god | Jacob's children still standing because the LORD does not change (Mal 3:6) |
+| malachi/will-a-man-rob-god | The windows of heaven opened over a full harvest, with no locusts to devour the crops (Mal 3:10-11) |
+| malachi/elijah-before-the-day | People saying it is futile to serve God, while the proud seem to prosper (Mal 3:14-15) |
+| malachi/elijah-before-the-day | A scroll of remembrance written before God with the names of those who feared him (Mal 3:16) |
+| malachi/elijah-before-the-day | Remember the law of Moses at Horeb: Mount Sinai, where the law was given (Mal 4:4) |
+| malachi/i-have-loved-you | A people asking back, How have you loved us? Returned exiles in poor Jerusalem, tired and doubtful (Doré's Nehemiah at the walls is the Whole Story's own picture at coming-home) |
+| daniel/the-most-high-rules | The great tree being cut down, leaving a stump bound with a band of iron and bronze |
+| daniel/the-lions-den | Royal officials whispering together as the king signs a decree with his seal |
+| daniel/the-ram-and-the-goat | The goat racing across the ground and trampling the ram |
+| daniel/the-ram-and-the-goat | Four horns rising where one great horn broke, with a small horn growing from one of them |
+| daniel/daniels-prayer | Daniel reading a scroll of the prophet Jeremiah by lamplight |
+| daniel/daniels-prayer | Daniel kneeling with his face to the ground, confessing his people's sins |
+| daniel/daniels-prayer | Daniel lifting his hands toward ruined Jerusalem far away |
+| daniel/the-prince-of-persia | Daniel's companions fleeing in terror on the bank of the Tigris while he stands alone |
+| daniel/the-king-of-the-north | Soldiers desecrating the Jerusalem temple as faithful people stand against them |
+| daniel/the-king-of-the-north | A proud king's empty tent on a plain, his banners fallen |
+| daniel/those-who-sleep-in-the-dust | An old man rolling up and sealing a scroll |
+
 ## Done
 
 | Picture | File |
