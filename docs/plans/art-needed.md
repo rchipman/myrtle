@@ -775,6 +775,65 @@ Held back, 2 chapters: Ps 27 and Mic 5 have a picture picked for them, but each 
 | Prov 29 | A king sitting in judgment at the city gate, a poor woman being heard, people glad in the square (29:2, 14) |
 | Eccl 10 | Dead flies floating in a jar of perfume on a windowsill, a small bird perched on the sill outside (10:1, 20) |
 
+## Chapter panels with no outside picture (placeholder-fill-prophets, 2026-12-26)
+
+Isaiah, Jeremiah, Ezekiel and Zechariah: Commons had no fitting free picture for these chapters. Each needs a Myrtle scene in the hero-rectangle style, one quiet moment, no God shown. Song of Songs, Lamentations and the other minor prophets already had a picture in every chapter.
+
+Held back, 15 chapters: Isa 7, 9, 11, 36, Jer 31, 32, 36, Ezek 37, 47, Hos 4, 7, 11, Amos 5, 7 and Zech 12 have a picture picked, but each would add a picture with no written or voiced part to a narrated path (the Whole Story, Bethel, Christmas, How We Got the Bible, Jerusalem, Jesus in the Old Testament, Line of David), so every path's pictures stay as they were. The picks are in the data root's image-placeholder-sweep/picks.
+
+Not fetched, 3 chapters: Isa 31 (an Amarna chariot relief), Isa 43 (a flash flood in the Ein Avdat canyon) and Isa 63 (a book of hours' wine-pressing) have picks, but Commons refused their files (429) for the whole session. `npx tsx scripts/assets/slot-pictures.ts <data root>/sweep/image-placeholder-sweep/picks/isaiah.r3.json` fetches them and leaves the rest alone.
+
+| Chapter | Brief |
+| --- | --- |
+| Isa 4 | A cloud of smoke by day and a glow of fire by night resting over the houses of Mount Zion, a canopy spread above them (4:5-6) |
+| Isa 25 | A long table of rich food and aged wine laid out on a mountaintop at dawn, people from many lands sitting down together (25:6) |
+| Isa 32 | A great rock casting cool shade in a parched land, a stream running beside it and travellers resting there (32:2) |
+| Isa 33 | A watchman on Jerusalem's wall at sunrise, looking out over wide rivers and a quiet, unbroken tent city below (33:17, 20-21) |
+| Isa 49 | A mother nursing her baby in a doorway, and a palm of a hand with the walls of a city drawn on it (49:15-16) |
+| Isa 50 | A teacher's student rising at first light, his ear turned to listen, his face set firm like flint toward the road (50:4, 7) |
+| Isa 52 | A runner coming over the mountains toward Jerusalem at daybreak, watchmen on the walls shouting for joy (52:7-8) |
+| Isa 56 | Foreigners and a court official climbing the steps of the temple at dawn, welcomed in among the worshippers (56:6-7) |
+| Isa 59 | People groping along a wall in broad daylight as if blind, a spider's web glinting across their path (59:6, 10) |
+| Isa 62 | Watchmen standing on Jerusalem's walls at night, a single torch burning bright above the city (62:1, 6) |
+| Isa 66 | A mother comforting her child on her lap, Jerusalem's streets full of people and a river of peace flowing through (66:12-13) |
+| Jer 3 | Dry, cracked fields under a cloudless sky where the spring rains have not come, a small house on the hill (3:3) |
+| Jer 5 | Jeremiah walking Jerusalem's narrow streets and squares at dusk, looking into each doorway for one honest man (5:1) |
+| Jer 10 | A craftsman fixing a carved wooden figure with silver and gold, nails and a hammer on the bench, a scarecrow in a melon field outside (10:3-5) |
+| Jer 12 | A man running beside galloping horses in the thickets of the Jordan, the river high with spring flood (12:5) |
+| Jer 15 | Jeremiah sitting alone in a dim room with a scroll open on his knees, the sound of feasting outside his shut door (15:16-17) |
+| Jer 17 | A green tree planted by a stream, its roots reaching the water, a dry desert shrub alone on a salt flat beyond (17:6, 8) |
+| Jer 21 | Two royal messengers standing before Jeremiah in a courtyard, Babylonian siege ramps rising against the city wall behind them (21:1-4) |
+| Jer 22 | A cedar-panelled palace room painted red, its windows wide, the king's chair empty, a widow waiting at the gate below (22:3, 14) |
+| Jer 23 | A shepherd gathering scattered sheep back into a fold from the hills at evening (23:3-4) |
+| Jer 24 | Two baskets of figs set before the temple, one of fine ripe figs, the other of bad figs too spoiled to eat (24:1-2) |
+| Jer 26 | Jeremiah standing in the temple courtyard as priests and people press around him, the city elders arriving at the new gate (26:7-10) |
+| Jer 28 | A broken wooden yoke lying on the temple floor, and beside it an iron yoke being forged at a smith's anvil (28:10-13) |
+| Jer 29 | Exiles in Babylon planting a garden and building a mud-brick house, a letter scroll lying open on the wall (29:5-6) |
+| Jer 30 | A scribe writing on a scroll by lamplight, and beyond the window a ruined town being rebuilt on its mound (30:2, 18) |
+| Jer 33 | Jeremiah in the courtyard of the guard at night, looking up at the stars over the besieged city (33:1, 22) |
+| Jer 35 | Bowls and cups of wine set on a table in a temple room, the Rechabite men in plain clothes standing back from it (35:5-6) |
+| Jer 42 | A small crowd of people gathered around Jeremiah on a hillside in Judah, waiting ten days for his answer (42:1-7) |
+| Jer 43 | Jeremiah burying large stones in the brick pavement at the entrance of a palace in Tahpanhes, Egyptians watching (43:9) |
+| Jer 44 | Women on a rooftop in an Egyptian town baking small cakes and burning incense toward the sky (44:15-19) |
+| Jer 46 | Egyptian chariots and horsemen in disarray on the bank of the Euphrates at Carchemish, shields left in the reeds (46:2-6) |
+| Jer 47 | Floodwaters rising from the north across the coastal plain toward Gaza and Ashkelon, people watching from the walls (47:2) |
+| Ezek 4 | Ezekiel kneeling by a clay brick with Jerusalem drawn on it, tiny siege ramps around it and an iron plate set upright (4:1-3) |
+| Ezek 6 | Broken altars and toppled stones on a hilltop shrine under green trees in the mountains of Israel (6:3-6) |
+| Ezek 7 | A trumpet lying unblown in the street, silver and gold thrown into the gutter, an empty market stall beside it (7:14, 19) |
+| Ezek 12 | Ezekiel carrying an exile's bag on his shoulder through a hole dug in a mud-brick wall at dusk, neighbours watching (12:5-7) |
+| Ezek 13 | Foxes picking their way among broken walls and rubble, a freshly whitewashed wall already cracking in the rain (13:4, 10-11) |
+| Ezek 14 | Elders of Israel sitting before Ezekiel in his house, their faces turned away, small carved idols in their hands (14:1-3) |
+| Ezek 15 | A cut vine branch half burned in a fire, both ends charred, lying among the ashes (15:4) |
+| Ezek 16 | A baby wrapped in cloth and found lying in an open field, a traveller kneeling to lift her up (16:4-6) |
+| Ezek 18 | A bunch of sour green grapes on a table, a father eating them while his small son winces (18:2) |
+| Ezek 22 | A smelting furnace glowing in the dark, silver, copper, tin and lead melting together in it, the dross skimmed aside (22:18-20) |
+| Ezek 23 | Two sisters' clay lamps on a windowsill, one broken, a cup of bitter wine beside them (23:31-33) |
+| Ezek 32 | A great crocodile thrashing in the Nile's waters caught in a net, the sky above Egypt dark and starless (32:2-3, 7) |
+| Ezek 36 | Terraced hillsides of Israel green again with vines and grain, towns rebuilt, a flock of sheep filling the paths (36:8-11, 38) |
+| Ezek 46 | The east gate of the temple court standing open at new moon, a prince bowing at its threshold, people bowing in the court beyond (46:1-3) |
+| Zech 3 | A high priest standing in filthy clothes as a clean turban is set on his head and clean robes are brought (3:3-5) |
+| Zech 7 | Men from Bethel standing before the priests at the temple with a question, a widow, an orphan and a foreigner waiting at the gate (7:2-3, 10) |
+
 ## Done
 
 | Picture | File |
