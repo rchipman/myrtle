@@ -11,6 +11,7 @@ import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { Source } from "@/lib/content/schema";
 import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
+import { cn } from "@/lib/cn";
 import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
 import { slideReadKey, unreadIn } from "@/lib/progress/slide-reads";
 import { useReadMark } from "@/lib/progress/use-read-mark";
@@ -218,12 +219,23 @@ export function IdeaCardFlow({
         seen,
       )
     : [];
-  const pagesLeft =
-    face && Q > 0 && !had && !!progress
-      ? unreadPages.filter((u) => !(isPage && u.slide === step - 1))
-      : [];
+  // `had` is also true with no card or before progress loads, so this is the
+  // one that says a card is there and still to be earned.
+  const toEarn = !!face && Q > 0 && !!progress && !had;
+  const pagesLeft = toEarn
+    ? unreadPages.filter((u) => !(isPage && u.slide === step - 1))
+    : [];
   const readFirst = pagesLeft[0];
   const mayTake = canTake && !readFirst;
+  // The bar at the top fills a page once it is read, not for being passed, so
+  // one skipped shows as a gap, as on a Path stop. Only while the card is
+  // still to be earned; otherwise it fills up to the page shown.
+  const filled = (i: number) =>
+    i === 0
+      ? step > 0
+      : i <= P
+        ? !!seen?.[pageKey(i)]
+        : !!answers[i - P - 1]?.solved;
   /** Leaving the last page forward: it counts as read. */
   const leaveLast = () => {
     if (isPage && step === P && P > 0) markSeen([pageKey(P)]);
@@ -276,10 +288,14 @@ export function IdeaCardFlow({
       </button>
     );
   };
-  const quiet = (label: string, onClick: () => void) => {
+  const quiet = (label: string, onClick: () => void, className?: string) => {
     onBack = onClick;
     return (
-      <button type="button" onClick={onClick} className={buttonClass("quiet")}>
+      <button
+        type="button"
+        onClick={onClick}
+        className={cn(buttonClass("quiet"), className)}
+      >
         <ArrowLeft aria-hidden className="size-4" />
         <span className="max-sm:sr-only">{label}</span>
       </button>
@@ -294,7 +310,15 @@ export function IdeaCardFlow({
     });
     if (step > 1) back = quiet("Previous page", () => go(step - 1));
   } else if (isPage) {
-    if (step > 0) back = quiet("Previous page", () => go(step - 1));
+    // on a phone the count of pages read stands above the way on: Back lines
+    // up with the button, not with the two together
+    const countAbove = step === P && Q > 0 && readFirst;
+    if (step > 0)
+      back = quiet(
+        "Previous page",
+        () => go(step - 1),
+        countAbove ? "max-sm:self-end" : undefined,
+      );
     forward =
       step === 0 ? (
         primary("Start reading", () => go(1))
@@ -420,6 +444,7 @@ export function IdeaCardFlow({
         at: step,
         label: "Through the idea",
         shortFrom: P + 1,
+        read: toEarn ? filled : undefined,
       }}
       backdrop={bg}
       onForward={onForward}

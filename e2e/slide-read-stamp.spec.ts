@@ -276,3 +276,60 @@ for (const mode of ["explorer", "scholar"] as const) {
     }
   });
 }
+
+/**
+ * The bar at the top of a key idea's deck fills a page once it is read, not
+ * for being passed, as a stop's does; on the part-read last page the two
+ * controls at the foot stand on one line.
+ */
+for (const width of [390, 1280]) {
+  test(`an idea's skipped pages are gaps in its bar, ${width}`, async ({
+    page,
+  }) => {
+    await page.clock.install();
+    await page.setViewportSize({ width, height: 844 });
+    await chooseMode(page, "explorer");
+    await page.goto(IDEA);
+    await forward(page).first().waitFor();
+    await pageThrough(page, 0);
+    const status = page.getByText(/^Page \d+ of \d+$/).first();
+    const [, at, pages] = /Page (\d+) of (\d+)/
+      .exec((await status.textContent()) ?? "")!
+      .map(Number);
+    expect(at).toBe(pages);
+    /** Each segment's fill, 0 or 1: the opening, then a page each. */
+    const bar = () =>
+      page
+        .getByRole("progressbar", { name: "Through the idea" })
+        .locator("span.origin-left")
+        .evaluateAll((all) =>
+          all.map(
+            (s) =>
+              ((s as HTMLElement).style.transform.match(/[\d.]+/) ?? [])[0],
+          ),
+        );
+    const skimmed = (await bar()).slice(0, pages + 1).map(Number);
+    // the opening passed, every page before the last a gap, the last on screen
+    expect(skimmed).toEqual([1, ...Array(pages - 1).fill(0), 1]);
+
+    const middle = async (name: RegExp) => {
+      const box = (await page.getByRole("button", { name }).boundingBox())!;
+      return box.y + box.height / 2;
+    };
+    const wayOn = /^Read page 1$/;
+    expect(
+      Math.abs((await middle(/^Previous page$/)) - (await middle(wayOn))),
+    ).toBeLessThanOrEqual(1);
+
+    // read page 1, then on: its bar stays filled, page 2 is on screen
+    await page.getByRole("button", { name: wayOn }).click({ force: true });
+    await page.clock.runFor(500);
+    await page.waitForTimeout(100);
+    await page.clock.runFor(13_000);
+    await forward(page).first().click({ force: true });
+    await page.clock.runFor(300);
+    await expect
+      .poll(async () => (await bar()).slice(0, pages + 1).map(Number))
+      .toEqual([1, 1, 1, ...Array(pages - 2).fill(0)]);
+  });
+}
