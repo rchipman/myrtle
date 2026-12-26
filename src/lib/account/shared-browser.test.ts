@@ -33,6 +33,8 @@ let reachable = true;
 const asked: string[] = [];
 /** Supabase refuses a sign-out and keeps the session. */
 let stuck = false;
+/** While set, the answer to check_invite waits for it. */
+let answer: Promise<void> | null = null;
 
 async function rpc(name: string, args: Record<string, unknown> = {}) {
   asked.push(name);
@@ -134,6 +136,7 @@ beforeEach(() => {
   open = true;
   reachable = true;
   stuck = false;
+  answer = null;
   href = "https://myrtle.test/journey/settings";
   asked.length = 0;
   const size = () =>
@@ -169,6 +172,7 @@ beforeEach(() => {
   });
   vi.stubGlobal("fetch", async (url: string, init: { body: string }) => {
     if (!reachable) throw new TypeError("Failed to fetch");
+    if (url.endsWith("/check_invite")) await answer;
     const r = await rpc(
       url.split("/").pop()!,
       JSON.parse(init.body) as Record<string, unknown>,
@@ -439,9 +443,15 @@ describe("while sign-in is invite-only", () => {
     await newAccount("a@example.com");
     const p = await page();
     const { takeInviteFromUrl } = await import("./invite");
+    let release = () => {};
+    answer = new Promise((done) => (release = done));
     const checking = takeInviteFromUrl();
     href = settings;
-    expect(await p.syncNow()).toMatchObject({ state: "saved" });
+    const syncing = p.syncNow();
+    await new Promise((r) => setTimeout(r, 100));
+    expect(asked).not.toContain("claim_invite");
+    release();
+    expect(await syncing).toMatchObject({ state: "saved" });
     expect(await checking).toBe(true);
   });
 
