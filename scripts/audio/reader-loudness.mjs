@@ -9,9 +9,9 @@
  *
  *   node scripts/audio/reader-loudness.mjs [--secs 180] [--mirror]
  *
- * --mirror measures the media host's copies instead, which are made at the
- * narrator's level (scripts/media/mirror-readings.mjs), and fails if a voice's
- * median is more than 1 LU from it, or a copy can't be measured. Chapters a
+ * --mirror measures the media host's copies instead, which are made at
+ * -17.5 LUFS (TARGET in scripts/media/mirror-readings.mjs), and fails if a
+ * voice's median is more than 1 LU from that, or a copy can't be measured. Chapters a
  * voice has no timings for aren't copied, so they are left out.
  *
  * Reads the readings from their own sites (openbible.com, archive.org) and
@@ -21,7 +21,7 @@ import { execFile } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { promisify } from "node:util";
-import { keyFor, readingUrls } from "../media/mirror-readings.mjs";
+import { keyFor, readingUrls, TARGET } from "../media/mirror-readings.mjs";
 
 const run = promisify(execFile);
 const ROOT = process.cwd();
@@ -177,14 +177,14 @@ for (const [name, r] of Object.entries(results)) {
 console.log(JSON.stringify(results, null, 1));
 if (MIRROR) {
   const off = Object.entries(results).filter(
-    ([, r]) => r.median == null || Math.abs(r.median - target) > 1,
+    ([, r]) => r.median == null || Math.abs(r.median - TARGET.lufs) > 1,
   );
   const unread = Object.entries(results).flatMap(([n, r]) =>
     (r.unread ?? []).map((c) => `${n} ${c}`),
   );
   if (off.length)
     console.error(
-      `not within 1 LU of the narrator: ${off.map(([n]) => n).join(", ")}`,
+      `not within 1 LU of ${TARGET.lufs} LUFS: ${off.map(([n]) => n).join(", ")}`,
     );
   if (unread.length)
     console.error(`copies that couldn't be measured: ${unread.join(", ")}`);

@@ -1007,3 +1007,65 @@ Slots in content/deep-dives/abraham.json, shown as hatched placeholders until fi
 - sound-widget.moods: a painted medallion for each of the 11 music moods in data/audio/moods.json (tender, peace, wonder, journey, conflict, dread, grief, night, holy, joy, court), for the corner sound widget's now-playing medallion and mood chips; a music glyph stands in (Batch sketch)
 - whole-story exiles-in-babylon sketch (/art/paths/sketch/exiles-in-babylon.webp): redraw with all three friends, Shadrach, Meshach and Abednego, standing before the golden statue (Dan 3:12); today it shows two (slide-art-fit, 2026-12-22) (Batch sketch)
 - whole-story both-kingdoms-fall and line-of-david the-lamp-burns-low sketch (/art/paths/sketch/both-kingdoms-fall.webp): redraw with the line of captives walking away from burning Jerusalem; today they walk toward it, so the narration says the line stretches back to the city (release-2-review-pictures, 2026-12-25) (Batch sketch)
+
+## Idea deck pages with no outside picture (idea-pictures-ws-b, 2026-12-26)
+
+Whole Story books B, so far Job, Amos and Isaiah (Psalms, Deuteronomy and Nehemiah follow): each deck page below had no openly licensed Commons picture that fits (searched by scene, a nearby moment, the place, then the object). The slot's own brief in content/art/ideas.json says the same; a Myrtle scene fills it. Six Isaiah pages Commons refused to search and three whose files it refused to send are not misses and are not listed. Picks held back because they would change a narrated path are in the data root, sweep/idea-deck-pictures/held.
+
+| Idea | Moment wanted |
+| --- | --- |
+| job/a-man-in-uz | Job in his tent door at dawn, offering burnt offerings for each of his children |
+| job/does-job-fear-god-for-nothing | Job's fields and herds, with a hedge drawn around them |
+| job/the-lord-gave | Raiders driving off oxen and camels across the plain |
+| job/the-lord-gave | Job with torn robe and shaved head, bowed to the ground in worship |
+| job/seven-days-of-silence | The same four figures under a night sky, still without words |
+| job/may-the-day-perish | A dark night sky with no stars, the day that should not have dawned |
+| job/may-the-day-perish | Job hedged in by walls of thorn, looking up |
+| job/the-friends-neat-answer | A balance scale: good deeds on one side, blessing on the other |
+| job/a-mediator-between-us | A judge's seat with no one standing between the two parties |
+| job/a-mediator-between-us | Job writing his words on a scroll, wishing them carved in rock |
+| job/a-mediator-between-us | A witness standing in the clouds above Job |
+| job/i-know-that-my-redeemer-lives | A kinsman paying to buy back a relative's land at a town gate |
+| job/i-know-that-my-redeemer-lives | Job looking up at the dawn, “in my flesh I will see God.” |
+| job/here-is-my-signature | Job honored at the city gate in his good days, young men stepping aside |
+| job/here-is-my-signature | Job helping the poor, the widow and the orphan |
+| job/here-is-my-signature | Job holding out his signed scroll toward heaven, waiting for an answer |
+| job/elihu-speaks-up | Elihu waiting quietly while the older men talk |
+| job/elihu-speaks-up | A man on a sickbed, a messenger angel beside him |
+| job/behemoth-and-leviathan | Job with his hand over his mouth |
+| job/behemoth-and-leviathan | A sea monster churning the deep, its wake shining white |
+| job/now-my-eyes-have-seen-you | Job with hands open, no longer arguing |
+| amos/for-three-transgressions | Fire falling on city walls one after another: Damascus, Gaza, Tyre. No people shown in the flames |
+| amos/for-three-transgressions | A crowd in Israel nodding along to a prophet, then their faces falling as he turns to them |
+| amos/for-three-transgressions | Poor people's cloaks heaped beside an altar where rich men lounge |
+| amos/prepare-to-meet-your-god | Rich women of Samaria reclining on cushions, calling for wine, as servants hurry |
+| amos/let-justice-roll-down | A man running from a lion straight into the path of a bear |
+| amos/at-ease-in-zion | Horses pulling up short at the edge of a cliff; an ox team beside a stormy sea |
+| amos/i-am-not-a-prophet | Amaziah pointing south, ordering the prophet away from the royal shrine |
+| amos/i-am-not-a-prophet | The shrine at Bethel with its altar and standing stones, crowds gathered for a feast |
+| amos/a-basket-of-summer-fruit | The sun darkened at midday over a hill town. Never show God as a figure |
+| amos/a-basket-of-summer-fruit | People wandering from sea to sea, searching and not finding |
+| amos/two-years-before-the-earthquake | Villagers fleeing across hills as the ground shakes, in the days of Uzziah |
+| amos/the-fallen-tent-of-david | Families rebuilding a ruined town and planting vineyards |
+| amos/the-fallen-tent-of-david | The apostles and elders meeting in Jerusalem as James speaks |
+| isaiah/come-let-us-reason | Worshipers bringing rams and bulls to the temple court while a widow and an orphan wait outside, ignored |
+| isaiah/come-let-us-reason | Farmers beating old swords into plowshares at a village forge |
+| isaiah/here-am-i | A glowing coal held in tongs near a young man's face, fiery winged seraphim only as light and flame. Never show God as a figure |
+| isaiah/here-am-i | A synagogue congregation rising on tiptoe at the Kedushah prayer |
+| isaiah/shoot-of-jesse | A young king listening to a poor man's case, a belt of justice at his waist |
+| isaiah/morning-star | A proud king on a throne above the clouds, then falling toward the earth |
+| isaiah/morning-star | Kings of the earth looking at an empty grave, wondering, Is this the man? |
+| isaiah/sign-of-immanuel | A young woman carrying a baby, with curds and honey on a table |
+| isaiah/sign-of-immanuel | Two burning firebrands smoking out, the kings of Aram and Israel shrinking away |
+| isaiah/unto-us-a-child | A broken yoke and burned soldiers' boots on the ground |
+| isaiah/the-assyrian-came-down | An Assyrian official shouting up at Jerusalem's wall, people listening in silence |
+| isaiah/hezekiahs-fifteen-years | A shadow going back ten steps on a stairway in the evening sun |
+| isaiah/hezekiahs-fifteen-years | Envoys from Babylon admiring gold and spices in a royal storehouse |
+| isaiah/light-to-the-nations | Ships and travelers from many far coastlands coming toward a light on a hill |
+| isaiah/cyrus-my-anointed | Scholars comparing scrolls of Isaiah at a long table |
+| isaiah/come-to-the-waters | Mountains and hills seeming to sing as people walk out in joy |
+| isaiah/the-fast-i-choose | Sharing bread with a hungry family at the door of a house |
+| isaiah/the-year-of-the-lords-favor | A crown of flowers given in place of ashes |
+| isaiah/new-heavens-new-earth | An old man in a vineyard he planted, children playing nearby |
+| isaiah/new-heavens-new-earth | A wolf and a lamb eating together in a field |
+| isaiah/the-year-of-the-lords-favor | A man treading grapes alone in a winepress, red juice only |
