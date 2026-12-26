@@ -277,7 +277,9 @@ async function main() {
               console.log(`  ${done} of ${todo.length} copied`);
           } catch (e) {
             failed++;
-            console.warn(`  skipped ${url}: ${e.message.slice(0, 300)}`);
+            // ffmpeg's reason is the end of its stderr, after the command
+            const why = (e.stderr || e.message).trim().slice(-300);
+            console.warn(`  skipped ${url}: ${why}`);
           }
         }
       });

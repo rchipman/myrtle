@@ -11,7 +11,8 @@
  *
  * --mirror measures the media host's copies instead, which are made at the
  * narrator's level (scripts/media/mirror-readings.mjs), and fails if a voice's
- * median is more than 1 LU from it.
+ * median is more than 1 LU from it, or a copy can't be measured. Chapters a
+ * voice has no timings for aren't copied, so they are left out.
  *
  * Reads the readings from their own sites (openbible.com, archive.org) and
  * the narrator's clips from public/audio. Needs ffmpeg.
@@ -20,7 +21,7 @@ import { execFile } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { promisify } from "node:util";
-import { keyFor } from "../media/mirror-readings.mjs";
+import { keyFor, readingUrls } from "../media/mirror-readings.mjs";
 
 const run = promisify(execFile);
 const ROOT = process.cwd();
@@ -29,6 +30,16 @@ const SECS = secsArg > 0 ? Number(process.argv[secsArg + 1]) : 180;
 
 const MIRROR = process.argv.includes("--mirror");
 const HOST = "https://media.myrtlebible.org";
+
+/** With --mirror, the readings that are copied: those data/audio names. */
+const COPIED = new Set();
+if (MIRROR)
+  for (const f of readdirSync(join(ROOT, "data/audio"), { recursive: true }))
+    if (f.endsWith(".json"))
+      for (const u of readingUrls(
+        JSON.parse(readFileSync(join(ROOT, "data/audio", f), "utf8")),
+      ).keys())
+        COPIED.add(u);
 
 /** Ten chapters, five from each testament. */
 const CHAPTERS = [
@@ -142,7 +153,7 @@ await Promise.all(
     const each = await Promise.all(
       CHAPTERS.map(async ([o, c]) => {
         const w = at(o, c);
-        if (!w) return null;
+        if (!w || (MIRROR && !COPIED.has(w.src))) return null;
         const src = MIRROR ? `${HOST}/${keyFor(w.src)}` : w.src;
         return [`${o} ${c}`, await lufs(src, w.start)];
       }),
@@ -151,6 +162,7 @@ await Promise.all(
     results[name] = {
       median: got.length ? median(got.map((e) => e[1])) : null,
       each: Object.fromEntries(got),
+      unread: each.filter((e) => e && e[1] == null).map((e) => e[0]),
     };
   }),
 );
@@ -167,10 +179,14 @@ if (MIRROR) {
   const off = Object.entries(results).filter(
     ([, r]) => r.median == null || Math.abs(r.median - target) > 1,
   );
-  if (off.length) {
+  const unread = Object.entries(results).flatMap(([n, r]) =>
+    (r.unread ?? []).map((c) => `${n} ${c}`),
+  );
+  if (off.length)
     console.error(
       `not within 1 LU of the narrator: ${off.map(([n]) => n).join(", ")}`,
     );
-    process.exit(1);
-  }
+  if (unread.length)
+    console.error(`copies that couldn't be measured: ${unread.join(", ")}`);
+  if (off.length || unread.length) process.exit(1);
 }
