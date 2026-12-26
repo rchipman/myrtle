@@ -15,6 +15,7 @@ import { FlipPassport } from "@/components/passport/flip-passport";
 import { ARCS } from "@/components/passport/arcs";
 import { PathStamp, PassportSeal } from "@/components/passport/awards";
 import { PassportCelebration } from "@/components/progress/passport-celebration";
+import { StepStampCelebration } from "@/components/progress/step-stamp-celebration";
 import { DeckCelebration } from "@/components/progress/deck-celebration";
 import { CardCelebration } from "@/components/progress/card-celebration";
 import { DeckButton } from "@/components/progress/deck-button";
@@ -347,6 +348,7 @@ export function CelebrationSpecimen({
         label="Celebration"
         options={[
           { value: "book", label: "Book won" },
+          { value: "step", label: "Step stamped" },
           { value: "passport", label: "Passport won" },
           { value: "deck", label: "Deck won" },
           { value: "card", label: "Card earned" },
@@ -362,6 +364,7 @@ export function CelebrationSpecimen({
             ))}
           </ul>
         )}
+        {kind === "step" && <StepPlay />}
         {kind === "passport" && <PassportPlay />}
         {kind === "deck" && <DeckPlay faces={faces} back={back} />}
         {kind === "card" && <CardPlay face={faces[0]} back={back} />}
@@ -403,6 +406,66 @@ function CardPlay({
             line: `“${face.title}” is in your ${face.bookTitle} deck now.`,
           }}
           onClose={() => setOn(false)}
+        />
+      )}
+    </div>
+  );
+}
+
+/** The steps to stamp: one on a left page, an arc's last (its visa follows), one on a right page. */
+const STEP_PLAYS = [
+  { stop: "sinai", label: "A step" },
+  { stop: "egypt", label: "An arc's last step" },
+  { stop: "judges", label: "A right-hand page" },
+];
+
+/** One step's stamp, lifted from a little passport the size of the top controls'. */
+function StepPlay() {
+  const spot = useRef<HTMLDivElement>(null);
+  const [play, setPlay] = useState<{
+    stop: string;
+    origin: HTMLElement | null;
+  } | null>(null);
+  return (
+    <div className="flex flex-wrap items-center gap-4">
+      <div ref={spot}>
+        <MiniPassport
+          name="Whole Story"
+          got={7}
+          of={STOPS}
+          openAt={1}
+          tilt={0}
+          width={22}
+        />
+      </div>
+      {STEP_PLAYS.map(({ stop, label }) => (
+        <Button
+          key={stop}
+          size="sm"
+          variant="secondary"
+          onClick={() => setPlay({ stop, origin: spot.current })}
+        >
+          {label}
+        </Button>
+      ))}
+      {play && (
+        <StepStampCelebration
+          id="whole-story"
+          title="Whole Story"
+          arcs={ARCS.map((a) => ({
+            ...a,
+            stops: a.stops.map((x) =>
+              x.id === play.stop ? { ...x, got: true } : x,
+            ),
+          }))}
+          stop={play.stop}
+          share={7 / STOPS}
+          caption={{
+            title: "Wilderness, stamped",
+            line: "Its stamp is in your passport for The Whole Story.",
+          }}
+          origin={play.origin}
+          onClose={() => setPlay(null)}
         />
       )}
     </div>

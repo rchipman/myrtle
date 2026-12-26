@@ -18,6 +18,7 @@ import { Flower } from "@/components/myrtle/brand";
 import { INK, PAPER, Stamp } from "./stamp";
 import { PathStamp, RibbonSeal, Visa, type SealTier } from "./awards";
 import { ARCS, FRAME_OF, arcsPad, type Arc, type Stop } from "./arcs";
+import { leafOf } from "@/lib/phone-lift";
 import { METAL } from "@/lib/tiers";
 
 /**
@@ -936,22 +937,34 @@ function ArcPage({
 
 export const STAMP_MS = 1600;
 
+/**
+ * On a phone the hand stamp rises and tilts less: a full rise swings it over
+ * the screen's edges, and its shadow spreads less. A visa's long block, nearly the page's width, only
+ * tilts down onto it.
+ */
+export const phoneHand = (wide: boolean) =>
+  ({
+    "--ps-lift": wide ? 0 : 0.12,
+    "--ps-turn": wide ? 0.25 : 0.6,
+    "--ps-spread": wide ? 0.05 : 0.5,
+  }) as CSSProperties;
+
 export const STAMPING = `
 @keyframes ps-3d {
-  0% { transform: translateZ(300px) rotateX(24deg) rotateY(-16deg) rotateZ(-8deg) }
-  36% { transform: translateZ(10px) rotateX(3deg) rotateY(-2deg) rotateZ(0deg) }
+  0% { transform: translateZ(calc(300px * var(--ps-lift, 1))) rotateX(calc(24deg * var(--ps-turn, 1))) rotateY(calc(-16deg * var(--ps-turn, 1))) rotateZ(calc(-8deg * var(--ps-turn, 1))) }
+  36% { transform: translateZ(10px) rotateX(calc(3deg * var(--ps-turn, 1))) rotateY(calc(-2deg * var(--ps-turn, 1))) rotateZ(0deg) }
   42% { transform: translateZ(-1px) rotateX(0deg) rotateY(0deg) }
   52% { transform: translateZ(0px) }
-  62% { transform: translateZ(36px) rotateX(-6deg) rotateY(3deg) }
-  100% { transform: translateZ(360px) rotateX(-22deg) rotateY(14deg) rotateZ(6deg) }
+  62% { transform: translateZ(calc(36px * var(--ps-lift, 1))) rotateX(calc(-6deg * var(--ps-turn, 1))) rotateY(calc(3deg * var(--ps-turn, 1))) }
+  100% { transform: translateZ(calc(360px * var(--ps-lift, 1))) rotateX(calc(-22deg * var(--ps-turn, 1))) rotateY(calc(14deg * var(--ps-turn, 1))) rotateZ(calc(6deg * var(--ps-turn, 1))) }
 }
 @keyframes ps-3d-fade {
   0% { opacity: 0 } 10%, 70% { opacity: 1 } 100% { opacity: 0 }
 }
 @keyframes ps-shadow {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(1.6) }
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(calc(1 + 0.6 * var(--ps-spread, 1))) }
   36%, 52% { opacity: .45; transform: translate(-50%, -50%) scale(1) }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.8) }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(calc(1 + 0.8 * var(--ps-spread, 1))) }
 }
 @keyframes ps-ink {
   0%, 40% { opacity: 0; transform: scale(1.06); filter: blur(1.2px) }
@@ -1831,7 +1844,7 @@ export function FlipPassport({
   const { open, moving, go } = useLeaves(
     n,
     openAt,
-    page === undefined ? openTo : Math.ceil(page / 2),
+    page === undefined ? openTo : leafOf(page),
     page === undefined,
   );
 
@@ -2107,7 +2120,11 @@ export function Leaves({
       <div
         className={
           single
-            ? "overflow-hidden rounded-sm"
+            ? // square at the spine: an odd page is a left one
+              cn(
+                "overflow-hidden",
+                page % 2 === 1 ? "rounded-l-sm" : "rounded-r-sm",
+              )
             : bare
               ? ""
               : "-my-10 overflow-x-auto py-10"
@@ -2306,7 +2323,10 @@ export function PassportFinish({
   fresh,
   seal,
   sealDrop,
+  page,
 }: {
+  /** On a phone, the one page shown, open there from the start. */
+  page?: number;
   title: string;
   look: string;
   /** Its parts, every stop stamped. */
@@ -2369,12 +2389,24 @@ export function PassportFinish({
   const leaves: [ReactNode, ReactNode][] = [];
   for (let i = 0; i < pages.length; i += 2)
     leaves.push([pages[i], pages[i + 1]]);
-  const { open, moving, go } = useLeaves(leaves.length, 0, openTo, false);
+  const { open, moving, go } = useLeaves(
+    leaves.length,
+    page === undefined ? 0 : leafOf(page),
+    page === undefined ? openTo : leafOf(page),
+    false,
+  );
   return (
     <PathOf.Provider value={{ name: title, ink: INK.green }}>
       <ToneOf.Provider value={TONES[look] ?? TONES["whole-story"]}>
         <div className="pointer-events-none">
-          <Leaves leaves={leaves} open={open} moving={moving} go={go} bare />
+          <Leaves
+            leaves={leaves}
+            open={open}
+            moving={moving}
+            go={go}
+            bare
+            page={page}
+          />
         </div>
       </ToneOf.Provider>
     </PathOf.Provider>
@@ -2395,7 +2427,10 @@ export function PassportStep({
   cover,
   fresh,
   visas,
+  page,
 }: {
+  /** On a phone, the one page shown, open there from the start. */
+  page?: number;
   title: string;
   look: string;
   arcs: Arc[];
@@ -2433,12 +2468,24 @@ export function PassportStep({
   const leaves: [ReactNode, ReactNode][] = [];
   for (let i = 0; i < pages.length; i += 2)
     leaves.push([pages[i], pages[i + 1]]);
-  const { open, moving, go } = useLeaves(leaves.length, 0, openTo, false);
+  const { open, moving, go } = useLeaves(
+    leaves.length,
+    page === undefined ? 0 : leafOf(page),
+    page === undefined ? openTo : leafOf(page),
+    false,
+  );
   return (
     <PathOf.Provider value={{ name: title, ink: arcs[0]?.ink ?? INK.green }}>
       <ToneOf.Provider value={TONES[look] ?? TONES["whole-story"]}>
         <div className="pointer-events-none">
-          <Leaves leaves={leaves} open={open} moving={moving} go={go} bare />
+          <Leaves
+            leaves={leaves}
+            open={open}
+            moving={moving}
+            go={go}
+            bare
+            page={page}
+          />
         </div>
       </ToneOf.Provider>
     </PathOf.Provider>

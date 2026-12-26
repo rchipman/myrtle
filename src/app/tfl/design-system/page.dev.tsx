@@ -2120,7 +2120,7 @@ export default function DesignPage() {
           <Section
             id="celebrations"
             title="Celebrations"
-            note="The one lift: the thing won rises off the page, opens to take its stamp or seal, closes in its new metal and is set back where it was. Books, passports and decks share it; reduced motion shows the end state. Small wins take a toast instead (below)."
+            note="The one lift: the thing won rises off the page, opens to take its stamp or seal, closes in its new metal and is set back where it was. Books, passports and decks share it; on a phone a book or passport is one page, open from the start and set down from it, nothing turning by itself; reduced motion shows the end state. Small wins take a toast instead (below)."
             height={420}
           >
             <CelebrationSpecimen faces={ruthFaces} back={ruthBack} />

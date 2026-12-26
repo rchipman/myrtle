@@ -232,3 +232,11 @@
 }
 /* data-dropcaps="off" is handled in globals.css: the cap is the paragraph's real
  * first letter, so "off" returns it to normal inline text rather than hiding it. */
+
+/* Under a book or passport lifted to the middle of the screen (a filter). A
+   phone's is short: its caption sits close under the page, clear of it. */
+:root {
+  --held-shadow: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.35))
+    drop-shadow(0 34px 44px rgba(0, 0, 0, 0.55));
+  --held-shadow-phone: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.35));
+}

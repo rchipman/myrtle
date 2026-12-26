@@ -425,7 +425,7 @@
       "why": "from before the rule; move it to the --space scale"
     },
     "src/components/passport/passport-modal.tsx | raw-colour": {
-      "count": 2,
+      "count": 1,
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/passport/passport-modal.tsx | raw-radius": {
@@ -477,7 +477,7 @@
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/progress/book-celebration.tsx | raw-colour": {
-      "count": 2,
+      "count": 1,
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/progress/book-open.tsx | raw-colour": {
@@ -544,17 +544,9 @@
       "count": 4,
       "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
-    "src/components/progress/passport-celebration.tsx | raw-colour": {
-      "count": 1,
-      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
-    },
     "src/components/progress/quiz.tsx | raw-font-size": {
       "count": 3,
       "why": "from before the rule; move it to a type-* step"
-    },
-    "src/components/progress/step-stamp-celebration.tsx | raw-colour": {
-      "count": 1,
-      "why": "award and passport art palette (metals, wax, inks, foil), from before the rule; award visuals are Rob's call, so tokenise without changing a colour"
     },
     "src/components/progress/usage-awards.tsx | raw-colour": {
       "count": 10,

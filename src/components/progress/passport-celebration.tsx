@@ -7,19 +7,29 @@ import {
   LEAF_H,
   LEAF_W,
   PassportFinish,
+  phoneHand,
   STAMPING,
   STAMP_MS,
 } from "@/components/passport/flip-passport";
 import type { Arc } from "@/components/passport/arcs";
 import { INK } from "@/components/passport/stamp";
 import { DIAMOND_KEYFRAMES, PassportCard, type BookWon } from "./journey-row";
+import { cn } from "@/lib/cn";
+import { isPhoneLift, liftShadow } from "@/lib/phone-lift";
 import { LiftShell } from "./lift-shell";
 
 /** A page turn every this many ms as the passport is flipped through. */
 const GAP = 300;
 
 /** When each step starts, in ms from the passport lifting; `last` is the leaf open at the last page. */
-function stepsFor(to: BookWon, last: number) {
+function stepsFor(to: BookWon, last: number, phone: boolean) {
+  if (phone) {
+    // open at the last page from the first frame, and set down from it
+    const press = 1100;
+    const seal = press + STAMP_MS + 150;
+    const done = to === "stamp" ? seal : seal + 900;
+    return { open: 0, press, seal, back: Infinity, cover: Infinity, done };
+  }
   const open = 700;
   const press = open + (last - 1) * GAP + 1000;
   const seal = press + STAMP_MS + 150;
@@ -33,7 +43,8 @@ function stepsFor(to: BookWon, last: number) {
  * the passport lifts from the shelf and opens at its last page, the hand
  * stamp presses the path's own stamp, in Scholar mode the seal of the path
  * test is set beside it, and it closes as the cover takes its metal and the
- * bar's diamonds are drawn in.
+ * bar's diamonds are drawn in. On a phone it is that last page alone, open
+ * from the start and set down from it (lib/phone-lift).
  */
 export function PassportCelebration({
   id,
@@ -62,8 +73,10 @@ export function PassportCelebration({
   const [reduce] = useState(
     () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
+  /** One page, opened at once and set down from it (Rob, 2026-12-26). */
+  const [phone] = useState(() => !reduce && isPhoneLift());
   const last = finishLeaf(arcs);
-  const [S] = useState(() => stepsFor(to, last));
+  const [S] = useState(() => stepsFor(to, last, phone));
   /** ms since the lift, in steps: what has happened so far. */
   const [now, setNow] = useState(reduce ? Infinity : 0);
   const [hit, setHit] = useState<{
@@ -87,7 +100,8 @@ export function PassportCelebration({
         S.open + k * GAP,
         S.back + k * GAP,
       ]).flat(),
-    ];
+      // a step a phone doesn't take
+    ].filter(Number.isFinite);
     const timers = marks.map((t) => setTimeout(() => setNow(t), t));
     timers.push(
       setTimeout(() => {
@@ -153,6 +167,7 @@ export function PassportCelebration({
       tilt={tilt}
       homeWidth={LEAF_W}
       fit={fit}
+      phone={phone ? { w: LEAF_W, h: LEAF_H } : undefined}
       caption={caption}
       note={note}
       captionShown={at("done")}
@@ -162,11 +177,10 @@ export function PassportCelebration({
       <style>{STAMPING + DIAMOND_KEYFRAMES}</style>
       <div
         ref={stage}
-        className="relative"
+        className={cn("relative", liftShadow(phone))}
         style={{
-          width: LEAF_W * 2,
-          filter:
-            "drop-shadow(0 6px 8px rgba(0,0,0,.35)) drop-shadow(0 34px 44px rgba(0,0,0,.55))",
+          width: phone ? LEAF_W : LEAF_W * 2,
+          ...(phone && phoneHand(false)),
         }}
       >
         {hit && <HandStamp {...hit} ink={INK.green} />}
@@ -175,6 +189,7 @@ export function PassportCelebration({
           look={id}
           arcs={arcs}
           open={open}
+          page={phone ? last * 2 : undefined}
           cover={cover}
           stamped={at("press")}
           fresh={at("press") && !at("seal") && !reduce}

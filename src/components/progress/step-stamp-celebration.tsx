@@ -6,11 +6,14 @@ import {
   LEAF_H,
   LEAF_W,
   PassportStep,
+  phoneHand,
   STAMPING,
   STAMP_MS,
 } from "@/components/passport/flip-passport";
 import type { Arc } from "@/components/passport/arcs";
 import { PassportCard, type BookWon } from "./journey-row";
+import { cn } from "@/lib/cn";
+import { isPhoneLift, liftShadow } from "@/lib/phone-lift";
 import { LiftShell } from "./lift-shell";
 
 /** A page turn every this many ms as the passport is flipped through. */
@@ -24,7 +27,8 @@ const visaDone = (a: Arc) => a.stops.every((x) => x.got);
  * celebration as well, it just stamps and closes"): the path's passport
  * lifts from the little one in the top controls, turns to the step's page,
  * the hand stamp presses the step's stamp (and the arc's visa, when it was
- * the arc's last stop), and it closes and sets itself back down. The whole
+ * the arc's last stop), and it closes and sets itself back down. On a phone
+ * it is that one page, open from the start (lib/phone-lift). The whole
  * path's finish has its own, bigger moment (PassportCelebration).
  */
 export function StepStampCelebration({
@@ -53,6 +57,8 @@ export function StepStampCelebration({
   const [reduce] = useState(
     () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
+  /** One page, opened at once and set down from it (Rob, 2026-12-26). */
+  const [phone] = useState(() => !reduce && isPhoneLift());
   const arc = Math.max(
     0,
     arcs.findIndex((a) => a.stops.some((x) => x.id === stop)),
@@ -62,6 +68,13 @@ export function StepStampCelebration({
   /** Arc i is page i + 2; the leaf that shows it open. */
   const leaf = Math.floor((arc + 3) / 2);
   const [S] = useState(() => {
+    if (phone) {
+      // open at the page from the first frame, and set down from it
+      const press = 1100;
+      const visa = press + STAMP_MS + 250;
+      const done = (withVisa ? visa : press) + STAMP_MS + 1500;
+      return { open: 0, press, visa, back: done, shut: done, done };
+    }
     const open = 700;
     const press = open + (leaf - 1) * GAP + 900;
     const visa = press + STAMP_MS + 250;
@@ -154,6 +167,7 @@ export function StepStampCelebration({
       tilt={0}
       homeWidth={LEAF_W}
       fit={fit}
+      phone={phone ? { w: LEAF_W, h: LEAF_H } : undefined}
       caption={caption}
       captionShown={at("press")}
       closeLabel="Back to the step"
@@ -163,11 +177,10 @@ export function StepStampCelebration({
       <style>{STAMPING}</style>
       <div
         ref={stage}
-        className="relative"
+        className={cn("relative", liftShadow(phone))}
         style={{
-          width: LEAF_W * 2,
-          filter:
-            "drop-shadow(0 6px 8px rgba(0,0,0,.35)) drop-shadow(0 34px 44px rgba(0,0,0,.55))",
+          width: phone ? LEAF_W : LEAF_W * 2,
+          ...(phone && phoneHand(!!hit?.wide)),
         }}
       >
         {hit && a && <HandStamp {...hit} ink={a.ink} />}
@@ -176,6 +189,7 @@ export function StepStampCelebration({
           look={id}
           arcs={shown}
           open={open}
+          page={phone ? arc + 2 : undefined}
           fresh={fresh}
           visas={visas}
           cover={

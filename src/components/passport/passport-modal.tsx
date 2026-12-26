@@ -2,6 +2,7 @@
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { LIFT_FADE, liftFrom } from "@/lib/lift-events";
+import { SINGLE_BELOW, isPhoneLift, leafOf } from "@/lib/phone-lift";
 import { cn } from "@/lib/cn";
 import {
   createContext,
@@ -27,8 +28,6 @@ import { PassportCard, type BookWon } from "@/components/progress/journey-row";
 /** The small cover's width, in px; its height keeps the passport's 260 by 370. */
 const MINI = 84;
 
-/** Below this width the open book shows one page at a time (passport-fits-phone). */
-const SINGLE_BELOW = 700;
 /** The room the page arrows take below the book, in px at scale 1. */
 const NAV = 64;
 
@@ -105,7 +104,7 @@ export function MiniPassport({
           arcs={arcs}
           seal={seal}
           bare
-          openAt={single ? Math.ceil(turn / 2) : turn}
+          openAt={single ? leafOf(turn) : turn}
           openTo={single ? undefined : turn}
           page={single ? turn : undefined}
           title={name}
@@ -192,6 +191,10 @@ export function LiftBook({
   /** One page at a time: decided as it is picked up, from the screen's width. */
   const [single, setSingle] = useState(false);
   const singleRef = useRef(false);
+  /** A phone: it opens straight at its page and is set down from the page it
+   * is on, nothing turning by itself (stamp-animation-phone-offscreen; Rob,
+   * 2026-12-26); it fades in over the small cover and out onto it. */
+  const [phone, setPhone] = useState(false);
   /** The open book's scale, to hang the page arrows just below it. */
   const [scale, setScale] = useState(1);
   const last = (pages ?? 1) - 1;
@@ -257,14 +260,16 @@ export function LiftBook({
       window.matchMedia(`(max-width: ${SINGLE_BELOW - 1}px)`).matches;
     singleRef.current = one;
     setSingle(one);
-    setTurn(0);
+    const straight = !reduce() && isPhoneLift();
+    setPhone(straight);
+    const to = one
+      ? Math.min(last, openPage ?? Math.max(0, openAt * 2))
+      : openAt;
+    setTurn(straight ? to : 0);
     setAt({ t: from(), ease: false });
     setPhase("up");
     const k = fit();
     setScale(k);
-    const to = one
-      ? Math.min(last, openPage ?? Math.max(0, openAt * 2))
-      : openAt;
     if (quick.current) {
       // by the address's hash: already up and open at the page, nothing moves
       quick.current = false;
@@ -285,6 +290,11 @@ export function LiftBook({
         });
       }),
     );
+    if (straight) {
+      turnRef.current = to;
+      later(480, () => setSettled(true));
+      return;
+    }
     turnRef.current = 0;
     const start = reduce() ? 0 : 560;
     const t = riffle(to, start);
@@ -294,7 +304,7 @@ export function LiftBook({
     if (phase !== "up") return;
     setPhase("down");
     setSettled(false);
-    const wait = riffle(0);
+    const wait = phone ? 0 : riffle(0);
     later(wait, () => {
       setAt({ t: from(), ease: true });
       setHome(btn.current);
@@ -374,7 +384,9 @@ export function LiftBook({
           width,
           height: (width * h) / w,
           ["--tilt" as string]: `${tilt}deg`,
-          visibility: phase === "closed" ? "visible" : "hidden",
+          // on a phone the open page fades out onto the cover, back in its place
+          visibility:
+            phase === "closed" || (phone && landing) ? "visible" : "hidden",
         }}
         className="group shrink-0 overflow-hidden rounded-[1px_3px_3px_1px] shadow-[0_3px_8px_rgba(40,30,10,.28)] transition-[transform,box-shadow] duration-200 [rotate:var(--tilt)] hover:-translate-y-1 hover:[rotate:calc(var(--tilt)-1deg)] hover:shadow-[0_8px_16px_rgba(40,30,10,.3)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
       >
@@ -424,14 +436,18 @@ export function LiftBook({
                   width: single ? w : w * 2,
                   touchAction: single ? "pan-y" : undefined,
                   transform: at.t,
+                  opacity: phone && (landing || !at.ease) ? 0 : 1,
                   // the shadow deepens as it is picked up and settles as it
                   // is set down; it scales with the book, so the resting
                   // one is the small cover's, divided by its scale
                   filter: lifted
-                    ? "drop-shadow(0 6px 8px rgba(0,0,0,.35)) drop-shadow(0 34px 44px rgba(0,0,0,.55))"
+                    ? "var(--held-shadow)"
                     : "drop-shadow(0 3px 4px rgba(40,30,10,.25)) drop-shadow(0 9px 12px rgba(40,30,10,.3))",
                   transition: at.ease
-                    ? "transform .48s cubic-bezier(.2,.7,.2,1), filter .48s cubic-bezier(.2,.7,.2,1)"
+                    ? "transform .48s cubic-bezier(.2,.7,.2,1), filter .48s cubic-bezier(.2,.7,.2,1)" +
+                      (phone
+                        ? `, opacity .2s ${landing ? "ease-in .28s" : "ease-out"}`
+                        : "")
                     : "none",
                 }}
               >

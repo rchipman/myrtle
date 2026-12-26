@@ -17,6 +17,7 @@ import {
 } from "./journey-row";
 import { COVER_TONE, spineArt } from "@/lib/spine-sketch";
 import { cn } from "@/lib/cn";
+import { leafOf } from "@/lib/phone-lift";
 
 /** One chapter on the book's pages: read or not, and its quiz's latest answers. */
 export type ChapterLine = {
@@ -400,8 +401,9 @@ export function OpenBook({
     leaves.push([pages[i], pages[i + 1]]);
   const { open, moving, go } = useLeaves(
     leaves.length,
-    0,
-    page === undefined ? openTo : Math.ceil(page / 2),
+    // drawn already open there on a phone; elsewhere it is lifted closed (0)
+    page === undefined ? openTo : leafOf(page),
+    page === undefined ? openTo : leafOf(page),
     !still && page === undefined,
   );
   const single = page !== undefined;
