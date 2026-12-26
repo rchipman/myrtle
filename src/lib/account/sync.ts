@@ -18,11 +18,13 @@
 import {
   EMPTY_PROGRESS,
   getProgress,
+  mergeProgress,
   parseStored,
   serialize,
   subscribeProgress,
   syncProgress,
   takeAccountCopy,
+  type ProgressState,
 } from "@/lib/progress";
 import {
   applyToDocument,
@@ -35,12 +37,14 @@ import { supabase } from "./client";
 import {
   canonical,
   joinJournal,
+  KEPT_PREFIX,
   localSettings,
   noteEdits,
-  OTHER_ACCOUNT_KEY,
+  ownerRecord,
   readSettingsMap,
   REFUSAL_MESSAGE,
   refusalOf,
+  sameReader,
   sameSettings,
   SETTINGS_EDITED_KEY,
   SETTINGS_SYNCED_KEY,
@@ -111,6 +115,52 @@ function writeLocal(key: string, value: string): boolean {
   }
 }
 
+/**
+ * Puts this browser's progress aside for the reader it belongs to, with
+ * anything still kept for them from before. False when it doesn't fit, or
+ * when what was kept can't be read here and would be written over.
+ */
+function keepFor(owner: string): boolean {
+  const key = KEPT_PREFIX + owner;
+  const before = parseStored(readLocal(key));
+  if (before.corrupt || before.dropped || before.newer) return false;
+  return writeLocal(key, serialize(mergeProgress(before.state, getProgress())));
+}
+
+/** What this browser kept for `reader`, and the keys to clear once it is merged. */
+function keptFor(reader: string): { keys: string[]; states: ProgressState[] } {
+  const keys: string[] = [];
+  const states: ProgressState[] = [];
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (
+        !key?.startsWith(KEPT_PREFIX) ||
+        !sameReader(key.slice(KEPT_PREFIX.length), reader)
+      )
+        continue;
+      const kept = parseStored(localStorage.getItem(key));
+      // Not all of it reads here (a newer build's): left for a build that can.
+      if (kept.corrupt || kept.dropped || kept.newer) continue;
+      keys.push(key);
+      states.push(kept.state);
+    }
+  } catch {}
+  return { keys, states };
+}
+
+/**
+ * Hands this browser from one reader to another: the last one's progress is
+ * kept for them, then the new one's takes its place. All of it, or (false)
+ * nothing changes hands.
+ */
+function handOver(from: string, to: string, theirs: ProgressState): boolean {
+  if (!keepFor(from) || !writeLocal(SYNC_OWNER_KEY, to)) return false;
+  if (takeAccountCopy(theirs)) return true;
+  writeLocal(SYNC_OWNER_KEY, from);
+  return false;
+}
+
 /** A stored settings map; null when there is none. */
 function readMap(key: string): SettingsMap | null {
   const raw = readLocal(key);
@@ -178,8 +228,9 @@ async function syncOnce(): Promise<void> {
   const sb = await supabase();
   const { data: s } = await sb.auth.getSession();
   if (!s.session) return setStatus({ state: "off" });
-  const me = s.session.user.id;
   const began = epoch;
+  const me = s.session.user.id;
+  const reader = await ownerRecord(me, s.session.user.email);
   // Still the reader this sync began for (another tab may have switched).
   const same = async () =>
     epoch === began &&
@@ -191,11 +242,13 @@ async function syncOnce(): Promise<void> {
     if (pulled.error) return failed(pulled.error.message);
     const remote = pulled.data as Pulled;
 
-    // This browser's progress last went to another account (that reader
-    // signed out, this one signed in): it isn't theirs to merge. Keep a copy,
-    // take the account's as it is, and let the account's settings win.
+    // This browser's progress last went to another reader's account (they
+    // signed out, this one signed in): it isn't theirs to merge. Keep it for
+    // that reader, take the account's as it is, and let the account's
+    // settings win. A new account of the same reader's (they deleted the old
+    // one on another device) is no switch: their progress goes up to it.
     const owner = readLocal(SYNC_OWNER_KEY);
-    const switched = owner !== null && owner !== me;
+    const switched = owner !== null && !sameReader(owner, reader);
 
     // Progress: merge the account's copy into this browser's.
     let remoteRaw: string | null = null;
@@ -211,16 +264,17 @@ async function syncOnce(): Promise<void> {
         remoteRaw = canonical(JSON.parse(serialize(parsed.state)));
       }
     }
+    // And what this browser kept for this reader while others used it.
+    const kept = keptFor(reader);
+    const incoming = kept.states.reduce(mergeProgress, remoteState);
     applying = true;
     let taken = true;
     try {
-      if (switched)
-        // Kept first; and only once both are stored does this browser's
-        // progress count as the new reader's.
-        taken =
-          writeLocal(OTHER_ACCOUNT_KEY, serialize(getProgress())) &&
-          takeAccountCopy(remoteState);
-      else if (remote.doc) syncProgress(remoteState);
+      const stored = switched
+        ? (taken = handOver(owner, reader, incoming))
+        : (remote.doc || kept.keys.length > 0) && syncProgress(incoming);
+      // Cleared only once it is safely part of this browser's progress.
+      if (stored) for (const key of kept.keys) localStorage.removeItem(key);
     } finally {
       applying = false;
     }
@@ -228,7 +282,7 @@ async function syncOnce(): Promise<void> {
       switchFailed = true;
       return setStatus({ state: "refused", message: SWITCH_FAILED });
     }
-    writeLocal(SYNC_OWNER_KEY, me);
+    writeLocal(SYNC_OWNER_KEY, reader);
 
     // Settings: the later change, key by key; the account's on a first sync.
     const last = switched ? null : lastSynced();

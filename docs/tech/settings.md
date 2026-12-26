@@ -7,7 +7,7 @@ are on and a reader is signed in, account sync (`src/lib/account/sync.ts`,
 `SYNCED_SETTINGS` in `sync-core.ts`) carries `myrtle-prefs` without the name,
 the translation, the theme, the reading settings and the narrator picks to
 their account, the later change winning key by key (stamped when made, through an offline
-stretch, in `myrtle-settings-edited`; the account's win on a first sync);
+stretch, in `myrtle-settings-edited`; the account's win on a first sync, and Delete my account clears the sync marks, so the next sign-in is a first sync);
 otherwise none is sent anywhere.
 
 Source files: `src/lib/reading-settings.ts` (the "Aa" panel),

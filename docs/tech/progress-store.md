@@ -134,7 +134,9 @@ becomes the file, in a new generation). `undoImport` puts the copy from
 before back in a new generation too, so a sync that already carried the
 import to the account cannot merge it back. `takeAccountCopy` writes the
 account's copy as it is, for account sync when another reader signs in on
-this browser (`src/lib/account/sync.ts`).
+this browser (`src/lib/account/sync.ts`). The last reader's progress is kept
+first, under `myrtle-progress-other-account:` and their owner record (account
+id and a hash of the email), and merged back when they sign in here again.
 
 ## Tests
 

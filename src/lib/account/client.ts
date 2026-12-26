@@ -15,6 +15,11 @@
  */
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { ACCOUNTS } from "./flag";
+import {
+  SETTINGS_EDITED_KEY,
+  SETTINGS_SYNCED_KEY,
+  SYNC_OWNER_KEY,
+} from "./sync-core";
 
 /** Where sign-in returns: the Account section of Settings. */
 export const RETURN_PATH = "/journey/settings";
@@ -108,12 +113,26 @@ export async function signOut(): Promise<AccountError | null> {
   return error ? { error: friendly(error.message) } : null;
 }
 
-/** Deletes the account and every row of it, then signs this browser out. */
+/**
+ * Deletes the account and every row of it, then signs this browser out. The
+ * progress here stays, and belongs to no account any more: left marked as
+ * the deleted one's, the next sign-in would put it aside as another
+ * reader's. Unmarked after signing out, so a sync already under way can't
+ * mark it again.
+ */
 export async function deleteAccount(): Promise<AccountError | null> {
   const sb = await supabase();
   const { error } = await sb.rpc("delete_my_account");
   if (error) return { error: friendly(error.message) };
   await sb.auth.signOut({ scope: "local" });
+  try {
+    for (const key of [
+      SYNC_OWNER_KEY,
+      SETTINGS_SYNCED_KEY,
+      SETTINGS_EDITED_KEY,
+    ])
+      localStorage.removeItem(key);
+  } catch {}
   return null;
 }
 

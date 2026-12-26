@@ -43,7 +43,10 @@ enable_anonymous_sign_ins = false
 [auth.email]
 enable_signup = true
 double_confirm_changes = true
-enable_confirmations = false
+# An address counts only once its owner opens the link sent to it. Off, anyone
+# could sign up with a reader's address and a password before they do, and keep
+# a way in. The hosted project must match (docs/plans/apps-and-accounts.md).
+enable_confirmations = true
 max_frequency = "60s"
 otp_expiry = 3600
 

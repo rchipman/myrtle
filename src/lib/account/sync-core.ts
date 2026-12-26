@@ -102,13 +102,41 @@ export const SYNCED_SETTINGS = [
 export const SETTINGS_SYNCED_KEY = "myrtle-settings-synced";
 /** When each setting last changed here, until it reaches the account. */
 export const SETTINGS_EDITED_KEY = "myrtle-settings-edited";
-/** Whose account this browser's progress was last synced with. */
+/**
+ * Whose account this browser's progress was last synced with: an owner
+ * record (`ownerRecord`). Cleared by Delete my account.
+ */
 export const SYNC_OWNER_KEY = "myrtle-sync-owner";
 /**
- * The progress this browser held when another account signed in: kept, not
- * merged into the new account, so it can be recovered by hand.
+ * Before an owner record: the progress this browser held for that reader
+ * when another account signed in. Kept, not merged into the new account;
+ * merged back when its own reader signs in here again.
  */
-export const OTHER_ACCOUNT_KEY = "myrtle-progress-other-account";
+export const KEPT_PREFIX = "myrtle-progress-other-account:";
+
+/**
+ * Who an account belongs to, as this browser keeps it: the account's id,
+ * then a SHA-256 of its email when there is one. An account deleted and made
+ * again has a new id; the hash still says it is the same reader, without
+ * leaving their address behind on a shared browser. Never sent anywhere.
+ */
+export async function ownerRecord(id: string, email?: string) {
+  // No crypto.subtle on a page that isn't https (the dev server by tailnet).
+  if (!email || !globalThis.crypto?.subtle) return id;
+  const bytes = new TextEncoder().encode(email.trim().toLowerCase());
+  const hash = await crypto.subtle.digest("SHA-256", bytes);
+  const hex = Array.from(new Uint8Array(hash), (b) =>
+    b.toString(16).padStart(2, "0"),
+  ).join("");
+  return `${id} ${hex}`;
+}
+
+/** Whether two owner records are one reader: the same account, or the same email. */
+export function sameReader(a: string, b: string): boolean {
+  const [idA, emailA] = a.split(" ");
+  const [idB, emailB] = b.split(" ");
+  return idA === idB || (!!emailA && emailA === emailB);
+}
 
 export type SettingsMap = Record<string, { v: string; at: number }>;
 
