@@ -43,9 +43,12 @@ export function ideaPictures(
     for (const r of parseRef(ref)?.ranges ?? []) {
       const key = `${r.start.book} ${r.start.chapter}`;
       if (r.start.book !== osis || seen.has(key)) continue;
-      seen.add(key);
+      // a chapter is spent only once its picture is taken: a later passage
+      // in it may meet the scene's verses where an earlier one missed
       const image = passageChapterArt(r);
-      if (image) chapters.push({ brief: key, image });
+      if (!image) continue;
+      seen.add(key);
+      chapters.push({ brief: key, image });
     }
   }
   if (chapters.length) return chapters;
