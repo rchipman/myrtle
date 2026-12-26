@@ -49,7 +49,14 @@ export function PictureLightbox({
       <button
         type="button"
         tabIndex={tabIndex}
-        onClick={() => box.current?.showModal()}
+        onClick={() => {
+          box.current?.showModal();
+          // Focus the viewer itself, not its first link: without this, Safari
+          // on a phone lands on the credit's link and rings it (Rob,
+          // 2026-12-26, lightbox-credit-focus-ring). React's autoFocus is not
+          // written to the page, so the dialog's own focusing never sees it.
+          box.current?.focus();
+        }}
         aria-label={`Expand ${name}`}
         data-tip="Expand"
         className={cn(
@@ -61,6 +68,7 @@ export function PictureLightbox({
       </button>
       <dialog
         ref={box}
+        tabIndex={-1}
         aria-label={name}
         onClick={(e) => {
           // anywhere but the credit's link: the picture fills the box, so
@@ -68,7 +76,7 @@ export function PictureLightbox({
           if (!(e.target as Element).closest("a")) box.current?.close();
         }}
         className={cn(
-          "fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-black/95 p-0 text-white open:flex",
+          "fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none flex-col bg-black/95 p-0 text-white outline-none open:flex",
           MODAL_BACKDROP,
         )}
       >
@@ -104,8 +112,6 @@ export function PictureLightbox({
         <button
           type="button"
           onClick={() => box.current?.close()}
-          // focus on opening lands here, not on the credit's link
-          autoFocus
           aria-label="Close"
           className="absolute top-3 right-3 grid size-11 place-items-center rounded-full bg-white/10 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-white"
         >
