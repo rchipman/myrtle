@@ -189,7 +189,9 @@ describe("follow along targets (path-narration-follow-along)", () => {
     const isaiah = read.indexOf("Isa 52:13");
     expect(isaiah).toBeGreaterThanOrEqual(0);
     expect(read.indexOf("Acts 8:34-35")).toBeGreaterThan(isaiah);
-  });
+    // Its first import loads every path's script: past 30 s in build:main's
+    // coverage run on a busy Mac (release-2-to-main).
+  }, 120_000);
 
   it("names a reading no lead-in reads, and a lead-in that isn't a reference", () => {
     const ideas = [

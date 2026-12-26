@@ -57,7 +57,9 @@ describe("narration keys both ways (narration-pipeline-checks)", () => {
         wordLight: [],
       });
     }
-  });
+    // Reads every narrated path: 8 s alone, past 30 s in build:main's
+    // coverage run on a busy Mac (release-2-to-main).
+  }, 120_000);
 
   it("finds a voiced clip no stop plays", async () => {
     const { pathReport } = await import("./narration-keys");
