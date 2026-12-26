@@ -77,6 +77,8 @@ describe("readings mirror", () => {
     expect(loudnormFilter(measured)).toBe(
       "loudnorm=I=-17.5:TP=-1.5:LRA=11:measured_I=-19:measured_TP=-3.7:measured_LRA=4.2:measured_thresh=-29.4:linear=true:print_format=json",
     );
+    // a second try, for a copy a loud peak held down, asks for more
+    expect(loudnormFilter(measured, -16.26)).toContain("loudnorm=I=-16.26:");
     expect(() => ebur128Report("no such file")).toThrow();
     const made = loudnormReport(
       'x\n{\n"input_i" : "-19.00",\n"output_i" : "-17.60",\n"normalization_type" : "dynamic"\n}\n',

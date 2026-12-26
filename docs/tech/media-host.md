@@ -96,8 +96,9 @@ host too (readings-mirror-r2), so a busy month never leans on those sites.
   stopped run just starts again. Needs ffmpeg.
 - Each copy is re-encoded on the way: 64 kbps mono MP3 at 44.1 kHz, at the
   narrator's -17.5 LUFS (`ebur128` measures, `loudnorm` makes it; true peak
-  -1.5 dBTP). A copy more than 1 LU off is refused, and a run that leaves the
-  bucket over 7 GB fails. The settings and the measured loudness are on the
+  -1.5 dBTP). A copy more than 1 LU off, held down by a loud peak, is made
+  once more, aimed higher, and refused if it is still off. A run that leaves
+  the bucket over 7 GB fails. The settings and the measured loudness are on the
   object. The word timings don't change: a copy lines up with its source.
   `node scripts/audio/reader-loudness.mjs --mirror` measures each voice's
   copies against the narrator.

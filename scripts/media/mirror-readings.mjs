@@ -138,10 +138,11 @@ export function ebur128Report(stderr) {
 }
 
 /** The second pass's filter, from what the first measured. The range is let
- * be as wide as the reading's own, so only a peak makes loudnorm limit. */
-export function loudnormFilter(m) {
+ * be as wide as the reading's own, so only a peak makes loudnorm limit.
+ * `lufs` is the level asked for, when it isn't the target itself. */
+export function loudnormFilter(m, lufs = TARGET.lufs) {
   const lra = Math.min(50, Math.max(11, Math.ceil(m.input_lra)));
-  return `loudnorm=I=${TARGET.lufs}:TP=${TARGET.peak}:LRA=${lra}:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:linear=true:print_format=json`;
+  return `loudnorm=I=${lufs}:TP=${TARGET.peak}:LRA=${lra}:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:linear=true:print_format=json`;
 }
 
 async function fetchReading(url) {
@@ -173,15 +174,21 @@ async function level(bytes) {
         ...["-af", "ebur128=peak=true:framelog=quiet", "-f", "null", "-"],
       ]),
     );
-    const made = loudnormReport(
-      await ffmpeg([
-        ...["-i", from, "-map", "0:a:0", "-ac", "1"],
-        ...["-af", loudnormFilter(measured), "-ar", String(TARGET.hz)],
-        ...["-c:a", "libmp3lame", "-b:a", `${TARGET.kbps}k`],
-        ...["-map_metadata", "-1", to],
-      ]),
-    );
-    if (!(Math.abs(made.output_i - TARGET.lufs) <= TOLERANCE))
+    const make = async (lufs) =>
+      loudnormReport(
+        await ffmpeg([
+          ...["-i", from, "-map", "0:a:0", "-ac", "1"],
+          ...["-af", loudnormFilter(measured, lufs), "-ar", String(TARGET.hz)],
+          ...["-c:a", "libmp3lame", "-b:a", `${TARGET.kbps}k`],
+          ...["-map_metadata", "-1", to],
+        ]),
+      );
+    const off = (m) => m.output_i - TARGET.lufs;
+    let made = await make(TARGET.lufs);
+    // Held down by a loud peak: once more, asking for as much more as it lost.
+    if (Math.abs(off(made)) > TOLERANCE)
+      made = await make(+(TARGET.lufs - off(made)).toFixed(2));
+    if (!(Math.abs(off(made)) <= TOLERANCE))
       throw new Error(`came out at ${made.output_i} LUFS`);
     return { body: readFileSync(to), measured, made };
   } finally {
