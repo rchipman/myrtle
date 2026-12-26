@@ -14,6 +14,13 @@
       "Now a look around, beyond the story itself.",
       "It helps to know a little about the time and the place.",
       "Before we go on, a glance at the wider world."
+    ],
+    "spotlight": [
+      "Let's pause here for a closer look.",
+      "One more thing worth knowing from this part of the story.",
+      "Now, a spotlight on something from this stop.",
+      "Before we go on, a closer look at one part of the story.",
+      "Here's something to keep in mind as the story goes on."
     ]
   },
   "stops": {
@@ -36,7 +43,8 @@
         "/art/ideas/luke/tissot-the-miraculous-draught-of-fishes.webp": "The painting on this page is The Miraculous Draught of Fishes by James Tissot, made between 1886 and 1894 and now in the Brooklyn Museum. Tissot, born in Nantes, had worked as a painter in Paris and London until 1885, when he had a religious vision in the Church of Saint Sulpice in Paris. He gave the rest of his life to the Bible, travelling to the Middle East to study its land and people. Here fishermen haul in a net heaving with fish, while Jesus leans from the boat behind and a man kneels at his feet. It is Luke's great catch, the part Mark leaves out.",
         "/art/ideas/luke/raphael-miraculous-draught-of-fishes.webp": "Here is Raphael's Miraculous Draught of Fishes, painted in 1515 and 1516 as a full-size design for a tapestry. Pope Leo the Tenth ordered a set of tapestries for the Sistine Chapel, and Raphael's designs went to Brussels to be woven. Raphael was born in Urbino, the son of a court painter, and came to Rome in 1508 to work for Pope Julius the Second. He died there in 1520, aged 37. Peter kneels in the boat with his hands open toward Jesus, the boat heaped with fish, while men behind drag the net and cranes stand in the shallows: Peter falling at Jesus' knees.",
         "/art/ideas/mark/armitage-christ-calling-james-and-john.webp": "This is Christ Calling the Apostles James and John, painted in 1869 by Edward Armitage and now in the Sheffield museums' collection. Armitage was a Londoner who trained in Paris, and in 1843 he won a prize in the competition to decorate the new Palace of Westminster. He and his wife had no children, but they gave a home to three elderly ladies, who became known as Armitage's mothers. Jesus in blue stands on a rocky point beside a boat with a great sail, an old man reclining aboard, while two men with staffs and bundles wait behind him. Following, here, means setting out on Mark's long road."
-      }
+      },
+      "spotlight": "Peter is Simon, a fisherman from Bethsaida with a home in Capernaum, a wife, and a brother, Andrew, who fished beside him. Mark lists him first among the Twelve, and Jesus gives him the name Peter, the rock. This path follows him from his boat to leading the church in Jerusalem, through every stumble on the way."
     },
     "peter-walks-on-the-water": {
       "welcome": "Good to have you on board. It is around the year 29, and nearly all of this stop takes place out on the water, in the dark.",
@@ -53,7 +61,8 @@
         "/art/paths/sketch/peter-walks-on-the-water.webp": "Here is Myrtle's own sketch for this stop. In a rough sea, Jesus stands on the waves and grips the hand of Peter, who has sunk to his chest, while the others lean out of a boat with a torn sail. Peter's courage and his fear in one moment.",
         "/art/ideas/matthew/jesus-saves-peter-from-sinking.webp": "This wood engraving comes from a book called The Story of the Bible from Genesis to Revelation, printed in 1873. Jesus, with light around his head, stands on the waves and takes Peter's hand as Peter goes down into the water, while the disciples watch from their boat. It is Matthew's scene: a man walking on the waves, which Job says only God does.",
         "/art/chapters/job-9.webp": "This engraving is Job Speaks with His Friends, by Gustave Doré, from his illustrated Bible of 1866. Doré was born in Strasbourg in 1832, and by about 15 he was drawing cartoons for a Paris magazine. His Bible was a great success, and at the height of his career some 40 craftsmen were cutting his drawings into wooden blocks for printing. Job sits on a heap of straw with one arm raised to the sky, while three friends listen. It is Job who says that God alone treads on the waves of the sea."
-      }
+      },
+      "spotlight": "The Sea of Galilee is a freshwater lake in northern Israel, about 13 miles long and more than 200 meters below sea level. Luke calls it the Lake of Gennesaret, and John the Sea of Tiberias. Peter fished these waters for his living, which makes his fright when he begins to sink all the more telling."
     },
     "you-are-the-rock": {
       "welcome": "Welcome to the far north, a long walk from the boats. This stop turns on a single question, and Peter's answer to it is only half the story.",
@@ -68,7 +77,8 @@
       "art": {
         "/art/paths/sketch/who-do-you-say.webp": "Myrtle's own sketch opens this stop. Below a red cliff with carved niches and a cave where a spring runs out, Peter stands among the disciples with his hand on his chest, answering Jesus. Here at Caesarea Philippi, Jesus calls him the rock.",
         "/art/ideas/matthew/perugino-delivery-of-the-keys.webp": "Here is Christ Handing the Keys to Saint Peter, a fresco Pietro Perugino painted on a wall of the Sistine Chapel in 1481 and 1482. Perugino was born Pietro Vannucci in Città della Pieve, in Umbria, and his nickname means the man from Perugia. Pope Sixtus the Fourth called him to Rome to paint the new chapel's walls, and the young Raphael is thought to have been his pupil. Jesus in blue hands a golden key to the kneeling Peter, apostles on either side, a paved square and domed temple behind. Painted for the pope's own chapel, it shows the keys as Catholic teaching reads them."
-      }
+      },
+      "spotlight": "Caesarea Philippi lies far to the north, at the foot of Mount Hermon, beside a spring of the Jordan and an old shrine of the god Pan. Philip the Tetrarch made it his capital about 3 BC. On the road to its villages, Peter says that Jesus is the Christ, the Son of the living God."
     },
     "three-shelters-on-the-mountain": {
       "welcome": "You've joined a small climbing party, Jesus and three of his friends. What they see at the top is hard to put into words, though Peter tries.",
@@ -84,7 +94,8 @@
         "/art/paths/sketch/elijah-comes-back.webp": "Myrtle's own sketch opens this stop. On a rocky summit Jesus stands in shining white between Moses, holding the tablets of the law, and Elijah in a rough coat, while Peter, James and John crouch below, shading their eyes. Peter is about to offer three shelters.",
         "/art/ideas/mark/carracci-the-transfiguration.webp": "This is The Transfiguration by Lodovico Carracci, dated 1594 and now in Bologna. Lodovico was born in Bologna, and after travelling to Florence, Parma and Venice he came home to work there. With his cousins Annibale and Agostino he trained young painters by having them draw from nature and from life, and when Annibale went off to Rome, Lodovico stayed at home. Jesus rises in white with his arms lifted in a blaze of light, two bearded figures seated on clouds beside him, while below three disciples look up or shield their eyes. Carracci shows little of the mountain, mostly light and cloud, and Mark gives it no name.",
         "/art/ideas/exodus/tissot-moses-tells-the-elders-to-wait.webp": "Another picture by James Tissot, this one from his Old Testament series, printed in 1904. On bare rock under a dark, stormy sky, Moses holds out a hand to the crowd of men below, a companion with a staff beside him. In Exodus 24 he tells the elders to wait while he climbs Sinai, and then the cloud covers the mountain. Mark's cloud on the mountain echoes that one."
-      }
+      },
+      "spotlight": "James son of Zebedee is a fisherman of Galilee, the brother of John. Jesus called the two from their father's boat and named them Sons of Thunder. With Peter, they were the three Jesus took into Jairus' house and up this mountain. Later King Herod would have James put to death with the sword."
     },
     "the-lord-looked-at-peter": {
       "welcome": "Welcome. This may be the hardest night of Peter's life, and we'll go through it slowly. It is Passover, in the year 30 or 33, and not yet dawn.",
@@ -100,7 +111,8 @@
       "art": {
         "/art/paths/sketch/trials-at-dawn.webp": "Here is Myrtle's own sketch for this stop. Peter sits by a fire with his hands raised, as a servant girl points at him and a rooster crows on the wall. Behind them, guards lead Jesus through an archway. In Luke, this is when the Lord turns and looks at Peter.",
         "/art/ideas/luke/tissot-sorrow-of-saint-peter.webp": "Another of Tissot's Gospel pictures, The Sorrow of Saint Peter, painted between 1886 and 1894 and now in the Brooklyn Museum. Peter hurries alone down worn steps under a dark archway, both hands clutching his head, while a huddle of figures waits in the street behind. Luke says that after the Lord looked at him, Peter went out and wept bitterly."
-      }
+      },
+      "spotlight": "Caiaphas is the high priest in Jerusalem, from about AD 18 to 36, and the son-in-law of Annas. He had told the council it was better for one man to die than for the whole nation to perish. Jesus is led to his house, and it is in that courtyard, by the fire, that Peter denies him."
     },
     "do-you-love-me": {
       "welcome": "Come and stand by the lake again, where Peter's story started. It is early in the morning, some time after Easter.",
@@ -116,7 +128,8 @@
       "art": {
         "/art/paths/sketch/do-you-love-me.webp": "Myrtle's own sketch opens this stop. At dawn on the lake shore, Jesus sits by a charcoal fire with fish and bread, talking with Peter, who kneels with his head bowed, while the others drag in a net full of fish. A second fire, and a second chance.",
         "/art/ideas/john/tissot-feed-my-lambs.webp": "Tissot painted Feed My Lambs between 1886 and 1894, one of his gouaches of the life of Jesus now in the Brooklyn Museum. On a pebbly shore, with the lake and hills behind, Jesus in white rests a hand on Peter's shoulder, and Peter, in a striped cloak, spreads his hands. Three times Jesus asks him if he loves him, and gives him the sheep to feed."
-      }
+      },
+      "spotlight": "John son of Zebedee is a Galilean fisherman, the brother of James, called with him beside the lake. With Peter and James he saw Jesus shine on the mountain and was near him in Gethsemane. The sons of Zebedee are in the boat again this morning, back at the nets, when Peter is called a second time."
     },
     "peter-preaches-at-pentecost": {
       "welcome": "Welcome back to Jerusalem. It is about seven weeks since Passover, and the city is filling up for another feast.",
@@ -134,7 +147,8 @@
         "/art/ideas/acts/el-greco-pentecost.webp": "The painting on this slide is El Greco's Pentecost, from about 1600, now in the Prado in Madrid. He painted it for an Augustinian college in Madrid, the Colegio de Doña María de Aragón. El Greco was born on Crete in 1541 and trained there as an icon painter, then worked in Venice and Rome before settling in Toledo, Spain, in 1577. Here the apostles crowd around Mary, some throwing up their arms, as a white dove shines above and small flames come down on every head: the tongues of fire the verse describes.",
         "/art/ideas/acts/heemskerck-peter-speaks-to-the-people.webp": "This engraving is Saint Peter Speaks to the People about Christ, cut by Philip Galle after a design by Maarten van Heemskerck, and published in 1575, the year after Heemskerck died. Heemskerck, a farmer's son from the Dutch village of Heemskerk, spent four years in Italy in the 1530s, drawing the ruins and statues of Rome, and he drew on those sketches for the rest of his life. Peter stands at the top of a stair with his arm flung out, while the crowd below argues and points, and in the house behind, the disciples still have flames above their heads. This is the sermon in which Peter quotes David.",
         "/art/ideas/joel/desert-locust-swarm-negev.webp": "Adam Matan took this photograph on 24 March 2013, near Revivim in Israel's Negev desert. Scrub and a lone tree stand under a grey sky thick with flying locusts. The prophet Joel, whom Peter quotes at Pentecost, opens his book with a swarm that strips the land bare. Only after God promises to restore what the locusts ate does Joel give the words Peter cites: I will pour out my Spirit on all people."
-      }
+      },
+      "spotlight": "Joel son of Pethuel is a prophet, and his name means the LORD is God. Beyond his father's name the Bible tells nothing about him, and when he lived is much debated. His book tells of locusts and a call to repent, and of God's promise to pour out his Spirit on all people. Peter quotes that promise today."
     },
     "at-the-beautiful-gate": {
       "welcome": "Welcome to the temple courts, in the early years of the church. The afternoon begins with a time of prayer, and it leads to an arrest.",
@@ -153,7 +167,8 @@
         "/art/ideas/acts/raphael-death-of-ananias.webp": "From the same set of Raphael's tapestry designs comes The Death of Ananias. The apostles stand on a raised platform while Ananias lies fallen on the floor before them, and the onlookers throw out their hands and draw back. At the left, goods are being handed out to those in need. It happens earlier in this same chapter of Acts, before the council hears Gamaliel's warning about fighting against God.",
         "/art/ideas/acts/heemskerck-apostles-freed-by-an-angel.webp": "Another print from Philip Galle's Acts series after Heemskerck: The Apostles Delivered from Prison by an Angel. A glowing angel leads a bald, bearded apostle with keys hanging from his hand out of the prison, a line of haloed apostles following, while guards in armor sleep on the stairs around them. In Acts 5 an angel opens the prison doors by night, and by morning the apostles are back teaching in the temple.",
         "/art/ideas/psalms/tissot-procession.webp": "This is James Tissot's The Procession in the Streets of Jerusalem, painted between 1886 and 1894. Jesus in white rides a donkey down steps through a stone arch, as the crowd on every side spreads cloaks and lifts their hands. Psalm 118 is the psalm the crowds sang that day: Blessed is he who comes in the name of the Lord. A few verses earlier comes the stone the builders rejected."
-      }
+      },
+      "spotlight": "The temple in Jerusalem is the center of Jewish worship in Peter's day. Herod began rebuilding and enlarging it around 20 BC, and the work went on for decades. Roman forces would destroy it in AD 70. Jesus had driven the traders out of its courts, and now his followers heal at its gate in his name."
     },
     "the-sheet-from-heaven": {
       "welcome": "Welcome to the coast. There are two towns to keep in mind here, Joppa and Caesarea, and two men, each of them praying when his vision comes.",
@@ -172,7 +187,8 @@
         "/art/ideas/acts/antakya-st-peter-church.webp": "Dosseman, a contributor to Wikimedia Commons, took this photograph in 2004 of the Church of Saint Peter, a cave church cut into Mount Starius outside Antakya, the ancient city of Antioch. Tradition says Peter preached there and laid the foundation of its church. The stone front, with its star-shaped and rose windows and three doors, was rebuilt by Capuchin friars in 1863. In the lines of Acts right after this verse, believers at Antioch begin telling Greeks the good news too.",
         "/art/ideas/acts/eeckhout-vision-of-cornelius.webp": "Here is Vision of Cornelius the Centurion, painted in 1664 by Gerbrand van den Eeckhout and now in the Walters Art Museum in Baltimore. Eeckhout was born and died in Amsterdam. The early writer Arnold Houbraken says he studied with Rembrandt and took on his manner so well that his paintings were mistaken for his master's. He never married, and he wrote poetry too. In a dark room a soldier in a gilded helmet kneels with his arms crossed on his chest, his weapon on the floor, as a winged angel appears in a bank of cloud. It is the Roman officer, told to send for Peter.",
         "/art/ideas/acts/bruegel-conversion-of-paul.webp": "This is The Conversion of Paul, painted on oak in 1567 by Pieter Bruegel the Elder and now in the Kunsthistorisches Museum in Vienna. As a young man Bruegel travelled through Italy as far south as Calabria, and back in Antwerp he designed more than forty prints for the publisher Hieronymus Cock. He died in Brussels just two years after this picture. An army winds up a steep mountain pass, and in its middle, small among the horses, Saul lies fallen. His turning comes in Acts 9, just before Peter's journey along the coast: the man who will carry the message far into the Gentile world."
-      }
+      },
+      "spotlight": "Joppa is an old port on Israel's coast, today Jaffa, in the south of Tel Aviv. Long before Peter, the prophet Jonah came down here to find a ship and run from God's call to Nineveh. Peter, staying with a tanner by the sea, goes the other way, from Joppa to a Gentile's door."
     },
     "out-of-herods-prison": {
       "welcome": "Welcome to the last stop on Peter's path. It is about the year 44. We start in a prison and finish with a letter that carries his name.",
@@ -195,7 +211,8 @@
         "/art/ideas/1-peter/fouquet-building-the-temple.webp": "This painting in a book is by Jean Fouquet, the French illuminator born in Tours about 1420. As a young man he went to Italy and painted a portrait of Pope Eugene the Fourth, and late in life he became court painter to King Louis the Eleventh. This page, from a copy of Josephus's history of the Jews made around 1470 to 1475, shows the temple in Jerusalem being built: masons cut blocks, porters carry stone, and a great golden front rises, still unfinished at the top. Peter says God is building a house too, made of living stones.",
         "/art/ideas/1-peter/luyken-wicked-tenants.webp": "This etching is by Jan Luyken, the Amsterdam poet and engraver, and first appeared in a Bible history published in Amsterdam in 1703. Luyken joined the Mennonite church at 26, and he made 104 etchings for the 1685 edition of the Martyrs Mirror. Here tenants with sickles raised seize the vineyard owner's son and drag him away, the vineyard's tower behind them. It is the parable Jesus ends with the stone the builders rejected.",
         "/art/ideas/psalms/tissot-procession.webp": "Tissot's procession comes back here for a second look. Notice the children at the front, singing and clapping, and the faces crowding the stairs and rooftops on either side. Within days of that welcome Jesus told, in the temple, the parable that ends with the rejected stone, the stone Peter calls living, and then he was rejected himself."
-      }
+      },
+      "spotlight": "Herod Agrippa the First is a grandson of Herod the Great, and king of Judea from AD 41 to 44. He had James, the brother of John, killed with the sword, then arrested Peter at the Feast of Unleavened Bread. Soon after, at Caesarea, the crowd hailed him as a god, and Acts says an angel struck him down."
     }
   },
   "further": {

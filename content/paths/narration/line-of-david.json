@@ -14,6 +14,13 @@
       "It helps to know what life was like at this point in the story.",
       "Now for some of the history around this stop.",
       "Before the reading, a few things worth knowing about the time and the place."
+    ],
+    "spotlight": [
+      "Let's pause here for a closer look.",
+      "One more thing worth knowing from this part of the story.",
+      "Now, a spotlight on something from this stop.",
+      "Before we go on, a closer look at one part of the story.",
+      "Here's something to keep in mind as the story goes on."
     ]
   },
   "stops": {
@@ -33,7 +40,8 @@
       "art": {
         "/art/paths/sketch/obed-is-born.webp": "Here is Myrtle's own sketch for this stop. Naomi sits on a bench outside a stone house, with the baby in her lap and Ruth close beside her. The neighbor women have gathered round, one pointing to the child, and sheaves of grain lean against the wall. This baby is Obed, the first link in the line to David.",
         "/art/paths/obed-is-born.webp": "The painting on this slide is Boaz Assumes the Legacy of Elimelech, by Jan Victors, from about 1651 to 1653. Victors was a Dutch painter in Amsterdam who painted many scenes from the Old Testament. At the city gate, Boaz in a purple robe and turban sits among the elders while a kinsman in blue hands over his shoe. Ruth stands at the right in a red gown. The deal at the gate makes the marriage that gives Naomi a grandson."
-      }
+      },
+      "spotlight": "Boaz is a landowner of Bethlehem, a relative of Naomi's late husband Elimelech. He watched over Ruth while she gleaned in his field, then stood up at the town gate as the family's redeemer, bought back Elimelech's land and married her. Their son Obed is the first link in the family line this path follows."
     },
     "jesses-youngest": {
       "welcome": "Here is the second stop on David's line. We meet David himself this time, though at first nobody thinks to mention him.",
@@ -52,7 +60,8 @@
       "art": {
         "/art/paths/sketch/jesses-youngest.webp": "This picture is one of Myrtle's own sketches. Old Samuel tips a horn of oil over a boy who kneels with his shepherd's staff, his sheep close behind him. Off to one side stand Jesse and the older brothers, watching. The youngest, left out with the flock, is the one God chose.",
         "/art/paths/jesses-youngest.webp": "The painting on this slide is The Anointing of David by Samuel, by Félix-Joseph Barrias, from 1842. Barrias was a French painter who won the Prix de Rome, the leading prize for young artists in France. Samuel in a white robe raises his horn of oil over the boy David, who bows his head in a green kilt. Jesse sits at the left, and the older sons look on. The least likely son is the one anointed."
-      }
+      },
+      "spotlight": "Samuel is Hannah's son, the boy she asked the LORD for and gave back to serve at Shiloh. He grew up to be a prophet and the last of Israel's judges, travelling a yearly circuit from his home at Ramah. He anointed Saul as king, and in this stop his oil runs down the head of David."
     },
     "king-of-all-israel": {
       "welcome": "The shepherd boy is a grown man now, and the crown is close. This stop has two cities in it, first Hebron and then Jerusalem.",
@@ -70,7 +79,8 @@
       "art": {
         "/art/paths/sketch/king-after-gods-heart.webp": "Here is one of Myrtle's own sketches. David dances with his arms in the air, a red cloak left lying on the road. Behind him, men in white carry the golden ark on poles, and people play harps and drums and clap all the way up to the city gate. The ark is coming up to the City of David.",
         "/art/paths/king-of-all-israel.webp": "The picture on this slide is David as King of Israel, an engraving from 1575, from a printed book about David's life. David sits crowned and enthroned in armour, and a kneeling man holds out the keys of the city to him. Soldiers stand guard behind, a mother holds her child, and troops march past a town in the distance. The tribes come and hand him the kingdom."
-      }
+      },
+      "spotlight": "David is the shepherd from Bethlehem who became Israel's second king, and the great-grandson of Ruth and Boaz. He was thirty when he began to reign. He ruled seven and a half years at Hebron and thirty-three more in Jerusalem, the city he takes in this stop and makes his own."
     },
     "a-house-forever": {
       "welcome": "This stop is the heart of the path. Everything that follows, king after king, leans on one promise God makes here.",
@@ -85,7 +95,8 @@
       },
       "quizIntro": "Here are some questions on the message Nathan brought.",
       "explorerRecap": "David came with a plan and went away with a promise. He would not build the temple, but a son of his would, and the family would go on. So from here, whenever David's line is in danger, that promise is at stake.",
-      "handoff": "By our next stop David is old, and a son he did not choose is already calling himself king."
+      "handoff": "By our next stop David is old, and a son he did not choose is already calling himself king.",
+      "spotlight": "Nathan is a prophet at David's court in Jerusalem. In this stop he brings the king God's promise that his house, kingdom and throne will last forever. Later he confronts David over Bathsheba with a story about a stolen lamb. Even so, the promise of this night is the one the rest of this path waits to see kept."
     },
     "solomon-on-the-throne": {
       "welcome": "God has promised David a son on his throne, but David has several sons. At this stop one of them is chosen, and there isn't much time.",
@@ -104,7 +115,8 @@
       "art": {
         "/art/paths/sketch/wisdom-and-a-temple.webp": "This stop's picture is one of Myrtle's own sketches. Solomon stands on a platform in a purple robe, his arms spread wide, on the day the temple is dedicated. Priests climb toward a doorway full of bright cloud, people kneel all around, and a great basin rests on bronze oxen. When this stop begins, that day is still years away.",
         "/art/paths/solomon-on-the-throne.webp": "The picture on this slide is Solomon Anointed King, an engraving after a design by Frans Floris, from the sixteenth century. Floris was a painter in Antwerp who had studied in Italy and led one of the busiest workshops of his day. Young Solomon kneels as an old man pours oil from a horn over his head, beside David's mule. Trumpeters blow their horns and the crowd raises its arms: David has kept his word."
-      }
+      },
+      "spotlight": "Solomon is the son of David and Bathsheba, and the third king of Israel. When he was born, God sent word through Nathan to call him Jedidiah, because the LORD loved him. Early in his reign he asked God for an understanding heart. He is the son of David who builds God a house, as Nathan's promise said."
     },
     "a-lamp-in-jerusalem": {
       "welcome": "Here the kingdom David built breaks in two. All the way through, keep an eye out for one small lamp.",
@@ -123,7 +135,8 @@
       "art": {
         "/art/paths/sketch/a-lamp-in-jerusalem.webp": "Here is Myrtle's own sketch for this stop. Look for the clay lamp burning at King Rehoboam's feet. He stands stiffly above it in a red robe, while the men of the north stand facing him, and one of them shakes a fist. Behind the crowd, their tents are pitched below the hills. Only the lamp of David's house stays lit.",
         "/art/paths/a-lamp-in-jerusalem.webp": "The picture on this slide is Ahijah Tears His Cloak for Jeroboam, an engraving by Jan Luyken, from about 1712. Luyken was a Dutch poet and engraver in Amsterdam who made thousands of illustrations for books, the Bible among them. The long-bearded prophet reaches out as young Jeroboam, a sword at his side, takes hold of pieces of the torn cloak, in a garden with mountains behind. Ten pieces mean ten tribes torn away."
-      }
+      },
+      "spotlight": "Rehoboam is Solomon's son, and the first king of Judah after the kingdom splits. At Shechem he turned away the advice of the elders and listened to the young men he grew up with. The northern tribes went with Jeroboam. Rehoboam kept Jerusalem and Judah, because God had promised that David would always have a lamp there."
     },
     "joash-hidden-in-the-temple": {
       "welcome": "Everything in this stop depends on one small boy, and on a few people who can keep a secret.",
@@ -142,7 +155,8 @@
       "art": {
         "/art/paths/sketch/joash-hidden-in-the-temple.webp": "This picture is one of Myrtle's own sketches. Jehoiada the priest lowers a crown onto a boy's head in the temple court. The child holds an open scroll, guards with spears and shields stand all around him, and the people are clapping. The one child left of David's line is king.",
         "/art/paths/joash-hidden-in-the-temple.webp": "The picture on this slide is Athaliah Tears Her Clothes before the High Priest, a woodcut from the sixteenth century. Its maker is not known. In a pillared hall, the child king Joash sits crowned on his throne with the high priest beside him. Queen Athaliah lurches forward, tearing at her robes, and at the left a guard raises a sword. Her plot to end David's line has failed."
-      }
+      },
+      "spotlight": "Jehosheba is a king's daughter, the sister of King Ahaziah of Judah. When Athaliah set out to kill the royal family, Jehosheba stole away her baby nephew Joash and hid him with his nurse. He stayed hidden in the house of the LORD for six years. Without her quick hands, David's line would have ended here."
     },
     "a-shoot-from-the-stump": {
       "welcome": "More than a century has passed since the boy king was crowned. This time the danger comes from outside, and the hope comes from a prophet.",
@@ -160,7 +174,8 @@
       "art": {
         "/art/paths/sketch/a-child-is-promised.webp": "Here is one of Myrtle's own sketches. Isaiah stands on a flat rooftop with a scroll in one hand, pointing to where the sky is growing light. Smoke rises in the distance behind him, and in the street below, people stop to look up. Even in dark days, the prophet points to a king to come.",
         "/art/paths/a-shoot-from-the-stump.webp": "The picture on this slide is The Tree of Jesse, an engraving by Israhel van Meckenem, from about 1480 to 1500. Van Meckenem was a German goldsmith and engraver, one of the busiest printmakers of his century. Jesse lies asleep at the bottom, and from him grows a tangle of curling vines full of crowned kings, David with his harp among them. Mary and the child sit at the top. It is Isaiah's shoot from the stump of Jesse."
-      }
+      },
+      "spotlight": "Isaiah son of Amoz is a prophet in Jerusalem in the 700s BC, through the reigns of four kings of Judah from Uzziah to Hezekiah. In the year Uzziah died, he saw the Lord on a throne and answered, Here am I, send me. His picture of a shoot from Jesse's stump kept the hope of David's line alive."
     },
     "the-lamp-burns-low": {
       "welcome": "This is the darkest stop on the path. It starts with a king who does his best, and it ends in a foreign city.",
@@ -179,7 +194,8 @@
       "art": {
         "/art/paths/sketch/both-kingdoms-fall.webp": "This stop's picture is one of Myrtle's own sketches. A long line of people stretches all the way back to Jerusalem, carrying bundles and holding children by the hand, with soldiers in bronze helmets marching alongside. Beyond them the walls are broken, and smoke climbs over the city and the temple. No son of David is left on the throne.",
         "/art/paths/the-lamp-burns-low.webp": "This picture is not a painting but a photograph of a Babylonian clay tablet, from about 580 BC. It is a broken brown tablet, pressed with rows of tiny wedge-shaped signs and held up on a clear stand. It lists rations given out in Babylon, and among the names is Jehoiachin, king of Judah. The captive king is fed, and the lamp is not out."
-      }
+      },
+      "spotlight": "Jehoiachin was eighteen when he became king of Judah, and he reigned only three months. He surrendered to Nebuchadnezzar and was carried off to Babylon in 597 BC. Clay tablets from Babylon list oil rations for him and his sons. In the thirty-seventh year of his exile he was let out of prison, and David's line was still alive."
     },
     "zerubbabel-the-signet": {
       "welcome": "The road turns back to Jerusalem. The governor here is one of David's own family, but he has no crown to wear.",
@@ -197,7 +213,8 @@
       "art": {
         "/art/paths/sketch/zerubbabel-the-signet.webp": "Here is Myrtle's own sketch for this stop. Zerubbabel leans over a scroll and presses his signet ring into a lump of red clay. The prophet Haggai stands talking beside him, and behind them builders on scaffolds raise the temple walls, block by block. The ring is a sign that God has not let go of David's line.",
         "/art/paths/zerubbabel-the-signet.webp": "The picture on this slide is Haggai before Zerubbabel and Joshua, a woodcut after Lucas Cranach the Younger, made between 1534 and 1600. Cranach the Younger ran his family's workshop in Wittenberg, which made woodcuts for printed Bibles. The prophet in a long robe stands and speaks to the governor and the high priest, seated under a great tree, with unfinished walls beside them and the city behind. Haggai stirs them up to build."
-      }
+      },
+      "spotlight": "Zerubbabel is governor of Judah after the exile, under Persia, and a descendant of David through the captive King Jehoiachin. With Joshua the high priest he leads the rebuilding of the temple. Zechariah tells him the work will be done not by might nor by power, but by God's Spirit. Matthew names him in the line of Jesus."
     },
     "son-of-david-born": {
       "welcome": "With this stop we step into the New Testament. Rome rules the land now, and David's family are ordinary people again.",
@@ -211,7 +228,8 @@
       },
       "quizIntro": "Let's pause for some questions on Gabriel and Mary.",
       "explorerRecap": "Two people say yes in this stop, one out loud and one by getting up and doing it. Because Joseph takes the child as his own, Jesus has a place in David's family. The promise Nathan once carried to a palace has come to a village.",
-      "handoff": "When we meet Jesus next, he is a grown man, and strangers are calling out to him by an old family title."
+      "handoff": "When we meet Jesus next, he is a grown man, and strangers are calling out to him by an old family title.",
+      "spotlight": "Joseph is Mary's husband, a man of David's house living in Nazareth. Matthew calls him a righteous man and tells much of the story through his eyes. Joseph obeyed each of the four dreams Matthew records, yet the Gospels record no word he spoke. His family line is why Jesus is born in David's town."
     },
     "hosanna-to-the-son-of-david": {
       "welcome": "This stop brings Jesus to David's own city. He has been teaching and healing, and people are asking who he really is.",
@@ -228,7 +246,8 @@
       "art": {
         "/art/paths/sketch/hosanna.webp": "This picture is one of Myrtle's own sketches. Jesus rides a donkey down the hillside, with the walls and the temple of Jerusalem ahead of him. A woman spreads a cloak on the road, and all around her people wave palm branches. The crowd is hailing the Son of David.",
         "/art/paths/hosanna-to-the-son-of-david.webp": "The picture on this slide is Jesus' Entry into Jerusalem, an outline print for colouring, made by L. Prang and Company of Boston in 1892. Louis Prang's firm was known for its colour printing, and for making Christmas cards popular in America. In brown lines, Jesus rides a donkey while someone kneels to spread a cloth before him. One figure waves a cloth overhead, and a woman lifts a child to see. The king comes into his city."
-      }
+      },
+      "spotlight": "Messiah means anointed one, and Christ is the same word in Greek. Priests and kings were anointed with oil, and Samuel anointed both Saul and David. After God promised David a lasting throne, many came to hope for a king from his line. The crowd's shout of Hosanna to the Son of David is that hope said out loud."
     },
     "the-root-of-david": {
       "welcome": "This is the last stop on David's line. You have come a long way from that doorstep in Bethlehem.",
@@ -244,7 +263,8 @@
       },
       "quizIntro": "Let's see how much of the throne room you remember.",
       "explorerRecap": "In Revelation, David's heir wins by giving his life. This path began with Ruth, a woman from Moab, and it ends with a song about people from every nation. One family carried the promise, and in John's vision the invitation is for anyone who is thirsty.",
-      "handoff": "Our path along David's line is complete. Scholars, the path test is waiting; Explorers, your passport is full."
+      "handoff": "Our path along David's line is complete. Scholars, the path test is waiting; Explorers, your passport is full.",
+      "spotlight": "Jesus is a Jewish teacher from Nazareth in Galilee, baptized by John in the Jordan and crucified in Jerusalem under Pontius Pilate. His name is the Greek form of Joshua. Christians confess him as the Messiah and the Son of God. Here, at the close of the Bible, he names himself both the root and the offspring of David."
     }
   },
   "further": {

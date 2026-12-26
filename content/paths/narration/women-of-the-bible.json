@@ -14,6 +14,13 @@
       "Before we read, a little about the times.",
       "It helps to know what life was like around them.",
       "Now a wider look, at the people and customs behind this story."
+    ],
+    "spotlight": [
+      "Let's pause here for a closer look.",
+      "One more thing worth knowing from this part of the story.",
+      "Now, a spotlight on something from this stop.",
+      "Before we go on, a closer look at one part of the story.",
+      "Here's something to keep in mind as the story goes on."
     ]
   },
   "stops": {
@@ -31,7 +38,8 @@
       "art": {
         "/art/paths/sketch/sarah-laughs.webp": "Here is Myrtle's own sketch for this stop. Three visitors rest under a great tree while Abraham brings them bread on a dish, and goats lie nearby. Behind him, at the opening of the tent, Sarah has a hand to her mouth. She has just heard that she will have a son, and she is laughing.",
         "/art/paths/sarah-laughs.webp": "The painting on this slide is Abraham and the Three Angels, by Gérard de Lairesse, from about 1675 to 1700. Lairesse was born in Liège and worked in Amsterdam, and after losing his sight he wrote a much-read book on painting. Abraham, old and white-bearded, bows with a dish of fruit beside the three visitors at the table. Behind a half-open door, a veiled woman peers out to listen. That is Sarah, hearing the promise."
-      }
+      },
+      "spotlight": "Sarah is Abraham's wife, first called Sarai, and also his half-sister, the daughter of his father. She left Ur with him and waited year after year with no child. God changed her name and said she would be the mother of nations. Later she would say God had made her laugh, and everyone who heard would laugh with her."
     },
     "miriam-sings": {
       "welcome": "This is the second stop, and we've come to the book of Exodus. You'll meet several women here, and most of them are taking a risk.",
@@ -48,7 +56,8 @@
       "art": {
         "/art/paths/sketch/miriam-sings.webp": "This picture is one of Myrtle's own sketches. The women of Israel are dancing on the shore with tambourines held high over their heads. Their families have gathered round to watch, and Moses and Aaron stand on a rise nearby. The sea behind them is calm now. This is the song Miriam leads after the crossing.",
         "/art/paths/miriam-sings.webp": "The painting on this slide is Miriam, by Anselm Feuerbach, from 1862. Feuerbach was a German painter who spent many years in Rome and loved subjects from the ancient world. Miriam stands close up, dark-haired, in a green robe with a red mantle, holding a tambourine beside her and gazing off to one side. Here she is a prophet in her own right, the one who leads Israel's women in song."
-      }
+      },
+      "spotlight": "Miriam is the sister of Moses and Aaron, and the Bible calls her a prophetess. After the crossing of the sea she led the women in song and dance. The prophet Micah names her with Moses and Aaron as leaders God sent. Jewish tradition holds that she is the sister who watched over baby Moses among the reeds."
     },
     "deborah-judges": {
       "welcome": "Hello, and welcome to stop three. We're in the book of Judges now, where trouble keeps coming back, and so does help.",
@@ -67,7 +76,8 @@
       "art": {
         "/art/paths/sketch/deborah-judges.webp": "Here is one of Myrtle's own sketches. Deborah sits on a bench under a tall palm, with people waiting on either side of her. One of them is a soldier with a spear in his hand, and a round hill rises in the distance. People come to her for judgment, and the soldier has come for her orders.",
         "/art/paths/deborah-judges.webp": "The picture on this slide is Deborah Speaks with Barak, a print from an illustrated Bible of 1645. Deborah sits under a palm tree beside her shield and reaches out her hand, while Barak stands over her in armor holding a spear. Behind them the armies are already clashing. The print puts her word and the battle it starts side by side."
-      }
+      },
+      "spotlight": "Deborah is a prophetess who judges Israel from under a palm tree in the hills of Ephraim. She is the only woman judge named in the Hebrew Bible, and her name means bee. She sent Barak to Mount Tabor and went with him when he would not go alone. After Sisera's defeat, the land had rest for forty years."
     },
     "ruth-chooses": {
       "welcome": "Good to have you with us for stop four. The book of Ruth is only four chapters long, and it follows one family through loss and out the other side.",
@@ -81,7 +91,8 @@
       },
       "quizIntro": "How well do you remember that road out of Moab? Here are some questions.",
       "explorerRecap": "Ruth had every reason to go home, and no one would have blamed her. She walked to Bethlehem with Naomi, worked in the fields so they could eat, and then took a risk in the dark so they could have a future. Her loyalty is made of ordinary days as well as one brave speech.",
-      "handoff": "Hannah is next. We'll find her at Shiloh, where a priest is watching her pray and getting it wrong."
+      "handoff": "Hannah is next. We'll find her at Shiloh, where a priest is watching her pray and getting it wrong.",
+      "spotlight": "Ruth is a woman of Moab who married into a family from Bethlehem. When her husband Mahlon died, her sister-in-law Orpah kissed Naomi goodbye and went home, but Ruth stayed. Boaz would say the whole town knew her as a woman of noble character. She became the great-grandmother of King David."
     },
     "hannah-prays": {
       "welcome": "Welcome. We've reached the fifth stop, and the opening pages of First Samuel. Someone here has been carrying the same sorrow for years.",
@@ -100,7 +111,8 @@
       "art": {
         "/art/paths/sketch/hannah-prays.webp": "This is Myrtle's own sketch for this stop. The families are eating outdoors at long tables, with donkeys tethered beyond them. Hannah has left the meal to kneel by the doorway with her hands lifted, and old Eli sits close by on the step, watching her. Her prayer is so silent that he will mistake it for something else.",
         "/art/paths/hannah-prays.webp": "The picture on this slide is Hannah before Eli the High Priest, an Armenian manuscript illumination by Malnazar, from 1637 to 1638. Against a gold ground and brightly painted towers, Hannah kneels on a red rug with her hands open in prayer, and Eli sits on a cushioned throne, both with haloes. The page gives Hannah's prayer the honor of a saint's."
-      }
+      },
+      "spotlight": "Hannah is the wife of Elkanah, childless for years while her rival Peninnah taunts her. At Shiloh she prays for a son and vows to give him back to the LORD. Eli thinks she is drunk, then blesses her. Her son is Samuel, and her song of praise is echoed long after in the song of Mary."
     },
     "esther-goes-in": {
       "welcome": "This is stop six, and the book of Esther. We've left the hills of Israel for a royal court, and the danger here has been written into law.",
@@ -118,7 +130,8 @@
       "art": {
         "/art/paths/sketch/esther-goes-in.webp": "Here is Myrtle's own sketch. Esther has stopped below the king's steps, in a red robe and a long veil, with guards and courtiers standing round. The king is on his throne, and he is stretching out his golden scepter toward her. Coming in unsummoned could have cost her life, and the scepter means she will live.",
         "/art/paths/esther-goes-in.webp": "The painting on this slide is Esther before Ahasuerus, by Artemisia Gentileschi, from about 1628 to 1635. Gentileschi worked in Rome, Florence and Naples, and she is among the most celebrated painters of her century. Esther, in a yellow gown, sinks fainting into the arms of her maids, as the king, called Ahasuerus in many Bibles, starts up from his throne toward her. The danger of the moment is in her whole body."
-      }
+      },
+      "spotlight": "Esther is a Jewish orphan, also called Hadassah, raised by her cousin Mordecai as his own daughter. Hadassah is Hebrew for myrtle, and Esther probably comes from the Persian word for star. Chosen as queen, she kept her family secret. Now she must go to the king unsummoned, saying, if I perish, I perish."
     },
     "mary-says-yes": {
       "welcome": "You're at stop seven, and this is where the path enters the New Testament. Luke's Gospel tells the story, and he gives Mary plenty to say.",
@@ -135,7 +148,8 @@
       "art": {
         "/art/paths/sketch/let-it-be.webp": "This picture is one of Myrtle's own sketches. Mary is sitting by her door with her spinning in her lap and a tall jar beside her. Gabriel stands in the yard, all in white, and she has looked up from her work with one hand raised. An ordinary day in a village is where the news finds her.",
         "/art/paths/mary-says-yes.webp": "The painting on this slide is The Annunciation, a fresco by Fra Angelico, from about 1440 to 1445. Fra Angelico was a Dominican friar in Florence, and he painted frescoes throughout the convent of San Marco. Under the arches of a quiet loggia, an angel with bright, many-colored wings bows with his arms crossed, and Mary, on a plain stool in a blue cloak, crosses her hands on her breast. It is the moment of her answer."
-      }
+      },
+      "spotlight": "Mary is a young woman of Nazareth, pledged to marry Joseph, and a relative of Elizabeth. Gabriel tells her she will bear a son named Jesus, and she answers, I am the Lord's servant. Luke tells much of the story through her eyes. She will be there at his birth, at Cana, at the cross and after the resurrection."
     },
     "the-woman-at-the-well": {
       "welcome": "Welcome to the eighth stop, and to the Gospel of John. We never learn this woman's name, but we do hear a good deal of what she thinks.",
@@ -151,7 +165,8 @@
       "art": {
         "/art/paths/sketch/the-woman-at-the-well.webp": "Here is Myrtle's own sketch for this stop. Jesus is sitting on the stone edge of a well, and a woman has come up beside him holding her jar. Behind them is a wide, bare hill, with a town at its foot. The two of them are alone, and he is the one who asks her for a drink.",
         "/art/paths/the-woman-at-the-well.webp": "The painting on this slide is Christ and the Woman of Samaria, by Duccio di Buoninsegna, from 1310 to 1311. Duccio was the leading painter of Siena in his day, and this scene comes from the Maestà, the great altarpiece he made for Siena Cathedral. On a gold ground, Jesus sits by a green stone well and speaks with the woman, a red jar on her head, while his disciples come back through the gate of a pink walled town."
-      }
+      },
+      "spotlight": "Mount Gerizim is the southern mountain above Shechem, today's Nablus. In Moses' instructions, six tribes were to stand on it to bless the people. The Samaritans built their temple there, and they still hold it holy. That is why the woman at the well tells Jesus her fathers worshiped on this mountain."
     },
     "mary-magdalene-sees": {
       "welcome": "This is stop nine. It opens on the hardest days of all for the people who loved Jesus, and it doesn't end there.",
@@ -167,7 +182,8 @@
       "art": {
         "/art/paths/sketch/the-stone-rolled-away.webp": "This is one of Myrtle's own sketches. The sky is turning pink over the garden. The stone has been rolled aside and the tomb is open, and Mary Magdalene, holding a jar, has turned round to face a man standing among the trees. Two more women are coming down the path. She does not yet know who he is.",
         "/art/paths/mary-magdalene-sees.webp": "The painting on this slide is Noli me tangere, by Hans Holbein the Younger, from about 1526 to 1528. Holbein was a German painter who worked in Basel and later in England, at the court of Henry the Eighth. In a red cloak, the risen Jesus raises a hand as Mary Magdalene, holding her ointment jar, reaches toward him. Behind her the tomb glows with angels inside, and two disciples hurry in the distance. The title means do not hold on to me."
-      }
+      },
+      "spotlight": "Mary Magdalene most likely takes her name from Magdala, a fishing town on the Sea of Galilee. Seven demons had gone out of her, and with other women she supported Jesus out of her own means. She watched him die and saw where he was buried. At the tomb she knows him when he says her name."
     },
     "lydia-opens-her-home": {
       "welcome": "Good to see you at stop ten. The book of Acts has taken up the story by now, and this part of it happens in Europe.",
@@ -186,7 +202,8 @@
       "art": {
         "/art/paths/sketch/come-over-to-macedonia.webp": "Here is Myrtle's own sketch for this stop. Paul sits on the riverbank with a scroll, and a small group has settled on the grass to listen. The woman in the purple robe is Lydia. Close by, women wash cloth in the river, and lengths of purple cloth hang up to dry. Her trade in purple is right there beside the place of prayer.",
         "/art/paths/lydia-opens-her-home.webp": "The picture on this slide is Paul Speaks with the Women at Philippi, an engraving from 1643, from a picture Bible called Theatrum Biblicum. On a riverbank outside the city walls, Paul sits with a book on his knee and speaks to a group of veiled women gathered close around him. Lydia is one of these listeners, and here the Lord opens her heart."
-      }
+      },
+      "spotlight": "Lydia is a dealer in purple cloth from Thyatira, a city known for its dyers. She worships God and prays with other women by the river outside Philippi. As she listens to Paul, the Lord opens her heart, and she and her household are baptized. Her house becomes the place where the believers of Philippi gather."
     },
     "priscilla-teaches": {
       "welcome": "Here we are at the last of our eleven stops. It's a story about friends, and about what can happen when people work side by side.",
@@ -204,7 +221,8 @@
       "art": {
         "/art/paths/sketch/eighteen-months-in-corinth.webp": "This picture is one of Myrtle's own sketches. Three people are sewing in an open workshop: Paul, then Priscilla in the middle, and Aquila in his leather apron. Rolls of heavy cloth are stacked beside them, hides hang on the wall, and out in the street the town goes by. They share a trade, a home and a faith.",
         "/art/paths/priscilla-teaches.webp": "The picture on this slide is Paul in the Workshop of Aquila and Priscilla at Corinth, an engraving by Raphael Sadeler after Joos van Winghe, from 1588 to 1589. Sadeler came from a Flemish family of engravers, and here he cut a design by the painter van Winghe. In a busy workshop, Paul sits writing at a long bench while Priscilla spins at her wheel, children play at her knee, and a weaver works a loom behind. The church grows inside daily work."
-      }
+      },
+      "spotlight": "Priscilla, whom Paul calls Prisca, is a Jewish believer and tentmaker, married to Aquila. They came to Corinth after Claudius ordered the Jews out of Rome. In Ephesus the two of them took the preacher Apollos aside and explained the way of God more accurately. Paul says a church met in their house."
     }
   },
   "further": {
