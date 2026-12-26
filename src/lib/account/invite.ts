@@ -145,9 +145,11 @@ let taking: Promise<boolean> | null = null;
  */
 export function takeInviteFromUrl(): Promise<boolean> {
   if (!ACCOUNTS || accountsOpen) return Promise.resolve(true);
+  // Still being asked, though the reader may be on another page by now.
+  if (taking) return taking;
   const raw = new URL(window.location.href).searchParams.get(INVITE_PARAM);
   if (raw === null) return Promise.resolve(true);
-  taking ??= tryInviteCode(raw)
+  taking = tryInviteCode(raw)
     .then((status) => {
       if (status === null) return false;
       const url = new URL(window.location.href);

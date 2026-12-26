@@ -243,8 +243,9 @@ async function syncOnce(): Promise<void> {
   if (!(await same())) return;
   if (invited === "unknown") return failed("invite not checked");
   if (invited === "out") {
-    await sb.auth.signOut({ scope: "local" });
-    return setStatus({ state: "off" });
+    // Refused, the session stays, so say so; the next sync tries again.
+    const { error } = await sb.auth.signOut({ scope: "local" });
+    return error ? failed(error.message) : setStatus({ state: "off" });
   }
   for (let attempt = 0; attempt < 4; attempt++) {
     const pulled = await sb.rpc("pull_progress");

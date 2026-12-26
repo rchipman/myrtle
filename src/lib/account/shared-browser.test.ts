@@ -31,6 +31,8 @@ let href = "https://myrtle.test/journey/settings";
 /** Whether the invite questions, which go by fetch, get an answer. */
 let reachable = true;
 const asked: string[] = [];
+/** Supabase refuses a sign-out and keeps the session. */
+let stuck = false;
 
 async function rpc(name: string, args: Record<string, unknown> = {}) {
   asked.push(name);
@@ -62,6 +64,7 @@ vi.mock("@supabase/supabase-js", () => ({
     auth: {
       getSession: async () => ({ data: { session } }),
       signOut: async () => {
+        if (stuck) return { error: { message: "unexpected_failure" } };
         session = null;
         return { error: null };
       },
@@ -130,6 +133,7 @@ beforeEach(() => {
   room = Infinity;
   open = true;
   reachable = true;
+  stuck = false;
   href = "https://myrtle.test/journey/settings";
   asked.length = 0;
   const size = () =>
@@ -425,5 +429,30 @@ describe("while sign-in is invite-only", () => {
       code,
       status: "open",
     });
+  });
+
+  it("waits for a link's code when the reader has moved to another page", async () => {
+    keep("DEADC0DE", "unknown");
+    const code = await invite(1);
+    const settings = href;
+    href += `?invite=${code}`;
+    await newAccount("a@example.com");
+    const p = await page();
+    const { takeInviteFromUrl } = await import("./invite");
+    const checking = takeInviteFromUrl();
+    href = settings;
+    expect(await p.syncNow()).toMatchObject({ state: "saved" });
+    expect(await checking).toBe(true);
+  });
+
+  it("says so when the sign-out fails, and tries again", async () => {
+    await newAccount("a@example.com");
+    stuck = true;
+    const p = await page();
+    expect(await p.syncNow()).toMatchObject({ state: "refused" });
+    expect(progressAsked()).toEqual([]);
+    stuck = false;
+    expect(await p.syncNow()).toEqual({ state: "off" });
+    expect(session).toBeNull();
   });
 });
