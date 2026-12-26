@@ -9,8 +9,8 @@
  * session-steps gives the stop its mark here and the passport's own moment
  * plays (PathPassportButton).
  */
-import { ArrowRight, Circle, Diamond } from "lucide-react";
-import type { ReactNode } from "react";
+import { ArrowRight, ChevronDown, Circle, Diamond } from "lucide-react";
+import { useState, type ReactNode } from "react";
 import { Button } from "@/components/myrtle/button";
 import { FRAME_OF } from "@/components/passport/arcs";
 import { stopStamp } from "@/components/passport/path-arcs";
@@ -25,6 +25,9 @@ import type { UnreadLine } from "./stop-parts";
 
 export type RingMark = { quiz: boolean; read: boolean };
 
+/** The unread rows shown before "Show N more". */
+const ROWS = 3;
+
 /** The ring's radius, in a box 140 across with the stamp's 120 inside it. */
 const R = 66;
 
@@ -33,11 +36,14 @@ const R = 66;
 export function ReadRing({
   marks,
   label,
+  paper = false,
   children,
 }: {
   marks: RingMark[];
   /** What it says to a screen reader ("11 of 17 slides read"). */
   label: string;
+  /** Set what stands in it on passport paper (a stamp that is inked). */
+  paper?: boolean;
   children: ReactNode;
 }) {
   const n = Math.max(1, marks.length);
@@ -58,8 +64,8 @@ export function ReadRing({
         className="absolute inset-0 size-full"
       >
         {/* the passport's paper: a stamp's ink is made for it, and would be
-            lost on the dark card */}
-        <circle r={60} fill={PAPER} />
+            lost on the dark card. A ghost keeps none, as at home */}
+        {paper && <circle r={60} fill={PAPER} />}
         {marks.map((m, i) => {
           if (m.quiz) {
             const [x, y] = point(i + 0.5);
@@ -75,7 +81,9 @@ export function ReadRing({
                 strokeWidth={1.5}
                 transform={`translate(${x} ${y}) rotate(45)`}
                 className={
-                  m.read ? "fill-ink stroke-ink" : "fill-none stroke-ink-muted"
+                  m.read
+                    ? "fill-ink stroke-ink"
+                    : "fill-none stroke-rule-strong"
                 }
               />
             );
@@ -89,7 +97,7 @@ export function ReadRing({
               d={`M${x1} ${y1} A${R} ${R} 0 ${n === 1 ? 1 : 0} 1 ${x2} ${y2}`}
               fill="none"
               strokeWidth={m.read ? 4 : 1.5}
-              className={m.read ? "stroke-ink" : "stroke-ink-muted"}
+              className={m.read ? "stroke-ink" : "stroke-rule-strong"}
             />
           );
         })}
@@ -130,6 +138,7 @@ export function StampSlide({
   /** What its gilt still asks for (StampLeftLine), once it is stamped. */
   children?: ReactNode;
 }) {
+  const [all, setAll] = useState(false);
   const path = usePath();
   const progress = useProgress();
   const left = useSlidesLeft();
@@ -139,6 +148,8 @@ export function StampSlide({
   const marks = left?.marks ?? [];
   const read = marks.filter((m) => m.read).length;
   const first = left?.unread[0];
+  // folded past three rows as every list is; never to hide a single one
+  const shown = left?.unread.length === ROWS + 1 ? ROWS + 1 : ROWS;
   const stamped = !!left?.stamped;
   const waits = !!left && !stamped && !!first;
   const scholarChecks =
@@ -150,6 +161,7 @@ export function StampSlide({
     <div data-stamp-slide className="flex flex-col items-center text-center">
       <ReadRing
         marks={marks}
+        paper={!!at?.stop.got}
         label={
           waits
             ? `The ${place} stamp, not yet earned. ${read} of ${marks.length} slides read.`
@@ -200,14 +212,26 @@ export function StampSlide({
                   )}
                 </div>
                 <ul className="list-none border-b border-rule p-0">
-                  {left.unread.map((u) => (
-                    <UnreadRow
-                      key={`${u.step}:${u.slide}`}
-                      line={u}
-                      go={() => left.go(u.step, u.slide)}
-                    />
-                  ))}
+                  {(all ? left.unread : left.unread.slice(0, shown)).map(
+                    (u) => (
+                      <UnreadRow
+                        key={`${u.step}:${u.slide}`}
+                        line={u}
+                        go={() => left.go(u.step, u.slide)}
+                      />
+                    ),
+                  )}
                 </ul>
+                {!all && left.unread.length > shown && (
+                  <button
+                    type="button"
+                    onClick={() => setAll(true)}
+                    className="inline-flex min-h-11 items-center gap-1 type-ui-label text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                  >
+                    Show {left.unread.length - shown} more
+                    <ChevronDown aria-hidden className="size-4" />
+                  </button>
+                )}
               </section>
             </>
           ) : (

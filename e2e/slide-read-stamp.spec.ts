@@ -58,7 +58,12 @@ async function readThrough(page: Page) {
       await option.first().click({ force: true });
     if (await next.count()) {
       await page.clock.runFor(500);
-      await next.first().click({ force: true });
+      // on a slow machine the last click may only now turn the question,
+      // taking this button with it: the next pass looks again
+      await next
+        .first()
+        .click({ force: true, timeout: 3000 })
+        .catch(() => {});
       continue;
     }
     // the deck settles its slide in a frame, then its timer starts: let
@@ -99,6 +104,10 @@ for (const width of [390, 1280]) {
     await expect(
       page.getByRole("button", { name: /^Part \d+ of \d+: .*, unread$/ }),
     ).not.toHaveCount(0);
+    // the list folds past three, and opens to the rest
+    await expect(own.getByRole("listitem")).toHaveCount(3);
+    await own.getByRole("button", { name: /^Show \d+ more/ }).click();
+    expect(await own.getByRole("listitem").count()).toBeGreaterThan(4);
     // its button turns the deck back to the first slide not read
     await back.click();
     await expect.poll(async () => (await slide(page))[0]).toBe(1);
