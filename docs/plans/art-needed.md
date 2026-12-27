@@ -1124,3 +1124,86 @@ Whole Story books B (Job, Amos, Isaiah, Psalms, Deuteronomy and Nehemiah): each 
 | nehemiah/the-language-of-judah | The high priest's grandson, married to Sanballat's daughter, being driven away from the temple |
 | nehemiah/the-language-of-judah | Nehemiah closing the book with a prayer, the women and children unnamed behind him |
 | isaiah/light-to-the-nations | Paul and Barnabas speaking to a crowd in a city square |
+
+## Idea deck pages with no outside picture (idea-pictures-wisdom-prophets, 2026-12-26)
+
+Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, because Commons was limiting them, so search again before painting. The 37 pages not fully searched are not listed; they are in the data root, `sweep/idea-deck-pictures/held/prophets-ecclesiastes-throttled.json`.
+
+| Idea | Moment wanted |
+| --- | --- |
+| jeremiah/before-i-formed-you | The young Jeremiah stepping back, saying he is only a boy, while light falls on him. |
+| jeremiah/before-i-formed-you | A hand of light touching his lips, the call shown only as light. |
+| jeremiah/broken-cisterns | Jars of balm and a healer's bag in a market in Gilead. |
+| jeremiah/the-temple-sermon | A cave in a hillside with robbers sharing stolen goods inside. |
+| jeremiah/the-temple-sermon | Jeremiah standing before officials and a crowd at the new gate of the temple. |
+| jeremiah/the-potters-house | A potter's hands reshaping a pot that went wrong into a new one. |
+| jeremiah/the-confessions | A fire burning inside a dark stone house, seen through a window. |
+| jeremiah/the-confessions | Neighbors whispering in a doorway while Jeremiah walks by. |
+| jeremiah/seventy-years | Nebuchadnezzar's army marching along a river road toward the west. |
+| jeremiah/the-yoke | Hananiah pulling the yoke off Jeremiah's neck and breaking it in front of a crowd. |
+| jeremiah/the-yoke | A heavy iron yoke lying on the ground beside a broken wooden one. |
+| jeremiah/the-yoke | A quiet grave on a hillside at the end of the same year. |
+| jeremiah/letter-to-the-exiles | Exiled families planting a garden and building houses by a canal in Babylon. |
+| jeremiah/letter-to-the-exiles | A wedding in a small exile home, neighbors watching. |
+| jeremiah/letter-to-the-exiles | A family looking toward a sunrise, hopeful. |
+| jeremiah/rachel-weeping | Children walking home along a road toward the hills of their land. |
+| jeremiah/new-covenant | A small child and an old man both learning together. |
+| jeremiah/new-covenant | A table set with bread and a cup. |
+| jeremiah/buying-the-field | Silver being weighed on scales and a deed signed before witnesses. |
+| jeremiah/buying-the-field | Farmers buying and selling fields again in a peaceful valley. |
+| jeremiah/the-burned-scroll | Small clay seal impressions in a museum case. |
+| jeremiah/the-city-falls | King Zedekiah's group slipping out through a garden gate at night toward the Jordan valley. |
+| jeremiah/the-city-falls | Jeremiah being freed from chains at Ramah by a Babylonian officer. |
+| jeremiah/flight-to-egypt | A long line of refugees walking south through the desert toward Egypt. |
+| jeremiah/flight-to-egypt | Jeremiah burying large stones in the brick pavement at the entrance to Pharaoh's palace in Tahpanhes. |
+| jeremiah/flight-to-egypt | Families baking small cakes at the doorways of houses in an Egyptian town. |
+| jeremiah/babylon-will-fall | Armies from the north marching toward Babylon. |
+| jeremiah/babylon-will-fall | Exiles in Babylon looking toward the far hills of home. |
+| jeremiah/babylon-will-fall | Seraiah reading a scroll aloud beside the Euphrates, then tying a stone to it and throwing it into the river. |
+| lamentations/how-lonely-lies-the-city | An empty city road and a closed gate, with no pilgrims coming to the feasts. |
+| lamentations/an-alphabet-of-tears | The 22 letters of the Hebrew alphabet laid out in a row. |
+| lamentations/an-alphabet-of-tears | A whole alphabet as a sign of completeness, grief told from the first letter to the last. |
+| lamentations/an-alphabet-of-tears | Two letters, pe and ayin, swapping places. |
+| lamentations/new-every-morning | A young ox bearing a wooden yoke. |
+| lamentations/new-every-morning | An old hymn book open to Great Is Thy Faithfulness. |
+| lamentations/out-of-the-pit | People lifting their hands toward heaven in prayer. |
+| ezekiel/wheels-within-wheels | A wheel inside a wheel, its rims full of eyes, moving beside a winged creature. |
+| ezekiel/eat-this-scroll | A scroll written on both sides, held out in an open hand. |
+| ezekiel/eat-this-scroll | Ezekiel sitting silent for seven days among the exiles at Tel-abib. |
+| ezekiel/the-soul-who-sins | Grapes on a vine in a dry vineyard. |
+| ezekiel/the-soul-who-sins | A man turning away from a road and walking back toward the light. |
+| ezekiel/the-delight-of-your-eyes | A scribe writing a date on a tablet: the day the siege began. |
+| ezekiel/the-delight-of-your-eyes | Ezekiel with his turban on and sandals on his feet, not mourning. |
+| ezekiel/the-delight-of-your-eyes | The temple in Jerusalem seen from far off, smoke rising. |
+| ezekiel/the-fall-of-tyre | Babylonian soldiers camped on the shore across from the island. |
+| ezekiel/the-fall-of-tyre | A great merchant ship with cedar masts and linen sails, sinking in a storm. |
+| ezekiel/pharaoh-of-the-nile | A tall cedar cut down, birds scattering from its branches. |
+| ezekiel/i-will-shepherd-my-sheep | A shepherd searching rocky hills in the mist for scattered sheep. |
+| ezekiel/i-will-shepherd-my-sheep | A flock lying down in green pasture by a stream. |
+| ezekiel/dry-bones | Two sticks held together in one hand, joined into one. |
+| ezekiel/the-glory-comes-home | A man like bronze holding a measuring rod and a linen cord at a temple gate. |
+| ezekiel/the-river-of-life | Fishermen spreading nets on the shore of the Dead Sea, now fresh. |
+| ecclesiastes/futility-of-futilities | Breath rising as mist in cold morning air, there and gone. |
+| ecclesiastes/the-kings-experiment | A king walking through his library at night, scrolls piled high. |
+| ecclesiastes/the-kings-experiment | A worker eating bread at the end of a day’s labor. |
+| ecclesiastes/a-time-for-everything | A field in four seasons: planting, harvest, bare winter, new shoots. |
+| ecclesiastes/a-time-for-everything | Pairs of opposites: a cradle and a grave, a sword and a plow. |
+| ecclesiastes/eternity-in-their-hearts | A family sharing bread and wine at a table. |
+| ecclesiastes/eternity-in-their-hearts | Dust and a fallen leaf on the ground beside an animal’s track. |
+| ecclesiastes/two-are-better-than-one | A weeping crowd with no one to comfort them. |
+| ecclesiastes/let-your-words-be-few | A rich man lying awake beside his treasure chest. |
+| ecclesiastes/let-your-words-be-few | A laborer sleeping soundly after a hard day. |
+| ecclesiastes/the-house-of-mourning | Mourners sitting with a grieving family, a flask of perfume on the table. |
+| ecclesiastes/the-limits-of-wisdom | A scholar at a deep well, unable to reach the water. |
+| ecclesiastes/the-limits-of-wisdom | A sea too deep to see the bottom. |
+| ecclesiastes/one-fate-for-all | A living dog by a dead lion in the dust. |
+| ecclesiastes/one-fate-for-all | A workshop with tools laid down at evening. |
+| ecclesiastes/eat-your-bread-with-joy | A table set with bread and wine, white clothes and oil for the head. |
+| ecclesiastes/cast-your-bread-on-the-waters | A small walled city under siege, a poor wise man on the wall. |
+| ecclesiastes/cast-your-bread-on-the-waters | A woodcutter sharpening a dull axe. |
+| ecclesiastes/remember-your-creator | A young man in sunlight, full of strength. |
+| ecclesiastes/remember-your-creator | A great house at dusk: doors shut, grinders still, windows dim. |
+| ecclesiastes/remember-your-creator | A broken pitcher by a well and a snapped silver cord. |
+| ecclesiastes/the-whole-duty-of-man | An old teacher closing his scroll as the evening mist rises. |
+| ecclesiastes/the-whole-duty-of-man | A shepherd driving his flock with a goad, scrolls piled high beside a weary scribe. |
+| ecclesiastes/the-whole-duty-of-man | A reader bowing before an open scroll: fear God and keep His commandments. |
