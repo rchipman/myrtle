@@ -1,0 +1,56 @@
+{
+  "kind": "place",
+  "id": "ugarit",
+  "name": "Ugarit",
+  "say": {
+    "respell": "oo-guh-REET"
+  },
+  "aliases": ["Ras Shamra"],
+  "placeholder": "place-levant-medium",
+  "summary": "A port city on the coast of Syria, destroyed about 1185 BC. Its clay tablets tell stories of Baal and El, and help us understand the Hebrew Bible and the religion of Canaan.",
+  "claims": [
+    {
+      "text": "A farmer’s plow opened an old tomb nearby in 1928, and digging soon uncovered the city.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ugarit"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Its scribes wrote in an alphabet made of wedge-shaped signs. The language is related to Hebrew, so it helps explain some rare Hebrew words.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ugaritic-texts", "wikipedia-ugarit"],
+      "section": "archaeology"
+    },
+    {
+      "text": "The most famous tablets tell of the storm god Baal, who fights the Sea and Death to become king. They let us hear about Baal from people who worshiped him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ugaritic-texts", "wikipedia-baal-cycle"],
+      "section": "daily-life"
+    },
+    {
+      "text": "On Mount Carmel, Elijah asks Israel to choose between the LORD and Baal. Then fire falls from heaven at Elijah’s prayer.",
+      "certainty": "scripture",
+      "refs": ["1 Kgs 18:21", "1 Kgs 18:36-38"],
+      "section": "events"
+    },
+    {
+      "text": "One of the Sea’s helpers in the tablets is the serpent Lotan, whose name is close to Leviathan, the sea monster of Isaiah and the Psalms.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-leviathan", "wikipedia-baal-cycle"],
+      "section": "history"
+    }
+  ],
+  "tags": {
+    "passages": ["1 Kgs 18:20-39", "Isa 27:1", "Ps 74:14"],
+    "people": ["elijah", "baal"],
+    "places": ["syria", "canaan", "sidon", "ebla", "mount-carmel"]
+  },
+  "location": {
+    "lat": 35.602,
+    "lon": 35.782,
+    "confidence": "certain",
+    "sources": ["wikipedia-ugarit"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

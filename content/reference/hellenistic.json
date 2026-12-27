@@ -1,0 +1,38 @@
+{
+  "id": "hellenistic",
+  "kind": "word",
+  "placeholder": "greek",
+  "term": "Hellenistic",
+  "forms": ["Hellenism", "Hellenistic period", "Hellenistic age"],
+  "summary": "Belonging to the age after Alexander the Great, when Greek language and ways spread across the lands of the Bible.",
+  "body": [
+    "Hellenistic means shaped by Greek language and culture. The Greeks called their land Hellas. The Hellenistic age runs from the death of Alexander the Great, about 323 BC, to the death of Cleopatra, about 30 BC. Greek kings ruled Egypt and Syria, and Judea lay between them.",
+    "Greek became the shared language of the region. Jews in Alexandria put their Scriptures into Greek. Some Jews welcomed Greek ways, and others feared that they would lose their own. In the 160s BC this was part of what led to the revolt of the Maccabees.",
+    "The New Testament comes from this world. It is written in Greek. In Acts 6 the church in Jerusalem already has both “Grecian Jews” and “Hebraic Jews.”"
+  ],
+  "refs": ["Acts 6:1", "Dan 8:21", "John 12:20"],
+  "claims": [
+    {
+      "text": "The Hellenistic period is usually counted from the death of Alexander in 323 BC to the death of Cleopatra in 30 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hellenistic-period"]
+    },
+    {
+      "text": "Jews in the Greek-speaking world joined Jewish faith with parts of Greek culture. The Septuagint is the best known result.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hellenistic-judaism"]
+    },
+    {
+      "text": "In Daniel’s vision the shaggy goat stands for the king of Greece.",
+      "certainty": "scripture",
+      "refs": ["Dan 8:21"]
+    },
+    {
+      "text": "In the first church in Jerusalem, Grecian Jews complained that their widows were being overlooked.",
+      "certainty": "scripture",
+      "refs": ["Acts 6:1"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

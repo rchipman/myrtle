@@ -1,0 +1,36 @@
+{
+  "id": "kebra-nagast",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Kebra Nagast",
+  "forms": ["the Kebra Nagast"],
+  "summary": "The “Glory of the Kings,” a book from Ethiopia. It tells how the Queen of Sheba’s son brought the ark of the covenant there.",
+  "body": [
+    "The Kebra Nagast is a famous book from Ethiopia. Its name means “The Glory of the Kings.” It was put into its present form in the 1300s AD, in the old church language called Ge’ez.",
+    "It grows out of the visit of the queen of Sheba to Solomon in 1 Kings 10. In this book she is Makeda, queen of Ethiopia. She and Solomon have a son, Menelik, who becomes king. When he goes home, the ark of the covenant goes with him.",
+    "The Bible does not tell this part. Many Ethiopian Christians hold it as true history, and their church says that the ark is still in the city of Aksum. Many modern scholars think that the book was shaped to support Ethiopia’s royal family, who claimed Solomon as their ancestor."
+  ],
+  "refs": ["1 Kgs 10:1-13"],
+  "claims": [
+    {
+      "text": "The queen of Sheba came to test Solomon with hard questions, and then went back to her own country.",
+      "certainty": "scripture",
+      "refs": ["1 Kgs 10:1-13"]
+    },
+    {
+      "text": "The Kebra Nagast tells that Menelik, son of Solomon and the queen of Sheba, brought the ark of the covenant to Ethiopia. Many Ethiopian Christians hold this as history. The church of Mary of Zion in Aksum is said to keep the ark.",
+      "certainty": "tradition",
+      "sources": [
+        "wikipedia-kebra-nagast",
+        "wikipedia-church-of-our-lady-mary-of-zion"
+      ]
+    },
+    {
+      "text": "The book in its present form dates from the 1300s AD. Modern scholars think that it was largely shaped to support the royal family of Ethiopia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kebra-nagast"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

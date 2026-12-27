@@ -1,0 +1,44 @@
+{
+  "kind": "place",
+  "id": "via-egnatia",
+  "name": "Via Egnatia",
+  "say": {
+    "respell": "VEE-uh eg-NAH-tee-uh"
+  },
+  "aliases": ["Egnatian Way"],
+  "placeholder": "place-greco-roman-medium",
+  "summary": "The Roman road across Macedonia, from the Adriatic Sea to Byzantium. Paul traveled part of it, from Neapolis and Philippi to Thessalonica.",
+  "claims": [
+    {
+      "text": "Paul and his friends landed at Neapolis and went to Philippi. Later they passed through Amphipolis and Apollonia to Thessalonica.",
+      "certainty": "scripture",
+      "refs": ["Acts 16:11-12", "Acts 17:1"],
+      "section": "events"
+    },
+    {
+      "text": "The towns on that journey lay along the Via Egnatia, so readers take it that Paul went by this road.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-via-egnatia"],
+      "section": "history"
+    },
+    {
+      "text": "Rome built it in the 100s BC. It ran for about 1,120 km, was about 6 m wide and was paved with stone or hard sand. Milestones name the man who ordered it, Gnaeus Egnatius.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-via-egnatia"],
+      "section": "setting"
+    },
+    {
+      "text": "With a short sea crossing, it joined the roads of Italy to Rome’s lands in the east. Armies and traders used it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-via-egnatia"],
+      "section": "daily-life"
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 16:11-12", "Acts 17:1"],
+    "people": ["paul", "silas", "timothy"],
+    "places": ["neapolis", "philippi", "thessalonica", "macedonia"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

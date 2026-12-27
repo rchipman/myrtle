@@ -1,0 +1,63 @@
+{
+  "kind": "person",
+  "id": "nabonidus",
+  "name": "Nabonidus",
+  "say": {
+    "respell": "nab-uh-NY-dus"
+  },
+  "placeholder": "babylonian",
+  "summary": "The last king of Babylon, from 556 to 539 BC. He spent years away in Arabia while his son Belshazzar, known from Daniel 5, governed at home.",
+  "claims": [
+    {
+      "text": "Nabonidus was not of Nebuchadnezzar’s royal line. His mother, Adad-guppi, was devoted to the moon god Sin at Haran. Nabonidus seems to have honored Sin above Marduk, the chief god of Babylon, though how far he went is debated.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nabonidus"],
+      "section": "family"
+    },
+    {
+      "text": "He lived for about ten years at Tayma, an oasis in Arabia. His son Belshazzar ran Babylon while he was gone. In 539 BC Cyrus of Persia took the city, and the reign ended.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nabonidus", "livius-abc-7-nabonidus-chronicle"],
+      "section": "story"
+    },
+    {
+      "text": "The Bible does not name Nabonidus. Daniel 5 calls Belshazzar king, and he offers Daniel the place of “third highest ruler in the kingdom.”",
+      "certainty": "scripture",
+      "refs": ["Dan 5:1", "Dan 5:29"],
+      "section": "questions"
+    },
+    {
+      "text": "An Aramaic text from Qumran, the Prayer of Nabonidus, tells of a king who was ill for seven years at Tayma. He was healed, and a Jewish man told him to honor God. It is much like the story of Nebuchadnezzar in Daniel 4.",
+      "certainty": "consensus",
+      "refs": ["Dan 4:32"],
+      "sources": ["wikipedia-prayer-of-nabonidus"],
+      "section": "outside"
+    },
+    {
+      "text": "How are the Prayer of Nabonidus and Daniel 4 linked?",
+      "certainty": "debated",
+      "refs": ["Dan 4:32"],
+      "sources": ["wikipedia-prayer-of-nabonidus"],
+      "positions": [
+        {
+          "label": "Daniel 4 grew from this tradition",
+          "text": "Many scholars think the story was first told of Nabonidus, and later of the more famous Nebuchadnezzar.",
+          "sources": ["wikipedia-prayer-of-nabonidus"]
+        },
+        {
+          "label": "Daniel came first, or both share a source",
+          "text": "Others think the Prayer borrowed from Daniel, or that both used an older story.",
+          "sources": ["wikipedia-prayer-of-nabonidus"]
+        }
+      ],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 4:32", "Dan 5:1", "Dan 5:29"],
+    "people": ["belshazzar", "nebuchadnezzar", "cyrus", "daniel"],
+    "places": ["babylon", "haran", "arabia", "qumran"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

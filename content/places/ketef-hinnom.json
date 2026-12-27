@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "ketef-hinnom",
+  "name": "Ketef Hinnom",
+  "say": {
+    "respell": "keh-TEF hih-NOHM"
+  },
+  "placeholder": "place-levant-small",
+  "summary": "A group of rock-cut tombs on a slope southwest of old Jerusalem. Two tiny silver scrolls found here carry words of the blessing in Numbers 6, the oldest known Bible text.",
+  "claims": [
+    {
+      "text": "Gabriel Barkay’s team found the rolled-up scrolls in 1979 in a burial chamber that a fallen ceiling had hidden. They were probably worn as charms for protection.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ketef-hinnom"],
+      "section": "archaeology"
+    },
+    {
+      "text": "The priests were to bless Israel with the words, “May the LORD bless you and keep you.”",
+      "certainty": "scripture",
+      "refs": ["Num 6:22-26"],
+      "section": "events"
+    },
+    {
+      "text": "Most date the scrolls to about 600 BC, before Babylon destroyed the temple. That makes them centuries older than the Dead Sea Scrolls. A few scholars have said the writing is too worn to rule out a date in the 200s or 100s BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ketef-hinnom"],
+      "section": "history"
+    },
+    {
+      "text": "The scrolls do not copy the passage word for word. They show that a form of the blessing was known in Jerusalem before the exile, not that the whole book of Numbers was finished by then.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ketef-hinnom"],
+      "section": "history"
+    }
+  ],
+  "tags": {
+    "passages": ["Num 6:22-27", "Josh 15:8"],
+    "people": ["aaron"],
+    "places": ["jerusalem", "qumran"]
+  },
+  "location": {
+    "lat": 31.76885,
+    "lon": 35.2253528,
+    "confidence": "certain",
+    "sources": ["wikipedia-ketef-hinnom-site"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

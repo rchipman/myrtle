@@ -1,0 +1,38 @@
+{
+  "id": "pirkei-avot",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Pirkei Avot",
+  "forms": ["Avot", "Pirke Avot", "Ethics of the Fathers"],
+  "summary": "A short Jewish book of sayings from the early rabbis, part of the Mishnah. Its name means “Chapters of the Fathers.”",
+  "body": [
+    "Pirkei Avot is a small book of wise sayings from the early rabbis. The name means “Chapters of the Fathers.” It is part of the Mishnah, the collection of Jewish teaching put together around the year 200. Most of the Mishnah is about law. This part is about how to live.",
+    "It opens with Moses receiving the Torah at Sinai and passing it on to Joshua, and so on down to the rabbis. It also looks back at Bible stories. It speaks of ten tests that Abraham passed, and it holds up David and Jonathan as a picture of love that asks for nothing.",
+    "Many Jews still study a chapter each Sabbath between Passover and the New Year."
+  ],
+  "refs": ["Gen 22:1", "1 Sam 18:3"],
+  "claims": [
+    {
+      "text": "Pirkei Avot is a part of the Mishnah about right living, gathered about AD 200. A sixth chapter was added later.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pirkei-avot"]
+    },
+    {
+      "text": "Avot says that Moses received the Torah at Sinai and handed it on to Joshua, and he to the elders and the prophets.",
+      "certainty": "tradition",
+      "sources": ["gutenberg-gorfinkle-pirke-avot"]
+    },
+    {
+      "text": "Avot counts ten tests of Abraham, and says he stood firm in all of them.",
+      "certainty": "tradition",
+      "sources": ["gutenberg-gorfinkle-pirke-avot"]
+    },
+    {
+      "text": "God tested Abraham, and Jonathan made a covenant with David because he loved him as himself.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:1", "1 Sam 18:3"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

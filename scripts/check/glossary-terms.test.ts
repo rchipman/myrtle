@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   checkGlossaryTerms,
+  linkedFiles,
   namesIn,
   openTerms,
   type Verdicts,
@@ -46,6 +47,11 @@ describe("namesIn", () => {
   it("ignores a footnote mark and finds a listed lower-case word", () => {
     expect(names("they built a ziggurat.[^Woolley-ur]")).toEqual(["ziggurat"]);
   });
+  it("leaves out short Bible references and a scholar's initials", () => {
+    expect(names("he wept (1 Kgs 8:20; Gen 12), says C. K. Barrett")).toEqual([
+      "Barrett",
+    ]);
+  });
 });
 
 describe("openTerms", () => {
@@ -69,6 +75,15 @@ describe("openTerms", () => {
   it("reports a verdict no text uses", () => {
     expect(open("they met King Ahab").stale).toEqual(["Unused"]);
   });
+});
+
+it("reads the ideas and quizzes the Paths link to, Beyond ones too", () => {
+  const files = linkedFiles().map((f) => f.replace(/^.*\/content\//, ""));
+  expect(files).toContain("books/exodus/ideas/burning-bush.json");
+  expect(files).toContain(
+    "beyond/greek-and-the-nt/ideas/the-gospels-written-down.json",
+  );
+  expect(files.some((f) => f.includes("/quizzes/"))).toBe(true);
 });
 
 it("every name in the Paths and dives has an entry or a verdict", () => {

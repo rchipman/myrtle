@@ -1,0 +1,62 @@
+{
+  "kind": "place",
+  "id": "jebel-musa",
+  "name": "Jebel Musa",
+  "say": {
+    "respell": "JEB-ul MOO-sah"
+  },
+  "aliases": ["Jabal Musa", "Jabal Mousa"],
+  "placeholder": "place-mountain",
+  "summary": "A mountain in the south of the Sinai Peninsula. Its Arabic name means “Mount Moses.” Long Christian tradition says it is Mount Sinai, but no one knows for certain where that was.",
+  "claims": [
+    {
+      "text": "The LORD came down to the top of Mount Sinai and called Moses up. The Bible does not give directions that settle which peak it was.",
+      "certainty": "scripture",
+      "refs": ["Exod 19:20"],
+      "section": "events"
+    },
+    {
+      "text": "Christians have honored this mountain as Mount Sinai since at least the 300s AD, when monks lived around it. Local Bedouin have long called it the mountain of Moses too.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mount-sinai-bible", "wikipedia-mount-sinai"],
+      "section": "history"
+    },
+    {
+      "text": "It is about 2,285 m high. Saint Catherine’s Monastery, built in the 500s AD, stands at its foot, and a chapel and a mosque stand on the top.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-sinai"],
+      "section": "setting"
+    },
+    {
+      "text": "Whether this is the Mount Sinai of Exodus is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-mount-sinai-bible"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "The traditional site",
+          "text": "The memory is very old: monks, pilgrims and local Bedouin all pointed to this mountain. It also fits a route through the south of the peninsula.",
+          "sources": ["wikipedia-mount-sinai-bible"]
+        },
+        {
+          "label": "Somewhere else, or unknown",
+          "text": "Other peaks have been put forward in the Sinai, the Negev and Arabia. No remains from Israel’s journey have been found to decide between them.",
+          "sources": ["wikipedia-mount-sinai-bible"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 19:16-20", "Exod 24:12-18", "1 Kgs 19:8"],
+    "people": ["moses", "elijah", "egeria"],
+    "places": ["mount-sinai", "sinai-peninsula", "jebel-al-lawz"]
+  },
+  "location": {
+    "lat": 28.539417,
+    "lon": 33.975417,
+    "confidence": "certain",
+    "sources": ["wikipedia-mount-sinai"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

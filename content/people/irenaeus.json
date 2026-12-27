@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "irenaeus",
+  "name": "Irenaeus",
+  "say": {
+    "respell": "eye-ruh-NAY-us"
+  },
+  "placeholder": "elder",
+  "summary": "A bishop of Lyon in Gaul, now France, in the late 100s AD. He is an early witness to the four Gospels, and he argued against teachers he believed had twisted the faith.",
+  "claims": [
+    {
+      "text": "Irenaeus was a Greek, probably from Smyrna in what is now Turkey. As a boy he heard the old bishop Polycarp. Polycarp was said to have heard John.",
+      "certainty": "consensus",
+      "sources": ["john-wikipedia-irenaeus"],
+      "section": "family"
+    },
+    {
+      "text": "He was a priest at Lyon during a persecution about AD 177. He carried a letter to Rome, and came back to find that the bishop had been killed. Irenaeus took his place.",
+      "certainty": "consensus",
+      "sources": ["john-wikipedia-irenaeus"],
+      "section": "story"
+    },
+    {
+      "text": "About AD 180 he wrote “Against Heresies.” It answers groups often called Gnostics today. He appealed to the Scriptures, and to teaching handed down openly from the apostles in the churches.",
+      "certainty": "consensus",
+      "sources": ["john-wikipedia-irenaeus", "wikipedia-against-heresies"],
+      "section": "role"
+    },
+    {
+      "text": "Irenaeus is the earliest surviving writer to say that there must be exactly four Gospels: Matthew, Mark, Luke and John. He compared them to the four winds, and called them four pillars of the church.",
+      "certainty": "consensus",
+      "sources": ["john-wikipedia-irenaeus", "irenaeus-against-heresies-3-11"],
+      "section": "words"
+    },
+    {
+      "text": "Irenaeus taught that Christ, as a new Adam, undid the harm of Adam’s disobedience. Paul also sets Adam and Christ side by side. Catholics, Orthodox, Anglicans and Lutherans honor Irenaeus as a saint.",
+      "certainty": "tradition",
+      "refs": ["Rom 5:19"],
+      "sources": ["john-wikipedia-irenaeus"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 5:19"],
+    "people": ["john-son-of-zebedee", "papias", "justin-martyr"],
+    "places": ["smyrna", "rome"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

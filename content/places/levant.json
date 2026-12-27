@@ -1,0 +1,43 @@
+{
+  "kind": "place",
+  "id": "levant",
+  "name": "Levant",
+  "say": {
+    "respell": "luh-VANT"
+  },
+  "placeholder": "place-plain",
+  "summary": "A modern name for the lands at the eastern end of the Mediterranean: roughly Syria, Lebanon, Israel, the Palestinian territories and Jordan. Most of the Bible’s story happens here.",
+  "claims": [
+    {
+      "text": "The word is not in the Bible. It goes back to the Italian word for “rising,” since the sun rises in the east. Italian traders used it for the lands east of Venice.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-levant"],
+      "section": "history"
+    },
+    {
+      "text": "In its narrow sense it covers Syria, Lebanon, Israel, the Palestinian territories, Jordan and often Cyprus. Some writers use it for the whole eastern Mediterranean.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-levant"],
+      "section": "setting"
+    },
+    {
+      "text": "The Bible has its own names for these lands. It draws Canaan’s borders from Sidon down to Gaza and across toward Sodom.",
+      "certainty": "scripture",
+      "refs": ["Gen 10:19"],
+      "section": "setting"
+    },
+    {
+      "text": "Historians and archaeologists use the word today because it covers one wide region with a shared culture and has less to do with politics than other names.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-levant"],
+      "section": "history"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 10:15-19"],
+    "people": [],
+    "places": ["canaan", "syria", "lebanon", "moab", "edom"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "person",
+  "id": "hillel",
+  "name": "Hillel",
+  "say": {
+    "respell": "HIL-el"
+  },
+  "aliases": ["Hillel the Elder"],
+  "placeholder": "elder",
+  "summary": "A great Jewish teacher in Jerusalem in the time of Herod, a generation before Jesus taught. He is loved for his gentleness and his short, wise sayings.",
+  "claims": [
+    {
+      "text": "Jewish tradition says Hillel came to Jerusalem from Babylon and became a leader among the sages. His pupils, the House of Hillel, debated the House of Shammai on many points of Jewish law.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hillel-the-elder"],
+      "section": "story"
+    },
+    {
+      "text": "The Talmud tells of a man who asked to learn the whole Torah while standing on one foot. Hillel answered, “What is hateful to you, do not do to your fellow.” The rest, he said, is commentary: go and learn.",
+      "certainty": "tradition",
+      "refs": ["Lev 19:18"],
+      "sources": ["wikipedia-hillel-the-elder"],
+      "section": "words"
+    },
+    {
+      "text": "Jesus gave a like rule in the Sermon on the Mount, and said that it sums up “the Law and the Prophets.”",
+      "certainty": "scripture",
+      "refs": ["Matt 7:12"],
+      "section": "words"
+    },
+    {
+      "text": "The Torah cancels debts every seventh year, and people had grown afraid to lend. Hillel is said to have made a legal step, the prozbul, so that the poor could still borrow.",
+      "certainty": "tradition",
+      "refs": ["Deut 15:1-2"],
+      "sources": ["wikipedia-hillel-the-elder"],
+      "section": "role"
+    },
+    {
+      "text": "Tradition makes him the grandfather of Gamaliel, the teacher of Paul. He is not the Hillel of Judges 12:13, who lived centuries earlier.",
+      "certainty": "tradition",
+      "refs": ["Acts 22:3", "Judg 12:13"],
+      "sources": ["wikipedia-gamaliel"],
+      "section": "family"
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 19:18", "Matt 7:12", "Deut 15:1-2", "Acts 22:3"],
+    "people": ["gamaliel", "judah-ha-nasi", "paul"],
+    "places": ["jerusalem", "babylon"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

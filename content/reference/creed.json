@@ -1,0 +1,33 @@
+{
+  "id": "creed",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "creed",
+  "forms": ["creeds"],
+  "summary": "A short statement of what a group of believers holds to be true.",
+  "body": [
+    "A creed is a short summary of belief, often said aloud together. The word comes from the Latin credo, “I believe.” The Apostles’ Creed and the Nicene Creed are two that many churches still say.",
+    "The Bible has short sayings that work in a similar way. Israel’s best known is “Hear, O Israel: The LORD our God, the LORD is One” (Deuteronomy 6:4). Paul passes on one he had received: “that Christ died for our sins according to the Scriptures,” was buried, was raised and appeared (1 Corinthians 15:3-5).",
+    "The Nicene Creed was first written at the Council of Nicaea in the fourth century and was later revised. Not every church uses creeds. Quakers and some others do not. Some say they have “no creed but Christ,” or no creed but the Bible."
+  ],
+  "refs": ["Deut 6:4", "1 Cor 15:3-5", "Rom 10:9"],
+  "claims": [
+    {
+      "text": "Paul handed on a message he had received: Christ died for our sins, was buried, was raised on the third day and appeared to Cephas and the Twelve.",
+      "certainty": "scripture",
+      "refs": ["1 Cor 15:3-5"]
+    },
+    {
+      "text": "The word creed comes from the Latin credo, “I believe.” The Nicene Creed was first written in AD 325 and later revised.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-creed", "wikipedia-nicene-creed"]
+    },
+    {
+      "text": "Some Christian groups, such as the Quakers, do not use creeds.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-creed"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

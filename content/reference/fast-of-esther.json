@@ -1,0 +1,33 @@
+{
+  "id": "fast-of-esther",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Fast of Esther",
+  "forms": [],
+  "summary": "A Jewish fast from dawn to nightfall on the day before Purim.",
+  "body": [
+    "The Fast of Esther is a day without food or drink, from dawn until nightfall. Jews keep it on the thirteenth of Adar, the day before the feast of Purim. If that day is a Sabbath, the fast moves back to Thursday.",
+    "Its name recalls Queen Esther. Before she risked her life by going to the king, she asked the Jews of Susa to fast for three days: “I and my maidens will fast as you do” (Esther 4:16). That fast came months before the thirteenth of Adar, the day set for the attack on the Jews.",
+    "The book of Esther does not command this yearly fast by name, and the Talmud does not mention it. It appears in later Jewish writings. One explanation ties it to fasting on the day of battle, and many people link it with Esther’s three days."
+  ],
+  "refs": ["Esth 4:16", "Esth 8:11-12", "Esth 9:31"],
+  "claims": [
+    {
+      "text": "Esther asked the Jews of Susa to fast for three days before she went to the king.",
+      "certainty": "scripture",
+      "refs": ["Esth 4:16"]
+    },
+    {
+      "text": "The Fast of Esther is a custom kept on the thirteenth of Adar, the day before Purim. The Talmud does not mention it, but later Jewish writings do.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-fast-of-esther"]
+    },
+    {
+      "text": "The fast recalls that the Jews fasted as they faced battle on the thirteenth of Adar.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-fast-of-esther"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

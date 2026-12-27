@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "beth-alpha",
+  "name": "Beth Alpha",
+  "say": {
+    "respell": "bayt AL-fuh"
+  },
+  "aliases": ["Beit Alfa", "Bet Alfa"],
+  "placeholder": "place-levant-small",
+  "summary": "The ruins of a synagogue from the 500s AD, at the foot of Mount Gilboa in northern Israel. Its mosaic floor shows Abraham about to offer Isaac.",
+  "claims": [
+    {
+      "text": "Members of a nearby kibbutz found the floor in 1928 while digging a water channel. Eleazar Sukenik began to excavate it in 1929.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-beth-alpha"],
+      "section": "archaeology"
+    },
+    {
+      "text": "The floor has three main pictures: the binding of Isaac, a zodiac wheel with the sun in the middle, and a shrine for the Torah scrolls.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-beth-alpha"],
+      "section": "stood"
+    },
+    {
+      "text": "In Genesis the angel of the LORD stops Abraham, who then sees a ram caught in a thicket.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:9-13"],
+      "section": "events"
+    },
+    {
+      "text": "An Aramaic inscription dates the work to the reign of an emperor Justin and says the community paid for it. A Greek one thanks the craftsmen, Marianos and his son Hanina.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-beth-alpha"],
+      "section": "history"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 22:1-14"],
+    "people": ["abraham", "isaac"],
+    "places": ["mount-gilboa", "beth-shean", "dura-europos"]
+  },
+  "location": {
+    "lat": 32.518985,
+    "lon": 35.426968,
+    "confidence": "certain",
+    "sources": ["wikipedia-beth-alpha"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "herodotus",
+  "name": "Herodotus",
+  "say": {
+    "respell": "huh-ROD-uh-tus"
+  },
+  "placeholder": "greek",
+  "summary": "A Greek writer of the 400s BC, often called the “Father of History.” His book tells of Persia, Egypt and Babylon, the great powers around the Bible’s story.",
+  "claims": [
+    {
+      "text": "Herodotus was born about 484 BC at Halicarnassus, now Bodrum in Turkey. The city was then under Persian rule. His one book, the “Histories,” tells how Persia rose and fought the Greeks.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herodotus"],
+      "section": "story"
+    },
+    {
+      "text": "He is one of our main sources for Persian kings who also appear in the Bible, such as Cyrus, Darius and Xerxes. He names Xerxes’ wife as Amestris, not Vashti or Esther. Some have tried to match Amestris with Vashti.",
+      "certainty": "consensus",
+      "refs": ["Ezra 1:1", "Esth 1:1"],
+      "sources": [
+        "wikipedia-herodotus",
+        "wikipedia-xerxes-i",
+        "wikipedia-vashti"
+      ],
+      "section": "outside"
+    },
+    {
+      "text": "Herodotus heard in Egypt that field mice once ruined an Assyrian army. They gnawed the quivers, the bows and the handles of the shields in the night. Some readers have set this beside the Bible’s account of Sennacherib’s losses.",
+      "certainty": "consensus",
+      "refs": ["2 Kgs 19:35"],
+      "sources": ["perseus-herodotus-2-141"],
+      "section": "outside"
+    },
+    {
+      "text": "The Roman writer Cicero called him the “Father of History.” Critics have called him the “Father of Lies.” Historians today find him useful but uneven. He often passes on what he was told, and checks it against other evidence where he can.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-herodotus"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["2 Kgs 19:35"],
+    "people": ["cyrus", "sennacherib"],
+    "places": ["persia", "egypt", "babylon", "athens"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

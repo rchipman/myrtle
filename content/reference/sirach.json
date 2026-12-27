@@ -1,0 +1,38 @@
+{
+  "id": "sirach",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Sirach",
+  "forms": ["Ben Sira", "Book of Sirach", "Ecclesiasticus"],
+  "summary": "A Jewish book of wise sayings, written by Ben Sira about 180 BC. It is in Catholic and Orthodox Bibles.",
+  "body": [
+    "Sirach is a long book of wise advice, a little like Proverbs. A Jewish teacher in the time of the Second Temple, Ben Sira, wrote it in Hebrew about 180 BC. His grandson put it into Greek. It is also called Ecclesiasticus.",
+    "It speaks about friends, money, speech, the poor and the fear of the Lord. It also shows how Jews of that time read older books. It praises Israel’s heroes, and it hopes for the return of Elijah, as Malachi does.",
+    "Catholic and Orthodox Christians read Sirach as Scripture. It is not in the Jewish Bible, though the Talmud quotes it. Protestants do not count it as Scripture, though Lutherans and Anglicans keep it among books that are good to read."
+  ],
+  "refs": ["Mal 4:5-6", "Jas 1:19"],
+  "claims": [
+    {
+      "text": "Ben Sira wrote the book in Hebrew in the early 100s BC, and his grandson translated it into Greek.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sirach"]
+    },
+    {
+      "text": "Catholic and Orthodox churches receive Sirach as Scripture. Jews and Protestants do not have it in their lists, though the Talmud quotes it.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-sirach"]
+    },
+    {
+      "text": "Malachi ends with a promise that God will send Elijah to turn the hearts of fathers and children to each other.",
+      "certainty": "scripture",
+      "refs": ["Mal 4:5-6"]
+    },
+    {
+      "text": "Sirach says that Elijah is to come at the appointed time, to calm God’s anger and to turn parents and children back to each other.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-elijah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

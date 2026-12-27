@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "delphi",
+  "name": "Delphi",
+  "say": {
+    "respell": "DEL-fy"
+  },
+  "placeholder": "place-greco-roman-small",
+  "summary": "A holy place of the Greeks, on the slope of Mount Parnassus. People came to ask the god Apollo about the future. A carved letter found here helps us date Paul’s time in Corinth.",
+  "claims": [
+    {
+      "text": "Pieces of a letter from the emperor Claudius, carved in stone about AD 52, were found at Delphi. It names Gallio as proconsul, which gives a firm date to set Paul’s travels by.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-delphi-inscription"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Paul was brought before the judgment seat while Gallio was proconsul of Achaia.",
+      "certainty": "scripture",
+      "refs": ["Acts 18:12"],
+      "section": "events"
+    },
+    {
+      "text": "The priestess of Apollo, called the Pythia, spoke in the god’s name. People consulted her from at least the 700s BC until the late 300s AD, the time of the Christian emperor Theodosius I.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pythia"],
+      "section": "history"
+    },
+    {
+      "text": "The Greeks held Delphi to be the center of the world. A carved stone there, the omphalos, or “navel,” marked the spot.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-delphi"],
+      "section": "stood"
+    }
+  ],
+  "tags": {
+    "passages": ["Acts 18:12-17"],
+    "people": ["paul", "gallio"],
+    "places": ["corinth", "achaia"]
+  },
+  "location": {
+    "lat": 38.4823,
+    "lon": 22.5013,
+    "confidence": "certain",
+    "sources": ["wikipedia-delphi"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

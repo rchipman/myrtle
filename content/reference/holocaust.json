@@ -1,0 +1,41 @@
+{
+  "id": "holocaust",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Holocaust",
+  "forms": ["Shoah"],
+  "summary": "The murder of about six million Jews by Nazi Germany and its helpers, from 1941 to 1945. In Hebrew it is called the Shoah.",
+  "body": [
+    "The Holocaust was the planned murder of about six million Jewish men, women and children by Nazi Germany and those who helped it. It killed about two of every three Jews in Europe. The Nazis also killed millions of others, among them Roma and Soviet prisoners. In Hebrew it is called the Shoah.",
+    "The Nazis’ hatred was built on race. But for centuries many Christians had taught contempt for Jews and blamed them all for the death of Jesus. After the Holocaust, many churches looked again at that teaching.",
+    "In Romans 9–11 Paul says, “God did not reject His people,” and warns Gentile believers not to boast. In 1965 the Catholic Church declared that the death of Jesus cannot be charged to all Jews then alive, or to Jews today. Some Protestant churches have also given up the teaching that the church took Israel’s place."
+  ],
+  "refs": ["Rom 9:1-5", "Rom 11:1-2", "Rom 11:17-18", "Rom 11:28-29"],
+  "claims": [
+    {
+      "text": "From 1941 to 1945 Nazi Germany and its collaborators murdered about six million Jews, about two thirds of the Jews of Europe. Nazi teaching held that Jews were an inferior race.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-the-holocaust", "wikipedia-nazism-and-race"]
+    },
+    {
+      "text": "The Holocaust led many Christians to ask what part Christian teaching had played in hatred of Jews. Scholars differ over how large that part was. Some churches gave up the teaching that the church had replaced Israel.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-antisemitism-in-christianity",
+        "wikipedia-supersessionism"
+      ]
+    },
+    {
+      "text": "The Second Vatican Council said in 1965 that the death of Jesus cannot be blamed on all Jews of his day or on Jews now, and that Jews must not be presented as rejected by God.",
+      "certainty": "consensus",
+      "sources": ["nostra-aetate"]
+    },
+    {
+      "text": "Paul says that God did not reject his people, and that God’s gifts and his call are irrevocable.",
+      "certainty": "scripture",
+      "refs": ["Rom 11:1-2", "Rom 11:28-29"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

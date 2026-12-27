@@ -1,0 +1,38 @@
+{
+  "id": "carmelites",
+  "kind": "word",
+  "placeholder": "place-mountain",
+  "term": "Carmelites",
+  "forms": ["Carmelite"],
+  "summary": "A Catholic religious order that began on Mount Carmel and looks to Elijah. In the Bible, a Carmelite is a person from the town of Carmel.",
+  "body": [
+    "The Carmelites are Catholic friars, nuns and lay people who give themselves to prayer and service. The order probably began in the 1100s, when Christian hermits lived in caves on Mount Carmel. There, 1 Kings says, Elijah called on the LORD and fire fell. About 1209 Albert, the patriarch of Jerusalem, gave them a rule of life.",
+    "The Carmelites name no founder in the usual way. They look to Elijah and Elisha as spiritual fathers and to Mary as their patron. Teresa of Ávila and John of the Cross led a reform of the order in the 1500s.",
+    "In the Bible the word means something else. “Hezro the Carmelite” (2 Samuel 23:35) came from Carmel, a town in Judah, not the mountain. Nabal and Abigail lived near there too."
+  ],
+  "refs": ["1 Kgs 18:36-42", "2 Sam 23:35", "1 Sam 25:2", "1 Sam 30:5"],
+  "claims": [
+    {
+      "text": "The Carmelite order was probably founded on Mount Carmel in the 1100s. Its early records are few. Teresa of Ávila and John of the Cross led a reform in the 1500s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-carmelites", "wikipedia-discalced-carmelites"]
+    },
+    {
+      "text": "Carmelites look to Elijah and Elisha as their spiritual fathers.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-carmelites"]
+    },
+    {
+      "text": "Elijah prayed on the top of Mount Carmel after the fire of the LORD fell.",
+      "certainty": "scripture",
+      "refs": ["1 Kgs 18:38", "1 Kgs 18:42"]
+    },
+    {
+      "text": "Hezro, one of David’s mighty men, is called the Carmelite. Nabal had his business in Carmel, and Abigail had been his wife.",
+      "certainty": "scripture",
+      "refs": ["2 Sam 23:35", "1 Sam 25:2", "1 Sam 30:5"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "atrahasis",
+  "kind": "word",
+  "placeholder": "babylonian",
+  "term": "Atrahasis",
+  "forms": ["Atra-Hasis", "Epic of Atrahasis"],
+  "summary": "A Babylonian poem from the 1700s BC about why the gods made people and then sent a flood. Also the name of its hero.",
+  "body": [
+    "Atrahasis is a Babylonian poem, known from clay tablets as old as the 1600s BC. It is named for its hero, whose name means “exceedingly wise.”",
+    "In the poem, the lesser gods grow tired of hard work, so people are made to do it for them. Then people become many, and their noise disturbs the gods. The god Enlil sends sickness, hunger and at last a flood. Another god, Enki, warns Atrahasis to build a boat.",
+    "The outline is a lot like Genesis 1 to 9: people are made, they multiply, and a flood comes. That makes the differences stand out. In Genesis God blesses people and tells them to multiply. The flood comes because of evil, not noise."
+  ],
+  "refs": ["Gen 1:27-28", "Gen 6:5-7", "Gen 9:1"],
+  "claims": [
+    {
+      "text": "Atrahasis is an epic from about the 1700s BC, in the Akkadian language. Its oldest dated copy comes from the 1600s BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-atra-hasis"]
+    },
+    {
+      "text": "In the poem people are made to work for the gods. Their numbers and noise then trouble the gods, who send a flood.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-atra-hasis"]
+    },
+    {
+      "text": "In Genesis God blesses people and tells them to fill the earth. He sends the flood because of human wickedness.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:27-28", "Gen 6:5-7"]
+    },
+    {
+      "text": "Many scholars see close likenesses between Atrahasis and Genesis 2 to 11.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-genesis-creation-narrative"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

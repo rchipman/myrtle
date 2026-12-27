@@ -1,0 +1,33 @@
+{
+  "id": "codex-sinaiticus",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Codex Sinaiticus",
+  "forms": ["Sinaiticus"],
+  "summary": "A Greek Bible copied by hand in the 300s AD. It holds the oldest complete copy of the New Testament.",
+  "body": [
+    "Codex Sinaiticus is a very old Bible in Greek, copied by hand on animal skin in the middle of the 300s AD. A codex is a book with pages, not a scroll. It is named for Mount Sinai, because it was kept there in Saint Catherine’s Monastery.",
+    "It has the oldest complete copy of the New Testament, and about half of the Old Testament in Greek. A German scholar, Constantin von Tischendorf, saw parts of it in 1844 and brought it to notice. Most of it is now in London.",
+    "When a Bible footnote says “the earliest manuscripts,” this is often one of them. In Sinaiticus, Mark ends at 16:8, where the women leave the empty tomb."
+  ],
+  "refs": ["Mark 16:8"],
+  "claims": [
+    {
+      "text": "Codex Sinaiticus was copied in the 300s AD and holds the oldest complete New Testament.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-sinaiticus"]
+    },
+    {
+      "text": "The book is now split among four libraries. The largest part is in the British Library, and some is still at Saint Catherine’s Monastery.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-sinaiticus"]
+    },
+    {
+      "text": "In Mark 16:8 the women leave the tomb trembling and, in their fear, say nothing to anyone.",
+      "certainty": "scripture",
+      "refs": ["Mark 16:8"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

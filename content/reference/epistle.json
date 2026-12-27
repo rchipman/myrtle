@@ -1,0 +1,33 @@
+{
+  "id": "epistle",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "epistle",
+  "forms": ["epistles"],
+  "summary": "An older word for a letter, used for the letters in the New Testament.",
+  "body": [
+    "An epistle is a letter. The word comes from Greek epistolē, and older English Bibles use it. The BSB says “letter.” People still call Romans or James an epistle, and a reading from one of these books is called “the Epistle” in some churches.",
+    "These were real letters, sent to churches and people. They usually open with the writer’s name, then the readers and a greeting. They were meant to be read aloud and passed on. Paul told the Colossians to see that his letter was “also read in the church of the Laodiceans” (Colossians 4:16).",
+    "Thirteen New Testament letters bear Paul’s name. Another group, such as James, Peter and Jude, is called the general or catholic epistles. Here “catholic” means “for everyone.”"
+  ],
+  "refs": ["Col 4:16", "Phil 1:1-2", "Rom 16:22", "2 Pet 3:16"],
+  "claims": [
+    {
+      "text": "Paul asked that his letter to the Colossians be read in the church at Laodicea as well.",
+      "certainty": "scripture",
+      "refs": ["Col 4:16"]
+    },
+    {
+      "text": "Thirteen New Testament letters bear Paul’s name. Seven are widely accepted as his, and scholars debate the others.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epistle", "wikipedia-pauline-epistles"]
+    },
+    {
+      "text": "Seven other letters are known as the catholic, or general, epistles.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epistle"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

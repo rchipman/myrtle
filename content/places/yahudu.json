@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "yahudu",
+  "name": "Yahudu",
+  "say": {
+    "respell": "yah-HOO-doo"
+  },
+  "aliases": ["Al-Yahudu"],
+  "placeholder": "place-mesopotamian-small",
+  "summary": "The Babylonian way to write “Judah.” Tablets use it for the kingdom of Judah, and also for Al-Yahudu, “the town of Judah,” where exiles lived in Babylonia.",
+  "claims": [
+    {
+      "text": "Food lists from Nebuchadnezzar’s Babylon name Jehoiachin as “king of the land of Yahudu” and mention his five sons. Here Yahudu is the kingdom of Judah itself.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoiachins-rations-tablets"],
+      "section": "archaeology"
+    },
+    {
+      "text": "2 Kings says that King Jehoiachin was released from prison in Babylon and given a daily portion for the rest of his life.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 25:27-30"],
+      "section": "people"
+    },
+    {
+      "text": "About 200 other tablets, from 572 to 477 BC, come from a town named after Judah and places near it. They show exiles renting land, growing dates and barley, and paying taxes.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-al-yahudu-tablets"],
+      "section": "daily-life"
+    },
+    {
+      "text": "Jeremiah had written to the exiles, telling them to build houses, plant gardens and seek the good of the city where they lived.",
+      "certainty": "scripture",
+      "refs": ["Jer 29:5-7"],
+      "section": "events"
+    },
+    {
+      "text": "The town has not been found. Suggestions put it near Babylon, Borsippa or Nippur.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-al-yahudu-tablets"],
+      "section": "setting"
+    }
+  ],
+  "tags": {
+    "passages": ["2 Kgs 25:27-30", "Jer 29:4-7", "Ezek 3:15"],
+    "people": ["jehoiachin", "nebuchadnezzar", "jeremiah"],
+    "places": ["babylon", "nippur", "tel-abib", "chebar", "judea"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

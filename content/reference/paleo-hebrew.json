@@ -1,0 +1,33 @@
+{
+  "id": "paleo-hebrew",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "Paleo-Hebrew",
+  "forms": ["Paleo-Hebrew script", "Old Hebrew script"],
+  "summary": "The old Hebrew alphabet, used in the days of the kings of Israel and Judah, before the square letters used today.",
+  "body": [
+    "Paleo-Hebrew is the old form of the Hebrew alphabet. “Paleo” means old. It has 22 letters, all consonants, and looks almost the same as the writing of the Phoenicians next door. People in Israel and Judah wrote this way in the days of the kings.",
+    "After the exile, Jews slowly moved to the square letters used for Aramaic. Hebrew is still printed in those letters today. But the old script was not forgotten. Some of the Dead Sea Scrolls use it, at times only for God’s name. The Samaritans still use a form of it.",
+    "So when Isaiah or Jeremiah’s scribe wrote on a scroll, the letters would have looked like these, not like the ones in a Hebrew Bible now."
+  ],
+  "refs": ["Isa 8:1", "Jer 36:4"],
+  "claims": [
+    {
+      "text": "Paleo-Hebrew was the script of ancient Israel and Judah. It has 22 consonants and is nearly the same as Phoenician writing.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-paleo-hebrew-alphabet"]
+    },
+    {
+      "text": "Jews gradually replaced it with the square Aramaic letters from about the 400s BC. The Samaritan script grew out of the old one.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-paleo-hebrew-alphabet"]
+    },
+    {
+      "text": "God told Isaiah to write on a large scroll, and Baruch wrote down the words of Jeremiah on a scroll.",
+      "certainty": "scripture",
+      "refs": ["Isa 8:1", "Jer 36:4"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

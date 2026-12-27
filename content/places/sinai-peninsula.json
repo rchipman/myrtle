@@ -1,0 +1,57 @@
+{
+  "kind": "place",
+  "id": "sinai-peninsula",
+  "name": "Sinai Peninsula",
+  "say": {
+    "respell": "SY-ny puh-NIN-suh-luh"
+  },
+  "placeholder": "place-desert",
+  "summary": "The triangle of desert and mountains between Egypt’s Nile lands and Canaan. Most readers set Israel’s years in the wilderness here, though the exact route is not known.",
+  "claims": [
+    {
+      "text": "After leaving Egypt, Israel came to the Desert of Sin, between Elim and Sinai. They later set out from the Wilderness of Sinai toward Paran.",
+      "certainty": "scripture",
+      "refs": ["Exod 16:1", "Num 10:12"],
+      "section": "events"
+    },
+    {
+      "text": "The peninsula lies between the Mediterranean and the Red Sea and joins Africa to Asia. It covers about 60,000 square km and is part of Egypt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sinai-peninsula"],
+      "section": "setting"
+    },
+    {
+      "text": "“Sinai Peninsula” is a modern name. It comes from the tradition that a peak near Saint Catherine’s Monastery is the Mount Sinai of the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sinai-peninsula"],
+      "section": "history"
+    },
+    {
+      "text": "No remains of Israel’s journey have been found here, and some count that against the story. Others, such as the archaeologist Itzhaq Beit-Arieh, note that people with simple goods that rot away may leave no trace.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-sinai-bible"],
+      "section": "archaeology"
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 16:1", "Exod 19:1-2", "Num 10:12", "Num 33:1-49"],
+    "people": ["moses", "aaron"],
+    "places": [
+      "egypt",
+      "mount-sinai",
+      "jebel-musa",
+      "red-sea",
+      "kadesh",
+      "rephidim",
+      "negev"
+    ]
+  },
+  "location": {
+    "lat": 29.5,
+    "lon": 33.8,
+    "confidence": "certain",
+    "sources": ["wikipedia-sinai-peninsula"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

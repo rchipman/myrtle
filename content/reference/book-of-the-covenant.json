@@ -1,0 +1,38 @@
+{
+  "id": "book-of-the-covenant",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Book of the Covenant",
+  "forms": ["the Book of the Covenant", "Covenant Code"],
+  "summary": "The scroll Moses read to Israel at Sinai. Also a name for the laws in Exodus that follow the Ten Commandments.",
+  "body": [
+    "In Exodus 24, Moses reads the Book of the Covenant aloud at Mount Sinai. The people promise to do all that the LORD has said. Many readers use the same name for the laws just before this, from about Exodus 20:22 to 23:19.",
+    "These laws deal with everyday life: servants, injuries, a goring ox, loans, the stranger, fair judges, and days of rest and feasting. Some look like other old laws from the region, such as those of Hammurabi. But here laws about worship and about daily life stand side by side.",
+    "The name comes back in 2 Kings 23. There King Josiah reads out a scroll that was found in the temple. Many scholars have thought that it was an early form of Deuteronomy."
+  ],
+  "refs": ["Exod 24:7", "2 Kgs 23:2"],
+  "claims": [
+    {
+      "text": "Moses read the Book of the Covenant to the people, and they promised to obey.",
+      "certainty": "scripture",
+      "refs": ["Exod 24:7"]
+    },
+    {
+      "text": "Josiah read to the people all the words of the Book of the Covenant that had been found in the house of the LORD.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 23:2"]
+    },
+    {
+      "text": "Scholars use the name for the laws in Exodus 20:22 to 23:19. In form and content they are like other law collections of the ancient Near East.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-covenant-code"]
+    },
+    {
+      "text": "For a long time most scholars took the scroll found in Josiah’s day to be an early form of Deuteronomy. Some now question the story of the find.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-josiah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

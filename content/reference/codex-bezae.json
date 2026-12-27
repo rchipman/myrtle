@@ -1,0 +1,41 @@
+{
+  "id": "codex-bezae",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Codex Bezae",
+  "forms": ["Bezae"],
+  "summary": "An old copy of the Gospels and Acts with Greek and Latin side by side. Its book of Acts is longer than usual.",
+  "body": [
+    "Codex Bezae is a copy of the Gospels and Acts from around the year 400. It has Greek on the left page and Latin on the right. It is named for Theodore Beza, a Protestant scholar who once owned it. It is now in Cambridge, in England.",
+    "It is known for its extra words. Its book of Acts is nearly 8 percent longer than the usual text. In Luke 6 it adds a short story, found in no other copy, about Jesus and a man working on the Sabbath.",
+    "In Acts 15 it leaves out the rule about strangled animals and adds a form of the Golden Rule. Copies like this show how the wording could vary in the early centuries. They also show why scholars compare many copies."
+  ],
+  "refs": ["Luke 6:4-5", "Acts 15:28-29"],
+  "claims": [
+    {
+      "text": "Codex Bezae has the Gospels and Acts in Greek and Latin on facing pages, and was copied about AD 400.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-bezae"]
+    },
+    {
+      "text": "Its text of Acts is nearly 8 percent longer than the usual one. It has a story after Luke 6:4 that is in no other copy.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-bezae"]
+    },
+    {
+      "text": "In copies like Codex Bezae, called the Western text, the letter in Acts 15 leaves out strangled animals and adds a form of the Golden Rule.",
+      "certainty": "consensus",
+      "sources": [
+        "expositors-greek-testament-acts-15",
+        "wikipedia-apostolic-decree"
+      ]
+    },
+    {
+      "text": "In the usual text, the letter in Acts 15 asks Gentile believers to avoid food offered to idols, blood, the meat of strangled animals and sexual immorality.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:28-29"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

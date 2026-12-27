@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "simon-bar-kokhba",
+  "name": "Simon bar Kokhba",
+  "say": {
+    "respell": "SY-mun bar KOKH-buh"
+  },
+  "aliases": ["Bar Kokhba"],
+  "placeholder": "man-first-century",
+  "summary": "The leader of the last great Jewish revolt against Rome, in the 130s AD. Some hoped he was the Messiah. He was killed when his last fortress, Betar, fell.",
+  "claims": [
+    {
+      "text": "Simon led the revolt in Judea against the emperor Hadrian. For about three years he ran a small Jewish state. Its coins showed the temple, and some read “For the freedom of Jerusalem.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-simon-bar-kokhba", "wikipedia-bar-kokhba-revolt"],
+      "section": "story"
+    },
+    {
+      "text": "His real name was Simon bar Kosevah. It is known from his own letters, found in caves near the Dead Sea. Bar Kokhba means “son of the star.” It is a play on his name.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-simon-bar-kokhba"],
+      "section": "family"
+    },
+    {
+      "text": "Jewish tradition says Rabbi Akiva saw in him the promise of Numbers, “A star will come forth from Jacob.” The Talmud itself calls him by his other name, Bar Kozeva, not Bar Kokhba.",
+      "certainty": "tradition",
+      "refs": ["Num 24:17"],
+      "sources": ["wikipedia-simon-bar-kokhba"],
+      "section": "words"
+    },
+    {
+      "text": "Rome crushed the revolt with terrible loss of life. Hadrian barred Jews from Jerusalem and renamed the province Syria Palaestina. The center of Jewish life in the land moved to Galilee.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-bar-kokhba-revolt"],
+      "section": "end"
+    },
+    {
+      "text": "The Christian writer Eusebius says that Bar Kokhba punished Christians who would not join him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-simon-bar-kokhba"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Num 24:17"],
+    "people": ["akiva", "eusebius"],
+    "places": ["judea", "jerusalem", "galilee"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

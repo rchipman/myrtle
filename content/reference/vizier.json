@@ -1,0 +1,33 @@
+{
+  "id": "vizier",
+  "kind": "role",
+  "placeholder": "egyptian",
+  "term": "vizier",
+  "forms": ["viziers"],
+  "summary": "The highest official under a king, like Joseph’s position under Pharaoh.",
+  "body": [
+    "A vizier is a king’s chief minister. The word came into English from Arabic. Historians use it for the top official of ancient Egypt, who answered only to Pharaoh and watched over the courts, the storehouses and the king’s building works.",
+    "The word is not in the BSB, but it helps to explain Joseph. Pharaoh told him, “Only with regard to the throne will I be greater than you” (Genesis 41:40). He gave Joseph his signet ring, fine linen and a gold chain. Many writers call Joseph’s post that of vizier.",
+    "Genesis does not give an Egyptian title that would settle the matter. People also use the word for Haman, who was set over all the other officials of Persia in the book of Esther."
+  ],
+  "refs": ["Gen 41:39-44", "Esth 3:1"],
+  "claims": [
+    {
+      "text": "Pharaoh put Joseph over all the land of Egypt, second only to himself, and gave him his signet ring.",
+      "certainty": "scripture",
+      "refs": ["Gen 41:39-44"]
+    },
+    {
+      "text": "The vizier was the highest official in ancient Egypt under Pharaoh. The English word comes from Arabic.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-vizier-ancient-egypt", "wikipedia-vizier"]
+    },
+    {
+      "text": "Joseph’s position in Egypt was that of vizier.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-joseph-genesis"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

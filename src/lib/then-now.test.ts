@@ -69,6 +69,45 @@ describe("findTerms", () => {
       "The Yom Kippur War began on [Yom Kippur→day-of-atonement].",
     );
   });
+  it("leaves Martin Luther King alone but marks Martin Luther", () => {
+    const luther = {
+      ...ENTRIES[0],
+      id: "@person-martin-luther",
+      term: "Martin Luther",
+      forms: ["Luther"],
+    };
+    // "King" is known here, as it is when a tagged name starts with it
+    const king = { ...luther, id: "@person-x", term: "King Og", forms: [] };
+    expect(
+      marked("Martin Luther King Jr. was named for Martin Luther.", [
+        luther,
+        king,
+      ]),
+    ).toBe(
+      "Martin Luther King Jr. was named for [Martin Luther→@person-martin-luther].",
+    );
+  });
+  it("leaves the rabbinic work Avot de-Rabbi Natan alone but marks Avot", () => {
+    const avot = { ...ENTRIES[0], id: "avot", term: "Avot", forms: [] };
+    expect(marked("Avot de-Rabbi Natan expands Avot.", [avot])).toBe(
+      "Avot de-Rabbi Natan expands [Avot→avot].",
+    );
+  });
+  it("leaves a church's canons and money lent alone but marks the canon and Lent", () => {
+    const canon = {
+      ...ENTRIES[0],
+      id: "canon",
+      term: "canon",
+      forms: ["canons"],
+    };
+    const lent = { ...ENTRIES[0], id: "lent", term: "Lent", forms: [] };
+    expect(
+      marked("The canons of the Holy Sepulchre read the canon.", [canon]),
+    ).toBe("The canons of the Holy Sepulchre read the [canon→canon].");
+    expect(marked("Lent them money before Lent.", [lent])).toBe(
+      "Lent them money before [Lent→lent].",
+    );
+  });
   it("matches terms and forms on word boundaries", () => {
     expect(marked("Joseph is sold for twenty shekels of silver.")).toBe(
       "Joseph is sold for twenty [shekels→shekel] of silver.",

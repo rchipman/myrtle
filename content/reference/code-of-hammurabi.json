@@ -1,0 +1,50 @@
+{
+  "id": "code-of-hammurabi",
+  "kind": "word",
+  "placeholder": "babylonian",
+  "term": "Code of Hammurabi",
+  "forms": ["Hammurabi’s Code", "Laws of Hammurabi", "laws of Hammurabi"],
+  "summary": "A set of about 282 laws from King Hammurabi of Babylon, carved on stone in the 1700s BC. Some are close to laws in Exodus.",
+  "body": [
+    "The Code of Hammurabi is a collection of laws from Babylon, made in the 1700s BC. King Hammurabi had them carved on a tall black stone. At the top he stands before the sun god, Shamash, the god of justice. The stone was found in the winter of 1901 to 1902 and is now in Paris.",
+    "Most of the laws say, “If a man does this, then that will happen.” Some come close to laws in Exodus, such as “eye for eye” and the case of an ox that gores someone.",
+    "There are differences too. In Hammurabi’s laws the penalty often depends on the rank of the person who was hurt. In Exodus the laws come from God, and they stand next to laws about worship. Many scholars think that both sets grew from an old legal tradition of the region. Some think that Exodus drew on Hammurabi’s laws directly."
+  ],
+  "refs": ["Exod 21:23-25", "Exod 21:28-29"],
+  "claims": [
+    {
+      "text": "The laws date from the reign of Hammurabi of Babylon, in the 1700s BC. The stone was found at Susa in the winter of 1901 to 1902 and is in the Louvre.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-code-of-hammurabi", "louvre-code-of-hammurabi"]
+    },
+    {
+      "text": "Exodus gives the rule of a life for a life and an eye for an eye, and a law about an ox that gores.",
+      "certainty": "scripture",
+      "refs": ["Exod 21:23-25", "Exod 21:28-29"]
+    },
+    {
+      "text": "What was the code for?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Laws for the courts",
+          "text": "The king set out rules that judges were meant to follow.",
+          "sources": ["wikipedia-code-of-hammurabi"]
+        },
+        {
+          "label": "A record or a model",
+          "text": "It gathered past rulings or worked examples, to show the king’s justice and wisdom.",
+          "sources": ["wikipedia-code-of-hammurabi"]
+        }
+      ],
+      "sources": ["wikipedia-code-of-hammurabi"]
+    },
+    {
+      "text": "Exodus and Hammurabi’s laws share cases such as the ox that gores. Most scholars explain this by a shared tradition, but some argue for direct borrowing.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-code-of-hammurabi"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

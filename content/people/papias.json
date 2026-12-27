@@ -1,0 +1,81 @@
+{
+  "kind": "person",
+  "id": "papias",
+  "name": "Papias",
+  "say": {
+    "respell": "PAY-pee-us"
+  },
+  "placeholder": "elder",
+  "summary": "A bishop of Hierapolis, in what is now Turkey, in the early 100s AD. He left some of the earliest words we have about who wrote the Gospels of Matthew and Mark.",
+  "claims": [
+    {
+      "text": "Papias wrote five books explaining the sayings of Jesus, perhaps about AD 110. The books are lost. We know them only from lines quoted by later writers such as Irenaeus and Eusebius.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-papias"],
+      "section": "role"
+    },
+    {
+      "text": "Papias said that Mark was Peter’s interpreter. Mark “wrote down accurately, though not in order,” what he remembered of the things Jesus said and did.",
+      "certainty": "consensus",
+      "sources": ["eusebius-church-history-3"],
+      "section": "words"
+    },
+    {
+      "text": "Papias also said that Matthew wrote “the oracles in the Hebrew language.” What did he mean?",
+      "certainty": "debated",
+      "sources": ["wikipedia-papias", "eusebius-church-history-3"],
+      "positions": [
+        {
+          "label": "An early form of Matthew",
+          "text": "Many Christians through history took this as a Hebrew or Aramaic Gospel that came before our Greek one.",
+          "sources": ["wikipedia-papias"]
+        },
+        {
+          "label": "Something else, or a mistake",
+          "text": "Many scholars note that our Greek Matthew does not read like a translation. Papias may have meant a different work, or been wrong.",
+          "sources": ["wikipedia-papias"]
+        }
+      ],
+      "section": "words"
+    },
+    {
+      "text": "Did Papias know the apostle John?",
+      "certainty": "debated",
+      "sources": ["eusebius-church-history-3"],
+      "positions": [
+        {
+          "label": "Yes",
+          "text": "Irenaeus called him “a hearer of John and a companion of Polycarp.”",
+          "sources": ["eusebius-church-history-3"]
+        },
+        {
+          "label": "Not himself",
+          "text": "Eusebius read him closely, and thought he had learned from friends of the apostles and from another man, John the presbyter.",
+          "sources": ["eusebius-church-history-3"]
+        }
+      ],
+      "section": "family"
+    },
+    {
+      "text": "Papias expected Christ to reign on earth for a thousand years. Eusebius disliked this view, and called him a man “of very limited understanding.”",
+      "certainty": "consensus",
+      "refs": ["Rev 20:4"],
+      "sources": ["eusebius-church-history-3"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 20:4"],
+    "people": [
+      "john-mark",
+      "peter",
+      "matthew-the-apostle",
+      "eusebius",
+      "irenaeus",
+      "philip-the-evangelist"
+    ],
+    "places": ["hierapolis"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

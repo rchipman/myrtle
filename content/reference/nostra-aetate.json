@@ -1,0 +1,38 @@
+{
+  "id": "nostra-aetate",
+  "kind": "word",
+  "placeholder": "voice",
+  "term": "Nostra Aetate",
+  "forms": ["Nostra aetate"],
+  "summary": "A 1965 statement of the Catholic Church on other faiths. It says Jews must not be blamed as a people for the death of Jesus.",
+  "body": [
+    "Nostra Aetate is a short statement by the Catholic Church. The Second Vatican Council passed it in 1965. The name is Latin for “in our time.” It speaks about how the church sees people of other faiths.",
+    "Its best known part is about the Jewish people. For centuries many Christians had blamed all Jews for the death of Jesus, and Jews suffered greatly for it. The statement says that his death cannot be blamed on all the Jews of that time, nor on the Jews of today. It rejects hatred of Jews. It also points to Paul’s words in Romans about God’s lasting gifts to Israel.",
+    "It also speaks with respect of Muslims, who worship one God and honor Abraham, Jesus and Mary."
+  ],
+  "refs": ["Rom 9:4-5", "Rom 11:28-29", "Matt 27:25"],
+  "claims": [
+    {
+      "text": "The Second Vatican Council passed Nostra Aetate, and Pope Paul VI issued it on 28 October 1965.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nostra-aetate"]
+    },
+    {
+      "text": "The Catholic Church teaches that the death of Jesus cannot be charged against all Jews of that time, nor against Jews today. It says Jews should not be shown as rejected or accursed by God.",
+      "certainty": "tradition",
+      "sources": ["nostra-aetate"]
+    },
+    {
+      "text": "The statement says that the church looks on Muslims with esteem. It notes that they adore the one God and honor Jesus as a prophet.",
+      "certainty": "tradition",
+      "sources": ["nostra-aetate"]
+    },
+    {
+      "text": "Paul writes that God’s gifts and his call are irrevocable.",
+      "certainty": "scripture",
+      "refs": ["Rom 11:28-29"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

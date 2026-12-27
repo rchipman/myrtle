@@ -1,0 +1,32 @@
+{
+  "id": "cuneiform",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "cuneiform",
+  "forms": ["cuneiform script"],
+  "summary": "Wedge-shaped writing pressed into wet clay. Babylon, Assyria and their neighbors used it for about three thousand years.",
+  "body": [
+    "Cuneiform is a kind of writing made of small wedge shapes. The name comes from the Latin word for wedge. Scribes pressed the end of a reed into wet clay, and the clay dried hard. It began in Mesopotamia before 3000 BC. Many languages used it, much as many languages share our alphabet today.",
+    "Clay lasts, so huge numbers of tablets survive. Some touch the Bible’s story. Second Kings says that the king of Babylon gave the captive King Jehoiachin a daily portion of food. Tablets found in Babylon list oil for this same king of Judah and his sons."
+  ],
+  "refs": ["2 Kgs 25:27-30"],
+  "claims": [
+    {
+      "text": "Cuneiform began in Mesopotamia before 3000 BC and was used for many languages. The last tablets that can be dated come from the first century AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cuneiform"]
+    },
+    {
+      "text": "Cuneiform tablets from Babylon list supplies of oil for Jehoiachin, king of Judah, and his sons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jehoiachins-rations-tablets"]
+    },
+    {
+      "text": "The king of Babylon let Jehoiachin out of prison and gave him a daily portion for the rest of his life.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 25:27-30"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

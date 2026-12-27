@@ -1,0 +1,65 @@
+{
+  "kind": "place",
+  "id": "church-of-the-holy-sepulchre",
+  "name": "Church of the Holy Sepulchre",
+  "say": {
+    "respell": "church uv thuh HOH-lee SEP-ul-kur"
+  },
+  "aliases": ["Holy Sepulchre"],
+  "placeholder": "place-roman",
+  "summary": "The church in Jerusalem’s Old City built over the place that ancient tradition says is Golgotha and the tomb of Jesus. “Sepulchre” means tomb.",
+  "claims": [
+    {
+      "text": "Jesus was crucified at the Place of the Skull, near the city. In the garden there was a new tomb, and he was laid in it.",
+      "certainty": "scripture",
+      "refs": ["John 19:17", "John 19:20", "John 19:41-42"],
+      "section": "events"
+    },
+    {
+      "text": "The emperor Constantine had the first church built in the 300s AD, where a Roman temple had stood. It was destroyed in 1009, rebuilt by 1048 and changed again by the Crusaders.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-church-of-the-holy-sepulchre"],
+      "section": "history"
+    },
+    {
+      "text": "Greek Orthodox, Catholic and Armenian Christians share the church. Coptic, Syriac and Ethiopian Christians also worship there.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-church-of-the-holy-sepulchre"],
+      "section": "today"
+    },
+    {
+      "text": "Christians differ over whether this is the true place.",
+      "certainty": "debated",
+      "sources": [
+        "wikipedia-church-of-the-holy-sepulchre",
+        "wikipedia-garden-tomb"
+      ],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "The Holy Sepulchre",
+          "text": "The tradition goes back at least to the 300s AD, and the spot lay outside the city wall in Jesus’ day. Many scholars think it a possible site.",
+          "sources": ["wikipedia-church-of-the-holy-sepulchre"]
+        },
+        {
+          "label": "The Garden Tomb",
+          "text": "Some Protestants look to a rock tomb north of the Old City, by a rocky hill thought to look like a skull. Archaeologist Gabriel Barkay dates that tomb centuries before Jesus.",
+          "sources": ["wikipedia-garden-tomb"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["John 19:17-20", "John 19:38-42", "John 20:1-18", "Heb 13:12"],
+    "people": ["jesus", "joseph-of-arimathea", "egeria"],
+    "places": ["jerusalem", "golgotha"]
+  },
+  "location": {
+    "lat": 31.77833,
+    "lon": 35.22972,
+    "confidence": "certain",
+    "sources": ["wikipedia-church-of-the-holy-sepulchre"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

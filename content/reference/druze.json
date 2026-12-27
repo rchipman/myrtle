@@ -1,0 +1,33 @@
+{
+  "id": "druze",
+  "kind": "word",
+  "placeholder": "group-desert",
+  "term": "Druze",
+  "forms": [],
+  "summary": "A people and faith of Syria, Lebanon and Israel who worship one God. They honor Moses’ father-in-law Jethro as a great prophet.",
+  "body": [
+    "The Druze are a close community of about a million people or more, most of them in Syria, Lebanon and Israel. Their faith began in Cairo in the early 1000s AD. It grew out of a branch of Shia Islam, but the Druze do not call themselves Muslims. They worship one God and believe that souls are born again into new lives.",
+    "Much of their teaching is kept private, even from many Druze. They do not seek or accept converts.",
+    "Bible readers meet them through Jethro, the priest of Midian who welcomed Moses and later praised the LORD (Exodus 18). The Druze honor him as the prophet Shuaib. Each April many visit Nabi Shu’ayb, the shrine that holds what they believe is his tomb."
+  ],
+  "refs": ["Exod 18:1-12", "Exod 3:1"],
+  "claims": [
+    {
+      "text": "The Druze faith began in Cairo about AD 1017 and grew out of Ismaili Shia Islam. The Druze do not see themselves as Muslims.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-druze"]
+    },
+    {
+      "text": "The Druze hold that the prophet Shuaib and the Jethro of the Bible are the same man, and visit his shrine each April.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-druze"]
+    },
+    {
+      "text": "Jethro, the priest of Midian, praised the LORD for rescuing Israel and offered sacrifices to God.",
+      "certainty": "scripture",
+      "refs": ["Exod 18:9-12"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

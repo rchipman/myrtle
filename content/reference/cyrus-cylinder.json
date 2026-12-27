@@ -1,0 +1,50 @@
+{
+  "id": "cyrus-cylinder",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "Cyrus Cylinder",
+  "forms": ["the Cyrus Cylinder"],
+  "summary": "A clay cylinder with words of King Cyrus of Persia, who took Babylon in 539 BC. It is often read beside Ezra 1.",
+  "body": [
+    "The Cyrus Cylinder is a barrel-shaped piece of clay, about 9 inches long, covered in cuneiform writing. It was buried in Babylon after King Cyrus of Persia took the city, about 539 BC. It was found in 1879 and is now in the British Museum.",
+    "In it Cyrus says that Marduk, the god of Babylon, chose him. He says that he sent the images of gods back to their shrines and let people go home.",
+    "Ezra opens with Cyrus sending the Jews home to rebuild the temple. The cylinder does not name the Jews or Jerusalem. But it shows a king who spoke in this way about gods and temples. In Isaiah, it is the LORD who calls Cyrus and takes him by the hand."
+  ],
+  "refs": ["Ezra 1:1-4", "Isa 45:1"],
+  "claims": [
+    {
+      "text": "The cylinder was written in Babylon soon after Cyrus took the city in 539 BC. It says that Marduk chose him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-cyrus-cylinder"]
+    },
+    {
+      "text": "On the cylinder Cyrus says that he returned images of gods to their places and gathered people and returned them to their homes.",
+      "certainty": "consensus",
+      "sources": ["livius-cyrus-cylinder-translation"]
+    },
+    {
+      "text": "Ezra says that the LORD stirred the spirit of Cyrus to send out word that the temple in Jerusalem should be rebuilt.",
+      "certainty": "scripture",
+      "refs": ["Ezra 1:1-4"]
+    },
+    {
+      "text": "Does the cylinder support the account in Ezra?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Yes, in a general way",
+          "text": "It shows that Cyrus restored shrines and sent people home. That fits what Ezra says he did for the Jews.",
+          "sources": ["wikipedia-cyrus-cylinder"]
+        },
+        {
+          "label": "Only a little",
+          "text": "It names only places in and near Mesopotamia. It does not set out a policy for all exiles.",
+          "sources": ["wikipedia-cyrus-cylinder"]
+        }
+      ],
+      "sources": ["wikipedia-cyrus-cylinder"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

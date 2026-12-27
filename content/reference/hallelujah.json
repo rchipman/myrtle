@@ -1,0 +1,28 @@
+{
+  "id": "hallelujah",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Hallelujah",
+  "forms": ["Alleluia"],
+  "summary": "A Hebrew call that means “Praise the LORD.”",
+  "body": [
+    "Hallelujah joins two Hebrew words: hallelu, “praise,” and Yah, a short form of God’s name. It is a call to a group of people: praise the LORD, all of you!",
+    "In the Bible it belongs to songs. It appears 24 times in the Psalms, often as the first or last word, and Psalm 113 opens with it. In the New Testament it is found only in Revelation 19, where a great crowd in heaven shouts it in praise of God.",
+    "Jews say it in the Hallel, the festival psalms of praise. Christians sing it too, often in its Latin form, alleluia. Many Western churches leave it out in Lent and bring it back at Easter."
+  ],
+  "refs": ["Ps 113:1", "Ps 150:6", "Rev 19:1-6"],
+  "claims": [
+    {
+      "text": "Psalm 113 opens with “Hallelujah!”, and a great crowd in heaven shouts it in Revelation.",
+      "certainty": "scripture",
+      "refs": ["Ps 113:1", "Rev 19:1-6"]
+    },
+    {
+      "text": "The word means “praise Yah,” a short form of God’s name. It occurs 24 times in the Psalms and four times in Revelation.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hallelujah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

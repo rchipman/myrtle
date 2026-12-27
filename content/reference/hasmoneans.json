@@ -1,0 +1,33 @@
+{
+  "id": "hasmoneans",
+  "kind": "word",
+  "placeholder": "artifact-coins",
+  "term": "Hasmoneans",
+  "forms": ["Hasmonean"],
+  "summary": "The Jewish family, also called the Maccabees, who won back the temple and then ruled Judea until Rome and Herod took over.",
+  "body": [
+    "The Hasmoneans were a family of Jewish priests. In 167 BC the Greek king Antiochus IV put a stop to Jewish worship and defiled the temple. Judas Maccabeus and his brothers led a revolt, took back Jerusalem and dedicated the temple again. Jews remember this each year at Hanukkah.",
+    "The family went on to rule Judea as high priests and later as kings too. Rome’s general Pompey took Jerusalem in 63 BC, and in 37 BC Herod replaced the last Hasmonean king.",
+    "Their story falls between the Old and New Testaments and explains much in the Gospels: why Rome rules, and why Herod is king. It is told in 1 and 2 Maccabees, which are in Catholic and Orthodox Bibles. In John 10:22 Jesus walks in the temple at the Feast of Dedication, which is Hanukkah."
+  ],
+  "refs": ["John 10:22-23", "Dan 11:31-32"],
+  "claims": [
+    {
+      "text": "The Maccabean revolt began in 167 BC against Antiochus IV. Hanukkah recalls the winning back of the temple.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hasmonean-dynasty", "wikipedia-hanukkah"]
+    },
+    {
+      "text": "Hasmoneans ruled Judea from about 141 BC. Rome took control in 63 BC, and Herod the Great replaced them in 37 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hasmonean-dynasty"]
+    },
+    {
+      "text": "Jesus was in Jerusalem at the Feast of Dedication, in winter.",
+      "certainty": "scripture",
+      "refs": ["John 10:22"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

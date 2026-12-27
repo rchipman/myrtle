@@ -1,0 +1,42 @@
+{
+  "id": "maccabees",
+  "kind": "word",
+  "placeholder": "soldier",
+  "term": "Maccabees",
+  "forms": ["the Maccabees", "Maccabean", "Maccabee"],
+  "summary": "The Jewish family that led a revolt in the 160s BC and won back the temple. Also the books that tell their story.",
+  "body": [
+    "The Maccabees were a Jewish priestly family. In the 160s BC the Greek king Antiochus IV banned Jewish worship and defiled the temple in Jerusalem. Mattathias and his sons rose up against him. His son Judas was called Maccabeus, a name that may mean “the hammer.” In 164 BC they took back the temple and dedicated it again. Jews remember this every year at Hanukkah.",
+    "John’s Gospel shows Jesus in the temple at this feast, there called the Feast of Dedication. The family later ruled Judea, until Rome took control.",
+    "The books of 1 and 2 Maccabees tell the story. They are Scripture for Catholic and Orthodox Christians. Jews and Protestants do not count them as Scripture. Some Protestant Bibles print them in a separate part called the Apocrypha."
+  ],
+  "refs": ["John 10:22-23"],
+  "claims": [
+    {
+      "text": "The revolt against Antiochus IV began about 167 BC. The temple was dedicated again in 164 BC, and Hanukkah marks that event.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maccabees", "wikipedia-maccabean-revolt"]
+    },
+    {
+      "text": "Jesus walked in the temple courts in winter, at the Feast of Dedication.",
+      "certainty": "scripture",
+      "refs": ["John 10:22-23"]
+    },
+    {
+      "text": "The Talmud tells that one day’s supply of pure oil burned in the temple lamp for eight days.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hanukkah"]
+    },
+    {
+      "text": "Catholic and Orthodox Bibles include 1 and 2 Maccabees, and Eastern Orthodox Bibles also have 3 Maccabees. The Jewish and Protestant lists do not have them.",
+      "certainty": "tradition",
+      "sources": [
+        "wikipedia-books-of-the-maccabees",
+        "wikipedia-deuterocanonical-books",
+        "wikipedia-protestant-bible"
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

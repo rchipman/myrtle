@@ -1,0 +1,46 @@
+{
+  "id": "melqart",
+  "kind": "word",
+  "placeholder": "idol-canaanite",
+  "term": "Melqart",
+  "forms": ["Melkart"],
+  "summary": "The chief god of the city of Tyre. Many think he was the Baal that Queen Jezebel brought to Israel.",
+  "body": [
+    "Melqart was the guardian god of Tyre, the rich sea city north of Israel. His name means “king of the city.” He was also called the Baal, or lord, of Tyre. Sailors and settlers from Tyre took his worship across the sea, to Carthage and as far as Spain. The Greeks matched him with their hero Heracles.",
+    "The Bible does not name him. But 1 Kings says that King Ahab married Jezebel, a princess of the Sidonians, and built a temple for Baal in Samaria. Since her people honored Melqart, many scholars think this Baal was Melqart. Others think he was Baal Shamem, “lord of heaven.”",
+    "Either way, the question on Mount Carmel was the same. Elijah asked Israel to choose between Baal and the LORD."
+  ],
+  "refs": ["1 Kgs 16:31-32", "1 Kgs 18:21"],
+  "claims": [
+    {
+      "text": "Ahab married Jezebel, daughter of the king of the Sidonians. He served Baal, and built Baal a temple in Samaria.",
+      "certainty": "scripture",
+      "refs": ["1 Kgs 16:31-32"]
+    },
+    {
+      "text": "Which Baal did Ahab and Jezebel serve?",
+      "certainty": "debated",
+      "refs": ["1 Kgs 16:31-32"],
+      "sources": ["wikipedia-baal", "bonnet-2005-melqart"],
+      "positions": [
+        {
+          "label": "Melqart of Tyre",
+          "text": "Jezebel’s family ruled the coast where Melqart was the great god, so she would have brought him with her.",
+          "sources": ["wikipedia-baal", "bonnet-2005-melqart"]
+        },
+        {
+          "label": "Baal Shamem",
+          "text": "Others argue for Baal Shamem, the “lord of heaven,” who was also honored in Phoenicia.",
+          "sources": ["wikipedia-baal"]
+        }
+      ]
+    },
+    {
+      "text": "Melqart was the patron god of Tyre. Greek writers identified him with Heracles.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-melqart", "bonnet-2005-melqart"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

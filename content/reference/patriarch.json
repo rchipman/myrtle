@@ -1,0 +1,45 @@
+{
+  "id": "patriarch",
+  "kind": "role",
+  "placeholder": "man-patriarchs",
+  "term": "patriarch",
+  "forms": ["patriarchs"],
+  "summary": "A founding father of Israel, above all Abraham, Isaac and Jacob.",
+  "body": [
+    "A patriarch is a father who stands at the head of a family or people. In the Bible the word most often means Abraham, Isaac and Jacob, whose stories fill much of Genesis. God is called “the God of Abraham, the God of Isaac, and the God of Jacob” (Exodus 3:6).",
+    "The New Testament uses the word a little more widely. Acts speaks of Jacob’s sons as “the twelve patriarchs” (Acts 7:8), and even of “the patriarch David.” Some writers also use it for the men listed from Adam to Abraham.",
+    "Outside the Bible, patriarch is a title for the leading bishops of some churches, such as the Patriarch of Constantinople."
+  ],
+  "refs": ["Exod 3:6", "Acts 7:8", "Acts 2:29", "Heb 7:4"],
+  "claims": [
+    {
+      "text": "The New Testament calls Abraham, the twelve sons of Jacob and David patriarchs.",
+      "certainty": "scripture",
+      "refs": ["Heb 7:4", "Acts 7:8", "Acts 2:29"]
+    },
+    {
+      "text": "In the narrow sense the patriarchs are Abraham, Isaac and Jacob. The title is also used for the highest bishops of some churches.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-patriarchs-bible", "wikipedia-patriarch"]
+    },
+    {
+      "text": "Scholars differ on what history can say about the patriarchs.",
+      "certainty": "debated",
+      "sources": ["wikipedia-patriarchs-bible", "wikipedia-patriarchal-age"],
+      "positions": [
+        {
+          "label": "Real people behind the stories",
+          "text": "Some scholars hold that Abraham, Isaac and Jacob were real people. The historian John Bright wrote that this can be said with confidence.",
+          "sources": ["wikipedia-patriarchal-age"]
+        },
+        {
+          "label": "Beyond what history can show",
+          "text": "Many archaeologists, such as William Dever, say digging has found no setting that would let us treat them as figures of history.",
+          "sources": ["wikipedia-patriarchs-bible", "wikipedia-patriarchal-age"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

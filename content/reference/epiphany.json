@@ -1,0 +1,33 @@
+{
+  "id": "epiphany",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Epiphany",
+  "forms": [],
+  "summary": "A Christian feast on January 6 that marks how Jesus was made known to the world.",
+  "body": [
+    "Epiphany comes from a Greek word for “appearing” or “being shown.” It is a feast about Jesus being made known. Most churches that keep it do so on January 6, or on the Sunday near it.",
+    "East and West remember different moments. In the West the day is mainly about the Magi, the visitors who followed a star and bowed before the child (Matthew 2:1-12). In the East it is about the baptism of Jesus, when a voice from heaven said, “This is My beloved Son” (Matthew 3:17). Orthodox churches bless water on that day.",
+    "Churches that use the older Julian calendar keep it on the day others call January 19. The feast is very old, and was being kept by the fourth century."
+  ],
+  "refs": ["Matt 2:1-12", "Matt 3:13-17"],
+  "claims": [
+    {
+      "text": "Magi from the east came to worship the child Jesus. Later, at His baptism, a voice from heaven called Him “My beloved Son.”",
+      "certainty": "scripture",
+      "refs": ["Matt 2:1-12", "Matt 3:16-17"]
+    },
+    {
+      "text": "Western churches link Epiphany mainly with the visit of the Magi, and Eastern churches with the baptism of Jesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epiphany"]
+    },
+    {
+      "text": "Epiphany is kept on January 6. Where the Julian calendar is used, that day falls on January 19.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epiphany"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

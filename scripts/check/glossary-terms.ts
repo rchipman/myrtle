@@ -1,8 +1,9 @@
 /**
  * check:glossary-terms (glossary-new-terms-sweep, Rob 2026-12-21: "we need to
  * review the path for new glossary terms as well, like talmud and akiva").
- * Every proper name in a Path, a deep dive or their narration must be one a
- * reader can look up, or carry a verdict saying why it has no entry.
+ * Every proper name in a Path, a deep dive or their narration, and in the key
+ * ideas and quizzes they link to, must be one a reader can look up, or carry a
+ * verdict saying why it has no entry.
  *
  * A name is a run of capitalised words ("Judah ha-Nasi", "Dead Sea Scrolls").
  * It passes when it is
@@ -17,16 +18,15 @@
  *
  * Not read (SKIP_KEYS, and keys that are image paths): the titles, credits and
  * spoken descriptions of pictures, whose painters and museums are named beside
- * the picture itself; app settings; and Bible references. The key ideas and
- * quizzes a stop links to are not read either: they belong to their books.
+ * the picture itself; app settings; and Bible references.
  *
  *   npm run -s check:glossary-terms             fail on any open name
  *   ... -- list      the open names, as JSON
  *   ... -- owed      the terms given a sheet or an entry that nobody has written
  *   ... -- report    every term with its verdict, count and places, as markdown
  */
-import { readdirSync, readFileSync } from "node:fs";
-import { join, relative } from "node:path";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { basename, join, relative } from "node:path";
 
 const ROOT = join(import.meta.dirname, "../..");
 const CONTENT = join(ROOT, "content");
@@ -90,6 +90,8 @@ const SKIP_KEYS = new Set([
   "ref",
   "passage",
   "passages",
+  "verses",
+  "whereToRead",
   "sources",
   "source",
   "tags",
@@ -101,6 +103,9 @@ const SKIP_KEYS = new Set([
   "alt",
   "brief",
   "ideas",
+  "idea",
+  "book",
+  "arc",
   "quizzes",
   "quotes",
   "place",
@@ -146,7 +151,42 @@ const jsonIn = (dir: string) =>
     .filter((f) => f.endsWith(".json"))
     .map((f) => join(dir, f));
 
-/** Every reader string of the paths, the dives and their narration. */
+/** The ids under every `ideas` and `quizzes` list: "burning-bush" or "exodus/burning-bush". */
+function linkedIds(
+  v: unknown,
+  out: { ideas: Set<string>; quizzes: Set<string> },
+) {
+  if (Array.isArray(v)) v.forEach((x) => linkedIds(x, out));
+  else if (v && typeof v === "object")
+    for (const [k, x] of Object.entries(v))
+      if ((k === "ideas" || k === "quizzes") && Array.isArray(x))
+        for (const id of x.filter((i) => typeof i === "string")) out[k].add(id);
+      else linkedIds(x, out);
+}
+
+/** The files of the key ideas and quizzes the paths and dives link to. */
+export function linkedFiles(): string[] {
+  const linked = { ideas: new Set<string>(), quizzes: new Set<string>() };
+  for (const dir of ["paths", "deep-dives"])
+    for (const f of jsonIn(join(CONTENT, dir))) linkedIds(read(f), linked);
+  const roots = ["books", "beyond"].flatMap((top) =>
+    readdirSync(join(CONTENT, top)).map((name) => join(CONTENT, top, name)),
+  );
+  return roots.flatMap((root) =>
+    (["ideas", "quizzes"] as const).flatMap((kind) => {
+      const dir = join(root, kind);
+      if (!existsSync(dir)) return [];
+      return jsonIn(dir).filter((f) => {
+        const id = basename(f, ".json");
+        return (
+          linked[kind].has(id) || linked[kind].has(`${basename(root)}/${id}`)
+        );
+      });
+    }),
+  );
+}
+
+/** Every reader string of the paths, the dives, their narration, and the ideas and quizzes they link to. */
 export function pathTexts(): Text[] {
   const out: Text[] = [];
   for (const dir of [
@@ -157,6 +197,7 @@ export function pathTexts(): Text[] {
   ])
     for (const f of jsonIn(join(CONTENT, dir)))
       strings(read(f), relative(ROOT, f), "", out);
+  for (const f of linkedFiles()) strings(read(f), relative(ROOT, f), "", out);
   return out;
 }
 
@@ -205,6 +246,10 @@ export type Found = {
   example: string;
 };
 
+/** A Bible reference written short in the prose: "(1 Kgs 8:20)", "Gen 12". */
+const SHORT_REF =
+  /(?<![\p{L}\p{N}])(?:[123] )?(?:Gen|Exod|Lev|Num|Deut|Josh|Judg|Sam|Kgs|Chr|Neh|Esth|Ps|Prov|Eccl|Song|Isa|Jer|Lam|Ezek|Dan|Hos|Obad|Mic|Nah|Hab|Zeph|Hag|Zech|Mal|Matt|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Phlm|Heb|Jas|Pet|Rev) (?=\d)/gu;
+
 /** The names in the texts, sentence openers left out. */
 export function namesIn(
   texts: { file: string; text: string }[],
@@ -212,7 +257,10 @@ export function namesIn(
   const lower = new Set<string>();
   const clean = texts.map((t) => ({
     ...t,
-    text: t.text.replace(/\[\^[^\]]+\]/g, "").replace(/\*+/g, ""),
+    text: t.text
+      .replace(/\[\^[^\]]+\]/g, "")
+      .replace(/\*+/g, "")
+      .replace(SHORT_REF, "1 "),
   }));
   for (const { text } of clean)
     for (const m of text.matchAll(/(?<![\p{L}\p{N}'’-])\p{Ll}[\p{L}'’]*/gu))
@@ -236,6 +284,8 @@ export function namesIn(
         words = words.slice(0, -1);
       if (!words.length || /^I['’]/.test(words[0])) continue;
       const name = words.join(" ").replace(/['’](s)?$/u, "");
+      // an initial ("C. K. Barrett"): the surname is the name
+      if (/^\p{Lu}$/u.test(name)) continue;
       const hit = out.get(name);
       if (hit) {
         hit.count++;

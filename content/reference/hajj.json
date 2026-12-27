@@ -1,0 +1,33 @@
+{
+  "id": "hajj",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "Hajj",
+  "forms": [],
+  "summary": "The pilgrimage to Mecca that Muslims make once in their lives if they are able.",
+  "body": [
+    "The Hajj is the great yearly pilgrimage of Islam. Every adult Muslim who is able should go to Mecca at least once. It is one of the Five Pillars, the basic duties of the faith, and takes place in the last month of the Islamic year.",
+    "Pilgrims walk seven times around the Kaaba, the stone building at the center of the great mosque. They stand in prayer at Arafat. They also walk between two hills, Safa and Marwa, to recall how Hajar searched for water for her son Ishmael.",
+    "Bible readers know Hajar as Hagar. Genesis tells of her thirst in the wilderness of Beersheba, where “God opened her eyes, and she saw a well of water” (Genesis 21:19). Muslims place the story at Mecca, and trace the Hajj back to Abraham."
+  ],
+  "refs": ["Gen 21:14-19"],
+  "claims": [
+    {
+      "text": "Hagar and her son ran out of water in the wilderness of Beersheba, and God showed her a well.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:14-19"]
+    },
+    {
+      "text": "The Hajj is a yearly pilgrimage to Mecca and one of the Five Pillars of Islam. Its present form goes back to Muhammad.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hajj"]
+    },
+    {
+      "text": "The rites of the Hajj go back to Abraham. The walk between Safa and Marwa recalls Hajar’s search for water for Ishmael.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hajj"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

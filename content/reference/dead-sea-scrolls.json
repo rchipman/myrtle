@@ -1,0 +1,50 @@
+{
+  "id": "dead-sea-scrolls",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Dead Sea Scrolls",
+  "forms": ["the Dead Sea Scrolls", "Dead Sea Scroll"],
+  "summary": "Ancient Jewish scrolls found in caves near the Dead Sea from the 1940s on. They hold the oldest known copies of whole books of the Bible.",
+  "body": [
+    "The Dead Sea Scrolls are Jewish writings found between about 1946 and 1956 in caves near Qumran, by the Dead Sea. Bedouin shepherds found the first ones. The scrolls were copied between about the 200s BC and the first century AD. Most are now only scraps.",
+    "About a quarter are books of the Hebrew Bible. Others are Jewish books such as Enoch and Jubilees. Many more are a community’s own rules, hymns and commentaries.",
+    "They matter because they are about a thousand years older than the full Hebrew copies most Bibles are translated from. Often the wording is very close. Sometimes it differs. In Isaiah 53:11 the word “light” is in the scrolls and the old Greek, but not in the standard Hebrew text. In 1 Samuel 17:4 one scroll makes Goliath about three feet shorter."
+  ],
+  "refs": ["Isa 53:11", "1 Sam 17:4"],
+  "claims": [
+    {
+      "text": "The scrolls were found near Qumran between about 1946 and 1956. They date from about the 200s BC to the first century AD, and include the oldest surviving copies of whole books of the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea-scrolls"]
+    },
+    {
+      "text": "The scrolls show that more than one form of the Hebrew text was in use in the time of the Second Temple.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-masoretic-text"]
+    },
+    {
+      "text": "At Isaiah 53:11 the scrolls and the old Greek have the word “light,” which the standard Hebrew text lacks. A scroll of Samuel gives Goliath’s height as four cubits and a span, not six.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaiah-53", "wikipedia-goliath"]
+    },
+    {
+      "text": "Who gathered the scrolls?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "The Essenes",
+          "text": "A strict Jewish group, the Essenes, lived at Qumran, copied many of the scrolls and hid them in the caves. This has long been the leading view.",
+          "sources": ["wikipedia-dead-sea-scrolls"]
+        },
+        {
+          "label": "Someone else, or several groups",
+          "text": "The scrolls came from other Jews, perhaps from Jerusalem, and the link with the Essenes is not secure.",
+          "sources": ["wikipedia-dead-sea-scrolls"]
+        }
+      ],
+      "sources": ["wikipedia-dead-sea-scrolls"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

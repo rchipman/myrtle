@@ -1,0 +1,50 @@
+{
+  "kind": "person",
+  "id": "seti-ii",
+  "name": "Seti II",
+  "say": {
+    "respell": "SET-ee the Second"
+  },
+  "placeholder": "egyptian",
+  "summary": "A pharaoh of Egypt from about 1203 to 1197 BC, and a son of Merneptah. A papyrus from his reign reports two slaves escaping by a route like the one in Exodus.",
+  "claims": [
+    {
+      "text": "Seti was the son of Merneptah and grandson of Ramesses II. He ruled for about six years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-seti-ii"],
+      "section": "family"
+    },
+    {
+      "text": "A rival named Amenmesse seized the south of Egypt for a time and had Seti’s name cut out of his tomb. Seti won the south back, and then had his rival’s name erased in turn.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-seti-ii"],
+      "section": "story"
+    },
+    {
+      "text": "A papyrus from his time, called Anastasi V, holds a report from a frontier officer. Two slaves had escaped past Succoth and Migdol into the desert. Exodus names both places on Israel’s way out.",
+      "certainty": "consensus",
+      "refs": ["Exod 13:20", "Exod 14:2"],
+      "sources": ["wikipedia-sources-and-parallels-of-the-exodus"],
+      "section": "outside"
+    },
+    {
+      "text": "The scholars Manfred Bietak and Gary Rendsburg think Israel’s route was one that runaway slaves often used. The papyrus is about two people, not a nation, so it is a parallel and not a record of the exodus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-sources-and-parallels-of-the-exodus"],
+      "section": "outside"
+    },
+    {
+      "text": "The Bible never names Seti II. It says that the king of Egypt was told the people had fled.",
+      "certainty": "scripture",
+      "refs": ["Exod 14:5"],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 13:20", "Exod 14:2", "Exod 14:5"],
+    "people": ["merneptah", "ramesses-ii", "moses"],
+    "places": ["egypt"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

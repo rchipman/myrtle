@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "justin-martyr",
+  "name": "Justin Martyr",
+  "say": {
+    "respell": "JUS-tin MAR-ter"
+  },
+  "placeholder": "man",
+  "summary": "A Christian teacher of the 100s AD who defended the faith to Rome’s rulers. He gives one of the first full pictures of Sunday worship. He was put to death in Rome for his faith.",
+  "claims": [
+    {
+      "text": "Justin was born at Flavia Neapolis, near ancient Shechem. He tried several schools of Greek philosophy. He says an old man by the sea pointed him to the prophets, and he became a Christian.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-justin-martyr"],
+      "section": "family"
+    },
+    {
+      "text": "His “First Apology,” a defense written about AD 150, describes Sunday worship. Believers gathered and heard “the memoirs of the apostles” or the prophets. They prayed, greeted one another with a kiss, and shared bread and the cup.",
+      "certainty": "consensus",
+      "refs": ["Rom 16:16"],
+      "sources": ["justin-first-apology", "wikipedia-justin-martyr"],
+      "section": "words"
+    },
+    {
+      "text": "Justin argued that the prophets had spoken of Christ long before. He pointed to Micah’s words about Bethlehem, and to Isaiah’s swords turned into plowshares.",
+      "certainty": "consensus",
+      "refs": ["Mic 5:2", "Isa 2:4"],
+      "sources": ["justin-first-apology"],
+      "section": "words"
+    },
+    {
+      "text": "His “Dialogue with Trypho” is a debate with a Jewish man. It argues that Christians alone understand the Hebrew Scriptures and have become the new Israel. That is a Christian argument, and Jews do not share it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-justin-martyr"],
+      "section": "later"
+    },
+    {
+      "text": "Justin was beheaded at Rome with several companions about AD 165. That is why he is called Martyr. Catholics, Orthodox, Anglicans and Lutherans honor him as a saint.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-justin-martyr"],
+      "section": "end"
+    }
+  ],
+  "tags": {
+    "passages": ["Mic 5:2", "Isa 2:4", "Rom 16:16"],
+    "people": ["irenaeus"],
+    "places": ["shechem", "rome", "bethlehem"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

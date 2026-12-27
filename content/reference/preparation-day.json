@@ -1,0 +1,53 @@
+{
+  "id": "preparation-day",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Preparation Day",
+  "forms": ["Day of Preparation", "Preparation"],
+  "summary": "The day before the Sabbath, when Jews got food and work ready. Jesus died on this day.",
+  "body": [
+    "No work was done on the Sabbath, so the day before was for getting ready. Cooking and other work had to be finished by sunset, when the Sabbath began. Exodus already tells Israel to bake and boil the day before (Exodus 16:23).",
+    "All four Gospels say Jesus died on Preparation Day. Mark explains the term for his readers: “that is, the day before the Sabbath” (Mark 15:42). It helps to explain why Jesus was buried in such a hurry.",
+    "John calls it “the day of Preparation for the Passover” (John 19:14). Readers debate this. John may mean the day before the Passover meal, or the Friday in Passover week. The answer affects whether the Last Supper was a Passover meal."
+  ],
+  "refs": [
+    "Exod 16:23",
+    "Matt 27:62",
+    "Mark 15:42",
+    "Luke 23:54",
+    "John 19:14",
+    "John 19:31",
+    "John 19:42"
+  ],
+  "claims": [
+    {
+      "text": "Jesus was crucified and buried on Preparation Day, the day before the Sabbath.",
+      "certainty": "scripture",
+      "refs": ["Mark 15:42-46", "Luke 23:52-54", "John 19:31"]
+    },
+    {
+      "text": "Josephus quotes a decree of Augustus that excused Jews from court on the Sabbath, and from the ninth hour on the day of preparation before it.",
+      "certainty": "consensus",
+      "sources": ["josephus-antiquities-16-penelope"]
+    },
+    {
+      "text": "Readers differ on what John means by “the day of Preparation for the Passover.”",
+      "certainty": "debated",
+      "sources": ["wikipedia-chronology-of-jesus", "wikipedia-last-supper"],
+      "positions": [
+        {
+          "label": "The day before Passover",
+          "text": "John places the crucifixion on the day the Passover lambs were killed, before the meal that night. This differs from the other three Gospels, where the Last Supper is a Passover meal.",
+          "sources": ["wikipedia-chronology-of-jesus"]
+        },
+        {
+          "label": "A day in Passover week",
+          "text": "The phrase can mean the preparation day that falls in Passover week. On this reading, John agrees with the other Gospels.",
+          "sources": ["wikipedia-chronology-of-jesus", "wikipedia-last-supper"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

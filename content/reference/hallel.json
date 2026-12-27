@@ -1,0 +1,33 @@
+{
+  "id": "hallel",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Hallel",
+  "forms": [],
+  "summary": "Psalms 113 to 118, sung together as praise on Jewish festivals.",
+  "body": [
+    "Hallel is Hebrew for “praise.” It is the name for Psalms 113 to 118 when they are said or sung as a set. Hallelujah comes from the same word.",
+    "Jews say Hallel on joyful days, such as Passover, Shavuot, Sukkot and Hanukkah. On the new moon and the last days of Passover a shorter form is used. It is also part of the Passover meal. Psalm 136 is sometimes called the Great Hallel.",
+    "This may help with a line in the Gospels. After the Last Supper Jesus and the disciples sang a hymn, then “went out to the Mount of Olives” (Matthew 26:30). Matthew and Mark present the meal as a Passover, so the hymn may have been from the Hallel. The text does not say."
+  ],
+  "refs": ["Ps 113:1", "Ps 118:24-26", "Matt 26:30"],
+  "claims": [
+    {
+      "text": "Jesus and His disciples sang a hymn after the Last Supper.",
+      "certainty": "scripture",
+      "refs": ["Matt 26:30"]
+    },
+    {
+      "text": "Hallel is Psalms 113 to 118, recited on the pilgrimage festivals, Hanukkah and the new moon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hallel"]
+    },
+    {
+      "text": "The hymn sung after the Last Supper was part of the Hallel.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-hallel"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

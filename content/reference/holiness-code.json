@@ -1,0 +1,45 @@
+{
+  "id": "holiness-code",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Holiness Code",
+  "forms": ["the Holiness Code"],
+  "summary": "A name scholars give to Leviticus 17 to 26, where God calls all Israel to be holy in worship and in daily life.",
+  "body": [
+    "The Holiness Code is a name that scholars use for Leviticus chapters 17 to 26. A German scholar gave it the name in 1877, because the word “holy” comes up so often in it. Another line that returns again and again is “I am the LORD.”",
+    "These chapters speak to the whole people, not only to priests. Being holy covers worship, feasts, farming, sex, fair pay and care for the poor. “Love your neighbor as yourself” comes from here. Jesus and Paul both quote it, and 1 Peter repeats the call to be holy.",
+    "In the text itself, God gives these words to Moses. Many scholars think these chapters have a history of their own, and they debate when they were written."
+  ],
+  "refs": ["Lev 19:2", "Lev 19:18", "1 Pet 1:15-16"],
+  "claims": [
+    {
+      "text": "God tells the whole congregation of Israel to be holy, because he is holy, and to love their neighbor as themselves.",
+      "certainty": "scripture",
+      "refs": ["Lev 19:2", "Lev 19:18"]
+    },
+    {
+      "text": "Scholars use the name Holiness Code for Leviticus 17 to 26, because it says “holy” so often.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-holiness-code"]
+    },
+    {
+      "text": "How do these chapters fit with the rest of Leviticus?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "An older collection",
+          "text": "These laws were once a separate and older text. Priestly writers took it into Leviticus and added to it.",
+          "sources": ["wikipedia-holiness-code"]
+        },
+        {
+          "label": "A later layer",
+          "text": "These chapters were added after the other priestly laws, and carry the call to holiness out to all the people. Israel Knohl argues this.",
+          "sources": ["wikipedia-holiness-code"]
+        }
+      ],
+      "sources": ["wikipedia-holiness-code"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

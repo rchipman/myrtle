@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "ambrose",
+  "name": "Ambrose",
+  "say": {
+    "respell": "AM-brohz"
+  },
+  "aliases": ["Ambrose of Milan"],
+  "placeholder": "priest",
+  "summary": "The bishop of Milan in the late 300s AD, and a strong voice in the western church. He baptized Augustine, and once called an emperor to repent.",
+  "claims": [
+    {
+      "text": "Ambrose was born about AD 339 and became a Roman governor. In 374 the people of Milan chose him as bishop, though he had not yet been baptized. He died in 397.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ambrose-of-milan"],
+      "section": "story"
+    },
+    {
+      "text": "He defended the teaching that Christ is fully God, against those called Arians. He wrote hymns, and preached on the Old Testament. His preaching helped to win Augustine, whom he baptized in 387.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ambrose-of-milan", "wikipedia-augustine-of-hippo"],
+      "section": "role"
+    },
+    {
+      "text": "Ambrose read Old Testament stories as pictures of Christian worship. He saw baptism in Naaman, who was washed clean in the Jordan.",
+      "certainty": "tradition",
+      "refs": ["2 Kgs 5:14"],
+      "sources": ["ambrose-on-the-mysteries"],
+      "section": "words"
+    },
+    {
+      "text": "In 390 the emperor Theodosius had thousands killed at Thessalonica. Ambrose wrote to him and told him to repent as King David had. The emperor did penance in public.",
+      "certainty": "consensus",
+      "refs": ["2 Sam 12:13"],
+      "sources": ["ambrose-letter-51", "wikipedia-ambrose-of-milan"],
+      "section": "later"
+    },
+    {
+      "text": "Two years earlier Christians had burned a synagogue at Callinicum in Syria. Theodosius ordered the bishop there to rebuild it. Ambrose pressed him until he took the order back. Historians note his hostility toward Jews in this affair.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ambrose-of-milan"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["2 Kgs 5:14", "2 Sam 12:13"],
+    "people": ["augustine", "naaman"],
+    "places": []
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

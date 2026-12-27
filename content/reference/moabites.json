@@ -1,0 +1,49 @@
+{
+  "id": "moabites",
+  "kind": "word",
+  "placeholder": "group-canaanite",
+  "term": "Moabites",
+  "forms": ["Moabite"],
+  "summary": "The people of Moab, east of the Dead Sea. They were Israel’s neighbors and sometimes enemies. Ruth, David’s great-grandmother, was one of them.",
+  "body": [
+    "Moabites lived on the high land east of the Dead Sea, in what is now Jordan. Genesis traces them to Lot, Abraham’s nephew, so the Bible sees them as Israel’s relatives. Their chief god was Chemosh. A stone set up by their king Mesha in the 800s BC tells his side of a war that 2 Kings also describes.",
+    "Deuteronomy bars Moabites from the assembly of the LORD, because they hired Balaam to curse Israel. Yet the book of Ruth tells of a Moabite woman who says to Naomi, “your people will be my people, and your God will be my God” (Ruth 1:16). She becomes the great-grandmother of David.",
+    "Readers have long asked how these fit. The Talmud answers that the ban was only for Moabite men. Matthew names Ruth in the family line of Jesus (Matthew 1:5)."
+  ],
+  "refs": [
+    "Gen 19:36-37",
+    "Deut 23:3-6",
+    "Ruth 1:16",
+    "Ruth 4:13-17",
+    "2 Kgs 3:4-5",
+    "Matt 1:5"
+  ],
+  "claims": [
+    {
+      "text": "Moab was the son of Lot’s older daughter and the father of the Moabites.",
+      "certainty": "scripture",
+      "refs": ["Gen 19:37"]
+    },
+    {
+      "text": "No Moabite could enter the assembly of the LORD, because Moab hired Balaam to curse Israel. Ruth, a Moabite, became the great-grandmother of David, and Matthew names her in the family line of Jesus.",
+      "certainty": "scripture",
+      "refs": ["Deut 23:3-4", "Ruth 4:13-17", "Matt 1:5"]
+    },
+    {
+      "text": "The Talmud explains that the law kept out Moabite men, not women, so Ruth could join Israel.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-moab"]
+    },
+    {
+      "text": "The Mesha Stele, from the 800s BC, tells of the Moabite king’s victories over Israel and gives the credit to Chemosh. 2 Kings 3 tells of a war with the same king.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-moab",
+        "wikipedia-chemosh",
+        "wikipedia-mesha-stele"
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

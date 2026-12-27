@@ -275,6 +275,29 @@ today.
 | Jerome | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Lean old scholar at a desk in Bethlehem, about 400; scrolls; no lion, no cardinal's hat |
 | Origen | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Teacher in Alexandria and Caesarea, about 230; columns of a book |
 | Eusebius | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Bishop of Caesarea, about 320, in a library of scrolls and codices |
+| Herodotus | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from a surviving Roman copy of a Greek bust |
+| Nabonidus | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from his basalt stele (British Museum) |
+| Merneptah | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from his granite bust (Egyptian Museum, Cairo) |
+| Amenhotep II | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from a surviving statue |
+| Seti II | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from a surviving statue |
+| Antiochus IV | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from his coins or the bust in the Altes Museum, Berlin |
+| Justinian | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from the San Vitale mosaic at Ravenna |
+| Martin Luther | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from Lucas Cranach's portraits, made in his lifetime |
+| John Calvin | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from a portrait of his century |
+| William Tyndale | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from an old portrait, noted as made after his death if it is |
+| Matthew Henry | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from an old engraved portrait |
+| Leonard Woolley | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Likeness from a photograph with a clear license |
+| Philo | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Jewish thinker of Alexandria, about AD 40; scroll, a harbor city behind |
+| Hillel | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Old teacher in Jerusalem, about 20 BC; gentle, students near; no halo |
+| Judah ha-Nasi | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Jewish leader in Galilee, about AD 200; scrolls in order |
+| Simon bar Kokhba | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Rebel leader in Judea, about AD 133; his coins show no face |
+| Papias | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Bishop of Hierapolis, about AD 120, listening and writing; no halo |
+| Justin Martyr | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Teacher in Rome, about AD 155, in a philosopher's cloak |
+| Irenaeus | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Bishop of Lyon, about AD 180; codex, plain robe |
+| Ambrose | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Bishop of Milan, about 385. Look first at the San Vittore mosaic in Milan, an early likeness |
+| John Chrysostom | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Preacher at Antioch, about 390; lean, plain robe |
+| Egeria | glossary entry (glossary-new-terms-batch-2, 2026-12-27) | Woman traveler, about AD 383, writing a letter on the road near Sinai |
+| Qumran, Jordan Valley, Negev, Temple Mount, City of David, Jebel Musa, Sinai Peninsula, Levant, Delphi, Kaaba, Beth Alpha, Ebla, Church of the Holy Sepulchre, Al-Maghtas, Masada, Ugarit, Nippur, Etemenanki, Yahudu, Jebel al-Lawz, Via Egnatia, Ketef Hinnom, Khirbet Qeiyafa | place entries with no picture (glossary-new-terms-batch-2, 2026-12-27) | A photograph of each from Commons first; Etemenanki from the Oslo stele drawing or a model, Yahudu from a tablet, Levant as a map |
 
 ## Scenes
 

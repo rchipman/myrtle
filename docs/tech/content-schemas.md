@@ -103,8 +103,8 @@ failures):
   git's index (`scripts/validate/media-tracked.ts`, from
   `scripts/check/media-tracked.mjs`, which pre-commit also runs): the shared
   exclude of slim worktrees skips them in `git add -A`; `git add -f` fixes it.
-- Every name in a path, a dive or their narration has a glossary entry or a
-  verdict in `docs/glossary-terms/verdicts.json` (`scripts/check/glossary-terms.ts`,
+- Every name in a path, a dive, their narration, or a key idea or quiz they link
+  to (books and Beyond) has a glossary entry or a verdict in `docs/glossary-terms/verdicts.json` (`scripts/check/glossary-terms.ts`,
   `npm run check:glossary-terms`; `-- owed` lists the entries still to write).
 - A path's narrator says each thing once (`scripts/validate/narration-repeats.ts`,
   warnings for the review agent, over `content/paths/narration/*.json`): no

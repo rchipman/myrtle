@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "nippur",
+  "name": "Nippur",
+  "say": {
+    "respell": "nih-POOR"
+  },
+  "placeholder": "place-mesopotamian-medium",
+  "summary": "An ancient holy city of Sumer, in what is now southern Iraq. Families from Judah lived near it during and after the exile, and Ezekiel’s River Kebar was probably close by.",
+  "claims": [
+    {
+      "text": "Nippur was the city of Enlil, a chief god of the Sumerians. It was honored for its temple more than for its power. People lived there for thousands of years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nippur"],
+      "section": "history"
+    },
+    {
+      "text": "Diggers in 1893 found the records of the Murashu family, who lent money and rented out land in the 400s BC. Many Jewish names appear in them, so some exiles’ families had stayed and made a living there.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-murashu-family", "wikipedia-nippur"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Ezekiel saw visions of God among the exiles by the River Kebar.",
+      "certainty": "scripture",
+      "refs": ["Ezek 1:1-3"],
+      "section": "events"
+    },
+    {
+      "text": "The same records mention a canal called ka-ba-ru. Scholars today take it to be Ezekiel’s Kebar.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-chebar"],
+      "section": "setting"
+    }
+  ],
+  "tags": {
+    "passages": ["Ezek 1:1-3", "Ezek 3:15", "Jer 29:5-7"],
+    "people": ["ezekiel"],
+    "places": ["chebar", "tel-abib", "babylon", "yahudu", "shinar"]
+  },
+  "location": {
+    "lat": 32.126444,
+    "lon": 45.2333806,
+    "confidence": "certain",
+    "sources": ["wikipedia-nippur"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

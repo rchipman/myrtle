@@ -1,0 +1,46 @@
+{
+  "kind": "person",
+  "id": "leonard-woolley",
+  "name": "Leonard Woolley",
+  "say": {
+    "respell": "WUUL-ee"
+  },
+  "aliases": ["Woolley"],
+  "placeholder": "man",
+  "summary": "The British archaeologist who dug at Ur in Iraq from 1922 to 1934. His royal tombs showed the wealth of a city that many link with Abraham.",
+  "claims": [
+    {
+      "text": "Woolley was born in 1880. Before the First World War he dug at Carchemish with T. E. Lawrence. He was knighted in 1935 and died in 1960.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-leonard-woolley"],
+      "section": "story"
+    },
+    {
+      "text": "From 1922 to 1934 he led a joint dig at Ur for the British Museum and the University of Pennsylvania. His wife Katharine worked with him. The royal tombs held a lyre with a bull’s head and a pair of statues called the Ram in a Thicket.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-leonard-woolley", "wikipedia-ur"],
+      "section": "role"
+    },
+    {
+      "text": "Genesis says Abraham’s family left “Ur of the Chaldeans.” Woolley linked his Ur with Abraham, and that is still the main view. Others place Abraham’s Ur near Urfa in Turkey. The name “Ram in a Thicket” echoes Genesis 22, but the statues are far older than the time usually given for Abraham.",
+      "certainty": "consensus",
+      "refs": ["Gen 11:31", "Gen 22:13"],
+      "sources": ["wikipedia-ur-kasdim", "wikipedia-ram-in-a-thicket"],
+      "section": "questions"
+    },
+    {
+      "text": "Woolley found a thick layer of flood mud at Ur. He proposed that a great local flood lay behind the story of Noah.",
+      "certainty": "consensus",
+      "refs": ["Gen 7:17"],
+      "sources": ["wikipedia-leonard-woolley"],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 7:17", "Gen 11:31", "Gen 22:13"],
+    "people": ["abraham"],
+    "places": ["ur", "carchemish"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

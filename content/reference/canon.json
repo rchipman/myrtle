@@ -1,0 +1,66 @@
+{
+  "id": "canon",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "canon",
+  "forms": ["the canon", "canons", "biblical canon"],
+  "summary": "The list of books a community receives as Scripture. Jewish, Catholic, Orthodox and Protestant lists are not all the same.",
+  "body": [
+    "A canon is the list of books that a community receives as holy Scripture. The word comes from a Greek word for a measuring stick or rule.",
+    "The Jewish Bible has 24 books, in three parts: Torah, Prophets and Writings. The Protestant Old Testament has the same books, divided into 39. Catholic Bibles have 46 Old Testament books, with Tobit, Judith, Wisdom, Sirach, Baruch and 1 and 2 Maccabees. Orthodox Bibles have these and a few more. The Ethiopian Orthodox list is longer still.",
+    "Nearly all Christians share the same 27 books of the New Testament. These lists were not made in a day. They grew as people read, copied and prayed with these books over many years."
+  ],
+  "refs": ["Luke 24:44", "2 Pet 3:15-16"],
+  "claims": [
+    {
+      "text": "The Jewish Bible has 24 books. Protestant Bibles have 66 books, and Catholic Bibles have 73.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-biblical-canon"]
+    },
+    {
+      "text": "In a letter for Easter in AD 367, Athanasius of Alexandria listed the same 27 books that are in the New Testament today.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-biblical-canon"]
+    },
+    {
+      "text": "Jesus speaks of what is written about him in the Law of Moses, the Prophets and the Psalms.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:44"]
+    },
+    {
+      "text": "Do books such as Tobit, Sirach and 1 Maccabees belong in the Old Testament?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Catholic and Orthodox",
+          "text": "Yes. The church has read these books as Scripture since early times, and early councils listed them.",
+          "sources": [
+            "wikipedia-biblical-canon",
+            "wikipedia-deuterocanonical-books"
+          ]
+        },
+        {
+          "label": "Protestant",
+          "text": "No. The Old Testament should hold the books of the Hebrew Bible. The others may be useful to read, but do not have the same standing.",
+          "sources": ["wikipedia-protestant-bible", "wikipedia-luthers-canon"]
+        },
+        {
+          "label": "Jewish",
+          "text": "The Bible is the 24 books of the Torah, Prophets and Writings. These other books are not part of it.",
+          "sources": [
+            "wikipedia-biblical-canon",
+            "wikipedia-deuterocanonical-books"
+          ]
+        }
+      ],
+      "sources": [
+        "wikipedia-biblical-canon",
+        "wikipedia-deuterocanonical-books",
+        "wikipedia-protestant-bible",
+        "wikipedia-luthers-canon"
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "place",
+  "id": "al-maghtas",
+  "name": "Al-Maghtas",
+  "say": {
+    "respell": "al MAHG-tahs"
+  },
+  "placeholder": "place-river",
+  "summary": "A site on the east bank of the Jordan, in the country of Jordan, honored as the place where John baptized Jesus. Its Arabic name means “baptism” or “immersion.”",
+  "claims": [
+    {
+      "text": "John was baptizing at Bethany beyond the Jordan. Jesus later went back to that place and stayed there.",
+      "certainty": "scripture",
+      "refs": ["John 1:28", "John 10:40"],
+      "section": "events"
+    },
+    {
+      "text": "Christians have long honored this area as the place of Jesus’ baptism. A nearby mound, Elijah’s Hill, is linked with the place where Elijah was taken up.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-al-maghtas"],
+      "section": "history"
+    },
+    {
+      "text": "Digging since the 1990s has found remains of churches, baptism pools and the homes of monks and pilgrims, mostly from Roman and Byzantine times.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-al-maghtas"],
+      "section": "archaeology"
+    },
+    {
+      "text": "UNESCO made it a World Heritage Site in 2015 because of its long history of pilgrimage. Its advisers noted that the finds do not prove this was the exact spot.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-al-maghtas"],
+      "section": "today"
+    },
+    {
+      "text": "Across the river, on the west bank, pilgrims visit a matching site called Qasr el-Yahud.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-al-maghtas"],
+      "section": "visiting"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "John 1:28",
+      "John 3:26",
+      "John 10:40",
+      "2 Kgs 2:8-11",
+      "Matt 3:13-17"
+    ],
+    "people": ["john-the-baptist", "jesus", "elijah", "elisha"],
+    "places": ["jordan-river", "jordan-valley", "jericho"]
+  },
+  "location": {
+    "lat": 31.83722,
+    "lon": 35.55028,
+    "confidence": "certain",
+    "sources": ["wikipedia-al-maghtas"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

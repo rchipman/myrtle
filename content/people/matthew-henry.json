@@ -1,0 +1,37 @@
+{
+  "kind": "person",
+  "id": "matthew-henry",
+  "name": "Matthew Henry",
+  "say": {
+    "respell": "MATH-yoo HEN-ree"
+  },
+  "placeholder": "man",
+  "summary": "A Nonconformist pastor, born on the Welsh border in 1662, who wrote one of the best-known English commentaries on the Bible. He wrote it to help ordinary readers.",
+  "claims": [
+    {
+      "text": "Henry was born in 1662 near the border of England and Wales. He was a Presbyterian pastor at Chester from 1687 to 1712, then at Hackney near London. He died in 1714 after a fall from his horse.",
+      "certainty": "consensus",
+      "sources": ["nehemiah-rec-wikipedia-matthew-henry"],
+      "section": "story"
+    },
+    {
+      "text": "His six-volume “Exposition” goes through the Bible chapter by chapter. He covered the Old Testament, the Gospels and Acts before he died. Thirteen other ministers finished Romans to Revelation.",
+      "certainty": "consensus",
+      "sources": ["nehemiah-rec-wikipedia-matthew-henry"],
+      "section": "role"
+    },
+    {
+      "text": "His work belongs to devotional reading more than to modern history or language study. It asks what a passage means for faith and daily life. Later preachers such as George Whitefield and Charles Spurgeon praised it.",
+      "certainty": "consensus",
+      "sources": ["nehemiah-rec-wikipedia-matthew-henry"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": [],
+    "people": ["luke", "paul"],
+    "places": []
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "akedah",
+  "kind": "word",
+  "placeholder": "artifact-altar",
+  "term": "Akedah",
+  "forms": [],
+  "summary": "The Jewish name for the binding of Isaac in Genesis 22.",
+  "body": [
+    "Akedah is Hebrew for “binding.” It is the Jewish name for the story in Genesis 22, where God tests Abraham by asking for his son Isaac. Abraham bound Isaac and “placed him on the altar, atop the wood” (Genesis 22:9). Then the angel of the LORD stopped him, and he offered a ram.",
+    "The name matters because it says what happened. Isaac was bound, but he was not sacrificed. Jews read the story in the synagogue on the second day of Rosh Hashanah.",
+    "Christians also return to it. Hebrews praises Abraham’s faith that “God could raise the dead” (Hebrews 11:19), and many Christians have seen Isaac carrying the wood as a picture of Christ. Muslims tell of Abraham and his son too, and most hold that the son was Ishmael."
+  ],
+  "refs": ["Gen 22:1-13", "Heb 11:17-19"],
+  "claims": [
+    {
+      "text": "Abraham bound Isaac on the altar. The angel of the LORD stopped him, and he offered a ram in his son’s place.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:9-13"]
+    },
+    {
+      "text": "The binding of Isaac is read in the synagogue on the second day of Rosh Hashanah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-binding-of-isaac"]
+    },
+    {
+      "text": "Isaac, carrying the wood for the offering, points ahead to Christ. Early Christian writers read the story this way.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-binding-of-isaac"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

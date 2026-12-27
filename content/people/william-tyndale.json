@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "william-tyndale",
+  "name": "William Tyndale",
+  "say": {
+    "respell": "TIN-dul"
+  },
+  "aliases": ["Tyndale"],
+  "placeholder": "man",
+  "summary": "The English scholar who first printed the New Testament in English from the Greek, in 1526. He was put to death in 1536. His wording lives on in later English Bibles.",
+  "claims": [
+    {
+      "text": "Tyndale was born in Gloucestershire about 1494 and studied at Oxford. He went to London to ask the bishop to support an English Bible, but got no help. He left for the Continent to do the work.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-william-tyndale"],
+      "section": "story"
+    },
+    {
+      "text": "His New Testament was printed at Worms in 1526 and smuggled into England, where copies were burned. He then translated the books of Moses from Hebrew, printed in 1530, and Jonah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-william-tyndale", "wikipedia-tyndale-bible"],
+      "section": "role"
+    },
+    {
+      "text": "Tyndale gave English the word “Passover.” His 1530 books of Moses also have “scapegoat,” in Leviticus 16. Much of the King James New Testament keeps his wording, by some counts well over half.",
+      "certainty": "consensus",
+      "refs": ["Lev 16:8"],
+      "sources": [
+        "wikipedia-william-tyndale",
+        "wikipedia-tyndale-bible",
+        "wikipedia-scapegoat"
+      ],
+      "section": "words"
+    },
+    {
+      "text": "A man named Henry Phillips betrayed him at Antwerp in 1535. He was condemned as a heretic, strangled and then burned near Brussels in 1536. John Foxe reports his last prayer: “Lord, open the King of England’s eyes.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-william-tyndale"],
+      "section": "end"
+    }
+  ],
+  "tags": {
+    "passages": ["Lev 16:8"],
+    "people": ["moses", "martin-luther"],
+    "places": []
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

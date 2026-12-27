@@ -1,0 +1,46 @@
+{
+  "id": "ishtar",
+  "kind": "word",
+  "placeholder": "idol-canaanite",
+  "term": "Ishtar",
+  "forms": ["Inanna"],
+  "summary": "The goddess of love and war in Babylon and Assyria. She may stand behind the “Queen of Heaven” in Jeremiah.",
+  "body": [
+    "Ishtar was one of the most loved and feared goddesses of the ancient Near East. The Sumerians called her Inanna. She was linked with love, war and the planet Venus. Her signs were the lion and the star. Babylon’s grand blue gate was named for her.",
+    "The Bible never uses the name Ishtar. But Jeremiah tells of families in Judah who baked cakes and poured out drink offerings for “the Queen of Heaven.” Cakes were baked for Ishtar too, so many scholars think she is part of the answer. Others name a goddess of Canaan, such as Astarte or Anat.",
+    "Ezekiel saw women at the temple weeping for Tammuz. In the old stories he was Ishtar’s husband, who went down to the world of the dead."
+  ],
+  "refs": ["Jer 7:18", "Jer 44:17", "Ezek 8:14"],
+  "claims": [
+    {
+      "text": "Families in Judah made cakes for the Queen of Heaven and poured out drink offerings to other gods.",
+      "certainty": "scripture",
+      "refs": ["Jer 7:18"]
+    },
+    {
+      "text": "Who was the Queen of Heaven?",
+      "certainty": "debated",
+      "refs": ["Jer 7:18", "Jer 44:17"],
+      "sources": ["wikipedia-queen-of-heaven-antiquity", "wikipedia-inanna"],
+      "positions": [
+        {
+          "label": "Ishtar, or a blend with her",
+          "text": "Many see Ishtar joined with the Canaanite goddess Astarte. Ishtar was honored with cakes and tied to the sky.",
+          "sources": ["wikipedia-queen-of-heaven-antiquity", "wikipedia-inanna"]
+        },
+        {
+          "label": "A goddess of Canaan",
+          "text": "Others point to Astarte or Anat, who were known closer to Judah.",
+          "sources": ["wikipedia-queen-of-heaven-antiquity"]
+        }
+      ]
+    },
+    {
+      "text": "Ishtar is the Babylonian and Assyrian name of the Sumerian goddess Inanna. She was a goddess of both love and war. The great Ishtar Gate of Babylon was named for her.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-inanna", "wikipedia-ishtar-gate"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

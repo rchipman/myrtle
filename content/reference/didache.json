@@ -1,0 +1,33 @@
+{
+  "id": "didache",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Didache",
+  "forms": ["the Didache"],
+  "summary": "A very early Christian handbook on how to live, baptize, pray and share meals. It is not in the New Testament.",
+  "body": [
+    "The Didache is a short handbook for Christians. It may be as old as the first century AD, and many date it near the year 100. Its name is Greek for “teaching.” No one knows who wrote it.",
+    "It opens with two ways, one of life and one of death. Then it tells churches what to do. Baptize in the name of the Father, the Son and the Holy Spirit. Fast on Wednesdays and Fridays. Pray the Lord’s Prayer three times a day. Test visiting teachers.",
+    "Some early Christians treated it almost as Scripture, but it did not enter the New Testament. It was lost for centuries, and then a copy was found in 1873. It lets us see how some of the first churches lived."
+  ],
+  "refs": ["Matt 6:9-13", "Matt 28:19"],
+  "claims": [
+    {
+      "text": "The Didache is a short, unsigned Christian handbook, usually dated to the first or early second century AD. A full Greek copy was found in 1873.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-didache"]
+    },
+    {
+      "text": "It teaches a way of life and a way of death, and gives directions for baptism, fasting, prayer and the shared meal.",
+      "certainty": "consensus",
+      "sources": ["didache-riddle"]
+    },
+    {
+      "text": "Jesus teaches his disciples to pray, beginning, “Our Father in heaven, hallowed be Your name.”",
+      "certainty": "scripture",
+      "refs": ["Matt 6:9-13"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

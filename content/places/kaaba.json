@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "kaaba",
+  "name": "Kaaba",
+  "say": {
+    "respell": "KAH-buh"
+  },
+  "aliases": ["Ka’ba"],
+  "placeholder": "place-desert",
+  "summary": "The cube-shaped building at the heart of the Great Mosque in Mecca. It is the holiest place in Islam. Muslims everywhere face it when they pray.",
+  "claims": [
+    {
+      "text": "Muslims hold that Ibrahim (Abraham) and his son Ismail (Ishmael) built the Kaaba at God’s command. The Quran tells of the two raising the House together.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-kaaba"],
+      "section": "history"
+    },
+    {
+      "text": "Genesis does not mention Mecca. It says Ishmael lived in the Wilderness of Paran, and that he and Isaac buried Abraham together at Machpelah.",
+      "certainty": "scripture",
+      "refs": ["Gen 21:21", "Gen 25:9"],
+      "section": "history"
+    },
+    {
+      "text": "Pilgrims walk around the Kaaba seven times as part of the hajj, the great pilgrimage. The first Muslims prayed toward Jerusalem before they turned toward the Kaaba.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kaaba"],
+      "section": "history"
+    },
+    {
+      "text": "The Kaaba has been rebuilt many times. It was rebuilt after a fire in AD 683, again in 693, and once more after a flood in 1626 brought down its walls.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-kaaba"],
+      "section": "setting"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 21:9-21", "Gen 25:9", "Gen 25:12-18"],
+    "people": ["abraham", "hagar"],
+    "places": ["arabia", "temple-mount", "mount-paran"]
+  },
+  "location": {
+    "lat": 21.4225,
+    "lon": 39.82617,
+    "confidence": "certain",
+    "sources": ["wikipedia-kaaba"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

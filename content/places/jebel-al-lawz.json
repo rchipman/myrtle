@@ -1,0 +1,56 @@
+{
+  "kind": "place",
+  "id": "jebel-al-lawz",
+  "name": "Jebel al-Lawz",
+  "say": {
+    "respell": "JEB-ul ahl LOWZ"
+  },
+  "aliases": ["Jabal al-Lawz"],
+  "placeholder": "place-mountain",
+  "summary": "A mountain in northwest Saudi Arabia, in the area of ancient Midian. Some writers say it is the real Mount Sinai. Scholars such as James Hoffmeier reject the claim.",
+  "claims": [
+    {
+      "text": "Moses was keeping the flock of Jethro, the priest of Midian, when he came to Horeb, the mountain of God. Paul writes of “Mount Sinai in Arabia.”",
+      "certainty": "scripture",
+      "refs": ["Exod 3:1", "Gal 4:25"],
+      "section": "events"
+    },
+    {
+      "text": "The mountain is about 2,580 m high, and its name means “mountain of almonds.” Many who write about it in fact mean a nearby dark-topped peak, Jabal Maqla.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jabal-al-lawz"],
+      "section": "setting"
+    },
+    {
+      "text": "Whether Mount Sinai was here is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-jabal-al-lawz", "wikipedia-mount-sinai-bible"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "Supporters",
+          "text": "Ron Wyatt, Bob Cornuke, Lennart Möller and others say it fits: it is in the land of Midian and in Arabia, and they see traces of Israel’s camp in its stones and dark peak.",
+          "sources": ["wikipedia-jabal-al-lawz", "wikipedia-mount-sinai-bible"]
+        },
+        {
+          "label": "Archaeologists and other scholars",
+          "text": "James Hoffmeier finds serious mistakes in the case. The dark peak is natural rock, and stone piles like these are found across the region. Paul’s “Arabia” could include the Sinai Peninsula too.",
+          "sources": ["wikipedia-jabal-al-lawz", "wikipedia-mount-sinai-bible"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 3:1", "Exod 2:15", "Gal 4:25"],
+    "people": ["moses", "jethro", "paul"],
+    "places": ["mount-sinai", "jebel-musa", "midian", "arabia"]
+  },
+  "location": {
+    "lat": 28.65404,
+    "lon": 35.304,
+    "confidence": "certain",
+    "sources": ["wikipedia-jabal-al-lawz"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

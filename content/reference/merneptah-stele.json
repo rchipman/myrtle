@@ -1,0 +1,33 @@
+{
+  "id": "merneptah-stele",
+  "kind": "word",
+  "placeholder": "egyptian",
+  "term": "Merneptah Stele",
+  "forms": ["the Merneptah Stele", "Israel Stele"],
+  "summary": "An Egyptian stone from about 1208 BC that boasts of a king’s victories. It holds the oldest known mention of Israel.",
+  "body": [
+    "The Merneptah Stele is a tall slab of black stone, carved for Pharaoh Merneptah in about 1208 BC. It was found at Thebes in Egypt in 1896. Most of it boasts of a victory over the Libyans.",
+    "Near the end it lists enemies in Canaan. One of them is Israel, and the stone says that “its seed is no more.” That was a king’s boast, since Israel lived on. The sign beside the name marks a people, not a city or a land.",
+    "It is the oldest mention of Israel that we know of outside the Bible. It tells us that a people called Israel was in Canaan by then. For that reason it often comes up when people discuss the date of the exodus and the time of Joshua and the judges."
+  ],
+  "refs": ["Josh 24:31", "Judg 1:29"],
+  "claims": [
+    {
+      "text": "The stele dates from about 1208 BC and is the earliest known text to name Israel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah-stele"]
+    },
+    {
+      "text": "The sign written with the name Israel is the one for a people. Most scholars take this to mean a group, not a city or state.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah-stele"]
+    },
+    {
+      "text": "Judges says that Canaanites went on living in Gezer, a city the stele also names.",
+      "certainty": "scripture",
+      "refs": ["Judg 1:29"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

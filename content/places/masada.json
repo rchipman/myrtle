@@ -1,0 +1,61 @@
+{
+  "kind": "place",
+  "id": "masada",
+  "name": "Masada",
+  "say": {
+    "respell": "muh-SAH-duh"
+  },
+  "placeholder": "place-levant-small",
+  "summary": "Herod the Great’s fortress on a high, flat-topped rock above the Dead Sea. Jewish rebels held out here against Rome after Jerusalem fell.",
+  "claims": [
+    {
+      "text": "The rock stands more than 400 m above the land around it. Herod built palaces, storerooms and great cisterns on it. The Bible never names it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-masada"],
+      "section": "setting"
+    },
+    {
+      "text": "Rome’s army ringed the rock with camps, built a ramp and took it in about AD 73 or 74. The camps can still be seen.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-siege-of-masada", "wikipedia-masada"],
+      "section": "events"
+    },
+    {
+      "text": "What happened at the end is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-siege-of-masada", "josephus-jewish-war-7"],
+      "section": "events",
+      "positions": [
+        {
+          "label": "Josephus",
+          "text": "The rebels chose to die at one another’s hands rather than be taken. He says 960 died, and that two women and five children lived.",
+          "sources": ["josephus-jewish-war-7"]
+        },
+        {
+          "label": "Those who doubt him",
+          "text": "Nothing dug up on the rock shows a mass suicide, and parts of his story are hard to believe. Some may have fought or hidden, or been killed by the Romans.",
+          "sources": ["wikipedia-siege-of-masada"]
+        }
+      ]
+    },
+    {
+      "text": "Yigael Yadin’s dig in the 1960s found a synagogue and pieces of Bible scrolls, including Deuteronomy, Ezekiel, Genesis, Leviticus and Psalms.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-masada"],
+      "section": "archaeology"
+    }
+  ],
+  "tags": {
+    "passages": ["Luke 21:20-24"],
+    "people": ["herod-the-great", "josephus"],
+    "places": ["dead-sea", "engedi", "jerusalem", "qumran"]
+  },
+  "location": {
+    "lat": 31.31556,
+    "lon": 35.35389,
+    "confidence": "certain",
+    "sources": ["wikipedia-masada"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

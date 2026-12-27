@@ -1,0 +1,51 @@
+{
+  "kind": "person",
+  "id": "john-chrysostom",
+  "name": "John Chrysostom",
+  "say": {
+    "respell": "KRIS-us-tum"
+  },
+  "aliases": ["Chrysostom"],
+  "placeholder": "priest",
+  "summary": "A preacher at Antioch, later archbishop of Constantinople, in the late 300s AD. His name means “golden-mouthed.” His sermons on the Bible are still read.",
+  "claims": [
+    {
+      "text": "John was born at Antioch about AD 347. He became archbishop of Constantinople in 397. He spoke out against luxury and for the poor. He made powerful enemies, and died on the way to a harsher place of exile.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-john-chrysostom"],
+      "section": "story"
+    },
+    {
+      "text": "Hundreds of his sermons survive. Many go through whole books of the Bible, such as Genesis, Matthew, John and Paul’s letters. He looked for the plain sense, and then for what to do about it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-john-chrysostom"],
+      "section": "role"
+    },
+    {
+      "text": "In AD 386 and 387 he preached eight sermons at Antioch against Christians who joined in Jewish feasts and fasts. They attack Jews and the synagogue in savage words. Scholars differ on whether his target was those Christians or Jews in general.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-adversus-judaeos", "wikipedia-john-chrysostom"],
+      "section": "later"
+    },
+    {
+      "text": "The sermons did lasting harm. Many scholars say they fed Christian hatred of Jews. The Nazis quoted and reprinted them to try to justify the Holocaust. Churches spoke against that use after the Second World War. Paul wrote that God had not rejected his people.",
+      "certainty": "consensus",
+      "refs": ["Rom 11:1"],
+      "sources": ["wikipedia-adversus-judaeos", "wikipedia-john-chrysostom"],
+      "section": "later"
+    },
+    {
+      "text": "Orthodox Christians honor him as one of the Three Holy Hierarchs, or great teachers. Their most used worship service bears his name. Catholics count him a Doctor of the Church.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-john-chrysostom"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 11:1"],
+    "people": ["paul"],
+    "places": ["antioch"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

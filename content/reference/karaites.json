@@ -1,0 +1,50 @@
+{
+  "id": "karaites",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Karaites",
+  "forms": ["Karaite"],
+  "summary": "Jews who follow the written Hebrew Bible alone. They do not accept the rabbis’ oral Torah, now found in the Talmud, as binding.",
+  "body": [
+    "Karaites are Jews who take the written Hebrew Bible as their only final authority. Most of Judaism holds that God also gave Moses an oral Torah, handed down by the rabbis and written in the Mishnah and Talmud. Karaites honor learning but do not hold those teachings as binding. Each Jew is responsible for studying the Torah and working out what it means.",
+    "The movement took shape in Babylonia, in what is now Iraq, between about the 600s and 800s AD. Many call Anan ben David its founder. Karaites themselves trace their way back to Bible times.",
+    "The difference shows in how a verse is kept. Deuteronomy says to tie God’s words on hands and forehead. Rabbinic Jews wear tefillin, small boxes with verses inside. Karaites read the command as a picture: keep the Torah always in mind. Karaite communities still live today, most of them in Israel."
+  ],
+  "refs": ["Deut 6:6-9", "Deut 4:2"],
+  "claims": [
+    {
+      "text": "Karaites hold the written Hebrew Bible as their highest authority and do not accept the oral Torah as binding.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-karaite-judaism"]
+    },
+    {
+      "text": "Israel was told to tie God’s words on their hands and foreheads and write them on their doorposts.",
+      "certainty": "scripture",
+      "refs": ["Deut 6:6-9"]
+    },
+    {
+      "text": "Karaites do not wear tefillin. They read the command as a figure of speech for remembering the Torah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-karaite-judaism"]
+    },
+    {
+      "text": "Where the Karaites came from is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-karaite-judaism"],
+      "positions": [
+        {
+          "label": "Karaite tradition",
+          "text": "They keep the older way of reading the Torah, known before the rabbis. One writer traced them to the Sons of Zadok in Second Temple times.",
+          "sources": ["wikipedia-karaite-judaism"]
+        },
+        {
+          "label": "Rabbinic tradition",
+          "text": "The movement began in Baghdad between about the 600s and 800s AD, when a group broke with the rabbis.",
+          "sources": ["wikipedia-karaite-judaism"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "place",
+  "id": "city-of-david",
+  "name": "City of David",
+  "say": {
+    "respell": "SIT-ee uv DAY-vid"
+  },
+  "placeholder": "place-levant-small",
+  "summary": "The oldest part of Jerusalem, on a narrow ridge south of the Temple Mount. David took it from the Jebusites and made it his home. Luke also uses the name for Bethlehem.",
+  "claims": [
+    {
+      "text": "David captured the fortress of Zion, lived in it and called it the City of David. He was later buried there.",
+      "certainty": "scripture",
+      "refs": ["2 Sam 5:6-9", "1 Kgs 2:10"],
+      "section": "events"
+    },
+    {
+      "text": "In Luke, “the city of David” is Bethlehem, the town David’s family came from, where Jesus was born.",
+      "certainty": "scripture",
+      "refs": ["Luke 2:4", "Luke 2:11"],
+      "section": "events"
+    },
+    {
+      "text": "Most scholars see this ridge, just west of the Kidron Valley, as the place where Jerusalem began. People settled near its spring, the Gihon, and strong defenses were built there in the Bronze Age.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-city-of-david"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Large walls on the ridge may or may not belong to David’s palace.",
+      "certainty": "debated",
+      "sources": ["wikipedia-city-of-david"],
+      "section": "archaeology",
+      "positions": [
+        {
+          "label": "David’s palace",
+          "text": "Eilat Mazar, who dug the Large Stone Structure, dated it to about the 900s BC and thought it may be the palace of King David.",
+          "sources": ["wikipedia-city-of-david"]
+        },
+        {
+          "label": "Not shown to be his",
+          "text": "Israel Finkelstein and others question the date and say the remains do not all belong together or are later.",
+          "sources": ["wikipedia-city-of-david"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2 Sam 5:6-9",
+      "1 Kgs 2:10",
+      "2 Kgs 20:20",
+      "Luke 2:4",
+      "Luke 2:11"
+    ],
+    "people": ["david", "hezekiah"],
+    "places": [
+      "jerusalem",
+      "zion",
+      "gihon",
+      "pool-of-siloam",
+      "kidron-valley",
+      "temple-mount",
+      "bethlehem"
+    ]
+  },
+  "location": {
+    "lat": 31.77361,
+    "lon": 35.23556,
+    "confidence": "certain",
+    "sources": ["wikipedia-city-of-david"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

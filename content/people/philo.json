@@ -1,0 +1,57 @@
+{
+  "kind": "person",
+  "id": "philo",
+  "name": "Philo",
+  "say": {
+    "respell": "FY-loh"
+  },
+  "aliases": ["Philo of Alexandria"],
+  "placeholder": "man-first-century",
+  "summary": "A Jewish thinker of Alexandria in Egypt who lived in the time of Jesus. He explained the books of Moses in Greek, with the help of Greek philosophy.",
+  "claims": [
+    {
+      "text": "Philo lived from about 20 BC to about AD 50. He came from a leading Jewish family in Alexandria. About AD 40 he led a group to the emperor Caligula to plead for the city’s Jews. He also visited the temple in Jerusalem.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philo"],
+      "section": "story"
+    },
+    {
+      "text": "He read the Torah for deeper meanings beneath the story, a method called allegory. He still held that the laws should be kept as written.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philo", "philo-migration-of-abraham"],
+      "section": "role"
+    },
+    {
+      "text": "Philo wrote of the Logos, or Word, as the link between God and the world. John’s Gospel opens, “In the beginning was the Word.” Is there a link?",
+      "certainty": "debated",
+      "refs": ["John 1:1"],
+      "sources": ["wikipedia-philo"],
+      "positions": [
+        {
+          "label": "Philo had an influence",
+          "text": "Some scholars think his ideas helped to shape early Christian language about Christ.",
+          "sources": ["wikipedia-philo"]
+        },
+        {
+          "label": "They share a background",
+          "text": "Others think that Philo and John each drew on Jewish thought already in the air.",
+          "sources": ["wikipedia-philo"]
+        }
+      ],
+      "section": "words"
+    },
+    {
+      "text": "Christian writers kept Philo’s books and learned from his way of reading. The rabbis hardly mention him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-philo"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["John 1:1"],
+    "people": ["moses", "origen"],
+    "places": ["egypt", "jerusalem-temple"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

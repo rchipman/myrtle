@@ -1,0 +1,33 @@
+{
+  "id": "hanukkah",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Hanukkah",
+  "forms": ["Feast of Dedication"],
+  "summary": "The eight-day Jewish festival of lights. It recalls the cleansing of the temple in Maccabean times.",
+  "body": [
+    "Hanukkah means “dedication.” It is an eight-day Jewish festival that begins on the twenty-fifth of Kislev, in November or December. It recalls how Judah Maccabee and his followers won back the temple from Antiochus IV, a Greek king who had defiled it, and gave it to God again.",
+    "John’s Gospel mentions it once, as “the Feast of Dedication” (John 10:22). It was winter, and Jesus was walking in the temple courts. The story behind the feast is told in 1 Maccabees, which is in Catholic and Orthodox Bibles but not in Jewish or most Protestant ones.",
+    "Families light one more candle each night on a nine-branched lampstand. The Talmud says a day’s supply of oil burned for eight days. People also eat food fried in oil and play with a spinning top, the dreidel."
+  ],
+  "refs": ["John 10:22-23"],
+  "claims": [
+    {
+      "text": "Jesus was walking in the temple courts in winter, at the Feast of Dedication.",
+      "certainty": "scripture",
+      "refs": ["John 10:22-23"]
+    },
+    {
+      "text": "First Maccabees says the altar was dedicated again with eight days of joy, and that the days were to be kept every year from the twenty-fifth of Kislev.",
+      "certainty": "consensus",
+      "sources": ["1-maccabees-kjv-wikisource", "wikipedia-hanukkah"]
+    },
+    {
+      "text": "The Talmud says that one day’s supply of pure oil burned in the temple lampstand for eight days.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-hanukkah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

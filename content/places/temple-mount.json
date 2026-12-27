@@ -1,0 +1,68 @@
+{
+  "kind": "place",
+  "id": "temple-mount",
+  "name": "Temple Mount",
+  "say": {
+    "respell": "TEM-pul mownt"
+  },
+  "aliases": ["Haram al-Sharif", "al-Haram al-Sharif", "Al-Aqsa compound"],
+  "placeholder": "place-israel",
+  "summary": "The great raised platform in Jerusalem where the Jewish temples stood. Muslims call it al-Haram al-Sharif, or Al-Aqsa. It is holy to Jews, Muslims and Christians.",
+  "claims": [
+    {
+      "text": "Solomon built the house of the LORD in Jerusalem on Mount Moriah, on the threshing floor that David had prepared.",
+      "certainty": "scripture",
+      "refs": ["2 Chr 3:1"],
+      "section": "stood"
+    },
+    {
+      "text": "Herod the Great greatly enlarged the platform and held it up with huge walls. The Western Wall, where Jews pray today, is one of them. Rome destroyed the temple in AD 70.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-temple-mount"],
+      "section": "history"
+    },
+    {
+      "text": "For Jews this is the holiest place on earth. They turn toward it in prayer, and Jewish tradition says the final temple will be built here when the Messiah comes. Many Jews will not walk on it, so as not to step where the Holy of Holies stood.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-temple-mount"],
+      "section": "history"
+    },
+    {
+      "text": "For Muslims it is the third holiest place, after Mecca and Medina. They hold that Muhammad rose to heaven from here. The Dome of the Rock, finished about AD 692, and the al-Aqsa mosque stand on it.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-temple-mount"],
+      "section": "history"
+    },
+    {
+      "text": "Christians remember it as the place where Jesus taught and drove out the sellers. He foretold that the temple would fall, and spoke of his own body as the temple.",
+      "certainty": "scripture",
+      "refs": ["Matt 21:12-13", "Matt 24:1-2", "John 2:19-21"],
+      "section": "events"
+    }
+  ],
+  "tags": {
+    "passages": [
+      "2 Chr 3:1",
+      "1 Kgs 8:27",
+      "Matt 21:12-13",
+      "Matt 24:1-2",
+      "John 2:19-21"
+    ],
+    "people": ["david", "solomon", "ornan", "herod-the-great", "jesus"],
+    "places": [
+      "jerusalem",
+      "jerusalem-temple",
+      "moriah",
+      "city-of-david",
+      "kaaba"
+    ]
+  },
+  "location": {
+    "lat": 31.77806,
+    "lon": 35.23583,
+    "confidence": "certain",
+    "sources": ["wikipedia-temple-mount"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

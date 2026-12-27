@@ -1,0 +1,55 @@
+{
+  "kind": "person",
+  "id": "amenhotep-ii",
+  "name": "Amenhotep II",
+  "say": {
+    "respell": "ah-men-HOH-tep the Second"
+  },
+  "placeholder": "egyptian",
+  "summary": "A pharaoh of Egypt in the late 1400s BC, son of Thutmose III. Some readers who date the exodus early think he was the pharaoh who faced Moses.",
+  "claims": [
+    {
+      "text": "Amenhotep was the son of Thutmose III. He was not the firstborn, for an older brother died before him. He ruled beside his father for a short time, then alone, until about 1400 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amenhotep-ii"],
+      "section": "family"
+    },
+    {
+      "text": "He led armies into Syria and Canaan and boasted of tens of thousands of captives. Later in his reign he made peace with the kingdom of Mitanni. His monuments praise his strength as an archer and a rower.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amenhotep-ii"],
+      "section": "story"
+    },
+    {
+      "text": "Was Amenhotep II the pharaoh of the exodus? The Bible gives no name.",
+      "certainty": "debated",
+      "refs": ["Exod 5:2", "1 Kgs 6:1"],
+      "sources": ["wikipedia-pharaohs-in-the-bible"],
+      "positions": [
+        {
+          "label": "Yes, on an early date",
+          "text": "1 Kings 6:1 puts the exodus 480 years before Solomon began the temple. Counted plainly, that points to the 1400s BC, and some place it in this reign.",
+          "sources": ["wikipedia-pharaohs-in-the-bible"]
+        },
+        {
+          "label": "No, on a later date",
+          "text": "Others place the exodus in the 1200s BC, often under Ramesses II. They note the store city named Rameses in Exodus 1:11.",
+          "sources": ["wikipedia-pharaohs-in-the-bible", "wikipedia-the-exodus"]
+        },
+        {
+          "label": "The question may not have an answer",
+          "text": "Many scholars doubt that the story can be tied to one king. They see an older memory, shaped over time.",
+          "sources": ["wikipedia-the-exodus"]
+        }
+      ],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 5:2", "1 Kgs 6:1"],
+    "people": ["thutmose-iii", "moses", "ramesses-ii"],
+    "places": ["egypt", "syria"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

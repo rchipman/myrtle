@@ -1,0 +1,45 @@
+{
+  "kind": "person",
+  "id": "john-calvin",
+  "name": "John Calvin",
+  "say": {
+    "respell": "KAL-vin"
+  },
+  "aliases": ["Calvin"],
+  "placeholder": "man",
+  "summary": "A French pastor and Bible teacher who led the Reformation in Geneva in the 1500s. Reformed and Presbyterian churches trace much of their teaching to him.",
+  "claims": [
+    {
+      "text": "Calvin was born at Noyon in France in 1509 and trained as a lawyer. He broke with the Roman Catholic Church about 1530. He spent most of his working life in Geneva, where he died in 1564.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-john-calvin"],
+      "section": "story"
+    },
+    {
+      "text": "He first published his “Institutes of the Christian Religion” in 1536, and kept enlarging it. He also wrote commentaries on most books of the Bible, beginning with Romans in 1540.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-john-calvin"],
+      "section": "role"
+    },
+    {
+      "text": "Calvin taught that people are saved by God’s choice and grace, not by their own merit. This teaching about God’s choice is called predestination. Reformed churches still teach it in various forms, and many other Christians disagree.",
+      "certainty": "tradition",
+      "refs": ["Rom 9:16"],
+      "sources": ["wikipedia-john-calvin"],
+      "section": "words"
+    },
+    {
+      "text": "In 1553 the Spanish writer Michael Servetus was burned alive in Geneva as a heretic, for denying the Trinity. Calvin had denounced him. He asked for beheading instead of burning, but the city council refused. A Catholic court at Vienne in France had already sentenced Servetus to burn.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-john-calvin"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 9:16"],
+    "people": ["paul", "augustine", "martin-luther"],
+    "places": []
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

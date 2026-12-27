@@ -1,0 +1,39 @@
+{
+  "id": "masoretic-text",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Masoretic Text",
+  "forms": ["the Masoretic Text", "Masoretes", "Masoretic", "Masorete"],
+  "summary": "The standard Hebrew text of the Jewish Bible, kept with great care by Jewish scribes called the Masoretes.",
+  "body": [
+    "The Masoretic Text is the standard Hebrew text of the Jewish Bible. Its name comes from the Masoretes, Jewish scribes who worked from about the 500s to the 900s AD. Many of them lived in Tiberias, by the Sea of Galilee.",
+    "Hebrew was written mostly with consonants. The Masoretes added small marks for the vowels and for chanting. They also filled the margins with notes on spelling, to guard against copying mistakes. The oldest complete copy, the Leningrad Codex, dates from the early 1000s.",
+    "Most Protestant Old Testaments, and some Catholic ones, are translated from this text. When a footnote says that another old copy reads differently, this is usually what it is being compared with. Goliath is six cubits and a span tall here, but four cubits and a span in a scroll from the Dead Sea."
+  ],
+  "refs": ["1 Sam 17:4", "Neh 8:8"],
+  "claims": [
+    {
+      "text": "The Masoretes were Jewish scribes who fixed the vowels, accents and margin notes of the Hebrew Bible. They worked mainly in Tiberias, Jerusalem and Mesopotamia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-masoretes", "wikipedia-masoretic-text"]
+    },
+    {
+      "text": "In rabbinic Judaism the Masoretic Text is the text with authority for the 24 books of the Hebrew Bible.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-masoretic-text"]
+    },
+    {
+      "text": "In the standard Hebrew text, Goliath stands six cubits and a span tall. A Dead Sea scroll of Samuel and the old Greek have four cubits and a span.",
+      "certainty": "consensus",
+      "refs": ["1 Sam 17:4"],
+      "sources": ["wikipedia-goliath"]
+    },
+    {
+      "text": "Scholars still discuss which old form of the Hebrew text stands closest to the earliest one, and whether there was ever just one.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-masoretic-text"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "letter-of-aristeas",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Letter of Aristeas",
+  "forms": ["the Letter of Aristeas", "Aristeas"],
+  "summary": "A Jewish writing from about the 100s BC. It tells how 72 elders put the Law of Moses into Greek in Egypt.",
+  "body": [
+    "The Letter of Aristeas is a Jewish writing in Greek, probably from the 100s BC. It says that it was written by a man at the court of Ptolemy II, a Greek king of Egypt in the 200s BC.",
+    "It tells how the king wanted the Jewish Law for the great library in Alexandria. Seventy-two elders came from Jerusalem, six from each tribe. They finished the Greek translation in seventy-two days. The name Septuagint, which means “seventy,” goes back to this story.",
+    "Most scholars think that a Jewish writer told the story to honor the Greek Bible. But the translation was real, and it mattered. When Matthew quotes Isaiah about the virgin and her son, his words follow the Greek. The Hebrew word means a young woman."
+  ],
+  "refs": ["Matt 1:23", "Isa 7:14"],
+  "claims": [
+    {
+      "text": "The letter claims to come from the court of Ptolemy II. Most scholars think that a Jewish author wrote it later, probably in the 100s BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-letter-of-aristeas"]
+    },
+    {
+      "text": "The letter tells of 72 translators, six from each tribe, who put the Law into Greek in 72 days.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-letter-of-aristeas", "wikipedia-septuagint"]
+    },
+    {
+      "text": "Matthew quotes Isaiah’s words that the virgin will be with child and give birth to a son called Immanuel.",
+      "certainty": "scripture",
+      "refs": ["Matt 1:23", "Isa 7:14"]
+    },
+    {
+      "text": "The Greek Isaiah uses a word for “virgin,” and Matthew follows it. The Hebrew word means a young woman of an age to have children.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-isaiah-7-14"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

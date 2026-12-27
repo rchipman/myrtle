@@ -1,0 +1,50 @@
+{
+  "id": "hyksos",
+  "kind": "word",
+  "placeholder": "group-egyptian",
+  "term": "Hyksos",
+  "forms": [],
+  "summary": "Kings from western Asia who ruled northern Egypt from about 1650 to 1550 BC. Some connect their time with Joseph or the exodus.",
+  "body": [
+    "The Hyksos were kings of foreign birth who ruled the north of Egypt from the city of Avaris, in the Nile Delta. The name comes from Egyptian words for “rulers of foreign lands.” They and many people in the Delta had roots in Canaan and nearby lands. The Egyptian king Ahmose defeated them about 1550 BC.",
+    "Bible readers ask about them because Genesis tells of another family from Canaan who settled in Egypt, and of Joseph, who rose to power there. In the first century AD, Josephus said the Hyksos were the ancestors of the Jews. Historians today do not make them the same people.",
+    "The Bible never names the Hyksos. Still, they show that people from Canaan did live, and even rule, in Egypt."
+  ],
+  "refs": ["Gen 41:39-43", "Gen 47:5-6", "Exod 1:8"],
+  "claims": [
+    {
+      "text": "The Hyksos were rulers of West Asian origin who held northern Egypt from Avaris from about 1650 to 1550 BC, until Ahmose I defeated them.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hyksos"]
+    },
+    {
+      "text": "Pharaoh put Joseph in charge of Egypt, and his family settled in Goshen. Later a new king came to power who did not know Joseph.",
+      "certainty": "scripture",
+      "refs": ["Gen 41:40", "Gen 47:6", "Exod 1:8"]
+    },
+    {
+      "text": "Whether the Hyksos lie behind the stories of Joseph and the exodus is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-hyksos"],
+      "positions": [
+        {
+          "label": "A setting for Joseph",
+          "text": "Some, such as John Bright, found it tempting to place Joseph under Hyksos kings, who might welcome another man from Canaan.",
+          "sources": ["wikipedia-hyksos"]
+        },
+        {
+          "label": "A memory behind the exodus",
+          "text": "Jan Assmann, Donald Redford and others think the story of leaving Egypt may partly echo the driving out of the Hyksos.",
+          "sources": ["wikipedia-hyksos"]
+        },
+        {
+          "label": "No firm link",
+          "text": "Others point to details in Genesis that do not fit the Hyksos period, and note that no source outside the Bible speaks of Joseph.",
+          "sources": ["wikipedia-hyksos"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

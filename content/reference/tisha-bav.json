@@ -1,0 +1,33 @@
+{
+  "id": "tisha-bav",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Tisha B'Av",
+  "forms": ["Tisha B’Av"],
+  "summary": "A Jewish day of fasting and mourning for the two temples destroyed in Jerusalem.",
+  "body": [
+    "Tisha B’Av means “the ninth of Av,” a day in July or August. It is the saddest day of the Jewish year. Jews mourn the loss of both temples in Jerusalem, the first to Babylon and the second to Rome.",
+    "The Bible tells how Babylon burned the first temple in the fifth month, the month later called Av. Second Kings gives the seventh day and Jeremiah the tenth. Zechariah knows a fast in that month, and promises that such fasts “will become times of joy and gladness” (Zechariah 8:19).",
+    "The fast lasts about twenty-five hours. People do not eat, drink or wear leather shoes. In the synagogue they sit low or on the floor and hear Lamentations, which opens, “How lonely lies the city, once so full of people!”"
+  ],
+  "refs": ["2 Kgs 25:8-9", "Jer 52:12-13", "Zech 8:19", "Lam 1:1"],
+  "claims": [
+    {
+      "text": "Babylon’s captain of the guard burned the house of the LORD in the fifth month.",
+      "certainty": "scripture",
+      "refs": ["2 Kgs 25:8-9", "Jer 52:12-13"]
+    },
+    {
+      "text": "Both temples were destroyed on the ninth of Av. The Mishnah lists three other disasters on the same date.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-tisha-bav"]
+    },
+    {
+      "text": "Tisha B’Av is kept with a fast of about twenty-five hours and the reading of Lamentations.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tisha-bav"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

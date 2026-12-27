@@ -1,0 +1,38 @@
+{
+  "id": "typology",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "typology",
+  "forms": ["typological"],
+  "summary": "A Christian way of reading that sees people and events in the Old Testament as patterns that point ahead to Jesus.",
+  "body": [
+    "Typology is a way of reading the Bible. It sees a person, thing or event in the Old Testament as a pattern, or “type,” of something that comes later. Christians most often use it to point to Jesus. The first story still happened and still matters. It also gives the shape of a later one.",
+    "The New Testament reads this way. Paul calls Adam “a pattern of the One to come.” In John, Jesus compares his own lifting up to the bronze snake that Moses raised in the wilderness.",
+    "Not every reader sees these links. Someone who does not share Christian faith may say that they come from the way of reading, not from the old story itself. The older stories also have their own meaning for Israel, in their own setting."
+  ],
+  "refs": ["Rom 5:14", "John 3:14", "Num 21:9"],
+  "claims": [
+    {
+      "text": "Paul calls Adam “a pattern of the One to come.”",
+      "certainty": "scripture",
+      "refs": ["Rom 5:14"]
+    },
+    {
+      "text": "Jesus says that the Son of Man must be lifted up, just as Moses lifted up the snake in the wilderness.",
+      "certainty": "scripture",
+      "refs": ["John 3:14", "Num 21:9"]
+    },
+    {
+      "text": "Many Christians, from the early church on, have read people and events in the Old Testament as types of Christ.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-typology-theology"]
+    },
+    {
+      "text": "Readers who are not Christians often see such likenesses as a result of the method of reading.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-typology-theology"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

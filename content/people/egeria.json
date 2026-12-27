@@ -1,0 +1,62 @@
+{
+  "kind": "person",
+  "id": "egeria",
+  "name": "Egeria",
+  "say": {
+    "respell": "ih-JEER-ee-uh"
+  },
+  "placeholder": "woman",
+  "summary": "A Christian woman from western Europe who traveled to the Bible’s lands, most likely in the early 380s AD. Her letter home describes the places she saw and the worship she joined.",
+  "claims": [
+    {
+      "text": "Egeria wrote a long letter to a group of women at home, whom she called her sisters. Most scholars date her journey to about AD 381 to 384. She stayed in Jerusalem for three years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-egeria"],
+      "section": "story"
+    },
+    {
+      "text": "She climbed the mountain shown to her as Mount Sinai. She also visited Mount Nebo, where the Bible says Moses saw the promised land.",
+      "certainty": "consensus",
+      "refs": ["Deut 34:1"],
+      "sources": ["egeria-pilgrimage-mcclure", "wikipedia-egeria"],
+      "section": "story"
+    },
+    {
+      "text": "Her letter gives a detailed early account of worship in Jerusalem through the year. She describes Holy Week and Easter in particular, so historians prize it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-egeria"],
+      "section": "outside"
+    },
+    {
+      "text": "Who was Egeria?",
+      "certainty": "debated",
+      "sources": ["wikipedia-egeria"],
+      "positions": [
+        {
+          "label": "A nun",
+          "text": "Some take her “sisters” to be a religious community, and think she belonged to it.",
+          "sources": ["wikipedia-egeria"]
+        },
+        {
+          "label": "A laywoman",
+          "text": "Others think she was a devout woman with money and freedom to travel. Christians often called one another sister.",
+          "sources": ["wikipedia-egeria"]
+        }
+      ],
+      "section": "questions"
+    },
+    {
+      "text": "Only part of the letter survives. It was found in 1884 in a library at Arezzo in Italy, in a copy made in the 1000s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-egeria"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 34:1"],
+    "people": ["moses"],
+    "places": ["jerusalem", "mount-sinai", "mount-nebo"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

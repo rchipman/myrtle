@@ -1,0 +1,48 @@
+{
+  "id": "council-of-jerusalem",
+  "kind": "word",
+  "placeholder": "elders",
+  "term": "Council of Jerusalem",
+  "forms": ["Jerusalem Council", "the Jerusalem Council"],
+  "summary": "The meeting in Acts 15, about AD 49. Church leaders agreed that Gentile believers need not be circumcised.",
+  "body": [
+    "The Council of Jerusalem is the meeting told in Acts 15. It was held about twenty years after the death of Jesus. The first followers of Jesus were Jews. Now many Gentiles, people who were not Jews, believed too. Did they have to be circumcised and keep the law of Moses?",
+    "Peter, Barnabas, Paul and James all spoke. The leaders decided not to ask this of the Gentiles. They did ask them to stay away from food offered to idols, blood, the meat of strangled animals and sexual immorality.",
+    "The choice did not tell Jewish believers to stop keeping the law. It meant that Gentiles could join as Gentiles. Paul tells of a meeting much like this in Galatians 2."
+  ],
+  "refs": ["Acts 15:1-29", "Gal 2:1-10"],
+  "claims": [
+    {
+      "text": "Some said that Gentile believers must be circumcised and obey the law of Moses. The apostles and elders met, and asked only four things of them.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:1-29"]
+    },
+    {
+      "text": "The meeting is usually dated to about AD 48 to 50.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-council-of-jerusalem"]
+    },
+    {
+      "text": "Is this the same meeting that Paul describes in Galatians 2?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Yes",
+          "text": "Both tell of Paul and Barnabas in Jerusalem with Peter and James, and both are about Gentiles and the law. Most scholars hold this view.",
+          "sources": ["wikipedia-council-of-jerusalem"]
+        },
+        {
+          "label": "No",
+          "text": "Galatians 2 tells of a different visit. It may be the earlier trip in Acts 11, since Paul speaks of a private talk and does not mention the letter of Acts 15.",
+          "sources": ["wikipedia-epistle-to-the-galatians"]
+        }
+      ],
+      "sources": [
+        "wikipedia-council-of-jerusalem",
+        "wikipedia-epistle-to-the-galatians"
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

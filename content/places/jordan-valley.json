@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "jordan-valley",
+  "name": "Jordan Valley",
+  "say": {
+    "respell": "JOR-dun VAL-ee"
+  },
+  "placeholder": "place-river",
+  "summary": "The long, deep valley the Jordan River runs through, from the Sea of Galilee down to the Dead Sea. Israel crossed it to enter Canaan, and John baptized there.",
+  "claims": [
+    {
+      "text": "The valley is about 105 km long and on average about 10 km wide. It is the lowest valley in the world: it starts about 212 m below sea level and drops to more than 400 m below.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jordan-valley"],
+      "section": "setting"
+    },
+    {
+      "text": "Lot looked out over the plain of the Jordan and saw that it was well watered, “like the garden of the LORD.”",
+      "certainty": "scripture",
+      "refs": ["Gen 13:10"],
+      "section": "events"
+    },
+    {
+      "text": "Israel crossed the Jordan on dry ground opposite Jericho, at harvest time, when the river was over its banks.",
+      "certainty": "scripture",
+      "refs": ["Josh 3:15-17"],
+      "section": "events"
+    },
+    {
+      "text": "Solomon’s bronze work for the temple was cast in clay molds in the plain of the Jordan, between Succoth and Zarethan.",
+      "certainty": "scripture",
+      "refs": ["1 Kgs 7:46"],
+      "section": "daily-life"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 13:10-12", "Josh 3:14-17", "1 Kgs 7:46", "Mark 1:5"],
+    "people": ["joshua", "solomon", "john-the-baptist"],
+    "places": [
+      "jordan-river",
+      "sea-of-galilee",
+      "dead-sea",
+      "jericho",
+      "al-maghtas"
+    ]
+  },
+  "location": {
+    "lat": 32.31722,
+    "lon": 35.57,
+    "confidence": "certain",
+    "sources": ["wikipedia-jordan-valley"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

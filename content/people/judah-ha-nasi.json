@@ -1,0 +1,43 @@
+{
+  "kind": "person",
+  "id": "judah-ha-nasi",
+  "name": "Judah ha-Nasi",
+  "say": {
+    "respell": "JOO-duh hah-nah-SEE"
+  },
+  "placeholder": "elder",
+  "summary": "The Jewish leader who, around the end of the 100s AD, brought together the Mishnah, the first great written collection of the rabbis’ teaching. “Ha-Nasi” means “the prince.”",
+  "claims": [
+    {
+      "text": "Judah was a son of Rabbi Simeon ben Gamaliel II. Jewish tradition traces his family back to Hillel, and to King David. The Talmud says he was born on the day Rabbi Akiva died.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-judah-ha-nasi"],
+      "section": "family"
+    },
+    {
+      "text": "He was the chief editor of the Mishnah. It gathers what rabbis had taught by word of mouth about how to keep the Torah. The Talmud is built as a discussion of it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-judah-ha-nasi", "wikipedia-mishnah"],
+      "section": "role"
+    },
+    {
+      "text": "He led the Jewish community in Galilee under Roman rule. He was wealthy, and respected by the Romans. Jewish stories tell of his friendship with an emperor called Antoninus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-judah-ha-nasi"],
+      "section": "story"
+    },
+    {
+      "text": "Jews hold him in such honor that the Talmud often calls him simply “Rabbi,” or “our holy master.” He was buried at Beit Shearim in Galilee.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-judah-ha-nasi"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": [],
+    "people": ["akiva", "hillel", "gamaliel"],
+    "places": ["galilee"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

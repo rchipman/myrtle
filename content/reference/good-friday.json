@@ -1,0 +1,33 @@
+{
+  "id": "good-friday",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Good Friday",
+  "forms": [],
+  "summary": "The Friday before Easter, when Christians remember Jesus’ death on the cross.",
+  "body": [
+    "Good Friday is the day Christians remember the crucifixion of Jesus. It falls in Holy Week, two days before Easter Sunday. Eastern churches call it Great and Holy Friday.",
+    "All four Gospels tell of this death. John writes that Jesus carried His own cross to Golgotha, and adds, “There they crucified Him, and with Him two others” (John 19:18). Mark says the day was Preparation Day, the day before the Sabbath.",
+    "Why “good”? The word probably keeps an older English sense, “holy.” Many Christians also hear in it the good they believe came from Jesus’ death. Many churches mark the day with fasting and quiet services, and with readings of the story."
+  ],
+  "refs": ["John 19:16-18", "Mark 15:42"],
+  "claims": [
+    {
+      "text": "Jesus was crucified at Golgotha between two others, on the day before the Sabbath.",
+      "certainty": "scripture",
+      "refs": ["John 19:16-18", "Mark 15:42"]
+    },
+    {
+      "text": "Good Friday is kept in Holy Week with fasting and services by Catholic, Orthodox, Lutheran, Anglican, Methodist and some Reformed churches.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-good-friday"]
+    },
+    {
+      "text": "The “good” in the name comes from an old sense of the word, “holy.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-good-friday"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

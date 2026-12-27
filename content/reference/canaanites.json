@@ -1,0 +1,57 @@
+{
+  "id": "canaanites",
+  "kind": "word",
+  "placeholder": "group-canaanite",
+  "term": "Canaanites",
+  "forms": ["Canaanite"],
+  "summary": "The peoples who lived in Canaan before and alongside Israel. The name can mean one of these peoples or all of them together.",
+  "body": [
+    "Canaanites lived in the towns and farms of the land God promised to Abraham. They spoke languages close to Hebrew and worshiped gods such as El, Baal and Asherah. The Greeks later called some of them Phoenicians, the sailors of Tyre and Sidon.",
+    "Deuteronomy commands Israel to destroy these nations and make no treaty with them. It gives a reason: their worship would turn Israel to other gods. These are among the hardest texts in the Bible, and Jews and Christians have long wrestled with them. Joshua and Judges also show many Canaanites still living in the land. Most archaeologists think Israel largely grew up among the Canaanites, not from a sudden conquest.",
+    "The Bible does not tell only of enemies. Rahab of Jericho trusts Israel’s God and is honored in the family line of Jesus. A Canaanite mother begs Jesus for help, and he heals her daughter."
+  ],
+  "refs": [
+    "Gen 10:15-19",
+    "Deut 7:1-5",
+    "Josh 2:9-11",
+    "Judg 1:28",
+    "Matt 15:21-28",
+    "Matt 1:5"
+  ],
+  "claims": [
+    {
+      "text": "Deuteronomy tells Israel to devote seven nations of the land to destruction, so that they would not turn Israel to other gods. It adds that Israel was not chosen for its own righteousness.",
+      "certainty": "scripture",
+      "refs": ["Deut 7:1-5", "Deut 9:4-5"]
+    },
+    {
+      "text": "Israel never drove the Canaanites out completely. Rahab and her family lived on among the Israelites.",
+      "certainty": "scripture",
+      "refs": ["Judg 1:28", "Josh 6:25"]
+    },
+    {
+      "text": "“Canaanites” was a broad name for the peoples of the region, who worshiped El, Asherah, Baal and other gods. The people the Greeks called Phoenicians used the name of themselves.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-canaan", "wikipedia-canaanite-religion"]
+    },
+    {
+      "text": "How Israel came to live in Canaan is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-book-of-joshua"],
+      "positions": [
+        {
+          "label": "Conquest from outside",
+          "text": "Israel entered under Joshua and defeated the kings of the land, as the book of Joshua tells it. Supporters point to destroyed cities such as Hazor.",
+          "sources": ["wikipedia-book-of-joshua"]
+        },
+        {
+          "label": "Growth from within",
+          "text": "Most archaeologists think Israel grew slowly out of the people already in Canaan. Many places named in Joshua show no destruction from that time.",
+          "sources": ["wikipedia-book-of-joshua"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

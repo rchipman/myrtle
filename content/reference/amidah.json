@@ -1,0 +1,33 @@
+{
+  "id": "amidah",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Amidah",
+  "forms": ["Shemoneh Esreh"],
+  "summary": "The central prayer of Jewish worship, said standing.",
+  "body": [
+    "Amidah means “standing,” because people stand to pray it. It is the main prayer of every Jewish service, and is said three times on an ordinary day. Its other name, Shemoneh Esreh, means “eighteen,” for the number of blessings it first had. The weekday form now has nineteen.",
+    "The first blessing calls on the God of Abraham, Isaac and Jacob. Others ask for wisdom, healing and peace. People say it quietly, like Hannah, who prayed in her heart: “though her lips were moving, her voice could not be heard” (1 Samuel 1:13).",
+    "Where they can, people face Jerusalem to pray it, as Daniel did when he prayed three times a day (Daniel 6:10). No one can say exactly when the wording was set. The Talmud links its order with Rabban Gamaliel, after the second temple fell."
+  ],
+  "refs": ["1 Sam 1:13", "1 Kgs 8:48", "Dan 6:10"],
+  "claims": [
+    {
+      "text": "Hannah prayed in her heart with only her lips moving. Daniel prayed three times a day at windows that opened toward Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["1 Sam 1:13", "Dan 6:10"]
+    },
+    {
+      "text": "The Amidah is the central prayer of the Jewish service. Its weekday form has nineteen blessings, though its name means “eighteen.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-amidah"]
+    },
+    {
+      "text": "Rabban Gamaliel had the blessings set in order after the second temple was destroyed.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-amidah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

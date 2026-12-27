@@ -1,0 +1,37 @@
+{
+  "id": "vulgate",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Vulgate",
+  "forms": ["the Vulgate", "Latin Vulgate"],
+  "summary": "The Latin Bible, mostly the work of Jerome in the late 300s and early 400s AD. It became the common Bible of western Europe.",
+  "body": [
+    "The Vulgate is the Bible in Latin. In the 380s Pope Damasus asked a scholar named Jerome to revise the Latin Gospels. Jerome went on to translate the books of the Hebrew Bible from Hebrew, rather than from the Greek. The name means the version in common use.",
+    "For centuries this was the Bible that Christians in western Europe heard, copied and painted. Some of its word choices left a mark. In Exodus 34:29 the face of Moses shines. Jerome’s Latin says it was “horned,” from a Hebrew word close to the word for horn. That is why some old statues give Moses horns."
+  ],
+  "refs": ["Exod 34:29"],
+  "claims": [
+    {
+      "text": "Pope Damasus asked Jerome in AD 382 to revise the Latin Gospels. Jerome later translated the books of the Hebrew Bible from Hebrew.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-vulgate"]
+    },
+    {
+      "text": "The Catholic Church affirmed the Vulgate as its official Latin Bible at the Council of Trent, in the 1500s.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-vulgate"]
+    },
+    {
+      "text": "When Moses came down from Mount Sinai, his face had become radiant from speaking with the LORD.",
+      "certainty": "scripture",
+      "refs": ["Exod 34:29"]
+    },
+    {
+      "text": "Jerome’s Latin calls the face of Moses “horned.” This led western artists to show him with horns.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-horns-of-moses"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

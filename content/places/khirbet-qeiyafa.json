@@ -1,0 +1,61 @@
+{
+  "kind": "place",
+  "id": "khirbet-qeiyafa",
+  "name": "Khirbet Qeiyafa",
+  "say": {
+    "respell": "KHEER-bet kay-YAH-fuh"
+  },
+  "aliases": ["Qeiyafa"],
+  "placeholder": "place-levant-small",
+  "summary": "The ruins of a small walled town above the Valley of Elah, where David met Goliath. It dates to about 1000 BC, near David’s time, so it matters in the debate about his kingdom.",
+  "claims": [
+    {
+      "text": "Saul’s army camped in the Valley of Elah to face the Philistines. After Goliath fell, the Philistines fled along the Shaaraim road.",
+      "certainty": "scripture",
+      "refs": ["1 Sam 17:1-2", "1 Sam 17:52"],
+      "section": "events"
+    },
+    {
+      "text": "Digging began in 2007 under Yosef Garfinkel and Saar Ganor. They found a strong wall about 700 m long, with some stones weighing up to eight tons.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-khirbet-qeiyafa"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Who built the town is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-khirbet-qeiyafa"],
+      "section": "rulers",
+      "positions": [
+        {
+          "label": "Judah, in David’s time",
+          "text": "Garfinkel and Ganor date it to about 1000 BC. They found two gates and take it to be Shaaraim, which can mean “two gates,” a fortress of David’s kingdom.",
+          "sources": ["wikipedia-khirbet-qeiyafa"]
+        },
+        {
+          "label": "Canaanite",
+          "text": "Nadav Na’aman and Ido Koch point to close likenesses with nearby Canaanite sites such as Beth-shemesh.",
+          "sources": ["wikipedia-khirbet-qeiyafa"]
+        },
+        {
+          "label": "An early northern Israel",
+          "text": "Israel Finkelstein and Alexander Fantalkin allow a wider range of dates and think a link with a northern Israelite kingdom is more likely.",
+          "sources": ["wikipedia-khirbet-qeiyafa"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1 Sam 17:1-3", "1 Sam 17:52", "Josh 15:35-36"],
+    "people": ["david", "saul", "goliath"],
+    "places": ["elah-valley", "philistia", "gath", "beth-shemesh"]
+  },
+  "location": {
+    "lat": 31.69639,
+    "lon": 34.95722,
+    "confidence": "certain",
+    "sources": ["wikipedia-khirbet-qeiyafa"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

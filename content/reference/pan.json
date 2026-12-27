@@ -1,0 +1,33 @@
+{
+  "id": "pan",
+  "kind": "word",
+  "placeholder": "place-spring",
+  "term": "Pan",
+  "forms": [],
+  "summary": "A Greek god of shepherds and wild places, shown as half man, half goat. His cave shrine stood at Caesarea Philippi.",
+  "body": [
+    "Pan was the Greek god of shepherds, flocks and wild country. Greeks pictured him with the legs and horns of a goat, playing a flute made of reeds. People often worshiped him in caves. Our word “panic” comes from the sudden fear he was said to cause.",
+    "One such cave was at the foot of Mount Hermon, by a spring that feeds the Jordan. The place was called Paneas after him, and today it is Banias. Herod’s son Philip built a city there, which the Gospels call Caesarea Philippi.",
+    "It was in that region that Jesus asked his disciples, “Who do you say I am?” Peter answered, “You are the Christ, the Son of the living God” (Matthew 16:15-16). The Gospels do not mention Pan, but his shrine was part of the world around them."
+  ],
+  "refs": ["Matt 16:13-18", "Mark 8:27-29"],
+  "claims": [
+    {
+      "text": "Pan was the Greek god of shepherds, flocks and the wild, pictured with a goat’s legs and horns, and often worshiped in caves.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-pan-god"]
+    },
+    {
+      "text": "At Banias, ancient Paneas, archaeologists found a shrine to Pan by a cave and spring. Philip built a city there, the Caesarea Philippi of the Gospels.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-banias"]
+    },
+    {
+      "text": "In the region of Caesarea Philippi, Peter told Jesus, “You are the Christ, the Son of the living God.”",
+      "certainty": "scripture",
+      "refs": ["Matt 16:13-16"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

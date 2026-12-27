@@ -1,0 +1,55 @@
+{
+  "id": "eucharist",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "Eucharist",
+  "forms": ["Communion"],
+  "summary": "The Christian meal of bread and wine that Jesus began at the Last Supper.",
+  "body": [
+    "Eucharist comes from the Greek for “thanksgiving.” It is the act of worship in which Christians share bread and wine, or grape juice, as Jesus told His disciples to do. Many call it Communion, Holy Communion or the Lord’s Supper.",
+    "Paul gives an early account. Jesus broke bread and said, “This is My body, which is for you,” and told them to “do this in remembrance of Me” (1 Corinthians 11:24). He called the cup “the new covenant in My blood.”",
+    "Christians differ on what those words mean. Catholics and Orthodox believe the bread and wine truly become Christ’s body and blood. Lutherans say His body and blood are truly present with the bread and wine. Reformed churches speak of a real but spiritual presence. Anabaptists, some Baptists and others keep the meal as a memorial."
+  ],
+  "refs": ["1 Cor 11:23-26", "1 Cor 10:16", "Luke 22:19-20"],
+  "claims": [
+    {
+      "text": "Jesus gave His disciples bread and a cup and told them to do this in remembrance of Him.",
+      "certainty": "scripture",
+      "refs": ["1 Cor 11:23-26", "Luke 22:19-20"]
+    },
+    {
+      "text": "Christians understand Christ’s presence in the bread and wine in different ways.",
+      "certainty": "debated",
+      "sources": ["ccc-eucharist", "oca-holy-eucharist", "wikipedia-eucharist"],
+      "positions": [
+        {
+          "label": "Catholic",
+          "text": "The whole substance of the bread and wine becomes the body and blood of Christ. The church calls this change transubstantiation.",
+          "sources": ["ccc-eucharist"]
+        },
+        {
+          "label": "Orthodox",
+          "text": "The bread and wine are the true body and blood of Christ, a mystery that reason alone cannot explain.",
+          "sources": ["oca-holy-eucharist"]
+        },
+        {
+          "label": "Lutheran",
+          "text": "Christ’s true body and blood are present in, with and under the bread and wine.",
+          "sources": ["wikipedia-eucharist"]
+        },
+        {
+          "label": "Reformed",
+          "text": "Christ is really present, but in a spiritual way, and believers receive Him by faith.",
+          "sources": ["wikipedia-eucharist"]
+        },
+        {
+          "label": "Memorial",
+          "text": "The bread and cup are signs. The church eats and drinks to remember Jesus’ death, as He asked.",
+          "sources": ["wikipedia-eucharist"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

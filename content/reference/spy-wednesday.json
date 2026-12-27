@@ -1,0 +1,28 @@
+{
+  "id": "spy-wednesday",
+  "kind": "time",
+  "placeholder": "artifact-coins",
+  "term": "Spy Wednesday",
+  "forms": ["Holy Wednesday"],
+  "summary": "The Wednesday before Easter, linked with Judas’s secret deal to hand Jesus over.",
+  "body": [
+    "Spy Wednesday is a name for the Wednesday of Holy Week. The “spy” is Judas Iscariot, the disciple who agreed to hand Jesus over. Another name for the day is Holy Wednesday.",
+    "Matthew says Judas went to the chief priests and asked what they would give him. They set out thirty pieces of silver, and from then on he “looked for an opportunity to betray Jesus” (Matthew 26:16).",
+    "The Gospels do not name the weekday. Mark puts the chief priests’ plot two days before Passover, and then tells of Judas’s offer. Church tradition gives the deal to Wednesday."
+  ],
+  "refs": ["Matt 26:14-16", "Mark 14:1-2", "Mark 14:10-11"],
+  "claims": [
+    {
+      "text": "Judas went to the chief priests, was paid thirty pieces of silver, and began to look for a chance to hand Jesus over.",
+      "certainty": "scripture",
+      "refs": ["Matt 26:14-16"]
+    },
+    {
+      "text": "Christians remember Judas’s bargain on the Wednesday of Holy Week, which is why the day is called Spy Wednesday.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-holy-wednesday"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

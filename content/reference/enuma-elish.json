@@ -1,0 +1,48 @@
+{
+  "id": "enuma-elish",
+  "kind": "word",
+  "placeholder": "babylonian",
+  "term": "Enuma Elish",
+  "forms": ["Enūma Eliš"],
+  "summary": "The Babylonian poem of creation, in which the god Marduk defeats the sea and makes the world. Often compared with Genesis 1.",
+  "body": [
+    "Enuma Elish is the creation poem of Babylon. Its name is its opening words, “When on high.” It fills seven clay tablets and was probably written before about 1000 BC, though its exact date is debated.",
+    "In the poem the gods go to war. Marduk, the god of Babylon, kills Tiamat, the salt sea, and makes the sky and the earth from her body. People are then made from the blood of a beaten god, so that they can serve the gods.",
+    "Genesis 1 also begins with deep water and darkness, which God puts in order. But there is one God, no battle and no rival. The world comes by his word, and people are made in his image. Many readers think Genesis answers stories like this one."
+  ],
+  "refs": ["Gen 1:1-2", "Gen 1:26-27"],
+  "claims": [
+    {
+      "text": "Enuma Elish is a Babylonian creation poem on seven tablets, from the late second millennium BC. In it Marduk kills Tiamat and forms the world from her body.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-enuma-elish"]
+    },
+    {
+      "text": "In Genesis God creates the heavens and the earth. Darkness is over the deep, and the Spirit of God hovers over the waters.",
+      "certainty": "scripture",
+      "refs": ["Gen 1:1-2"]
+    },
+    {
+      "text": "How are Enuma Elish and Genesis 1 related?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Genesis answers it",
+          "text": "The writers of Genesis knew Babylonian stories like this. They reshaped the themes to speak of one God with no rival.",
+          "sources": ["wikipedia-genesis-creation-narrative"]
+        },
+        {
+          "label": "They share an older background",
+          "text": "The two may go back to shared ideas from the wider region. The differences are as important as the likenesses.",
+          "sources": ["wikipedia-enuma-elish"]
+        }
+      ],
+      "sources": [
+        "wikipedia-genesis-creation-narrative",
+        "wikipedia-enuma-elish"
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

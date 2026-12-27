@@ -1,0 +1,33 @@
+{
+  "id": "magi",
+  "kind": "role",
+  "placeholder": "official",
+  "term": "Magi",
+  "forms": [],
+  "summary": "The visitors from the east who followed a star to find the child Jesus.",
+  "body": [
+    "The Magi are the travelers in Matthew 2 who came from the east to honor a newborn king. Many English Bibles call them “wise men.” The Greek word, magoi, was first used for a class of Persian priests, and then more widely for people thought to have secret knowledge, such as astrologers.",
+    "They asked in Jerusalem, “Where is the One who has been born King of the Jews?” They had seen His star and had come to worship Him (Matthew 2:2). They found Jesus in a house and gave Him gold, frankincense and myrrh.",
+    "Much of what people picture came later. Matthew does not say there were three, or that they were kings, and he gives no names. The number three probably comes from the three gifts."
+  ],
+  "refs": ["Matt 2:1-12"],
+  "claims": [
+    {
+      "text": "Magi from the east followed a star, bowed before the child Jesus and gave Him gold, frankincense and myrrh.",
+      "certainty": "scripture",
+      "refs": ["Matt 2:1-12"]
+    },
+    {
+      "text": "The Greek word magoi goes back to a Persian word for a class of priests.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-biblical-magi"]
+    },
+    {
+      "text": "There were three Magi, they were kings, and their names were Melchior, Caspar and Balthazar. Matthew says none of this, and some Eastern churches count twelve.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-biblical-magi"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

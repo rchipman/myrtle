@@ -1,0 +1,33 @@
+{
+  "id": "lent",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Lent",
+  "forms": ["Great Lent", "Lenten"],
+  "summary": "The weeks of prayer and fasting that many Christians keep before Easter.",
+  "body": [
+    "Lent is a season of about forty days that leads up to Easter. The English word comes from an old word for spring. Christians who keep it pray, fast or give something up, and give to people in need.",
+    "The number recalls Jesus in the wilderness. Matthew says He fasted “forty days and forty nights” before the devil tempted Him (Matthew 4:2). The Bible does not command Lent. It grew up in the early church.",
+    "In the West it begins on Ash Wednesday. Eastern churches keep Great Lent, which begins on a Monday, called Clean Monday, and counts the days differently. Catholics, Orthodox, Anglicans and Lutherans keep the season. Many Baptist and nondenominational churches do not, though some do."
+  ],
+  "refs": ["Matt 4:1-2", "Matt 6:16-18"],
+  "claims": [
+    {
+      "text": "Jesus fasted for forty days and forty nights in the wilderness, where the devil tempted Him.",
+      "certainty": "scripture",
+      "refs": ["Matt 4:1-2"]
+    },
+    {
+      "text": "Lent is a season of prayer, fasting and giving before Easter. In the West it begins on Ash Wednesday, and in the Eastern churches Great Lent begins on Clean Monday.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lent", "wikipedia-great-lent"]
+    },
+    {
+      "text": "Catholic, Orthodox, Lutheran and Anglican churches keep Lent. Many Baptist, Reformed and nondenominational churches do not, though some do.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-lent"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

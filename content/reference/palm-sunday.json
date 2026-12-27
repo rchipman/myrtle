@@ -1,0 +1,33 @@
+{
+  "id": "palm-sunday",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Palm Sunday",
+  "forms": [],
+  "summary": "The Sunday before Easter, which recalls Jesus riding into Jerusalem while crowds waved palms.",
+  "body": [
+    "Palm Sunday is the Sunday before Easter and the first day of Holy Week. It recalls the day Jesus rode into Jerusalem on a donkey and the crowds welcomed Him.",
+    "All four Gospels tell this story, but only John says the branches were from palm trees. The people shouted “Hosanna!” and words from Psalm 118: “Blessed is he who comes in the name of the LORD.” Matthew and John link the donkey to Zechariah’s promise of a humble king.",
+    "Many churches bless palms on this day and carry them in a procession. Where palms do not grow, people use local branches such as olive, willow or yew. Some fold the leaves into small crosses."
+  ],
+  "refs": ["Matt 21:1-9", "John 12:12-15", "Ps 118:25-26", "Zech 9:9"],
+  "claims": [
+    {
+      "text": "Crowds went out to meet Jesus with palm branches, shouting “Hosanna!”, as He came to Jerusalem riding on a young donkey.",
+      "certainty": "scripture",
+      "refs": ["John 12:12-15"]
+    },
+    {
+      "text": "All four Gospels tell of the entry into Jerusalem, but only John names palm branches.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-palm-sunday"]
+    },
+    {
+      "text": "Palm Sunday opens Holy Week. Churches bless and carry palms, or local branches where palms do not grow.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-palm-sunday"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

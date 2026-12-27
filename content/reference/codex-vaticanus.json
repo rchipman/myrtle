@@ -1,0 +1,33 @@
+{
+  "id": "codex-vaticanus",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Codex Vaticanus",
+  "forms": ["Vaticanus"],
+  "summary": "A Greek Bible copied by hand in the 300s AD and kept in the Vatican Library. It is one of the oldest Bibles we have.",
+  "body": [
+    "Codex Vaticanus is a Greek Bible copied by hand in the 300s AD. A codex is a book with pages, not a scroll. It has been in the Vatican Library in Rome since at least the 1400s, and that is how it got its name.",
+    "It once held nearly the whole Bible. Some pages are now lost, such as most of Genesis, the end of Hebrews and Revelation. Scholars prize it as one of the best guides to the early Greek text.",
+    "Like Codex Sinaiticus, it ends Mark at 16:8. Then the scribe left a blank column. Some wonder if the scribe knew of a longer ending."
+  ],
+  "refs": ["Mark 16:8", "Heb 9:14"],
+  "claims": [
+    {
+      "text": "Codex Vaticanus was copied in the 300s AD and has been in the Vatican Library since at least the 1400s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-vaticanus"]
+    },
+    {
+      "text": "It breaks off in Hebrews 9:14. Some of Paul’s letters and Revelation are also missing from the old pages.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-vaticanus"]
+    },
+    {
+      "text": "Mark ends at 16:8 in this copy, with an empty column after it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex-vaticanus"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

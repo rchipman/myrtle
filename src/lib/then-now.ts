@@ -144,7 +144,7 @@ function formPattern(form: string) {
  * 2026-12-12: "Tel Dan" marked Dan the city, "King James" the disciple).
  */
 const NOT_THIS_NAME = new RegExp(
-  "\\b(?:Tell? \\p{Lu}[\\p{L}-]*|Kfar \\p{Lu}\\p{L}*|Rabbi(?: \\p{Lu}\\p{L}*)+|King James|Saudi Arabia|United Nations|John Paul|Ruth Rabbah|Jesus Barabbas|Joseph Mede|" +
+  "\\b(?:Tell? \\p{Lu}[\\p{L}-]*|Kfar \\p{Lu}\\p{L}*|Rabbi(?: \\p{Lu}\\p{L}*)+|King James|Saudi Arabia|United Nations|John Paul|Martin Luther King|Ruth Rabbah|Jesus Barabbas|Joseph Mede|" +
     "(?:[123]|First|Second|Third|1st|2nd|3rd) (?:Samuel|Kings|Chronicles|Peter|John|Timothy|Thessalonians|Corinthians|Isaiah|Zechariah)|" +
     "[A-Z][a-z]+ (?:Stele|Stela|Cylinder|Scroll|Document|Tunnel|Inscription|Prism|Papyrus|Codex))\\b",
   "gu",
@@ -152,9 +152,11 @@ const NOT_THIS_NAME = new RegExp(
 
 /**
  * The same for terms, which have no other guard: the chronicle Seder Olam is not a seder,
- * the Yom Kippur War is not the day.
+ * the Yom Kippur War is not the day, Avot de-Rabbi Natan is not Pirkei Avot, the
+ * canons of a church are its clergy, and money lent is not the season.
  */
-const NOT_THIS_TERM = /\b(?:Seder Olam|Yom Kippur War)\b/gu;
+const NOT_THIS_TERM =
+  /\b(?:Seder Olam|Yom Kippur War|Avot de-Rabbi Natan|canons of|Lent (?:them|it|him|her|to))\b/gu;
 
 /** Words that may stand before a name without making it part of a longer one. */
 const TITLES = new Set(

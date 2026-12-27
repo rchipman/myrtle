@@ -1,0 +1,54 @@
+{
+  "kind": "person",
+  "id": "martin-luther",
+  "name": "Martin Luther",
+  "say": {
+    "respell": "MAR-tin LOO-ther"
+  },
+  "aliases": ["Luther"],
+  "placeholder": "man",
+  "summary": "The German friar whose protest in 1517 helped begin the Protestant Reformation. He translated the Bible into German. Late in life he also wrote cruelly against the Jews.",
+  "claims": [
+    {
+      "text": "Luther was born at Eisleben in Germany in 1483. He became a friar, a priest and a teacher of the Bible. In 1517 he wrote his Ninety-five Theses against the sale of indulgences. The pope cut him off from the church in 1521.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-martin-luther"],
+      "section": "story"
+    },
+    {
+      "text": "Luther taught that God puts a person right with himself as a free gift, received by faith. He found this above all in Paul’s letters. It became the center of Protestant teaching.",
+      "certainty": "consensus",
+      "refs": ["Rom 1:17", "Rom 3:28"],
+      "sources": ["wikipedia-martin-luther"],
+      "section": "words"
+    },
+    {
+      "text": "His complete German Bible came out in 1534. It put the Bible within reach of ordinary German readers. It also influenced William Tyndale’s English translation.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-martin-luther"],
+      "section": "role"
+    },
+    {
+      "text": "In 1523 Luther urged Christians to treat Jews kindly, hoping they would convert. By 1543 he had turned on them. In “On the Jews and Their Lies” he called for their synagogues to be burned, their prayer books destroyed and their property taken. Most historians say these writings fed hatred of Jews in Germany, and the Nazis later used them.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-martin-luther-and-antisemitism"],
+      "section": "later"
+    },
+    {
+      "text": "Some Lutheran church bodies have formally rejected these writings since the 1980s. In 1994 the Evangelical Lutheran Church in America said, “we reject this violent invective.” It voiced “deep and abiding sorrow” for the harm done to later generations.",
+      "certainty": "consensus",
+      "sources": [
+        "elca-1994-declaration",
+        "wikipedia-martin-luther-and-antisemitism"
+      ],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Rom 1:17", "Rom 3:28"],
+    "people": ["paul", "augustine", "john-calvin", "william-tyndale"],
+    "places": []
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

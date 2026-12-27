@@ -1,0 +1,60 @@
+{
+  "kind": "person",
+  "id": "antiochus-iv",
+  "name": "Antiochus IV",
+  "say": {
+    "respell": "an-TY-uh-kus the Fourth"
+  },
+  "aliases": [
+    "Antiochus the Fourth",
+    "Antiochus IV Epiphanes",
+    "Antiochus Epiphanes"
+  ],
+  "placeholder": "king-foreign",
+  "summary": "The Greek king of Syria from 175 to 164 BC who banned Jewish worship and defiled the temple. Many readers see him behind the visions of Daniel.",
+  "claims": [
+    {
+      "text": "Antiochus ruled the Seleucid kingdom, one of the realms left by Alexander the Great. He called himself Epiphanes, “God Manifest.” Some mocked him as Epimanes, “the Mad.” In 168 BC Rome forced him to leave Egypt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-antiochus-iv-epiphanes"],
+      "section": "story"
+    },
+    {
+      "text": "About 167 BC he banned the temple offerings, the Sabbath and circumcision. The book of 1 Maccabees says that pigs were sacrificed and books of the law were burned. It says many Jews chose to die rather than obey.",
+      "certainty": "consensus",
+      "sources": [
+        "wikisource-kjv-1-maccabees",
+        "josephus-antiquities-12",
+        "wikipedia-antiochus-iv-epiphanes"
+      ],
+      "section": "role"
+    },
+    {
+      "text": "The Maccabee family led a revolt. They took back the temple and dedicated it again about 164 BC. Jews remember this at Hanukkah, the Feast of Dedication named in John’s Gospel.",
+      "certainty": "consensus",
+      "refs": ["John 10:22"],
+      "sources": ["wikipedia-hanukkah", "wikipedia-antiochus-iv-epiphanes"],
+      "section": "later"
+    },
+    {
+      "text": "Daniel does not name Antiochus. He speaks of a king whose forces stop the daily sacrifice and “set up the abomination of desolation.” Jesus later pointed to these words of Daniel.",
+      "certainty": "scripture",
+      "refs": ["Dan 11:31", "Matt 24:15"],
+      "section": "questions"
+    },
+    {
+      "text": "Many scholars and other readers link the “little horn” of Daniel 8 with Antiochus. Many Christians have also seen him as a picture of the Antichrist to come. Some hold that parts of these visions are still to be fulfilled.",
+      "certainty": "consensus",
+      "refs": ["Dan 8:9-11"],
+      "sources": ["wikipedia-daniel-8", "wikipedia-antiochus-iv-epiphanes"],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Dan 8:9-11", "Dan 11:31", "Matt 24:15", "John 10:22"],
+    "people": ["daniel", "josephus"],
+    "places": ["syria", "jerusalem", "jerusalem-temple"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

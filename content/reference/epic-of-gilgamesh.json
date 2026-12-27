@@ -1,0 +1,38 @@
+{
+  "id": "epic-of-gilgamesh",
+  "kind": "word",
+  "placeholder": "babylonian",
+  "term": "Epic of Gilgamesh",
+  "forms": ["the Epic of Gilgamesh", "Gilgamesh", "Gilgamesh Epic"],
+  "summary": "A long poem from Mesopotamia about a king who looks for endless life. It includes a flood story much like Noah’s.",
+  "body": [
+    "The Epic of Gilgamesh is a long poem from Mesopotamia, one of the oldest great stories we have. Gilgamesh is the king of the city of Uruk. When his friend Enkidu dies, he goes in search of a life without end. He does not find it.",
+    "On the way he meets Utnapishtim, who tells him about a great flood. A god warned him to build a boat. He took animals on board, and at the end he sent out a dove, a swallow and a raven. Genesis 8 tells of a raven and a dove too.",
+    "Most scholars think that the two flood stories are related. Their messages differ. Genesis tells of one God, who acts because of human evil and then makes a covenant with Noah."
+  ],
+  "refs": ["Gen 8:6-12", "Gen 6:5-8"],
+  "claims": [
+    {
+      "text": "Poems about Gilgamesh go back to about 2100 BC. The best known version, on twelve tablets, was put together between about 1300 and 1000 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-epic-of-gilgamesh"]
+    },
+    {
+      "text": "In the poem, the man who lived through the flood sends out a dove, a swallow and a raven to look for dry land.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-gilgamesh-flood-myth"]
+    },
+    {
+      "text": "Noah sent out a raven and then a dove, and the dove came back with a fresh olive leaf.",
+      "certainty": "scripture",
+      "refs": ["Gen 8:6-12"]
+    },
+    {
+      "text": "Scholars generally hold that the flood story in Genesis draws on older flood stories from Mesopotamia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-genesis-flood-narrative"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

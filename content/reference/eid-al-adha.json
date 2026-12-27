@@ -1,0 +1,38 @@
+{
+  "id": "eid-al-adha",
+  "kind": "time",
+  "placeholder": "artifact-altar",
+  "term": "Eid al-Adha",
+  "forms": ["Eid"],
+  "summary": "The Muslim Feast of the Sacrifice, which honors Abraham’s willingness to give up his son.",
+  "body": [
+    "Eid al-Adha means “Feast of the Sacrifice.” Eid is Arabic for “festival.” It is one of the two main festivals of Islam, with Eid al-Fitr at the end of Ramadan. It falls in the days of the Hajj, the pilgrimage to Mecca.",
+    "The feast honors Abraham, who was ready to offer his son when God asked, and was given a ram instead. Families who can afford it have an animal slaughtered. The meat is commonly shared in three parts: for the home, for relatives and friends, and for the poor.",
+    "Genesis tells a closely related story and names the son as Isaac (Genesis 22:2). The Qur’an does not name him in its account. Most Muslims hold that he was Ishmael."
+  ],
+  "refs": ["Gen 22:1-13"],
+  "claims": [
+    {
+      "text": "God told Abraham to offer his son Isaac, then stopped him, and Abraham offered a ram instead.",
+      "certainty": "scripture",
+      "refs": ["Gen 22:1-13"]
+    },
+    {
+      "text": "Eid al-Adha is one of the two main festivals of Islam. The meat of the sacrifice is commonly divided between the family, relatives and friends, and the poor.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eid-al-adha"]
+    },
+    {
+      "text": "The son Abraham was ready to sacrifice was Ishmael.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-eid-al-adha", "wikipedia-binding-of-isaac"]
+    },
+    {
+      "text": "The Qur’an’s account does not name the son. Early Muslim scholars differed over whether he was Isaac or Ishmael, and most Muslims today hold that he was Ishmael.",
+      "certainty": "consensus",
+      "sources": ["quran-pickthall", "wikipedia-binding-of-isaac"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

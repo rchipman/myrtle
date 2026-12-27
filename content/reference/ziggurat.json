@@ -1,0 +1,32 @@
+{
+  "id": "ziggurat",
+  "kind": "word",
+  "placeholder": "babylonian",
+  "term": "ziggurat",
+  "forms": ["ziggurats"],
+  "summary": "A stepped temple tower of ancient Mesopotamia. Many readers think of one when they picture the Tower of Babel.",
+  "body": [
+    "A ziggurat was a great stepped tower, built in what is now Iraq and western Iran. Each level was smaller than the one below it. The core was sun-dried mud brick, and the outside was often baked brick. It stood among temples and honored the god of the city. People believed that the god lived there, and only priests could go up.",
+    "Genesis 11 tells of people who settle on a plain, bake bricks, and start a city “with a tower that reaches to the heavens.” Many scholars think that the towers of Mesopotamia stand behind this picture. The one named most often is Etemenanki, the great tower of the god Marduk in Babylon."
+  ],
+  "refs": ["Gen 11:3-4"],
+  "claims": [
+    {
+      "text": "Ziggurats were stepped towers in Mesopotamia and Iran. Each belonged to a temple complex.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ziggurat"]
+    },
+    {
+      "text": "At Babel people used baked brick and tar to build a city with a tower that reaches to the heavens.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:3-4"]
+    },
+    {
+      "text": "The ancient building most often linked with the Tower of Babel is Etemenanki, the ziggurat of Marduk in Babylon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tower-of-babel"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

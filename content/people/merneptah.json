@@ -1,0 +1,52 @@
+{
+  "kind": "person",
+  "id": "merneptah",
+  "name": "Merneptah",
+  "say": {
+    "respell": "mer-NEP-tah"
+  },
+  "placeholder": "egyptian",
+  "summary": "The pharaoh of Egypt from about 1213 to 1203 BC, and a son of Ramesses II. A victory stone he set up holds the oldest certain mention of Israel outside the Bible.",
+  "claims": [
+    {
+      "text": "Merneptah was the thirteenth son of Ramesses II. His older brothers had died, so he came to the throne late in life. He ruled for about ten years.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah"],
+      "section": "family"
+    },
+    {
+      "text": "His victory stone was carved about 1208 BC. Flinders Petrie found it at Thebes in 1896. Near the end it lists enemies in Canaan and says, “Israel is laid waste.” The writing marks Israel as a people, not a land.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah-stele"],
+      "section": "outside"
+    },
+    {
+      "text": "The stone’s boast was not the end of the story, since Israel lived on. But it shows that a people called Israel was in Canaan by about 1208 BC. That makes it a key date in any discussion of the exodus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah-stele"],
+      "section": "outside"
+    },
+    {
+      "text": "The Bible never names Merneptah. The pharaohs in Exodus are not named either.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:11", "Exod 5:2"],
+      "section": "questions"
+    },
+    {
+      "text": "Some writers have proposed Merneptah as the pharaoh of the exodus. The difficulty is his own stone, which already places Israel in Canaan during his reign.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-pharaohs-in-the-bible",
+        "wikipedia-merneptah-stele"
+      ],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 1:11", "Exod 5:2"],
+    "people": ["ramesses-ii", "moses"],
+    "places": ["egypt", "canaan", "thebes"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

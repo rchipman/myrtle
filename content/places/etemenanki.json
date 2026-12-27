@@ -1,0 +1,49 @@
+{
+  "kind": "place",
+  "id": "etemenanki",
+  "name": "Etemenanki",
+  "say": {
+    "respell": "eh-teh-meh-NAHN-kee"
+  },
+  "placeholder": "place-mesopotamian-large",
+  "summary": "The great stepped tower, or ziggurat, of the god Marduk in Babylon. Some scholars think it lies behind the story of the Tower of Babel.",
+  "claims": [
+    {
+      "text": "Its Sumerian name means “Temple of the Foundation of Heaven and Earth.” Nabopolassar and his son Nebuchadnezzar II rebuilt it after Assyria wrecked Babylon in 689 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-etemenanki"],
+      "section": "history"
+    },
+    {
+      "text": "In Genesis, people on the plain of Shinar build a city with “a tower that reaches to the heavens.” The place is called Babel. The story does not name Etemenanki.",
+      "certainty": "scripture",
+      "refs": ["Gen 11:2-4", "Gen 11:9"],
+      "section": "events"
+    },
+    {
+      "text": "Some scholars think this tower, or an earlier one on the spot, may have shaped the Babel story. When the first tower was built is uncertain.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-etemenanki"],
+      "section": "history"
+    },
+    {
+      "text": "Alexander the Great had the worn-out tower pulled down so that he could rebuild it. He died in 323 BC before the work was done. Only the ruined base is left.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-etemenanki"],
+      "section": "today"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:1-9"],
+    "people": ["nebuchadnezzar"],
+    "places": ["babylon", "babel", "shinar"]
+  },
+  "location": {
+    "lat": 32.536352,
+    "lon": 44.421102,
+    "confidence": "certain",
+    "sources": ["wikipedia-etemenanki"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

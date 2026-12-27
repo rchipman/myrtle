@@ -1,0 +1,28 @@
+{
+  "id": "maundy-thursday",
+  "kind": "time",
+  "placeholder": "artifact",
+  "term": "Maundy Thursday",
+  "forms": ["Holy Thursday"],
+  "summary": "The Thursday before Easter, which recalls the Last Supper and Jesus washing His disciples’ feet.",
+  "body": [
+    "Maundy Thursday is the Thursday of Holy Week, the day before Good Friday. Christians remember Jesus’ last meal with His disciples and how He washed their feet. Many call it Holy Thursday.",
+    "“Maundy” comes from the Latin mandatum, “commandment.” It points to words Jesus spoke that night: “A new commandment I give you: Love one another” (John 13:34).",
+    "Many churches share the bread and cup in the evening. In some, a priest or bishop washes the feet of members of the church, as Jesus did."
+  ],
+  "refs": ["John 13:3-5", "John 13:34", "1 Cor 11:23-26"],
+  "claims": [
+    {
+      "text": "At supper Jesus washed His disciples’ feet, and He gave them a new commandment to love one another.",
+      "certainty": "scripture",
+      "refs": ["John 13:3-5", "John 13:34"]
+    },
+    {
+      "text": "Maundy Thursday recalls the Last Supper and the washing of the feet. Its name comes from the Latin mandatum, “commandment.”",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maundy-thursday"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

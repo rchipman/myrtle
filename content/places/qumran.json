@@ -1,0 +1,62 @@
+{
+  "kind": "place",
+  "id": "qumran",
+  "name": "Qumran",
+  "say": {
+    "respell": "KOOM-rahn"
+  },
+  "aliases": ["Khirbet Qumran"],
+  "placeholder": "place-levant-small",
+  "summary": "A ruined settlement near the northwest shore of the Dead Sea. The Dead Sea Scrolls, with the oldest copies we have of many books of the Bible, were found in caves around it.",
+  "claims": [
+    {
+      "text": "The scrolls were found in caves near the ruins from the 1940s to 1956. Two of the first were copies of Isaiah, one of them the Great Isaiah Scroll.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea-scrolls"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Jews lived here from about the time of the ruler John Hyrcanus (134–104 BC) until the Romans destroyed the place, in AD 68 or a few years later. The ruins include cisterns, ritual baths and cemeteries.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-qumran"],
+      "section": "history"
+    },
+    {
+      "text": "Who lived at Qumran, and whether they wrote the scrolls, is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-qumran"],
+      "section": "people",
+      "positions": [
+        {
+          "label": "Essenes",
+          "text": "The residents belonged to a strict Jewish group, most likely the Essenes, and the scrolls were their library. Most scholars hold a form of this view.",
+          "sources": ["wikipedia-qumran"]
+        },
+        {
+          "label": "Another group, or none",
+          "text": "Some link the scrolls to a group closer to the Sadducees. Others think the site was not a religious settlement at all.",
+          "sources": ["wikipedia-qumran"]
+        }
+      ]
+    },
+    {
+      "text": "Isaiah speaks of a voice calling to prepare the way for the LORD in the wilderness.",
+      "certainty": "scripture",
+      "refs": ["Isa 40:3"],
+      "section": "events"
+    }
+  ],
+  "tags": {
+    "passages": ["Isa 40:3"],
+    "people": ["isaiah"],
+    "places": ["dead-sea", "masada", "engedi", "jericho"]
+  },
+  "location": {
+    "lat": 31.74083,
+    "lon": 35.45861,
+    "confidence": "certain",
+    "sources": ["wikipedia-qumran"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

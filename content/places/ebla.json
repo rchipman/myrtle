@@ -1,0 +1,50 @@
+{
+  "kind": "place",
+  "id": "ebla",
+  "name": "Ebla",
+  "say": {
+    "respell": "EB-luh"
+  },
+  "aliases": ["Tell Mardikh"],
+  "placeholder": "place-mesopotamian-medium",
+  "summary": "A great trading city in northern Syria, at its height in the 2000s BC. Thousands of clay tablets from its palace show life there long before Israel had kings. Early claims that they named Bible figures were dropped.",
+  "claims": [
+    {
+      "text": "Paolo Matthiae’s team found the palace archive in 1974 and 1975: about 1,800 whole tablets and thousands of pieces, from roughly 2500 to 2250 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ebla-tablets"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Soon after, Giovanni Pettinato and others said the tablets named biblical people and places such as Abraham and Sodom. Those claims did not hold up. Scholars now give Ebla only a small part in the study of the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ebla-tablets"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Ebla traded as far as Egypt and Afghanistan and at its height ruled an area about half the size of modern Syria. It was destroyed and rebuilt more than once, and finally fell to the Hittites about 1600 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ebla"],
+      "section": "history"
+    },
+    {
+      "text": "In its last period the city was home to Amorites, a people the Bible also names.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ebla"],
+      "section": "people"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 11:31"],
+    "people": [],
+    "places": ["syria", "mari", "haran", "ugarit"]
+  },
+  "location": {
+    "lat": 35.798,
+    "lon": 36.798,
+    "confidence": "certain",
+    "sources": ["wikipedia-ebla"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

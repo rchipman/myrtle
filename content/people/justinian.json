@@ -1,0 +1,46 @@
+{
+  "kind": "person",
+  "id": "justinian",
+  "name": "Justinian",
+  "say": {
+    "respell": "juh-STIN-ee-un"
+  },
+  "placeholder": "king",
+  "summary": "The emperor who ruled the eastern Roman Empire from Constantinople in the mid-500s AD. He built famous churches in the Bible’s lands and passed harsh laws on faith.",
+  "claims": [
+    {
+      "text": "Justinian was born about AD 482 and became emperor in 527. He ruled with his wife Theodora beside him. His lawyers gathered Roman law into one great collection that shaped law in Europe.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-justinian-i"],
+      "section": "story"
+    },
+    {
+      "text": "He rebuilt the church of Hagia Sophia in Constantinople. He also built the monastery now called Saint Catherine’s at the foot of Mount Sinai, and rebuilt the Church of the Nativity in Bethlehem. All three still stand.",
+      "certainty": "consensus",
+      "sources": [
+        "wikipedia-justinian-i",
+        "wikipedia-saint-catherines-monastery"
+      ],
+      "section": "role"
+    },
+    {
+      "text": "His laws shut Jews, Samaritans, pagans and Christians he judged false out of public office. He also interfered in synagogue worship. The Samaritans resisted, and rose in revolt more than once.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-justinian-i"],
+      "section": "later"
+    },
+    {
+      "text": "Orthodox Christians honor Justinian as a saint.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-justinian-i"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": [],
+    "people": [],
+    "places": ["bethlehem", "mount-sinai", "byzantine-empire"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

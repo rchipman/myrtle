@@ -1,0 +1,50 @@
+{
+  "id": "logos",
+  "kind": "word",
+  "placeholder": "voice",
+  "term": "Logos",
+  "forms": ["the Logos"],
+  "summary": "The Greek word behind “Word” in John 1. It can mean word, speech or reason, and John uses it for Jesus.",
+  "body": [
+    "Logos is the Greek word that Bibles translate as “Word” in John 1. It can also mean speech, a message or reason. John writes, “In the beginning was the Word,” and then says, “The Word became flesh.”",
+    "The word would have reached many kinds of readers. In the Hebrew Bible God speaks and the world comes to be. For the Stoics, a school of Greek thinkers, the logos was the reason that runs through all things. Philo, a Jewish thinker in Alexandria, used it for the go-between by which God made and orders the world.",
+    "John says something new: this Word became a human being. Christians hold that Jesus is the eternal Word of God. Jews and Muslims honor God’s word too, but do not share that belief."
+  ],
+  "refs": ["John 1:1-3", "John 1:14", "Gen 1:3", "Ps 33:6"],
+  "claims": [
+    {
+      "text": "John says that the Word was with God and was God, that all things were made through him, and that the Word became flesh.",
+      "certainty": "scripture",
+      "refs": ["John 1:1-3", "John 1:14"]
+    },
+    {
+      "text": "In Stoic thought the logos was the active reason that fills the universe. Philo called the Logos the first-born of God.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-logos", "wikipedia-philo"]
+    },
+    {
+      "text": "Christians hold that the Logos is Jesus Christ, the second person of the Trinity, who was before all things.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-logos-christianity"]
+    },
+    {
+      "text": "Did Philo’s idea of the Logos shape John’s Gospel or early Christian belief?",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "It had an influence",
+          "text": "Philo’s Logos, by which God creates, helped to shape how early Christians spoke about Christ.",
+          "sources": ["wikipedia-philo"]
+        },
+        {
+          "label": "Both drew on a shared source",
+          "text": "There was no direct link. Philo and the first Christians both drew on older Jewish and Greek ideas.",
+          "sources": ["wikipedia-philo"]
+        }
+      ],
+      "sources": ["wikipedia-philo"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}
