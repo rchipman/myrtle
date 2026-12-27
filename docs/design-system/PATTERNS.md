@@ -252,7 +252,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; its kind's stand-in, or nothing.
 - `myrtle/progress-bar.tsx`: `ProgressBar`. The one bar.
 - `myrtle/prose-text.tsx`: `ProseText`. An idea paragraph with its key phrase and dialogue set.
-- `myrtle/quiz-choice.tsx`: `QuizChoice`. An answer's states without colour.
+- `myrtle/quiz-choice.tsx`: `QuizChoice`. An answer's states without colour, and lit while the narrator reads it.
 - `myrtle/quote-block.tsx`: `QuoteBlock`, `QuoteStack`, `QuoteDivider`, `ListenButton`. Scripture quoted, stacked and heard.
 - `myrtle/reading-desk.tsx`: `ReadingDesk`. The Read page's desk: the book last read and the others started.
 - `myrtle/reading-settings.tsx`: `ChoiceRow`, `Switch`, `SwitchButton`, `TextSizeStepper`, `ReadingSettingsControls`, `Preview`, `ReadingSettingsSheet`, `SettingsSheet`, `ReadingSettings`, `ReadQuestionsSwitch`. The settings rows, the one switch, text size, and the reading settings sheet.

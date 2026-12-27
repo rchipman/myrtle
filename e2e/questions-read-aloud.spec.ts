@@ -40,7 +40,8 @@ async function listen(page: Page) {
     HTMLMediaElement.prototype.play = function () {
       const file = this.src.split("/").at(-1)!.split("?")[0];
       if (!this.loop && /\/audio\//.test(this.src)) {
-        this.playbackRate = 6;
+        this.playbackRate =
+          (window as unknown as { __rate?: number }).__rate ?? 6;
         (window as unknown as { __voice: HTMLMediaElement }).__voice = this;
         if (w.__said.at(-1) !== file) w.__said.push(file);
       }
@@ -296,3 +297,77 @@ test("going back to an answered question does not read it again", async ({
   await page.waitForTimeout(2000);
   expect(await said(page)).toEqual(heard);
 });
+
+/** The answer rows lit now, by their place in the question. */
+const rowsLit = (page: Page) =>
+  page.evaluate(() =>
+    [...document.querySelectorAll("[data-choice]")]
+      .filter((c) => c.getClientRects().length)
+      .flatMap((c, i) =>
+        c.closest(".lit-row")?.hasAttribute("data-reading") ? [i] : [],
+      ),
+  );
+/** Slows the voice, now and from here on, so a row can be looked at. */
+const slow = (page: Page, rate: number) =>
+  page.evaluate((r) => {
+    const w = window as unknown as {
+      __voice: HTMLMediaElement;
+      __rate: number;
+    };
+    w.__rate = w.__voice.playbackRate = r;
+  }, rate);
+
+for (const theme of ["parchment", "ink"] as const)
+  test(`each answer's row is lit as it is read, ${theme}`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({
+      colorScheme: theme === "ink" ? "dark" : "light",
+      reducedMotion: "reduce",
+    });
+    const { q, choice } = await atFirst(page);
+    await waits(page);
+    await slow(page, 1);
+    await ring(page, "Play").click();
+    // every row in turn, one at a time, and none while the question is read
+    const seen: string[] = [];
+    await expect
+      .poll(
+        async () => {
+          const now = (await rowsLit(page)).join("+");
+          if (now !== seen.at(-1)) seen.push(now);
+          return seen.length > 1 && now === "";
+        },
+        { timeout: 30_000, intervals: [60] },
+      )
+      .toBe(true);
+    expect(seen).toEqual(["", ...q.choices.map((_, i) => `${i}`), ""]);
+
+    // again: the word can be seen on its lit row, not only found in the page
+    await ring(page, "Play").click();
+    await expect
+      .poll(() => rowsLit(page), { timeout: 30_000, intervals: [60] })
+      .toEqual([1]);
+    await slow(page, 0.1);
+    const word = page.locator(
+      '.lit-row[data-reading] [data-lit="follow-word"]',
+    );
+    await expect(word).toHaveCount(1);
+    const clip = (await word.boundingBox())!;
+    const lit = await page.screenshot({ clip });
+    await page.screenshot({ path: `test-results/choice-lit-${theme}.png` });
+    await page.addStyleTag({
+      content: "[data-lit] { visibility: hidden !important }",
+    });
+    expect(lit.equals(await page.screenshot({ clip }))).toBe(false);
+
+    // Pause takes the row's light, Play brings it back, a pick clears it
+    await ring(page, "Pause").click();
+    await expect.poll(() => rowsLit(page)).toEqual([]);
+    await ring(page, "Play").click();
+    await slow(page, 0.1);
+    await expect.poll(() => rowsLit(page)).toEqual([1]);
+    await choice(wrongOf(q)).click();
+    expect(await rowsLit(page)).toEqual([]);
+    await expect.poll(() => last(page)).toMatch(/nudge-\d+\.mp3/);
+    expect(await rowsLit(page)).toEqual([]);
+  });

@@ -162,6 +162,48 @@ export function alignTimed(
   return of.map((k) => map[k]);
 }
 
+/**
+ * When each block a clip reads begins, in ms (question-choices-lit-as-read:
+ * the answer row being read). `block` is the block each timed word was found
+ * in. A block begins with its sentence, not its first matched word: "chapter
+ * 1, verse 12, about the factions" is shown as "1:12, about the factions".
+ * One with no word matched ("38,000") begins at the next sentence said.
+ */
+export function blockStarts(
+  text: string,
+  timed: readonly (readonly number[])[],
+  block: readonly (number | undefined)[],
+  count: number,
+): Array<number | undefined> {
+  const opens = (i: number) =>
+    i === 0 ||
+    /[.?!…]["'”’)]*\s/u.test(text.slice(timed[i - 1][1], timed[i][0]));
+  const starts: Array<number | undefined> = [];
+  // the last word known to be the block before's
+  let end = -1;
+  // where the block before began: a sentence is walked back to from past it,
+  // not from `end`, as a word both blocks say may be matched to the wrong one
+  let from = -1;
+  for (let b = 0; b < count; b++) {
+    let at = block.indexOf(b);
+    if (at >= 0) while (at > from + 1 && !opens(at)) at--;
+    else {
+      at = end + 1;
+      while (at < timed.length && !(opens(at) && block[at] === undefined)) at++;
+      // the next block's words reached: nothing here was this one's
+      const next = block.findIndex((x) => x !== undefined && x > b);
+      if (at >= timed.length || (next >= 0 && at > next)) {
+        starts.push(undefined);
+        continue;
+      }
+    }
+    starts.push(timed[at][2]);
+    from = at;
+    end = Math.max(at, block.lastIndexOf(b));
+  }
+  return starts;
+}
+
 /** A word as compared between what is said and what is shown: lower case,
  * letters and digits only (curly and straight apostrophes alike dropped). */
 export const plain = (w: string) =>

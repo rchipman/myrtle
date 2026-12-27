@@ -41,9 +41,19 @@
    sunken surface with an ink rule down its left, like the Evidence positions,
    its number in full ink. Monochrome, so it reads lit in all four themes. */
 .lit-row:target,
-.lit-row[data-current] {
+.lit-row[data-current],
+.lit-row[data-reading] {
   background: var(--color-surface-sunken);
   box-shadow: inset 3px 0 0 var(--color-ink);
+}
+/* An answer while the narrator reads it (question-choices-lit-as-read): it
+   fades in and goes at once, so a pick is never seen through it. */
+@media (prefers-reduced-motion: no-preference) {
+  .lit-row[data-reading] {
+    transition:
+      background-color 200ms,
+      box-shadow 200ms;
+  }
 }
 .lit-row:target > :first-child,
 .lit-row[data-current] > :first-child {

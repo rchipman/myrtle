@@ -79,7 +79,22 @@ function hostOf(range: Range): HTMLElement | undefined {
       ? (range.startContainer as Element)
       : range.startContainer.parentElement;
   const host = el?.closest(".read-scripture") ?? el?.closest(BLOCKS) ?? el;
+  // a solid block between the two (an answer's row in its list item) would
+  // cover boxes laid behind it in the host: the light goes inside that block
+  // (question-choices-lit-as-read)
+  for (let b = el; b && b !== host; b = b.parentElement)
+    if (isSolidBlock(b)) return b as HTMLElement;
   return host instanceof HTMLElement ? host : undefined;
+}
+
+function isSolidBlock(el: Element) {
+  const { display, backgroundColor, backgroundImage } = getComputedStyle(el);
+  return (
+    el instanceof HTMLElement &&
+    !/^(inline$|contents)/.test(display) &&
+    (backgroundImage !== "none" ||
+      !/^(transparent|rgba\(0, 0, 0, 0\))$/.test(backgroundColor))
+  );
 }
 
 const borderRight = (el: HTMLElement) =>

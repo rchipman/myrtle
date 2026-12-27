@@ -24,7 +24,7 @@ import {
 import { voice } from "@/components/path/narrator-voice";
 import { keepInView, lightWord, wordRanges } from "@/lib/follow-words";
 import { mediaUrl } from "@/lib/media";
-import { litAt } from "@/lib/path-follow";
+import { blockStarts, litAt } from "@/lib/path-follow";
 import { getPrefs, useFollowAlong, useReadQuestions } from "@/lib/prefs";
 import type { Clip, QuestionVoices } from "@/lib/question-voices";
 import { getSound } from "@/lib/sound/controller";
@@ -204,6 +204,13 @@ export function askHere(root: HTMLElement | null | undefined) {
   return true;
 }
 
+/** The answer row being read, marked for .lit-row (globals.css), or none. */
+function lightRow(row?: Element | null) {
+  for (const el of document.querySelectorAll(".lit-row[data-reading]"))
+    if (el !== row) el.removeAttribute("data-reading");
+  row?.setAttribute("data-reading", "");
+}
+
 export function useQuestionState() {
   return useSyncExternalStore(
     subscribe,
@@ -353,6 +360,7 @@ export function useQuestionReader({
       ...line.clip,
     };
     let map: ReturnType<typeof wordRanges> | undefined;
+    let rows: Array<{ from: number; row: Element | null }> = [];
     let shown: Range | undefined;
     let top = NaN;
     let id = 0;
@@ -362,11 +370,21 @@ export function useQuestionReader({
         const blocks = line.blocks!();
         if (!blocks.length) return;
         map = wordRanges(part, { at: part.at }, blocks);
+        const { text, words = [] } = line.clip;
+        rows = blockStarts(text, words, map.blockOf ?? [], blocks.length)
+          .map((from, i) => ({
+            from: from ?? Infinity,
+            // the question's own block has no row: nothing is lit for it
+            row: blocks[i].hasAttribute("data-choice")
+              ? blocks[i].closest(".lit-row")
+              : null,
+          }))
+          .filter((r) => r.from < Infinity);
       }
-      const word = litAt(
-        part,
-        s.playing ? voice().currentTime * 1000 : into,
-      )?.word;
+      const t = s.playing ? voice().currentTime * 1000 : into;
+      // the whole answer, while it is read and not while it is held
+      if (s.playing) lightRow(rows.findLast((r) => r.from <= t)?.row);
+      const word = litAt(part, t)?.word;
       const range = word === undefined ? undefined : map.at(word);
       if (range === shown) return;
       shown = range;
@@ -387,6 +405,7 @@ export function useQuestionReader({
     return () => {
       cancelAnimationFrame(id);
       lightWord(undefined);
+      lightRow();
     };
   }, [line, s.playing, s.take, following, bar]);
 

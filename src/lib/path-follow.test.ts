@@ -4,6 +4,7 @@ import { unrespell } from "@/lib/pronounce";
 import {
   alignTimed,
   alignWords,
+  blockStarts,
   joinText,
   litAt,
   litKey,
@@ -374,5 +375,71 @@ describe("a Go further's Evidence lights every word (word-light-possessives-hyph
       "line",
     ]);
     expect(starts).toEqual([0, 14]);
+  });
+});
+
+describe("when each answer is read (question-choices-lit-as-read)", () => {
+  // the words of `text`, 100 ms apart, each in the block its sentence names
+  const timedWords = (text: string) =>
+    [...text.matchAll(/[\p{L}\p{N}'’:]+(?:,\d+)?/gu)].map(
+      (m, i) =>
+        [m.index, m.index + m[0].length, i * 100, i * 100 + 80] as const,
+    );
+  const starts = (text: string, blocks: string[]) => {
+    const words = timedWords(text);
+    const shown = blocks.flatMap((b, block) =>
+      b.split(" ").map((w) => ({ w, block })),
+    );
+    const map = alignTimed(
+      text,
+      words,
+      shown.map((s) => s.w),
+    );
+    return blockStarts(
+      text,
+      words,
+      map.map((k) => shown[k]?.block),
+      blocks.length,
+    );
+  };
+
+  it("starts each answer at its first word", () => {
+    expect(
+      starts("Where did he go? Tyre. Joppa. Far off.", [
+        "Where did he go?",
+        "Tyre",
+        "Joppa",
+        "Far off",
+      ]),
+    ).toEqual([0, 400, 500, 600]);
+  });
+
+  it("starts with the sentence where its first words are shown another way", () => {
+    expect(
+      starts("Which verse? Chapter 1, verse 12, the factions. The race.", [
+        "Which verse?",
+        "1:12, the factions",
+        "The race",
+      ]),
+    ).toEqual([0, 200, 800]);
+  });
+
+  it("gives an answer with no word matched the next sentence said", () => {
+    expect(
+      starts("How many men? Thirty thousand. Six. Ten.", [
+        "How many men?",
+        "30,000",
+        "Six",
+        "Ten",
+      ]),
+    ).toEqual([0, 300, 500, 600]);
+  });
+
+  it("leaves out an answer that is not said", () => {
+    expect(starts("Who? Ann.", ["Who?", "Bo", "Ann"])).toEqual([
+      0,
+      undefined,
+      100,
+    ]);
   });
 });

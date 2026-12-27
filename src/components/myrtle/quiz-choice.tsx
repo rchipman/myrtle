@@ -8,6 +8,8 @@ export type ChoiceState =
  * Quiz answer states without color: icon, fill and weight carry the meaning.
  *  correct  → filled ink with a check; incorrect → dashed and quiet with a cross (no strike-through: mistakes are part of learning);
  *  revealed → the right answer shown (outlined check) after a miss.
+ * While the narrator reads it the row is lit (.lit-row, data-reading set by
+ * lib/question-reader), which says nothing about the answer.
  */
 export function QuizChoice({
   label,
@@ -41,7 +43,7 @@ export function QuizChoice({
       data-state={state}
       className={cn(
         lively && "choice-lively",
-        "flex items-center gap-3 rounded-lg border px-4 py-3 font-ui text-[0.9375rem]",
+        "lit-row flex items-center gap-3 rounded-lg border px-4 py-3 font-ui text-[0.9375rem]",
         state === "idle" && "border-rule bg-surface-raised",
         state === "selected" && "border-ink bg-surface-raised font-medium",
         state === "correct" && "border-ink bg-ink font-semibold text-on-ink",

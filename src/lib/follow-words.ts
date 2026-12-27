@@ -67,7 +67,12 @@ export function wordRanges(
   p: NarrationPart | undefined,
   now: Lit,
   blocks: HTMLElement[],
-): { at: WordRanges; blockStart?: Array<number | undefined> } {
+): {
+  at: WordRanges;
+  blockStart?: Array<number | undefined>;
+  /** The block each said word was found in. */
+  blockOf?: Array<number | undefined>;
+} {
   const none = { at: (() => undefined) as WordRanges };
   if (!p || p.kind === "pause") return none;
   if (p.kind === "clip") {
@@ -122,6 +127,7 @@ export function wordRanges(
     });
     return {
       blockStart,
+      blockOf: map.map((k) => shown[k]?.block),
       at: (word) => {
         const k = map[word] ?? -1;
         // one range per word, so the frame loop sees the same word unchanged
