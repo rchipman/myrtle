@@ -1127,7 +1127,7 @@ Whole Story books B (Job, Amos, Isaiah, Psalms, Deuteronomy and Nehemiah): each 
 
 ## Idea deck pages with no outside picture (idea-pictures-wisdom-prophets, 2026-12-26)
 
-Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, and the last 20 only a look through Commons categories, because Commons was limiting us, so search again before painting.
+Jeremiah, Lamentations, Ezekiel, Ecclesiastes and Proverbs: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, and the 20 from jeremiah/new-covenant to ecclesiastes/one-fate-for-all only a look through Commons categories, because Commons was limiting us, so search again before painting.
 
 | Idea | Moment wanted |
 | --- | --- |
@@ -1226,3 +1226,26 @@ Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no op
 | ezekiel/the-river-of-life | Ezekiel wading into water up to his knees, then his waist. |
 | ecclesiastes/futility-of-futilities | An old teacher speaks to a small gathering in a courtyard in Jerusalem. |
 | ecclesiastes/one-fate-for-all | A good man and a wicked man walking the same road to the same gate. |
+| proverbs/the-beginning-of-knowledge | A person kneeling in reverence before the LORD, shown only as light. |
+| proverbs/listen-my-son | A father speaking and a son listening, the mother beside them. |
+| proverbs/listen-my-son | A gang on a dark road waiting in ambush, seen from a distance. |
+| proverbs/listen-my-son | A young man walking a straight road with a lamp. |
+| proverbs/listen-my-son | A father correcting a son he loves. |
+| proverbs/the-forbidden-woman | A window lattice looking down on a street at dusk. |
+| proverbs/wisdom-calls-out | Mountains, seas and the heavens at creation. |
+| proverbs/wisdom-calls-out | A church council of the 300s debating. |
+| proverbs/wisdom-and-folly-set-their-tables | Wisdom's servants carrying bread and wine to the guests. |
+| proverbs/wisdom-and-folly-set-their-tables | Folly calling from her doorway on the high places. |
+| proverbs/wisdom-and-folly-set-their-tables | Seven pillars, read as the days of creation. |
+| proverbs/a-gentle-answer | A page of two-line sayings in a Hebrew scroll. |
+| proverbs/a-gentle-answer | A sword and a healing balm side by side. |
+| proverbs/go-to-the-ant | A man turning over on his bed at midday. |
+| proverbs/go-to-the-ant | A neglected vineyard full of thorns, its stone wall fallen. |
+| proverbs/the-rich-and-the-poor | A poor widow at a city gate, the Maker over both. |
+| proverbs/pride-goes-before-destruction | James and 1 Peter quoting Proverbs to the humble. |
+| proverbs/train-up-a-child | A grown man walking the same path, now old. |
+| proverbs/answer-a-fool | Hezekiah's scribes copying proverbs. |
+| proverbs/answer-a-fool | A wise person deciding when to speak and when to stay silent. |
+| proverbs/iron-sharpens-iron | Bread and water offered to an enemy. |
+| proverbs/give-me-neither-poverty-nor-riches | A small loaf, only the bread that is enough for today. |
+| proverbs/a-woman-of-strength | A family singing at a Sabbath table. |
