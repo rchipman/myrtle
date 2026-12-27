@@ -1127,7 +1127,7 @@ Whole Story books B (Job, Amos, Isaiah, Psalms, Deuteronomy and Nehemiah): each 
 
 ## Idea deck pages with no outside picture (idea-pictures-wisdom-prophets, 2026-12-26)
 
-Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, because Commons was limiting them, so search again before painting. The 37 pages not fully searched are not listed; they are in the data root, `sweep/idea-deck-pictures/held/prophets-ecclesiastes-throttled.json`.
+Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, and the last 20 only a look through Commons categories, because Commons was limiting us, so search again before painting.
 
 | Idea | Moment wanted |
 | --- | --- |
@@ -1175,7 +1175,6 @@ Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no op
 | ezekiel/the-delight-of-your-eyes | A scribe writing a date on a tablet: the day the siege began. |
 | ezekiel/the-delight-of-your-eyes | Ezekiel with his turban on and sandals on his feet, not mourning. |
 | ezekiel/the-delight-of-your-eyes | The temple in Jerusalem seen from far off, smoke rising. |
-| ezekiel/the-fall-of-tyre | Babylonian soldiers camped on the shore across from the island. |
 | ezekiel/the-fall-of-tyre | A great merchant ship with cedar masts and linen sails, sinking in a storm. |
 | ezekiel/pharaoh-of-the-nile | A tall cedar cut down, birds scattering from its branches. |
 | ezekiel/i-will-shepherd-my-sheep | A shepherd searching rocky hills in the mist for scattered sheep. |
@@ -1207,3 +1206,23 @@ Jeremiah, Lamentations, Ezekiel and Ecclesiastes: each deck page below had no op
 | ecclesiastes/the-whole-duty-of-man | An old teacher closing his scroll as the evening mist rises. |
 | ecclesiastes/the-whole-duty-of-man | A shepherd driving his flock with a goad, scrolls piled high beside a weary scribe. |
 | ecclesiastes/the-whole-duty-of-man | A reader bowing before an open scroll: fear God and keep His commandments. |
+| jeremiah/new-covenant | Families of Israel and Judah gathered together under a wide sky. |
+| jeremiah/flight-to-egypt | Jeremiah, old and tired, speaking to a crowd in an Egyptian town. |
+| lamentations/the-lord-like-an-enemy | Prophets with empty hands, painting over cracks in a wall. |
+| lamentations/the-lord-like-an-enemy | A mother holding up her hands in prayer at night. |
+| lamentations/an-alphabet-of-tears | A funeral song: a long line answered by a short one, like a limp. |
+| lamentations/out-of-the-pit | A hand reaching down into the pit. Never God's face or figure. |
+| lamentations/the-gold-grown-dim | Tarnished gold and broken clay jars in the ash. |
+| lamentations/the-gold-grown-dim | Empty streets during a long siege, people searching for bread. No suffering bodies shown. |
+| ezekiel/the-watchman | The watchman blowing his horn as soldiers appear on the horizon. |
+| ezekiel/the-watchman | A messenger running toward the exiles with news from Jerusalem. |
+| ezekiel/signs-in-the-street | Ezekiel lying on his side in the street beside the brick, an iron plate set up between them. |
+| ezekiel/signs-in-the-street | Ezekiel dividing his shaved hair into three piles beside a sword and a set of scales. |
+| ezekiel/signs-in-the-street | Ezekiel digging through a wall at dusk with a pack on his shoulder. |
+| ezekiel/the-faithless-bride | A newborn wrapped in cloth in an open field, found by a traveler. |
+| ezekiel/the-faithless-bride | Two sisters' names written on a clay tablet: Oholah and Oholibah. |
+| ezekiel/pharaoh-of-the-nile | A broken arm in a sling beside a dropped sword. |
+| ezekiel/gog-and-magog | Villages without walls, the people living in peace. |
+| ezekiel/the-river-of-life | Ezekiel wading into water up to his knees, then his waist. |
+| ecclesiastes/futility-of-futilities | An old teacher speaks to a small gathering in a courtyard in Jerusalem. |
+| ecclesiastes/one-fate-for-all | A good man and a wicked man walking the same road to the same gate. |

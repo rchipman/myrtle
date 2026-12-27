@@ -9,20 +9,33 @@ import path from "node:path";
 import sharp from "sharp";
 
 const FETCH_WIDTH = 1920;
+/** The standard widths under it that still make a sharp page picture. */
+const SMALLER_WIDTHS = [1280, 960];
 const AGENT =
   "myrtle-art-fetch/1.0 (public-domain and CC art for a Bible study app)";
 
 export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** The Commons thumbnail URL for a file, at FETCH_WIDTH or its own width. */
+/**
+ * The Commons thumbnail URL for a file, at the widest standard width it has.
+ * Its original only when it is too small for one: Commons throttles those.
+ */
 export async function thumbUrl(file: string) {
+  const info = await imageInfo(file, FETCH_WIDTH);
+  if (info.width > FETCH_WIDTH && info.thumburl) return info.thumburl;
+  const smaller = SMALLER_WIDTHS.find((w) => w < info.width);
+  if (!smaller) return info.url;
+  return (await imageInfo(file, smaller)).thumburl ?? info.url;
+}
+
+async function imageInfo(file: string, width: number) {
   const api = new URL("https://commons.wikimedia.org/w/api.php");
   api.search = new URLSearchParams({
     action: "query",
     titles: file,
     prop: "imageinfo",
     iiprop: "url|size",
-    iiurlwidth: String(FETCH_WIDTH),
+    iiurlwidth: String(width),
     format: "json",
   }).toString();
   type Info = {
@@ -46,7 +59,7 @@ export async function thumbUrl(file: string) {
   }
   const info = Object.values(json.query.pages)[0]?.imageinfo?.[0];
   if (!info) throw new Error(`${file}: not on Commons`);
-  return info.width > FETCH_WIDTH && info.thumburl ? info.thumburl : info.url;
+  return info;
 }
 
 export async function download(url: string): Promise<Buffer> {
