@@ -1571,3 +1571,13 @@ The next slots are filled last: their decks feed narrated paths, and any picture
 | 1-thessalonians/timothys-good-news | Paul alone in Athens among the temples of the Acropolis (1Thess 3:1). |
 | 1-thessalonians/timothys-good-news | Timothy arriving dusty from the road to find Paul at work in Corinth (1Thess 3:6). |
 | james/the-prayer-of-a-righteous-man | Elijah prays, and the heavens give rain (James 5:17-18). |
+
+## Chapter panels in the Gospels and letters (placeholder-fill-nt, 2026-12-27)
+
+Matthew, Mark, Luke, John, Romans, 1 and 2 Corinthians, Galatians and Revelation: 69 empty chapters now have a picture, and one had none that fit.
+
+Held back, 44 chapters: Matt 4, 5, 12, 13, 14, 16, 18, 20, 25, 27, 28; Mark 1, 8, 9, 11, 12, 14, 16; Luke 5, 10, 12, 15, 16, 18, 22, 23; John 3, 4, 6, 11, 12, 13, 18, 19, 20, 21; Rom 1, 3, 4, 16; 1 Cor 5, 10; 2 Cor 5, 9. Each has a picture picked, but it would change the pictures of a narrated path (abraham, easter-week, elijah, how-we-got-the-bible, jerusalem, jesus-in-the-old-testament, pauls-journeys, peter, the-exodus, the-jordan, the-parables, whole-story, women-of-the-bible), by adding one with no written or voiced part or by moving a Go further picture onto a slide. The picks, each with the stops it would change, are in the data root's sweep/image-placeholder-sweep/picks/nt-held.json. They ship when those paths are next narrated.
+
+| Chapter | Brief |
+| --- | --- |
+| Rom 5 | Two trees on a hillside at daybreak, one bare among thorns and one in full leaf, a man on the path between them looking toward the green one (5:12-21) |
