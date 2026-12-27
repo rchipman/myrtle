@@ -137,6 +137,27 @@ def align(mp3: str, text: str, lead: str = ""):
     return [[a, b, s, e] for (a, b, _), (s, e) in zip(words, times)]
 
 
+def fit_words(timed, length_ms: int):
+    """No word runs into the silent pad, and every word keeps a time of its
+    own: fitWords in narration-clip.mjs, the same rule."""
+    last = length_ms - PAD_MS
+    late = next((i for i, t in enumerate(timed) if t[2] >= last), len(timed))
+    for t in timed[:late]:
+        t[3] = min(t[3], last)
+    n = len(timed) - late
+    if n:
+        prev = timed[late - 1] if late else None
+        start = max(
+            prev[2] + 1 if prev else 0,
+            min(prev[3] if prev else 0, last - 250 * n),
+        )
+        step = max(1, (last - start) / n)
+        for i, t in enumerate(timed[late:]):
+            t[2] = round(start + i * step)
+            t[3] = round(start + (i + 1) * step)
+    return timed
+
+
 plain = None
 
 
@@ -298,11 +319,7 @@ def main():
         ms = duration_ms(mp3)
         if v["ms"] != ms:
             v["ms"], changed = ms, True
-        # the aligner can put the last word's end in the silent pad
-        end = ms - PAD_MS
-        out[k] = [
-            [a, b, min(s, end), min(e, end)] for a, b, s, e in align(mp3, v["text"])
-        ]
+        out[k] = fit_words(align(mp3, v["text"]), ms)
         if heard_lead(mp3, v["text"]):
             still.append(k)
         if i % 50 == 0:
