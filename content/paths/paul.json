@@ -1,0 +1,1050 @@
+{
+  "id": "paul",
+  "title": "Paul",
+  "summary": "Ten stops with the man inside the letters: what he had done, what he couldn't shake, and the people he grieved for.",
+  "kind": "entity",
+  "follows": "person",
+  "structure": {
+    "name": "Strength in weakness",
+    "why": "Paul is first the persecutor who is turned around, then the apostle under strain, then the prisoner. Again and again he meets something his own strength can't fix, and he writes about it openly."
+  },
+  "lesson": "Paul tells what most people would leave out: the believers he hunted, the basket, a fight with Peter, a letter he regretted for a while, and a thorn he begged to lose. He grieves for his own people and puts his name to another man's debt. He doesn't tell these things to be pitied. He had been told that God's power is perfected in weakness, and he lets his own weakness show it.",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "the-coats-at-his-feet",
+      "title": "The coats at his feet",
+      "era": "early-church",
+      "when": "About AD 33 to 36",
+      "recap": "A crowd drags Stephen, a follower of Jesus, out of Jerusalem and stones him. The witnesses leave their coats with a young man named Saul. Acts never says he threw a stone. It says he was there, “giving approval to Stephen’s death.” Then he goes from house to house, dragging men and women off to prison. Years later, as Paul, he tells this against himself. In Acts he remembers “watching over the garments.” To Corinth he writes that he is “unworthy to be called an apostle.”",
+      "world": "Why the coats? In the law of Moses, when someone was put to death, the witnesses had to throw the first stones. They laid their coats aside, and Saul watched over them. He and Stephen and the council were all Jews, so this was a fight inside one people. Acts tells what happened that day. Most of what follows comes from Paul's own letters, where he speaks for himself about what he was ashamed of, what frightened him, and the people he couldn't stop worrying about.",
+      "ideas": ["stephen-full-of-grace"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Acts 7:58",
+        "caption": "Jerusalem. Stephen was dragged out of the city, and the coats were left with Saul."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "stephen"
+      },
+      "quizzes": ["stephen-full-of-grace-quiz"],
+      "reflect": "Saul stood by and approved. When have you gone along with something just by standing near it?",
+      "bridge": {
+        "after": "Saul sets out for Damascus to arrest more believers. He'll leave that city as the one being hunted."
+      },
+      "stamp": {
+        "place": "THE COATS"
+      },
+      "claims": [
+        {
+          "text": "Stephen is stoned outside Jerusalem while the witnesses lay their garments at the feet of a young man named Saul.",
+          "certainty": "scripture",
+          "refs": ["Acts 7:58-60"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul approves of Stephen's death and goes from house to house, putting men and women in prison.",
+          "certainty": "scripture",
+          "refs": ["Acts 8:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul later recalls watching over the garments of those who killed Stephen, and calls himself unworthy to be called an apostle because he persecuted the church.",
+          "certainty": "scripture",
+          "refs": ["Acts 22:20", "1Cor 15:9"],
+          "section": "recap"
+        },
+        {
+          "text": "Acts says that Saul was also called Paul.",
+          "certainty": "scripture",
+          "refs": ["Acts 13:9"],
+          "section": "recap"
+        },
+        {
+          "text": "The law of Moses says the witnesses must be the first to act when someone is put to death.",
+          "certainty": "scripture",
+          "refs": ["Deut 17:5", "Deut 17:7"],
+          "section": "world"
+        },
+        {
+          "text": "Stephen calls the council his brothers and Abraham their father, and Paul says he is a Jew.",
+          "certainty": "scripture",
+          "refs": ["Acts 7:2", "Acts 22:3"],
+          "section": "world"
+        },
+        {
+          "text": "Saul goes to Damascus to arrest believers and later escapes the city by night.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:1-2", "Acts 9:23-25"],
+          "section": "bridge"
+        },
+        {
+          "text": "Stephen's death is usually dated to about AD 33 to 36.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-saint-stephen"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "down-the-wall-in-a-basket",
+      "title": "Down the wall in a basket",
+      "era": "early-church",
+      "when": "Before AD 40",
+      "recap": "On the road to Damascus, Saul meets the risen Jesus, and it turns his life around. Soon he is in the city's synagogues saying that Jesus is the Son of God. In time the hunter is hunted. One night his friends let him down the city wall in a basket. Years later, others are boasting about themselves to the church in Corinth. Paul answers, “I will boast of the things that show my weakness.” Then he tells them about the basket.",
+      "world": "The escape is told twice, and the two tellings differ. Acts says that some Jews of the city plotted against Saul and watched the gates. Paul says it was the governor under King Aretas who wanted him. Aretas was king of the Nabataeans, whose capital was Petra. Whether he held Damascus itself, or only had an officer over the Nabataeans living there, is debated. Paul also says he spent time in Arabia in these years, which Acts doesn't mention.",
+      "ideas": ["a-basket-over-the-wall"],
+      "seeIt": {
+        "place": "damascus",
+        "ref": "2Cor 11:32-33",
+        "caption": "Damascus. Paul left through a window in its wall, at night."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "aretas"
+      },
+      "quizzes": ["a-basket-over-the-wall-quiz"],
+      "reflect": "Paul told a story that made him look small. Which story about yourself do you usually leave out?",
+      "bridge": {
+        "before": "Saul leaves Jerusalem with letters giving him the right to make arrests. He never gets to use them in Damascus.",
+        "after": "In Jerusalem the believers were afraid of him, until Barnabas spoke up for him. Years on, Paul will stand up to Peter, and Barnabas will take the other side."
+      },
+      "stamp": {
+        "place": "THE WALL"
+      },
+      "claims": [
+        {
+          "text": "Saul meets the risen Jesus on the road to Damascus and soon proclaims him in the synagogues as the Son of God.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:3-6", "Acts 9:20"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul boasts of the things that show his weakness and tells of being lowered in a basket through a window in the wall.",
+          "certainty": "scripture",
+          "refs": ["2Cor 11:30-33"],
+          "section": "recap"
+        },
+        {
+          "text": "His disciples lower him in a basket at night.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:25"],
+          "section": "recap"
+        },
+        {
+          "text": "Acts says the Jews of Damascus plotted to kill Saul and watched the gates; Paul says the governor under King Aretas secured the city to arrest him.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:23-24", "2Cor 11:32"],
+          "section": "world"
+        },
+        {
+          "text": "Paul says he went into Arabia and later returned to Damascus.",
+          "certainty": "scripture",
+          "refs": ["Gal 1:17"],
+          "section": "world"
+        },
+        {
+          "text": "Saul carries letters from the high priest so that he can bring believers from Damascus to Jerusalem as prisoners.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:1-2"],
+          "section": "bridge"
+        },
+        {
+          "text": "The disciples in Jerusalem are afraid of Saul until Barnabas brings him to the apostles.",
+          "certainty": "scripture",
+          "refs": ["Acts 9:26-27"],
+          "section": "bridge"
+        },
+        {
+          "text": "Aretas IV died in AD 40, so the escape from his officer came before then.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-aretas-iv"],
+          "section": "when"
+        },
+        {
+          "text": "Aretas IV ruled the Nabataeans from about 9 BC to AD 40, with his capital at Petra.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-aretas-iv", "wikipedia-nabataean-kingdom"],
+          "section": "world"
+        },
+        {
+          "text": "How Aretas's officer came to hold power in Damascus is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-aretas-iv"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Aretas held the city",
+              "text": "Several historians propose that Aretas controlled Damascus for a short time, so his governor ran the city.",
+              "sources": ["wikipedia-aretas-iv"]
+            },
+            {
+              "label": "An officer over the Nabataeans in town",
+              "text": "Others think the officer led the Nabataean community living in Damascus, not the whole city.",
+              "sources": ["wikipedia-aretas-iv"]
+            }
+          ]
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-table-at-antioch",
+      "title": "The table at Antioch",
+      "era": "early-church",
+      "when": "About AD 48 to 50",
+      "recap": "In the church at Antioch, Jews and Gentiles eat together. Peter comes to visit and eats with everyone. Then some men arrive from James, and Peter, afraid of trouble from their side, begins to eat apart. Others follow him, “even Barnabas.” So Paul opposes Peter to his face, in front of them all. If Peter can live like a Gentile, he asks, why press Gentiles to live like Jews? This is Paul's side of the story. He never says what Peter answered.",
+      "world": "Many found that table hard to share. In Acts, Peter tells a Roman officer that Jews weren't supposed to visit Gentiles, and he is criticized in Jerusalem for eating with them. The question was whether Gentiles who followed Jesus also had to live as Jews. Paul thought Peter's empty seat said yes. Whether Peter took the rebuke or Paul lost the argument is debated. Some early Christian writers were so troubled by it that they said the two apostles had staged it.",
+      "ideas": ["to-his-face"],
+      "seeIt": {
+        "place": "antioch",
+        "ref": "Gal 2:11",
+        "caption": "Antioch, a great city on the Orontes, in what is now Turkey. Its church had Jews and Gentiles at one table."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "jews-and-gentiles"
+      },
+      "quizzes": ["to-his-face-quiz"],
+      "reflect": "Paul said it in front of everyone. When does a hard word need to be said in the open, and when is it better said alone?",
+      "bridge": {
+        "before": "So far Paul's trouble has come from people who opposed the believers. This time it comes from inside the church.",
+        "after": "Paul wouldn't bend at that table. A few years later he tells another church how far he is willing to bend, and why."
+      },
+      "stamp": {
+        "place": "THE TABLE"
+      },
+      "claims": [
+        {
+          "text": "Peter ate with Gentiles at Antioch, then drew back when men came from James, for fear of those in the circumcision group, and Barnabas and others followed.",
+          "certainty": "scripture",
+          "refs": ["Gal 2:12-13"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul opposed Peter to his face and asked how he could compel Gentiles to live like Jews.",
+          "certainty": "scripture",
+          "refs": ["Gal 2:11", "Gal 2:14"],
+          "section": "recap"
+        },
+        {
+          "text": "Peter tells Cornelius it is unlawful for a Jew to visit a foreigner, and is criticized in Jerusalem for eating with uncircumcised men.",
+          "certainty": "scripture",
+          "refs": ["Acts 10:28", "Acts 11:2-3"],
+          "section": "world"
+        },
+        {
+          "text": "When Peter and Paul clashed at Antioch is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-incident-at-antioch", "ellicott-galatians-2"],
+          "section": "when",
+          "positions": [
+            {
+              "label": "After the council",
+              "text": "Many place it after the meeting in Jerusalem of about AD 48 to 50, the order in which Galatians tells it.",
+              "sources": [
+                "ellicott-galatians-2",
+                "wikipedia-council-of-jerusalem"
+              ]
+            },
+            {
+              "label": "Before the council",
+              "text": "Others place it before the council of Acts 15, where Peter speaks up for the Gentiles.",
+              "sources": ["wikipedia-incident-at-antioch"]
+            }
+          ]
+        },
+        {
+          "text": "Who won the argument at Antioch is debated.",
+          "certainty": "debated",
+          "sources": [
+            "marina-peter-paul-who-won",
+            "barnes-galatians-2",
+            "wikipedia-incident-at-antioch"
+          ],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Peter accepted it",
+              "text": "Some think Peter took the rebuke. Later church tradition says he and Paul taught together in Rome.",
+              "sources": ["barnes-galatians-2", "wikipedia-incident-at-antioch"]
+            },
+            {
+              "label": "Paul lost",
+              "text": "Others think the church at Antioch sided with Peter and Barnabas, and Paul soon went his own way.",
+              "sources": [
+                "marina-peter-paul-who-won",
+                "wikipedia-incident-at-antioch"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Early church writers disagreed about whether the clash was real.",
+          "certainty": "debated",
+          "sources": [
+            "chrysostom-commentary-galatians-2",
+            "augustine-letter-40",
+            "myers-jerome-augustine-antioch"
+          ],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Staged",
+              "text": "John Chrysostom and Jerome suggested that Peter and Paul acted out the quarrel to teach the church.",
+              "sources": [
+                "chrysostom-commentary-galatians-2",
+                "myers-jerome-augustine-antioch"
+              ]
+            },
+            {
+              "label": "Real",
+              "text": "Augustine argued with Jerome that if it was staged, Paul's own account would not be true.",
+              "sources": [
+                "augustine-letter-40",
+                "myers-jerome-augustine-antioch"
+              ]
+            }
+          ]
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "all-things-to-all-people",
+      "title": "All things to all people",
+      "era": "early-church",
+      "when": "About AD 53 to 57",
+      "recap": "Paul tells the church in Corinth about a right he won't use. Churches support other apostles, but he works for his keep so that nothing gets in the way of the message. With Jews he lives like a Jew, and with those outside the law like one outside it. With the weak he becomes weak. “I have become all things to all people,” he says, “so that by all possible means I might save some.” He trains like an athlete, he says, so that he won't be disqualified himself.",
+      "world": "His readers knew about runners. The Isthmian Games were held near Corinth every two years, and winners were crowned with a wreath of celery or pine. Paul's line about all things can make him sound like a man with no center, so he names his limits as he goes. He isn't outside God's law, he says, but “under the law of Christ.” He gives way on his own comforts and his own rights. At Antioch, where other people's place at the table was at stake, he didn't give way.",
+      "ideas": ["run-to-win"],
+      "seeIt": {
+        "place": "corinth",
+        "ref": "1Cor 9:24",
+        "caption": "Corinth, near the narrow neck of land where the Isthmian Games were held."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "a-crown-of-celery"
+      },
+      "quizzes": ["run-to-win-quiz"],
+      "reflect": "Where do you change to fit the people you're with? What would you keep, even if it cost you a place among them?",
+      "bridge": {
+        "before": "Here Paul can sound like a different man, until you see what he bends and what he doesn't.",
+        "after": "Paul would do almost anything for the people in Corinth. Before long, things between them turn painful."
+      },
+      "stamp": {
+        "place": "THE RACE"
+      },
+      "claims": [
+        {
+          "text": "Paul has a right to support from the churches but does not use it, so as not to hinder the gospel.",
+          "certainty": "scripture",
+          "refs": ["1Cor 9:4-6", "1Cor 9:12"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul becomes like a Jew to Jews, like one without the law to those without it, and weak to the weak, to save some.",
+          "certainty": "scripture",
+          "refs": ["1Cor 9:20-22"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul trains like an athlete so that he will not be disqualified himself.",
+          "certainty": "scripture",
+          "refs": ["1Cor 9:24-27"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul worked at Corinth as a tentmaker.",
+          "certainty": "scripture",
+          "refs": ["Acts 18:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul says he is not outside the law of God but under the law of Christ.",
+          "certainty": "scripture",
+          "refs": ["1Cor 9:21"],
+          "section": "world"
+        },
+        {
+          "text": "Paul later writes to Corinth of a painful visit and a letter written in tears.",
+          "certainty": "scripture",
+          "refs": ["2Cor 2:1-4"],
+          "section": "bridge"
+        },
+        {
+          "text": "Paul wrote 1 Corinthians from Ephesus, where he stayed from roughly AD 53 to 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+          "section": "when"
+        },
+        {
+          "text": "The Isthmian Games were held near Corinth every two years, and winners were crowned with celery or pine.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-isthmian-games"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-letter-that-hurt",
+      "title": "A letter that hurt",
+      "era": "early-church",
+      "when": "About AD 55 to 57",
+      "recap": "Something has gone badly between Paul and the church in Corinth. He won't make another painful visit, so he writes to them “through many tears.” Then he has to wait. At Troas he can't find Titus and is too uneasy to stay, though there is work for him there. In Macedonia it's no better: “conflicts on the outside, fears within.” At last Titus comes with good news. The Corinthians were sorry, and they long to see Paul. He admits that for a while he regretted the letter.",
+      "world": "Most people had no postal service. Rome's couriers were for government use, so a letter went with someone you knew, and the answer came back the same way. That's why so much hangs on finding Titus. Paul doesn't say what the quarrel was about, only that someone had caused grief and that the church should now forgive him. What became of the letter is debated. It may be lost. Or part of it may survive in the sharp last chapters of 2 Corinthians.",
+      "ideas": ["godly-sorrow"],
+      "seeIt": {
+        "place": "macedonia",
+        "ref": "2Cor 7:5-6",
+        "caption": "Macedonia, the Roman province in northern Greece where Titus caught up with Paul."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "titus"
+      },
+      "quizzes": ["godly-sorrow-quiz"],
+      "reflect": "Have you ever sent hard words and then wished you could take them back? What came of them?",
+      "bridge": {
+        "before": "The man who could be all things to all people has hurt the people he meant to help.",
+        "after": "Peace is made, but Paul has something harder to tell them: a prayer that wasn't answered the way he hoped."
+      },
+      "stamp": {
+        "place": "THE LETTER"
+      },
+      "claims": [
+        {
+          "text": "Paul decided not to make another painful visit and wrote to Corinth through many tears.",
+          "certainty": "scripture",
+          "refs": ["2Cor 2:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "At Troas a door stood open for Paul, but he had no peace because Titus was not there, and he went on to Macedonia.",
+          "certainty": "scripture",
+          "refs": ["2Cor 2:12-13"],
+          "section": "recap"
+        },
+        {
+          "text": "Titus arrived with news of the Corinthians' longing and sorrow, and Paul said he had regretted the letter for a time.",
+          "certainty": "scripture",
+          "refs": ["2Cor 7:5-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Someone in Corinth had caused grief, and Paul asks the church to forgive and comfort him.",
+          "certainty": "scripture",
+          "refs": ["2Cor 2:5-8"],
+          "section": "world"
+        },
+        {
+          "text": "Paul asked three times for his thorn to be taken away.",
+          "certainty": "scripture",
+          "refs": ["2Cor 12:8"],
+          "section": "bridge"
+        },
+        {
+          "text": "2 Corinthians is usually dated after Paul left Ephesus for Macedonia. He was in Ephesus from roughly AD 53 to 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+          "section": "when"
+        },
+        {
+          "text": "The Roman state courier service was for government use, so most people sent letters with slaves or friends.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-cursus-publicus"],
+          "section": "world"
+        },
+        {
+          "text": "What became of Paul's tearful letter is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "It is lost",
+              "text": "The letter was written between 1 and 2 Corinthians and has not survived.",
+              "sources": ["wikipedia-second-epistle-to-the-corinthians"]
+            },
+            {
+              "label": "Part of it survives",
+              "text": "The change of tone in 2 Corinthians 10 to 13 leads many to think those chapters belonged to it.",
+              "sources": ["wikipedia-second-epistle-to-the-corinthians"]
+            }
+          ]
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-letters.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Paul speaking a letter aloud while a helper writes it down.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "a-thorn-that-stayed",
+      "title": "A thorn that stayed",
+      "era": "early-church",
+      "when": "About AD 55 to 57",
+      "recap": "Rival teachers have impressed the church in Corinth, and Paul feels pushed to list his own credentials. He tells of a man who was caught up to Paradise fourteen years before, and it soon becomes plain that he means himself. But he won't lean on it. To keep him from pride, he says, he was given “a thorn in my flesh.” Three times he begged the Lord to take it away. He was told, “My grace is sufficient for you, for My power is perfected in weakness.” The thorn stayed.",
+      "world": "Paul never says what the thorn was, and readers have been guessing ever since. John Chrysostom, a preacher of the 300s, thought it meant the people who opposed Paul. Others think of an illness, or of eye trouble. Paul tells the Galatians that he was ill when he first came to them, and that they would have torn out their own eyes for him. Many now say we can't know. His rivals pointed to a weakness too: his letters were strong, they said, but in person he was unimpressive.",
+      "ideas": ["my-grace-is-sufficient"],
+      "seeIt": {
+        "place": "galatia",
+        "ref": "Gal 4:13",
+        "caption": "Galatia, in what is now Turkey. Paul says that illness first led him to preach there."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "grace"
+      },
+      "quizzes": ["my-grace-is-sufficient-quiz"],
+      "reflect": "Is there something you've asked to have taken away that is still there? What has helped you live with it?",
+      "bridge": {
+        "before": "Paul has just told Corinth about the fears he felt. Now he tells them about something he couldn't pray away.",
+        "after": "The thorn was in his own flesh. In his letter to Rome, Paul names a grief for other people, and he says it never stops."
+      },
+      "stamp": {
+        "place": "THE THORN"
+      },
+      "claims": [
+        {
+          "text": "Paul tells of a man caught up to Paradise fourteen years before.",
+          "certainty": "scripture",
+          "refs": ["2Cor 12:1-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul was given a thorn in the flesh, asked three times for it to leave, and was told that God's grace was enough.",
+          "certainty": "scripture",
+          "refs": ["2Cor 12:7-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul compares himself with those he calls super-apostles and says the Corinthians drove him to boast.",
+          "certainty": "scripture",
+          "refs": ["2Cor 11:5", "2Cor 12:11"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul first preached in Galatia because of an illness, and says the Galatians would have torn out their eyes for him.",
+          "certainty": "scripture",
+          "refs": ["Gal 4:13-15"],
+          "section": "world"
+        },
+        {
+          "text": "Some said that Paul's letters were forceful but that in person he was unimpressive.",
+          "certainty": "scripture",
+          "refs": ["2Cor 10:10"],
+          "section": "world"
+        },
+        {
+          "text": "Paul first preached to the Galatians because of an illness.",
+          "certainty": "scripture",
+          "refs": ["Gal 4:13"],
+          "section": "seeIt"
+        },
+        {
+          "text": "In Romans, Paul writes of deep sorrow and unceasing anguish.",
+          "certainty": "scripture",
+          "refs": ["Rom 9:2"],
+          "section": "bridge"
+        },
+        {
+          "text": "2 Corinthians is usually dated after Paul left Ephesus for Macedonia. He was in Ephesus from roughly AD 53 to 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-epistle-to-the-corinthians"],
+          "section": "when"
+        },
+        {
+          "text": "John Chrysostom, born about 347 and died in 407, was known for his preaching.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-john-chrysostom"],
+          "section": "world"
+        },
+        {
+          "text": "Paul writes of a man caught up to Paradise, then says the thorn was given to keep him from becoming conceited over the revelations.",
+          "certainty": "scripture",
+          "refs": ["2Cor 12:2-7"],
+          "section": "recap"
+        },
+        {
+          "text": "What Paul's thorn in the flesh was is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-thorn-in-the-flesh",
+            "chrysostom-homily-26-2-corinthians"
+          ],
+          "section": "world",
+          "positions": [
+            {
+              "label": "His opponents",
+              "text": "John Chrysostom thought it meant the people who fought Paul's work.",
+              "sources": ["chrysostom-homily-26-2-corinthians"]
+            },
+            {
+              "label": "Illness or poor eyesight",
+              "text": "Others think of a physical ailment. Some suggest poor eyesight, pointing to Galatians.",
+              "sources": [
+                "wikipedia-thorn-in-the-flesh",
+                "wikipedia-epistle-to-the-galatians"
+              ]
+            },
+            {
+              "label": "It cannot be known",
+              "text": "Many modern scholars say that Paul does not tell us enough to decide.",
+              "sources": ["wikipedia-thorn-in-the-flesh"]
+            }
+          ]
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "grief-for-his-own-people",
+      "title": "Grief for his own people",
+      "era": "early-church",
+      "when": "About AD 55 to 57",
+      "recap": "Paul's letter to Rome has just reached a height: nothing in all creation can separate us from the love of God. Then, without a pause, he writes, “I have deep sorrow and unceasing anguish in my heart.” Many of his own people, the people of Israel, don't believe that Jesus is the Messiah. For their sake he could wish himself “cursed and cut off from Christ.” Then he lists what is theirs: the covenants, the law, the worship, the promises and the Messiah's own family line.",
+      "world": "Paul writes about Israel as one of its own. “My own flesh and blood,” he calls them. Two chapters later he asks whether God has rejected his people, and answers, “Certainly not! I am an Israelite myself.” For many centuries Christians taught that the church had taken Israel's place, and often said the idea came from Paul. Some churches have since rejected it. In 1965 the Catholic Church, citing this passage, said that Jews should not be presented as rejected or accursed by God.",
+      "ideas": ["paul-grieves"],
+      "seeIt": {
+        "place": "rome",
+        "ref": "Rom 9:1-3",
+        "caption": "Rome. Paul had not yet been there when he wrote to its believers about his grief."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "covenant"
+      },
+      "quizzes": ["paul-grieves-quiz"],
+      "reflect": "Who are the people you'd call your own? What do you carry for them?",
+      "bridge": {
+        "before": "Paul is planning to visit Rome at last. Before he comes, he tells its believers what weighs on him.",
+        "after": "Paul could wish himself cut off for the sake of his people. In a much smaller letter, he offers to pay for one man."
+      },
+      "stamp": {
+        "place": "HIS PEOPLE"
+      },
+      "claims": [
+        {
+          "text": "Paul says nothing in all creation can separate us from the love of God, then writes of his sorrow and anguish.",
+          "certainty": "scripture",
+          "refs": ["Rom 8:38-39", "Rom 9:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul could wish himself cursed and cut off from Christ for the sake of the people of Israel, and lists what is theirs.",
+          "certainty": "scripture",
+          "refs": ["Rom 9:3-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul prays for the salvation of the Israelites.",
+          "certainty": "scripture",
+          "refs": ["Rom 10:1"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul asks whether God rejected his people and answers, certainly not.",
+          "certainty": "scripture",
+          "refs": ["Rom 11:1"],
+          "section": "world"
+        },
+        {
+          "text": "Paul writes that he has longed for many years to visit Rome.",
+          "certainty": "scripture",
+          "refs": ["Rom 15:22-24"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Paul plans to see the believers in Rome on his way to Spain.",
+          "certainty": "scripture",
+          "refs": ["Rom 15:23-24"],
+          "section": "bridge"
+        },
+        {
+          "text": "Paul offers to pay whatever Onesimus owes Philemon.",
+          "certainty": "scripture",
+          "refs": ["Phlm 1:18-19"],
+          "section": "bridge"
+        },
+        {
+          "text": "Romans is usually dated to late AD 55 to early 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-epistle-to-the-romans"],
+          "section": "when"
+        },
+        {
+          "text": "Christian teaching long held that the church had replaced Israel, often tracing the idea to Paul, and some churches have rejected it since the Holocaust.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-supersessionism"],
+          "section": "world"
+        },
+        {
+          "text": "The declaration Nostra aetate (1965) cites Romans 9:4-5 and says the Jews should not be presented as rejected or accursed by God.",
+          "certainty": "consensus",
+          "sources": ["nostra-aetate"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-debt-in-his-own-hand",
+      "title": "A debt in his own hand",
+      "era": "early-church",
+      "when": "The 50s or early 60s AD",
+      "recap": "Paul has been arrested, and he writes from prison to a friend. Onesimus came to faith while he was with Paul. Now Paul is sending him back to Philemon, though he calls him “my very heart.” He could give an order, he says, but he would rather ask. Take him back, “no longer as a slave, but better than a slave, as a beloved brother.” If he owes you anything, “charge it to my account.” Then Paul takes the pen himself and promises to repay it.",
+      "world": "Slavery was part of everyday life in the Roman world, and the law gave an owner almost unlimited power to punish a slave who ran away. Many readers think Onesimus had run away, but the letter doesn't say so. Paul doesn't call slavery wrong here, and he doesn't plainly ask for Onesimus to be freed. In later centuries both those who defended slavery and those who fought it quoted this letter. The Bible doesn't tell us what Philemon did.",
+      "ideas": ["charge-it-to-me"],
+      "seeIt": {
+        "place": "colossae",
+        "ref": "Col 4:9",
+        "caption": "Colossae, in what is now Turkey. Colossians calls Onesimus “one of you.”"
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "onesimus"
+      },
+      "quizzes": ["charge-it-to-me-quiz"],
+      "reflect": "Paul asked when he could have ordered, and he offered to pay. Who could you speak up for, and what might it cost you?",
+      "bridge": {
+        "before": "The letter to Rome went to a church Paul had never visited. This one goes to a friend, and it's only twenty-five verses long.",
+        "after": "In this letter Paul writes from prison for someone else. In another, he tells some old friends what prison is like for him."
+      },
+      "stamp": {
+        "place": "MY ACCOUNT"
+      },
+      "claims": [
+        {
+          "text": "Philemon is a letter of twenty-five verses.",
+          "certainty": "scripture",
+          "refs": ["Phlm 1:1-25"],
+          "section": "bridge"
+        },
+        {
+          "text": "Paul is arrested in Jerusalem and held in chains.",
+          "certainty": "scripture",
+          "refs": ["Acts 21:33"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul the prisoner appeals for Onesimus, who became his child in the faith while he was in chains, and calls him his very heart.",
+          "certainty": "scripture",
+          "refs": ["Phlm 1:9-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul asks Philemon to receive Onesimus no longer as a slave but as a beloved brother.",
+          "certainty": "scripture",
+          "refs": ["Phlm 1:15-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul offers to pay whatever Onesimus owes and writes the promise with his own hand.",
+          "certainty": "scripture",
+          "refs": ["Phlm 1:18-19"],
+          "section": "recap"
+        },
+        {
+          "text": "Colossians calls Onesimus one of the Colossians.",
+          "certainty": "scripture",
+          "refs": ["Col 4:9"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Paul writes to the Philippians in chains and thanks them for sharing in his trouble from the early days.",
+          "certainty": "scripture",
+          "refs": ["Phil 1:13", "Phil 4:14-15"],
+          "section": "bridge"
+        },
+        {
+          "text": "Where and when Paul wrote to Philemon is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-epistle-to-philemon"],
+          "section": "when",
+          "positions": [
+            {
+              "label": "Caesarea, about 57",
+              "text": "An earlier date places the letter in Paul's time in custody at Caesarea.",
+              "sources": ["wikipedia-epistle-to-philemon"]
+            },
+            {
+              "label": "Rome, about 62",
+              "text": "A later date places it in Paul's imprisonment in Rome.",
+              "sources": ["wikipedia-epistle-to-philemon"]
+            }
+          ]
+        },
+        {
+          "text": "Roman law gave the owner of a runaway slave nearly unlimited power to punish.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-epistle-to-philemon"],
+          "section": "world"
+        },
+        {
+          "text": "Why Onesimus was with Paul is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-epistle-to-philemon",
+            "tolmie-amicus-domini-litnet"
+          ],
+          "section": "world",
+          "positions": [
+            {
+              "label": "He had run away",
+              "text": "The most common reading is that Onesimus ran away from Philemon, perhaps after wronging him.",
+              "sources": ["wikipedia-epistle-to-philemon"]
+            },
+            {
+              "label": "He went to Paul for help",
+              "text": "Others think he went to his master's friend to ask him to settle a quarrel, which Roman lawyers did not count as running away.",
+              "sources": ["tolmie-amicus-domini-litnet"]
+            }
+          ]
+        },
+        {
+          "text": "Both defenders of slavery and abolitionists used the letter to Philemon.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-christian-views-on-slavery"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/letters-read-aloud.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of a letter being read aloud to a church that meets in a house.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "content-in-chains",
+      "title": "Content in chains",
+      "era": "early-church",
+      "when": "The 50s or early 60s AD",
+      "recap": "The church at Philippi has sent Paul a gift in prison, and he writes to thank them. He looks back at what he was once proud of: his family, his training, his zeal in “persecuting the church.” Next to knowing Christ, he counts it all as loss. He doesn't claim to have arrived. “I press on,” he says. And he has had to learn something: “to be content regardless of my circumstances.” He has gone hungry and he has had plenty, and Christ gives him strength for both.",
+      "world": "Paul isn't ashamed of being a Jew. He calls his upbringing gain before he calls it loss. The word he uses for “content” was one the Stoic philosophers prized. For them a wise person was complete in himself and needed nothing from outside. Paul uses their word, but his strength comes from Christ, and he is glad of his friends' help too. He mentions a palace guard, but which prison he was in is debated: Rome, Caesarea and Ephesus have all been suggested.",
+      "ideas": ["i-press-on", "i-have-learned-to-be-content"],
+      "seeIt": {
+        "place": "philippi",
+        "ref": "Phil 4:15-16",
+        "caption": "Philippi, a Roman colony in Macedonia. Its church sent Paul help again and again."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "epaphroditus"
+      },
+      "quizzes": ["i-press-on-quiz", "i-have-learned-to-be-content-quiz"],
+      "reflect": "You have probably known both plenty and going without. Which one taught you more?",
+      "bridge": {
+        "before": "Prison again. This time the letter is a thank-you note.",
+        "after": "Paul says he is forgetting what is behind. In two letters to Timothy that carry his name, the past comes back once more."
+      },
+      "stamp": {
+        "place": "THE CHAINS"
+      },
+      "claims": [
+        {
+          "text": "The Philippians sent Paul a gift by Epaphroditus while he was in chains.",
+          "certainty": "scripture",
+          "refs": ["Phil 1:13", "Phil 4:18"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul lists his birth, training and zeal, and counts them as loss compared to knowing Christ.",
+          "certainty": "scripture",
+          "refs": ["Phil 3:4-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul has not yet arrived but presses on.",
+          "certainty": "scripture",
+          "refs": ["Phil 3:12-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul has learned to be content in hunger and in plenty through Christ, who gives him strength.",
+          "certainty": "scripture",
+          "refs": ["Phil 4:11-13"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul says his chains have become known through the whole palace guard.",
+          "certainty": "scripture",
+          "refs": ["Phil 1:13"],
+          "section": "world"
+        },
+        {
+          "text": "Paul says the Philippians did well to share in his trouble.",
+          "certainty": "scripture",
+          "refs": ["Phil 4:14"],
+          "section": "world"
+        },
+        {
+          "text": "The Philippians helped Paul again and again, even while he was in Thessalonica.",
+          "certainty": "scripture",
+          "refs": ["Phil 4:15-16"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Where Paul was held when he wrote to Philippi is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-epistle-to-the-philippians"],
+          "section": "when",
+          "positions": [
+            {
+              "label": "Rome, about AD 62",
+              "text": "Rome is the most widely held answer, during the two years under guard at the end of Acts.",
+              "sources": ["wikipedia-epistle-to-the-philippians"]
+            },
+            {
+              "label": "Ephesus or Caesarea, in the 50s",
+              "text": "Others suggest Ephesus, about 52 to 55, or Caesarea, about 57 to 59.",
+              "sources": ["wikipedia-epistle-to-the-philippians"]
+            }
+          ]
+        },
+        {
+          "text": "The word autarkes means self-sufficient. The Stoics claimed it for their ideal wise man, and Seneca wrote that the wise man is self-sufficient.",
+          "certainty": "consensus",
+          "sources": [
+            "biblehub-strongs-842",
+            "ellicott-philippians-4",
+            "seneca-letter-9"
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/rome-at-last.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Paul in chains, a soldier seated beside him.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "mercy-for-the-worst",
+      "title": "Mercy for the worst",
+      "era": "early-church",
+      "when": "Paul's last years, or later",
+      "recap": "First Timothy goes back to the start. Paul was “a blasphemer, a persecutor, and a violent man,” it says, and he was shown mercy. “Christ Jesus came into the world to save sinners, of whom I am the worst.” Second Timothy sounds like a goodbye. His life is being poured out, and he has finished the race. He asks Timothy to come soon, and to bring the cloak he left at Troas. In this letter, the man who once watched over other people's coats asks for his own.",
+      "world": "Both letters say they are from Paul. Many scholars think a follower wrote them after his death, partly because their words and their picture of the church differ from his other letters. Others hold that Paul wrote them, or at least the second. Read either way, First Timothy holds Paul up as an example, so that others will believe there is mercy for them. The Bible doesn't tell how he died. An early Christian tradition says he was beheaded in Rome under Nero.",
+      "ideas": ["the-worst-of-sinners"],
+      "seeIt": {
+        "place": "troas",
+        "ref": "2Tim 4:13",
+        "caption": "Troas, on Turkey's northwest coast. The cloak was left here, in the port where Paul once looked for Titus."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "paul-asked-for-his-cloak-and-his-books"
+      },
+      "quizzes": ["the-worst-of-sinners-quiz"],
+      "reflect": "If someone wrote down one thing about how you've changed, what would you hope it said?",
+      "bridge": {
+        "before": "Timothy was a younger friend who had worked beside Paul for years.",
+        "after": "This Path began with coats at a young man's feet and ends with an old man's cloak. The first story could have been left out. It's told so that no one else need think they've gone too far."
+      },
+      "stamp": {
+        "place": "THE CLOAK"
+      },
+      "claims": [
+        {
+          "text": "The writer calls himself once a blasphemer, a persecutor and a violent man, the worst of sinners, who was shown mercy.",
+          "certainty": "scripture",
+          "refs": ["1Tim 1:13-16"],
+          "section": "recap"
+        },
+        {
+          "text": "In 2 Timothy, Paul is being poured out like a drink offering and has finished the race.",
+          "certainty": "scripture",
+          "refs": ["2Tim 4:6-8"],
+          "section": "recap"
+        },
+        {
+          "text": "He asks Timothy to come soon and to bring the cloak he left at Troas.",
+          "certainty": "scripture",
+          "refs": ["2Tim 4:9", "2Tim 4:13"],
+          "section": "recap"
+        },
+        {
+          "text": "Timothy served beside Paul like a child with his father.",
+          "certainty": "scripture",
+          "refs": ["Phil 2:22"],
+          "section": "bridge"
+        },
+        {
+          "text": "Christ showed Paul mercy as an example to those who would believe.",
+          "certainty": "scripture",
+          "refs": ["1Tim 1:16"],
+          "section": "bridge"
+        },
+        {
+          "text": "The witnesses at Stephen's stoning laid their garments at Saul's feet.",
+          "certainty": "scripture",
+          "refs": ["Acts 7:58"],
+          "section": "recap"
+        },
+        {
+          "text": "1 Timothy says Paul was shown mercy as an example for those who would believe.",
+          "certainty": "scripture",
+          "refs": ["1Tim 1:16"],
+          "section": "world"
+        },
+        {
+          "text": "Paul had once looked for Titus at Troas.",
+          "certainty": "scripture",
+          "refs": ["2Cor 2:12-13"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Who wrote 1 and 2 Timothy, and so when, is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-pastoral-epistles",
+            "wikipedia-first-epistle-to-timothy",
+            "wikipedia-second-epistle-to-timothy"
+          ],
+          "section": "when",
+          "positions": [
+            {
+              "label": "A follower, after Paul's death",
+              "text": "Many scholars think a follower wrote both letters in Paul's name, late in the first century or in the second.",
+              "sources": [
+                "wikipedia-pastoral-epistles",
+                "wikipedia-first-epistle-to-timothy"
+              ]
+            },
+            {
+              "label": "Paul himself",
+              "text": "Church tradition holds that Paul wrote both, and a number of scholars still defend this, above all for 2 Timothy.",
+              "sources": [
+                "wikipedia-first-epistle-to-timothy",
+                "wikipedia-second-epistle-to-timothy"
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Early Christian writers say that Paul was beheaded in Rome under Nero.",
+          "certainty": "tradition",
+          "sources": [
+            "wikipedia-paul-the-apostle",
+            "eusebius-church-history-2"
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "status": "draft"
+}

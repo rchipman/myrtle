@@ -456,6 +456,25 @@ const JESUS = [
   ]),
 ];
 
+const PAUL_THE_MAN = [
+  part("I", "The Persecutor", "Acts, 2 Corinthians", INK.red, [
+    ["the-coats-at-his-feet", "THE COATS", "About AD 33 to 36", "wisdom"],
+    ["down-the-wall-in-a-basket", "THE WALL", "Before AD 40", "arch"],
+  ]),
+  part("II", "Under Strain", "Galatians to Romans", INK.gold, [
+    ["the-table-at-antioch", "THE TABLE", "About AD 48 to 50", "lily"],
+    ["all-things-to-all-people", "THE RACE", "About AD 53 to 57", "helmet"],
+    ["a-letter-that-hurt", "THE LETTER", "About AD 55 to 57", "letter"],
+    ["a-thorn-that-stayed", "THE THORN", "The same letter", "flames"],
+    ["grief-for-his-own-people", "HIS PEOPLE", "About AD 55 to 57", "menorah"],
+  ]),
+  part("III", "The Prisoner", "Philemon to 2 Timothy", INK.violet, [
+    ["a-debt-in-his-own-hand", "MY ACCOUNT", "From prison", "songbook"],
+    ["content-in-chains", "THE CHAINS", "From prison", "keys"],
+    ["mercy-for-the-worst", "THE CLOAK", "The last letters", "sea"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -482,6 +501,7 @@ const BABYLON = [
 const PARTS: Record<string, Arc[]> = {
   babylon: reached(BABYLON, 0),
   jesus: reached(JESUS, 0),
+  paul: reached(PAUL_THE_MAN, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

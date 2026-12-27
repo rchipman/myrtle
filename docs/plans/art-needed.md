@@ -571,6 +571,13 @@ Wanted:
 | Jesus | five-loaves-and-who-stays | none fits; sketch a boy's basket of five loaves and two fish, a hillside of people beyond (John 6:9) |
 | Jesus | one-thing-i-know | none fits; sketch a man washing his eyes on the steps of the Pool of Siloam (John 9:7) |
 | Jesus | a-man-in-a-tree | none fits; sketch Zacchaeus in the sycamore over a crowded road (Luke 19:4) |
+| Paul | the-coats-at-his-feet | none fits; sketch a heap of coats at a young man's feet, his face turned toward a crowd we can't see (Acts 7:58) |
+| Paul | down-the-wall-in-a-basket | none fits; sketch a big basket on ropes against a dark city wall, hands at the window above (2 Cor 11:33) |
+| Paul | the-table-at-antioch | none fits; sketch a long shared table with one place pushed back and empty (Gal 2:12) |
+| Paul | all-things-to-all-people | none fits; sketch a runner on a dirt track, a leaf wreath waiting on a post (1 Cor 9:24-25) |
+| Paul | a-thorn-that-stayed | none fits; sketch a man kneeling alone at night, one hand open (2 Cor 12:8) |
+| Paul | grief-for-his-own-people | none fits; sketch a man at a dark window, an unfinished letter behind him (Rom 9:2) |
+| Paul | mercy-for-the-worst | none fits; sketch a folded travel cloak and scrolls on a shelf in a harbour town (2 Tim 4:13) |
 
 ## Key ideas still short of two pictures
 

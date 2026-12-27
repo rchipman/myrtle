@@ -51,6 +51,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   },
   babylon: ["daniel", "setting"], // A lion from Babylon's Processional Way
   jesus: ["matthew", "hero"], // Lorrain, The Sermon on the Mount
+  paul: ["2-timothy", "hero"], // Rembrandt, Saint Paul in Prison
   elijah: ["2-kings", "hero"], // Angeli, Elijah taken up in a chariot of fire
   jerusalem: ["zechariah", "setting"], // Lear, Jerusalem from the Mount of Olives
   joseph: {
