@@ -273,6 +273,21 @@ const EMBLEM: Record<string, ReactNode> = {
       <path d="M0 2 L3 5 L0 8 L-3 5 Z" opacity=".7" />
     </g>
   ),
+  // a lyre, the harp he played for Saul
+  david: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-9 13 C-18 2 -14 -11 -9 -20 M9 13 C18 2 14 -11 9 -20" />
+      <path d="M-13 -14 H13" />
+      <path d="M-9 13 Q0 21 9 13 Z" />
+      <path d="M-5 -14 V13 M0 -14 V13 M5 -14 V13" opacity=".7" />
+    </g>
+  ),
   // a flame, for the fire on Carmel and the chariot
   elijah: (
     <g

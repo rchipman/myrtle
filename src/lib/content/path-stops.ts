@@ -229,7 +229,7 @@ export function pathStops(pathId?: string): PathStop[] {
     )?.[1];
     const top = ranked[0]?.value ?? 1;
     const cloud = ranked
-      .filter(({ e }) => !shown || e.portrait !== shown)
+      .filter(({ e }) => !shown || usable(e.portrait)?.id !== shown)
       .map(({ e, key, value }): CloudItem => {
         const p = usable(e.portrait);
         return {

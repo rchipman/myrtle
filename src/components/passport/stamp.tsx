@@ -136,19 +136,23 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M36 57 q3 -4 6 0 q3 -4 6 0 q3 -4 6 0" />
     </>
   ),
-  // the Bread of the Presence: flat round loaves in two stacks on a table
+  // the Bread of the Presence: twelve flat loaves, two stacks of six (Lev 24:6)
   loaves: (paper) => (
     <>
       <path d="M6 44 H58 V49 H6 Z M13 49 V58 M51 49 V58" />
-      <ellipse cx="20" cy="40" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="44" cy="40" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="20" cy="34" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="44" cy="34" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="20" cy="28" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="44" cy="28" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="20" cy="22" rx="10" ry="3.6" fill={paper} />
-      <ellipse cx="44" cy="22" rx="10" ry="3.6" fill={paper} />
-      <path d="M17 21 h2 M22 22.5 h1.5 M41 21 h2 M46 22.5 h1.5" />
+      <ellipse cx="20" cy="41" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="44" cy="41" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="20" cy="36" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="44" cy="36" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="20" cy="31" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="44" cy="31" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="20" cy="26" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="44" cy="26" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="20" cy="21" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="44" cy="21" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="20" cy="16" rx="10" ry="3.2" fill={paper} />
+      <ellipse cx="44" cy="16" rx="10" ry="3.2" fill={paper} />
+      <path d="M17 15.5 h2 M22 16.5 h1.5 M41 15.5 h2 M46 16.5 h1.5" />
     </>
   ),
   // a jar tipped, its water running out
