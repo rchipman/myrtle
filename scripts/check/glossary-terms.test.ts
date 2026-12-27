@@ -25,6 +25,11 @@ describe("namesIn", () => {
       "Judah ha-Nasi",
     ]);
   });
+  it("reads a word after a closing quote as a sentence opener", () => {
+    expect(names("he said “build it.” Then he left, and then slept")).toEqual(
+      [],
+    );
+  });
   it("counts a term once, capitalised or not", () => {
     const found = namesIn([{ file: "a.json", text: "a Seder and a seder" }]);
     expect([...found.values()].map((f) => [f.name, f.count])).toEqual([

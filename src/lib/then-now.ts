@@ -150,8 +150,11 @@ const NOT_THIS_NAME = new RegExp(
   "gu",
 );
 
-/** The same for terms, which have no other guard: the chronicle Seder Olam is not a seder. */
-const NOT_THIS_TERM = /\bSeder Olam\b/gu;
+/**
+ * The same for terms, which have no other guard: the chronicle Seder Olam is not a seder,
+ * the Yom Kippur War is not the day.
+ */
+const NOT_THIS_TERM = /\b(?:Seder Olam|Yom Kippur War)\b/gu;
 
 /** Words that may stand before a name without making it part of a longer one. */
 const TITLES = new Set(

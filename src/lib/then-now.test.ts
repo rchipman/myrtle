@@ -58,6 +58,17 @@ describe("findTerms", () => {
       "Seder Olam dates it. At the [Seder→seder] they ask.",
     );
   });
+  it("leaves the Yom Kippur War alone but marks the day", () => {
+    const day = {
+      ...ENTRIES[0],
+      id: "day-of-atonement",
+      term: "Day of Atonement",
+      forms: ["Yom Kippur"],
+    };
+    expect(marked("The Yom Kippur War began on Yom Kippur.", [day])).toBe(
+      "The Yom Kippur War began on [Yom Kippur→day-of-atonement].",
+    );
+  });
   it("matches terms and forms on word boundaries", () => {
     expect(marked("Joseph is sold for twenty shekels of silver.")).toBe(
       "Joseph is sold for twenty [shekels→shekel] of silver.",

@@ -222,7 +222,7 @@ export function namesIn(
     for (const m of text.matchAll(NAME)) {
       let words = m[0].split(" ");
       const before = text.slice(0, m.index).trimEnd();
-      const opens = !before || /[.!?:;“"‘(\n]$/.test(before);
+      const opens = !before || /[.!?:;“"‘(\n]$|[.!?][”’"')]+$/.test(before);
       // "In Luke", "The Talmud": what opens a sentence is not part of the name
       if (opens)
         while (words.length && lower.has(fold(words[0])))
