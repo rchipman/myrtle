@@ -1,0 +1,1090 @@
+{
+  "id": "jesus",
+  "title": "Jesus: from the river to the empty tomb",
+  "summary": "Ten stops through the years of Jesus' work, from the Jordan's water to an empty tomb: Nazareth, a roof in Capernaum, a tax collector's table, five loaves, a blind man, a man in a tree, and the cross.",
+  "kind": "entity",
+  "follows": "person",
+  "structure": {
+    "name": "The same test twice",
+    "why": "In the desert the devil dares Jesus to use his power for himself. At the cross people dare him again. The stops in between show what he uses it for: people who are hungry, sick, disliked or shut out."
+  },
+  "lesson": "At the river a voice calls Jesus “My beloved Son,” and in the desert the devil dares him to prove it. He won't make bread for himself. He feeds a crowd, forgives a man on a mat, eats with tax collectors and finds a man who had been thrown out. At the cross he is dared again, and he stays. He had told his friends that whoever wants to be first must serve. On the third day, the Gospels say, he rose, and he sent them to every nation.",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "beloved-and-tested",
+      "title": "The beloved Son, and forty days",
+      "era": "jesus",
+      "when": "About AD 27 to 29",
+      "recap": "In Matthew, Jesus leaves Galilee and comes to John at the Jordan, asking for baptism. John objects, then agrees. As Jesus comes up out of the water, a voice from heaven says, “This is My beloved Son, in whom I am well pleased!” Then the Spirit leads him into the wilderness. After forty days without food he is hungry, and the devil begins: “If You are the Son of God.” Turn stones into bread. Jump from the temple. Worship me and have every kingdom. Each time, Jesus answers with Scripture.",
+      "world": "All three answers come from Deuteronomy, where Moses speaks to Israel after forty years in the wilderness. Many readers set the two side by side: Israel was tested there, and now Jesus is. Luke tells the same three tests with the last two the other way round. Many churches keep the forty days of Lent before Easter, and they look back to these forty days.",
+      "ideas": ["this-is-my-beloved-son"],
+      "seeIt": {
+        "place": "al-maghtas",
+        "ref": "Matt 3:13",
+        "caption": "Al-Maghtas in Jordan, one of two places long honored for Jesus' baptism. Matthew names only the river."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesus"
+      },
+      "quizzes": ["this-is-my-beloved-son-quiz"],
+      "reflect": "In Matthew, the voice calls Jesus beloved before he has preached or healed anyone. Who loved you before you had done anything at all?",
+      "bridge": {
+        "after": "Jesus has turned down bread, a show of power and the kingdoms of the world. He goes back to Galilee. Luke's first full scene there is in Nazareth, the village where he grew up."
+      },
+      "stamp": {
+        "place": "THE JORDAN"
+      },
+      "claims": [
+        {
+          "text": "John tried to stop Jesus, then baptized him; a voice from heaven called him God's beloved Son.",
+          "certainty": "scripture",
+          "refs": ["Matt 3:13-17"],
+          "section": "recap"
+        },
+        {
+          "text": "After forty days of fasting, the devil tempted Jesus three times, and each time Jesus answered from Scripture.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:1-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus returned to Galilee and came to Nazareth, where he had been brought up.",
+          "certainty": "scripture",
+          "refs": ["Luke 4:14-16"],
+          "section": "bridge"
+        },
+        {
+          "text": "In Matthew, Jesus begins to preach and heal after the baptism and the wilderness.",
+          "certainty": "scripture",
+          "refs": ["Matt 3:17", "Matt 4:17", "Matt 4:23"],
+          "section": "reflect"
+        },
+        {
+          "text": "Jesus' three answers come from Deuteronomy, and many readers link his forty days to Israel's forty years in the wilderness.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temptation-of-christ"],
+          "section": "world"
+        },
+        {
+          "text": "Moses speaks the words of Deuteronomy to Israel in the fortieth year in the wilderness.",
+          "certainty": "scripture",
+          "refs": ["Deut 1:3", "Deut 8:2-3"],
+          "section": "world"
+        },
+        {
+          "text": "Luke gives the second and third temptations in the other order.",
+          "certainty": "scripture",
+          "refs": ["Luke 4:5-12", "Matt 4:5-10"],
+          "section": "world"
+        },
+        {
+          "text": "The start of Jesus' public work is usually estimated at about AD 27 to 29.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chronology-of-jesus"],
+          "section": "when"
+        },
+        {
+          "text": "Lent, the season before Easter, recalls the forty days Jesus fasted in the wilderness.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-lent"],
+          "section": "world"
+        },
+        {
+          "text": "Al-Maghtas in Jordan and Qasr el Yahud in the West Bank are both honored as the place of the baptism.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-baptism-of-jesus"],
+          "section": "seeIt"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/jesus-baptized-in-the-jordan.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of John baptizing Jesus in the Jordan as a dove comes down.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "a-scroll-in-nazareth",
+      "title": "Good news to the poor",
+      "era": "jesus",
+      "when": "Early in the Galilee years",
+      "recap": "On the Sabbath Jesus stands up to read in the synagogue at Nazareth. He reads from Isaiah: good news to the poor, liberty to the captives, sight for the blind. He sits down and says, “Today this Scripture is fulfilled in your hearing.” The town marvels. Then he reminds them that Elijah was sent to a widow in Sidon, and that the leper Elisha healed was a Syrian. The room turns furious. They drive him to the edge of a hill to throw him off, but he walks away.",
+      "world": "Nazareth was a small Jewish village; one estimate gives it about 400 people. The passage Jesus reads ends with “the year of the Lord's favor.” Many hear the jubilee in that: every fiftieth year, when some debts were forgiven, certain servants went free and land went back to its owners. The widow and the Syrian were foreigners, but both stories come from Israel's own Scriptures. Matthew and Mark tell of a visit like this later in the story. Luke puts it first, as if to introduce the rest.",
+      "ideas": ["good-news-to-the-poor"],
+      "seeIt": {
+        "place": "nazareth",
+        "ref": "Luke 4:16",
+        "caption": "Nazareth, in the hills of Lower Galilee. No cliff drops from the village itself, though there are steep slopes nearby."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "nazareth"
+      },
+      "quizzes": ["good-news-to-the-poor-quiz"],
+      "reflect": "The people of Nazareth spoke well of Jesus until he told of prophets sent to outsiders. Whose good news would be hard for you to hear?",
+      "bridge": {
+        "before": "At the river a voice called Jesus “My beloved Son.” In Nazareth the neighbors ask, “Isn't this the son of Joseph?”",
+        "after": "Jesus makes his home in Capernaum, by the lake. He teaches and heals, and word spreads. Soon there is no getting in to see him."
+      },
+      "stamp": {
+        "place": "NAZARETH"
+      },
+      "claims": [
+        {
+          "text": "In the synagogue at Nazareth Jesus read from Isaiah and said the Scripture was fulfilled that day.",
+          "certainty": "scripture",
+          "refs": ["Luke 4:16-22"],
+          "section": "recap"
+        },
+        {
+          "text": "He named the widow of Zarephath in Sidon and Naaman the Syrian, and the people drove him out to throw him from the hill.",
+          "certainty": "scripture",
+          "refs": ["Luke 4:25-30"],
+          "section": "recap"
+        },
+        {
+          "text": "The people asked whether this was not the son of Joseph; afterward Jesus went down to Capernaum.",
+          "certainty": "scripture",
+          "refs": ["Luke 4:22", "Luke 4:31", "Matt 4:13"],
+          "section": "bridge"
+        },
+        {
+          "text": "The stories of the widow and of Naaman are told in Kings.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 17:8-24", "2Kgs 5:1-14"],
+          "section": "world"
+        },
+        {
+          "text": "Excavations show a small Jewish village at Nazareth in the early Roman period, and one estimate gives it about 400 people.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nazareth"],
+          "section": "world"
+        },
+        {
+          "text": "The jubilee came every fiftieth year, when certain servants were freed, some debts were forgiven and land returned to its owners.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jubilee-biblical"],
+          "section": "world"
+        },
+        {
+          "text": "Luke places the rejection at Nazareth at the start of Jesus' preaching in Galilee, while Matthew and Mark tell of a similar visit later; Mark Allan Powell reads Luke's placement as an introduction to what follows.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-rejection-of-jesus"],
+          "section": "world"
+        },
+        {
+          "text": "No cliff face drops from Nazareth itself, though there are steep slopes nearby.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-rejection-of-jesus"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Commentators such as the Cambridge Bible hear the year of jubilee in “the year of the Lord's favor.”",
+          "certainty": "tradition",
+          "sources": ["cambridge-bible-luke-4"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus went to live in Capernaum, where he taught and healed, and the news about him spread.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:13", "Luke 4:31-41"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "through-the-roof",
+      "title": "Through the roof",
+      "era": "jesus",
+      "when": "The Galilee years",
+      "recap": "Word gets out that Jesus is home in Capernaum, and the house fills past the door. Four men arrive with a paralyzed man. They can't get near, so they open the roof and let him down on his mat. Jesus sees their faith and says, “Son, your sins are forgiven.” Some scribes think, Who can forgive sins but God? Jesus asks which is easier to say, that or “Get up.” Then he tells the man to get up, and the man walks out carrying his mat.",
+      "world": "The scribes are asking a serious question. In Isaiah, God says he is the one who blots out sins. Jesus calls himself the Son of Man, and what he meant by it is still debated. In Hebrew and Aramaic the phrase can simply mean a human being. In Daniel 7, one like a son of man is given a kingdom that never ends. In Capernaum the ruins of an old church stand over a first-century house. Some think it was Peter's; others say that has not been shown.",
+      "ideas": ["forgiveness-and-authority"],
+      "seeIt": {
+        "place": "capernaum",
+        "ref": "Mark 2:1",
+        "caption": "Capernaum, on the north shore of the Sea of Galilee. Matthew calls it Jesus' own town."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "faith"
+      },
+      "quizzes": ["forgiveness-and-authority-quiz"],
+      "reflect": "The man on the mat was carried in by other people. Who has carried you, and who could you carry?",
+      "bridge": {
+        "before": "In Nazareth they asked whose son Jesus was. In Capernaum some scribes wonder what gives him the right to say what he says.",
+        "after": "The crowd is amazed. Jesus walks on and sees a man at work whom many people would rather avoid."
+      },
+      "stamp": {
+        "place": "CAPERNAUM"
+      },
+      "claims": [
+        {
+          "text": "In a crowded house in Capernaum, four men opened the roof and lowered a paralyzed man to Jesus.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus forgave the man's sins, some scribes objected in their hearts, and Jesus told him to get up and walk.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:5-12"],
+          "section": "recap"
+        },
+        {
+          "text": "In Isaiah, God says that he is the one who blots out transgressions.",
+          "certainty": "scripture",
+          "refs": ["Isa 43:25"],
+          "section": "world"
+        },
+        {
+          "text": "In Daniel's vision, one like a son of man is given a kingdom that will never be destroyed.",
+          "certainty": "scripture",
+          "refs": ["Dan 7:13-14"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus lived in Capernaum, and Matthew calls it his own town.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:13", "Matt 9:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "As Jesus went on from there, he saw Matthew sitting at the tax booth.",
+          "certainty": "scripture",
+          "refs": ["Matt 9:9"],
+          "section": "bridge"
+        },
+        {
+          "text": "What Jesus meant by “Son of Man” is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-son-of-man",
+            "wikipedia-son-of-man-christianity"
+          ],
+          "positions": [
+            {
+              "label": "A human being",
+              "text": "In Hebrew and Aramaic the phrase can mean a human being, and some scholars take it as an idiom a speaker could use for himself.",
+              "sources": [
+                "wikipedia-son-of-man",
+                "wikipedia-son-of-man-christianity"
+              ]
+            },
+            {
+              "label": "Daniel's figure",
+              "text": "Others take it as a title drawn from Daniel 7, where one like a son of man receives an everlasting kingdom.",
+              "sources": ["wikipedia-son-of-man-christianity"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Whether the first-century house under the old church at Capernaum was Peter's is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-capernaum", "bas-house-of-peter-2011"],
+          "positions": [
+            {
+              "label": "Linked to Peter",
+              "text": "Some excavators and scholars see a gathering place for early believers, perhaps Peter's own house.",
+              "sources": ["wikipedia-capernaum", "bas-house-of-peter-2011"]
+            },
+            {
+              "label": "Not shown",
+              "text": "Other scholars dispute that Peter's name can be read in the graffiti there, so the link is not proven.",
+              "sources": ["wikipedia-capernaum", "bas-house-of-peter-2011"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Everyone who saw the man get up was amazed.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:12"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-seat-at-matthews-table",
+      "title": "A seat at Matthew's table",
+      "era": "jesus",
+      "when": "The Galilee years",
+      "recap": "Matthew is sitting at the tax booth when Jesus says, “Follow Me,” and he gets up and follows. Later Jesus is having dinner at Matthew's house. Many tax collectors and sinners come and eat with him. Some Pharisees ask his disciples why their teacher eats with people like that. Jesus hears and answers for himself. Healthy people don't need a doctor; sick people do. Then he sends them to a line from the prophet Hosea, “I desire mercy, not sacrifice,” and says he has come to call sinners.",
+      "world": "Tax collectors were unpopular. Some paid Rome for the right to collect, and others took tolls for Herod Antipas, who ruled Galilee under Rome. Mark and Luke tell this same story but call the man Levi. The Pharisees were a Jewish movement who took great care over God's law. Their question is about company: whom should a teacher eat with? Jesus answers them from the Scriptures they share. In Matthew he will quote Hosea's line to them a second time, in a dispute about the Sabbath.",
+      "ideas": ["a-tax-collector-called-matthew"],
+      "seeIt": {
+        "place": "capernaum",
+        "ref": "Matt 9:9",
+        "caption": "Capernaum, on the Sea of Galilee. Mark sets the tax booth beside the lake."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "matthew-the-apostle"
+      },
+      "quizzes": ["a-tax-collector-called-matthew-quiz"],
+      "reflect": "Picture Matthew's table. Who would you be surprised to find sitting next to you?",
+      "bridge": {
+        "before": "The man on the mat had to be carried to Jesus. This time Jesus is the one who stops.",
+        "after": "Matthew's house had room for people others would not sit with. Later there is a meal on a hillside across the lake, with thousands of guests and almost nothing to eat."
+      },
+      "stamp": {
+        "place": "THE TAX BOOTH"
+      },
+      "claims": [
+        {
+          "text": "Jesus called Matthew from the tax booth and later ate at his house with many tax collectors and sinners.",
+          "certainty": "scripture",
+          "refs": ["Matt 9:9-10"],
+          "section": "recap"
+        },
+        {
+          "text": "The Pharisees asked why, and Jesus answered with the doctor and with Hosea's words, “I desire mercy, not sacrifice.”",
+          "certainty": "scripture",
+          "refs": ["Matt 9:11-13", "Hos 6:6"],
+          "section": "recap"
+        },
+        {
+          "text": "Mark and Luke tell the same call of a tax collector named Levi.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:14-17", "Luke 5:27-32"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus quotes the same line from Hosea again in a dispute about the Sabbath.",
+          "certainty": "scripture",
+          "refs": ["Matt 12:1-8"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus fed a crowd on a mountainside across the Sea of Galilee.",
+          "certainty": "scripture",
+          "refs": ["John 6:1-11"],
+          "section": "bridge"
+        },
+        {
+          "text": "Mark tells of the tax booth as Jesus walks beside the sea.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:13-14"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Tax collectors were unpopular; some paid Rome for the right to collect, and others collected tolls for Herod Antipas.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-calling-of-matthew"],
+          "section": "world"
+        },
+        {
+          "text": "Herod Antipas ruled Galilee and Perea as tetrarch under Rome.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-herod-antipas"],
+          "section": "world"
+        },
+        {
+          "text": "The Pharisees were a Jewish movement of the Second Temple period, known for their care over the law.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pharisees"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "five-loaves-and-who-stays",
+      "title": "Five loaves, and who stays",
+      "era": "jesus",
+      "when": "Near Passover, in the Galilee years",
+      "recap": "A large crowd has followed Jesus across the lake. Philip says two hundred denarii would not feed them. Andrew finds a boy with five loaves and two fish. Jesus gives thanks, and everyone eats their fill. They want to make him king by force, so he slips away. In Capernaum the next day he says, “I am the bread of life,” and speaks of eating his flesh and drinking his blood. Many disciples find this too hard and leave. He asks the Twelve, “Do you want to leave too?”",
+      "world": "All four Gospels tell of this meal; only John has the boy. A denarius was about a day's pay for a laborer, so Philip's sum is more than half a year's wages. Passover is near, and the next day the crowd brings up manna, Israel's bread in the wilderness. What Jesus meant by eating his flesh is debated. John Chrysostom, a bishop of the early church, tied it to the Eucharist. John Calvin, a Protestant reformer, said it is done by faith. Some modern scholars read a metaphor.",
+      "ideas": ["bread-of-life"],
+      "seeIt": {
+        "place": "sea-of-galilee",
+        "ref": "John 6:1",
+        "caption": "The Sea of Galilee. The crowd eats on the far shore, and the hard teaching comes at Capernaum."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "philip"
+      },
+      "quizzes": ["bread-of-life-quiz"],
+      "reflect": "Many people left when the teaching got hard. What do you do with something Jesus said that you find hard?",
+      "bridge": {
+        "before": "Alone and hungry in the desert, Jesus would not turn stones into bread. Here other people are hungry.",
+        "after": "Peter answers for the Twelve: “Lord, to whom would we go?” They stay. John's Gospel moves next to Jerusalem, where the argument over Jesus grows hot."
+      },
+      "stamp": {
+        "place": "THE HILLSIDE"
+      },
+      "claims": [
+        {
+          "text": "Philip counted the cost, Andrew found a boy with five barley loaves and two fish, and about five thousand men ate their fill.",
+          "certainty": "scripture",
+          "refs": ["John 6:1-13"],
+          "section": "recap"
+        },
+        {
+          "text": "The crowd wanted to make Jesus king by force, and he withdrew.",
+          "certainty": "scripture",
+          "refs": ["John 6:14-15"],
+          "section": "recap"
+        },
+        {
+          "text": "At Capernaum Jesus called himself the bread of life, and many disciples turned back.",
+          "certainty": "scripture",
+          "refs": ["John 6:24-35", "John 6:59-67"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus refused to turn stones into bread; Peter said the Twelve had no one else to go to.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:3-4", "John 6:68-69"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus went to Jerusalem for the Feast of Tabernacles, and afterward saw a man blind from birth.",
+          "certainty": "scripture",
+          "refs": ["John 7:2-14", "John 9:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "All four Gospels tell of the five loaves and two fish.",
+          "certainty": "scripture",
+          "refs": [
+            "Matt 14:13-21",
+            "Mark 6:32-44",
+            "Luke 9:10-17",
+            "John 6:1-13"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Passover was near, and the crowd spoke of the manna their fathers ate.",
+          "certainty": "scripture",
+          "refs": ["John 6:4", "John 6:31"],
+          "section": "world"
+        },
+        {
+          "text": "The Gospels treat a denarius as a day's wage for a common laborer.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-denarius"],
+          "section": "world"
+        },
+        {
+          "text": "Whether Jesus' words about eating his flesh refer to the Eucharist is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-bread-of-life-discourse",
+            "calvin-john-6",
+            "chrysostom-john-homily-47"
+          ],
+          "positions": [
+            {
+              "label": "The Eucharist",
+              "text": "Augustine and John Chrysostom connected the words to the Eucharist; Catholic writers such as Friedrich Justus Knecht read them as a promise fulfilled at the Last Supper.",
+              "sources": [
+                "wikipedia-bread-of-life-discourse",
+                "chrysostom-john-homily-47"
+              ]
+            },
+            {
+              "label": "A metaphor",
+              "text": "Some modern scholars, such as Jan Heilmann, read the eating of flesh as a metaphor rather than a sacrament.",
+              "sources": ["wikipedia-bread-of-life-discourse"]
+            },
+            {
+              "label": "By faith",
+              "text": "John Calvin held that this eating is done by faith only, and that the discourse is not about the Lord's Supper, though the Supper is a seal and confirmation of it.",
+              "sources": ["calvin-john-6"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "In Jerusalem people argued over Jesus, and some picked up stones to throw at him.",
+          "certainty": "scripture",
+          "refs": ["John 7:40-44", "John 8:59"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "one-thing-i-know",
+      "title": "Blind, but now I see",
+      "era": "jesus",
+      "when": "Around the Feast of Tabernacles",
+      "recap": "The disciples see a man who was born blind and ask whose sin caused it, his or his parents'. Neither, Jesus says. He makes mud, puts it on the man's eyes and sends him to wash in the Pool of Siloam. The man comes back seeing. It is the Sabbath, and some Pharisees question him, then his parents, then him again. He won't claim more than he knows: “I was blind, but now I see!” They throw him out. Jesus hears of it and finds him.",
+      "world": "The Pharisees in this story don't agree with each other. Some say a man who does this on the Sabbath can't be from God. Others ask how a sinner could do such signs. Everyone in the argument is Jewish: Jesus, the man, his parents and the leaders. Interpreters have linked the mud to Genesis, where God forms a man from dust. The Siloam pool of Jesus' day was found in 2004, when its stone steps came to light during sewer work. A tunnel fed it from the Gihon spring.",
+      "ideas": ["blind-but-now-i-see"],
+      "seeIt": {
+        "place": "pool-of-siloam",
+        "ref": "John 9:7",
+        "caption": "The Pool of Siloam, at the low southern end of ancient Jerusalem. John says the name means “Sent.”"
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "pool-of-siloam"
+      },
+      "quizzes": ["blind-but-now-i-see-quiz"],
+      "reflect": "The man couldn't answer every question, but he had one thing he was sure of. What is your one thing?",
+      "bridge": {
+        "before": "In Capernaum many left because the teaching was hard. The next man has very little to go on, and he won't be argued out of it.",
+        "after": "Jesus went looking for one man who had been shut out. Luke tells of another, met on his last journey to Jerusalem. This one is rich."
+      },
+      "stamp": {
+        "place": "SILOAM"
+      },
+      "claims": [
+        {
+          "text": "Jesus put mud on the eyes of a man blind from birth, who washed in the Pool of Siloam and came back seeing.",
+          "certainty": "scripture",
+          "refs": ["John 9:1-7"],
+          "section": "recap"
+        },
+        {
+          "text": "It was a Sabbath; the Pharisees questioned the man and his parents, and threw the man out.",
+          "certainty": "scripture",
+          "refs": ["John 9:13-34"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus heard they had thrown him out and found him.",
+          "certainty": "scripture",
+          "refs": ["John 9:35-38"],
+          "section": "recap"
+        },
+        {
+          "text": "Some of the Pharisees said Jesus was not from God; others asked how a sinner could do such signs.",
+          "certainty": "scripture",
+          "refs": ["John 9:16"],
+          "section": "world"
+        },
+        {
+          "text": "The leaders call themselves disciples of Moses, and the man's parents fear being put out of the synagogue.",
+          "certainty": "scripture",
+          "refs": ["John 9:22", "John 9:28-29"],
+          "section": "world"
+        },
+        {
+          "text": "Interpreters have linked the mud to God forming man from dust in Genesis.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-healing-the-man-blind-from-birth"],
+          "section": "world"
+        },
+        {
+          "text": "The Second Temple period Pool of Siloam was found in 2004 during sewer work, which uncovered stone steps; the Siloam tunnel fed it from the Gihon spring.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-pool-of-siloam"],
+          "section": "world"
+        },
+        {
+          "text": "On the way to Jerusalem Jesus passed through Jericho, where a rich man named Zacchaeus was trying to see him.",
+          "certainty": "scripture",
+          "refs": ["Luke 18:31", "Luke 19:1-3"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-man-in-a-tree",
+      "title": "A man in a tree",
+      "era": "jesus",
+      "when": "On the last road to Jerusalem",
+      "recap": "Zacchaeus is a chief tax collector in Jericho, and very rich. He wants to see Jesus, but he is short and the crowd is in the way. So he runs ahead and climbs a sycamore tree. Jesus stops, looks up and says, “Zacchaeus, hurry down, for I must stay at your house today.” The crowd grumbles that he has gone to a sinner's house. Zacchaeus promises half of what he owns to the poor, and four times over to anyone he has cheated. Jesus calls him a son of Abraham.",
+      "world": "Jericho was the center of the trade in balsam. A chief tax collector probably had others working under him and took a share of what they brought in, though the exact job is uncertain. In the Law, someone who confessed to wronging another paid it back with a fifth added. A thief who had killed or sold a stolen sheep repaid four. Zacchaeus chooses the larger figure. Eastern Orthodox and Greek Catholic churches read his story on a Sunday shortly before Lent.",
+      "ideas": ["zacchaeus"],
+      "seeIt": {
+        "place": "jericho",
+        "ref": "Luke 19:1",
+        "caption": "Jericho, an oasis city in the Jordan Valley, on Jesus' way up to Jerusalem."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "zacchaeus"
+      },
+      "quizzes": ["zacchaeus-quiz"],
+      "reflect": "Zacchaeus ran and climbed a tree to get a look at Jesus. What gets in your way, and how could you get past it?",
+      "bridge": {
+        "before": "The man at Siloam had lived by begging. The next one has lived on other people's taxes.",
+        "after": "In that house Jesus says he came “to seek and to save the lost.” Then he goes on up to Jerusalem."
+      },
+      "stamp": {
+        "place": "JERICHO"
+      },
+      "claims": [
+        {
+          "text": "Zacchaeus, a rich chief tax collector, climbed a sycamore to see Jesus, who called him down and stayed at his house.",
+          "certainty": "scripture",
+          "refs": ["Luke 19:1-7"],
+          "section": "recap"
+        },
+        {
+          "text": "He promised half his possessions to the poor and fourfold to anyone he had cheated, and Jesus called him a son of Abraham.",
+          "certainty": "scripture",
+          "refs": ["Luke 19:8-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus said the Son of Man came to seek and to save the lost.",
+          "certainty": "scripture",
+          "refs": ["Luke 19:10"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Law asked for full repayment plus a fifth from one who confessed a wrong, and four sheep for a stolen sheep that was killed or sold.",
+          "certainty": "scripture",
+          "refs": ["Num 5:6-7", "Exod 22:1"],
+          "section": "world"
+        },
+        {
+          "text": "The production and export of balsam was centered in Jericho.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-zacchaeus"],
+          "section": "world"
+        },
+        {
+          "text": "As a chief tax collector, Zacchaeus probably oversaw other collectors and profited from them, though the exact role is uncertain.",
+          "certainty": "speculative",
+          "sources": [
+            "wikipedia-zacchaeus",
+            "ellicott-luke-19",
+            "cambridge-luke-19"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Eastern Orthodox and Greek Catholic churches read the story of Zacchaeus on a Sunday of the pre-Lenten season.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-zacchaeus"],
+          "section": "world"
+        },
+        {
+          "text": "The man healed at Siloam had been a beggar, and Zacchaeus was a rich chief tax collector.",
+          "certainty": "scripture",
+          "refs": ["John 9:8", "Luke 19:2"],
+          "section": "bridge"
+        },
+        {
+          "text": "After this Jesus went on ahead, going up to Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["Luke 19:28"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "not-to-be-served",
+      "title": "Not to be served, but to serve",
+      "era": "jesus",
+      "when": "The last week, in AD 30 or 33",
+      "recap": "On that road two of them, James and John, ask to sit at Jesus' right and left in his glory. The other ten are angry. Jesus tells them all, “whoever wants to be first must be the slave of all.” He came to serve, “and to give His life as a ransom for many.” In Matthew, at Passover, he breaks bread with the Twelve and says, “Take and eat; this is My body.” He calls the cup his blood, “poured out for many for the forgiveness of sins.”",
+      "world": "Christians understand the ransom in different ways. An old view, strong in Eastern Orthodoxy, sees Christ freeing people from sin, death and evil. Catholic teaching says he made satisfaction for our sins. Many Protestants say he took the penalty in our place. Matthew, Mark and Luke call the last supper a Passover meal; John's timing seems different, and scholars disagree about whether the two can be squared. Christians still share the bread and cup, and call it the Eucharist, Communion or the Lord's Supper.",
+      "ideas": ["greatness-is-serving", "blood-of-the-covenant"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Matt 26:18",
+        "caption": "Jerusalem, where Jesus kept the Passover with the Twelve. Matthew doesn't say whose house it was."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "james-son-of-zebedee"
+      },
+      "quizzes": ["greatness-is-serving-quiz", "blood-of-the-covenant-quiz"],
+      "reflect": "James and John wanted the seats beside Jesus. Whom could you serve this week without being noticed?",
+      "bridge": {
+        "before": "Before he reached Jericho, Jesus had told the Twelve what was waiting in Jerusalem: he would be handed over, killed, and rise again.",
+        "after": "They sing a hymn and go out into the night. Judas, one of the Twelve, leads an armed crowd to Jesus, and by the next day Pilate has sentenced him to the cross. At his right and his left are two criminals."
+      },
+      "stamp": {
+        "place": "THE TABLE"
+      },
+      "claims": [
+        {
+          "text": "James and John asked to sit at Jesus' right and left; he said that whoever wants to be first must be slave of all, and that he came to serve and to give his life as a ransom.",
+          "certainty": "scripture",
+          "refs": ["Mark 10:35-45"],
+          "section": "recap"
+        },
+        {
+          "text": "At the Passover meal Jesus gave the Twelve bread and a cup, his body and his blood of the covenant.",
+          "certainty": "scripture",
+          "refs": ["Matt 26:17-28"],
+          "section": "recap"
+        },
+        {
+          "text": "After a hymn they went out to the Mount of Olives; Jesus was crucified between two criminals, one on his right and one on his left.",
+          "certainty": "scripture",
+          "refs": ["Matt 26:30", "Luke 23:33"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus sent the disciples into the city to a certain man, to keep the Passover at his house.",
+          "certainty": "scripture",
+          "refs": ["Matt 26:18"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Christian traditions understand the ransom of Jesus' death in different ways.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-atonement-in-christianity",
+            "oca-redemption",
+            "ccc-redemptive-death",
+            "wcf-ch-8"
+          ],
+          "positions": [
+            {
+              "label": "Ransom and victory",
+              "text": "Christ frees humanity from sin, death and the power of evil. This view dominated the first thousand years of Christian thought and is emphasized in Eastern Orthodoxy.",
+              "sources": [
+                "wikipedia-atonement-in-christianity",
+                "oca-redemption"
+              ]
+            },
+            {
+              "label": "Satisfaction",
+              "text": "Anselm of Canterbury taught that Christ's life and death repay the honor humanity owed to God. The Catechism of the Catholic Church says Jesus “made satisfaction for our sins to the Father”.",
+              "sources": [
+                "wikipedia-atonement-in-christianity",
+                "ccc-redemptive-death"
+              ]
+            },
+            {
+              "label": "In our place",
+              "text": "Many Protestants hold that Christ took on himself the penalty for sin, in humanity's place.",
+              "sources": ["wikipedia-atonement-in-christianity", "wcf-ch-8"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Matthew, Mark and Luke present the Last Supper as a Passover meal. Whether John's timing can be squared with theirs is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-last-supper"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "They differ",
+              "text": "Stéphane Saulnier argues that the first three Gospels and John disagree.",
+              "sources": ["wikipedia-last-supper"]
+            },
+            {
+              "label": "They agree",
+              "text": "Brant Pitre argues that the four Gospels can be reconciled.",
+              "sources": ["wikipedia-last-supper"]
+            }
+          ]
+        },
+        {
+          "text": "Christians keep this supper in the meal called the Eucharist, Communion or the Lord's Supper.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-last-supper"],
+          "section": "world"
+        },
+        {
+          "text": "The year of the crucifixion is debated; most proposals fall on AD 30 or AD 33.",
+          "certainty": "debated",
+          "sources": ["wikipedia-crucifixion-of-jesus"],
+          "positions": [
+            {
+              "label": "AD 30",
+              "text": "Some scholars, for example Rainer Riesner, favor Friday 7 April AD 30.",
+              "sources": ["wikipedia-crucifixion-of-jesus"]
+            },
+            {
+              "label": "AD 33",
+              "text": "Others prefer Friday 3 April AD 33. Both dates fall within Pilate's years in office, about AD 26 to 36.",
+              "sources": ["wikipedia-crucifixion-of-jesus"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "In Mark, Jesus told the Twelve on the road what would happen to him, before he came to Jericho.",
+          "certainty": "scripture",
+          "refs": ["Mark 10:32-34", "Mark 10:46"],
+          "section": "bridge"
+        },
+        {
+          "text": "Judas led a crowd armed with swords and clubs to Jesus, and Pilate handed him over to be crucified.",
+          "certainty": "scripture",
+          "refs": ["Matt 26:47-50", "Matt 27:26"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-upper-room.webp",
+        "focus": [0.5, 0.55],
+        "alt": "A sketch of the Last Supper.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "the-prayer-at-the-skull",
+      "title": "Father, forgive them",
+      "era": "jesus",
+      "when": "The next day, in AD 30 or 33",
+      "recap": "At the place called The Skull, Jesus is crucified between two criminals. Luke gives his prayer: “Father, forgive them, for they do not know what they are doing.” The rulers sneer that he saved others, so let him save himself. The soldiers say it too, and then one of the criminals. The other asks only to be remembered, and Jesus answers that “today you will be with Me in Paradise.” Darkness covers the land. Jesus puts his spirit into his Father's hands and breathes his last.",
+      "world": "This was a Roman execution, ordered by the Roman governor, Pontius Pilate. Some early copies of Luke don't have the prayer “Father, forgive them.” Some scholars think it was added later, perhaps from Stephen's prayer in Acts. Bart Ehrman argues that some scribes left it out on purpose, out of bias against Jews. Later tradition gave the criminal who asked to be remembered a name, Dismas. Orthodox Christians still use his words in a prayer before Communion: “Remember me, O Lord, in Thy Kingdom.”",
+      "ideas": ["father-forgive-them"],
+      "seeIt": {
+        "place": "golgotha",
+        "ref": "Luke 23:33",
+        "caption": "Golgotha, the Place of the Skull. The traditional site is inside the Church of the Holy Sepulchre; others have favored a hill nearby."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "simon-of-cyrene"
+      },
+      "quizzes": ["father-forgive-them-quiz"],
+      "reflect": "Three times Jesus is told to save himself, and he doesn't. What does that tell you about how he uses power?",
+      "bridge": {
+        "before": "In Matthew, Jesus spoke at the table of the forgiveness of sins. In Luke, his first words from the cross are a prayer.",
+        "after": "In the desert the devil had said, “If You are the Son of God.” In Matthew, people passing the cross say it too, and Jesus stays there. Women who had come with him from Galilee see the tomb where he is laid."
+      },
+      "stamp": {
+        "place": "THE SKULL"
+      },
+      "claims": [
+        {
+          "text": "Jesus was crucified between two criminals and prayed, “Father, forgive them.”",
+          "certainty": "scripture",
+          "refs": ["Luke 23:32-34"],
+          "section": "recap"
+        },
+        {
+          "text": "Rulers, soldiers and one criminal told him to save himself; he promised the other criminal Paradise.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:35-43"],
+          "section": "recap"
+        },
+        {
+          "text": "Darkness covered the land, and Jesus committed his spirit to the Father and died.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:44-46"],
+          "section": "recap"
+        },
+        {
+          "text": "The devil said “If You are the Son of God”; people passing the cross said the same.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:3", "Matt 27:39-40"],
+          "section": "bridge"
+        },
+        {
+          "text": "The women from Galilee saw the tomb and how his body was placed.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:55"],
+          "section": "bridge"
+        },
+        {
+          "text": "Pilate gave the sentence.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:24-25"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus was crucified under the Roman governor Pontius Pilate.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-crucifixion-of-jesus",
+            "wikipedia-pontius-pilate"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Some early manuscripts do not have “Father, forgive them” in Luke 23:34, and why is debated.",
+          "certainty": "debated",
+          "sources": [
+            "net-note-luke-23-34",
+            "wikipedia-sayings-of-jesus-on-the-cross"
+          ],
+          "positions": [
+            {
+              "label": "Added later",
+              "text": "The standard Greek editions bracket the prayer as a later addition, and some think Stephen's prayer in Acts 7:60 led scribes to add it.",
+              "sources": [
+                "burk-father-forgive-them-2011",
+                "net-note-luke-23-34"
+              ]
+            },
+            {
+              "label": "Left out on purpose",
+              "text": "Bart Ehrman argues that some scribes may have dropped it out of bias against Jews.",
+              "sources": [
+                "burk-father-forgive-them-2011",
+                "wikipedia-sayings-of-jesus-on-the-cross"
+              ]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Later tradition named the penitent thief Dismas, and an Orthodox prayer before Communion ends with his words.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-penitent-thief"],
+          "section": "world"
+        },
+        {
+          "text": "The exact site of Golgotha is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-crucifixion-of-jesus"],
+          "positions": [
+            {
+              "label": "Church of the Holy Sepulchre",
+              "text": "The traditional site, inside the church, has been identified since the 4th century.",
+              "sources": [
+                "wikipedia-crucifixion-of-jesus",
+                "wikipedia-church-of-the-holy-sepulchre"
+              ]
+            },
+            {
+              "label": "Gordon's Calvary",
+              "text": "Some Protestants since the 19th century have favored a hill near the Garden Tomb.",
+              "sources": [
+                "wikipedia-crucifixion-of-jesus",
+                "wikipedia-garden-tomb"
+              ]
+            }
+          ],
+          "section": "seeIt"
+        },
+        {
+          "text": "The year of the crucifixion is debated; most proposals fall on AD 30 or AD 33.",
+          "certainty": "debated",
+          "sources": ["wikipedia-crucifixion-of-jesus"],
+          "positions": [
+            {
+              "label": "AD 30",
+              "text": "Some scholars, for example Rainer Riesner, favor Friday 7 April AD 30.",
+              "sources": ["wikipedia-crucifixion-of-jesus"]
+            },
+            {
+              "label": "AD 33",
+              "text": "Others prefer Friday 3 April AD 33. Both dates fall within Pilate's years in office, about AD 26 to 36.",
+              "sources": ["wikipedia-crucifixion-of-jesus"]
+            }
+          ],
+          "section": "when"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-place-of-the-skull.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of the crucifixion seen from far off, named and not shown up close.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "back-to-galilee",
+      "title": "He has risen",
+      "era": "jesus",
+      "when": "The first day of the week, and after",
+      "recap": "In Luke, very early on the first day of the week, the women bring spices to the tomb. The stone is moved, the body gone. Two men in shining clothes tell them, “He is not here; He has risen!” Remember what he told you in Galilee, they say. The apostles think the women are talking nonsense, but Peter runs to see. Matthew's Gospel ends on a mountain in Galilee. The eleven worship Jesus, though some doubt. He sends them to all nations and says, “I am with you always.”",
+      "world": "Whether the tomb was found empty is debated. N. T. Wright argues that those who think the body stayed there have a hard case to make. Bart Ehrman doubts that Jesus was given a proper burial at all. Luke tells of the risen Jesus in and near Jerusalem, and Matthew takes his friends back to Galilee. Many readers hear an echo in Matthew's last line. His Gospel opens with a child called Immanuel, “God with us,” and it closes with “I am with you always.”",
+      "ideas": ["he-has-risen"],
+      "seeIt": {
+        "place": "galilee",
+        "ref": "Matt 28:16",
+        "caption": "Galilee, where the story of Jesus' work began. Matthew doesn't name the mountain."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joanna"
+      },
+      "quizzes": ["he-has-risen-quiz"],
+      "reflect": "On that mountain some worshiped and some doubted, and Jesus sent them all. Where would you be standing?",
+      "bridge": {
+        "before": "The Sabbath passes, and the women have spices ready for a burial.",
+        "after": "The story opened with Jesus being baptized at the Jordan and a voice calling him Son. It ends with him sending his friends to baptize people of every nation “in the name of the Father and of the Son and of the Holy Spirit.”"
+      },
+      "stamp": {
+        "place": "GALILEE"
+      },
+      "claims": [
+        {
+          "text": "The women found the stone rolled away and the body gone, and two men told them he had risen.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "The apostles did not believe the women, and Peter ran to the tomb.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:9-12"],
+          "section": "recap"
+        },
+        {
+          "text": "On a mountain in Galilee the eleven worshiped Jesus, though some doubted, and he sent them to all nations.",
+          "certainty": "scripture",
+          "refs": ["Matt 28:16-20"],
+          "section": "recap"
+        },
+        {
+          "text": "The women saw the tomb, rested on the Sabbath and came back with spices.",
+          "certainty": "scripture",
+          "refs": ["Luke 23:55-56", "Luke 24:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus told them to baptize in the name of the Father and of the Son and of the Holy Spirit.",
+          "certainty": "scripture",
+          "refs": ["Matt 28:19", "Matt 3:16-17"],
+          "section": "bridge"
+        },
+        {
+          "text": "In Luke the risen Jesus appears near and in Jerusalem; in Matthew the eleven go to Galilee to see him.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:13-36", "Matt 28:16"],
+          "section": "world"
+        },
+        {
+          "text": "Whether the tomb was found empty is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-empty-tomb"],
+          "positions": [
+            {
+              "label": "Historical",
+              "text": "N. T. Wright argues that anyone who thinks the body stayed in the tomb has a hard case to make.",
+              "sources": ["wright-resurrection-historical-problem-1998"]
+            },
+            {
+              "label": "Doubted",
+              "text": "Bart Ehrman doubts that Jesus was given a decent burial and thinks he was probably put in a common grave.",
+              "sources": ["ehrman-fresh-air-2014"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Many readers hear “I am with you always” as echoing Immanuel, “God with us,” at the start of Matthew.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-great-commission", "net-note-matthew-28-20"],
+          "section": "world"
+        },
+        {
+          "text": "Matthew gives the name Immanuel, “God with us.”",
+          "certainty": "scripture",
+          "refs": ["Matt 1:23"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-stone-rolled-away.webp",
+        "focus": [0.5, 0.55],
+        "alt": "A sketch of the empty tomb on Easter morning.",
+        "status": "draft"
+      }
+    }
+  ],
+  "status": "draft"
+}

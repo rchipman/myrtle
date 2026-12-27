@@ -565,6 +565,12 @@ Wanted:
 | Babylon | the-king-on-the-roof | none fits; sketch Nebuchadnezzar on his roof over the walled city (Dan 4:29-30) |
 | Babylon | writing-on-the-palace-wall | Martin, Belshazzar's Feast (in place on the idea); a sketch of the hand and the temple's cups (Dan 5:3-5) |
 | Babylon | come-out-of-her | none fits; sketch an angel lifting a great stone over the sea, a burning city beyond (Rev 18:21) |
+| Jesus | a-scroll-in-nazareth | none fits; sketch Jesus from behind, the scroll open before the synagogue (Luke 4:17) |
+| Jesus | through-the-roof | none fits; sketch four men lowering a mat through an opened roof (Mark 2:4) |
+| Jesus | a-seat-at-matthews-table | none fits; sketch a crowded supper seen from the doorway, the tax booth's coins on a shelf (Matt 9:10) |
+| Jesus | five-loaves-and-who-stays | none fits; sketch a boy's basket of five loaves and two fish, a hillside of people beyond (John 6:9) |
+| Jesus | one-thing-i-know | none fits; sketch a man washing his eyes on the steps of the Pool of Siloam (John 9:7) |
+| Jesus | a-man-in-a-tree | none fits; sketch Zacchaeus in the sycamore over a crowded road (Luke 19:4) |
 
 ## Key ideas still short of two pictures
 

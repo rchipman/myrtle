@@ -9,6 +9,7 @@ const PATHS = [
   "whole-story",
   "joseph",
   "babylon",
+  "jesus",
   "christmas",
   "the-exodus",
   "the-ark",

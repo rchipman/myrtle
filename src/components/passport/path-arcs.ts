@@ -437,6 +437,25 @@ const JOSEPH = [
   ),
 ];
 
+const JESUS = [
+  part("I", "Galilee", "Matthew, Mark, Luke, John", INK.blue, [
+    ["beloved-and-tested", "THE JORDAN", "About AD 27 to 29", "sea"],
+    ["a-scroll-in-nazareth", "NAZARETH", "A Sabbath", "songbook"],
+    ["through-the-roof", "CAPERNAUM", "In Galilee", "arch"],
+    ["a-seat-at-matthews-table", "THE TAX BOOTH", "In Galilee", "keys"],
+    ["five-loaves-and-who-stays", "THE HILLSIDE", "Near Passover", "fish"],
+  ]),
+  part("II", "The Road", "John 9, Luke 19", INK.bronze, [
+    ["one-thing-i-know", "SILOAM", "A Sabbath", "davidcity"],
+    ["a-man-in-a-tree", "JERICHO", "On the road", "jericho"],
+  ]),
+  part("III", "The Cross and After", "Matthew, Mark, Luke", INK.violet, [
+    ["not-to-be-served", "THE TABLE", "Passover week", "lily"],
+    ["the-prayer-at-the-skull", "THE SKULL", "The next day", "golgotha"],
+    ["back-to-galilee", "GALILEE", "The third day", "tomb"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -462,6 +481,7 @@ const BABYLON = [
 
 const PARTS: Record<string, Arc[]> = {
   babylon: reached(BABYLON, 0),
+  jesus: reached(JESUS, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),
