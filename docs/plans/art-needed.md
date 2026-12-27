@@ -1483,6 +1483,7 @@ Micah to 1 Peter: Micah, Joel, Obadiah, Nahum, Habakkuk, Zephaniah, Haggai and t
 | joel/rend-your-hearts | People turning back toward the temple, unsure but hoping. |
 | joel/the-years-the-locust-ate | A fig tree and a vine heavy with fruit again. |
 | joel/plowshares-into-swords | Hills covered with vineyards, the streams running full. |
+| obadiah/your-brothers-day | Exiles mourning by a river, far from home. |
 | obadiah/as-you-have-done | The ruins of Bozrah, Edom's chief city, on a bare hilltop. |
 | nahum/slow-to-anger-great-in-power | A whirlwind over the hills of Bashan and Carmel, with a stone fortress standing safe. |
 | nahum/feet-on-the-mountains | A runner on a mountain road carrying good news of peace to Judah. |
