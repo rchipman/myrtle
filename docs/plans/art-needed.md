@@ -1127,7 +1127,7 @@ Whole Story books B (Job, Amos, Isaiah, Psalms, Deuteronomy and Nehemiah): each 
 
 ## Idea deck pages with no outside picture (idea-pictures-wisdom-prophets, 2026-12-26)
 
-Jeremiah, Lamentations, Ezekiel, Ecclesiastes and Proverbs: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, and the 20 from jeremiah/new-covenant to ecclesiastes/one-fate-for-all only a look through Commons categories, because Commons was limiting us, so search again before painting.
+Jeremiah, Lamentations, Ezekiel, Ecclesiastes, Proverbs and Song of Songs: each deck page below had no openly licensed Commons picture that fits. Many had only one or two searches, and the 20 from jeremiah/new-covenant to ecclesiastes/one-fate-for-all only a look through Commons categories, because Commons was limiting us, so search again before painting.
 
 | Idea | Moment wanted |
 | --- | --- |
@@ -1249,3 +1249,13 @@ Jeremiah, Lamentations, Ezekiel, Ecclesiastes and Proverbs: each deck page below
 | proverbs/iron-sharpens-iron | Bread and water offered to an enemy. |
 | proverbs/give-me-neither-poverty-nor-riches | A small loaf, only the bread that is enough for today. |
 | proverbs/a-woman-of-strength | A family singing at a Sabbath table. |
+| song-of-songs/the-song-of-songs | A young woman and a young man speaking across a vineyard, with a group of women listening like a chorus. |
+| song-of-songs/do-not-stir-up-love | A young woman speaking to her friends, her hand raised in a solemn charge. |
+| song-of-songs/arise-my-love | A young man leaping over the hills like a gazelle toward a house with a lattice window. |
+| song-of-songs/the-night-search | A woman lying awake at night, then walking out into the city. |
+| song-of-songs/the-night-search | A woman at a doorway at night, the street empty. |
+| song-of-songs/solomons-procession | A column of smoke and incense rising from the wilderness as a procession approaches. |
+| song-of-songs/solomons-procession | A royal carriage carried through the desert with guards around it. |
+| song-of-songs/my-beloved-is-mine | A young couple resting in a garden among lilies. |
+| song-of-songs/love-is-strong-as-death | A seal worn on a cord over the heart. |
+| song-of-songs/love-is-strong-as-death | A vineyard on a hillside, “my own vineyard.” |
