@@ -17,7 +17,8 @@
  *
  * Not read (SKIP_KEYS, and keys that are image paths): the titles, credits and
  * spoken descriptions of pictures, whose painters and museums are named beside
- * the picture itself; app settings; and Bible references.
+ * the picture itself; app settings; and Bible references. The key ideas and
+ * quizzes a stop links to are not read either: they belong to their books.
  *
  *   npm run -s check:glossary-terms             fail on any open name
  *   ... -- list      the open names, as JSON
@@ -193,7 +194,7 @@ export function glossaryNames(): Set<string> {
 const WORD =
   "\\p{Lu}[\\p{L}\\p{N}]*(?:(?:['’](?!s(?![\\p{L}]))|-)[\\p{L}\\p{N}]+)*";
 const NAME = new RegExp(
-  `(?<![\\p{L}\\p{N}])${WORD}(?: (?:(?:of|the|of the|ibn|ben|bar|de|van|von|ha) )?${WORD})*['’]?`,
+  `(?<![\\p{L}\\p{N}])${WORD}(?: (?:(?:of|the|of the|ibn|ben|bar|de|van|von) |ha-)?${WORD})*['’]?`,
   "gu",
 );
 
@@ -250,8 +251,9 @@ export function namesIn(
           ),
         });
     }
+  // lower case only: a capitalised one is a name, counted above
   for (const term of TERMS) {
-    const re = new RegExp(`(?<![\\p{L}-])${term}s?(?![\\p{L}-])`, "giu");
+    const re = new RegExp(`(?<![\\p{L}-])${term}s?(?![\\p{L}-])`, "gu");
     for (const { file, text } of clean)
       for (const m of text.matchAll(re)) {
         const hit = out.get(term);

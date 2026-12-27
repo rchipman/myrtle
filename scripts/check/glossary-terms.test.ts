@@ -20,6 +20,18 @@ describe("namesIn", () => {
       "Moses",
     ]);
   });
+  it("keeps a hyphenated particle in the name", () => {
+    expect(names("it was compiled by Judah ha-Nasi early on")).toEqual([
+      "Judah ha-Nasi",
+    ]);
+  });
+  it("counts a term once, capitalised or not", () => {
+    const found = namesIn([{ file: "a.json", text: "a Seder and a seder" }]);
+    expect([...found.values()].map((f) => [f.name, f.count])).toEqual([
+      ["Seder", 1],
+      ["seder", 1],
+    ]);
+  });
   it("splits an owner from what is owned", () => {
     expect(names("they read Josephus's Antiquities aloud.")).toEqual([
       "Josephus",
