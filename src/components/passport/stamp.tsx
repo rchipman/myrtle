@@ -126,6 +126,41 @@ export const DRAWINGS: Record<string, Drawing> = {
     </>
   ),
   // ---- Arcs 3 and 4
+  // Jonathan's bow and the arrow he shot past the boy
+  arrow: () => (
+    <>
+      <path d="M18 8 C36 16 36 48 18 56" />
+      <path d="M18 8 L12 32 L18 56" />
+      <path d="M12 32 H54 M48 27 L55 32 L48 37" />
+      <path d="M12 32 l-5 -4 M12 32 l-5 4 M17 32 l-5 -4 M17 32 l-5 4" />
+      <path d="M36 57 q3 -4 6 0 q3 -4 6 0 q3 -4 6 0" />
+    </>
+  ),
+  // the Bread of the Presence: flat round loaves in two stacks on a table
+  loaves: (paper) => (
+    <>
+      <path d="M6 44 H58 V49 H6 Z M13 49 V58 M51 49 V58" />
+      <ellipse cx="20" cy="40" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="44" cy="40" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="20" cy="34" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="44" cy="34" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="20" cy="28" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="44" cy="28" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="20" cy="22" rx="10" ry="3.6" fill={paper} />
+      <ellipse cx="44" cy="22" rx="10" ry="3.6" fill={paper} />
+      <path d="M17 21 h2 M22 22.5 h1.5 M41 21 h2 M46 22.5 h1.5" />
+    </>
+  ),
+  // a jar tipped, its water running out
+  jar: () => (
+    <>
+      <path d="M12 15 C20 5 36 10 40 20 L44 24 L36 34 L31 31 C20 34 8 26 12 15 Z" />
+      <path d="M46 22 L34 37" />
+      <path d="M22 9 C24 2 36 4 36 13" />
+      <path d="M42 32 C46 38 46 46 45 54 M38 36 C41 42 41 48 40 54" />
+      <path d="M28 57 q4 -3 8 0 t8 0 t8 0 t6 0" />
+    </>
+  ),
   jericho: () => (
     <>
       <path d="M6 56 H58" />

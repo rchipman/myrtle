@@ -492,6 +492,25 @@ const THE_CROSS = [
   ]),
 ];
 
+const DAVID = [
+  part("I", "The Shepherd", "1 Samuel", INK.green, [
+    ["out-with-the-sheep", "THE FLOCK", "Saul's day", "songbook"],
+    ["five-smooth-stones", "THE BROOK", "Saul's war", "elah"],
+    ["jonathans-robe", "THE FIELD", "At Saul's court", "arrow"],
+  ]),
+  part("II", "The Fugitive", "1 Samuel", INK.bronze, [
+    ["hungry-and-hunted", "ADULLAM", "On the run", "loaves"],
+    ["abigail-on-the-road", "THE RAVINE", "Shearing time", "bethlehem"],
+  ]),
+  part("III", "The King", "2 Samuel", INK.red, [
+    ["a-place-at-the-table", "THE TABLE", "David's reign", "davidcity"],
+    ["nathans-story", "THE ROOF", "In spring", "wisdom"],
+    ["absalom-my-son", "THE GATE", "Years later", "arch"],
+    ["araunahs-floor", "ARAUNAH'S FLOOR", "Late in his reign", "gibeon"],
+    ["the-well-at-bethlehem", "THE WELL", "Looking back", "jar"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -520,6 +539,7 @@ const PARTS: Record<string, Arc[]> = {
   jesus: reached(JESUS, 0),
   paul: reached(PAUL_THE_MAN, 0),
   "the-cross": reached(THE_CROSS, 0),
+  david: reached(DAVID, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

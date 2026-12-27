@@ -1,0 +1,1202 @@
+{
+  "id": "david",
+  "title": "David",
+  "summary": "Ten stops with the shepherd, the fugitive, the king and the father, told by his friendships and his failures.",
+  "kind": "entity",
+  "follows": "person",
+  "structure": {
+    "name": "A rise and a fall",
+    "why": "David climbs from the sheepfold to the throne, helped by people who love him. At the top he takes what isn't his. Then comes what that costs, and what he is like once he knows it. The last stop looks back."
+  },
+  "lesson": "God told Samuel that he sees the heart, and this story lets us see a good deal of David's. He is brave. He keeps his word to a friend who has died. He also takes Bathsheba and has Uriah killed. When Abigail and Nathan tell him the truth, he listens. God forgives him, and the harm still runs on through his family. Samuel and Kings don't leave out the worst of it, and they don't say God left him.",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "out-with-the-sheep",
+      "title": "The youngest, out with the sheep",
+      "era": "kingdom",
+      "when": "While Saul is still king",
+      "recap": "Samuel comes to Bethlehem to anoint one of Jesse's sons as king. He sees the eldest and thinks he's the one. God stops him: “man sees the outward appearance, but the LORD sees the heart.” Seven sons go by. The youngest is with the sheep, and nobody has called him in. Samuel won't sit down to eat until he comes. Then he pours the oil on David in front of his brothers. Later a harmful spirit torments King Saul, and he sends for David to play the harp.",
+      "world": "The harp in this story is a kinnor in Hebrew, probably closer to a lyre. It has been called the national instrument of the Jewish people. Outside the Bible, little is known about David himself. A stone from Tel Dan, carved in the 800s BC, is read by most scholars as naming the “House of David,” a line of kings traced to him. How large his kingdom was is still debated. Nearly all we have of the man comes from the Bible, and it doesn't only flatter him.",
+      "ideas": ["the-lord-looks-at-the-heart"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "1Sam 16:4",
+        "caption": "Bethlehem, in the hills of Judah. The town's elders trembled when Samuel arrived."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesse"
+      },
+      "quizzes": ["the-lord-looks-at-the-heart-quiz"],
+      "reflect": "Nobody thought to call David in. When have you been left out, or left someone else out without noticing?",
+      "bridge": {
+        "after": "Saul comes to love the young man with the harp. That won't last. But first there is a war, and David's brothers are at the front."
+      },
+      "stamp": {
+        "place": "THE FLOCK"
+      },
+      "claims": [
+        {
+          "text": "God tells Samuel to go to Jesse of Bethlehem, because he has chosen a king from his sons.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:1"],
+          "section": "recap"
+        },
+        {
+          "text": "Samuel thinks Eliab is the one, and God says the LORD sees the heart.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:6-7"],
+          "section": "recap"
+        },
+        {
+          "text": "Seven sons pass by and none is chosen; the youngest is with the sheep, and Samuel will not sit down to eat until he comes.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:10-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Samuel anoints David in the presence of his brothers.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:12-13"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul, tormented by a spirit of distress, sends to Jesse for David, who is with the sheep, to play the harp.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:14-19"],
+          "section": "recap"
+        },
+        {
+          "text": "The kinnor is generally translated as harp or lyre, is associated with a type of lyre, and has been called the national instrument of the Jewish people.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-kinnor"],
+          "section": "world"
+        },
+        {
+          "text": "Most scholars read the Tel Dan stele, a 9th-century BC inscription, as naming the House of David.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tel-dan-stele"],
+          "section": "world"
+        },
+        {
+          "text": "Most of what is known of David comes from biblical literature.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-david"],
+          "section": "world"
+        },
+        {
+          "text": "How large David's kingdom was is debated among historians and archaeologists.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-david"],
+          "section": "world"
+        },
+        {
+          "text": "The elders of Bethlehem trembled when they met Samuel.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Saul loved David very much.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:21"],
+          "section": "bridge"
+        },
+        {
+          "text": "David's three oldest brothers followed Saul to war.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:13"],
+          "section": "bridge"
+        },
+        {
+          "text": "David is anointed after God has rejected Saul as king, while Saul still reigns.",
+          "certainty": "scripture",
+          "refs": ["1Sam 16:1-2"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/jesses-youngest.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of Samuel pouring oil on the shepherd boy David as his brothers watch.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "five-smooth-stones",
+      "title": "A sling and five stones",
+      "era": "kingdom",
+      "when": "In Saul's war with the Philistines",
+      "recap": "Jesse sends David to the camp with food for his brothers. David hears Goliath and asks who this man is, to defy God's armies. His eldest brother is angry and calls him proud. Saul tells him, “You are just a boy.” David answers as a shepherd: he has killed lions and bears to save his lambs. He tries on the king's armor, can't walk in it, and takes it off. Then he goes out with his staff, his sling and five smooth stones. One stone brings Goliath down.",
+      "world": "A sling was what shepherds used to drive off wild animals. It was also a real weapon of war. Judges tells of slingers who could aim at a hair and not miss. So David isn't unarmed. He fights the way he already knows how, not the way a king would. He also says why he thinks he'll live: the LORD saved him from the lion and the bear, and will save him from this man too.",
+      "ideas": ["david-and-goliath"],
+      "seeIt": {
+        "place": "elah-valley",
+        "ref": "1Sam 17:2",
+        "caption": "The Valley of Elah. The two armies faced each other here for forty days."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "goliath"
+      },
+      "quizzes": ["david-and-goliath-quiz"],
+      "reflect": "David took off armor that was made for someone else. Where are you trying to do something someone else's way?",
+      "bridge": {
+        "before": "David goes back and forth between Saul and his father's sheep. In the Valley of Elah, a giant comes out every day and dares Israel to send a man.",
+        "after": "After the fight David is brought to the king. The king's own son is about to do something no one asked him to do."
+      },
+      "stamp": {
+        "place": "THE BROOK"
+      },
+      "claims": [
+        {
+          "text": "Jesse sends David to the camp with food for his brothers.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:17-20"],
+          "section": "recap"
+        },
+        {
+          "text": "David asks who Goliath is, to defy the armies of the living God, and Eliab is angry and accuses him of pride.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:26-28"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul calls him just a boy, and David says he has killed lions and bears to save his lambs.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:33-36"],
+          "section": "recap"
+        },
+        {
+          "text": "David cannot walk in Saul's armor and takes it off, then goes out with his staff, five smooth stones and his sling.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:38-40"],
+          "section": "recap"
+        },
+        {
+          "text": "One stone strikes Goliath's forehead and he falls.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:49-50"],
+          "section": "recap"
+        },
+        {
+          "text": "The sling was a weapon of choice for shepherds fending off animals and was commonly used in war, including by Israelite militia.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-sling-weapon"],
+          "section": "world"
+        },
+        {
+          "text": "Judges speaks of 700 men who could sling a stone at a hair without missing.",
+          "certainty": "scripture",
+          "refs": ["Judg 20:16"],
+          "section": "world"
+        },
+        {
+          "text": "David says the LORD who delivered him from the lion and the bear will deliver him from the Philistine.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:37"],
+          "section": "world"
+        },
+        {
+          "text": "The armies faced each other in the Valley of Elah, and the Philistine came forward for forty days.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:2-3", "1Sam 17:16"],
+          "section": "seeIt"
+        },
+        {
+          "text": "David went back and forth from Saul to tend his father's sheep.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:15"],
+          "section": "bridge"
+        },
+        {
+          "text": "Goliath challenges Israel to choose a man to fight him, morning and evening.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:8-10", "1Sam 17:16"],
+          "section": "bridge"
+        },
+        {
+          "text": "After the fight David is brought before Saul; then Jonathan gives David his robe.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:57-18:4"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Philistines gather for war against Saul and the men of Israel.",
+          "certainty": "scripture",
+          "refs": ["1Sam 17:1-2"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/a-king-like-the-nations.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of David facing Goliath.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "jonathans-robe",
+      "title": "Jonathan's robe",
+      "era": "kingdom",
+      "when": "At Saul's court",
+      "recap": "Jonathan loves David “as himself.” He takes off his robe and gives it to him, with his sword, his bow and his belt. Saul hears the songs about David, grows jealous and hurls a spear at him. Jonathan can't believe his father wants David dead. At the new moon feast David's seat is empty, and Saul hurls a spear at Jonathan too. Next morning Jonathan shoots an arrow past his servant boy, the sign that David must go. The two friends weep together and part, bound by their oath.",
+      "world": "Giving someone your own robe was a public honor, and here it sealed a covenant, a promise with God as witness. The Mishnah, an early collection of Jewish teaching, names David and Jonathan as its example of love that wants nothing back. Jewish and Christian readers have mostly seen a deep friendship. Some later writers have seen romance. The text doesn't spell it out. What it does show is a prince choosing the man who will be king in his place.",
+      "ideas": ["jonathan-and-david"],
+      "seeIt": {
+        "place": "gibeah",
+        "ref": "1Sam 20:42",
+        "caption": "Gibeah, Saul's town, a little north of Jerusalem. Jonathan went back to the city alone."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jonathan"
+      },
+      "quizzes": ["jonathan-and-david-quiz"],
+      "reflect": "Jonathan was glad for someone who would have the place he might have had. Whose good news is hard for you to be glad about?",
+      "bridge": {
+        "before": "Jonathan is Saul's son, and Saul expects him to be the next king. David is now a hero.",
+        "after": "Jonathan goes back into the city. David leaves with no food and no sword."
+      },
+      "stamp": {
+        "place": "THE FIELD"
+      },
+      "claims": [
+        {
+          "text": "Jonathan loved David as himself, made a covenant with him and gave him his robe, tunic, sword, bow and belt.",
+          "certainty": "scripture",
+          "refs": ["1Sam 18:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Saul is jealous of the women's song and hurls a spear at David.",
+          "certainty": "scripture",
+          "refs": ["1Sam 18:7-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Jonathan at first says his father would not hide such a plan from him.",
+          "certainty": "scripture",
+          "refs": ["1Sam 20:2"],
+          "section": "recap"
+        },
+        {
+          "text": "At the new moon feast Saul rages and hurls his spear at Jonathan.",
+          "certainty": "scripture",
+          "refs": ["1Sam 20:24-33"],
+          "section": "recap"
+        },
+        {
+          "text": "In the morning Jonathan shoots an arrow beyond the boy, the agreed sign that David must go; the friends weep and part with an oath.",
+          "certainty": "scripture",
+          "refs": ["1Sam 20:20-22", "1Sam 20:35-42"],
+          "section": "recap"
+        },
+        {
+          "text": "Jonathan's gift of his robe and weapons sealed their pact and was a public mark of honor.",
+          "certainty": "consensus",
+          "sources": ["cambridge-bible-1-samuel-18"],
+          "section": "world"
+        },
+        {
+          "text": "They swore in the name of the LORD, with the LORD as witness between them.",
+          "certainty": "scripture",
+          "refs": ["1Sam 20:42"],
+          "section": "world"
+        },
+        {
+          "text": "The Mishnah gives David and Jonathan as the love that does not depend on a selfish end.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-david-and-jonathan"],
+          "section": "world"
+        },
+        {
+          "text": "Whether the bond between David and Jonathan was more than friendship is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-david-and-jonathan"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "A deep friendship",
+              "text": "The traditional and mainstream religious reading sees a loyal, non-sexual friendship.",
+              "sources": ["wikipedia-david-and-jonathan"]
+            },
+            {
+              "label": "A romantic side",
+              "text": "Some scholars and writers, from the late Middle Ages on, have seen romantic elements in the story.",
+              "sources": ["wikipedia-david-and-jonathan"]
+            }
+          ]
+        },
+        {
+          "text": "Jonathan tells David he will be king and Jonathan will be second to him.",
+          "certainty": "scripture",
+          "refs": ["1Sam 23:17"],
+          "section": "world"
+        },
+        {
+          "text": "Saul tells Jonathan his kingdom will not be established while David lives.",
+          "certainty": "scripture",
+          "refs": ["1Sam 20:31"],
+          "section": "bridge"
+        },
+        {
+          "text": "David has killed Goliath, and the women of Israel's cities sing about him.",
+          "certainty": "scripture",
+          "refs": ["1Sam 18:6-7"],
+          "section": "bridge"
+        },
+        {
+          "text": "At Nob David asks for bread and says he has no sword with him.",
+          "certainty": "scripture",
+          "refs": ["1Sam 21:3", "1Sam 21:8"],
+          "section": "bridge"
+        },
+        {
+          "text": "Saul lived at Gibeah, and Jonathan went back into the city.",
+          "certainty": "scripture",
+          "refs": ["1Sam 15:34", "1Sam 20:42"],
+          "section": "seeIt"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "hungry-and-hunted",
+      "title": "Hungry, and hunted",
+      "era": "kingdom",
+      "when": "On the run from Saul",
+      "recap": "David tells the priest Ahimelech that the king has sent him on a secret mission. It isn't true. The only bread is the holy Bread of the Presence. Ahimelech gives him some, and Goliath's sword. David hides in the cave of Adullam, where about four hundred men in trouble or debt join him. But one of Saul's men saw him at Nob. Saul has the priests killed for helping him, and then their whole town. One of Ahimelech's sons escapes and tells David. “I myself am responsible,” David says.",
+      "world": "The Bread of the Presence was twelve loaves set out before God and replaced every Sabbath. It was for the priests to eat. In the Gospels, some Pharisees fault Jesus' disciples for picking grain on the Sabbath. He answers with this story of David, hungry at Nob. The ruin usually identified as Adullam lies near the Valley of Elah, so David was hiding close to where he had fought Goliath.",
+      "ideas": ["bread-of-the-presence"],
+      "seeIt": {
+        "place": "adullam",
+        "ref": "1Sam 22:1-2",
+        "caption": "Adullam, near the Valley of Elah. David's family came to him here too."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "ahimelech"
+      },
+      "quizzes": ["bread-of-the-presence-quiz"],
+      "reflect": "David got away, and other people paid for it. What have you had to take responsibility for that you couldn't put right?",
+      "bridge": {
+        "before": "David heads alone for Nob, a town of priests. He needs help, and he hides the reason.",
+        "after": "In another cave, David has Saul within reach. He cuts a corner from the king's robe and lets him go. The next man to cross him isn't a king."
+      },
+      "stamp": {
+        "place": "ADULLAM"
+      },
+      "claims": [
+        {
+          "text": "David tells Ahimelech the king has sent him on a mission no one may know about.",
+          "certainty": "scripture",
+          "refs": ["1Sam 21:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Ahimelech gives David the consecrated bread and the sword of Goliath.",
+          "certainty": "scripture",
+          "refs": ["1Sam 21:4-9"],
+          "section": "recap"
+        },
+        {
+          "text": "David hides in the cave of Adullam, and about four hundred men who are distressed, in debt or discontented gather to him.",
+          "certainty": "scripture",
+          "refs": ["1Sam 22:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Doeg, who saw David at Nob, tells Saul, and Saul has the priests and their town killed.",
+          "certainty": "scripture",
+          "refs": ["1Sam 21:7", "1Sam 22:9-19"],
+          "section": "recap"
+        },
+        {
+          "text": "Abiathar escapes, and David says he himself is responsible.",
+          "certainty": "scripture",
+          "refs": ["1Sam 22:20-22"],
+          "section": "recap"
+        },
+        {
+          "text": "Twelve loaves were set out before the LORD every Sabbath, for Aaron and his sons to eat.",
+          "certainty": "scripture",
+          "refs": ["Lev 24:5-9"],
+          "section": "world"
+        },
+        {
+          "text": "When Pharisees object to the disciples picking grain on the Sabbath, Jesus reminds them of David and the consecrated bread.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:23-26"],
+          "section": "world"
+        },
+        {
+          "text": "The ruin usually identified as Adullam lies by the southern end of a valley that runs into the Valley of Elah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-adullam"],
+          "section": "world"
+        },
+        {
+          "text": "David's brothers and his father's household went down to him at Adullam.",
+          "certainty": "scripture",
+          "refs": ["1Sam 22:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Nob is the city of the priests.",
+          "certainty": "scripture",
+          "refs": ["1Sam 22:19"],
+          "section": "bridge"
+        },
+        {
+          "text": "David comes to Nob alone and tells the priest a false story about why.",
+          "certainty": "scripture",
+          "refs": ["1Sam 21:1-2"],
+          "section": "bridge"
+        },
+        {
+          "text": "In a cave near En-gedi, David cuts off a corner of Saul's robe and will not harm him.",
+          "certainty": "scripture",
+          "refs": ["1Sam 24:1-7"],
+          "section": "bridge"
+        },
+        {
+          "text": "David fled from Saul.",
+          "certainty": "scripture",
+          "refs": ["1Sam 21:10"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "abigail-on-the-road",
+      "title": "Abigail on the road",
+      "era": "kingdom",
+      "when": "After Samuel dies",
+      "recap": "David's men have guarded the shepherds of a rich man named Nabal and taken nothing. At shearing time David asks him for food. “Who is David?” Nabal answers. David straps on his sword and swears to kill every male there by morning. A servant tells Nabal's wife, Abigail. She rides out with food and bows down to David. Don't carry the guilt of needless blood, she asks. David stops. “Blessed is your discernment,” he says. About ten days later Nabal dies, and David asks Abigail to marry him.",
+      "world": "Sheepshearing was a time for feasting, and David's men had earned some thanks. Nabal's name means fool, and Abigail says so herself. She has no soldiers, only food and words. She tells David that God will give him a lasting house, before any prophet has said it to him. The Talmud counts her among seven women prophets of Israel. David doesn't defend what he meant to do. He thanks God for sending her to stop him.",
+      "ideas": ["abigail"],
+      "seeIt": {
+        "place": "carmel",
+        "ref": "1Sam 25:2",
+        "caption": "Carmel in Judah, where Nabal sheared his sheep. It isn't the Mount Carmel in the north."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "abigail"
+      },
+      "quizzes": ["abigail-quiz"],
+      "reflect": "Abigail reached David while he could still turn back. Whose voice can stop you when you're angry?",
+      "bridge": {
+        "before": "Samuel, who poured the oil on David, has died. David now leads about six hundred men in the wilderness, and they need to eat.",
+        "after": "David spares Saul once more, then goes to live among the Philistines to get away from him. When the Philistines march on Israel, Saul and Jonathan go out to meet them."
+      },
+      "stamp": {
+        "place": "THE RAVINE"
+      },
+      "claims": [
+        {
+          "text": "David's men protected Nabal's shepherds; at shearing time David asks for food, and Nabal refuses with an insult.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:4-11", "1Sam 25:15-16"],
+          "section": "recap"
+        },
+        {
+          "text": "David straps on his sword and swears to kill every male of Nabal's by morning.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:13", "1Sam 25:21-22"],
+          "section": "recap"
+        },
+        {
+          "text": "A servant tells Abigail, who loads donkeys with food, rides out and bows at David's feet.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:14-24"],
+          "section": "recap"
+        },
+        {
+          "text": "She asks him to avoid the guilt of needless bloodshed, and he blesses her discernment.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:31-33"],
+          "section": "recap"
+        },
+        {
+          "text": "About ten days later Nabal dies, and David asks Abigail to become his wife.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:38-40"],
+          "section": "recap"
+        },
+        {
+          "text": "Sheepshearing was a time of festivity, and David's protection of the flocks entitled him to some return.",
+          "certainty": "consensus",
+          "sources": ["cambridge-bible-1-samuel-25"],
+          "section": "world"
+        },
+        {
+          "text": "The name Nabal means fool.",
+          "certainty": "consensus",
+          "sources": ["cambridge-bible-1-samuel-25"],
+          "section": "world"
+        },
+        {
+          "text": "Abigail says Nabal lives up to his name.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:25"],
+          "section": "world"
+        },
+        {
+          "text": "Abigail says the LORD will make David a lasting dynasty.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:28"],
+          "section": "world"
+        },
+        {
+          "text": "The Talmud counts Abigail among seven women prophets.",
+          "certainty": "tradition",
+          "sources": ["jwa-abigail-midrash"],
+          "section": "world"
+        },
+        {
+          "text": "David blesses the LORD for sending Abigail to keep him from bloodshed.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:32-34"],
+          "section": "world"
+        },
+        {
+          "text": "Nabal was shearing his sheep in Carmel.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Samuel dies; four hundred men go with David and two hundred stay with the supplies.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:1", "1Sam 25:13"],
+          "section": "bridge"
+        },
+        {
+          "text": "David spares Saul again, then settles among the Philistines.",
+          "certainty": "scripture",
+          "refs": ["1Sam 26:7-12", "1Sam 27:1-4"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Philistines gather against Israel, and Saul gathers all Israel at Gilboa, where he and Jonathan fight.",
+          "certainty": "scripture",
+          "refs": ["1Sam 28:1-4", "1Sam 31:1-2"],
+          "section": "bridge"
+        },
+        {
+          "text": "Samuel dies before David goes down to the wilderness.",
+          "certainty": "scripture",
+          "refs": ["1Sam 25:1"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-place-at-the-table",
+      "title": "A seat at the king's table",
+      "era": "kingdom",
+      "when": "When Saul falls, and years later",
+      "recap": "A man brings David Saul's crown and says he killed him. David tears his clothes and weeps, and has the man put to death. Then he sings for the king who hunted him and the friend he loved: “How the mighty have fallen!” Years later, as king, David looks for anyone left of Saul's family, to be kind for Jonathan's sake. Jonathan's son Mephibosheth comes, lame in both feet. “Do not be afraid,” David says. He gives him Saul's land and a lasting place at his table.",
+      "world": "Being sent for by a new king could be dangerous. In Kings, Baasha takes Israel's throne and kills the whole family of the king before him. David looks for Saul's family to show them hesed, a Hebrew word for kindness or love. He had sworn it to Jonathan. Another story is harder to read. During a famine David hands over seven of Saul's descendants to be put to death, and spares Mephibosheth because of that same oath.",
+      "ideas": ["how-the-mighty-have-fallen", "a-seat-at-the-kings-table"],
+      "seeIt": {
+        "place": "mount-gilboa",
+        "ref": "2Sam 1:21",
+        "caption": "Mount Gilboa. David's song asks that no dew or rain fall here."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "mephibosheth"
+      },
+      "quizzes": [
+        "how-the-mighty-have-fallen-quiz",
+        "a-seat-at-the-kings-table-quiz"
+      ],
+      "reflect": "David kept a promise after the friend he made it to was gone. What promise do you want to keep, even if no one checks?",
+      "bridge": {
+        "before": "Israel has lost the battle on Mount Gilboa. Saul and Jonathan are both dead. David is far off when it happens, sent home by the Philistine commanders.",
+        "after": "In these years Judah, and later all Israel, make David king. He takes Jerusalem, brings the ark there and hears God promise him a throne that lasts. The Line of David and The ark of the covenant tell those stories. This path stays with the man."
+      },
+      "stamp": {
+        "place": "THE TABLE"
+      },
+      "claims": [
+        {
+          "text": "A man brings David Saul's crown and says he killed him; David tears his clothes, weeps and has the man put to death.",
+          "certainty": "scripture",
+          "refs": ["2Sam 1:6-16"],
+          "section": "recap"
+        },
+        {
+          "text": "David laments Saul and Jonathan.",
+          "certainty": "scripture",
+          "refs": ["2Sam 1:17-27"],
+          "section": "recap"
+        },
+        {
+          "text": "David asks who is left of Saul's house and is told of Jonathan's son, lame in both feet.",
+          "certainty": "scripture",
+          "refs": ["2Sam 9:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "David tells Mephibosheth not to be afraid, restores Saul's land and gives him a permanent place at his table.",
+          "certainty": "scripture",
+          "refs": ["2Sam 9:6-13"],
+          "section": "recap"
+        },
+        {
+          "text": "When Baasha became king he struck down the whole household of Jeroboam.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 15:28-29"],
+          "section": "world"
+        },
+        {
+          "text": "Hesed is a Hebrew word for kindness or love between people, and for God's steadfast mercy.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-chesed"],
+          "section": "world"
+        },
+        {
+          "text": "David had sworn to Jonathan not to cut off his loving devotion from his household.",
+          "certainty": "scripture",
+          "refs": ["1Sam 20:14-17"],
+          "section": "world"
+        },
+        {
+          "text": "During a famine David hands over seven of Saul's descendants to be put to death, and spares Mephibosheth because of his oath with Jonathan.",
+          "certainty": "scripture",
+          "refs": ["2Sam 21:1-9"],
+          "section": "world"
+        },
+        {
+          "text": "David's lament asks that the mountains of Gilboa have no dew or rain.",
+          "certainty": "scripture",
+          "refs": ["2Sam 1:21"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Saul and Jonathan die at Mount Gilboa, while David is at Ziklag.",
+          "certainty": "scripture",
+          "refs": ["1Sam 31:1-6", "2Sam 1:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Philistine commanders have David sent back before the battle.",
+          "certainty": "scripture",
+          "refs": ["1Sam 29:4-11"],
+          "section": "bridge"
+        },
+        {
+          "text": "Judah anoints David king, and later all Israel does.",
+          "certainty": "scripture",
+          "refs": ["2Sam 2:4", "2Sam 5:3"],
+          "section": "bridge"
+        },
+        {
+          "text": "David takes Jerusalem, brings the ark there and receives God's promise of a lasting throne.",
+          "certainty": "scripture",
+          "refs": ["2Sam 5:6-10", "2Sam 6:12-17", "2Sam 7:16"],
+          "section": "bridge"
+        },
+        {
+          "text": "Mephibosheth was five when Saul and Jonathan died, and has a young son when David sends for him.",
+          "certainty": "scripture",
+          "refs": ["2Sam 4:4", "2Sam 9:12"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "nathans-story",
+      "title": "Bathsheba, and a prophet's story",
+      "era": "kingdom",
+      "when": "In spring, while the army is away",
+      "recap": "From his roof David sees a woman bathing. She is Bathsheba, and her husband Uriah is one of his soldiers. David sends for her and sleeps with her. He is the king and she can't refuse; it is an abuse of power. When she becomes pregnant, he has Uriah left to die in battle, and marries her. Nathan the prophet tells of a rich man who took a poor man's only lamb. David is furious. “You are that man!” says Nathan. “I have sinned against the LORD,” David answers.",
+      "world": "The text puts the blame on David. What he did “was evil in the sight of the LORD.” In the Talmud, some rabbis argue that he did not sin with her. Psalm 51 has a heading that ties it to Nathan's visit. Many readers take it as David's own prayer, while many scholars think such links to David were made later. Jews say one line of it before their main daily prayer. Orthodox Christians pray it every day, and many churches use it on Ash Wednesday.",
+      "ideas": ["david-and-bathsheba", "create-in-me-a-clean-heart"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Sam 11:2",
+        "caption": "Jerusalem. From the palace roof David saw Bathsheba bathing."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "nathan"
+      },
+      "quizzes": [
+        "david-and-bathsheba-quiz",
+        "create-in-me-a-clean-heart-quiz"
+      ],
+      "reflect": "David saw the wrong at once when it was someone else's story. What helps you see it in your own?",
+      "bridge": {
+        "before": "David rules all Israel from a palace in Jerusalem. The army has gone to war, and this time he has stayed home.",
+        "after": "Nathan has said the sword will not leave David's house. Now he says God has taken away David's sin. But the child Bathsheba has borne him dies. What David has done isn't over."
+      },
+      "stamp": {
+        "place": "THE ROOF"
+      },
+      "claims": [
+        {
+          "text": "David sees Bathsheba from the roof, is told she is Uriah's wife, sends messengers for her and sleeps with her.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:2-4"],
+          "section": "recap"
+        },
+        {
+          "text": "When she is pregnant, David tries to send Uriah home, then orders Joab to leave him exposed in the fiercest fighting, and he dies.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:5-17"],
+          "section": "recap"
+        },
+        {
+          "text": "After her mourning David brings her to his house, and she becomes his wife and bears a son.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:27"],
+          "section": "recap"
+        },
+        {
+          "text": "Nathan tells of a rich man who took a poor man's lamb, and David burns with anger.",
+          "certainty": "scripture",
+          "refs": ["2Sam 12:1-6"],
+          "section": "recap"
+        },
+        {
+          "text": "Nathan says David is that man, and David says he has sinned against the LORD.",
+          "certainty": "scripture",
+          "refs": ["2Sam 12:7", "2Sam 12:13"],
+          "section": "recap"
+        },
+        {
+          "text": "What David had done was evil in the sight of the LORD.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:27"],
+          "section": "world"
+        },
+        {
+          "text": "Nathan's rebuke is addressed to David.",
+          "certainty": "scripture",
+          "refs": ["2Sam 12:7-10"],
+          "section": "world"
+        },
+        {
+          "text": "In the Talmud, some rabbis argue that David did not sin with Bathsheba.",
+          "certainty": "tradition",
+          "sources": ["soncino-shabbat-56a"],
+          "section": "world"
+        },
+        {
+          "text": "The heading of Psalm 51 ties it to Nathan's coming to David after Bathsheba.",
+          "certainty": "scripture",
+          "refs": ["Ps 51:1"],
+          "section": "world"
+        },
+        {
+          "text": "Whether Psalm 51 comes from David himself is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-psalms", "wikipedia-psalm-51"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "David's own prayer",
+              "text": "The heading links the psalm to David, and Jewish and Christian tradition has read it as his confession.",
+              "sources": ["wikipedia-psalm-51"]
+            },
+            {
+              "label": "Linked to David later",
+              "text": "Modern scholars generally do not accept David as the author and see such headings as ways to link writings with well-known figures.",
+              "sources": ["wikipedia-psalms"]
+            }
+          ]
+        },
+        {
+          "text": "Jews say “O Lord, open my lips” from Psalm 51 before the Amidah, the Eastern Orthodox Church reads the psalm several times every day, and parts of it are used on Ash Wednesday in Catholic and Protestant lectionaries.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-psalm-51"],
+          "section": "world"
+        },
+        {
+          "text": "David saw Bathsheba from the roof of the palace.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The army goes to war and David stays in Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "Nathan says the LORD has taken away David's sin, that the sword will not depart from his house, and that the child will die.",
+          "certainty": "scripture",
+          "refs": ["2Sam 12:10-18"],
+          "section": "bridge"
+        },
+        {
+          "text": "It was spring, the time when kings go out to war.",
+          "certainty": "scripture",
+          "refs": ["2Sam 11:1"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "absalom-my-son",
+      "title": "O my son Absalom",
+      "era": "kingdom",
+      "when": "Years later, when his sons are grown",
+      "recap": "Absalom is let back home. For two years David won't see him; then he does, and kisses him. Absalom wins the people over at the city gate and is named king. David leaves Jerusalem barefoot and weeping. A man throws stones and curses, and David lets him. As his army marches out, David asks for Absalom to be treated gently. Absalom's head is caught in an oak, and Joab and his men kill him. “If only I had died instead of you,” David cries, “O Absalom, my son, my son!”",
+      "world": "The gate was where a town's elders sat to settle disputes, so it was the right place to win people who wanted justice. In the Kidron Valley, which David crossed that day, stands a tall monument called Absalom's Tomb. It was made about a thousand years after him. For centuries Jews, Christians and Muslims passing by threw stones at it. John says Jesus crossed the Kidron too, on the night he was arrested.",
+      "ideas": ["absaloms-revolt", "o-my-son-absalom"],
+      "seeIt": {
+        "place": "mount-of-olives",
+        "ref": "2Sam 15:30",
+        "caption": "The Mount of Olives, east of Jerusalem. David climbed it barefoot, with his head covered."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "absalom"
+      },
+      "quizzes": ["absaloms-revolt-quiz", "o-my-son-absalom-quiz"],
+      "reflect": "David went on loving a son who had turned on him. Who is hard for you to love, and hard to stop loving?",
+      "bridge": {
+        "before": "David's son Amnon forced himself on his half-sister Tamar. David was furious, but the Hebrew text tells of no punishment. Two years later her brother Absalom had Amnon killed, and fled.",
+        "after": "Joab tells the king to get up, or he will lose his army too. David goes and sits in the gate. He gets his kingdom back, and his son is gone."
+      },
+      "stamp": {
+        "place": "THE GATE"
+      },
+      "claims": [
+        {
+          "text": "David lets Absalom return but does not see him for two years; then he sees him and kisses him.",
+          "certainty": "scripture",
+          "refs": ["2Sam 14:21-33"],
+          "section": "recap"
+        },
+        {
+          "text": "Absalom wins people over by the road to the city gate and has himself proclaimed king in Hebron.",
+          "certainty": "scripture",
+          "refs": ["2Sam 15:2-6", "2Sam 15:10"],
+          "section": "recap"
+        },
+        {
+          "text": "David leaves Jerusalem and climbs the Mount of Olives weeping and barefoot.",
+          "certainty": "scripture",
+          "refs": ["2Sam 15:14-30"],
+          "section": "recap"
+        },
+        {
+          "text": "Shimei curses David and throws stones, and David tells his men to leave him alone.",
+          "certainty": "scripture",
+          "refs": ["2Sam 16:5-13"],
+          "section": "recap"
+        },
+        {
+          "text": "David orders his commanders to treat Absalom gently; Absalom is caught in an oak and Joab kills him.",
+          "certainty": "scripture",
+          "refs": ["2Sam 18:5-15"],
+          "section": "recap"
+        },
+        {
+          "text": "David weeps and says he wishes he had died instead of Absalom.",
+          "certainty": "scripture",
+          "refs": ["2Sam 18:33"],
+          "section": "recap"
+        },
+        {
+          "text": "Elders sat at the town gate to settle cases.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:1-2", "Deut 21:19"],
+          "section": "world"
+        },
+        {
+          "text": "The monument in the Kidron Valley called the Tomb of Absalom dates from the 1st century AD, and for centuries Jews, Christians and Muslims threw stones at it as they passed.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tomb-of-absalom"],
+          "section": "world"
+        },
+        {
+          "text": "David crossed the Kidron Valley as he fled.",
+          "certainty": "scripture",
+          "refs": ["2Sam 15:23"],
+          "section": "world"
+        },
+        {
+          "text": "On the night of his arrest Jesus crossed the Kidron Valley.",
+          "certainty": "scripture",
+          "refs": ["John 18:1-3"],
+          "section": "world"
+        },
+        {
+          "text": "David went up the Mount of Olives barefoot with his head covered.",
+          "certainty": "scripture",
+          "refs": ["2Sam 15:30"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Amnon forced himself on his half-sister Tamar; David was furious; two years later Absalom had Amnon killed and fled.",
+          "certainty": "scripture",
+          "refs": [
+            "2Sam 13:14",
+            "2Sam 13:21-23",
+            "2Sam 13:28-29",
+            "2Sam 13:37-38"
+          ],
+          "section": "bridge"
+        },
+        {
+          "text": "Joab tells David to get up and speak to his men, and David sits in the gate.",
+          "certainty": "scripture",
+          "refs": ["2Sam 19:5-8"],
+          "section": "bridge"
+        },
+        {
+          "text": "David returns to Jerusalem as king.",
+          "certainty": "scripture",
+          "refs": ["2Sam 19:14-15", "2Sam 20:3"],
+          "section": "bridge"
+        },
+        {
+          "text": "Absalom's revolt comes years after Amnon's death: three in Geshur, two in Jerusalem without seeing the king, then four more.",
+          "certainty": "scripture",
+          "refs": ["2Sam 13:38", "2Sam 14:28", "2Sam 15:7"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "araunahs-floor",
+      "title": "The threshing floor",
+      "era": "kingdom",
+      "when": "Late in David's reign",
+      "recap": "David orders his fighting men counted, though even Joab asks why. Afterward David's “conscience was stricken.” The prophet Gad gives him three punishments to choose from. David chooses to fall into God's hands, and a plague kills seventy thousand people. He begs God to turn it on him instead: “But these sheep, what have they done?” Gad sends him to build an altar on Araunah's threshing floor. Araunah offers it as a gift. David pays, because he won't offer God something “that cost me nothing.” The plague stops.",
+      "world": "A threshing floor was a flat place, often up high, where the wind could blow the chaff from the grain. Chronicles says Solomon built the temple on this one. Tradition places it on today's Temple Mount, the holiest place in Judaism and holy to Muslims too. The story is a hard one. The book of Samuel doesn't say why the count was wrong. It says God was angry with Israel and stirred David to it, yet David says the sin is his. Chronicles says Satan stirred him.",
+      "ideas": ["the-threshing-floor"],
+      "seeIt": {
+        "place": "temple-mount",
+        "ref": "2Sam 24:18",
+        "caption": "The Temple Mount in Jerusalem. Chronicles puts Araunah's threshing floor where the temple was built."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joab"
+      },
+      "quizzes": ["the-threshing-floor-quiz"],
+      "reflect": "David wouldn't give God something that had cost him nothing. What have you given that really cost you?",
+      "bridge": {
+        "before": "The last story in 2 Samuel is about another sin of David's. This time he sees it before a prophet comes to tell him.",
+        "after": "Chronicles says Solomon, not David, will build the temple here. This path ends one chapter back, at harvest time, with David thirsty."
+      },
+      "stamp": {
+        "place": "ARAUNAH'S FLOOR"
+      },
+      "claims": [
+        {
+          "text": "David orders a count of the fighting men, and Joab asks why he wants it.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "David's conscience is stricken, and Gad offers him three options.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:10-13"],
+          "section": "recap"
+        },
+        {
+          "text": "David chooses the LORD's hand, and seventy thousand people die of plague.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:14-15"],
+          "section": "recap"
+        },
+        {
+          "text": "David asks that God's hand fall on him rather than on the people.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:17"],
+          "section": "recap"
+        },
+        {
+          "text": "David insists on paying Araunah, builds an altar, and the plague stops.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:18-25"],
+          "section": "recap"
+        },
+        {
+          "text": "Threshing floors were flat surfaces, often in high places, where the wind helped separate grain from chaff.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-threshing-floor"],
+          "section": "world"
+        },
+        {
+          "text": "Chronicles says Solomon built the temple on the threshing floor of Ornan the Jebusite.",
+          "certainty": "scripture",
+          "refs": ["2Chr 3:1"],
+          "section": "world"
+        },
+        {
+          "text": "The Temple Mount is the holiest site in Judaism and the third holiest in Islam for Sunni and Shia Muslims.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-mount"],
+          "section": "world"
+        },
+        {
+          "text": "Samuel says the LORD's anger stirred David to take the census; Chronicles says Satan incited him.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:1", "1Chr 21:1"],
+          "section": "world"
+        },
+        {
+          "text": "Gad tells David to build an altar on the threshing floor of Araunah the Jebusite.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:18"],
+          "section": "seeIt"
+        },
+        {
+          "text": "David's conscience is stricken before Gad comes to him.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:10-12"],
+          "section": "bridge"
+        },
+        {
+          "text": "Solomon, not David, builds the temple.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 5:3-5", "2Chr 3:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "The chapter before tells how David longed for water.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:15"],
+          "section": "bridge"
+        },
+        {
+          "text": "An older standard commentary reads several signs as pointing to the later years of David's reign, though the text gives no date.",
+          "certainty": "consensus",
+          "sources": ["cambridge-bible-2-samuel-24"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-well-at-bethlehem",
+      "title": "Water from Bethlehem",
+      "era": "kingdom",
+      "when": "At harvest, in a Philistine war",
+      "recap": "David says how he'd love a drink from the well by Bethlehem's gate. Three men break through the Philistine camp and bring him some. David won't drink it. He pours it out to the LORD: “Is this not the blood of the men who risked their lives?” The story sits in a list of his best fighters. The last name on the list is Uriah the Hittite. Just before the list come David's last words, about a just ruler who is “like the light of the morning at sunrise.”",
+      "world": "Pouring out a drink was a way of giving it to God. In the law of Moses, blood too was poured out on the ground “like water” and never eaten. So David treats the water as if it were his men's lives. Kings later says David did what was right all his life, “except in the matter of Uriah the Hittite.” Jews and Christians still sing and pray the psalms that carry his name. The Bible keeps the songs and the list with Uriah's name.",
+      "ideas": ["water-from-bethlehem"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "2Sam 23:15",
+        "caption": "Bethlehem, David's hometown. He wanted water from the well near its gate."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "uriah"
+      },
+      "quizzes": ["water-from-bethlehem-quiz"],
+      "reflect": "The story of David's life keeps Uriah's name in it. What part of your own story would you want told honestly?",
+      "bridge": {
+        "before": "This small story looks back. The Philistines hold Bethlehem, and David is at the cave of Adullam.",
+        "after": "David dies an old man in Jerusalem, and Bathsheba's son Solomon sits on his throne. The Line of David picks up the story from there."
+      },
+      "stamp": {
+        "place": "THE WELL"
+      },
+      "claims": [
+        {
+          "text": "David longs for water from the well at Bethlehem's gate, and three men break through the Philistine camp to bring it.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:15-16"],
+          "section": "recap"
+        },
+        {
+          "text": "David will not drink it and pours it out to the LORD.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:16-17"],
+          "section": "recap"
+        },
+        {
+          "text": "The list of David's mighty men ends with Uriah the Hittite.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:39"],
+          "section": "recap"
+        },
+        {
+          "text": "David's last words describe a just ruler as morning light.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "David's pouring out of the water is described with the sacrificial term for a drink offering.",
+          "certainty": "consensus",
+          "sources": ["cambridge-bible-2-samuel-23"],
+          "section": "world"
+        },
+        {
+          "text": "Blood was not to be eaten but poured on the ground like water.",
+          "certainty": "scripture",
+          "refs": ["Deut 12:16"],
+          "section": "world"
+        },
+        {
+          "text": "Kings says David did right all the days of his life except in the matter of Uriah.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 15:5"],
+          "section": "world"
+        },
+        {
+          "text": "Many psalms carry David's name in their headings, and psalms are used in Jewish and Christian worship.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-psalms"],
+          "section": "world"
+        },
+        {
+          "text": "David longed for water from the well near the gate of Bethlehem.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:15"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Philistine garrison is at Bethlehem and David is at the cave of Adullam.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:13-14"],
+          "section": "bridge"
+        },
+        {
+          "text": "David dies old and is buried in the City of David, and Solomon sits on his throne.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 1:1", "1Kgs 2:10-12"],
+          "section": "bridge"
+        },
+        {
+          "text": "Solomon is Bathsheba's son.",
+          "certainty": "scripture",
+          "refs": ["2Sam 12:24"],
+          "section": "bridge"
+        },
+        {
+          "text": "The three men came to David at harvest time.",
+          "certainty": "scripture",
+          "refs": ["2Sam 23:13"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "status": "draft"
+}

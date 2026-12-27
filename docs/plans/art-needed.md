@@ -582,6 +582,14 @@ Wanted:
 | The cross | simon-carries-it | none fits; sketch a man coming in from the fields, stopped at the city gate by a soldier's hand on his shoulder, a beam on the ground (Mark 15:21) |
 | The cross | crucified-with-christ | none fits; sketch Paul at a writing table, one hand on his chest, an empty place at a shared table behind him (Gal 2:20) |
 | The cross | nailed-to-the-cross | none fits; sketch a handwritten note with a nail through it on rough wood, no figure (Col 2:14) |
+| David | jonathans-robe | none fits; sketch Jonathan holding out his robe and bow to David, both standing in an open field (1 Sam 18:3-4) |
+| David | hungry-and-hunted | none fits; sketch a priest holding out flat loaves to David, alone and dusty, a wrapped sword on the wall behind (1 Sam 21:4-9) |
+| David | abigail-on-the-road | none fits; sketch Abigail kneeling on a hill path before David, loaded donkeys behind her, his hand coming off his sword (1 Sam 25:20-24) |
+| David | a-place-at-the-table | none fits; sketch Mephibosheth, his crutches beside him, seated among others at a king's table (2 Sam 9:11-13) |
+| David | nathans-story | none fits; sketch Nathan standing before David's throne, one hand open, telling a story; no Bathsheba (2 Sam 12:1-7) |
+| David | absalom-my-son | none fits; sketch David sitting alone in the room over the gate, face covered, an empty road below (2 Sam 18:33) |
+| David | araunahs-floor | none fits; sketch a threshing floor on a hilltop, oxen and a wooden sledge, David holding out silver to Araunah (2 Sam 24:18-24) |
+| David | the-well-at-bethlehem | none fits; sketch David pouring water from a jar on the ground, three tired men watching (2 Sam 23:16-17) |
 
 ## Key ideas still short of two pictures
 
