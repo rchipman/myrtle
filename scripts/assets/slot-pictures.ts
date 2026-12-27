@@ -9,6 +9,9 @@
  *   { chapter: "Gen 13", file: "File:X.jpg", sourceUrl, title, credit, alt, focus? }
  *   { idea: "joshua/achans-sin", brief: "...", reuse | file... }
  *
+ * A white mount is cut off as a picture is fetched; `crop` ([left, top,
+ * right, bottom], fractions of what is left) cuts a paper edge or caption.
+ *
  * An idea pick fills the slot with that brief, or adds a slot with it when
  * there is none. A slot already holding a picture is left alone, so a run can
  * be repeated. A pick with nudity stops the run: it needs a swap made by
@@ -20,7 +23,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { fetchCommons, sleep } from "./commons";
+import { fetchCommons, sleep, type Crop } from "./commons";
 
 const WIDTH = 1200;
 
@@ -40,6 +43,7 @@ type Fetch = {
   credit: string;
   alt: string;
   focus?: [number, number];
+  crop?: Crop;
   nudity?: true;
 };
 type Pick = ({ chapter: string } | { idea: string; brief: string }) &
@@ -112,7 +116,7 @@ async function picture(p: Pick, src: string): Promise<Image> {
   }
   const out = path.join(root, "public", src);
   if (!dry && !existsSync(out)) {
-    await fetchCommons(p.file, out, WIDTH);
+    await fetchCommons(p.file, out, WIDTH, p.crop);
     await sleep(1500);
   }
   return {
