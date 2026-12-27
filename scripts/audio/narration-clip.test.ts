@@ -10,6 +10,7 @@ import {
   shapeTail,
   staticTail,
   tailBurst,
+  choicePausesMs,
   tooLong,
   voicedClip,
   windows,
@@ -37,6 +38,25 @@ describe("narration clip guard", () => {
   it("refuses a clip that speaks its instructions too", () => {
     // what Rob heard: 22.9 s for 24 words, 13 s of style note first
     expect(tooLong(22912, line)).toMatch(/22\.9 s for 9\.5 s/);
+  });
+  it("counts a number by the words it is said in (questions-read-aloud-rollout)", () => {
+    const words = (t: string) => Math.round((expectedMs(t) / 1000) * 2.6);
+    expect(words("38,000. 288. 1,100,000. 70. 21, (12)")).toBe(
+      3 + 4 + 5 + 1 + 2 + 1,
+    );
+    // read right, 12.1 s, and refused as 5.2 s of words
+    const ask =
+      "How many Levites thirty and older were counted? 38,000. 24,000. 4,000. 288.";
+    expect(tooLong(12100, ask)).toBeNull();
+    expect(tooLong(12100 + 5000, ask)).not.toBeNull();
+  });
+  it("allows a question the pause after each choice (questions-read-aloud-rollout)", () => {
+    const ask = "Who fled the city? Zedekiah. Jeremiah. Baruch. Gedaliah.";
+    expect(choicePausesMs(ask)).toBe(4 * 700);
+    expect(tooLong(10700, ask)).not.toBeNull();
+    expect(tooLong(10700, ask, choicePausesMs(ask))).toBeNull();
+    // still not with the style note read out first
+    expect(tooLong(10700 + 13000, ask, choicePausesMs(ask))).not.toBeNull();
   });
   it("allows 5 s of slack and a tenth of the clip", () => {
     const want = expectedMs(line) + 240;

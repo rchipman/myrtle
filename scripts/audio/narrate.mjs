@@ -51,7 +51,7 @@ import {
 import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { tooLong, voicedClip } from "./narration-clip.mjs";
+import { choicePausesMs, tooLong, voicedClip } from "./narration-clip.mjs";
 import { stamp } from "./clip-versions.mjs";
 import { sendBatches } from "./send-batches.mjs";
 import {
@@ -548,7 +548,11 @@ async function fetchBatch(name, { only, because, item, paid }) {
       );
       const sent = r.metadata ?? {};
       const text = sent.text ?? byKey.get(k)?.text ?? "";
-      const why = tooLong(ms, text);
+      const why = tooLong(
+        ms,
+        text,
+        pathId === QUESTIONS && k.endsWith("-ask") ? choicePausesMs(text) : 0,
+      );
       if (why) {
         // never saved: it spoke something it wasn't given (its instructions)
         console.error(`${k}: refused, ${why}`);

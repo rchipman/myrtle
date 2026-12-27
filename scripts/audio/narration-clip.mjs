@@ -21,6 +21,24 @@ export const PAD_MS = 120;
  * or YAH-weh, each said as one. */
 const JOINED_WORDS = /^\p{Lu}\p{Ll}+(?:-\p{Lu}\p{Ll}+)+\p{P}*$/u;
 
+/** How many words a number is said in: 288 is two hundred eighty-eight, four
+ * (questions-read-aloud-rollout: a question's choices can be all numbers). */
+function numberWords(n) {
+  if (n >= 1e6) return numberWords(Math.floor(n / 1e6)) + 1 + rest(n % 1e6);
+  if (n >= 1e3) return numberWords(Math.floor(n / 1e3)) + 1 + rest(n % 1e3);
+  if (n >= 100) return 2 + rest(n % 100);
+  return n > 20 && n % 10 ? 2 : 1;
+}
+const rest = (n) => (n ? numberWords(n) : 0);
+const NUMBER = /^\p{P}*(\d[\d,]*)\p{P}*$/u;
+
+/** How many words a written word is said in. */
+function saidWords(w) {
+  const n = NUMBER.exec(w);
+  if (n) return numberWords(Number(n[1].replaceAll(",", "")));
+  return JOINED_WORDS.test(w) ? w.split("-").length : 1;
+}
+
 /** How long a clip of these words should run, give or take. */
 export const expectedMs = (text) =>
   Math.round(
@@ -28,21 +46,27 @@ export const expectedMs = (text) =>
       .trim()
       .split(/\s+/)
       .filter(Boolean)
-      .reduce(
-        (n, w) => n + (JOINED_WORDS.test(w) ? w.split("-").length : 1),
-        0,
-      ) /
+      .reduce((n, w) => n + saidWords(w), 0) /
       WORDS_PER_SEC) *
       1000,
   );
 
 /**
+ * The pauses a question is read with: one after each sentence, its choices
+ * each being one (0.7 s, measured over 2,999 questions:
+ * questions-read-aloud-rollout).
+ */
+export const choicePausesMs = (text) =>
+  700 * Math.max(0, text.split(/[.?!]["'’”)]*\s+/).length - 1);
+
+/**
  * Why a clip is refused, or null. A clip far longer than its words is the
  * narrator saying something it wasn't given (its own instructions, Rob
- * heard it on 2026-12-20), so it is never saved.
+ * heard it on 2026-12-20), so it is never saved. `pausesMs` is what its
+ * pauses add, for a question and its choices.
  */
-export function tooLong(ms, text) {
-  const want = expectedMs(text) + 2 * PAD_MS;
+export function tooLong(ms, text, pausesMs = 0) {
+  const want = expectedMs(text) + 2 * PAD_MS + pausesMs;
   return ms > want + SLACK_MS + SLACK_SHARE * want
     ? `${(ms / 1000).toFixed(1)} s for ${(want / 1000).toFixed(1)} s of words`
     : null;
