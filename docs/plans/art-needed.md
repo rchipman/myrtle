@@ -558,6 +558,13 @@ Wanted:
 | Joseph | judah-steps-forward | Doré, Joseph recognized by his brothers |
 | Joseph | what-you-meant-for-evil | Joseph and his brothers after Jacob's death (Doré, plate unchecked) |
 | Joseph | josephs-bones-come-home | none fits; sketch a coffin carried up with Israel's column |
+| Babylon | visitors-from-a-far-country | none fits; sketch Hezekiah showing Babylon's envoys his treasure house (2 Kgs 20:13) |
+| Babylon | seek-the-good-of-the-city | none fits; sketch exiled families building and planting by a Babylonian canal, a letter being read (Jer 29:5) |
+| Babylon | by-babylons-rivers | Fugel, By the Waters of Babylon (in place on the idea); a sketch of harps hung in the willows (Ps 137:2) |
+| Babylon | new-names-at-the-kings-table | Tissot, Daniel and the three young men (in place on the idea); a sketch of the four at a table with vegetables and water (Dan 1:12) |
+| Babylon | the-king-on-the-roof | none fits; sketch Nebuchadnezzar on his roof over the walled city (Dan 4:29-30) |
+| Babylon | writing-on-the-palace-wall | Martin, Belshazzar's Feast (in place on the idea); a sketch of the hand and the temple's cups (Dan 5:3-5) |
+| Babylon | come-out-of-her | none fits; sketch an angel lifting a great stone over the sea, a burning city beyond (Rev 18:21) |
 
 ## Key ideas still short of two pictures
 

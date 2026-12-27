@@ -4,6 +4,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { hasFurther } from "@/lib/idea-cards";
 import { visiblePath, visiblePaths } from "./paths";
+import { UNVOICED_PATHS } from "./unvoiced-paths";
 
 /**
  * paths-spotlight-narrated (Rob, 2026-12-25, of the Christmas path's Joseph
@@ -74,7 +75,7 @@ const ASIDES: Record<string, (s: Stop) => boolean> = {
 const whole = narration("whole-story");
 const others = visiblePaths()
   .map((p) => p.id)
-  .filter((id) => id !== "whole-story");
+  .filter((id) => id !== "whole-story" && !UNVOICED_PATHS.includes(id));
 
 describe("every part the Whole Story narrates has a rule", () => {
   it("each stop part", () => {

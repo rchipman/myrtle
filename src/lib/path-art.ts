@@ -49,6 +49,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     focus: [0.45, 0.35],
     status: "draft",
   },
+  babylon: ["daniel", "setting"], // A lion from Babylon's Processional Way
   elijah: ["2-kings", "hero"], // Angeli, Elijah taken up in a chariot of fire
   jerusalem: ["zechariah", "setting"], // Lear, Jerusalem from the Mount of Olives
   joseph: {

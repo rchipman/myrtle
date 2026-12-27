@@ -1,0 +1,914 @@
+{
+  "id": "babylon",
+  "title": "Babylon: the city of exile",
+  "summary": "Nine stops from the tower on the plain of Shinar to the Babylon of Revelation: Hezekiah's visitors, the captives' road, Jeremiah's letter, the songs by the rivers, Daniel and two proud kings.",
+  "kind": "entity",
+  "follows": "place",
+  "structure": {
+    "name": "Rise and fall",
+    "why": "The city's story comes in three acts: a tower, a captivity and a fall. The tower's builders want a name for themselves, and so does the king who rebuilds the city. Judah's captives have to learn how to live there and still belong to God."
+  },
+  "lesson": "The city's story opens at Babel, with people making a name for themselves. Later Babylon takes Judah's treasure, its kings and its young men. Jeremiah tells the captives to seek that city's good, and the psalm refuses to forget Jerusalem while they live there. Nebuchadnezzar learns to praise the King of heaven; Belshazzar, who knew the story, does not. In Revelation the name belongs to a great city that glorifies herself. God's people can pray for Babylon, and it is not where their story ends.",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "a-tower-on-the-plain",
+      "title": "A tower on the plain",
+      "era": "creation",
+      "when": "The distant past",
+      "recap": "After the flood, Genesis says, everyone spoke one language. People moving east came to the plain of Shinar and made their home there. They baked bricks and planned a city with a tower reaching to the heavens, so that they could make a name for themselves and not be scattered. The LORD came down to see it. He confused their language, and they scattered and stopped building. The place was called Babel.",
+      "world": "The southern plain of Mesopotamia had clay but little building stone, so its cities were made of brick. They raised stepped temple towers called ziggurats. Etemenanki, the ziggurat in Babylon, is often proposed as the tower behind the story, though Genesis names no such building. In Akkadian, a language of Babylon, the city's name can mean “gate of God”. Genesis links it with a Hebrew verb for “confuse”.",
+      "ideas": ["babel"],
+      "seeIt": {
+        "place": "babel",
+        "ref": "Gen 11:2",
+        "caption": "Babel, on the plain of Shinar in what is now Iraq, where Genesis says people began to build a city and a tower."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "nimrod"
+      },
+      "quizzes": ["babel-quiz"],
+      "reflect": "The builders wanted a name for themselves. Where do you feel the pull to make a name for yourself?",
+      "bridge": {
+        "after": "Their city stands unfinished, and Genesis ties its name to confusion. Babel is also the Hebrew Bible's name for Babylon, and the Bible has much more to say about it. By the time of Judah's kings, Babylon has kings of its own."
+      },
+      "stamp": {
+        "place": "SHINAR"
+      },
+      "claims": [
+        {
+          "text": "People settled on a plain in Shinar and planned a city and a tower to make a name for themselves, and the LORD confused their language and scattered them.",
+          "certainty": "scripture",
+          "refs": ["Gen 11:1-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Southern Mesopotamia generally lacks building stone, and its people built in brick.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mesopotamia", "wikipedia-ziggurat"],
+          "section": "world"
+        },
+        {
+          "text": "Ziggurats were stepped temple towers built in the cities of ancient Mesopotamia.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ziggurat"],
+          "section": "world"
+        },
+        {
+          "text": "Etemenanki, the ziggurat of Marduk in Babylon, is often proposed as the structure behind the story. Genesis itself names no such tower.",
+          "certainty": "speculative",
+          "sources": ["wikipedia-tower-of-babel", "natgeo-tower-of-babel"],
+          "section": "world"
+        },
+        {
+          "text": "The Akkadian name for Babylon can mean gate of God. Genesis 11:9 links Babel with a Hebrew verb for confuse, and Babel is the Hebrew Bible's name for Babylon.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tower-of-babel", "wikipedia-babylon"],
+          "section": "world"
+        },
+        {
+          "text": "Babel is the Hebrew Bible's name for Babylon.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tower-of-babel", "wikipedia-babylon"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/flood-and-tower.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the tower of Babel.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "visitors-from-a-far-country",
+      "title": "Visitors from a far country",
+      "era": "divided-kingdom",
+      "when": "Hezekiah's day",
+      "recap": "King Hezekiah of Judah was dying, and he prayed and wept. God gave him fifteen more years. Then envoys came with letters and a gift from Merodach-baladan, king of Babylon, who had heard he was ill. Hezekiah showed them everything in his storehouses. Isaiah asked what they had seen, and then gave him God's word: a time was coming when all of it would be carried off to Babylon, and some of his own descendants too.",
+      "world": "Merodach-baladan is the Bible's form of Marduk-apla-iddina. He was a Chaldean chief who held Babylon's throne against Assyria from about 722 to 710 BC, and again briefly about 703 BC. Assyria threatened Judah as well. The Jewish historian Josephus, writing in the first century AD, says the king of Babylon wanted Hezekiah as an ally. In Kings the reason given is news of the illness, and Chronicles adds that the envoys asked about the sign Hezekiah had been given.",
+      "ideas": ["fifteen-more-years"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Kgs 20:13",
+        "caption": "Jerusalem, where Hezekiah opened his treasure house and his armory to envoys from Babylon."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "merodach-baladan"
+      },
+      "quizzes": ["fifteen-more-years-quiz"],
+      "reflect": "Hezekiah thought there would at least be peace in his own lifetime. Who will live with the results of what you choose this year?",
+      "bridge": {
+        "before": "In Genesis the builders scattered. In Hezekiah's day Babylon is a kingdom, a long way east of Judah. Word of one sick man in Jerusalem has reached its king.",
+        "after": "Nothing has been taken yet. The gold is still in its storehouse, and Hezekiah calls Isaiah's word good, thinking there will be peace while he lives. Judah now has a warning with Babylon's name in it."
+      },
+      "stamp": {
+        "place": "THE TREASURE HOUSE"
+      },
+      "claims": [
+        {
+          "text": "Hezekiah was ill and near death; he prayed and wept, and God added fifteen years to his life.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:1-6"],
+          "section": "recap"
+        },
+        {
+          "text": "Merodach-baladan of Babylon sent letters and a gift, and Hezekiah showed the envoys everything in his storehouses.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:12-13", "Isa 39:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Isaiah said that everything in the palace would be carried off to Babylon and that some of Hezekiah's descendants would serve in its king's palace.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:16-18", "Isa 39:5-7"],
+          "section": "recap"
+        },
+        {
+          "text": "Hezekiah thought there would at least be peace and security in his lifetime.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:19"],
+          "section": "reflect"
+        },
+        {
+          "text": "Merodach-baladan is Marduk-apla-iddina II, a Chaldean who held the throne of Babylon against Assyria about 722 to 710 BC and again briefly about 703 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-marduk-apla-iddina-ii"],
+          "section": "world"
+        },
+        {
+          "text": "Josephus says the king of Babylon sent envoys to Hezekiah and asked him to be his ally and friend.",
+          "certainty": "tradition",
+          "sources": ["josephus-antiquities-10"],
+          "section": "world"
+        },
+        {
+          "text": "Chronicles says the envoys were sent to ask about the sign that had happened in the land.",
+          "certainty": "scripture",
+          "refs": ["2Chr 32:31"],
+          "section": "world"
+        },
+        {
+          "text": "God promised to deliver Hezekiah and Jerusalem from the king of Assyria.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:6"],
+          "section": "world"
+        },
+        {
+          "text": "In Kings, Merodach-baladan sent the envoys because he had heard of Hezekiah's illness.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:12"],
+          "section": "world"
+        },
+        {
+          "text": "Hezekiah called the word from the LORD good, thinking there would be peace in his lifetime.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 20:19"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-captives-marched-out",
+      "title": "The captives are marched out",
+      "era": "exile",
+      "when": "597, then 587 or 586 BC",
+      "recap": "These chapters tell of two times Nebuchadnezzar of Babylon took Jerusalem. In the first, young King Jehoiachin surrendered and was taken away with the treasures and ten thousand captives. His uncle Zedekiah was made king and later rebelled. After a long siege and a famine, the wall was broken. Zedekiah was caught, his sons were killed in front of him, and he was blinded and led to Babylon. The temple, the palace and the houses were burned.",
+      "world": "A Babylonian chronicle records the first capture, about 597 BC. No Babylonian record of the second siege is known, and historians still argue whether the city burned in 587 or 586 BC. Archaeologists have found burnt houses and arrowheads of a kind linked with Babylon's armies. Tablets dug up in Babylon list rations for Jehoiachin, king of Judah, and for his sons.",
+      "ideas": ["the-city-falls"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "2Kgs 24:15",
+        "caption": "Babylon, on the Euphrates in what is now Iraq, where King Jehoiachin and the captives of Judah were taken."
+      },
+      "spotlight": {
+        "kind": "fact",
+        "id": "a-tablet-dates-jerusalems-surrender"
+      },
+      "quizzes": ["the-city-falls-quiz"],
+      "reflect": "Imagine leaving as the captives did. If you had to leave home, what would you most want to carry?",
+      "bridge": {
+        "before": "The warning outlives Hezekiah. Five more kings rule in Jerusalem, and then an army from Babylon camps outside the wall. The king who goes out to surrender is one of Hezekiah's own family.",
+        "after": "The storehouses Hezekiah was proud of are empty. Yet the last scene of 2 Kings is set in Babylon, where Jehoiachin is let out of prison and given a place at the king's table. David's line is still alive, in the city that took it captive."
+      },
+      "stamp": {
+        "place": "THE ROAD EAST"
+      },
+      "claims": [
+        {
+          "text": "Jehoiachin surrendered, and Nebuchadnezzar took him, the treasures and ten thousand captives to Babylon and made Zedekiah king.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 24:10-17"],
+          "section": "recap"
+        },
+        {
+          "text": "After a siege and famine the city was breached; Zedekiah was caught, his sons were killed, and he was blinded and taken to Babylon.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 25:1-7", "Jer 39:1-7"],
+          "section": "recap"
+        },
+        {
+          "text": "The Babylonians burned the temple, the palace and the houses of Jerusalem and carried the people into exile.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 25:8-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Between Hezekiah and Jehoiachin, Manasseh, Amon, Josiah, Jehoahaz and Jehoiakim were kings in Jerusalem.",
+          "certainty": "scripture",
+          "refs": [
+            "2Kgs 20:21",
+            "2Kgs 21:18",
+            "2Kgs 21:26",
+            "2Kgs 23:30",
+            "2Kgs 23:34",
+            "2Kgs 24:6"
+          ],
+          "section": "bridge"
+        },
+        {
+          "text": "In the thirty-seventh year of his exile Jehoiachin was released from prison and dined at the king of Babylon's table.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 25:27-30"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Babylonian Chronicle records the capture of Jerusalem in 597 BC; the only known records of the later siege are in the Hebrew Bible.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+          "section": "world"
+        },
+        {
+          "text": "Burnt houses found in Jerusalem, and arrowheads of a type associated with Babylonian armies, come from the city's destruction.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+          "section": "world"
+        },
+        {
+          "text": "Ration tablets found in Babylon name Jehoiachin, king of Judah, and five royal sons.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-jehoiachins-rations-tablets"],
+          "section": "world"
+        },
+        {
+          "text": "The year Jerusalem fell is argued between 587 and 586 BC.",
+          "certainty": "debated",
+          "sources": ["wikipedia-siege-of-jerusalem-587-bc"],
+          "positions": [
+            {
+              "label": "587 BC",
+              "text": "William F. Albright, and later Rodger Young, chose 587 BC.",
+              "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+            },
+            {
+              "label": "586 BC",
+              "text": "Edwin R. Thiele chose 586 BC.",
+              "sources": ["wikipedia-siege-of-jerusalem-587-bc"]
+            }
+          ],
+          "section": "when"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/both-kingdoms-fall.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the people of Judah led into exile.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "seek-the-good-of-the-city",
+      "title": "Seek the good of the city",
+      "era": "exile",
+      "when": "After 597 BC",
+      "recap": "Jeremiah wrote from Jerusalem to the people already taken to Babylon. God's word to them was to build houses, plant gardens, marry and have children. They were to seek the good of the city where they had been sent, and pray for it. He warned them not to believe the prophets among them who spoke falsely in God's name. God would bring them back when Babylon's seventy years were complete, and he knew the plans he had for them.",
+      "world": "Many Judeans did settle. About 200 clay tablets from the 500s and 400s BC tell of Judean families in Babylonia, some of them in a place called Al-Yahudu, or Judah-town. The letter's best-known line, about plans for “a future and a hope”, is often printed on graduation cards. In Hebrew its “you” is plural, a promise to a whole people in exile. A later rabbi, Hanina, taught that people should pray for the welfare of the government.",
+      "ideas": ["letter-to-the-exiles"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "Jer 29:7",
+        "caption": "Babylon, the city whose good the exiles were told to seek and pray for."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jeremiah"
+      },
+      "quizzes": ["letter-to-the-exiles-quiz"],
+      "reflect": "Is there a place you did not choose to be? What would it look like to plant a garden there?",
+      "bridge": {
+        "before": "Now the story goes back to the years between those two captures. The people taken with Jehoiachin are in Babylon, and Jerusalem is still standing. In its temple a prophet has said it will all be over in two years.",
+        "after": "Jeremiah also sent a scroll to Babylon about its coming ruin, to be read aloud, tied to a stone and sunk in the Euphrates. The captives can plant their gardens there. They are not to think the city will last forever."
+      },
+      "stamp": {
+        "place": "A LETTER"
+      },
+      "claims": [
+        {
+          "text": "Jeremiah's letter told the exiles to build, plant, marry, and seek and pray for the good of the city.",
+          "certainty": "scripture",
+          "refs": ["Jer 29:4-7"],
+          "section": "recap"
+        },
+        {
+          "text": "He warned them about prophets speaking falsely in God's name, and said God would restore them when Babylon's seventy years were complete.",
+          "certainty": "scripture",
+          "refs": ["Jer 29:8-14"],
+          "section": "recap"
+        },
+        {
+          "text": "The letter was sent after King Jeconiah and the craftsmen had been exiled, while Zedekiah was king.",
+          "certainty": "scripture",
+          "refs": ["Jer 29:1-3"],
+          "section": "when"
+        },
+        {
+          "text": "Jeconiah, also called Jehoiachin, was deported with other leaders and craftsmen in 597 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-jeremiah-29",
+            "wikipedia-babylonian-captivity"
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Hananiah said in the temple that within two years the exiles and the temple's vessels would be back.",
+          "certainty": "scripture",
+          "refs": ["Jer 28:1-4"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jeremiah had a scroll about Babylon's ruin read there, tied to a stone and thrown into the Euphrates.",
+          "certainty": "scripture",
+          "refs": ["Jer 51:59-64"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Al-Yahudu tablets, about 200 clay tablets of the sixth and fifth centuries BC, tell of the Judean community in Babylonia.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-al-yahudu-tablets"],
+          "section": "world"
+        },
+        {
+          "text": "Jeremiah 29:11 is often used on graduation cards; its you is plural, and the promise was written to an exiled nation.",
+          "certainty": "consensus",
+          "sources": ["turner-jeremiah-29-11"],
+          "section": "world"
+        },
+        {
+          "text": "Rabbi Hanina, the deputy high priest, taught: pray for the welfare of the government.",
+          "certainty": "tradition",
+          "sources": ["avot-3-2"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "by-babylons-rivers",
+      "title": "By the rivers of Babylon",
+      "era": "exile",
+      "when": "The years of exile",
+      "recap": "Psalm 137 remembers people from Jerusalem sitting by Babylon's rivers and crying. They hung their harps on the willows. Their captors wanted a happy song from Zion, and the captives asked, “How can we sing a song of the LORD in a foreign land?” They swore never to forget Jerusalem. Then grief turns to anger. The psalm's last lines call for Babylon to be paid back, down to the killing of its babies. The psalm ends there, with no answer from God.",
+      "world": "Babylon's rivers are usually taken to be the Euphrates, the Tigris and their branches. Jews have long joined this psalm to mourning for the temple, and many recite it before Tisha B'Av, the yearly fast for its destruction. Christians have disagreed about its last lines. Some see honest grief handed over to God. An old monastic reading turns the little ones into evil thoughts, to be stopped while small. Others say we can pray such words only with Christ. The Catholic Liturgy of the Hours leaves them out.",
+      "ideas": ["by-the-rivers-of-babylon"],
+      "seeIt": {
+        "place": "chebar",
+        "ref": "Ps 137:1",
+        "caption": "The Kebar, a canal in Babylonia where exiles from Judah lived. The psalm does not say which of Babylon's rivers it means."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "chebar"
+      },
+      "quizzes": ["by-the-rivers-of-babylon-quiz"],
+      "reflect": "Has anyone asked you to be cheerful when you were grieving? What did you need from them instead?",
+      "bridge": {
+        "before": "Build and plant, the letter said. Psalm 137 gives the other side of living there. Its singers have lost their city and their temple.",
+        "after": "The psalm speaks for a grieving crowd. The book of Daniel follows four young men from Judah into the palace itself, where they have to work out what they can accept and what they can't."
+      },
+      "stamp": {
+        "place": "THE WILLOWS"
+      },
+      "claims": [
+        {
+          "text": "By the rivers of Babylon the captives wept, hung up their harps, and asked how they could sing the LORD's song in a foreign land.",
+          "certainty": "scripture",
+          "refs": ["Ps 137:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "They swore not to forget Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["Ps 137:5-6"],
+          "section": "recap"
+        },
+        {
+          "text": "The psalm ends by blessing whoever pays Babylon back, even to the killing of its infants.",
+          "certainty": "scripture",
+          "refs": ["Ps 137:7-9"],
+          "section": "recap"
+        },
+        {
+          "text": "The rivers of Babylon are taken to be the Euphrates, its tributaries and the Tigris.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-psalm-137"],
+          "section": "world"
+        },
+        {
+          "text": "By Jewish custom Psalm 137 is recited before Tisha B'Av, the fast that mourns the destruction of the temple.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-psalm-137"],
+          "section": "world"
+        },
+        {
+          "text": "After the Second Vatican Council, the psalm's last verses were left out of the Catholic Liturgy of the Hours.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-psalm-137", "wikipedia-imprecatory-psalms"],
+          "section": "world"
+        },
+        {
+          "text": "Whether Christians can pray the cursing psalms is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-imprecatory-psalms"],
+          "positions": [
+            {
+              "label": "Honest prayer handed to God",
+              "text": "Some, such as Carmen Joy Imes, see honest prayer that brings anguish to God and leaves revenge to him.",
+              "sources": [
+                "imes-political-theology-psalm-137",
+                "wikipedia-imprecatory-psalms"
+              ]
+            },
+            {
+              "label": "Only with Christ",
+              "text": "Dietrich Bonhoeffer said in a 1937 sermon on Psalm 58 that we are too sinful to pray such a psalm ourselves; Jesus, the innocent one, prays it, and we pray it with him.",
+              "sources": [
+                "oneil-pjmedia-bonhoeffer-psalm-58",
+                "wikipedia-imprecatory-psalms"
+              ]
+            },
+            {
+              "label": "Read as a picture",
+              "text": "Benedict's Rule for monks reads Babylon's little ones as evil thoughts, to be dashed against Christ while they are still weak.",
+              "sources": [
+                "benedict-rule-prologue",
+                "wikipedia-imprecatory-psalms"
+              ]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "new-names-at-the-kings-table",
+      "title": "New names at the king's table",
+      "era": "exile",
+      "when": "From Jehoiakim's third year",
+      "recap": "Nebuchadnezzar carried some of the temple's vessels to the land of Shinar and put them in his god's treasury. He also had young nobles from Judah trained for his court. They were to learn Babylon's language and books and eat the king's food. Daniel, Hananiah, Mishael and Azariah were given new names. Daniel asked for vegetables and water instead, and after ten days the four looked healthier than the rest. The king found no one equal to them.",
+      "world": "Hananiah means “Yah is gracious”, after Israel's God. Abednego is often read as “servant of Nabu”, a god of Babylon. Daniel gives no reason why the food would defile him; some think of the Torah's food laws, others of food offered to idols. Daniel 1 puts the siege in Jehoiakim's third year, about 606 BC. Babylon's chronicles record no attack on Jerusalem before about 597. Most scholars date the finished book to the 160s BC. An older view, which some still hold, is that Daniel wrote it.",
+      "ideas": ["not-with-the-kings-food"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "Dan 1:3-5",
+        "caption": "Babylon, where Daniel and his friends were trained for three years to serve in the king's palace."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "daniel"
+      },
+      "quizzes": ["not-with-the-kings-food-quiz"],
+      "reflect": "Daniel learned Babylon's books and refused its table. Where do you go along with the world around you, and where do you stop?",
+      "bridge": {
+        "before": "The book of Daniel opens earlier, when Jehoiakim, Jehoiachin's father, is king in Jerusalem. The first people it follows out of Judah are boys from noble families. Isaiah had told Hezekiah that some of his descendants would serve in Babylon's palace.",
+        "after": "Daniel's quiet refusal has cost him nothing so far. The vessels from the temple are still shut up in the treasury. He will be there for as long as Babylon's empire lasts, and he will see them again."
+      },
+      "stamp": {
+        "place": "THE PALACE"
+      },
+      "claims": [
+        {
+          "text": "Nebuchadnezzar took some of the temple's vessels to the land of Shinar and put them in the treasury of his god.",
+          "certainty": "scripture",
+          "refs": ["Dan 1:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Young men of Judah's royal family and nobility were trained for three years, and four of them were given new names.",
+          "certainty": "scripture",
+          "refs": ["Dan 1:3-7"],
+          "section": "recap"
+        },
+        {
+          "text": "Daniel asked for vegetables and water; after ten days the four looked healthier than the others, and the king found no one equal to them.",
+          "certainty": "scripture",
+          "refs": ["Dan 1:8-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Jehoiakim was the father of Jehoiachin.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 24:6"],
+          "section": "bridge"
+        },
+        {
+          "text": "Daniel remained until the first year of Cyrus, and was brought in when the vessels were used at Belshazzar's feast.",
+          "certainty": "scripture",
+          "refs": ["Dan 1:21", "Dan 5:2-13"],
+          "section": "bridge"
+        },
+        {
+          "text": "Daniel 1 sets the siege in the third year of Jehoiakim king of Judah.",
+          "certainty": "scripture",
+          "refs": ["Dan 1:1"],
+          "section": "when"
+        },
+        {
+          "text": "Hananiah means Yah is gracious, and Abednego is often read as servant of Nabu, a Babylonian god.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shadrach-meshach-and-abednego"],
+          "section": "world"
+        },
+        {
+          "text": "Why the king's food would defile Daniel is read in different ways.",
+          "certainty": "debated",
+          "sources": ["wikipedia-daniel-1"],
+          "positions": [
+            {
+              "label": "Food laws",
+              "text": "The food would break the Torah's laws about clean and unclean food.",
+              "sources": ["wikipedia-daniel-1"]
+            },
+            {
+              "label": "Offered to idols",
+              "text": "The meat and wine had been offered to Babylon's gods first.",
+              "sources": ["wikipedia-daniel-1"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The book dates the siege to about 606 BC, but Babylonian chronicles record no attack on Jerusalem before about 597 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-daniel-1"],
+          "section": "world"
+        },
+        {
+          "text": "When the book of Daniel was finished is debated.",
+          "certainty": "debated",
+          "sources": ["wikipedia-book-of-daniel", "jerome-commentary-daniel"],
+          "positions": [
+            {
+              "label": "The 160s BC",
+              "text": "Most modern scholars date the finished book to the 160s BC, during the persecution under Antiochus IV.",
+              "sources": ["wikipedia-book-of-daniel"]
+            },
+            {
+              "label": "Daniel's own time",
+              "text": "The older view is that Daniel wrote it in the 500s BC. Jerome defended it about 407 against a critic who said it was written in the 160s BC.",
+              "sources": ["jerome-commentary-daniel"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-king-on-the-roof",
+      "title": "Is this not Babylon that I have built?",
+      "era": "exile",
+      "when": "Nebuchadnezzar's reign",
+      "recap": "Nebuchadnezzar dreamed of a great tree cut down to its stump. Daniel told him the tree was the king himself, and urged him to stop sinning and be kind to the oppressed. Twelve months later, on his palace roof, the king admired the city and said he had built it by his own power, for his own glory. A voice from heaven took the kingdom from him. He lived like an animal until he looked up to heaven and his mind came back. Then he praised the Most High.",
+      "world": "Nebuchadnezzar ruled from about 605 to 562 BC and rebuilt Babylon on a grand scale. Its Ishtar Gate was faced with blue glazed brick, and a reconstruction using pieces of it stands in Berlin. A scroll from Qumran, the Prayer of Nabonidus, tells of a later king of Babylon who was ill for seven years. Many scholars think Daniel 4 retells an older story about him. Others take the chapter as an account of Nebuchadnezzar's own illness.",
+      "ideas": ["the-most-high-rules"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "Dan 4:29-30",
+        "caption": "Babylon, where Nebuchadnezzar walked on the roof of his palace and looked over the city he had rebuilt."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "nebuchadnezzar"
+      },
+      "quizzes": ["the-most-high-rules-quiz"],
+      "reflect": "The king saw his city and thought only of himself. What have you built that you could thank God and other people for?",
+      "bridge": {
+        "before": "Nebuchadnezzar has taken Judah's gold, its king and its brightest young men. Daniel now serves him as a reader of dreams. The dream in this chapter frightens the king, and its meaning alarms Daniel too.",
+        "after": "Like the builders in Shinar, the king wanted his city to make him great. He is given his throne back once he can say that God rules. This chapter is told partly in his own voice, as a letter to every people and language."
+      },
+      "stamp": {
+        "place": "THE PALACE ROOF"
+      },
+      "claims": [
+        {
+          "text": "Nebuchadnezzar dreamed of a great tree cut down to a stump, and Daniel told him it meant the king and urged him to change.",
+          "certainty": "scripture",
+          "refs": ["Dan 4:10-27"],
+          "section": "recap"
+        },
+        {
+          "text": "Twelve months later the king boasted of Babylon on his roof, and a voice from heaven said the kingdom had departed from him.",
+          "certainty": "scripture",
+          "refs": ["Dan 4:28-32"],
+          "section": "recap"
+        },
+        {
+          "text": "He lived like an animal until he looked up to heaven, his sanity returned, and he praised the Most High.",
+          "certainty": "scripture",
+          "refs": ["Dan 4:33-37"],
+          "section": "recap"
+        },
+        {
+          "text": "Daniel was dismayed for a time by the dream's meaning.",
+          "certainty": "scripture",
+          "refs": ["Dan 4:19"],
+          "section": "bridge"
+        },
+        {
+          "text": "The chapter opens as the king's message to the people of every nation and language.",
+          "certainty": "scripture",
+          "refs": ["Dan 4:1-3"],
+          "section": "bridge"
+        },
+        {
+          "text": "Nebuchadnezzar II ruled Babylon from about 605 to 562 BC; his builders decorated the Ishtar Gate with blue and yellow glazed bricks.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-nebuchadnezzar-ii",
+            "livius-nebuchadnezzar-ii"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Pieces of the Ishtar Gate were used in a reconstruction in the Pergamon Museum in Berlin.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-babylon"],
+          "section": "world"
+        },
+        {
+          "text": "Whose illness does Daniel 4 describe?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-nebuchadnezzar-ii",
+            "wikipedia-daniel-4",
+            "wikipedia-prayer-of-nabonidus"
+          ],
+          "positions": [
+            {
+              "label": "A story first told of Nabonidus",
+              "text": "The Prayer of Nabonidus from Qumran tells of Babylon's last king afflicted for seven years, and many scholars think Daniel 4 is a version of an older story about him.",
+              "sources": ["wikipedia-daniel-4", "wikipedia-prayer-of-nabonidus"]
+            },
+            {
+              "label": "Nebuchadnezzar's own illness",
+              "text": "Others, such as Ellicott's commentary, take it as a real illness of Nebuchadnezzar, a form of mania called lycanthropy.",
+              "sources": ["rp5b-ellicott-daniel-4-33"]
+            }
+          ],
+          "section": "world"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "writing-on-the-palace-wall",
+      "title": "The writing on the wall",
+      "era": "exile",
+      "when": "About 539 BC",
+      "recap": "King Belshazzar gave a feast for a thousand nobles. He sent for the gold and silver vessels from Jerusalem's temple, and his guests drank from them and praised their own gods. Then a hand wrote on the plaster wall. None of the wise men could read the words, so Daniel was called. He reminded the king what had happened to Nebuchadnezzar, and read the message: God had numbered the days of his reign, weighed him and divided his kingdom. That night Belshazzar was killed.",
+      "world": "Babylonian records make Belshazzar the son and deputy of King Nabonidus, and never call him king. They tell how Cyrus of Persia took the city about 539 BC. Daniel names the new ruler Darius the Mede, who is not known from history outside the book. The words on the wall, mene, tekel and parsin, are also names of weights: a mina, a shekel and half-pieces.",
+      "ideas": ["the-writing-on-the-wall"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "Dan 5:1-5",
+        "caption": "Babylon, where Daniel sets Belshazzar's feast on the last night of his rule."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "belshazzar"
+      },
+      "quizzes": ["the-writing-on-the-wall-quiz"],
+      "reflect": "Belshazzar knew what had happened before him, and it changed nothing. What do you know that you have not yet acted on?",
+      "bridge": {
+        "before": "Belshazzar is on the throne now. Daniel's book calls Nebuchadnezzar his father, and Daniel will say to his face that he knew what pride had done to the old king.",
+        "after": "The kingdom passes to the Medes and Persians. Ezra tells the rest: in his first year Cyrus of Persia let the exiles go home to rebuild the temple, and the vessels were counted out, 5,400 of them, and carried back to Jerusalem. Babylon's empire is finished. Its name is not, and John will use it."
+      },
+      "stamp": {
+        "place": "THE FEAST"
+      },
+      "claims": [
+        {
+          "text": "Belshazzar and a thousand nobles drank from the vessels of Jerusalem's temple and praised their gods, and a hand wrote on the wall.",
+          "certainty": "scripture",
+          "refs": ["Dan 5:1-6"],
+          "section": "recap"
+        },
+        {
+          "text": "Daniel reminded him of Nebuchadnezzar's fall and read the words: numbered, weighed and divided.",
+          "certainty": "scripture",
+          "refs": ["Dan 5:17-28"],
+          "section": "recap"
+        },
+        {
+          "text": "That night Belshazzar was killed, and Darius the Mede received the kingdom.",
+          "certainty": "scripture",
+          "refs": ["Dan 5:30-31"],
+          "section": "recap"
+        },
+        {
+          "text": "Cyrus let the exiles go up to rebuild the temple and returned its vessels, 5,400 articles of gold and silver.",
+          "certainty": "scripture",
+          "refs": ["Ezra 1:1-11"],
+          "section": "bridge"
+        },
+        {
+          "text": "Belshazzar was the son and deputy of Nabonidus, and Babylonian records never call him king.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-belshazzars-feast", "wikipedia-belshazzar"],
+          "section": "world"
+        },
+        {
+          "text": "Cyrus of Persia took Babylon in 539 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-belshazzars-feast",
+            "wikipedia-fall-of-babylon"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Babylon fell to Cyrus about 539 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-fall-of-babylon"],
+          "section": "when"
+        },
+        {
+          "text": "Darius the Mede is not known from history outside the book.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-daniel"],
+          "section": "world"
+        },
+        {
+          "text": "Mene, tekel and parsin name units of weight or money: a mina, a shekel and half-pieces.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-belshazzars-feast"],
+          "section": "world"
+        },
+        {
+          "text": "Daniel told Belshazzar that he knew what had happened to Nebuchadnezzar, and that his kingdom was given to the Medes and Persians.",
+          "certainty": "scripture",
+          "refs": ["Dan 5:18-28"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "come-out-of-her",
+      "title": "Come out of her",
+      "era": "early-church",
+      "when": "John's day",
+      "recap": "An angel shows John a woman in purple and scarlet, seated on a beast with seven heads. Her name is Babylon the great. Revelation calls her a prostitute, drunk with the blood of God's people, and also “the great city that rules over the kings of the earth.” An angel announces that she has fallen, and a voice from heaven says, “Come out of her, My people.” Kings and merchants mourn her. An angel throws a great stone into the sea and says the city will go down like that.",
+      "world": "Who is this Babylon? Many scholars see imperial Rome, the city on seven hills that ruled John's world and persecuted Christians. Many read the greeting in 1 Peter 5:13, from the church “in Babylon”, as sent from Rome too. Augustine spoke of two cities, made by two loves, that run through all of history, so Babylon can be any proud power. Luther and Calvin saw the papacy of their day. Some writers see Jerusalem before it fell, about AD 70. Others expect a city or empire still to come.",
+      "ideas": ["babylon-the-great"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "Rev 18:2",
+        "caption": "The ruins of Babylon in Iraq. Revelation takes the old city's name for a great power it says will fall."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "babylon"
+      },
+      "quizzes": ["babylon-the-great-quiz"],
+      "reflect": "Come out of her, the voice says. What do you find hard to walk away from, even though it is not good for you?",
+      "bridge": {
+        "before": "John sees his visions on the island of Patmos, where he is because of his faith in Jesus. Babylon's empire fell long ago. He is shown a rich and violent city, and it has the old name.",
+        "after": "The voice from heaven says this city's sins are “piled up to heaven”, as high as the first builders hoped their tower would go. The stone sinks, as Jeremiah's scroll was meant to. John goes on to see a different city, the new Jerusalem, and that one comes down from God."
+      },
+      "stamp": {
+        "place": "THE GREAT CITY"
+      },
+      "claims": [
+        {
+          "text": "John saw a woman in purple and scarlet on a beast with seven heads, named Babylon the great, drunk with the blood of the saints; she is the great city that rules over the kings of the earth.",
+          "certainty": "scripture",
+          "refs": ["Rev 17:1-6", "Rev 17:18"],
+          "section": "recap"
+        },
+        {
+          "text": "An angel announced that Babylon the great had fallen, and a voice from heaven called God's people to come out of her.",
+          "certainty": "scripture",
+          "refs": ["Rev 18:1-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Kings and merchants mourned her, and an angel threw a stone like a millstone into the sea.",
+          "certainty": "scripture",
+          "refs": ["Rev 18:9-21"],
+          "section": "recap"
+        },
+        {
+          "text": "John was on the island of Patmos because of the word of God and his testimony about Jesus.",
+          "certainty": "scripture",
+          "refs": ["Rev 1:9"],
+          "section": "bridge"
+        },
+        {
+          "text": "John saw the new Jerusalem coming down out of heaven from God.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:2"],
+          "section": "bridge"
+        },
+        {
+          "text": "Who or what Babylon the great stands for is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-whore-of-babylon",
+            "wikipedia-futurism-christianity"
+          ],
+          "positions": [
+            {
+              "label": "Rome",
+              "text": "Many scholars see imperial Rome, the city on seven hills that ruled the kings of the earth and persecuted Christians.",
+              "sources": ["wikipedia-whore-of-babylon"]
+            },
+            {
+              "label": "Every proud power",
+              "text": "Augustine set Babylon and Jerusalem as two cities, one made by love of the world and one by love of God, at war through all of history.",
+              "sources": ["wikipedia-whore-of-babylon"]
+            },
+            {
+              "label": "A false church",
+              "text": "Luther and Calvin saw the papacy of their day; some later groups see false religion in general.",
+              "sources": ["wikipedia-whore-of-babylon"]
+            },
+            {
+              "label": "Jerusalem",
+              "text": "Some writers, such as Kenneth Gentry, see unfaithful Jerusalem, destroyed by Rome in about AD 70.",
+              "sources": ["wikipedia-whore-of-babylon"]
+            },
+            {
+              "label": "Still to come",
+              "text": "Futurist readers expect an empire at the end of the age; some of them think Babylon itself will be its capital.",
+              "sources": ["wikipedia-futurism-christianity"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Eusebius passed on a report that Peter wrote his first letter in Rome and called the city Babylon, and many readers have followed him.",
+          "certainty": "consensus",
+          "sources": ["eusebius-church-history-2", "wikipedia-saint-peter"],
+          "section": "world"
+        },
+        {
+          "text": "The book gives no year, and two dates are argued for.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-book-of-revelation",
+            "irenaeus-against-heresies-5-30",
+            "wikipedia-preterism"
+          ],
+          "positions": [
+            {
+              "label": "About 95, under Domitian",
+              "text": "Irenaeus, about 180, wrote that the vision was seen near the end of Domitian's reign, and many scholars date the book to about 95.",
+              "sources": [
+                "wikipedia-book-of-revelation",
+                "irenaeus-against-heresies-5-30"
+              ]
+            },
+            {
+              "label": "Before AD 70",
+              "text": "Preterist readers, who see much of the book fulfilled in the first century, date it before the temple fell in AD 70.",
+              "sources": ["wikipedia-preterism"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "Jeremiah told Seraiah to tie a stone to the scroll about Babylon and throw it into the Euphrates.",
+          "certainty": "scripture",
+          "refs": ["Jer 51:63-64"],
+          "section": "bridge"
+        },
+        {
+          "text": "Babylon's empire fell to Cyrus of Persia about 539 BC.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-fall-of-babylon"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    }
+  ],
+  "status": "draft"
+}

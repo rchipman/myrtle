@@ -8,6 +8,7 @@ import { fullArcs, openingPage, openingSpread } from "./path-arcs";
 const PATHS = [
   "whole-story",
   "joseph",
+  "babylon",
   "christmas",
   "the-exodus",
   "the-ark",

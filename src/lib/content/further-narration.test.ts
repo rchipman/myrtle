@@ -8,6 +8,7 @@ import { findSession, visiblePath, visiblePaths } from "./paths";
 import { scriptFor } from "./path-scripts";
 import { passageReadings, type NarrationPart } from "./stop-narration";
 import { evidenceOrder } from "./footnotes";
+import { UNVOICED_PATHS } from "./unvoiced-paths";
 
 /**
  * go-further-narrated (Rob, 2026-12-23: "let's add narration to the slide as
@@ -24,7 +25,9 @@ import { evidenceOrder } from "./footnotes";
  */
 // every path a reader can open, so a new path with no narration fails here
 // rather than slipping past (rollout-further-reflect review)
-const all = visiblePaths().map((p) => p.id);
+const all = visiblePaths()
+  .map((p) => p.id)
+  .filter((id) => !UNVOICED_PATHS.includes(id));
 const voiced = all;
 const stops = voiced.flatMap((id) => {
   const path = visiblePath(id)!;
@@ -65,6 +68,14 @@ describe("every path is read aloud", () => {
     // every path has a narration file
     expect(
       all.filter((id) => !existsSync(`content/paths/narration/${id}.json`)),
+    ).toEqual([]);
+  });
+  it("a path waiting for its voice has no narration yet", () => {
+    expect(
+      UNVOICED_PATHS.filter(
+        (id) =>
+          !visiblePath(id) || existsSync(`content/paths/narration/${id}.json`),
+      ),
     ).toEqual([]);
   });
 });

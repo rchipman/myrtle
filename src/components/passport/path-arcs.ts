@@ -437,7 +437,31 @@ const JOSEPH = [
   ),
 ];
 
+const BABYLON = [
+  part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
+    ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
+    [
+      "visitors-from-a-far-country",
+      "THE TREASURE HOUSE",
+      "Hezekiah's day",
+      "davidcity",
+    ],
+  ]),
+  part("II", "The Captivity", "2 Kings to Daniel", INK.blue, [
+    ["the-captives-marched-out", "THE ROAD EAST", "597 BC", "samaria"],
+    ["seek-the-good-of-the-city", "A LETTER", "After 597 BC", "letter"],
+    ["by-babylons-rivers", "THE WILLOWS", "The exile", "songbook"],
+    ["new-names-at-the-kings-table", "THE PALACE", "Daniel's youth", "wisdom"],
+  ]),
+  part("III", "The Fall", "Daniel, Revelation", INK.red, [
+    ["the-king-on-the-roof", "THE PALACE ROOF", "Twelve months on", "babylon"],
+    ["writing-on-the-palace-wall", "THE FEAST", "539 BC", "menorah"],
+    ["come-out-of-her", "THE GREAT CITY", "John's day", "patmos"],
+  ]),
+];
+
 const PARTS: Record<string, Arc[]> = {
+  babylon: reached(BABYLON, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),
