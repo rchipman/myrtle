@@ -104,6 +104,16 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M53 50 C50 46 55 43 53 39" />
     </>
   ),
+  // The law in Deuteronomy 21 about a body on a tree: the bare tree alone
+  tree: () => (
+    <>
+      <path d="M8 56 Q32 52 56 56" />
+      <path d="M28 54 C30 44 29 38 29 30 M36 54 C34 44 35 38 35 30" />
+      <path d="M29 34 C24 28 17 28 12 21 M20 27 C19 22 21 18 19 13" />
+      <path d="M35 32 C41 28 47 27 52 19 M44 27 C44 21 42 18 45 12" />
+      <path d="M29 30 C28 22 31 16 29 8 M35 30 C34 24 37 19 36 13" />
+    </>
+  ),
   uz: () => (
     <>
       <path d="M11 13 C20 18 44 9 53 14" />

@@ -477,7 +477,7 @@ const PAUL_THE_MAN = [
 
 const THE_CROSS = [
   part("I", "The Shame", "Deuteronomy, Mark", INK.red, [
-    ["hung-on-a-tree", "THE TREE", "An old law", "moab"],
+    ["hung-on-a-tree", "THE TREE", "An old law", "tree"],
     ["take-up-your-cross", "THE ROAD", "Before the last week", "keys"],
   ]),
   part("II", "The Friday", "Mark, John", INK.bronze, [
@@ -486,7 +486,7 @@ const THE_CROSS = [
   ]),
   part("III", "The Message", "Paul's letters", INK.blue, [
     ["foolishness-and-power", "CORINTH", "About AD 53 to 57", "letter"],
-    ["crucified-with-christ", "GALATIA", "Late 40s to 50s AD", "horeb"],
+    ["crucified-with-christ", "GALATIA", "Late 40s to 50s AD", "letter"],
     ["even-death-on-a-cross", "PHILIPPI", "From prison", "helmet"],
     ["nailed-to-the-cross", "THE NAILED DEBT", "A later letter", "songbook"],
   ]),
