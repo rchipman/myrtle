@@ -41,6 +41,7 @@ async function listen(page: Page) {
       const file = this.src.split("/").at(-1)!.split("?")[0];
       if (!this.loop && /\/audio\//.test(this.src)) {
         this.playbackRate = 6;
+        (window as unknown as { __voice: HTMLMediaElement }).__voice = this;
         if (w.__said.at(-1) !== file) w.__said.push(file);
       }
       return play.call(this);
@@ -232,8 +233,16 @@ test("the switch turned off stops the question being read", async ({
   page,
 }) => {
   await atFirst(page);
+  // slowed, so it cannot reach its end by itself
+  const voice = () =>
+    page.evaluate(() => {
+      const el = (window as unknown as { __voice: HTMLMediaElement }).__voice;
+      el.playbackRate = 0.25;
+      return { paused: el.paused, ended: el.ended };
+    });
+  expect(await voice()).toEqual({ paused: false, ended: false });
   await page.getByRole("switch", { name: "Read the questions" }).click();
-  await waits(page);
+  await expect.poll(voice).toEqual({ paused: true, ended: false });
   const heard = await said(page);
   await page.waitForTimeout(2500);
   expect(await said(page)).toEqual(heard);
@@ -267,4 +276,23 @@ test("a miss at once is not talked over by the question", async ({ page }) => {
   await expect.poll(() => last(page)).toMatch(/nudge-\d+\.mp3/);
   await page.waitForTimeout(2000);
   expect(await said(page)).not.toContain(`${quiz}--${q.id}-ask.mp3`);
+});
+
+test("going back to an answered question does not read it again", async ({
+  page,
+}) => {
+  await atFirst(page);
+  await right(page);
+  await waits(page);
+  const first = page.locator("[data-prompt]:visible").first();
+  const prompt = await first.textContent();
+  await page.keyboard.press("ArrowRight");
+  await expect(first).not.toHaveText(prompt!);
+  await asked(page);
+  await waits(page);
+  const heard = await said(page);
+  await page.keyboard.press("ArrowLeft");
+  await expect(first).toHaveText(prompt!);
+  await page.waitForTimeout(2000);
+  expect(await said(page)).toEqual(heard);
 });

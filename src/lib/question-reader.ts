@@ -266,7 +266,8 @@ export function useAskable(
       current === undefined
         ? 0
         : window.setTimeout(() => {
-            if (mayAnswer() && !card.begun) say(card, card.ask());
+            if (mayAnswer() && !card.begun && !card.solved)
+              say(card, card.ask());
           }, 400);
     return () => {
       window.clearTimeout(t);
