@@ -60,6 +60,13 @@ export const choicePausesMs = (text) =>
   700 * Math.max(0, text.split(/[.?!]["'’”)]*\s+/).length - 1);
 
 /**
+ * The pauses a why's list is read with, one after each comma (0.36 s,
+ * measured on the nine fruit of the Spirit, a good take refused as too long:
+ * questions-read-aloud-land). A comma inside a number is none.
+ */
+export const listPausesMs = (text) => 360 * (text.match(/,\s/g) ?? []).length;
+
+/**
  * Why a clip is refused, or null. A clip far longer than its words is the
  * narrator saying something it wasn't given (its own instructions, Rob
  * heard it on 2026-12-20), so it is never saved. `pausesMs` is what its

@@ -11,6 +11,7 @@ import {
   staticTail,
   tailBurst,
   choicePausesMs,
+  listPausesMs,
   tooLong,
   voicedClip,
   windows,
@@ -57,6 +58,17 @@ describe("narration clip guard", () => {
     expect(tooLong(10700, ask, choicePausesMs(ask))).toBeNull();
     // still not with the style note read out first
     expect(tooLong(10700 + 13000, ask, choicePausesMs(ask))).not.toBeNull();
+  });
+  it("counts the pause after each thing in a why's list", () => {
+    // fruit-of-the-spirit-quiz/q4-why, 11.8 s: refused, though a good take
+    const why =
+      "The nine are love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control.";
+    expect(listPausesMs(why)).toBe(7 * 360);
+    expect(listPausesMs("It took 10,000 men.")).toBe(0);
+    expect(tooLong(11800, why)).not.toBeNull();
+    expect(tooLong(11800, why, listPausesMs(why))).toBeNull();
+    // still not with the style note read out first
+    expect(tooLong(11800 + 11000, why, listPausesMs(why))).not.toBeNull();
   });
   it("allows 5 s of slack and a tenth of the clip", () => {
     const want = expectedMs(line) + 240;

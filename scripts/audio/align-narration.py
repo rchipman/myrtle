@@ -42,6 +42,8 @@ import re
 import subprocess
 import sys
 import tempfile
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
 
 import soundfile as sf
 import torch
@@ -161,7 +163,20 @@ def fit_words(timed, length_ms: int):
 plain = None
 
 
-def opening(mp3: str) -> str:
+def ahead(paths, n=8):
+    """Each path with its decoded clip, a few decoded ahead of the model:
+    ffmpeg, not the model, was most of a check's time over 6,000 clips."""
+    with ThreadPoolExecutor(4) as pool:
+        waiting = deque()
+        for p in paths:
+            waiting.append(pool.submit(load, p))
+            if len(waiting) >= n:
+                yield waiting.popleft().result()
+        while waiting:
+            yield waiting.popleft().result()
+
+
+def opening(mp3: str, wave=None) -> str:
     """The clip's first 3 s read letter by letter with the aligner's model
     (no wildcard, greedy): "saywarmlybacktotheroad..." for a clip that still
     has its lead, "backtotheroad..." for a clean one."""
@@ -169,7 +184,7 @@ def opening(mp3: str) -> str:
     plain = plain or (on_device(bundle.get_model(with_star=False)), bundle.get_dict())
     m, d = plain
     letters = {i: c for c, i in d.items()}
-    w = load(mp3)[:, : bundle.sample_rate * 3]
+    w = (load(mp3) if wave is None else wave)[:, : bundle.sample_rate * 3]
     with torch.inference_mode():
         em, _ = m(w)
     out, prev = [], None
@@ -184,28 +199,40 @@ def letters_of(text: str) -> str:
     return re.sub(r"[^a-z]", "", text.lower())
 
 
-def heard_lead(mp3: str, text: str) -> bool:
+def heard_lead(mp3: str, text: str, read=None) -> bool:
     """Does the clip open with the lead? Timing alone can't tell: a short
     first word ("A new king") times late on its own."""
-    said = opening(mp3)[:14]
+    said = (opening(mp3) if read is None else read)[:14]
     own = letters_of(text)[:18]
     if re.search(r"warm|sayw", own):
         # its own words hold it ("What did God say would...", "a swarm of
         # bees"): only a clip that opens on the lead has it
         return said.startswith("sayw") and not own.startswith("sayw")
-    return bool(re.search(r"warm|sayw", said))
+    if re.search(r"warm|sayw", said):
+        return True
+    # misspelled: "saymarmlyhebeat", "saymwormlywhatdid"
+    like = lambda w: difflib.SequenceMatcher(None, w[:10], "saywarmly").ratio()
+    return like(said) >= 0.7 and like(own) < 0.5
 
 
-def clipped(mp3: str, text: str) -> bool:
+# "Verse 5" takes 0.6 s or more; its number alone, about 0.3
+NUMBERED_MS = 450
+
+
+def clipped(read: str, text: str, timed=None) -> bool:
     """Was the first word cut off? Find where the rest of the words begin in
-    what the model reads, and see that enough was said before it for the
+    what the model reads (opening), and see that enough was said before it for the
     first word: "Hello and welcome" read as "oandwelcome" is cut; names read
-    by ear ("feroorders" for "Pharaoh orders") are not."""
+    by ear ("feroorders" for "Pharaoh orders") are not. The model writes
+    nothing for a number, nor for the word before it ("Verse 12 says" reads
+    "says"), so there the time spent before the third word tells."""
+    if timed and len(timed) > 2 and re.search(r"\d", text.split()[1]):
+        return timed[2][2] - PAD_MS < NUMBERED_MS
     words = [letters_of(w) for w in text.split()]
     words = [w for w in words if w]
     if len(words) < 2 or len(words[0]) < 3:
         return False
-    said, rest = opening(mp3)[:40], "".join(words[1:])[:8]
+    said, rest = read[:40], "".join(words[1:])[:8]
     m = difflib.SequenceMatcher(None, said, rest).find_longest_match(
         0, len(said), 0, len(rest)
     )
@@ -241,8 +268,8 @@ def duration_ms(mp3: str) -> int:
     return round(float(r.stdout) * 1000)
 
 
-def edge_db(mp3: str):
-    w = load(mp3)[0]
+def edge_db(wave):
+    w = wave[0]
     n = int(0.03 * bundle.sample_rate)
 
     def db(x):
@@ -265,15 +292,18 @@ def main():
     if check:
         timed = json.load(open(wfile)) if os.path.exists(wfile) else {}
         miss, late, cut, loud = [], [], [], []
-        for k, v in manifest.items():
-            ws = timed.get(k)
-            if not ws:
+        waves = ahead([clip(k) for k in manifest])
+        for i, ((k, v), wave) in enumerate(zip(manifest.items(), waves)):
+            if i % 500 == 0:
+                print(f"{i}/{len(manifest)} {k}", flush=True)
+            if not timed.get(k):
                 miss.append(k)
-            if heard_lead(clip(k), v["text"]):
+            read = opening(clip(k), wave)
+            if heard_lead(clip(k), v["text"], read):
                 late.append(k)
-            elif clipped(clip(k), v["text"]):
-                cut.append(f"{k} (reads {opening(clip(k))[:16]})")
-            a, b = edge_db(clip(k))
+            elif clipped(read, v["text"], timed.get(k)):
+                cut.append(f"{k} (reads {read[:16]})")
+            a, b = edge_db(wave)
             if a > -50 or b > -50:
                 loud.append(f"{k} ({a:.0f}/{b:.0f} dB)")
         xs = [len(v["text"].split()) for v in manifest.values()]

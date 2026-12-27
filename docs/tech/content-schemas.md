@@ -143,8 +143,11 @@ failures):
   its choices with it, and `-why`) and the shared lines of
   `content/quiz-lines.json` (the nudges, the warm words, "1 of 3") into
   `public/audio/questions/`; `scripts/audio/question-lines.mjs` writes the
-  lines. A question with no clip is quiet. `scripts/validate/question-clips.ts`
-  fails a clip whose words are no longer its question's.
+  lines. `scripts/validate/question-clips.ts` fails a clip whose words are no
+  longer its question's, and a line with no clip unless
+  `data/audio/questions-waiting.json` names it with why it waits: until it is
+  voiced that question is quiet. `scripts/audio/listen.py questions` hears the
+  clips against their text.
 - A deep dive's narration file (`content/deep-dives/narration/<dive>.json`)
   holds the narrator's own lines too: per sitting `welcome` and `close`; per
   section an optional `intro`, `inserts` (a lead by the insert's index:

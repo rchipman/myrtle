@@ -51,7 +51,12 @@ import {
 import { mkdtempSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { choicePausesMs, tooLong, voicedClip } from "./narration-clip.mjs";
+import {
+  choicePausesMs,
+  listPausesMs,
+  tooLong,
+  voicedClip,
+} from "./narration-clip.mjs";
 import { stamp } from "./clip-versions.mjs";
 import { sendBatches } from "./send-batches.mjs";
 import {
@@ -546,7 +551,11 @@ async function fetchBatch(name, { only, because, item, paid }) {
       const why = tooLong(
         ms,
         text,
-        pathId === QUESTIONS && k.endsWith("-ask") ? choicePausesMs(text) : 0,
+        pathId !== QUESTIONS
+          ? 0
+          : k.endsWith("-ask")
+            ? choicePausesMs(text)
+            : listPausesMs(text),
       );
       if (why) {
         // never saved: it spoke something it wasn't given (its instructions)

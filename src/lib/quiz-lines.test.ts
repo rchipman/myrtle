@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { questionClipIssues } from "../../scripts/validate/question-clips";
+import {
+  questionClipIssues,
+  questionGapIssues,
+} from "../../scripts/validate/question-clips";
 import { another, NUDGES, RIGHT } from "./quiz-lines";
 
 describe("the lines every question shares", () => {
@@ -30,5 +33,16 @@ describe("question clips", () => {
       ["a/q1-ask", "error"],
       ["a/q9-why", "error"],
     ]);
+  });
+  it("are there for every line, or the line is named as waiting", () => {
+    const gaps = (clips: object, waiting: Record<string, string>) =>
+      questionGapIssues({ ...clips }, lines, waiting).map((i) => i.path);
+    const clip = { "a/q1-ask": {} };
+    expect(gaps(clip, {})).toEqual([]);
+    expect(gaps({}, {})).toEqual(["a/q1-ask"]);
+    expect(gaps({}, { "a/q1-ask": "reworded" })).toEqual([]);
+    // and a name comes off once it is voiced, or its question goes
+    expect(gaps(clip, { "a/q1-ask": "reworded" })).toEqual(["a/q1-ask"]);
+    expect(gaps(clip, { "a/q9-ask": "reworded" })).toEqual(["a/q9-ask"]);
   });
 });
