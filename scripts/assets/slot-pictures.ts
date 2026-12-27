@@ -93,9 +93,10 @@ function where(p: Pick) {
 
 /**
  * "File:Gustave Doré - Lot (1866).jpg" → "gustave-dore-lot-1866-3f2a9c", the
- * hash of the whole name keeping two files that read alike apart.
+ * hash of the whole name (and of any crop) keeping two files that read alike,
+ * or two cuts of one file, apart.
  */
-const slug = (file: string) =>
+const slug = (file: string, crop?: Crop) =>
   file
     .replace(/^File:/, "")
     .replace(/\.[a-z]+$/i, "")
@@ -106,7 +107,10 @@ const slug = (file: string) =>
     .replace(/^-|-$/g, "")
     .slice(0, 60) +
   "-" +
-  createHash("sha1").update(file).digest("hex").slice(0, 6);
+  createHash("sha1")
+    .update(crop ? `${file} ${crop}` : file)
+    .digest("hex")
+    .slice(0, 6);
 
 async function picture(p: Pick, src: string): Promise<Image> {
   if ("reuse" in p) {
@@ -146,7 +150,7 @@ for (const p of picks) {
       const plain = `/art/chapters/${p.chapter.toLowerCase().replace(" ", "-")}.webp`;
       const src =
         "file" in p && existsSync(path.join(root, "public", plain))
-          ? `/art/chapters/${slug(p.file)}.webp`
+          ? `/art/chapters/${slug(p.file, p.crop)}.webp`
           : plain;
       chapters.chapters[p.chapter] = await picture(p, src);
       console.log(`${p.chapter}: ${chapters.chapters[p.chapter].src}`);
@@ -161,7 +165,8 @@ for (const p of picks) {
         console.log(`${where(p)}: has a picture, left alone`);
         continue;
       }
-      const src = "file" in p ? `/art/ideas/${book}/${slug(p.file)}.webp` : "";
+      const src =
+        "file" in p ? `/art/ideas/${book}/${slug(p.file, p.crop)}.webp` : "";
       // the idea's entry is made only once its picture is in hand: a failed
       // fetch leaves no empty list, which the manifest refuses
       const image = await picture(p, src);

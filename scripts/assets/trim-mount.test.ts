@@ -1,6 +1,6 @@
 import sharp from "sharp";
 import { expect, test } from "vitest";
-import { trimMount } from "./commons";
+import { keep, trimMount } from "./commons";
 
 /** A 400x300 white sheet with a brown picture laid on it. */
 const sheet = (left: number, top: number, width: number, height: number) =>
@@ -35,4 +35,14 @@ test("white on one side only is the picture's own sky", async () => {
     await trimMount(await sheet(0, 40, 400, 260)),
   ).metadata();
   expect([meta.width, meta.height]).toEqual([400, 300]);
+});
+
+test("a crop to the far edge stays inside the picture", async () => {
+  const wide = await sharp({
+    create: { width: 1050, height: 10, channels: 3, background: "#875" },
+  })
+    .png()
+    .toBuffer();
+  const meta = await sharp(await keep(wide, [0.01, 0, 1, 1])).metadata();
+  expect([meta.width, meta.height]).toEqual([1039, 10]);
 });

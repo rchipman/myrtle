@@ -91,7 +91,8 @@ const MOUNT_DEEPEST = 0.12;
  * floor on one side is the picture's own.
  */
 export async function trimMount(raw: Buffer): Promise<Buffer> {
-  const upright = await sharp(raw).rotate().toBuffer();
+  // PNG between steps, so only the final WebP loses anything
+  const upright = await sharp(raw).rotate().png().toBuffer();
   const { data, info } = await sharp(upright)
     .flatten({ background: "#fff" })
     .toColourspace("srgb")
@@ -126,19 +127,24 @@ export async function trimMount(raw: Buffer): Promise<Buffer> {
   const [left, top, right, bottom] = sides.map((d) => d + soft);
   return sharp(upright)
     .extract({ left, top, width: w - left - right, height: h - top - bottom })
+    .png()
     .toBuffer();
 }
 
 /** Keeps the part of a picture `crop` names. */
-async function keep(raw: Buffer, [l, t, r, b]: Crop): Promise<Buffer> {
+export async function keep(raw: Buffer, [l, t, r, b]: Crop): Promise<Buffer> {
   const { width, height } = await sharp(raw).metadata();
+  // round the edges, not the size, so a crop never runs past the picture
+  const left = Math.round(l * width);
+  const top = Math.round(t * height);
   return sharp(raw)
     .extract({
-      left: Math.round(l * width),
-      top: Math.round(t * height),
-      width: Math.round((r - l) * width),
-      height: Math.round((b - t) * height),
+      left,
+      top,
+      width: Math.round(r * width) - left,
+      height: Math.round(b * height) - top,
     })
+    .png()
     .toBuffer();
 }
 
