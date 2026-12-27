@@ -186,6 +186,8 @@ If the host is down, blocked or capped, pages keep working
 - Narrator clips re-shaped in place (`npm run audio:clip-tails`, which cut
   the voice model's static off every clip on 2026-12-21) are replaced files:
   once the host is on, the sync uploads and purges them like any other.
+- `data/audio/voicing-sent.jsonl` is not media either: each batch as it was
+  sent and the lines it holds, so `narrate.mjs submit` never pays twice.
 - `data/audio/voicing-ledger.jsonl` is not media: it is the record of every
   voicing run and what it cost (`npm run audio:ledger`), kept in git and
   never synced.

@@ -65,6 +65,9 @@ export function spoken(text) {
         MISHNAH_REF,
         (_, book, c, m) => `${book}, chapter ${c}, mishnah ${m}`,
       )
+      // Josephus is cited by book and section, never a decimal (Against
+      // Apion 1.8: questions-read-aloud-rollout)
+      .replace(JOSEPHUS_REF, (_, w, b, s) => `${w}, book ${b}, section ${s}`)
       .replace(BARE_REF, (_, psalm, c, v, c2, v2) => {
         // a psalm is said by its number, not as a chapter (Psalm 76, verse 2)
         const at = psalm ? `${psalm}${c}` : `chapter ${c}`;
@@ -182,6 +185,7 @@ const UNIT_ONE = { km: "kilometre", mi: "mile", m: "metre", ft: "foot" };
 // the whole quantity, so 1 km is one kilometre and 21 km is not
 const UNIT = /(?<![\d.,])(\d[\d,]*(?:\.\d+)?) (km|mi|m|ft)\b(?!')/g;
 const MISHNAH_REF = /\b((?:Pirkei )?Avot) (\d+):(\d+)\b/g;
+const JOSEPHUS_REF = /\b(Against Apion) (\d+)\.(\d+)\b/g;
 // 5:24, 5:24-27, or across chapters 7:53-8:11
 const BARE_REF = /(Psalms? )?\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?\b/g;
 
@@ -215,7 +219,7 @@ export function misread(text) {
 // by `spoken`), or I or V closing a clause, where the pronoun never stands
 // (Xerxes I. but not Here I am)
 const ROMAN_LEFT =
-  /\b(?!(?:Then|Now|Here|There|So|And|But|For|If|When|Unless|Am|Did|Do|Have|Was|What|Where|Why|How|Yet|Lord)\b)[A-Z][a-z]+ (?:(?=[IVXLC]{2,}\b)(?:X{0,3})(?:IX|IV|V?I{0,3})|[IV](?=[.,;:)]))\b/g;
+  /\b(?!(?:Then|Now|Here|There|So|And|But|For|If|When|Unless|Am|Did|Do|Have|Was|What|Where|Why|How|Yet|Lord|Until|Because)\b)[A-Z][a-z]+ (?:(?=[IVXLC]{2,}\b)(?:X{0,3})(?:IX|IV|V?I{0,3})|[IV](?=[.,;:)]))\b/g;
 const CAPS = /\b[A-Z]{2,}\b/g;
 // said as they are written: the divine name in small capitals, the eras,
 // I AM

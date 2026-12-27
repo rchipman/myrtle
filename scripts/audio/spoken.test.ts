@@ -7,6 +7,19 @@ describe("spoken: page text for the narrator's ear", () => {
       "Mishnah, Pirkei Avot, chapter 1, mishnah 1.",
     );
   });
+  it("says a Josephus reference by book and section", () => {
+    expect(spoken("believed divine (Against Apion 1.8).")).toBe(
+      "believed divine (Against Apion, book 1, section 8).",
+    );
+  });
+  it("says a stressed NOT and TEKEL as words, and leaves a closing pronoun", () => {
+    expect(pronounced("does love NOT do? TEKEL, not Not")).toBe(
+      "does love not do? TEK-el, not Not",
+    );
+    expect(misread("does NOT. Until I, Deborah. Because I, the LORD")).toEqual(
+      [],
+    );
+  });
   it("pauses at a verse line break set as a slash", () => {
     expect(spoken("slew his son, / And half the seed")).toBe(
       "slew his son, And half the seed",

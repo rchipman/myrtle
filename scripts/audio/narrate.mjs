@@ -57,9 +57,11 @@ import {
   AUDIO_TOKENS_PER_SEC,
   USD_PER_SEC,
   appendRun,
+  appendSent,
   readLedger,
   replacedWhy,
   runLine,
+  waiting,
 } from "./voicing-ledger.mjs";
 import { misread, pronounced, spoken } from "./spoken.mjs";
 import { diveLines } from "./dive-lines.mjs";
@@ -76,14 +78,17 @@ const VOICE = "Sulafat";
 // is spoken too, under a second and then a pause, so scripts/audio/
 // align-narration.py trims every clip just before its first word.
 const LEAD = "Say warmly: ";
-// ~2.5 words a second spoken (for the estimate; narration-clip.mjs judges
-// each clip at 2.6); the price is the ledger's (voicing-ledger.mjs).
-const WORDS_PER_SEC = 2.5;
-const CHUNK = 40;
+// ~2.2 words a second paid for, the lead and the silences counted (for the
+// estimate; measured on the questions pilot. narration-clip.mjs judges each
+// clip at 2.6); the price is the ledger's (voicing-ledger.mjs).
+const WORDS_PER_SEC = 2.2;
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const [cmd, pathId, ...rest] = process.argv.slice(2);
 const dive = pathId?.startsWith("dive-") ? pathId.slice(5) : null;
+// clips in a batch; a question's are short (about 9 s), and 6,000 of them in
+// forties would be 150 batches, past the 100 Gemini lets wait at once
+const CHUNK = pathId === QUESTIONS ? 150 : 40;
 if (!cmd || !pathId) {
   console.error("usage: narrate.mjs lines|submit|fetch <path> [...]");
   process.exit(1);
@@ -272,8 +277,11 @@ const onlyKey = (only, key) => only.split(",").some((p) => key.startsWith(p));
 
 function todo(only) {
   const m = manifest();
+  // a line in a batch sent and not fetched yet is already paid for
+  const sent = waiting(pathId);
   return lines().filter(
     (l) =>
+      !sent.has(`${l.key} ${hash(l.text)}`) &&
       (!only || onlyKey(only, l.key)) &&
       (m[l.key]?.hash !== hash(l.text) ||
         !existsSync(path.join("public", m[l.key].src))),
@@ -333,6 +341,17 @@ async function submit() {
       });
       const job = await res.json();
       if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
+      // on disk before the next is sent: these lines are paid for now
+      appendSent({
+        date: new Date().toISOString(),
+        path: pathId,
+        batch: job.name,
+        lines: Object.fromEntries(
+          requests
+            .slice(i, i + CHUNK)
+            .map(({ metadata: d }) => [d.key, d.hash]),
+        ),
+      });
       return job.name;
     },
     fetchLine,
@@ -415,8 +434,15 @@ async function fetchBatch(name, { only, because, item, paid }) {
       throw new Error(`${name}: ${JSON.stringify(job).slice(0, 400)}`);
     const state = job.metadata?.state ?? job.state ?? "";
     if (/SUCCEEDED/.test(state)) break;
-    if (/FAILED|CANCELLED|EXPIRED/.test(state))
+    if (/FAILED|CANCELLED|EXPIRED/.test(state)) {
+      // nothing came back, so its lines may be sent again
+      appendSent({
+        date: new Date().toISOString(),
+        batch: name,
+        failed: state,
+      });
       throw new Error(`${name}: ${state}`);
+    }
     console.log(new Date().toISOString().slice(11, 19), state);
     await new Promise((r) => setTimeout(r, 60_000));
   }
@@ -573,7 +599,7 @@ if (cmd === "lines" && rest.includes("--json")) {
   const t = todo(null);
   const e = estimate(t);
   console.log(
-    `${all.length} lines, ${t.length} to voice: ${e.words} words, ~${e.minutes} min of audio, ~$${e.usd.toFixed(2)} on Batch`,
+    `${all.length} lines, ${waiting(pathId).size} sent and not fetched, ${t.length} to voice: ${e.words} words, ~${e.minutes} min of audio, ~$${e.usd.toFixed(2)} on Batch`,
   );
   if (rest.includes("--list"))
     for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));

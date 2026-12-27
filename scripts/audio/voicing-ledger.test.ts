@@ -5,11 +5,14 @@ import { describe, expect, it } from "vitest";
 import {
   LEDGER,
   USD_PER_SEC,
+  appendSent,
   manifestDiff,
   readLedger,
+  readSent,
   replacedWhy,
   runLine,
   totals,
+  waiting,
   writeReport,
 } from "./voicing-ledger.mjs";
 
@@ -206,5 +209,20 @@ describe("voicing ledger", () => {
     expect(t.all.spentUsd).toBeCloseTo(spent, 1);
     expect(t.all.saved).toBe(lines.reduce((a, l) => a + l.saved, 0));
     for (const l of lines) expect(Object.keys(l.kept).length).toBe(l.saved);
+  });
+
+  it("holds back a line in a batch sent and not fetched yet", () => {
+    const dir = mkdtempSync(path.join(os.tmpdir(), "sent-"));
+    const f = path.join(dir, "sent.jsonl");
+    appendSent({ path: "p", batch: "batches/1", lines: { a: "h1" } }, f);
+    appendSent({ path: "p", batch: "batches/2", lines: { b: "h2" } }, f);
+    appendSent({ path: "p", batch: "batches/3", lines: { c: "h3" } }, f);
+    appendSent({ path: "q", batch: "batches/4", lines: { d: "h4" } }, f);
+    // 2 was fetched (kept or refused, the ledger has it); Gemini failed 3
+    appendSent({ batch: "batches/3", failed: "JOB_STATE_FAILED" }, f);
+    const ledger = [run("x", { batches: ["batches/2"] })];
+    // by its words too: an edited line has another hash and may be sent
+    expect([...waiting("p", readSent(f), ledger)]).toEqual(["a h1"]);
+    rmSync(dir, { recursive: true, force: true });
   });
 });

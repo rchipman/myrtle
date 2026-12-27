@@ -61,6 +61,34 @@ export function readLedger(file = LEDGER) {
 }
 
 /**
+ * Every batch as it is sent (questions-read-aloud-rollout): what it was for
+ * and the lines it holds ({ key: hash }), written before the next one goes. A
+ * line is paid for when it is sent, so one in a batch not fetched yet is never
+ * sent again.
+ */
+export const SENT = "data/audio/voicing-sent.jsonl";
+export const readSent = (file = SENT) => readLedger(file);
+export const appendSent = (line, file = SENT) =>
+  appendFileSync(file, JSON.stringify(line) + "\n");
+
+/**
+ * The lines of a path that a sent batch holds and no fetch has brought back:
+ * a Set of `<key> <hash>`. A batch leaves it when the ledger has it, or when
+ * Gemini failed it (a `failed` line: nothing came, nothing was paid).
+ */
+export function waiting(pathId, sent = readSent(), ledger = readLedger()) {
+  const over = new Set([
+    ...ledger.flatMap((l) => l.batches ?? []),
+    ...sent.filter((l) => l.failed).map((l) => l.batch),
+  ]);
+  return new Set(
+    sent
+      .filter((l) => l.path === pathId && l.lines && !over.has(l.batch))
+      .flatMap((l) => Object.entries(l.lines).map(([k, h]) => `${k} ${h}`)),
+  );
+}
+
+/**
  * A run's line, from what the voicing script saw. `clips` is one entry a
  * clip it got back: { key, sec (audio returned), keptSec (null when not
  * kept), hash (of what was kept), refused (why, or null), noAudio }. `replaced` is each published

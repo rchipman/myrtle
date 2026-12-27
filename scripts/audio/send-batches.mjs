@@ -15,7 +15,7 @@ export async function sendBatches(count, send, then, log = console.log) {
     } catch (e) {
       if (names.length) {
         log(
-          `stopped at batch ${i + 1} of ${count}; ${names.length} already sent (paid), fetch them, then submit the rest with --only:`,
+          `stopped at batch ${i + 1} of ${count}; ${names.length} already sent (paid), fetch them. Submit again sends only the rest (data/audio/voicing-sent.jsonl):`,
         );
         log(then(names));
       }
