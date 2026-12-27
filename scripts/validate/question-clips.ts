@@ -72,8 +72,8 @@ export function checkQuestionClips(root = process.cwd()): Issue[] {
     existsSync(join(root, f))
       ? JSON.parse(readFileSync(join(root, f), "utf8"))
       : null;
-  const clips = read(FILE);
-  if (!clips) return [];
+  // no manifest is every question silent, not nothing to check
+  const clips = read(FILE) ?? {};
   const lines = questionLines(root);
   return [
     ...questionClipIssues(clips, lines),

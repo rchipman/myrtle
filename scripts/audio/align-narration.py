@@ -35,6 +35,7 @@ text and start/end in milliseconds from the start of the clip file.
 """
 
 import difflib
+import hashlib
 import json
 import math
 import os
@@ -354,6 +355,13 @@ def main():
         ms = duration_ms(mp3)
         if v["ms"] != ms:
             v["ms"], changed = ms, True
+        # the player's URL for these bytes (clip-versions.mjs): a trimmed clip
+        # is never served from a cache beside its new timings
+        with open(mp3, "rb") as f:
+            data = f.read()
+        ver = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()[:12]
+        if v.get("v") != ver:
+            v["v"], changed = ver, True
         out[k] = fit_words(align(mp3, v["text"]), ms)
         if heard_lead(mp3, v["text"]):
             still.append(k)

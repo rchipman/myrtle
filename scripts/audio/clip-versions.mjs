@@ -13,7 +13,8 @@
  *   node scripts/audio/clip-versions.mjs --from-index   stamp from the index's
  *     blob ids, not the files (a slim worktree's audio is another checkout's)
  *
- * narrate.mjs and clip-tails.mjs stamp the manifests they write.
+ * narrate.mjs, clip-tails.mjs and align-narration.py's trims stamp the
+ * manifests they write.
  */
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -70,7 +71,7 @@ function indexIds() {
   const ids = new Map();
   const out = execFileSync(
     "git",
-    ["ls-files", "-s", "-z", "--", "public/audio/paths", "public/audio/dives"],
+    ["ls-files", "-s", "-z", "--", "public/audio"],
     { encoding: "utf8", maxBuffer: 1 << 28 },
   );
   for (const line of out.split("\0").filter(Boolean)) {
