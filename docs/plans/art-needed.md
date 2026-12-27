@@ -1462,3 +1462,111 @@ The next slots are filled last: their decks feed narrated paths, and any picture
 | hosea/lack-of-knowledge | Withered fields, birds and fish gone, the land mourning. |
 | hosea/lack-of-knowledge | A priest feasting while the people go hungry. |
 | hosea/lack-of-knowledge | Wood idols and a diviner's staff in a dark corner of a house. |
+
+## Idea deck pages with no outside picture (idea-pictures-minor-letters, 2026-12-27)
+
+Micah to 1 Peter: Micah, Joel, Obadiah, Nahum, Habakkuk, Zephaniah, Haggai and the letters. Nothing open and fitting turned up on Wikimedia Commons for these, but it was limiting searches: search again before painting.
+
+| Idea | Moment wanted |
+| --- | --- |
+| micah/tell-it-not-in-gath | A villager rolling in the dust outside a small town. |
+| micah/woe-to-those-who-plot | Men waving off a prophet, while a crowd cheers a man promising wine. |
+| micah/zion-plowed-like-a-field | Leaders of a city counting out bribes. |
+| micah/zion-plowed-like-a-field | A lone prophet, standing with courage before the crowd. |
+| micah/swords-into-plowshares | A blacksmith hammering a sword into the iron blade of a plow. |
+| micah/swords-into-plowshares | Two scrolls side by side, Isaiah and Micah. |
+| micah/what-does-the-lord-require | A worshiper with rams and jars of oil, wondering what to bring. |
+| micah/who-is-a-god-like-you | Someone sitting in darkness, waiting for the light. |
+| joel/call-a-solemn-fast | An empty altar with no grain or drink offering, a priest standing beside it in sackcloth. |
+| joel/call-a-solemn-fast | A dark sky over a ruined field, as the Day of the LORD draws near. |
+| joel/an-army-like-the-dawn | A great army under a dark sky, and over it a hand raised in command. Never show God as a figure. |
+| joel/rend-your-hearts | People turning back toward the temple, unsure but hoping. |
+| joel/the-years-the-locust-ate | A fig tree and a vine heavy with fruit again. |
+| joel/plowshares-into-swords | Hills covered with vineyards, the streams running full. |
+| obadiah/as-you-have-done | The ruins of Bozrah, Edom's chief city, on a bare hilltop. |
+| nahum/slow-to-anger-great-in-power | A whirlwind over the hills of Bashan and Carmel, with a stone fortress standing safe. |
+| nahum/feet-on-the-mountains | A runner on a mountain road carrying good news of peace to Judah. |
+| nahum/the-river-gates-open | Soldiers carrying out gold and silver from a palace treasury. |
+| nahum/the-river-gates-open | A clay tablet that tells how Nineveh fell. |
+| nahum/where-is-the-lions-lair | An empty lions’ den, the cubs gone. |
+| nahum/where-is-the-lions-lair | A lion bringing prey back to its den. |
+| habakkuk/how-long-must-i-call | A prophet's heavy scroll, a burden to carry. |
+| habakkuk/raising-up-the-chaldeans | The Chaldeans' news reaching Judah: an empire on the march. |
+| habakkuk/watch-and-write | A vision written plainly on tablets for a runner to carry. |
+| habakkuk/the-righteous-will-live-by-faith | A Hebrew scroll open at Habakkuk 2:4. |
+| habakkuk/five-woes | Captive nations mocking a fallen tyrant. |
+| habakkuk/five-woes | Stones crying out from the walls of a house built by theft. |
+| habakkuk/though-the-fig-tree | Empty sheep pens and a bare fig tree in a dry field. |
+| zephaniah/a-day-of-wrath | Rooftop altars to the stars over Jerusalem at night. |
+| zephaniah/seek-humility | Shelter in a storm, a small house under dark skies. |
+| zephaniah/pure-lips-for-the-peoples | Many peoples calling on one name. |
+| zephaniah/he-will-rejoice-over-you | God's song over his people, a city full of music. |
+| zephaniah/he-will-rejoice-over-you | The scattered and the lame coming home together. |
+| haggai/consider-your-ways | Jerusalem in ruins beside fine paneled houses: the temple site still rubble eighteen years after the return. |
+| haggai/consider-your-ways | Men carrying timber down from the hills to build the house of God (Hag 1:8), and a dry field under drought. |
+| haggai/i-am-with-you | Builders laying the first stones on the twenty-fourth day of the sixth month (Hag 1:14-15). |
+| haggai/the-latter-glory | Zerubbabel, Joshua and the people told to be strong and work, for God is with them (Hag 2:4). |
+| haggai/holy-and-unclean | A man carrying holy meat in the fold of his garment, touching bread, stew, wine and oil (Hag 2:12). |
+| 1-corinthians/married-or-single | A single believer serving others with a calm, free heart. |
+| 1-corinthians/the-lords-supper | A believer pausing to examine himself before eating the bread. |
+| 1-corinthians/tongues-and-prophecy | An open scroll and readers comparing old manuscripts of verses 34 and 35. |
+| 2-corinthians/aroma-of-christ | A letter with writing on a human heart instead of a page. |
+| 2-corinthians/jars-of-clay | A tired traveler pressed on every side but still walking. |
+| 2-corinthians/godly-sorrow | A church singing again after a hard season. |
+| 2-corinthians/super-apostles | Polished speakers in fine robes boasting to an admiring crowd. |
+| 2-corinthians/my-grace-is-sufficient | A weak man standing upright, light shining on him. |
+| 2-corinthians/examine-yourselves | A church joining hands as they say the closing blessing. |
+| galatians/fruit-of-the-spirit | Neighbors helping one another carry a load in a village street. |
+| ephesians/every-spiritual-blessing | Hands lifted in praise; a crowd of many nations singing together. |
+| ephesians/the-dividing-wall | Builders setting a cornerstone, the rest of a building rising from it (Eph 2:20). |
+| ephesians/put-off-the-old-self | The sun setting on two people making peace before nightfall (Eph 4:26). |
+| philippians/he-emptied-himself | A stair going down into shadow, step by step, to a plain wooden cross on a hill (Phil 2:8). |
+| philippians/he-emptied-himself | Many people of every nation kneeling in a wide circle of light (Phil 2:10). |
+| philippians/shine-like-stars | A cup tipped over an altar, wine pouring out in a thin stream. |
+| philippians/timothy-and-epaphroditus | A young man packing a travel bag, ready to be sent (Phil 2:19-23). |
+| philippians/i-press-on | A pile of fine things on a scale, outweighed by one plain cross (Phil 3:7-8). |
+| philippians/i-press-on | A man reaching ahead, his eyes on something far off, for “I press on” (Phil 3:12). |
+| philippians/rejoice-in-the-lord-always | Two women clasping hands, reconciled (Phil 4:2-3). |
+| philippians/rejoice-in-the-lord-always | A guard at a city gate, for the peace of God that will “guard your hearts” (Phil 4:7). |
+| philippians/i-have-learned-to-be-content | Smoke rising from a burning offering, for “a fragrant offering” (Phil 4:18). |
+| colossians/the-image-of-the-invisible-god | A night sky full of stars over the Lycus valley, for “in Him all things hold together” (Col 1:17). |
+| colossians/hollow-and-deceptive-philosophy | An empty clay jar, cracked and hollow, for “empty deception” (Col 2:8). |
+| colossians/greetings-from-prison | Tychicus and Onesimus on the road into the Lycus valley, a letter case at Tychicus's side (Col 4:7-9). |
+| 1-thessalonians/like-a-nursing-mother | A crowd in a Greek marketplace listening to a speaker in fine robes, for the traveling teachers Paul did not want to be like (1Thess 2:5). |
+| 1-thessalonians/like-a-nursing-mother | Paul at work making tents late into the night, for “we worked night and day” (1Thess 2:9). |
+| 1-thessalonians/suffering-like-the-churches-of-judea | An open scroll of Romans 9 to 11, for Paul's grief for his own people (Rom 9:1-5). |
+| 1-thessalonians/suffering-like-the-churches-of-judea | A Jewish and a Christian scholar reading together, for how the passage is read today. |
+| 1-thessalonians/a-quiet-life | A Greek household at a shared meal, for living in holiness and honor (1Thess 4:4). |
+| 1-thessalonians/caught-up-in-the-clouds | Mourners at a Greek grave at dusk, for not grieving like those without hope (1Thess 4:13). |
+| 1-thessalonians/caught-up-in-the-clouds | Clouds breaking open with a trumpet sounding, for the Lord's descent from heaven (1Thess 4:16). |
+| 2-thessalonians/in-blazing-fire | A small house church in Thessalonica holding on under pressure, for “all the persecution and affliction you are enduring” (2Thess 1:4). |
+| 2-thessalonians/the-man-of-lawlessness | A worried group in Thessalonica reading a letter that claims to be from Paul (2Thess 2:2). |
+| 2-thessalonians/what-restrains | A heavy door held shut against a storm, for “the one who now restrains it” (2Thess 2:7). |
+| 2-thessalonians/hold-to-the-traditions | A messenger handing a sealed letter to a church elder, for the traditions passed on by letter (2Thess 2:15). |
+| 2-thessalonians/if-anyone-will-not-work | Believers sharing bread with a brother while urging him back to work, for “admonish him as a brother” (2Thess 3:15). |
+| 2-thessalonians/in-my-own-hand | A hand taking the pen from a scribe to write the last lines of a letter (2Thess 3:17). |
+| 1-timothy/one-mediator | A house church praying for the emperor and his officials (1Tim 2:1-2). |
+| 1-timothy/women-in-worship | Women learning quietly in a house church at Ephesus (1Tim 2:11). |
+| 1-timothy/widows-and-elders | An elder reading the Scriptures aloud to the gathered church (1Tim 4:13; 5:17). |
+| titus/devote-yourselves-to-good-works | Zenas the lawyer and Apollos setting out with supplies (Titus 3:13). |
+| philemon/charge-it-to-me | Paul signing his promise to repay with his own hand (Philemon 19). |
+| hebrews/run-the-race | A crowd of witnesses around the track (Hebrews 12:1). |
+| james/faith-without-works-is-dead | Abraham offers Isaac on the altar (James 2:21). |
+
+The next slots are filled last: their decks feed narrated paths, and any picture put here changes a stop that is already recorded.
+
+| Idea | Moment wanted |
+| --- | --- |
+| 2-corinthians/the-cheerful-giver | A man in fine clothes setting them aside to dress as a poor worker. |
+| galatians/no-other-gospel | Paul, struck by a bright light on the road to Damascus, hand over his eyes. |
+| galatians/right-hand-of-fellowship | Leaders in a quiet room in Jerusalem, talking seriously with Paul and Titus. |
+| galatians/right-hand-of-fellowship | James, Peter and John clasping right hands with Paul and Barnabas. |
+| galatians/hagar-and-sarah | Two women, one with a water skin in the desert, one at a tent door holding a baby. |
+| philippians/partners-in-the-gospel | A potter's hands shaping a jar on the wheel, for the God who “began a good work” and will finish it (Phil 1:6). |
+| philippians/partners-in-the-gospel | A lamp held up to test a coin, for love that grows “in knowledge and depth of insight” (Phil 1:9-10). |
+| philippians/to-live-is-christ | A man in chains writing a letter by lamplight, a soldier sitting beside him. |
+| philippians/to-live-is-christ | A road forking toward a sunset and toward a town, for Paul torn between two paths (Phil 1:23-24). |
+| 1-thessalonians/timothys-good-news | Paul looking back along a road from a ship's deck, for being “torn away” from the church (1Thess 2:17). |
+| 1-thessalonians/timothys-good-news | Paul alone in Athens among the temples of the Acropolis (1Thess 3:1). |
+| 1-thessalonians/timothys-good-news | Timothy arriving dusty from the road to find Paul at work in Corinth (1Thess 3:6). |
+| james/the-prayer-of-a-righteous-man | Elijah prays, and the heavens give rain (James 5:17-18). |
