@@ -1362,3 +1362,103 @@ Kings, Chronicles and Ezra. Wikimedia Commons was limiting us that night, so the
 | 2-chronicles/josiah-finds-the-book | Pharaoh Neco’s chariots at Megiddo. |
 | 2-chronicles/let-him-go-up | Messengers warning again and again, and being mocked. |
 | 2-chronicles/let-him-go-up | The empty land at rest, its fields gone wild. |
+
+## Idea deck pages with no outside picture (idea-pictures-samuel-gospels, 2026-12-27)
+
+Samuel, Matthew, Luke, Hosea and Zechariah. Nothing open and fitting turned up on Wikimedia Commons for these, but it was limiting searches: search again before painting.
+
+| Idea | Moment wanted |
+| --- | --- |
+| 1-samuel/bread-of-the-presence | The town of Nob empty and silent, the priests' houses dark. No bodies shown. |
+| 1-samuel/sauls-last-battle | David and his men giving bread and water to a sick Egyptian in a field. |
+| 1-samuel/sauls-last-battle | The men of Jabesh-gilead walking through the night to Beth-shan. No bodies shown. |
+| 2-samuel/o-my-son-absalom | David standing at the gate as his army marches out past him. |
+| 2-samuel/the-lord-is-my-rock | A swimmer's hand breaking the surface of dark flood water toward the light. |
+| 2-samuel/the-threshing-floor | Officers writing down names as men of fighting age line up to be counted. |
+| matthew/the-least-of-these | Ordinary people looking at one another in surprise in a great bright gathering. |
+| hosea/hosea-and-gomer | Scholars at desks over scrolls and books from different ages, Talmud, Maimonides, Calvin, debating. |
+| hosea/hosea-and-gomer | A husband at the door of a modest house, looking down the road. Never show God as a figure. |
+| hosea/not-my-people | A mother holding a baby girl, the father sad beside them. |
+| hosea/not-my-people | A crowd of people as many as the sand on a seashore, gathering on a beach. |
+| hosea/not-my-people | People from many nations reading a letter together in an early church house. |
+| hosea/go-love-her-again | A village without its king and priests: an empty throne and a covered altar. |
+| hosea/mercy-not-sacrifice | Smoke rising from an altar, a crowd going through the motions. |
+| hosea/sow-the-wind | A golden calf statue being carried off on an ox cart. |
+| hosea/sow-the-wind | A dove flying back and forth between Egypt and Assyria. |
+| hosea/out-of-egypt-i-called-my-son | Cords of kindness: a parent lifting a small child to the cheek. |
+| zechariah/rider-among-the-myrtles | Ruined Jerusalem under a night sky, an angel looking down on it. |
+| zechariah/a-wall-of-fire | A young man with a measuring line striding toward the city, an angel calling after him. |
+| zechariah/clean-clothes | The accuser pointing at Joshua while the angel holds up a hand to silence him. |
+| zechariah/clean-clothes | Attendants lifting off the dirty garments and placing a clean white turban on Joshua's head. |
+| zechariah/not-by-might | An angel gently waking the sleeping prophet. |
+| zechariah/not-by-might | A modest stone temple, small beside the memory of a grander one. |
+| zechariah/the-flying-scroll | The scroll passing into the house of a thief, the walls starting to crumble. |
+| zechariah/the-flying-scroll | A woman peering out from a basket as a lead lid is pushed down on her. |
+| zechariah/a-crown-for-joshua | Red, black, white and dappled horses pulling chariots in four directions. |
+| zechariah/a-crown-for-joshua | A priest in white robes wearing an ornate crown, with builders behind him. |
+| zechariah/fasts-into-feasts | Two messengers from Bethel asking the priests at the temple. |
+| zechariah/fasts-into-feasts | A widow, an orphan and a foreigner standing at a city gate where judges sit. |
+| zechariah/children-in-the-streets | An old woman leaning on a staff, watching children run past. |
+| zechariah/children-in-the-streets | Travelers in many styles of dress following a Jewish man toward Jerusalem, one holding his robe. |
+| zechariah/a-fountain-opened | People washing at a fountain while broken idols lie in the dust. |
+
+The next slots are filled last: their decks feed narrated paths, and any picture put here changes a stop that is already recorded. The stops are in `sweep/idea-deck-pictures/held/samuel-gospels-slots.json`.
+
+| Idea | Moment wanted |
+| --- | --- |
+| 1-samuel/hannahs-prayer | Peninnah with her children at the feast, Hannah sitting with an untouched plate. |
+| 1-samuel/hannahs-prayer | Hannah praying silently at the doorpost of the sanctuary, lips moving, old Eli watching from his seat. |
+| 1-samuel/hannahs-song | A poor man lifted from an ash heap to sit among princes, as the song pictures it. |
+| 1-samuel/hannahs-song | A broken bow beside a full bread basket, the reversals of the song. |
+| 1-samuel/hannahs-song | Eli's sons grabbing meat from a boiling pot with a three-pronged fork while worshippers look on. |
+| 1-samuel/the-glory-has-departed | Philistine soldiers carrying the ark away from the battlefield. No bodies shown. |
+| 1-samuel/the-glory-has-departed | A woman holding her newborn son Ichabod, her face full of grief. |
+| 1-samuel/ebenezer | The people of Beth-shemesh in the wheat harvest looking up to see the ark coming. |
+| 1-samuel/ebenezer | Samuel setting up a standing stone between Mizpah and Shen. |
+| 1-samuel/give-us-a-king | Samuel alone in prayer, troubled. Never show God as a figure. |
+| 1-samuel/give-us-a-king | A king's officers leading away young men for chariots and taking a share of the harvest. |
+| 1-samuel/the-lord-looks-at-the-heart | Jesse's tall sons lined up before Samuel. |
+| 1-samuel/the-lord-looks-at-the-heart | David playing the harp before a troubled King Saul. |
+| 1-samuel/david-and-goliath | David choosing five smooth stones from the stream bed. |
+| 1-samuel/david-and-goliath | David running toward the giant with his sling. Do not show the head or any body. |
+| 1-samuel/the-lords-anointed | Jonathan finding David at Horesh and strengthening him. |
+| 1-samuel/the-lords-anointed | David cutting a corner from Saul's robe in the dark of the cave. |
+| 2-samuel/city-of-david | Jebusite defenders calling down from the walls at David's men. |
+| 2-samuel/city-of-david | David's men making their way up into the fortress of Zion. |
+| 2-samuel/city-of-david | Builders from Tyre raising a cedar palace for David. |
+| 2-samuel/king-in-hebron | The men of Judah pouring oil on David's head. |
+| 2-samuel/king-in-hebron | Two armies, the house of Saul and the house of David, facing each other. |
+| 2-samuel/king-in-hebron | The elders of every tribe gathered before David at Hebron. |
+| 2-samuel/the-ark-comes-home | The ark on a new ox cart, with musicians playing around it. |
+| 2-samuel/the-ark-comes-home | Uzzah reaching toward the ark as the oxen stumble. |
+| 2-samuel/you-are-that-man | A poor man holding his one small lamb in his arms. |
+| 2-samuel/you-are-that-man | David on his throne as Nathan speaks God's word to him. |
+| matthew/but-i-tell-you | A small lamp on a stand lighting a room, with a hilltop town glowing in the evening beyond the window. |
+| matthew/but-i-tell-you | A man offering water to a neighbor who once wronged him, rain falling on two fields alike. |
+| matthew/but-i-tell-you | Two houses in a storm, one standing firm on rock and the other collapsing into a flooded stream bed. |
+| matthew/treasure-hidden-in-a-field | A farmer striding across a field, flinging seed that falls on a path, among rocks, among thorns and on dark soil. |
+| matthew/treasure-hidden-in-a-field | A woman kneading leaven into a great bowl of flour, a tall mustard plant full of birds outside her door. |
+| matthew/take-courage-it-is-i | Crowds seated on green grass as disciples pass out baskets of bread and fish at evening. |
+| matthew/take-courage-it-is-i | Terrified disciples gripping the sides of the boat, staring at a pale figure on the water in the night. |
+| matthew/upon-this-rock | Peter stepping forward from the group, speaking with earnest conviction while the others look on. |
+| matthew/upon-this-rock | Jesus turning sharply away from Peter on a road, the other disciples startled. |
+| matthew/your-king-is-coming | Two disciples untying a donkey and her colt from a post at the edge of a hill village. |
+| matthew/your-king-is-coming | People throwing cloaks and green branches on the road before Jesus as the city gate looms ahead. |
+| matthew/go-and-make-disciples | The stone rolled aside and the guards fallen to the ground in fear as the earth shakes. |
+| matthew/go-and-make-disciples | Soldiers taking coins from priests in a shadowed courtyard, glancing about nervously. |
+| matthew/out-of-egypt | Joseph waking in the night as an angel tells him to take the child and his mother and flee to Egypt. |
+| matthew/the-last-will-be-first | Peter and the other disciples standing beside Jesus on the road, nets and tools left behind them. |
+| matthew/the-talents | A master handing bags of silver to three servants at a table before he sets out on a journey. |
+| matthew/the-unforgiving-servant | Peter coming to Jesus in a house in Capernaum to ask how many times he must forgive his brother. |
+| matthew/weeds-among-the-wheat | Young green wheat coming up with a second, coarser crop among it, the owner and his servants bending to look. |
+| luke/deep-water | Two fishing boats pulled up on the lakeshore, fishermen washing nets, a crowd gathering. |
+| luke/the-good-samaritan | A lawyer in a fine robe questioning Jesus before a small crowd. |
+| luke/the-good-samaritan | A priest walking past on the far side of the road while a beaten man lies in the dust. |
+| luke/lost-and-found | A shepherd carrying a sheep on his shoulders, and a woman with a lamp sweeping for a coin. |
+| luke/father-forgive-them | The criminal on the cross beside Jesus turning his head toward him. |
+| luke/father-forgive-them | A Roman centurion at the foot of the cross, looking up, while women watch from afar. |
+| luke/he-has-risen | Women walking at first light toward a rock-cut tomb, carrying spices. |
+| luke/he-has-risen | Two men in shining white standing beside the frightened women inside the tomb. |
+| hosea/lack-of-knowledge | Withered fields, birds and fish gone, the land mourning. |
+| hosea/lack-of-knowledge | A priest feasting while the people go hungry. |
+| hosea/lack-of-knowledge | Wood idols and a diviner's staff in a dark corner of a house. |
