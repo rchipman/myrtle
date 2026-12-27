@@ -6,7 +6,7 @@
   "summary": "A heavy load to carry. Several prophets use the same Hebrew word, massa, for a weighty message from God, often one against a nation.",
   "body": [
     "The Hebrew word massa means a burden or load. It can mean an ordinary load: Jeremiah tells the people not to carry a load through Jerusalem’s gates on the Sabbath (Jeremiah 17:21-22).",
-    "The prophets also use massa as a title for a hard message. Isaiah has a burden against Babylon, Habakkuk a burden he received in a vision, and Nahum a burden against Nineveh (Isaiah 13:1; Habakkuk 1:1; Nahum 1:1). Some translations call it an oracle instead. In Jeremiah 23, God turns the word around: the people who ask for a burden from the LORD are told they have become one."
+    "The prophets also use massa as a title for a hard message. Isaiah has a burden against Babylon, Habakkuk a burden he received in a vision, and Nahum a burden against Nineveh (Isaiah 13:1; Habakkuk 1:1; Nahum 1:1). Some translations call it an oracle instead. In Jeremiah 23, God turns the word around: when people ask for the burden of the LORD, the answer is that He will forsake them, and they are told to stop using the phrase (Jeremiah 23:33-36)."
   ],
   "refs": [
     "Nah 1:1",
@@ -39,5 +39,72 @@
     }
   ],
   "status": "draft",
-  "checked": "2026-12-18"
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "A burden is a heavy load. In the Bible it can be a pack on a donkey, a worry, or the care of a whole people. But when a prophet’s book opens with “This is the burden,” it means a message from God. Both come from one Hebrew word, massa, and people still argue about how the two meanings fit together. Often the message is hard news for a city or a nation. Jesus uses the picture in a kinder way: He says His burden is light."
+      ],
+      "kind": [
+        "The Hebrew massa comes from a verb that means to lift or carry.[^isbe-burden] In its plain sense it is a load: the pack on a fallen donkey (Exodus 23:5), or the care of Israel, when Moses asks why God has laid on him “the burden of all these people” (Numbers 11:11).",
+        "In the prophets the same spelling heads a message. “This is the burden against Babylon that Isaiah son of Amoz received” (Isaiah 13:1). Nahum, Habakkuk and Malachi open their books with it too (Nahum 1:1; Habakkuk 1:1; Malachi 1:1). Many recent Bibles say “oracle” here.[^bakers-burden]"
+      ],
+      "how": [
+        "Carrying was daily work, and the law speaks to it. If your enemy’s donkey falls under its load, you must help (Exodus 23:5). On the Sabbath, Jeremiah says, “do not carry a load or bring it through the gates of Jerusalem” (Jeremiah 17:21). Later the Mishnah, a collection of rabbinic law, lists carrying from one domain to another among 39 kinds of work not done on the Sabbath.[^mishnah-shabbat-7-2]",
+        "As a heading, massa often stands over a message about a foreign city or people: Babylon, Moab, Damascus, Egypt, Tyre (Isaiah 13–23). It can be aimed at one man, as when Jehu recalls the burden the LORD “lifted up” against Ahab (2 Kings 9:25). And it can come home: “This burden concerns the prince in Jerusalem” (Ezekiel 12:10)."
+      ],
+      "today-terms": [
+        "For the everyday sense, say load. We use it the same way when we speak of a load on someone’s mind. For the prophets’ sense, think of a formal announcement, the kind people stop to hear because it is serious. When we say that someone brought heavy news, we come close to holding both meanings at once."
+      ],
+      "why": [
+        "Jeremiah 23 only works if you hear both meanings. People keep asking, “What is the burden of the LORD?” God has Jeremiah answer, “What burden? I will forsake you” (Jeremiah 23:33). The old Greek and Latin Bibles divide the Hebrew letters another way, so that the answer is “Ye are the burden.”[^biblehub-jeremiah-23-33] After that the people are told to stop using the phrase, because “each man’s word becomes the burden” (Jeremiah 23:36).",
+        "The load itself matters as well. A psalm says, “Cast your burden upon the LORD and He will sustain you” (Psalm 55:22). Jesus faults leaders who tie up “heavy, burdensome loads” for others (Matthew 23:4), and says of Himself, “My yoke is easy and My burden is light” (Matthew 11:30). Paul asks Christians to “Carry one another’s burdens” (Galatians 6:2)."
+      ],
+      "changed": [
+        "Translators have long been split. In Isaiah 13:1 the Greek Bible has “vision,” while the Latin Vulgate has onus, a load.[^biblehub-isaiah-13-1] The King James Version followed the older versions that chose “burden.”[^biblehub-isaiah-13-1]",
+        "The rabbis heard weight in the word. A midrash on Genesis lists ten names for prophecy, “burden” among them, and asks which is the harshest. Rabbi Eliezer said vision, and Rabbi Yohanan said speech. The other Rabbis said burden, and quoted the psalm about sins that are “a burden too heavy to bear” (Psalm 38:4).[^genesis-rabbah-44-6]"
+      ],
+      "today": [
+        "Bibles still differ. The Berean Standard Bible, used here, keeps “burden” in Isaiah, Nahum, Habakkuk, Zechariah and Malachi. If your Bible says “oracle” or “prophecy” in those places, it is the same Hebrew word."
+      ]
+    },
+    "hover": {
+      "today-terms": "A load, or a serious announcement",
+      "why": "Jeremiah plays on both meanings"
+    },
+    "stats": {
+      "kind": [
+        {
+          "value": "10",
+          "label": "burden headings in Isaiah 13 to 23",
+          "source": "biblehub-isaiah-13-1"
+        }
+      ],
+      "how": [
+        {
+          "value": "39",
+          "label": "kinds of Sabbath work in the Mishnah",
+          "source": "mishnah-shabbat-7-2"
+        }
+      ],
+      "changed": [
+        {
+          "value": "10",
+          "label": "names for prophecy in the midrash",
+          "source": "genesis-rabbah-44-6"
+        }
+      ]
+    },
+    "callouts": {
+      "kind": {
+        "kind": "in-dispute",
+        "text": "Is a prophet’s massa a load? Some say yes: it is a heavy word of doom. Others say it comes from lifting up the voice, so it means only “utterance.”[^biblehub-isaiah-13-1] They point out that Zechariah 12, which has the title, does not threaten Israel.[^isbe-burden] Both sides start from the same verb, to lift."
+      },
+      "why": {
+        "kind": "look-closer",
+        "text": "Galatians 6 seems to say two things. “Carry one another’s burdens” (Galatians 6:2), but “each one should carry his own load” (Galatians 6:5). Paul uses two Greek words, baros and phortion. Some see a crushing weight and an ordinary pack, but the difference is not certain.[^isbe-burden]"
+      }
+    }
+  }
 }

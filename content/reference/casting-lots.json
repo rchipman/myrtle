@@ -4,10 +4,10 @@
   "placeholder": "artifact",
   "term": "cast lots",
   "forms": ["by lot", "casting lots", "the lot"],
-  "summary": "Letting marked objects decide a question, trusting God to choose. Joshua uses lots to find Achan and to divide the land.",
+  "summary": "Letting marked objects decide a question, trusting God to choose. Joshua casts lots to divide the land, and the apostles to choose Matthias.",
   "body": [
     "Casting lots meant letting marked objects decide a question, a little like drawing straws. In the Bible it was not seen as luck: Proverbs says every decision of the lot comes from the LORD.",
-    "In Joshua lots do two jobs. They pick out Achan, tribe by tribe and family by family, and at Shiloh they divide the land among the tribes. Sailors cast lots to find Jonah, and the apostles cast lots to choose Matthias. What the lots looked like is not described."
+    "At Shiloh, Joshua casts lots to divide the land among the last seven tribes. Sailors cast lots to find Jonah, and the apostles cast lots to choose Matthias. When Achan is found, tribe by tribe and family by family, Joshua 7 says only that he was “selected”; many readers take that to mean by lot. What the lots looked like is not described."
   ],
   "refs": [
     "Josh 7:14-18",
@@ -28,11 +28,91 @@
       "refs": ["Josh 18:10"]
     },
     {
-      "text": "The Hebrews used lots to divide Canaan, to find Achan, to choose Saul as king, to assign temple duties and to choose Matthias, treating the result as a way to learn God's will.",
+      "text": "The Hebrews used lots to divide Canaan, to assign temple duties and to choose Matthias, treating the result as a way to learn God's will. The choosing of Achan and of Saul, where the text says “selected,” is usually read as done by lot too.",
       "certainty": "consensus",
       "sources": ["rrf-easton-lot", "wikipedia-cleromancy"]
     }
   ],
   "status": "draft",
-  "checked": "2026-12-18"
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "Casting lots means letting a marked object, such as a stone, decide a question. People in the Bible used lots to share out land, give out jobs, choose between people and find out who was to blame. For Israel this was more than chance. Proverbs says the lot falls where God decides. But lots could be used for cruelty too: Haman used one to choose the day for destroying the Jews, and soldiers cast lots for the clothes of Jesus."
+      ],
+      "kind": [
+        "The Hebrew word for a lot, goral, means a pebble, a small stone.[^rrf-easton-lot] The Bible never describes the lots themselves or how they were thrown. The nearest it comes is a proverb: “The lot is cast into the lap, but its every decision is from the LORD” (Proverbs 16:33).",
+        "The word also came to mean whatever the lot gave you, and so your share in life.[^rrf-easton-lot] That is how Psalm 16:5 uses it: “You have made my lot secure.” English still talks about a person’s lot."
+      ],
+      "how": [
+        "Lots settled things that had to be fair. The land was to be “divided by lot” among the tribes (Numbers 26:55), and Joshua cast lots for the last seven portions at Shiloh “in the presence of the LORD” (Joshua 18:6-10). Priests, singers and gatekeepers got their duties by lot, “young and old alike” (1 Chronicles 24:5; 25:8; 26:13).",
+        "Lots also chose between people or animals. On the Day of Atonement they marked out one goat for the LORD and one as the scapegoat (Leviticus 16:8). Sailors in a storm cast lots, and “the lot fell on Jonah” (Jonah 1:7). Zechariah was “chosen by lot” to burn incense in the temple (Luke 1:9).",
+        "The high priest had something related: the Urim and Thummim, kept in his breastpiece (Exodus 28:30). The Bible does not say what they were. Nearly every recorded answer is a yes or a no.[^rr164b-je-urim] One common view is that they were two objects, perhaps pebbles, one for yes and one for no.[^isbe-divination]"
+      ],
+      "today-terms": [
+        "In today’s terms, it is like drawing straws or pulling a name from a hat. It is quick, and nobody can be accused of picking favorites. The difference is what people believed was happening. Israel took the result as God’s choice (Proverbs 16:33), where we would call it luck."
+      ],
+      "why": [
+        "The lot could end an argument. “Casting the lot ends quarrels and separates strong opponents” (Proverbs 18:18). When land or honor was at stake, neither side could say that a rival had fixed the result.",
+        "In Esther the lot turns on the one who uses it. It is cast in front of Haman and falls on Adar, the twelfth month (Esther 3:7). His plan fails, and the days of rescue are named Purim, “from the word Pur” (Esther 9:26).",
+        "At the cross, soldiers cast lots for Jesus’s seamless tunic. John connects this with Psalm 22:18 (John 19:23-24). After the ascension the believers put forward two men, pray, “Show us which of these two You have chosen,” and cast lots. The lot falls to Matthias (Acts 1:23-26)."
+      ],
+      "changed": [
+        "The Bible tells of no one consulting the Urim and Thummim after David’s death.[^rr164b-je-urim] After the exile, some questions had to wait “until there was a priest to consult the Urim and Thummim” (Ezra 2:63).",
+        "Lots went on in the Temple. The Mishnah says the two lots for the goats were boxwood, until a high priest named Yehoshua ben Gamla had them made of gold.[^mishnah-yoma-3-9] One said “For God” and the other “For Azazel.”[^mishnah-yoma-4-1] Four lotteries a day shared out the priests’ work.[^mishnah-yoma-2-2]",
+        "After Matthias, the New Testament never shows the church casting lots again. The Holy Spirit comes in the next chapter (Acts 2:1-4). Acts does not say that this is why lots are not mentioned again."
+      ],
+      "today": [
+        "Jews remember Haman’s lot every year at Purim, on the 14th of Adar, when the book of Esther is read aloud.[^je-purim]",
+        "Some churches still use the lot. In 2012 the Coptic Orthodox Church of Egypt put three names in a sealed chalice on the altar, and a blindfolded boy drew the name of the new pope, Tawadros II.[^wikipedia-tawadros-ii] Amish ministers are chosen partly by election and partly by lot.[^wikipedia-amish]"
+      ]
+    },
+    "hover": {
+      "today-terms": "Drawing straws, with a prayer",
+      "why": "Haman’s lot, and Matthias chosen"
+    },
+    "stats": {
+      "how": [
+        {
+          "value": "7",
+          "label": "shares of land given out by lot at Shiloh",
+          "source": "wikipedia-cleromancy"
+        }
+      ],
+      "changed": [
+        {
+          "value": "4",
+          "label": "lotteries a day for the priests’ work",
+          "source": "mishnah-yoma-2-2"
+        },
+        {
+          "value": "2",
+          "label": "lots for the two goats, in wood and later gold",
+          "source": "mishnah-yoma-3-9"
+        }
+      ],
+      "today": [
+        {
+          "value": "3",
+          "label": "names in the chalice for the Coptic pope, 2012",
+          "source": "wikipedia-tawadros-ii"
+        }
+      ]
+    },
+    "callouts": {
+      "kind": {
+        "kind": "look-closer",
+        "text": "One ancient lot has been found with its owner’s name on it. It belonged to Yahalu, treasurer to the Assyrian king Shalmaneser III in the 800s BC. Assyrian years were named after high officials, and lots like this one seem to have picked them. The Assyrian word is puru, the same as the Pur in Esther.[^cojs-yahalu-lot]"
+      },
+      "how": {
+        "kind": "in-dispute",
+        "text": "Was Achan found by lot? Joshua 7 says only that he “was selected,” tribe by tribe and man by man (Joshua 7:14-18). Many readers take that to mean lots.[^isbe-divination] There is good reason: in 1 Samuel 14:42 Saul says “Cast the lot,” and Jonathan “was selected.” But Joshua 7 itself never names the method."
+      },
+      "changed": {
+        "kind": "did-you-know",
+        "text": "At Masada, diggers found eleven bits of pottery, each with a name; one reads “Ben Ya’ir,” like the commander Eleazar ben Ya’ir.[^wikipedia-masada] Josephus says the last defenders drew lots to pick ten men to kill the rest.[^josephus-war-7-masada] The other ten may be the men chosen, but nobody can be sure.[^wikipedia-masada]"
+      }
+    }
+  }
 }

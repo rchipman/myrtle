@@ -13,8 +13,8 @@
   ],
   "summary": "Promising to pay someone else's debt if they could not. A handshake sealed it, and the one who promised could lose his own goods.",
   "body": [
-    "When a man borrowed, the lender often wanted someone to stand behind the loan. That person put up security, sealed by striking hands, a handshake that guaranteed the pledge. If the borrower failed, the one who stood surety had to pay. Proverbs speaks of losing a garment or even a bed, and of poverty.",
-    "Proverbs warns against it again and again, above all for strangers. Get yourself free, the father says, and give your eyes no sleep until you are. In the first five books, surety appears only once: Judah offers to be surety for Benjamin (Genesis 43:9)."
+    "When a man borrowed, the lender often wanted someone to stand behind the loan. That person put up security, sealed by striking hands, a handshake that guaranteed the pledge. If the borrower failed, the one who stood surety had to pay. Proverbs speaks of losing a garment, or even your bed if you have nothing to pay with.",
+    "Proverbs warns against it again and again, whether the debt is a neighbor’s or a stranger’s. Get yourself free, the father says, and give your eyes no sleep until you are. In the five books of Moses, Judah pledges himself for Benjamin’s safety (Genesis 43:9) and later keeps his word (Genesis 44:32-33)."
   ],
   "refs": [
     "Prov 6:1-5",
@@ -22,7 +22,8 @@
     "Prov 17:18",
     "Prov 20:16",
     "Prov 22:26-27",
-    "Gen 43:9"
+    "Gen 43:9",
+    "Gen 44:32-33"
   ],
   "claims": [
     {
@@ -36,17 +37,84 @@
       "refs": ["Prov 17:18"]
     },
     {
-      "text": "The Pentateuch mentions a surety only once, when Judah offers to be surety for Benjamin; Proverbs warns against taking on suretyship again and again.",
+      "text": "The Jewish Encyclopedia counts Judah, who answers for Benjamin, as the one surety in the Pentateuch; Proverbs warns against suretyship again and again.",
       "certainty": "consensus",
       "sources": ["rr164b-je-suretyship"],
-      "refs": ["Gen 43:9"]
+      "refs": ["Gen 43:9", "Gen 44:32"]
     },
     {
-      "text": "Striking hands in Proverbs refers to a handshake that guaranteed a pledge, and the one who gave it risked poverty or even slavery.",
+      "text": "Striking hands in Proverbs refers to a handshake that sealed a pledge, and the one who gave it risked losing his own goods.",
       "certainty": "consensus",
-      "sources": ["wikipedia-proverbs-6"]
+      "sources": ["wikipedia-proverbs-6", "ej-suretyship"]
     }
   ],
   "status": "draft",
-  "checked": "2026-12-18"
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "To stand surety is to promise that you will pay if someone else does not. In Bible times you sealed the promise by striking hands, and from then on another person’s debt could become yours. Proverbs warns against it again and again, because a good-hearted yes could cost a man his cloak or his bed. But the Bible also has a surety to admire: Judah, who offers his own freedom for his brother Benjamin. And the letter to the Hebrews says Jesus is the guarantee of a better covenant."
+      ],
+      "kind": [
+        "A surety was a person, not a payment. The word covers someone who takes on another’s duty to a third person, so three people are always involved: the one who owes, the one who is owed, and the one who stands behind the debt.[^ej-suretyship]",
+        "Hebrew has a close cousin of the word for a pledge, a thing handed over to back a promise.[^ej-suretyship] That is what Judah leaves with Tamar: his seal, his cord and his staff (Genesis 38:18). The pledge word traveled with Phoenician traders into Latin as arrabo.[^rr164b-je-suretyship] The New Testament uses the idea of a pledge as well: in Ephesians 1:14 the Holy Spirit is “the pledge of our inheritance.”"
+      ],
+      "how": [
+        "In Proverbs the promise is spoken and sealed with a handshake.[^ej-suretyship] The verses speak of having “struck hands in pledge” (Proverbs 6:1) and of a man who “strikes hands in pledge and puts up security for his neighbor” (Proverbs 17:18). Striking hands in public made the promise binding.[^isbe-surety]",
+        "If the borrower failed, the lender could come to the surety. Proverbs names what might go: his garment (Proverbs 20:16) and his bed (Proverbs 22:27). The Law of Moses has no rules for this kind of business promise.[^isbe-surety] It does protect the poor borrower, whose cloak had to be back “by sunset” (Exodus 22:26).",
+        "The rules came later, from the rabbis. In the Mishnah, a lender goes to the borrower first, unless he said at the start that he would collect from whichever one he wished. Rabban Shimon ben Gamliel disagreed: if the borrower has property, the surety is left alone either way.[^talmud-bava-batra-173b]"
+      ],
+      "today-terms": [
+        "In today’s terms, this is co-signing a loan. The borrower gets the money, and your name is what makes the lender willing. The match is close but not exact. Today it is a signed contract under the law; in Proverbs it is a spoken word and a handshake."
+      ],
+      "why": [
+        "Proverbs treats this as urgent. A son who has made such a promise should give “no sleep to your eyes” until he is out of it, “like a gazelle from the hand of the hunter” (Proverbs 6:4-5). One proverb warns that whoever does it for a stranger “will surely suffer” (Proverbs 11:15). One older Bible encyclopedia says Proverbs condemns the practice outright, but adds that this need not rule out special cases.[^isbe-surety]",
+        "Judah shows the other side. He tells his father, “I will guarantee his safety. You may hold me personally responsible” (Genesis 43:9). When Benjamin is in danger in Egypt, Judah keeps his word and offers to stay “as my lord’s slave in place of the boy” (Genesis 44:33).",
+        "People in trouble ask God to be their surety. Job says, “Who else will be my guarantor?” (Job 17:3). King Hezekiah, remembering his illness, prays, “O Lord, I am oppressed; be my security” (Isaiah 38:14). Hebrews says that Jesus “has become the guarantee of a better covenant” (Hebrews 7:22)."
+      ],
+      "changed": [
+        "The book of Sirach is in Catholic and Orthodox Bibles, but not in the Hebrew Bible.[^wikipedia-sirach] It is gentler than Proverbs. It says “An honest man is surety for his neighbour” and asks the borrower not to forget his friend’s kindness. Then it warns that suretyship “hath undone many of good estate” (Sirach 29:14-18, King James Version).[^kjv-apocrypha-sirach]",
+        "Later Jewish law kept the caution and added safeguards. A spoken promise bound the surety if it was made when the money was handed over; after that, a formal act was needed. The handshake dropped out of use in the time of the Talmud and came back afterward.[^ej-suretyship]"
+      ],
+      "today": [
+        "The practice is everywhere. In the United States, a federal rule makes many consumer lenders give a co-signer a notice that begins, “You are being asked to guarantee this debt. Think carefully before you do.”[^cfr-cosigner-notice] It could almost be a line from Proverbs.",
+        "Companies now do the job too. The first was the Guarantee Society of London, from 1840.[^wikipedia-surety] Before the United States government awards a large building contract, a law of Congress requires the builder to furnish bonds, which are promises backed by a surety.[^usc-miller-act]"
+      ]
+    },
+    "hover": {
+      "today-terms": "Co-signing someone else’s loan",
+      "why": "Judah pledges himself for Benjamin"
+    },
+    "stats": {
+      "how": [
+        {
+          "value": "3",
+          "label": "people in every surety promise",
+          "source": "ej-suretyship"
+        }
+      ],
+      "today": [
+        {
+          "value": "1840",
+          "label": "first company to act as a surety, in London",
+          "source": "wikipedia-surety"
+        }
+      ]
+    },
+    "callouts": {
+      "how": {
+        "kind": "in-dispute",
+        "text": "Could a surety lose his freedom as well as his goods? One reading of Proverbs 6 says yes, since debts did lead to slavery (2 Kings 4:1; Nehemiah 5:5).[^wikipedia-proverbs-6] The Encyclopaedia Judaica reasons the other way: the worst Proverbs threatens is the loss of clothes and bedding, so the lender could not take the surety himself.[^ej-suretyship]"
+      },
+      "changed": {
+        "kind": "look-closer",
+        "text": "Did Judah really stand surety? In Jewish law a surety backs somebody else’s debt. Judah made the promise and also backed it, so the Encyclopaedia Judaica says his case is not suretyship in the strict sense.[^ej-suretyship] The Jewish Encyclopedia of 1906 does count it, as the one surety in the five books of Moses.[^rr164b-je-suretyship]"
+      },
+      "today": {
+        "kind": "did-you-know",
+        "text": "A tablet from Mesopotamia, written about 2750 BC, is said to be the oldest known surety contract.[^wikipedia-surety]"
+      }
+    }
+  }
 }

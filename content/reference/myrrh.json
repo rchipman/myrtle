@@ -6,7 +6,8 @@
   "summary": "A bitter, sweet-smelling gum from thorny desert trees of Arabia and the Horn of Africa. Costly, it went into perfume, anointing oil and burial.",
   "body": [
     "Myrrh is a reddish gum-resin that oozes from cuts in the bark of small thorny Commiphora trees. They grow in dry lands such as Somalia, Yemen and Oman. Its name comes from a Semitic root meaning “bitter.” People burned it as incense and mixed it into perfumes and oils, and Egyptians used it in embalming.",
-    "In the Bible myrrh goes into the holy anointing oil (Exodus 30:23), and Esther is treated with oil of myrrh for six months before she meets the king (Esther 2:12). The Song of Songs is full of it: the woman keeps her beloved like a pouch of myrrh (Song 1:13), Solomon’s procession smells of it (3:6), and her hands drip with it at the door (5:5). Wise men brought myrrh to the child Jesus (Matthew 2:11), and Nicodemus brought myrrh and aloes for his burial (John 19:39)."
+    "In the Bible myrrh goes into the holy anointing oil (Exodus 30:23), and each young woman at the Persian court, Esther among them, has six months of treatment with oil of myrrh before she goes to the king (Esther 2:12). The Song of Songs is full of it: the woman keeps her beloved like a pouch of myrrh (Song 1:13), Solomon’s procession smells of it (3:6), and her hands drip with it at the door (5:5).",
+    "Wise men brought myrrh to the child Jesus (Matthew 2:11), and Nicodemus brought myrrh and aloes for his burial (John 19:39)."
   ],
   "refs": [
     "Exod 30:23",
@@ -30,5 +31,72 @@
     }
   ],
   "status": "draft",
-  "checked": "2026-12-18"
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "Myrrh is a bitter, sweet-smelling gum that comes out of a small thorny tree. When the bark is cut, the sap runs out and dries into hard drops. It came a long way and cost a lot, so it was a gift for a king. In the Bible you can smell it on a bed, on a bride’s hands and in the oil that made priests holy. It is there near the start of Jesus’ life, when the wise men bring it, and again at His burial."
+      ],
+      "kind": [
+        "Myrrh is a resin, a tree gum. The Hebrew word is mor, and it goes back to a root meaning “bitter.”[^wikipedia-myrrh] The best-known kind comes from Commiphora myrrha, a spiny tree up to about 5 meters tall that grows in Somalia, Ethiopia, Yemen, Oman and nearby dry lands.[^wikipedia-commiphora-myrrha]",
+        "Two verses in Genesis are different. The “myrrh” that the traders carry to Egypt (Genesis 37:25), and that Jacob sends as a gift (Genesis 43:11), is another Hebrew word, lot. It is probably ladanum, a gum from the rock rose.[^isbe-myrrh]"
+      ],
+      "how": [
+        "Growers cut the bark, and the gum that seeps out sets hard.[^wikipedia-myrrh] The Roman writer Pliny, in the first century AD, says that the trees were cut twice a year, and that the finest myrrh, called stacte, came out by itself before any cut was made.[^pliny-natural-history-12-35] The Bible knows a runny kind too: the recipe for the anointing oil begins with “500 shekels of liquid myrrh” (Exodus 30:23).",
+        "People wore it and scented rooms with it. A king’s robes are “fragrant with myrrh and aloes and cassia” (Psalm 45:8), and a woman in Proverbs perfumes her bed with it (Proverbs 7:17). At the Persian court, each young woman had six months of treatment “with oil of myrrh” before she went to the king (Esther 2:12).",
+        "It was also used for the dead. Nicodemus brought “a mixture of myrrh and aloes, about seventy-five pounds” to bury Jesus (John 19:39). Egyptians used myrrh in embalming.[^wikipedia-myrrh]"
+      ],
+      "today-terms": [
+        "Think of a costly perfume that was also a medicine.[^isbe-myrrh] It still turns up in both roles. Myrrh goes into perfumes, soaps and food flavorings.[^wikipedia-commiphora-myrrha] It has also been used as a germ fighter in mouthwashes and toothpastes.[^wikipedia-myrrh]"
+      ],
+      "why": [
+        "Myrrh often marks a moment when someone is honored or loved. In the Song of Songs the woman says, “My beloved is to me a sachet of myrrh” (Song of Songs 1:13), and her hands drip with it as she goes to open the door (Song of Songs 5:5). In Exodus it makes a holy oil that no one may copy for ordinary use (Exodus 30:32–33).",
+        "In the Gospels it comes at both ends of Jesus’ life. The wise men give Him “gold and frankincense and myrrh” (Matthew 2:11). Before He is crucified He is offered “wine mixed with myrrh, but He did not take it” (Mark 15:23). Mark does not say what the drink was for. One common reading is that it would dull the pain.[^isbe-myrrh] The Talmud tells of a like custom, though with frankincense in the wine.[^talmud-sanhedrin-43a]"
+      ],
+      "changed": [
+        "Matthew does not explain the three gifts. Christians soon did. Origen, writing in the third century AD, said gold was for a king, myrrh for one who would die, and incense for God.[^origen-contra-celsum-1] That reading looks ahead to the burial. It is an old Christian reading, not something Matthew says.",
+        "Jewish memory kept myrrh in the Temple. The Talmud lists the spices of the holy incense, and myrrh is among them.[^talmud-keritot-6a] The shorter list in Exodus 30:34 does not use the word; in Exodus, myrrh belongs to the anointing oil (Exodus 30:23)."
+      ],
+      "today": [
+        "Myrrh is still burned, often mixed with frankincense, in Orthodox and Anglican churches and in some traditional Catholic ones.[^wikipedia-myrrh] It goes into chrism as well, the holy oil that many churches use.[^wikipedia-myrrh] In the Orthodox Church a new Christian is anointed with this oil at chrismation, and the oil itself can be called myrrh.[^oca-chrismation]",
+        "The trees still supply the trade, and Somalia is the largest producer.[^wikipedia-commiphora-myrrha]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A costly perfume and a medicine",
+      "why": "Given to the child Jesus; His burial"
+    },
+    "stats": {
+      "kind": [
+        {
+          "value": "About 5 m",
+          "label": "height of a myrrh tree",
+          "source": "wikipedia-commiphora-myrrha"
+        }
+      ],
+      "how": [
+        {
+          "value": "About 6 kg",
+          "label": "myrrh in the holy oil, 500 shekels",
+          "source": "wikipedia-holy-anointing-oil"
+        },
+        {
+          "value": "3 to 40",
+          "label": "denarii a pound for the best, in Pliny",
+          "source": "pliny-natural-history-12-35"
+        }
+      ]
+    },
+    "callouts": {
+      "kind": {
+        "kind": "in-dispute",
+        "text": "What was the “liquid myrrh” of Exodus? Most identify the Hebrew mor with the myrrh sold today. The plant explorer Georg Schweinfurth thought it was a different sap, a liquid balsam, because the Bible speaks of mor as flowing.[^isbe-myrrh]"
+      },
+      "how": {
+        "kind": "did-you-know",
+        "text": "Myrrh was worth faking. Pliny says that sellers mixed in cheaper gums, added wild cucumber juice to make it bitter, and used a lead powder to make it weigh more.[^pliny-natural-history-12-35]"
+      }
+    }
+  }
 }

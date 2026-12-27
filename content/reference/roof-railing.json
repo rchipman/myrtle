@@ -6,15 +6,15 @@
   "forms": ["railing around your roof"],
   "summary": "A low wall around a flat roof. Deuteronomy made it the builder's duty, so no one would fall from a roof that people lived on.",
   "body": [
-    "Roofs in ancient Israel were used as living space. Rahab hid the spies among flax on hers, Samuel spoke with Saul on a roof, David walked on the palace roof, and Peter went up on a roof to pray. Friends even opened a roof to lower a man down to Jesus.",
+    "Roofs in ancient Israel were used as living space. Rahab hid the spies among flax on hers, Samuel spoke with Saul on a roof, David walked on the palace roof, and Peter went up on a roof to pray. Four men even opened a roof to lower a paralyzed man down to Jesus.",
     "Because the roof was in use, a fall was a real danger. The law puts the blame on the owner who leaves it open: build a railing, and you keep bloodguilt off your house. Maimonides later drew from the same verse a wider duty to remove any hazard that could endanger life, such as an uncovered well."
   ],
   "refs": [
     "Deut 22:8",
     "Josh 2:6",
-    "1 Sam 9:26",
+    "1 Sam 9:25-26",
     "2 Sam 11:2",
-    "Mark 2:4",
+    "Mark 2:3-4",
     "Acts 10:9"
   ],
   "claims": [
@@ -40,5 +40,77 @@
     }
   ],
   "status": "draft",
-  "checked": "2026-12-18"
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "In ancient Israel the roof was part of the house. It was flat, and people slept, worked, talked and prayed up there. So Deuteronomy told anyone building a new house to put a railing around the roof, so that no one would fall to their death. It is one short verse, but it says something large: if you own the place, you must think ahead about the people who will use it. Jewish teachers later carried the same idea to wells, pits, loose ladders and dangerous dogs."
+      ],
+      "kind": [
+        "This is a building rule with a reason attached. “If you build a new house, you are to construct a railing around your roof, so that you do not bring bloodguilt on your house if someone falls from it” (Deuteronomy 22:8). Bloodguilt means being answerable for a death.",
+        "The Hebrew word for the railing is ma’akeh, often translated “parapet.”[^ej-parapet] A parapet is a low wall along the edge of a roof or balcony.[^wikipedia-parapet] Deuteronomy does not say how high to build it or what to use."
+      ],
+      "how": [
+        "A flat roof was made of wooden beams, then brushwood, then mud mixed with chopped straw, beaten and rolled hard. In the Holy Land in the early 1900s, people still rolled their roofs every year when the first rains came. Similar stone rollers have been dug up at ancient sites, Gezer among them.[^isbe-house]",
+        "Digs show the houses too. The common type in Israel from the late 1000s BC to the exile was the “four-room house”: long spaces side by side with a broad one across the back.[^wikipedia-four-room-house] Where there was an upper floor, the family lived there, with animals and stores below.[^wikipedia-four-room-house]",
+        "Bible people use the roof for all sorts of things. Rahab dries flax there (Joshua 2:6). Samuel talks with Saul there (1 Samuel 9:25). Families build festival booths there (Nehemiah 8:16), and Peter goes up to pray (Acts 10:9). People also slept up there in the warm months and dried figs and grapes.[^rrx-b-topical-housetop]"
+      ],
+      "today-terms": [
+        "In today’s terms, it is the railing on a balcony, or the fence around a swimming pool. A building code asks for it before anyone is hurt. The difference is where the rule sits: Deuteronomy gives it as part of God’s law, and the reason is a life, not a fine."
+      ],
+      "why": [
+        "The law looks ahead. Nobody has fallen yet, and the builder is already responsible. It belongs with the law of the open pit in Exodus 21:33-34, where the man who “fails to cover it” must pay for the animal that falls in.",
+        "Knowing the roof was a living space opens up other stories. David is walking on the palace roof when he sees Bathsheba (2 Samuel 11:2). Four men carry a paralyzed man up and open the roof to lower him to Jesus (Mark 2:3-4). When Jesus tells His disciples to “proclaim from the housetops” (Matthew 10:27), He means the place where the whole street can hear."
+      ],
+      "changed": [
+        "The rabbis filled in the details. An early commentary on Deuteronomy, the Sifrei, says the rule covers a house you buy or inherit as well as one you build, and it adds cisterns, pits and ditches.[^sifrei-devarim-229] The railing had to be at least ten handbreadths high and strong enough to lean on.[^ej-parapet]",
+        "Between about 1170 and 1180 AD Maimonides wrote it into his code of Jewish law.[^wikipedia-mishneh-torah] Homes needed a railing; barns, warehouses, synagogues and houses of study did not. He also drew out a wider duty: cover the well, and remove anything that could cost a life.[^maimonides-murderer-11] The Talmud had already used the verse against keeping a savage dog or a shaky ladder.[^ej-parapet] These are later readings. The verse itself speaks only of a roof."
+      ],
+      "today": [
+        "For Jews who keep the traditional law, this is still a commandment. The Shulchan Arukh, a standard code of Jewish law, repeats the ten handbreadths and the duty to clear away dangers.[^shulchan-arukh-cm-427]",
+        "Modern safety rules ask for much the same thing. In most United States workplaces, people must be protected at an open edge 4 feet or more above the level below.[^cfr-osha-fall-duty] On building sites the figure is 6 feet.[^cfr-osha-construction-fall] Where a guardrail is used, its top must stand about 42 inches high.[^cfr-osha-guardrail]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A balcony rail, asked for in advance",
+      "why": "Safety for a roof people lived on"
+    },
+    "stats": {
+      "changed": [
+        {
+          "value": "10",
+          "label": "handbreadths, the least height the rabbis set",
+          "source": "ej-parapet"
+        },
+        {
+          "value": "4 × 4",
+          "label": "cubits; a smaller house needed no railing",
+          "source": "maimonides-murderer-11"
+        }
+      ],
+      "today": [
+        {
+          "value": "4 ft",
+          "label": "drop that needs a guard in most US workplaces",
+          "source": "cfr-osha-fall-duty"
+        },
+        {
+          "value": "42 in",
+          "label": "usual top-rail height in US workplaces",
+          "source": "cfr-osha-guardrail"
+        }
+      ]
+    },
+    "callouts": {
+      "how": {
+        "kind": "look-closer",
+        "text": "What digs can show has a limit. Most of these houses were not found standing, so an upper floor has to be worked out from what is left.[^wikipedia-four-room-house] What we know here of the railing comes from the words of Deuteronomy and the rules of later teachers."
+      },
+      "changed": {
+        "kind": "in-dispute",
+        "text": "Does a barn need a railing? The Sifrei says yes, and names cattle barns and sheds for straw and wood.[^sifrei-devarim-229] Maimonides says no, because nobody lives there.[^maimonides-murderer-11] Both start from the word “house” in the same verse."
+      }
+    }
+  }
 }
