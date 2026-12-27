@@ -52,6 +52,17 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   babylon: ["daniel", "setting"], // A lion from Babylon's Processional Way
   jesus: ["matthew", "hero"], // Lorrain, The Sermon on the Mount
   paul: ["2-timothy", "hero"], // Rembrandt, Saint Paul in Prison
+  "the-cross": {
+    src: "/art/ideas/1-peter/el-greco-christ-carrying-the-cross.webp",
+    alt: "Christ in a red robe and blue cloak, wearing a crown of thorns, holds a heavy wooden cross and looks up.",
+    title:
+      "El Greco, Christ Carrying the Cross, about 1577 to 1587. Metropolitan Museum of Art, New York",
+    credit: "El Greco, CC0, Metropolitan Museum of Art, via Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Christ_Carrying_the_Cross_MET_DT714.jpg",
+    focus: [0.5, 0.15],
+    status: "draft",
+  },
   elijah: ["2-kings", "hero"], // Angeli, Elijah taken up in a chariot of fire
   jerusalem: ["zechariah", "setting"], // Lear, Jerusalem from the Mount of Olives
   joseph: {

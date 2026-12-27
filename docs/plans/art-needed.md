@@ -578,6 +578,10 @@ Wanted:
 | Paul | a-thorn-that-stayed | none fits; sketch a man kneeling alone at night, one hand open (2 Cor 12:8) |
 | Paul | grief-for-his-own-people | none fits; sketch a man at a dark window, an unfinished letter behind him (Rom 9:2) |
 | Paul | mercy-for-the-worst | none fits; sketch a folded travel cloak and scrolls on a shelf in a harbour town (2 Tim 4:13) |
+| The cross | hung-on-a-tree | none fits; sketch a lone bare tree on the plains of Moab at sunset, a scroll in the foreground, no body (Deut 21:22-23) |
+| The cross | simon-carries-it | none fits; sketch a man coming in from the fields, stopped at the city gate by a soldier's hand on his shoulder, a beam on the ground (Mark 15:21) |
+| The cross | crucified-with-christ | none fits; sketch Paul at a writing table, one hand on his chest, an empty place at a shared table behind him (Gal 2:20) |
+| The cross | nailed-to-the-cross | none fits; sketch a handwritten note with a nail through it on rough wood, no figure (Col 2:14) |
 
 ## Key ideas still short of two pictures
 
