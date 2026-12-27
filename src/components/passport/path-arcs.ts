@@ -452,7 +452,7 @@ const JESUS = [
   part("III", "The Cross and After", "Matthew, Mark, Luke", INK.violet, [
     ["not-to-be-served", "THE TABLE", "Passover week", "lily"],
     ["the-prayer-at-the-skull", "THE SKULL", "The next day", "golgotha"],
-    ["back-to-galilee", "GALILEE", "The third day", "tomb"],
+    ["back-to-galilee", "GALILEE", "After he rises", "tomb"],
   ]),
 ];
 
