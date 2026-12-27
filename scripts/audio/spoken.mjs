@@ -83,6 +83,9 @@ export function spoken(text) {
       // a line break in quoted verse, set as a slash, is a pause (Owen's
       // parable on the Abraham dive)
       .replace(/,?\s+\/\s+(?=\w)/g, ", ")
+      // capitals that only stress a word on the page (does NOT) could be
+      // spelled out (questions-read-aloud-rollout); a sign's capitals stay
+      .replace(/(?<![A-Z] )\bNOT\b(?! [A-Z]{2})/g, "not")
       .replace(/\bJr\./g, "Junior")
       .replace(/\bSt\.? (?=[A-Z])/g, "Saint ")
       .replace(/\s+/g, " ")

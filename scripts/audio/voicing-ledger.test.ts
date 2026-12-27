@@ -215,14 +215,26 @@ describe("voicing ledger", () => {
     const dir = mkdtempSync(path.join(os.tmpdir(), "sent-"));
     const f = path.join(dir, "sent.jsonl");
     appendSent({ path: "p", batch: "batches/1", lines: { a: "h1" } }, f);
-    appendSent({ path: "p", batch: "batches/2", lines: { b: "h2" } }, f);
+    appendSent(
+      { path: "p", batch: "batches/2", lines: { b: "h2", c: "h3", d: "h5" } },
+      f,
+    );
     appendSent({ path: "p", batch: "batches/3", lines: { c: "h3" } }, f);
     appendSent({ path: "q", batch: "batches/4", lines: { d: "h4" } }, f);
-    // 2 was fetched (kept or refused, the ledger has it); Gemini failed 3
+    // 2's b was kept and its c refused, its d never got to; Gemini failed 3
     appendSent({ batch: "batches/3", failed: "JOB_STATE_FAILED" }, f);
-    const ledger = [run("x", { batches: ["batches/2"] })];
+    const ledger = [
+      run("x", {
+        batches: ["batches/2"],
+        clips: [
+          { key: "b", sec: 2, keptSec: 2, refused: null, hash: "h2" },
+          { key: "c", sec: 9, keptSec: null, refused: "too long" },
+          { key: "d", sec: 2, keptSec: null, refused: "not processed" },
+        ],
+      }),
+    ];
     // by its words too: an edited line has another hash and may be sent
-    expect([...waiting("p", readSent(f), ledger)]).toEqual(["a h1"]);
+    expect([...waiting("p", readSent(f), ledger)]).toEqual(["a h1", "d h5"]);
     rmSync(dir, { recursive: true, force: true });
   });
 });

@@ -66,6 +66,8 @@ export function readLedger(file = LEDGER) {
  * line is paid for when it is sent, so one in a batch not fetched yet is never
  * sent again.
  */
+/** Why the ledger refuses a clip its fetch never got to. */
+export const NOT_PROCESSED = "not processed";
 export const SENT = "data/audio/voicing-sent.jsonl";
 export const readSent = (file = SENT) => readLedger(file);
 export const appendSent = (line, file = SENT) =>
@@ -73,18 +75,33 @@ export const appendSent = (line, file = SENT) =>
 
 /**
  * The lines of a path that a sent batch holds and no fetch has brought back:
- * a Set of `<key> <hash>`. A batch leaves it when the ledger has it, or when
- * Gemini failed it (a `failed` line: nothing came, nothing was paid).
+ * a Set of `<key> <hash>`. A line leaves it when the ledger says what came of
+ * it (kept, refused, no audio), or when Gemini failed its batch (a `failed`
+ * line: nothing came, nothing was paid). One a fetch never got to (--only, a
+ * fetch that stopped part way) stays: its audio is still in the batch.
  */
 export function waiting(pathId, sent = readSent(), ledger = readLedger()) {
-  const over = new Set([
-    ...ledger.flatMap((l) => l.batches ?? []),
-    ...sent.filter((l) => l.failed).map((l) => l.batch),
-  ]);
+  const failed = new Set(sent.filter((l) => l.failed).map((l) => l.batch));
+  const settled = new Set(
+    ledger.flatMap((l) =>
+      [
+        ...Object.keys(l.kept ?? {}),
+        ...Object.keys(l.recut ?? {}),
+        ...(l.refused ?? [])
+          .filter((r) => r.why !== NOT_PROCESSED)
+          .map((r) => r.key),
+        ...(l.noAudio ?? []),
+      ].flatMap((k) => (l.batches ?? []).map((b) => `${b} ${k}`)),
+    ),
+  );
   return new Set(
     sent
-      .filter((l) => l.path === pathId && l.lines && !over.has(l.batch))
-      .flatMap((l) => Object.entries(l.lines).map(([k, h]) => `${k} ${h}`)),
+      .filter((l) => l.path === pathId && l.lines && !failed.has(l.batch))
+      .flatMap((l) =>
+        Object.entries(l.lines)
+          .filter(([k]) => !settled.has(`${l.batch} ${k}`))
+          .map(([k, h]) => `${k} ${h}`),
+      ),
   );
 }
 

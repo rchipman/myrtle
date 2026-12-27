@@ -13,12 +13,12 @@ describe("spoken: page text for the narrator's ear", () => {
     );
   });
   it("says a stressed NOT and TEKEL as words, and leaves a closing pronoun", () => {
-    expect(pronounced("does love NOT do? TEKEL, not Not")).toBe(
+    expect(pronounced(spoken("does love NOT do? TEKEL, not Not"))).toBe(
       "does love not do? TEK-el, not Not",
     );
-    expect(misread("does NOT. Until I, Deborah. Because I, the LORD")).toEqual(
-      [],
-    );
+    expect(
+      misread(spoken("does NOT. Until I, Deborah. Because I, the LORD")),
+    ).toEqual([]);
   });
   it("pauses at a verse line break set as a slash", () => {
     expect(spoken("slew his son, / And half the seed")).toBe(

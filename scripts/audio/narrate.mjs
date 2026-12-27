@@ -41,6 +41,7 @@
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
+  appendFileSync,
   copyFileSync,
   existsSync,
   mkdirSync,
@@ -55,6 +56,8 @@ import { stamp } from "./clip-versions.mjs";
 import { sendBatches } from "./send-batches.mjs";
 import {
   AUDIO_TOKENS_PER_SEC,
+  NOT_PROCESSED,
+  SENT,
   USD_PER_SEC,
   appendRun,
   appendSent,
@@ -297,7 +300,33 @@ function estimate(ls) {
 const key = process.env.GEMINI_API_KEY;
 const headers = { "Content-Type": "application/json", "x-goog-api-key": key };
 
+/**
+ * One submit a path at a time: two at once would pick the same lines and pay
+ * for both. The lock holds the pid, so one a crash left behind is taken over.
+ */
+function lockSubmit() {
+  const file = path.join(os.tmpdir(), `myrtle-voicing-${pathId}.lock`);
+  try {
+    writeFileSync(file, String(process.pid), { flag: "wx" });
+  } catch {
+    const pid = Number(readFileSync(file, "utf8"));
+    let alive = true;
+    try {
+      process.kill(pid, 0);
+    } catch {
+      alive = false;
+    }
+    if (alive || !pid)
+      throw new Error(`another submit of ${pathId} is running (${file})`);
+    writeFileSync(file, String(process.pid));
+  }
+  process.on("exit", () => rmSync(file, { force: true }));
+}
+
 async function submit() {
+  lockSubmit();
+  // it must be writable before anything is paid for
+  appendFileSync(SENT, "");
   const at = rest.indexOf("--only");
   const only = at < 0 ? null : rest[at + 1];
   if (at >= 0 && (!only || only.startsWith("--")))
@@ -342,7 +371,7 @@ async function submit() {
       const job = await res.json();
       if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
       // on disk before the next is sent: these lines are paid for now
-      appendSent({
+      const line = {
         date: new Date().toISOString(),
         path: pathId,
         batch: job.name,
@@ -351,7 +380,15 @@ async function submit() {
             .slice(i, i + CHUNK)
             .map(({ metadata: d }) => [d.key, d.hash]),
         ),
-      });
+      };
+      try {
+        appendSent(line);
+      } catch (e) {
+        console.error(
+          `${job.name} was sent (paid) but not recorded: add this line to ${SENT} before another submit:\n${JSON.stringify(line)}`,
+        );
+        throw e;
+      }
       return job.name;
     },
     fetchLine,
@@ -455,7 +492,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
     ? []
     : all.map(({ k, data, sec }) =>
         k && data
-          ? { key: k, sec, keptSec: null, refused: "not processed" }
+          ? { key: k, sec, keptSec: null, refused: NOT_PROCESSED }
           : { key: k ?? "?", sec, keptSec: null, noAudio: true },
       );
   const replaced = [];
