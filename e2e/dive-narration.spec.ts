@@ -111,6 +111,13 @@ test("a whole sitting plays through, waiting at each quiz", async ({
   const width = Number(process.env.DIVE_WIDTH ?? 1280);
   await page.setViewportSize({ width, height: 900 });
   await page.addInitScript(fast, 8);
+  // the essay alone: its questions wait for answers (questions-read-aloud)
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "myrtle-prefs",
+      JSON.stringify({ readQuestions: false }),
+    ),
+  );
   const held: string[] = [];
   page.on("console", (m) => {
     if (/held on a part/.test(m.text())) held.push(m.text());

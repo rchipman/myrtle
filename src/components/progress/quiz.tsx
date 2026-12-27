@@ -8,6 +8,15 @@ import { recordQuizAnswer } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { PANEL_RAISED } from "@/lib/ui";
+import { useAskable } from "@/lib/question-reader";
+import {
+  nextNudge,
+  nextRight,
+  NOT_QUITE,
+  NUDGES,
+  RIGHT,
+} from "@/lib/quiz-lines";
+import { RotateCcw } from "lucide-react";
 
 export type QuestionView = {
   id: string;
@@ -37,7 +46,10 @@ const LETTERS = "ABCDE";
 /**
  * One question: pick an answer and get feedback straight away, with the
  * explanation, the reference and (if given) the passage to read in full.
- * Each answer is recorded; the choices then lock for this attempt.
+ * Each answer is recorded; the choices then lock for this attempt. With
+ * `retry` (a Path stop, a dive: questions-read-aloud) a miss gives a nudge,
+ * never the answer, and the reader tries again until it is right; the
+ * explanation waits for the right answer.
  */
 export function QuestionCard({
   quiz,
@@ -48,6 +60,10 @@ export function QuestionCard({
   keys = false,
   bare = false,
   lively = true,
+  retry = false,
+  missActions,
+  showing,
+  count,
   className,
 }: {
   quiz: Pick<QuizView, "id" | "book" | "idea" | "dive" | "session">;
@@ -64,20 +80,43 @@ export function QuestionCard({
   /** A small, quick motion as the answer is marked (on by default, Rob,
    * 2026-12-13: every multiple-choice question). */
   lively?: boolean;
+  /** A miss is a nudge and another try, not the answer. */
+  retry?: boolean;
+  /** Beside Try again after a miss: another way to put it right. */
+  missActions?: ReactNode;
+  /** Whether this is the one question showing (one at a time). */
+  showing?: boolean;
+  /** "1-of-3": its place in a page of questions, said before it. */
+  count?: string;
   className?: string;
 }) {
   const [picked, setPicked] = useState<number | null>(null);
+  // with retry: the choices tried and missed, and the line said to the last
+  const [tried, setTried] = useState<number[]>([]);
+  const [line, setLine] = useState(0);
   const feedback = useRef<HTMLDivElement>(null);
   const promptId = useId();
   const answered = picked !== null;
   const correct = picked === question.answer;
   const group = useRef<HTMLDivElement>(null);
   useChoiceKeys(group, question.choices.length, choose, keys && !answered);
+  const pickedAloud = useAskable(group, {
+    id: `${quiz.id}/${question.id}`,
+    solved: answered && correct,
+    current: showing,
+    count,
+  });
 
   function choose(i: number) {
-    if (answered) return;
+    if (answered || tried.includes(i)) return;
     setPicked(i);
     const ok = i === question.answer;
+    if (retry) {
+      const said = ok ? nextRight() : nextNudge();
+      setLine(said);
+      if (!ok) setTried((t) => [...t, i]);
+      pickedAloud(ok, said);
+    }
     recordQuizAnswer({
       quiz: quiz.id,
       q: question.id,
@@ -94,9 +133,10 @@ export function QuestionCard({
   }
 
   const stateOf = (i: number): ChoiceState => {
+    if (tried.includes(i)) return "incorrect";
     if (!answered) return "idle";
     if (i === picked) return correct ? "correct" : "incorrect";
-    if (i === question.answer) return "revealed";
+    if (i === question.answer && !retry) return "revealed";
     return "idle";
   };
 
@@ -118,14 +158,14 @@ export function QuestionCard({
         {number !== undefined && (
           <span className="mr-2 text-ink-muted tabular-nums">{number}.</span>
         )}
-        {question.prompt}
+        <span data-prompt>{question.prompt}</span>
       </p>
       <ul className={cn("space-y-2", bare ? "mt-5" : "mt-4")}>
         {question.choices.map((c, i) => (
           <li key={i}>
             <button
               type="button"
-              disabled={answered}
+              disabled={answered || tried.includes(i)}
               onClick={() => choose(i)}
               className="block w-full cursor-pointer rounded-lg text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-default"
             >
@@ -145,12 +185,35 @@ export function QuestionCard({
         aria-live="polite"
         className="outline-none"
       >
-        {answered && (
+        {answered && !correct && retry && (
           <div className="mt-4 border-t border-rule pt-4 font-ui">
-            <p className="text-sm font-semibold">
-              {correct ? "That's right." : "Not quite."}
+            <Nudge line={line} />
+            <div className="mt-3 flex flex-wrap gap-2">
+              {missActions}
+              <Button
+                variant={missActions ? "secondary" : "primary"}
+                onClick={() => {
+                  setPicked(null);
+                  // the pressed button goes: keyboard users go to the choices
+                  requestAnimationFrame(() =>
+                    group.current
+                      ?.querySelector<HTMLElement>("button:not(:disabled)")
+                      ?.focus(),
+                  );
+                }}
+              >
+                <RotateCcw aria-hidden className="size-4" />
+                Try again
+              </Button>
+            </div>
+          </div>
+        )}
+        {answered && (correct || !retry) && (
+          <div className="mt-4 border-t border-rule pt-4 font-ui">
+            <p data-said-line className="text-sm font-semibold">
+              {!correct ? NOT_QUITE : retry ? RIGHT[line] : "That's right."}
             </p>
-            <p className="mt-1 text-[0.9375rem] leading-relaxed">
+            <p data-why className="mt-1 text-base leading-relaxed">
               {question.explanation}
             </p>
             {question.refLabel && (
@@ -166,10 +229,26 @@ export function QuestionCard({
   );
 }
 
+/** After a miss: a nudge from the shared pool, said as it is shown
+ * (questions-read-aloud, mock A). It never gives the answer. */
+export function Nudge({ line }: { line: number }) {
+  return (
+    <>
+      <p data-said-line className="text-sm font-semibold">
+        {NOT_QUITE}
+      </p>
+      <p data-said-line className="mt-1 text-base leading-relaxed">
+        {NUDGES[line]}
+      </p>
+    </>
+  );
+}
+
 /**
  * A whole quiz: every question on the page, a score when all are answered and
  * a "Try again" that starts a fresh attempt. The stored score is the latest
- * answer to each question, so it follows the reader across visits.
+ * answer to each question, so it follows the reader across visits. A dive's
+ * questions are tried until right, and its score counts the first tries.
  */
 export function Quiz({
   quiz,
@@ -189,9 +268,12 @@ export function Quiz({
 }) {
   const progress = useProgress();
   const [attempt, setAttempt] = useState(0);
+  // the first try at each question, and the ones finished with
   const [results, setResults] = useState<Record<string, boolean>>({});
+  const [over, setOver] = useState<string[]>([]);
+  const retry = !!quiz.dive;
   const total = quiz.questions.length;
-  const done = Object.keys(results).length;
+  const done = over.length;
   const right = Object.values(results).filter(Boolean).length;
   const stored = progress
     ? quizScore(
@@ -207,7 +289,7 @@ export function Quiz({
         <H id={headingId} className="type-headline-s">
           {title}
         </H>
-        {stored && stored.answered > 0 && done === 0 && (
+        {stored && stored.answered > 0 && !Object.keys(results).length && (
           <p className="font-ui text-sm text-ink-muted">
             Your score: {stored.correct} of {stored.total}
           </p>
@@ -224,7 +306,12 @@ export function Quiz({
               question={q}
               number={i + 1}
               refPanel={refPanels[q.id]}
-              onAnswer={(ok) => setResults((r) => ({ ...r, [q.id]: ok }))}
+              retry={retry}
+              count={`${i + 1}-of-${total}`}
+              onAnswer={(ok) => {
+                setResults((r) => ({ [q.id]: ok, ...r }));
+                if (ok || !retry) setOver((o) => [...o, q.id]);
+              }}
             />
           </li>
         ))}
@@ -238,7 +325,8 @@ export function Quiz({
         >
           <p className="font-ui text-base" role="status">
             <span className="font-semibold">
-              You got {right} of {total}.
+              You got {right} of {total}
+              {retry && right < total ? " first time" : ""}.
             </span>{" "}
             {right === total
               ? "Every one right."
@@ -248,6 +336,7 @@ export function Quiz({
             className="ml-auto"
             onClick={() => {
               setResults({});
+              setOver([]);
               setAttempt((a) => a + 1);
             }}
           >

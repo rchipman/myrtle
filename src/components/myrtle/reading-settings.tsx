@@ -31,6 +31,7 @@ import {
   DEFAULT_PREFS,
   setHardNotes,
   setAsides,
+  setReadQuestions,
   setCaptions,
   setFollowAlong,
   setHideNudity,
@@ -38,6 +39,7 @@ import {
   setMarks,
   setPictureTalk,
   useAsides,
+  useReadQuestions,
   useCaptions,
   useHardNotes,
   useFollowAlong,
@@ -146,6 +148,20 @@ export function Switch({
         aria-describedby={hint ? `${id}-h` : undefined}
       />
     </Row>
+  );
+}
+
+/** "Read the questions", in Settings, on a path's first slide and on a
+ * stop's first question (questions-read-aloud): one switch, three places. */
+export function ReadQuestionsSwitch() {
+  const on = useReadQuestions();
+  return (
+    <Switch
+      label="Read the questions"
+      hint="Each question, its choices and the answer's why, read aloud."
+      checked={on}
+      onChange={setReadQuestions}
+    />
   );
 }
 
@@ -480,6 +496,7 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
             checked={asides}
             onChange={setAsides}
           />
+          <ReadQuestionsSwitch />
           <Switch
             label="Keep the screen on while listening"
             hint="The screen does not dim or lock while a stop or chapter is read aloud, or the Atlas plays in watch mode."
@@ -542,6 +559,7 @@ export function resetAll() {
   setPictureTalk(DEFAULT_PREFS.pictureTalk);
   setKeepScreenOn(DEFAULT_PREFS.keepScreenOn);
   setAsides(DEFAULT_PREFS.asides);
+  setReadQuestions(DEFAULT_PREFS.readQuestions);
 }
 
 /** Live sample in the current settings, so changes are visible even when the sheet covers the page. */

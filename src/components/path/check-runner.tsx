@@ -1,29 +1,37 @@
 "use client";
 /**
- * The Check step of a Path session, one question at a time. A right answer
- * says so and moves on. A miss shows the right answer, why, and the verse to
- * hold on to, and the question comes back once more at the end of the step
- * ("Let's go over this once more"), so the reader leaves on a right answer.
- * Back and Continue (session-steps) move through the questions via the flow
- * protocol in lib/flow.ts; Continue waits for an answer (no skipping), and
- * keys 1 to 4 (or A to D) answer.
+ * The Check step of a Path session, one question at a time. A miss gives a
+ * nudge and another try, never the answer (questions-read-aloud, mock A);
+ * the right answer brings the why and, after a miss, the verse to hold on
+ * to. In a Review a question missed comes back once more at the end of the
+ * step ("Let's go over this once more"), and "right first time" counts the
+ * first tries. Back and Continue (session-steps) move through the questions
+ * via the flow protocol in lib/flow.ts; Continue waits for the right answer
+ * (no skipping), and keys 1 to 4 (or A to D) answer.
  *
  * As an idea's checkpoint on a Path (`checkpoint`), a miss doesn't come back
- * on its own: after the answer and why, the reader can go back to the idea,
- * take the quiz again, or read the whole chapter the answer comes from.
+ * at the end, and offers the way back to the idea beside Try again; once
+ * right, the whole chapter the answer comes from.
+ *
+ * Read aloud, the stop's own player (StopNarrator) reads each question as it
+ * shows, through lib/question-reader.
  *
  * Feedback tone (docs/STYLE_GUIDE.md): "Not quite.", never "Wrong"; count
  * what is done; nothing earned is taken away.
  */
 import Link from "@/components/myrtle/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { use, useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowLeft, BookOpen, RotateCcw } from "lucide-react";
 import {
   QuestionCard,
   type QuestionView,
   type QuizView,
 } from "@/components/progress/quiz";
+import { cardMomentKey } from "@/components/progress/moments";
 import { useFlowTarget } from "@/lib/flow";
+import { markSeen } from "@/lib/progress/store";
+import { QuestionVoicesContext } from "@/lib/question-reader";
+import { ReadQuestionsSwitch } from "@/components/myrtle/reading-settings";
 import { VerseLink, VerseRule } from "@/components/myrtle/verse-rule";
 import { buttonClass } from "@/components/myrtle/button";
 
@@ -43,7 +51,11 @@ export type CheckItem = {
 };
 
 /** An idea's checkpoint: where "Back to the idea" goes. */
-export type Checkpoint = { ideaHref: string };
+export type Checkpoint = {
+  ideaHref: string;
+  /** The idea whose card these questions earn, when it has one. */
+  card?: string;
+};
 
 type Turn = CheckItem & { again: boolean };
 
@@ -53,6 +65,7 @@ export function CheckRunner({
   done,
   checkpoint,
   session,
+  offerVoice,
 }: {
   /** This session's questions, then any due from earlier sessions. */
   items: CheckItem[];
@@ -67,6 +80,8 @@ export function CheckRunner({
     restart: () => void;
   }) => ReactNode;
   checkpoint?: Checkpoint;
+  /** The switch for having them read, under the first question. */
+  offerVoice?: boolean;
 }) {
   const [round, setRound] = useState(0);
   return (
@@ -77,6 +92,7 @@ export function CheckRunner({
       done={done}
       checkpoint={checkpoint}
       session={session}
+      offerVoice={offerVoice}
       restart={() => setRound((r) => r + 1)}
     />
   );
@@ -88,6 +104,7 @@ function Round({
   done,
   checkpoint,
   session,
+  offerVoice,
   restart,
 }: {
   items: CheckItem[];
@@ -95,27 +112,44 @@ function Round({
   done: Parameters<typeof CheckRunner>[0]["done"];
   checkpoint?: Checkpoint;
   session: string;
+  offerVoice?: boolean;
   restart: () => void;
 }) {
+  const voices = use(QuestionVoicesContext);
   const root = useRef<HTMLDivElement>(null);
   const slots = useRef<Array<HTMLElement | null>>([]);
   const [turns, setTurns] = useState<Turn[]>(() =>
     items.map((it) => ({ ...it, again: false })),
   );
-  // Per turn: undefined = not answered, true / false = right / not quite.
+  // Per turn, the first try: undefined = not answered, true / false = right /
+  // not quite. And the turns answered right since.
   const [results, setResults] = useState<Array<boolean | undefined>>([]);
+  const [solved, setSolved] = useState<boolean[]>([]);
   const [pos, setPos] = useState(0);
   const moved = useRef(false);
   const atEnd = pos >= turns.length;
-  const answered = results[pos] !== undefined;
+  const answered = !!solved[pos];
 
   // First answers only: the score counts each question once.
   const firsts = turns
     .map((t, i) => (t.again ? undefined : results[i]))
     .filter((r) => r !== undefined);
   const right = firsts.filter(Boolean).length;
+  const put = turns.filter((t, i) => !t.again && solved[i]).length;
 
   function answer(i: number, ok: boolean) {
+    if (ok)
+      setSolved((r) => {
+        const next = [...r];
+        next[i] = true;
+        return next;
+      });
+    // The last one right earns the card, and the next step celebrates it: no
+    // toast before it, over the button that leads there
+    if (ok && checkpoint?.card && turns.every((_, j) => j === i || solved[j]))
+      markSeen([cardMomentKey(checkpoint.card)]);
+    // a second try changes nothing of the first
+    if (results[i] !== undefined) return;
     setResults((r) => {
       const next = [...r];
       next[i] = ok;
@@ -183,17 +217,19 @@ function Round({
             keys={i === pos}
             bare
             onAnswer={(ok) => answer(i, ok)}
+            retry
+            showing={i === pos}
+            missActions={
+              checkpoint && (
+                <a href={checkpoint.ideaHref} className={buttonClass()}>
+                  <ArrowLeft aria-hidden className="size-4" />
+                  Back to the idea
+                </a>
+              )
+            }
             refPanel={
               results[i] === false ? (
-                checkpoint ? (
-                  <MissChoices
-                    turn={t}
-                    checkpoint={checkpoint}
-                    restart={restart}
-                  />
-                ) : (
-                  <Reinforce turn={t} />
-                )
+                <Reinforce turn={t} checkpoint={!!checkpoint} />
               ) : results[i] && t.again ? (
                 <p className="text-sm text-ink-muted">
                   That one&rsquo;s yours now.
@@ -209,6 +245,13 @@ function Round({
               </Link>
             </p>
           )}
+          {offerVoice &&
+            i === 0 &&
+            voices?.asked[`${t.quiz.id}/${t.question.id}`] && (
+              <div className="mt-(--space-6) border-t border-rule pt-(--space-3)">
+                <ReadQuestionsSwitch />
+              </div>
+            )}
         </section>
       ))}
 
@@ -231,23 +274,36 @@ function Round({
               </button>
             </div>
           )}
-          {done({ right, total: firsts.length, restart })}
+          {/* at a checkpoint every one is right by now, first time or not */}
+          {done({
+            right: checkpoint ? put : right,
+            total: firsts.length,
+            restart,
+          })}
         </div>
       )}
     </div>
   );
 }
 
-/** After a miss: the verse to hold on to, and a word that it's coming back. */
-function Reinforce({ turn }: { turn: Turn }) {
+/** Right after a miss: the verse to hold on to, and what comes next. */
+function Reinforce({ turn, checkpoint }: { turn: Turn; checkpoint: boolean }) {
   return (
     <div className="space-y-3">
       <HoldVerse turn={turn} />
-      <p className="text-sm text-ink-muted">
-        {turn.again
-          ? "Hold on to that one. It'll come round again in a later review."
-          : "Hold on to that. It comes back once more before this step ends."}
-      </p>
+      {!checkpoint && (
+        <p className="text-sm text-ink-muted">
+          {turn.again
+            ? "Hold on to that one. It'll come round again in a later review."
+            : "Hold on to that. It comes back once more before this step ends."}
+        </p>
+      )}
+      {checkpoint && turn.chapter && (
+        <Link href={turn.chapter.href} className={CHOICE}>
+          <BookOpen aria-hidden className="size-4" />
+          Read {turn.chapter.label}
+        </Link>
+      )}
     </div>
   );
 }
@@ -274,43 +330,3 @@ function HoldVerse({ turn }: { turn: Turn }) {
 }
 
 const CHOICE = buttonClass("secondary");
-
-/**
- * After a miss at a checkpoint: the verse to hold on to, then three ways to
- * put it right: back to the idea, the quiz again, or the whole chapter.
- */
-function MissChoices({
-  turn,
-  checkpoint,
-  restart,
-}: {
-  turn: Turn;
-  checkpoint: Checkpoint;
-  restart: () => void;
-}) {
-  return (
-    <div className="space-y-3">
-      <HoldVerse turn={turn} />
-      <p className="text-sm text-ink-muted">
-        Get every question right to earn this idea&rsquo;s card. You can keep
-        going, or put this one right first:
-      </p>
-      <div className="flex flex-wrap gap-(--space-2)">
-        <a href={checkpoint.ideaHref} className={CHOICE}>
-          <ArrowLeft aria-hidden className="size-4" />
-          Back to the idea
-        </a>
-        <button type="button" onClick={restart} className={CHOICE}>
-          <RotateCcw aria-hidden className="size-4" />
-          Take the quiz again
-        </button>
-        {turn.chapter && (
-          <Link href={turn.chapter.href} className={CHOICE}>
-            <BookOpen aria-hidden className="size-4" />
-            Read {turn.chapter.label}
-          </Link>
-        )}
-      </div>
-    </div>
-  );
-}

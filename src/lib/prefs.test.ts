@@ -60,6 +60,7 @@ describe("parsePrefs", () => {
       pictureTalk: true,
       asides: true,
       captions: true,
+      readQuestions: true,
       keepScreenOn: true,
       narrationOptionsSeen: 0,
     });
@@ -68,6 +69,7 @@ describe("parsePrefs", () => {
     for (const k of [
       "pictureTalk",
       "asides",
+      "readQuestions",
       "captions",
       "keepScreenOn",
     ] as const) {

@@ -9,6 +9,7 @@ import {
   useFollowAlong,
   useHideNudity,
   usePictureTalk,
+  useReadQuestions,
 } from "@/lib/prefs";
 
 /**
@@ -25,6 +26,7 @@ export function NarrationOptionsPanel() {
   const captions = useCaptions();
   const pictures = usePictureTalk();
   const asides = useAsides();
+  const questions = useReadQuestions();
   const nudity = useHideNudity();
 
   const on = [
@@ -32,6 +34,7 @@ export function NarrationOptionsPanel() {
     captions && "captions",
     pictures && "pictures described",
     asides && "asides",
+    questions && "questions",
   ].filter(Boolean) as string[];
   const summary = on.length
     ? `On: ${on.join(", ")}${nudity ? "; artworks with nudity hidden" : ""}`

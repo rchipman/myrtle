@@ -397,5 +397,14 @@
         "abraham": "all"
       }
     }
+  },
+  {
+    "name": "scholar-start",
+    "group": "Reader stages",
+    "shows": "A Scholar with nothing answered yet: a stop's questions are there, unanswered, and nothing asks for a mode first",
+    "path": "/path/jonah-runs#check-1",
+    "recipe": {
+      "mode": "scholar"
+    }
   }
 ]

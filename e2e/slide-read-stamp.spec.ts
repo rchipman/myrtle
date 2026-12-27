@@ -36,7 +36,7 @@ const slide = async (page: Page) => {
 };
 
 /** Every slide in turn, each left on screen long enough, questions
- * answered (the first choice: right or wrong, an answer is an answer). */
+ * answered (each choice in turn until one is right: a miss asks again). */
 async function readThrough(page: Page) {
   for (let guard = 0; guard < 80; guard++) {
     if (decodeURIComponent(new URL(page.url()).hash) === "#stamp") return;
@@ -45,6 +45,14 @@ async function readThrough(page: Page) {
       await expect(
         page.locator("#reflect").getByText(/slides|stamp/i),
       ).toHaveCount(0);
+    // the earned card's celebration closes first
+    const card = page
+      .getByRole("dialog")
+      .filter({ hasText: "You earned the card" });
+    if (await card.count()) {
+      await card.getByRole("button", { name: "Close" }).last().click();
+      await page.clock.runFor(1000);
+    }
     const option = page
       .locator(
         "section[data-step]:is([id^=check-], #review):not([hidden]) button:visible",
@@ -54,10 +62,18 @@ async function readThrough(page: Page) {
       name: /^(Next question|See how you did)/,
     });
     // a question waiting for its answer shows no way on until answered
-    if ((await option.count()) && !(await next.count()))
-      await option.first().click({ force: true });
+    if ((await option.count()) && !(await next.count())) {
+      const again = page.getByRole("button", { name: "Try again" });
+      if (await again.count()) await again.first().click({ force: true });
+      const left = option.and(page.locator(":not(:disabled)"));
+      if (await left.count()) await left.first().click({ force: true });
+      if (!(await next.count())) continue;
+    }
     if (await next.count()) {
       await page.clock.runFor(500);
+      // a toast (progress saved in this browser) can stand over the button
+      const toast = page.getByRole("button", { name: "Dismiss" });
+      if (await toast.count()) await toast.first().click({ force: true });
       // on a slow machine the last click may only now turn the question,
       // taking this button with it: the next pass looks again
       await next

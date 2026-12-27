@@ -7,12 +7,22 @@ import { chooseMode } from "./choose-mode";
  * answers are A, C, B.
  */
 async function answer(page: import("@playwright/test").Page, picks: number[]) {
+  const choices = page
+    .locator("#check-1 button:visible")
+    .filter({ hasText: /^[ABC][A-Z]/ });
   for (const pick of picks) {
-    await page
-      .locator("#check-1 button:visible")
-      .filter({ hasText: /^[ABC][A-Z]/ })
-      .nth(pick)
-      .click();
+    // a miss first: a nudge, never the answer, and the way back to the idea
+    await choices.nth((pick + 1) % 3).click();
+    await expect(page.getByText("Not quite.").last()).toBeVisible();
+    await expect(page.locator("#check-1 [data-why]:visible")).toHaveCount(0);
+    await expect(
+      page.getByRole("link", { name: "Back to the idea" }),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Try again" }).click();
+    await choices.nth(pick).click();
+    // the celebration is the next step's: no toast over the way there
+    await page.waitForTimeout(300);
+    await expect(page.getByText("Card collected")).toHaveCount(0);
     await page
       .getByRole("button", { name: /^(Next question|See how you did)/ })
       .click();
@@ -20,14 +30,18 @@ async function answer(page: import("@playwright/test").Page, picks: number[]) {
 }
 
 for (const width of [390, 1280]) {
-  test(`a reader who has not earned the card is let into Go further, ${width}`, async ({
+  test(`a reader who misses first still earns the card and Go further, ${width}`, async ({
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
     await chooseMode(page, "scholar");
     await page.goto("/path/ruth-chooses#check-1");
-    await answer(page, [2, 0, 2]); // all wrong
-    await expect(page.getByText(/right\. Get every one right/)).toBeVisible();
+    await answer(page, [0, 2, 1]);
+    await page
+      .getByRole("button", { name: /^Close$/ })
+      .last()
+      .click();
+    await expect(page.getByText("Every one right: 3 of 3.")).toBeVisible();
     await page.getByRole("button", { name: /^Continue/ }).click();
     await expect(
       page.getByRole("heading", { name: "Go further" }),

@@ -23,7 +23,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **A picture seen whole**: `PictureLightbox` (myrtle/picture-lightbox.tsx), a round expand button opening the picture on `MODAL_BACKDROP` with its credit. Pages: every page with an outside picture. Specimen: #glossary-pages.
 - **A hover card beside a chip**: `ChipHoverCard` (myrtle/chip-hover-card.tsx), placed by `placeBeside` (myrtle/edge-aware.tsx); a tap opens a bottom sheet. Mentions, Then & Now and dates all open through it. Pages: every reading page. Specimen: #hover-cards.
 - **A tooltip**: `Tip` and `TipLayer` (myrtle/tip.tsx), the one `data-tip` tooltip, in a portal; never `title`. Pages: everywhere. Specimen: #tooltips.
-- **What the narration includes, on a path's first slide**: `NarrationOptionsPanel` (path/narration-options-panel.tsx), a flat `Disclosure` holding the Settings Narration switches; open for a reader's first path, one quiet line after. Pages: /path/[session]. Specimen: #small.
+- **What the narration includes, on a path's first slide**: `NarrationOptionsPanel` (path/narration-options-panel.tsx), a flat `Disclosure` holding the Settings Narration switches; open for a reader's first path, one quiet line after. Read the questions also stands alone under a stop's first voiced question (`ReadQuestionsSwitch`). Pages: /path/[session]. Specimen: #small.
 - **Something folded away**: `Disclosure` (myrtle/disclosure.tsx), a native details and summary with a turning chevron (Go deeper, How do we know?). Pages: /deep-dives/[id], /path/[session], /four-gospels. Specimen: #small.
 - **A deep dive's magazine inserts**: `DiveInsertView` (deep-dive/dive-inserts.tsx), a picture (wide or beside the text), a pull quote, a Did you know, a primary-source block, a gallery; `DiveDating` and `DiveTree` (deep-dive/dive-interactive.tsx), a date line you tap through and a family tree that opens. Set among a section's paragraphs by `after`; from 1280 wide a Did you know sits in the margin out of the flow, and `MarginNotes` (deep-dive/margin-notes.tsx) moves one down when the note before it runs on. Pages: /deep-dives/[id]/[sitting]. Specimen: #deep-dive-pages.
 - **Jump to a chapter or a book**: the Chapters sheet (bible/chapter-jump.tsx) and `BookJump` (myrtle/book-jump.tsx), one sheet on a book page and in the reader. Pages: /read/[book], /bible/[book]/[chapter]. Specimen: #jumps.
@@ -161,7 +161,8 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/modal-chrome.tsx`: `ModalDim`, `ModalClose`. The one chrome of every My Journey modal.
 - `progress/passport-celebration.tsx`: `PassportCelebration`. The celebration when a path is walked.
 - `progress/progress-pop.tsx`: `Poppable`, `Popover`. A thing that opens its progress when pressed.
-- `progress/quiz.tsx`: `QuestionCard`, `Quiz`. Questions one at a time, answered by tap or number key.
+- `progress/quiz.tsx`: `QuestionCard`, `Quiz`, `Nudge`. Questions one at a time, answered by tap or number key; with `retry` (Paths, dives) a miss is a `Nudge` and another try, never the answer.
+- `progress/question-voices.tsx`: `QuestionVoicesProvider`. Hands a page's question clips to its cards; the reading is lib/question-reader.ts.
 - `progress/reading.tsx`: `ViewRecorder`, `ReadTracker`, `ReadMark`, `IdeaStatus`, `BookProgressLine`. Records reading; the read tick and the progress captions.
 - `progress/saved-echoes.tsx`: `SavedEchoes`. The journal's saved echoes with the reader's notes.
 - `progress/step-stamp-celebration.tsx`: `StepStampCelebration`. One step's stamp pressed into the passport.
@@ -247,13 +248,14 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.
 - `myrtle/play-ring.tsx`: `PlayRing`, `PlayButton`. A player's play button in the ring of how far it has gone, between back and on chevrons: Read's docked controls, and a Path stop's narration.
+- `myrtle/question-player.tsx`: `QuestionPlayer`. The ring and sound menu in an idea deck's foot bar, on its voiced question pages only.
 - `myrtle/portrait.tsx`: `Portrait`, `PortraitPlaceholder`. A ringed portrait, medallion or bust; its kind's stand-in, or nothing.
 - `myrtle/progress-bar.tsx`: `ProgressBar`. The one bar.
 - `myrtle/prose-text.tsx`: `ProseText`. An idea paragraph with its key phrase and dialogue set.
 - `myrtle/quiz-choice.tsx`: `QuizChoice`. An answer's states without colour.
 - `myrtle/quote-block.tsx`: `QuoteBlock`, `QuoteStack`, `QuoteDivider`, `ListenButton`. Scripture quoted, stacked and heard.
 - `myrtle/reading-desk.tsx`: `ReadingDesk`. The Read page's desk: the book last read and the others started.
-- `myrtle/reading-settings.tsx`: `ChoiceRow`, `Switch`, `SwitchButton`, `TextSizeStepper`, `ReadingSettingsControls`, `Preview`, `ReadingSettingsSheet`, `SettingsSheet`, `ReadingSettings`. The settings rows, the one switch, text size, and the reading settings sheet.
+- `myrtle/reading-settings.tsx`: `ChoiceRow`, `Switch`, `SwitchButton`, `TextSizeStepper`, `ReadingSettingsControls`, `Preview`, `ReadingSettingsSheet`, `SettingsSheet`, `ReadingSettings`, `ReadQuestionsSwitch`. The settings rows, the one switch, text size, and the reading settings sheet.
 - `myrtle/reading-surface.tsx`: `ReadingSurface`. Applies the reader's Reading Settings to what it wraps.
 - `myrtle/rolodex.tsx`: `Rolodex`. The turning line of books and eras.
 - `myrtle/round-pic.tsx`: `RoundPic`. A story's medallion in a gilt ring.

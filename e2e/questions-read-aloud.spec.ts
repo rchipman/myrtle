@@ -1,0 +1,219 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { expect, test, type Page } from "@playwright/test";
+import { chooseMode } from "./choose-mode";
+
+/**
+ * Questions read aloud (questions-read-aloud, mock A), in the three places
+ * they are asked: an idea's deck, a Path stop's checks and a dive's sitting.
+ * Right goes on to the why; wrong is a nudge that never gives the answer,
+ * then a wait, then right.
+ */
+test.use({
+  launchOptions: { args: ["--autoplay-policy=no-user-gesture-required"] },
+});
+
+type Q = {
+  id: string;
+  prompt: string;
+  choices: string[];
+  answer: number;
+};
+const load = (f: string) => JSON.parse(readFileSync(f, "utf8"));
+const QUIZZES = "content/books/jonah/quizzes";
+const all: { quiz: string; q: Q }[] = [
+  ...readdirSync(QUIZZES).flatMap((f) => {
+    const quiz = load(`${QUIZZES}/${f}`);
+    return quiz.questions.map((q: Q) => ({ quiz: quiz.id, q }));
+  }),
+  ...load("content/deep-dives/moses.json").sections.flatMap(
+    (s: { questions: Q[] }) =>
+      s.questions.map((q) => ({ quiz: "deep-dive-moses", q })),
+  ),
+];
+
+/** Every clip played, by its file, and all of them fast. */
+async function listen(page: Page) {
+  await page.addInitScript(() => {
+    const w = window as unknown as { __said: string[] };
+    w.__said = [];
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      const file = this.src.split("/").at(-1)!.split("?")[0];
+      if (!this.loop && /\/audio\//.test(this.src)) {
+        this.playbackRate = 6;
+        if (w.__said.at(-1) !== file) w.__said.push(file);
+      }
+      return play.call(this);
+    };
+  });
+}
+const said = (page: Page) =>
+  page.evaluate(() => (window as unknown as { __said: string[] }).__said);
+const last = async (page: Page) => (await said(page)).at(-1) ?? "";
+const ring = (page: Page, name: "Play" | "Pause") =>
+  page.locator(`[data-listen] button[aria-label="${name}"]:visible`);
+
+/** The card whose question was last read, and its content. */
+async function asked(page: Page) {
+  await expect.poll(() => last(page), { timeout: 90_000 }).toMatch(/-ask\.mp3/);
+  const file = await last(page);
+  const found = all.find((x) => file.includes(`${x.quiz}--${x.q.id}-ask`))!;
+  expect(found, file).toBeTruthy();
+  const prompt = page
+    .locator("[data-prompt]:visible")
+    .filter({ hasText: found.q.prompt });
+  await expect(prompt).toHaveCount(1);
+  const root = page
+    .locator("div,section,fieldset")
+    .filter({ has: prompt })
+    .filter({ has: page.locator("[data-choice]") })
+    .last();
+  const choice = (i: number) =>
+    root.getByRole("button", { name: found.q.choices[i] }).first();
+  return { ...found, root, choice };
+}
+/** Waiting for the reader: nothing plays, and Play is offered. */
+const waits = (page: Page) =>
+  expect(ring(page, "Play")).toBeVisible({ timeout: 30_000 });
+
+const wrongOf = (q: Q) => (q.answer + 1) % q.choices.length;
+
+async function wrongThenRight(page: Page) {
+  const { q, quiz, root, choice } = await asked(page);
+  await waits(page);
+  await choice(wrongOf(q)).click();
+  await expect.poll(() => last(page)).toMatch(/nudge-\d+\.mp3/);
+  await expect(root.getByText("Not quite.")).toBeVisible();
+  // the answer is not given, on the page or aloud
+  await expect(root.locator("[data-why]")).toHaveCount(0);
+  await waits(page);
+  await root.getByRole("button", { name: "Try again" }).click();
+  await expect(choice(wrongOf(q))).toBeDisabled();
+  await choice(q.answer).click();
+  await expect.poll(() => said(page)).toContain(`${quiz}--${q.id}-why.mp3`);
+  await expect(root.locator("[data-why]")).toBeVisible();
+  const heard = await said(page);
+  expect(heard.some((f) => /right-\d+\.mp3/.test(f))).toBe(true);
+}
+async function right(page: Page) {
+  const { q, quiz, choice } = await asked(page);
+  await choice(q.answer).click();
+  await expect.poll(() => said(page)).toContain(`${quiz}--${q.id}-why.mp3`);
+}
+const fits = (page: Page) =>
+  expect
+    .poll(() =>
+      page.evaluate(
+        () => document.documentElement.scrollWidth - window.innerWidth,
+      ),
+    )
+    .toBeLessThanOrEqual(0);
+
+for (const width of [1280, 390]) {
+  test(`an idea's deck reads its questions, ${width}`, async ({ page }) => {
+    test.setTimeout(120_000);
+    await page.setViewportSize({ width, height: 844 });
+    await listen(page);
+    // the card taken before, so the deck asks for no page to be read first
+    await page.addInitScript(() =>
+      localStorage.setItem(
+        "myrtle-progress-2",
+        JSON.stringify({
+          v: 2,
+          takes: [
+            { idea: "running-from-god", at: 1, day: "2026-12-01", seq: 1 },
+          ],
+        }),
+      ),
+    );
+    await page.goto("/read/jonah/open/running-from-god");
+    await page.waitForLoadState("networkidle");
+    await expect(page.locator("[data-listen]")).toHaveCount(0);
+    for (let i = 0; i < 20; i++) {
+      if (await page.locator("[data-prompt]:visible").count()) break;
+      await page
+        .getByRole("button", { name: /^(Start reading|Next|Check your)/ })
+        .first()
+        .click();
+      await page.waitForTimeout(400);
+    }
+    await fits(page);
+    await ring(page, "Play").click();
+    await wrongThenRight(page);
+    await waits(page);
+    await page.screenshot({ path: `test-results/questions-deck-${width}.png` });
+    // it never turns the page; the reader does, and the next is read
+    const n = (await said(page)).length;
+    await page.waitForTimeout(800);
+    expect((await said(page)).length).toBe(n);
+    await page.getByRole("button", { name: /Next question/ }).click();
+    await right(page);
+  });
+
+  test(`a Path stop reads its checks, ${width}`, async ({ page }) => {
+    test.setTimeout(180_000);
+    await page.setViewportSize({ width, height: 844 });
+    await chooseMode(page, "scholar");
+    await listen(page);
+    await page.goto("/path/jonah-runs#check-1");
+    await page.waitForLoadState("networkidle");
+    await ring(page, "Play").click();
+    await wrongThenRight(page);
+    await waits(page);
+    await fits(page);
+    await page.screenshot({ path: `test-results/questions-path-${width}.png` });
+    const step = new URL(page.url()).hash;
+    await page.waitForTimeout(1500);
+    expect(new URL(page.url()).hash).toBe(step);
+    await page.keyboard.press("ArrowRight");
+    await right(page);
+  });
+
+  test(`a dive's one Play covers a quiz and goes on, ${width}`, async ({
+    page,
+  }) => {
+    test.setTimeout(400_000);
+    await page.setViewportSize({ width, height: 844 });
+    await listen(page);
+    await page.goto("/deep-dives/moses/the-story");
+    await page.waitForLoadState("networkidle");
+    await ring(page, "Play").click();
+    // On, part by part, to the quiz's invitation
+    for (let i = 0; i < 80; i++) {
+      if ((await said(page)).some((f) => /count-1-of-3/.test(f))) break;
+      if (!(await last(page)).includes("quiz"))
+        await page.getByRole("button", { name: "On a part" }).click();
+      await page.waitForTimeout(500);
+    }
+    await wrongThenRight(page);
+    await expect
+      .poll(() => said(page), { timeout: 40_000 })
+      .toContain("_say--count-2-of-3.mp3");
+    await page.screenshot({ path: `test-results/questions-dive-${width}.png` });
+    await right(page);
+    await expect
+      .poll(() => said(page), { timeout: 40_000 })
+      .toContain("_say--count-3-of-3.mp3");
+    await right(page);
+    // the essay goes on by itself
+    await expect
+      .poll(() => last(page), { timeout: 60_000 })
+      .not.toMatch(/-why|-ask|right-|count-/);
+    await expect(ring(page, "Pause")).toBeVisible();
+  });
+}
+
+test("the switch turns them off, on a stop's first question", async ({
+  page,
+}) => {
+  await chooseMode(page, "scholar");
+  await listen(page);
+  await page.goto("/path/jonah-runs#check-1");
+  await page.waitForLoadState("networkidle");
+  const flip = page.getByRole("switch", { name: "Read the questions" });
+  await expect(flip.first()).toBeVisible();
+  await flip.first().click();
+  await ring(page, "Play").click();
+  await page.waitForTimeout(6000);
+  expect((await said(page)).filter((f) => /-ask/.test(f))).toEqual([]);
+});

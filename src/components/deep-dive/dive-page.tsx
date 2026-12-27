@@ -1,3 +1,5 @@
+import { questionVoices } from "@/lib/content/question-clips";
+import { QuestionVoicesProvider } from "@/components/progress/question-voices";
 import { article, breadcrumbs, describe, diveTitle } from "@/lib/seo";
 import { contentDates } from "@/lib/content-dates";
 import Link from "@/components/myrtle/link";
@@ -90,6 +92,13 @@ export function DivePage({
   const base = `/deep-dives/${dive.id}`;
 
   const quiz = diveQuizId(dive.id);
+  // its questions read aloud with it
+  const voices =
+    narration &&
+    questionVoices(
+      shown.flatMap((s) => s.questions.map((q) => ({ quiz, id: q.id }))),
+      shown.map((s) => s.questions.length),
+    );
   const award = journeyAwards().find(
     (a) => a.rule.type === "deep-dive-complete" && a.rule.dive === dive.id,
   );
@@ -355,17 +364,19 @@ export function DivePage({
             )}
           </ReadingSurface>
 
-          {shown.map((s, n) => (
-            <DiveSection
-              key={s.id}
-              diveId={dive.id}
-              quiz={quiz}
-              section={s}
-              number={dive.sections.indexOf(s) + 1}
-              body={bodies[n]}
-              sources={allSources}
-            />
-          ))}
+          <QuestionVoicesProvider voices={voices}>
+            {shown.map((s, n) => (
+              <DiveSection
+                key={s.id}
+                diveId={dive.id}
+                quiz={quiz}
+                section={s}
+                number={dive.sections.indexOf(s) + 1}
+                body={bodies[n]}
+                sources={allSources}
+              />
+            ))}
+          </QuestionVoicesProvider>
 
           {sitting && (
             <nav

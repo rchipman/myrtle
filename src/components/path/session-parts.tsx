@@ -20,7 +20,7 @@ import {
   type MouseEvent,
   type ReactNode,
 } from "react";
-import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
+import { ArrowRight, RotateCcw } from "lucide-react";
 import { Button, ButtonLink, buttonClass } from "@/components/myrtle/button";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { FixedFace } from "@/components/progress/card-face";
@@ -141,8 +141,8 @@ const QUIET = buttonClass("secondary");
 /**
  * An idea's checkpoint on the Path: its questions one at a time, right after
  * its cards. Every question right earns the idea's card for the deck, and
- * opens Go further. A miss gives the answer and why, and offers the idea
- * again, the quiz again, or the whole chapter (CheckRunner's checkpoint).
+ * opens Go further. A miss gives a nudge, another try and the way back to the
+ * idea, never the answer (CheckRunner's checkpoint).
  */
 export function IdeaCheckpoint({
   session,
@@ -150,9 +150,12 @@ export function IdeaCheckpoint({
   items,
   face,
   ideaHref,
+  first,
 }: {
   session: string;
   idea: string;
+  /** The stop's first questions: "Read the questions" is offered here. */
+  first?: boolean;
   items: CheckItem[];
   face?: CardFaceDisplay;
   /** The idea's own step ("#read-1"). */
@@ -176,13 +179,11 @@ export function IdeaCheckpoint({
   if (returning)
     return (
       <CheckpointDone
-        session={session}
         idea={idea}
         face={face}
         right={0}
         total={fixed.length}
         restart={() => setReturning(false)}
-        ideaHref={ideaHref}
         returning
       />
     );
@@ -191,16 +192,15 @@ export function IdeaCheckpoint({
       items={fixed}
       earlier={0}
       session={session}
-      checkpoint={{ ideaHref }}
+      checkpoint={{ ideaHref, card: face && idea }}
+      offerVoice={first}
       done={({ right, total, restart }) => (
         <CheckpointDone
-          session={session}
           idea={idea}
           face={face}
           right={right}
           total={total}
           restart={restart}
-          ideaHref={ideaHref}
         />
       )}
     />
@@ -256,31 +256,21 @@ function ModeOffer() {
 }
 
 function CheckpointDone({
-  session,
   idea,
   face,
   right,
   total,
   restart,
-  ideaHref,
   returning = false,
 }: {
-  session: string;
   idea: string;
   face?: CardFaceDisplay;
   right: number;
   total: number;
   restart: () => void;
-  ideaHref: string;
   /** The card was earned on an earlier visit: no score, the quiz on offer. */
   returning?: boolean;
 }) {
-  const p = usePathProgress();
-  const s = stepOf(p, session);
-  // The card counts every question's latest answer, so a card earned on an
-  // earlier visit stays earned.
-  const earned =
-    !!s?.collected.includes(idea) || (total > 0 && right === total);
   // Earned just now, every question right: the card's own moment, once per card
   const [moment, setMoment] = useState(
     () => !!face && total > 0 && right === total && !celebrated(idea),
@@ -308,19 +298,12 @@ function CheckpointDone({
       )}
       <div className="space-y-(--space-6)">
         <div role="status">
-          {earned ? (
-            <p className="font-reading text-lg leading-relaxed">
-              {right === total ? `Every one right: ${right} of ${total}. ` : ""}
-              {returning
-                ? "You earned this card already."
-                : "The card is in your deck."}
-            </p>
-          ) : (
-            <p className="font-reading text-lg leading-relaxed">
-              {right} of {total} right. Get every one right to earn this
-              idea&rsquo;s card.
-            </p>
-          )}
+          <p className="font-reading text-lg leading-relaxed">
+            {right === total ? `Every one right: ${right} of ${total}. ` : ""}
+            {returning
+              ? "You earned this card already."
+              : "The card is in your deck."}
+          </p>
         </div>
         {returning && (
           <div>
@@ -329,23 +312,6 @@ function CheckpointDone({
               Take the quiz again
             </button>
           </div>
-        )}
-        {!earned && (
-          <div className="flex flex-wrap gap-(--space-2)">
-            <button type="button" onClick={restart} className={QUIET}>
-              <RotateCcw aria-hidden className="size-4" />
-              Take the quiz again
-            </button>
-            <a href={ideaHref} className={QUIET}>
-              <ArrowLeft aria-hidden className="size-4" />
-              Back to the idea
-            </a>
-          </div>
-        )}
-        {/* Earned, the card is in the deck in the top controls; Go further is
-          the step after (Rob, 2026-12-22) */}
-        {face && !earned && (
-          <CollectibleCard face={face} collected={false} heading="h4" />
         )}
       </div>
     </>

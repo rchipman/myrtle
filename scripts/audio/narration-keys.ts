@@ -46,7 +46,8 @@ const read = <T>(file: string): T | null =>
   existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as T) : null;
 
 /** The paths with a narration manifest (a deep dive's, dive-<id>, is not a
- * path: the dive player checks its own, dive-narration-player). */
+ * path: the dive player checks its own, dive-narration-player; nor are the
+ * questions', whose clips scripts/validate/question-clips.ts checks). */
 export function narratedPaths(root = process.cwd()) {
   const dir = join(root, "data/audio/narration");
   return existsSync(dir)
@@ -55,7 +56,8 @@ export function narratedPaths(root = process.cwd()) {
           (f) =>
             f.endsWith(".json") &&
             !f.endsWith(".words.json") &&
-            !f.startsWith("dive-"),
+            !f.startsWith("dive-") &&
+            f !== "questions.json",
         )
         .map((f) => f.replace(/\.json$/, ""))
         .sort()

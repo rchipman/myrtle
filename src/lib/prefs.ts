@@ -89,6 +89,9 @@ export type Prefs = {
    */
   pictureTalk: boolean;
   asides: boolean;
+  /** Each question, its choices and the answer's why, read aloud
+   * (questions-read-aloud; on unless the reader turns it off). */
+  readQuestions: boolean;
   captions: boolean;
   /** The screen stays on while something is read aloud or the Atlas watches. */
   keepScreenOn: boolean;
@@ -114,6 +117,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   followAlong: true,
   pictureTalk: true,
   asides: true,
+  readQuestions: true,
   captions: true,
   keepScreenOn: true,
   narrationOptionsSeen: 0,
@@ -187,6 +191,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     followAlong: o.followAlong !== false,
     pictureTalk: o.pictureTalk !== false,
     asides: o.asides !== false,
+    readQuestions: o.readQuestions !== false,
     captions: o.captions !== false,
     keepScreenOn: o.keepScreenOn !== false,
     narrationOptionsSeen:
@@ -339,6 +344,11 @@ export function setAsides(v: boolean) {
   write({ ...getPrefs(), asides: v });
 }
 
+/** Turns the questions read aloud on or off. */
+export function setReadQuestions(v: boolean) {
+  write({ ...getPrefs(), readQuestions: v });
+}
+
 /** Turns the narrator's captions over a slide on or off. */
 export function setCaptions(v: boolean) {
   write({ ...getPrefs(), captions: v });
@@ -424,6 +434,11 @@ export function usePictureTalk(): boolean {
 /** Whether narrated asides are read (true on the server and before hydration). */
 export function useAsides(): boolean {
   return usePrefs()?.asides ?? true;
+}
+
+/** Whether questions are read aloud (true on the server and before hydration). */
+export function useReadQuestions(): boolean {
+  return usePrefs()?.readQuestions ?? true;
 }
 
 /** Whether the narrator's captions show (true on the server and before hydration). */

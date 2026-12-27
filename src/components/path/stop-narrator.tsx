@@ -11,6 +11,10 @@
  * narrator speaks, handed on to the next stop. It all runs on the app's
  * one sound controller: the levels, now playing and the queue of stops.
  *
+ * At a check or a Review the questions are read too (questions-read-aloud,
+ * lib/question-reader), on this same player: it waits there for the answer
+ * and never moves the reader on; the reader's Continue takes it on with them.
+ *
  * One audio element for the whole visit: an iPhone lets a page play only
  * an element first played inside a tap, so every stop reuses it.
  *
@@ -44,23 +48,30 @@ import {
   useHideNudity,
   usePictureTalk,
 } from "@/lib/prefs";
+import { litAt, litKey, versePieces, type Lit } from "@/lib/path-follow";
 import {
-  alignTimed,
-  joinText,
-  litAt,
-  litKey,
-  SHOWN_WORD,
-  TEXT_BLOCK,
-  versePieces,
-  type Lit,
-} from "@/lib/path-follow";
+  keepInView,
+  lightWord,
+  unmark,
+  wordRanges,
+  type WordRanges,
+} from "@/lib/follow-words";
+import {
+  askHere,
+  askNext,
+  canAsk,
+  holdQuestions,
+  quietQuestions,
+  resumeQuestions,
+  stopQuestions,
+  useQuestionReader,
+} from "@/lib/question-reader";
 import { NarrationCaption, type Caption } from "./narration-caption";
 import { kept, useOptionsAsk } from "@/lib/narration-options";
 import { useKeepScreenOn } from "@/lib/use-keep-screen-on";
 import { NarratedPicture } from "./narrated-picture";
-import { voice, voiceIfMade } from "./narrator-voice";
+import { openVoice, voice, voiceIfMade } from "./narrator-voice";
 import { reducedMotion, takeListen } from "@/lib/path-travel";
-import { setWordBoxes } from "@/lib/word-light";
 
 /** The next stop to start by itself, kept for the move along the board. */
 const PLAY_ON = "myrtle:path-play-on";
@@ -145,7 +156,6 @@ export function StopNarrator({
   // (set on arrival, so the server's page and the first render agree)
   const [onward, setOnward] = useState(false);
   const [playing, setPlaying] = useState(false);
-  useKeepScreenOn(playing);
   // Next keeps a page it leaves mounted but hidden and runs its effects again
   // when it shows: the narrator stops as the page hides, so a stop shown
   // again from Back never speaks, or goes on, by itself (release-2-review-code M1)
@@ -241,6 +251,14 @@ export function StopNarrator({
     setTake((t) => t + 1);
   }
 
+  // the questions of a check or a Review, on this same player
+  const mix = soundCtl.useSound();
+  const voiceLevel = soundCtl.level("voice", mix);
+  const q = useQuestionReader({ volume: voiceLevel * sitting.narrator });
+  const speaking = playing || q.playing;
+  useKeepScreenOn(speaking);
+  const stepEl = () => document.getElementById(stepIds[index] ?? "");
+
   // the stop's whole length and how far through it, for the ring
   const lengths = stepIds.map((_, i) =>
     partsOf(i).reduce((t, p) => t + length(p), 0),
@@ -258,6 +276,7 @@ export function StopNarrator({
     partNow.current = { p: parts[part], key: partKey };
   });
   function hold() {
+    holdQuestions();
     const { p, key } = partNow.current;
     const voiceEl = voiceIfMade();
     if (voiceEl && p && p.kind !== "pause") {
@@ -287,8 +306,8 @@ export function StopNarrator({
     return () => soundCtl.release(p);
   }, []);
   useEffect(() => {
-    soundCtl.playing(player.current!, playing);
-  }, [playing]);
+    soundCtl.playing(player.current!, speaking);
+  }, [speaking]);
   // the lock screen, headphones and media keys (sound-beds-screen-lock), as
   // the reader has: the stop's name, play and pause, and the road's next
   // and previous stop
@@ -339,6 +358,15 @@ export function StopNarrator({
   /** From a tap: the beds and the voice may start. */
   function start() {
     beds.start();
+    // at a question: its held line goes on, or it is read again
+    if (q.lines.length || (part >= parts.length && canAsk(stepEl()))) {
+      openVoice();
+      const now = soundCtl.getSound().now;
+      if (now?.playing && !ours(now)) soundCtl.toggle();
+      soundCtl.claim(player.current!);
+      setHeard(true);
+      if (resumeQuestions() || askHere(stepEl())) return;
+    }
     const el = voice();
     // at a stop for the reader (the reflect stop), Play goes on past it
     const at =
@@ -429,8 +457,6 @@ export function StopNarrator({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const mix = soundCtl.useSound();
-  const voiceLevel = soundCtl.level("voice", mix);
   /** What a part plays at: the voice level, its reader's or the narrator's
    * share of it. */
   const levelOf = (p?: NarrationPart) =>
@@ -443,11 +469,23 @@ export function StopNarrator({
   // and when something else starts (a quote's Listen), the stop pauses
   const elsewhere = !!mix.now && !ours(mix.now);
   useEffect(() => {
+    if (!elsewhere) return;
     // eslint-disable-next-line react-hooks/set-state-in-effect -- following the controller, an outside store
-    if (elsewhere) setPlaying(false);
+    setPlaying(false);
+    holdQuestions();
   }, [elsewhere]);
   useEffect(() => {
     startNow.current = start;
+  });
+  // the reader moves on from the questions: the narrator goes with them
+  const askedOn = useRef(false);
+  useEffect(() => {
+    const on = askedOn.current;
+    stopQuestions();
+    if (on) startNow.current();
+  }, [index]);
+  useEffect(() => {
+    askedOn.current = q.on;
   });
 
   // the step's end reads the page as it is then: a checkpoint's questions
@@ -458,12 +496,16 @@ export function StopNarrator({
     // the Scholar answers the questions before going on; every reader
     // answers a Review that is due, all of it, before Reflect
     // (path-narration-every-slide)
+    const voiced = canAsk(stepEl());
     if (
-      (scholar && id.startsWith("check-") && flow?.wait) ||
+      (scholar &&
+        id.startsWith("check-") &&
+        (flow?.wait || (voiced && flow?.more))) ||
       (unchosen && id.startsWith("check-")) ||
       (id === "review" && (flow?.wait || flow?.more))
     ) {
       setPlaying(false);
+      if (playing && voiced && !unchosen) askNext(stepEl());
       return;
     }
     if (index < stepIds.length - 1) go(index + 1);
@@ -1024,6 +1066,7 @@ export function StopNarrator({
 
   /** To a part of this step, from its top. */
   function restart(to: number) {
+    stopQuestions();
     intoRef.current = 0;
     setInto(0);
     setPart(to);
@@ -1061,7 +1104,13 @@ export function StopNarrator({
     for (let k = i - 1; k >= 0; k--) if (said(k)) return k;
     return -1;
   };
+  const atQuestion = q.on || q.lines.length > 0;
   function back() {
+    // at a question: it is read again
+    if (atQuestion) {
+      quietQuestions();
+      return start();
+    }
     rewound.current = true;
     setRewind((n) => n + 1);
     // in a breath or a stop: the part just said, from its top
@@ -1079,6 +1128,8 @@ export function StopNarrator({
     restart(before);
   }
   function on() {
+    // at a question: enough of this; it waits for the answer
+    if (atQuestion) return quietQuestions();
     for (let k = part + 1; k < parts.length; k++)
       if (said(k)) return restart(k);
     nextStep();
@@ -1122,7 +1173,7 @@ export function StopNarrator({
       >
         <span className="contents max-sm:[&>button]:hidden">
           <PlayRing
-            playing={playing}
+            playing={speaking}
             done={done}
             onPlay={start}
             onPause={hold}
@@ -1162,173 +1213,6 @@ export function StopNarrator({
       )}
     </>
   );
-}
-
-/** Takes every follow-along mark off the page. */
-export function unmark() {
-  for (const el of document.querySelectorAll(
-    "[data-said][data-now], [data-said] [data-v][data-now]",
-  ))
-    el.removeAttribute("data-now");
-  setWordBoxes(WORD);
-}
-
-/** The highlight on the word being said (globals.css, the reader's look). */
-const WORD = "follow-word";
-
-/** Lights one word, or none. Where the browser can't paint highlights the
- * block's wash stands alone. */
-export function lightWord(range: Range | undefined) {
-  setWordBoxes(WORD, range);
-}
-
-/** A said word's place on the page, by its index in the part's words. */
-type WordRanges = (word: number) => Range | undefined;
-
-/** Text inside a block that is not its words (as the reader skips them). */
-const NOT_TEXT =
-  'sup, svg, [popover], [aria-hidden="true"], [role="tooltip"], .sr-only';
-
-function textNodes(roots: HTMLElement[]) {
-  const nodes: Text[] = [];
-  for (const root of roots) {
-    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-      acceptNode: (n) => {
-        const skip = n.parentElement?.closest(NOT_TEXT);
-        return skip && root.contains(skip)
-          ? NodeFilter.FILTER_REJECT
-          : NodeFilter.FILTER_ACCEPT;
-      },
-    });
-    for (let n = walker.nextNode(); n; n = walker.nextNode())
-      nodes.push(n as Text);
-  }
-  return nodes;
-}
-
-/**
- * Where each word of the marked part sits on the page. A clip's words are
- * found among the block's own words in order (alignTimed: the clip is the
- * block as spoken, so a ref or note it leaves out is passed over); a
- * verse's, by their offsets in the verse's BSB text, as the reader finds
- * them. Nothing where the part has no timings: the block's mark stands.
- */
-export function wordRanges(
-  p: NarrationPart | undefined,
-  now: Lit,
-  blocks: HTMLElement[],
-): { at: WordRanges; blockStart?: Array<number | undefined> } {
-  const none = { at: (() => undefined) as WordRanges };
-  if (!p || p.kind === "pause") return none;
-  if (p.kind === "clip") {
-    // a caption's words are lit in its band, not looked for on the page
-    if (!p.words?.length || p.caption) return none;
-    // a block's words across its text nodes, so a word split by markup (a
-    // drop cap's first letter) is still one word
-    const shown: Array<{ range: () => Range; text: string; block: number }> =
-      [];
-    for (const [bi, block] of blocks.entries()) {
-      const nodes = textNodes([block]);
-      // a label above its line is two words, not one run together
-      const { all, starts } = joinText(
-        nodes.map((n) => ({
-          data: n.data,
-          block: n.parentElement?.closest(TEXT_BLOCK),
-        })),
-      );
-      const spot = (at: number): [Text, number] => {
-        let i = starts.length - 1;
-        while (i > 0 && starts[i] > at) i--;
-        return [nodes[i], at - starts[i]];
-      };
-      for (const m of all.matchAll(SHOWN_WORD)) {
-        const from = m.index;
-        const to = from + m[0].length;
-        shown.push({
-          text: m[0],
-          block: bi,
-          range: () => {
-            const r = document.createRange();
-            r.setStart(...spot(from));
-            // the end falls in the node holding its last letter
-            const [node, at] = spot(to - 1);
-            r.setEnd(node, at + 1);
-            return r;
-          },
-        });
-      }
-    }
-    const made: Range[] = [];
-    const map = alignTimed(
-      p.text,
-      p.words,
-      shown.map((w) => w.text),
-    );
-    // when each block's first word is said, in ms into the clip
-    const blockStart: Array<number | undefined> = [];
-    map.forEach((k, i) => {
-      const b = shown[k]?.block;
-      if (b !== undefined) blockStart[b] ??= p.words![i][2];
-    });
-    return {
-      blockStart,
-      at: (word) => {
-        const k = map[word] ?? -1;
-        // one range per word, so the frame loop sees the same word unchanged
-        return k < 0 ? undefined : (made[k] ??= shown[k].range());
-      },
-    };
-  }
-  const words = p.times?.find((t) => t.v === now.verse)?.words;
-  if (!words?.length || now.verse === undefined) return none;
-  // the verse in the BSB as shown (the other translation's is hidden, and
-  // the reading's offsets are the BSB's)
-  const bsb = (el: HTMLElement) => {
-    const tr = el.closest<HTMLElement>("[data-tr]")?.dataset.tr;
-    return (!tr || tr === "BSB") && el.getClientRects().length > 0;
-  };
-  // found when first lit, not when marked: the quote's card may still be
-  // turning into view, and a translation switched mid-verse is followed
-  const verseNodes = () => {
-    let spans = blocks
-      .flatMap((b) => versePieces(b, now.verse!, now.run))
-      .filter(bsb);
-    // a quote of one verse has no verse marks: its passage is the verse
-    if (!spans.length)
-      spans = blocks
-        .flatMap((b) => [...b.querySelectorAll<HTMLElement>("blockquote")])
-        .filter((q) => bsb(q) && !q.querySelector("[data-v]"));
-    return textNodes(spans);
-  };
-  const made = new Map<number, Range>();
-  return {
-    at: (word) => {
-      let r = made.get(word);
-      if (!r && (r = verseWord(word))) made.set(word, r);
-      return r;
-    },
-  };
-  function verseWord(word: number) {
-    const w = words![word];
-    if (!w) return undefined;
-    const [from, to] = w;
-    const range = document.createRange();
-    let at = 0;
-    let started = false;
-    for (const n of verseNodes()) {
-      const len = n.data.length;
-      if (!started && from < at + len) {
-        range.setStart(n, from - at);
-        started = true;
-      }
-      if (started && to <= at + len) {
-        range.setEnd(n, to - at);
-        return range;
-      }
-      at += len;
-    }
-    return undefined;
-  }
 }
 
 /**
@@ -1385,51 +1269,6 @@ function cardOf(el: HTMLElement) {
   return card?.parentElement
     ? [...card.parentElement.children].indexOf(card)
     : -1;
-}
-
-/**
- * Scrolls what is being read back into the comfortable band of its scroller,
- * only when it has left it, as the reader keeps its voice in view; up and
- * down only, so a deck's track never slides. Reduced motion: no glide.
- */
-export function keepInView(
-  el: HTMLElement,
-  rect?: DOMRect,
-  /** A floating player the lines keep clear of, its caption included (the
-   * dive's pill), in place of the foot bar's fixed reserve. */
-  clearOf?: HTMLElement | null,
-) {
-  let box: HTMLElement | null = el.parentElement;
-  while (box) {
-    const y = getComputedStyle(box).overflowY;
-    if ((y === "auto" || y === "scroll") && box.scrollHeight > box.clientHeight)
-      break;
-    box = box.parentElement;
-  }
-  const frame = box?.getBoundingClientRect() ?? {
-    top: 0,
-    bottom: window.innerHeight,
-  };
-  // clear of the top controls and the foot bar
-  const top = frame.top + (box ? 24 : 96);
-  const player = clearOf
-    ? Math.min(
-        ...[clearOf, ...clearOf.querySelectorAll(".narr-band[data-shown]")].map(
-          (p) => p.getBoundingClientRect().top,
-        ),
-      ) - 16
-    : Infinity;
-  // a short screen (a phone on its side) under a tall caption leaves no
-  // room clear of the player: the foot bar's reserve stands then
-  const reserve = frame.bottom - (box ? 24 : 120);
-  const bottom = player - top >= 120 ? Math.min(reserve, player) : reserve;
-  const r = rect ?? el.getBoundingClientRect();
-  if (r.top >= top && (r.bottom <= bottom || r.height > bottom - top)) return;
-  const by = r.top - (top + (bottom - top) * 0.25);
-  const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches
-    ? "auto"
-    : "smooth";
-  (box ?? window).scrollBy({ top: by, behavior });
 }
 
 function rememberPlayOn(id: string) {

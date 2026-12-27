@@ -19,6 +19,10 @@
 // its lines come from dive-lines.mjs, its clips go to public/audio/dives/<dive>/
 // and its manifest to data/audio/narration/dive-<dive>.json.
 //
+// The questions are voiced the same way under the id questions
+// (questions-read-aloud): question-lines.mjs, public/audio/questions/ and
+// data/audio/narration/questions.json, one set for every place they are asked.
+//
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
 //   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>[,<prefix>...]]
@@ -59,6 +63,7 @@ import {
 } from "./voicing-ledger.mjs";
 import { misread, pronounced, spoken } from "./spoken.mjs";
 import { diveLines } from "./dive-lines.mjs";
+import { QUESTIONS, questionLines } from "./question-lines.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
@@ -118,6 +123,12 @@ const MODE_OFFER_TAIL =
 /** Every line the path speaks, keyed `<stop>/<part>`, `_path/<part>`, `_idea/<id>`. */
 function lines() {
   if (dive) return divesLines();
+  if (pathId === QUESTIONS)
+    return questionLines().map(({ key, text }) => ({
+      key,
+      said: spoken(text),
+      text: pronounced(spoken(text)),
+    }));
   const p = read(`content/paths/${pathId}.json`);
   const n = read(`content/paths/narration/${pathId}.json`);
   const out = [];
@@ -426,9 +437,12 @@ async function fetchBatch(name, { only, because, item, paid }) {
   const byKey = new Map(lines().map((l) => [l.key, l]));
   const m = manifest();
   const tmp = mkdtempSync(path.join(os.tmpdir(), "narrate-"));
-  const dir = dive
-    ? `public/audio/dives/${dive}`
-    : `public/audio/paths/${pathId}`;
+  const dir =
+    pathId === QUESTIONS
+      ? "public/audio/questions"
+      : dive
+        ? `public/audio/dives/${dive}`
+        : `public/audio/paths/${pathId}`;
   let saved = 0;
   const refused = [];
   try {
@@ -575,7 +589,7 @@ if (cmd === "lines" && rest.includes("--json")) {
   // follow (narration-pipeline-checks); the stop pages' own code, so run
   // apart under the server condition (a dive's player checks its own:
   // dive-narration-player)
-  if (!dive)
+  if (!dive && pathId !== QUESTIONS)
     execFileSync(
       "npx",
       [

@@ -95,6 +95,8 @@ import {
   visibleReference,
 } from "@/lib/content/site-content";
 import { questionKey } from "@/lib/progress/rules";
+import { questionVoices } from "@/lib/content/question-clips";
+import { QuestionVoicesProvider } from "@/components/progress/question-voices";
 import { eraSceneId, sceneSrc } from "@/lib/scenes";
 import { ERAS } from "@/lib/story";
 import { backdropOf } from "@/components/myrtle/art-swap";
@@ -343,6 +345,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         crumb: `Idea ${i + 1} of ${ideas.length} · Checkpoint`,
         content: (
           <IdeaCheckpoint
+            first={i === 0}
             session={session.id}
             idea={k.id}
             items={items}
@@ -934,6 +937,16 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         })),
   };
 
+  // its questions read aloud, and the earlier ones a Review may ask
+  const voices =
+    script &&
+    questionVoices(
+      [...ideas.flatMap(checkItems), ...Object.values(pool)].map((x) => ({
+        quiz: x.quiz.id,
+        id: x.question.id,
+      })),
+    );
+
   // The session's own path, for its progress (the layout hands down the main one).
   return (
     <PathProvider path={pathIndex(path.id)}>
@@ -944,33 +957,35 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         side={side}
       >
         <div>
-          <SessionSteps
-            session={session.id}
-            steps={steps}
-            narration={narration}
-            sound={sound}
-            backHref={pathHref(path.id)}
-            backLabel={path.title}
-            title={session.title}
-            when={session.when}
-            overline={
-              <>
-                <span>
-                  {side
-                    ? n > 0
-                      ? `Side stop after Step ${n}`
-                      : "Side stop"
-                    : `Step ${n} of ${total}`}
-                  <span className="max-sm:hidden">
-                    {" "}
-                    · {eraLabel(session.era)}
-                    {session.link && ` · ${linkLabel(session.link)}`}
-                  </span>{" "}
-                  · {session.minutes} min
-                </span>
-              </>
-            }
-          />
+          <QuestionVoicesProvider voices={voices}>
+            <SessionSteps
+              session={session.id}
+              steps={steps}
+              narration={narration}
+              sound={sound}
+              backHref={pathHref(path.id)}
+              backLabel={path.title}
+              title={session.title}
+              when={session.when}
+              overline={
+                <>
+                  <span>
+                    {side
+                      ? n > 0
+                        ? `Side stop after Step ${n}`
+                        : "Side stop"
+                      : `Step ${n} of ${total}`}
+                    <span className="max-sm:hidden">
+                      {" "}
+                      · {eraLabel(session.era)}
+                      {session.link && ` · ${linkLabel(session.link)}`}
+                    </span>{" "}
+                    · {session.minutes} min
+                  </span>
+                </>
+              }
+            />
+          </QuestionVoicesProvider>
         </div>
       </SessionFrame>
     </PathProvider>

@@ -68,6 +68,7 @@ import { checkNarrationRepeats } from "./narration-repeats";
 import { pathWritingIssues } from "./path-writing";
 import { checkNarrationKeys } from "./narration-keys";
 import { checkMediaTracked } from "./media-tracked";
+import { checkQuestionClips } from "./question-clips";
 import { checkPronounce } from "./pronounce";
 import { citedIds, stripCites } from "../../src/lib/content/footnotes";
 import { namedPeople } from "../../src/lib/content/named-people";
@@ -1906,6 +1907,7 @@ function main() {
     ...checkNarrationKeys(),
     ...checkPronounce(),
     ...checkMediaTracked(),
+    ...checkQuestionClips(),
   ];
   const errors = issues.filter((i) => i.level === "error");
   const warnings = issues.filter((i) => i.level === "warning");

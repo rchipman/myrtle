@@ -12,7 +12,7 @@ otherwise none is sent anywhere.
 
 Source files: `src/lib/reading-settings.ts` (the "Aa" panel),
 `src/lib/prefs.ts` (the welcome, name, pictures, marks, follow along on a
-Path stop read aloud), `src/lib/ai-art.ts`
+Path stop read aloud, questions read aloud), `src/lib/ai-art.ts`
 (the boot scripts for the pictures and nudity switches and the `PREFS_KEY`
 name), `src/lib/translation.ts` (BSB or KJV), `src/lib/theme.ts` (parchment or
 ink), `src/lib/narrator-pref.ts` (the listening voice), and

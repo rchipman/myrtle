@@ -5,7 +5,8 @@ import { useCameFrom } from "@/components/shell/came-from";
 import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CollectibleCard } from "@/components/progress/collectible-card";
-import type { QuizView } from "@/components/progress/quiz";
+import { Nudge, type QuizView } from "@/components/progress/quiz";
+import { QuestionVoicesProvider } from "@/components/progress/question-voices";
 import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { Source } from "@/lib/content/schema";
@@ -25,9 +26,20 @@ import { SourcesSheet } from "./sources-sheet";
 import { CardPagesContext } from "./card-pages";
 import { markRows } from "./footnote";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
+import { QuestionPlayer } from "./question-player";
+import { useAskable } from "@/lib/question-reader";
+import type { QuestionVoices } from "@/lib/question-voices";
+import { nextNudge, nextRight, RIGHT } from "@/lib/quiz-lines";
+import { useReadQuestions } from "@/lib/prefs";
 
 type Step = { href: string; title: string };
-type Answer = { picked: number | null; tried: number[]; solved: boolean };
+type Answer = {
+  picked: number | null;
+  tried: number[];
+  solved: boolean;
+  /** What was said to the last pick, by its place in its pool. */
+  line: number;
+};
 
 const LETTERS = "ABCDE";
 
@@ -37,8 +49,9 @@ const LETTERS = "ABCDE";
  * top, the controls at the foot; only what is inside changes. The opening
  * page, then each page of reading (a picture and a paragraph or two) slides
  * up into place; going back slides down. Then three questions, one at a time:
- * a miss offers to go back to the page that explains it, then to try again,
- * and never shows the answer. Each right answer unfurls leaves on a myrtle
+ * a miss gives a nudge, and offers to go back to the page that explains it,
+ * then to try again, and never shows the answer; read aloud from the foot bar
+ * where they are voiced (questions-read-aloud). Each right answer unfurls leaves on a myrtle
  * sprig; when all are right the card is collected and the sprig flowers.
  * An Explorer may take the card instead, after the last page or at any
  * question (Rob, 2026-12-12): an Explorer card, its diamond open until the
@@ -60,6 +73,7 @@ export function IdeaCardFlow({
   sources = [],
   sourcesPage,
   backdrops = [],
+  voices,
 }: {
   idea: string;
   book: string;
@@ -91,6 +105,8 @@ export function IdeaCardFlow({
    * across the screen behind the card on a wider screen.
    */
   backdrops?: (Backdrop | undefined)[];
+  /** The questions read aloud, where they are voiced. */
+  voices?: QuestionVoices;
 }) {
   const leaveTo = useCameFrom(leave);
   const questions = quiz?.questions ?? [];
@@ -103,7 +119,7 @@ export function IdeaCardFlow({
   // of cites, 7-12, shows all of them).
   const [row, setRow] = useState<string[] | null>(null);
   const [answers, setAnswers] = useState<Answer[]>(() =>
-    questions.map(() => ({ picked: null, tried: [], solved: false })),
+    questions.map(() => ({ picked: null, tried: [], solved: false, line: 0 })),
   );
   // Sent back to a page from a question: the question to come back to.
   const [returnTo, setReturnTo] = useState<number | null>(null);
@@ -152,7 +168,8 @@ export function IdeaCardFlow({
     setStep(to);
   };
 
-  const answer = (q: number, choice: number) => {
+  const readQuestions = useReadQuestions();
+  const answer = (q: number, choice: number, line: number) => {
     const question = questions[q];
     const ok = choice === question.answer;
     // The last right answer collects the card: this page celebrates it, so
@@ -174,6 +191,7 @@ export function IdeaCardFlow({
               picked: choice,
               tried: ok ? a.tried : [...a.tried, choice],
               solved: ok,
+              line,
             }
           : a,
       ),
@@ -403,7 +421,7 @@ export function IdeaCardFlow({
         total={Q}
         answer={answers[qi]}
         solved={solved}
-        onPick={(c) => answer(qi, c)}
+        onPick={(c, line) => answer(qi, c, line)}
         onRetry={() => retry(qi)}
         onReview={(page) => review(qi, page)}
       />
@@ -453,6 +471,17 @@ export function IdeaCardFlow({
       footer={
         <>
           {back}
+          {quiz && voices && readQuestions && (
+            <QuestionPlayer
+              root={page}
+              label={overline}
+              ask={
+                !isPage && !done
+                  ? voices.asked[`${quiz.id}/${questions[qi].id}`]?.ask
+                  : undefined
+              }
+            />
+          )}
           {forward}
         </>
       }
@@ -468,7 +497,9 @@ export function IdeaCardFlow({
             <h2 ref={heading} tabIndex={-1} className="sr-only">
               {where}
             </h2>
-            {content}
+            <QuestionVoicesProvider voices={voices}>
+              {content}
+            </QuestionVoicesProvider>
           </div>
         </CardPagesContext>
       </ReadTracker>
@@ -493,7 +524,7 @@ function QuestionPage({
   total: number;
   answer: Answer;
   solved: number;
-  onPick: (choice: number) => void;
+  onPick: (choice: number, line: number) => void;
   onRetry: () => void;
   onReview: (page: number) => void;
 }) {
@@ -514,16 +545,29 @@ function QuestionPage({
   const locked = (i: number) =>
     answer.solved || picked !== null || answer.tried.includes(i);
   const root = useRef<HTMLDivElement>(null);
-  useChoiceKeys(root, question.choices.length, (i) => {
-    if (!locked(i)) onPick(i);
+  const pickedAloud = useAskable(root, {
+    id: `${quiz.id}/${question.id}`,
+    solved: answer.solved,
+    current: true,
   });
+  const pick = (i: number) => {
+    if (locked(i)) return;
+    const ok = i === question.answer;
+    const line = ok ? nextRight() : nextNudge();
+    pickedAloud(ok, line);
+    onPick(i, line);
+  };
+  useChoiceKeys(root, question.choices.length, pick);
 
   return (
     <div ref={root} className="mx-auto max-w-[36rem] pt-2">
       <div className="flex items-start gap-4">
         <div className="min-w-0 flex-1">
           <p className="type-kicker text-ink">Check your understanding</p>
-          <p className="mt-2 font-reading text-[1.3125rem] leading-snug text-ink text-pretty">
+          <p
+            data-prompt
+            className="mt-2 font-reading text-[1.3125rem] leading-snug text-ink text-pretty"
+          >
             {question.prompt}
           </p>
         </div>
@@ -545,7 +589,7 @@ function QuestionPage({
             <button
               type="button"
               disabled={locked(i)}
-              onClick={() => onPick(i)}
+              onClick={() => pick(i)}
               className="block w-full cursor-pointer rounded-lg text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-default"
             >
               <QuizChoice label={c} letter={LETTERS[i]} state={stateOf(i)} />
@@ -561,8 +605,10 @@ function QuestionPage({
       >
         {answer.solved && (
           <div className="mt-5 border-t border-rule pt-4 font-ui">
-            <p className="text-sm font-semibold">That&apos;s right.</p>
-            <p className="mt-1 text-[0.9375rem] leading-relaxed">
+            <p data-said-line className="text-sm font-semibold">
+              {RIGHT[answer.line]}
+            </p>
+            <p data-why className="mt-1 text-base leading-relaxed">
               {question.explanation}
             </p>
             {question.refLabel && (
@@ -574,12 +620,7 @@ function QuestionPage({
         )}
         {missed && (
           <div className="mt-5 border-t border-rule pt-4 font-ui">
-            <p className="text-sm font-semibold">Not quite.</p>
-            <p className="mt-1 text-[0.9375rem] leading-relaxed">
-              {question.page
-                ? `Page ${question.page} has the answer. Have another look, then try again.`
-                : "Have another think, then try again."}
-            </p>
+            <Nudge line={answer.line} />
             <div className="mt-3 flex flex-wrap gap-2">
               {question.page && (
                 <button

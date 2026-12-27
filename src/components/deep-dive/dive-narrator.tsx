@@ -6,8 +6,10 @@
  * described full screen (NarratedPicture), and the page's text lit word by
  * word where it stands (the Path's word light: wordRanges, lightWord). The
  * parts come from diveScript (lib/content/dive-narration.ts), in the order
- * heard; after a quiz's invitation, and an interactive part's lead, the
- * narrator waits for Play. The reader's Narration settings pick what is
+ * heard; after a quiz's invitation its questions are read on this same player
+ * (questions-read-aloud, lib/question-reader), each answered before the next,
+ * and the essay goes on by itself once all are right. After an interactive
+ * part's lead, and a quiz not read, the narrator waits for Play. The reader's Narration settings pick what is
  * said, as on a Path: Pictures described, Captions, Follow along, and which
  * of a picture's views shows (AI art, artworks with nudity).
  */
@@ -21,14 +23,18 @@ import {
 } from "@/components/path/narration-caption";
 import { NarratedPicture } from "@/components/path/narrated-picture";
 import { openVoice, voice } from "@/components/path/narrator-voice";
-import {
-  keepInView,
-  lightWord,
-  unbreathed,
-  unmark,
-  wordRanges,
-} from "@/components/path/stop-narrator";
+import { unbreathed } from "@/components/path/stop-narrator";
+import { keepInView, lightWord, unmark, wordRanges } from "@/lib/follow-words";
 import type { NarrationPart } from "@/lib/content/stop-narration";
+import {
+  askNext,
+  canAsk,
+  holdQuestions,
+  quietQuestions,
+  resumeQuestions,
+  stopQuestions,
+  useQuestionReader,
+} from "@/lib/question-reader";
 import { mediaUrl } from "@/lib/media";
 import { sittingLevels } from "@/lib/sound/reader-level";
 import { kept } from "@/lib/narration-options";
@@ -53,6 +59,16 @@ const clock = (ms: number) => {
 
 const blocksOf = (at: string | undefined) =>
   at ? [...document.querySelectorAll<HTMLElement>(`[data-said="${at}"]`)] : [];
+
+/** The questions a wait stands before, where it is a quiz's. */
+function quizAt(parts: NarrationPart[], k: number) {
+  const p = parts[k];
+  if (p?.kind !== "pause" || !p.wait) return undefined;
+  const lead = parts.slice(0, k).findLast((x) => x.kind !== "pause");
+  const spot =
+    lead?.kind === "clip" ? (lead.near ?? lead.at) : (lead?.at ?? undefined);
+  return spot?.endsWith("/quiz") ? blocksOf(spot)[0] : undefined;
+}
 
 export function DiveNarrator({
   parts: script,
@@ -86,7 +102,6 @@ export function DiveNarrator({
   const [closed, setClosed] = useState("");
   const intoRef = useRef(0);
   const bar = useRef<HTMLDivElement>(null);
-  useKeepScreenOn(playing);
   // a dive left while it plays is paused, not picked up again when Next
   // shows its kept page (release-2-review-code M1)
   useLayoutEffect(() => () => setPlaying(false), []);
@@ -98,7 +113,10 @@ export function DiveNarrator({
     source: "dive",
     label,
     play: () => startNow.current(),
-    pause: () => setPlaying(false),
+    pause: () => {
+      setPlaying(false);
+      holdQuestions();
+    },
   };
   useEffect(() => {
     const p = player.current!;
@@ -107,9 +125,6 @@ export function DiveNarrator({
       unmark();
     };
   }, []);
-  useEffect(() => {
-    soundCtl.playing(player.current!, playing);
-  }, [playing]);
   const mix = soundCtl.useSound();
   const voiceLevel = soundCtl.level("voice", mix);
   // the narrator and the readers as loud as each other: on this one element
@@ -125,12 +140,30 @@ export function DiveNarrator({
         (p?.kind === "verses" ? sitting.reading(p.gainDb) : sitting.narrator),
     );
   const partLevel = levelOf(parts[part]);
+  // a quiz's questions, on this same player: after a right answer's why the
+  // next is read, and after the last the essay goes on
+  const q = useQuestionReader({
+    volume: voiceLevel * sitting.narrator,
+    bar,
+    settled: () => {
+      if (askNext(quizAt(parts, part))) return;
+      restart(part + 1);
+      setPlaying(true);
+    },
+  });
+  const speaking = playing || q.playing;
+  useKeepScreenOn(speaking);
+  useEffect(() => {
+    soundCtl.playing(player.current!, speaking);
+  }, [speaking]);
   // something else started (a quote's Listen): the sitting pauses
   const elsewhere =
     !!mix.now && !(mix.now.source === "dive" && mix.now.label === label);
   useEffect(() => {
+    if (!elsewhere) return;
     // eslint-disable-next-line react-hooks/set-state-in-effect -- following the controller, an outside store
-    if (elsewhere) setPlaying(false);
+    setPlaying(false);
+    holdQuestions();
   }, [elsewhere]);
 
   function start() {
@@ -140,6 +173,8 @@ export function DiveNarrator({
     const now = soundCtl.getSound().now;
     if (now?.playing && now.source !== "dive") soundCtl.toggle();
     soundCtl.claim(player.current!);
+    // at a quiz: the held line goes on, or the next question is read
+    if (resumeQuestions() || askNext(quizAt(parts, part))) return;
     // ended: from the top
     if (part >= parts.length) restart(0);
     // a wait: Play goes on from the part after it
@@ -154,6 +189,7 @@ export function DiveNarrator({
     startNow.current = start;
   });
   function restart(k: number) {
+    stopQuestions();
     intoRef.current = 0;
     setInto(0);
     setPart(k);
@@ -178,6 +214,9 @@ export function DiveNarrator({
       setPart((n) => n + 1);
     };
     if (p.kind === "pause" && p.wait) {
+      const quiz = quizAt(parts, part);
+      // every question already right: straight on
+      if (canAsk(quiz) && !askNext(quiz)) return onEnd();
       setPlaying(false);
       return;
     }
@@ -259,7 +298,8 @@ export function DiveNarrator({
   // what is being read stays in view: the page's block, or the block a
   // caption leads into
   const now = parts[part];
-  const heard = playing || into > 0;
+  const atQuestion = q.on || q.lines.length > 0;
+  const heard = playing || into > 0 || atQuestion;
   useEffect(() => {
     // Follow along off: the reader reads where they like
     if (!following || !playing || !now || now.kind === "pause") return;
@@ -320,17 +360,28 @@ export function DiveNarrator({
 
   // the narrator's own words in the caption band, a picture full screen
   const clip = now?.kind === "clip" && now.caption ? now : null;
-  const caption: Caption | null = clip
-    ? { id: `${part}|${take}`, text: clip.text, words: clip.words }
-    : null;
+  const caption: Caption | null =
+    q.caption ??
+    (clip
+      ? { id: `${part}|${take}`, text: clip.text, words: clip.words }
+      : null);
   const pictureOn =
     !!clip?.picture && following && closed !== `${part}|${take}` && heard;
   const captionClock = () =>
-    playing ? voice().currentTime * 1000 : intoRef.current;
+    q.lines.length
+      ? q.clock()
+      : playing
+        ? voice().currentTime * 1000
+        : intoRef.current;
 
   // Back and On go by the parts that speak
   const said = (k: number) => !!parts[k] && parts[k].kind !== "pause";
   function back() {
+    // at a quiz: its question is read again
+    if (atQuestion) {
+      quietQuestions();
+      return start();
+    }
     let k = part - 1;
     while (k >= 0 && !said(k)) k--;
     restart(into > 2000 && said(part) ? part : Math.max(0, k));
@@ -339,6 +390,8 @@ export function DiveNarrator({
     let k = part + 1;
     while (k < parts.length && !said(k)) k++;
     restart(Math.min(k, parts.length));
+    // past the quiz being read, the essay goes on
+    if (q.playing) setPlaying(true);
   }
 
   const lengths = parts.map(length);
@@ -377,16 +430,16 @@ export function DiveNarrator({
           tucked
           caption={caption}
           shown={captions && !!caption && !pictureOn && heard}
-          playing={playing}
-          moved={take}
+          playing={speaking}
+          moved={take + q.take}
           clock={captionClock}
         />
         <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-rule bg-surface-raised px-1.5 py-1 font-ui shadow-raised">
           <PlayRing
-            playing={playing}
+            playing={speaking}
             done={done}
             onPlay={start}
-            onPause={() => setPlaying(false)}
+            onPause={player.current.pause}
             onPrev={back}
             onNext={on}
             prevLabel="Back a part"

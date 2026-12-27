@@ -25,6 +25,7 @@ import {
   visibleBooks,
   visibleIdeas,
 } from "@/lib/content/site-content";
+import { questionVoices } from "@/lib/content/question-clips";
 import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPictures } from "@/lib/idea-art";
 import { backdropOf } from "@/components/myrtle/art-swap";
@@ -193,6 +194,12 @@ export default async function Page({
         opening={opening}
         pages={pages}
         quiz={quiz && quizView(quiz)}
+        voices={
+          quiz &&
+          questionVoices(
+            quiz.questions.map((q) => ({ quiz: quiz.id, id: q.id })),
+          )
+        }
         face={face && displayFace(face)}
         leave={leave}
         next={next && { href: `${open}/${next.id}`, title: next.title }}

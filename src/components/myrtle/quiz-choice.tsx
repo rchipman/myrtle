@@ -54,7 +54,7 @@ export function QuizChoice({
       <span className="w-4 text-xs font-semibold opacity-70 no-underline">
         {letter}
       </span>
-      <span className="flex-1">
+      <span className="flex-1" data-choice>
         {label}
         <span className="sr-only">{srState}</span>
       </span>
