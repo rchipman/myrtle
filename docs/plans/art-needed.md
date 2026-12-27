@@ -1259,3 +1259,106 @@ Jeremiah, Lamentations, Ezekiel, Ecclesiastes, Proverbs and Song of Songs: each 
 | song-of-songs/my-beloved-is-mine | A young couple resting in a garden among lilies. |
 | song-of-songs/love-is-strong-as-death | A seal worn on a cord over the heart. |
 | song-of-songs/love-is-strong-as-death | A vineyard on a hillside, “my own vineyard.” |
+
+## Idea deck pages with no outside picture (idea-pictures-history, 2026-12-27)
+
+Kings, Chronicles and Ezra. Wikimedia Commons was limiting us that night, so these had few searches: search again before painting. Slots with a good picture that would change a narrated path are not here; they wait in `sweep/idea-deck-pictures/held/`.
+
+| Idea | Moment wanted |
+| --- | --- |
+| 1-kings/a-kingdom-made-secure | Shimei riding a donkey toward Gath after his runaway slaves. No killing shown. |
+| 1-kings/an-understanding-heart | Solomon back in Jerusalem standing before the ark of the covenant. |
+| 1-kings/solomons-kingdom | Solomon talking with people about trees, animals, birds and fish. |
+| 1-kings/the-queen-of-sheba | A caravan of camels loaded with spices, gold and precious stones. |
+| 1-kings/solomons-heart-turns | Jeroboam escaping to Egypt by night. |
+| 1-kings/kings-after-the-split | Zimri's palace at Tirzah on fire in the distance. No people shown in the flames. |
+| 1-kings/a-still-small-voice | Wind, earthquake and fire at the mouth of a cave on Horeb. Never show God as a figure. |
+| 1-kings/a-still-small-voice | Elijah wrapping his face in his cloak at the cave's mouth. |
+| 1-kings/ahabs-last-battle | An empty chariot being washed at the pool of Samaria. No body or blood shown. |
+| 2-kings/is-there-no-god-in-israel | Messengers on the road to Ekron meeting a hairy man in a leather belt. |
+| 2-kings/is-there-no-god-in-israel | Elijah sitting on a hilltop as a captain and his fifty soldiers climb toward him. |
+| 2-kings/is-there-no-god-in-israel | A third captain kneeling before Elijah, begging for the lives of his men. |
+| 2-kings/elisha-and-the-bears | Young men jeering at Elisha on the road up to Bethel. |
+| 2-kings/a-day-of-good-news | Four men with skin disease walking into an empty enemy camp at dusk. |
+| 2-kings/a-day-of-good-news | Tents, horses and food left behind in the abandoned camp. |
+| 2-kings/a-day-of-good-news | Crowds rushing out of Samaria's gate to the camp. |
+| 2-kings/athaliah-and-joash | Guards with David's spears and shields standing around the boy king. |
+| 2-kings/elishas-last-arrows | Elisha's hands on the king's hands as he draws a bow at an open east window. |
+| 2-kings/elishas-last-arrows | The king striking the ground with the arrows three times, then stopping. |
+| 2-kings/elishas-last-arrows | Raiders hurrying a burial into Elisha's tomb. No body shown. |
+| 2-kings/assyria-comes-west | Ahaz looking at the altar in Damascus and sketching its plan. |
+| 2-kings/the-fall-of-samaria | Empty fields and towns of the north after the exile. |
+| 2-kings/sennacherib-at-the-gates | Hezekiah spreading out the Assyrian letter before the LORD in the Temple. Never show God as a figure. |
+| 2-kings/fifteen-more-years | Hezekiah showing the envoys from Babylon all his treasures. |
+| 2-kings/manasseh | An Asherah pole being set up in the Temple. No worship of a figure of God shown. |
+| 2-kings/manasseh | Amon's servants plotting in the palace. No killing shown. |
+| ezra/the-lord-stirred-cyrus | A herald reading the decree aloud in a Babylonian street. |
+| ezra/the-lord-stirred-cyrus | Families packing carts and animals for the road to Jerusalem. |
+| ezra/the-vessels-come-home | A long caravan carrying the vessels toward Jerusalem. |
+| ezra/weeping-and-shouting | The altar standing alone among ruins, smoke rising at morning. |
+| ezra/weeping-and-shouting | Young people shouting for joy while white-haired elders weep. |
+| ezra/weeping-and-shouting | A crowd whose noise carries far across the hills. |
+| ezra/letters-to-the-king | Builders laying down their tools under the watchful eyes of rivals. |
+| ezra/letters-to-the-king | A scribe writing a letter in Aramaic on a scroll. |
+| ezra/letters-to-the-king | An empty building site, the work standing still. |
+| ezra/who-authorized-you | Haggai and Zechariah speaking to the builders. |
+| ezra/who-authorized-you | Tattenai writing down the builders' names. |
+| ezra/who-authorized-you | A messenger arriving with Darius's reply. |
+| ezra/the-temple-finished | Priests dedicating the house with joy. |
+| ezra/the-temple-finished | Twelve goats brought as an offering, one for each tribe. |
+| ezra/the-temple-finished | Families eating the Passover meal together in Jerusalem. |
+| ezra/ezra-set-his-heart | Treasurers handing over silver and gold for the temple. |
+| ezra/ezra-set-his-heart | Ezra gathering the leaders of Israel to go with him. |
+| ezra/the-hand-of-our-god | Tents pitched beside a canal at Ahava. |
+| ezra/the-hand-of-our-god | The people fasting and praying for a safe journey. |
+| ezra/the-hand-of-our-god | Priests weighing out silver and gold on scales. |
+| ezra/ezras-prayer | People gathering around Ezra as he prays. |
+| ezra/the-wives-sent-away | An empty doorway, standing for the families the book does not follow. |
+| 1-chronicles/from-adam | Adam, Seth and Enosh at the head of a great family tree of all nations. |
+| 1-chronicles/from-adam | Noah's three sons and the nations spreading out from them, narrowing to Abraham, Isaac and Israel. |
+| 1-chronicles/those-who-came-back | Gatekeepers opening the temple gates at dawn. |
+| 1-chronicles/those-who-came-back | A list of names on a scroll, the posts that David and Samuel set up long before. |
+| 1-chronicles/uzzah-and-the-ark | David standing afraid at Perez-uzzah. |
+| 1-chronicles/the-levites-carry-the-ark | Heman, Asaph and Ethan sounding bronze cymbals as the ark goes up. |
+| 1-chronicles/a-house-for-david | David sitting before the LORD in prayer. |
+| 1-chronicles/satan-stood-against-israel | David ordering the count while an adversary stands against Israel. |
+| 1-chronicles/satan-stood-against-israel | Joab and his officers counting fighting men across the land. |
+| 1-chronicles/satan-stood-against-israel | The prophet Gad bringing David a choice of three punishments. |
+| 1-chronicles/a-man-of-peace | David charging Solomon before all Israel's leaders. |
+| 1-chronicles/a-man-of-peace | David handing Solomon the plans for the temple, its rooms, courts and treasuries. |
+| 1-chronicles/the-divisions | Priests drawing lots for their turns of service. |
+| 1-chronicles/the-singers | Temple musicians on duty day and night in their rooms. |
+| 1-chronicles/yours-o-lord | Leaders bringing gold, silver and precious stones for the temple. |
+| 1-chronicles/yours-o-lord | David blessing the LORD before the whole assembly. |
+| 1-chronicles/yours-o-lord | David with open hands: all things come from you. |
+| 1-chronicles/what-chronicles-leaves-out | David's armies winning battle after battle. |
+| 1-chronicles/the-prayer-of-jabez | Jabez's mother naming her son in pain. |
+| 1-chronicles/the-prayer-of-jabez | Jabez calling out to the God of Israel. |
+| 1-chronicles/the-prayer-of-jabez | A small modern book on a shop shelf beside many copies. |
+| 2-chronicles/the-cloud-fills-the-temple | Levite singers in white linen with cymbals, harps and lyres, and 120 priests with trumpets. |
+| 2-chronicles/hear-and-forgive | Locusts, drought and an enemy army: the troubles Solomon names, each followed by a prayer. |
+| 2-chronicles/hear-and-forgive | Exiles far from home turning to pray toward Jerusalem. |
+| 2-chronicles/if-my-people | Four steps shown as a path: kneeling, praying, seeking, turning. |
+| 2-chronicles/if-my-people | A modern prayer gathering with 2 Chronicles 7:14 on a banner. |
+| 2-chronicles/rehoboam-humbles-himself | Priests and Levites leaving the north to come to Jerusalem. |
+| 2-chronicles/rehoboam-humbles-himself | Shishak of Egypt’s army before Judah’s walled cities; the list of towns Shishak carved at Karnak. |
+| 2-chronicles/rehoboam-humbles-himself | Egyptian soldiers carrying away Solomon’s gold shields, replaced by bronze ones. |
+| 2-chronicles/abijah-on-mount-zemaraim | Two armies facing each other in the hill country of Ephraim. |
+| 2-chronicles/abijah-on-mount-zemaraim | A cup of salt beside a covenant scroll, the sign of a lasting promise. |
+| 2-chronicles/abijah-on-mount-zemaraim | Priests blowing trumpets as Judah’s army, surrounded, shouts to the LORD. |
+| 2-chronicles/if-you-seek-him | The prophet Azariah son of Oded meeting Asa on the road home. |
+| 2-chronicles/if-you-seek-him | Asa sending temple silver to Ben-hadad of Aram, while Hanani looks on. |
+| 2-chronicles/if-you-seek-him | The old king Asa in his sickbed with physicians around him. |
+| 2-chronicles/the-battle-is-gods | All Judah standing before the LORD with their wives and little ones. |
+| 2-chronicles/the-hidden-king | Elijah’s letter arriving at Jehoram’s court. |
+| 2-chronicles/the-hidden-king | The people dropping their gifts into a chest at the temple gate. |
+| 2-chronicles/when-he-became-powerful | Amaziah bowing to the gods of Edom he brought home. |
+| 2-chronicles/clothing-the-captives | A long line of captives from Judah marched north to Samaria. |
+| 2-chronicles/clothing-the-captives | Captives riding donkeys to Jericho, the City of Palms. |
+| 2-chronicles/clothing-the-captives | Ahaz shutting the doors of the house of the LORD. |
+| 2-chronicles/hezekiah-opens-the-doors | Runners carrying Hezekiah’s letters from Beersheba to Dan. |
+| 2-chronicles/hezekiah-opens-the-doors | Hezekiah praying for those who ate the Passover unclean. |
+| 2-chronicles/manasseh-humbles-himself | 2 Kings and 2 Chronicles open side by side. |
+| 2-chronicles/josiah-finds-the-book | Pharaoh Neco’s chariots at Megiddo. |
+| 2-chronicles/let-him-go-up | Messengers warning again and again, and being mocked. |
+| 2-chronicles/let-him-go-up | The empty land at rest, its fields gone wild. |
