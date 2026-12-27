@@ -311,6 +311,12 @@
           "certainty": "consensus",
           "sources": ["wikipedia-threshing-floor"],
           "section": "world"
+        },
+        {
+          "text": "The family lived in Moab about ten years before both sons died.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:4-5"],
+          "section": "recap"
         }
       ],
       "minutes": 12,
@@ -641,6 +647,12 @@
           "certainty": "consensus",
           "sources": ["wikipedia-mount-gerizim", "wikipedia-samaritans"],
           "section": "world"
+        },
+        {
+          "text": "Jesus was about thirty years old when he began his ministry.",
+          "certainty": "scripture",
+          "refs": ["Luke 3:23"],
+          "section": "recap"
         }
       ],
       "minutes": 10,
@@ -669,7 +681,7 @@
       "title": "I have seen the Lord",
       "era": "jesus",
       "when": "AD 30 or 33 (debated)",
-      "recap": "Some time later, Jesus goes up to Jerusalem for the Passover and is crucified just outside the city. Among those who followed him from Galilee is Mary from the town of Magdala. He had freed her from seven demons, and she and other women had supported his work out of their own means. She stands near the cross. Early on the first day of the week, while it is still dark, she goes to the tomb.",
+      "recap": "Some time later, Jesus goes up to Jerusalem for the Passover and is crucified just outside the city. Among those who followed him from Galilee is Mary from the town of Magdala. He had freed her from seven demons, and she and other women had supported his work out of their own means. She stands near the cross. “Early on the first day of the week,” while it is still dark, she goes to the tomb.",
       "world": "Magdala was a fishing town on the western shore of the Sea of Galilee. Luke names Mary Magdalene first among the women who traveled with Jesus and the Twelve. Western tradition later remembered her as a repentant prostitute, but no Gospel says so. That idea goes back to Pope Gregory the First, who in 591 joined her with the sinful woman of Luke 7, and in 1969 the Catholic calendar dropped the link. Every Gospel names her among the women who found the tomb empty.",
       "ideas": ["i-have-seen-the-lord"],
       "seeIt": {
@@ -823,6 +835,12 @@
           "sources": ["wikipedia-lydia-of-thyatira"],
           "section": "world",
           "refs": ["Acts 16:14-15"]
+        },
+        {
+          "text": "Paul first came to Philippi about AD 49 or 50, and most scholars date the crucifixion to AD 30 or 33, some sixteen to twenty years before.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-philippi", "wikipedia-crucifixion-of-jesus"],
+          "section": "recap"
         }
       ],
       "minutes": 12,

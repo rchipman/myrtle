@@ -22,6 +22,8 @@ Share of a path's ideas that also sit on another path (from content/paths, 2026-
 
 A path that has a `structure` must have a `lesson` and a `bridge.before` on every stop after the first (npm run validate fails otherwise). Backfill: the 16 other paths, one content item each, in the order of most reuse.
 
+Before the reviews: `npm run path:gaps <path>` prints each stop's verses and the text the path passes over between them, for writing the bridges, and validate warns on an echoed bridge, the Bible's words without quote marks and years nothing backs. The three review briefs are in [agents/path-reviews.md](agents/path-reviews.md).
+
 ## The Whole Story: three candidate shapes (outline only, for Rob to pick)
 
 All three carry the one thesis Rob set: one God throughout, seen fully in Jesus, with the Old Testament's hard passages named and set inside that thread. The 29 stops and 7 arcs stay.

@@ -65,6 +65,7 @@ import { checkPicture, namesOnlyLicence } from "./pictures";
 import { checkSpeech } from "./speech";
 import { checkClipTails } from "./clip-tails";
 import { checkNarrationRepeats } from "./narration-repeats";
+import { pathWritingIssues } from "./path-writing";
 import { checkNarrationKeys } from "./narration-keys";
 import { checkMediaTracked } from "./media-tracked";
 import { checkPronounce } from "./pronounce";
@@ -1411,6 +1412,12 @@ export function validate(
       }
     });
   }
+  // Echoed bridges, the Bible's words without quote marks and year spans
+  // nothing backs, before a review agent reads the path (path-writing-checks).
+  pathWritingIssues(content.paths).forEach((found, i) => {
+    for (const { path, message } of found)
+      warn(content.paths[i].file, path, message);
+  });
   // ---- journeys (Atlas routes): a published journey may only use published
   // places and people, and every stop needs a place on the map.
   for (const j of content.journeys) {
