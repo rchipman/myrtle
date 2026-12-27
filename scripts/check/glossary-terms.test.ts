@@ -1,0 +1,59 @@
+import { describe, expect, it } from "vitest";
+import {
+  checkGlossaryTerms,
+  namesIn,
+  openTerms,
+  type Verdicts,
+} from "./glossary-terms";
+
+const names = (...texts: string[]) => [
+  ...namesIn(texts.map((text) => ({ file: "a.json", text }))).keys(),
+];
+
+describe("namesIn", () => {
+  it("finds a name and leaves out what only opens the sentence", () => {
+    expect(names("In Luke the crowd listens in silence.")).toEqual(["Luke"]);
+  });
+  it("keeps a name whole and drops its possessive", () => {
+    expect(names("they read the Dead Sea Scrolls and Moses' song.")).toEqual([
+      "Dead Sea Scrolls",
+      "Moses",
+    ]);
+  });
+  it("splits an owner from what is owned", () => {
+    expect(names("they read Josephus's Antiquities aloud.")).toEqual([
+      "Josephus",
+      "Antiquities",
+    ]);
+  });
+  it("ignores a footnote mark and finds a listed lower-case word", () => {
+    expect(names("they built a ziggurat.[^Woolley-ur]")).toEqual(["ziggurat"]);
+  });
+});
+
+describe("openTerms", () => {
+  const verdicts: Verdicts = {
+    plain: { verdict: "none", reason: "titles", names: ["King", "Unused"] },
+  };
+  const open = (text: string) =>
+    openTerms(
+      namesIn([{ file: "a.json", text }]),
+      new Set(["ahab", "talmud"]),
+      verdicts,
+    );
+  it("passes a name in the glossary, and a title before one", () => {
+    expect(open("they met King Ahab and read the Talmud").open).toEqual([]);
+  });
+  it("reports a name with no entry and no verdict", () => {
+    expect(open("they read Philo aloud").open.map((f) => f.name)).toEqual([
+      "Philo",
+    ]);
+  });
+  it("reports a verdict no text uses", () => {
+    expect(open("they met King Ahab").stale).toEqual(["Unused"]);
+  });
+});
+
+it("every name in the Paths and dives has an entry or a verdict", () => {
+  expect(checkGlossaryTerms().filter((i) => i.level === "error")).toEqual([]);
+}, 60_000);

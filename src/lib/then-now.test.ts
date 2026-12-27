@@ -37,6 +37,21 @@ function marked(text: string, entries: ChipEntry[] = ENTRIES) {
 }
 
 describe("findTerms", () => {
+  it("marks a longer name that has its own entry, never a shorter one inside it", () => {
+    const entry = (id: string, term: string) => ({
+      ...ENTRIES[0],
+      id,
+      term,
+      forms: [],
+    });
+    const all = [
+      entry("@person-akiva", "Rabbi Akiva"),
+      entry("@person-tarfon", "Tarfon"),
+    ];
+    expect(marked("So Rabbi Akiva sat by Rabbi Tarfon.", all)).toBe(
+      "So [Rabbi Akiva→@person-akiva] sat by Rabbi Tarfon.",
+    );
+  });
   it("matches terms and forms on word boundaries", () => {
     expect(marked("Joseph is sold for twenty shekels of silver.")).toBe(
       "Joseph is sold for twenty [shekels→shekel] of silver.",

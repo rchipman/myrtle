@@ -186,8 +186,12 @@ function standsAlone(
   end: number,
   known: Set<string>,
 ) {
-  for (const m of text.matchAll(NOT_THIS_NAME))
-    if (m.index < end && m.index + m[0].length > start) return false;
+  for (const m of text.matchAll(NOT_THIS_NAME)) {
+    const stop = m.index + m[0].length;
+    // the longer name itself may have an entry ("Rabbi Akiva")
+    if (start <= m.index && end >= stop) continue;
+    if (m.index < end && stop > start) return false;
+  }
   const before = text.slice(0, start);
   const after = text.slice(end);
   const prev = /(\S?)\s*\*{0,2}(\p{Lu}[\p{L}’'-]*) $/u.exec(before);
