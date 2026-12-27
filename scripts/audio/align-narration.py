@@ -188,7 +188,12 @@ def heard_lead(mp3: str, text: str) -> bool:
     """Does the clip open with the lead? Timing alone can't tell: a short
     first word ("A new king") times late on its own."""
     said = opening(mp3)[:14]
-    return bool(re.search(r"warm|sayw", said)) and "warm" not in letters_of(text)[:14]
+    own = letters_of(text)[:18]
+    if re.search(r"warm|sayw", own):
+        # its own words hold it ("What did God say would...", "a swarm of
+        # bees"): only a clip that opens on the lead has it
+        return said.startswith("sayw") and not own.startswith("sayw")
+    return bool(re.search(r"warm|sayw", said))
 
 
 def clipped(mp3: str, text: str) -> bool:
