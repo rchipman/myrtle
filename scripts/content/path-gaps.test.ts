@@ -37,6 +37,22 @@ describe("pathGaps", () => {
     ).toEqual(["between Luke 16:1-18"]);
   });
 
+  it("doesn't count a cross-reference far ahead in the same book as read", () => {
+    expect(refs(["Mark 1:17-20", "Mark 10:28"], ["Mark 2:1-12"])[1]).toEqual([
+      "between Mark 1:21-45",
+    ]);
+  });
+
+  it("doesn't count an idea's cross-references in other books as read", () => {
+    expect(
+      refs(["Deut 6:4-9", "Mark 12:29-31"], ["Josh 1:1-9"], ["Mark 1:9-11"]),
+    ).toEqual([
+      [],
+      ["left Deuteronomy 6:10-25"],
+      ["left Joshua 1:10-18", "lead-up Mark 1:1-8"],
+    ]);
+  });
+
   it("says when a stop goes back over what was read, or nothing is between", () => {
     const [, again, next] = pathGaps([
       stop("a", ["Luke 15:1-10"]),

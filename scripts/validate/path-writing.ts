@@ -8,9 +8,9 @@
  * - scripture without quote marks: 10 or more words in a row that are the
  *   BSB's own, printed as if they were Myrtle's.
  * - an unbacked span of years ("Five hundred years pass"): the field needs a
- *   claim that itself names the years or a date. Another claim on the same
- *   field doesn't back it, which is how these passed the outside-the-Bible
- *   check.
+ *   claim that gives about that many years, or dates about that far apart.
+ *   Another claim on the same field doesn't back it, which is how these passed
+ *   the outside-the-Bible check.
  *
  * All are warnings: each is a prompt to look, not a verdict.
  */
@@ -78,14 +78,25 @@ export const bsbVerbatim: FindVerbatim = (wanted) => {
   const root = join(process.cwd(), "data/bible/bsb");
   for (const dir of readdirSync(root, { withFileTypes: true })) {
     if (!dir.isDirectory()) continue;
-    for (const file of readdirSync(join(root, dir.name))) {
-      const chapter = Number(file.replace(/\.json$/, ""));
-      if (!chapter) continue;
-      const text = getChapter("BSB", dir.name, chapter)
-        .verses.map((v) => v.text)
-        .join(" ");
-      for (const { run } of runs(words(text), VERBATIM_WORDS))
-        if (wanted.has(run)) found.set(run, `${dir.name} ${chapter}`);
+    const chapters = readdirSync(join(root, dir.name))
+      .map((file) => Number(file.replace(/\.json$/, "")))
+      .filter(Boolean)
+      .sort((a, b) => a - b);
+    // the last chapter's final words, so a run can cross into the next
+    let tail: string[] = [];
+    for (const chapter of chapters) {
+      const own = words(
+        getChapter("BSB", dir.name, chapter)
+          .verses.map((v) => v.text)
+          .join(" "),
+      );
+      for (const { at, run } of runs([...tail, ...own], VERBATIM_WORDS))
+        if (wanted.has(run))
+          found.set(
+            run,
+            `${dir.name} ${at < tail.length ? chapter - 1 : chapter}`,
+          );
+      tail = own.slice(-(VERBATIM_WORDS - 1));
     }
   }
   return found;
@@ -105,8 +116,90 @@ const VAGUE =
 export const yearSpans = (text: string) =>
   [...text.matchAll(YEAR_SPAN)].map((m) => m[0]).filter((s) => !VAGUE.test(s));
 
-/** A claim that says how long, or when: "years", "century", "586 BC". */
-const NAMES_TIME = /\byears?\b|\bcentur(?:y|ies)\b|\b(?:BC|AD)\b/i;
+const ONES =
+  "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split(
+    " ",
+  );
+const TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split(" ");
+
+/** The figure a run of number words ends on: "about four hundred" -> 400. */
+function figure(text: string) {
+  let n = 0;
+  for (const w of text
+    .toLowerCase()
+    .replace(/,/g, "")
+    .split(/[\s-]+/)) {
+    if (/^\d+$/.test(w)) n = Number(w);
+    else if (w === "a" || w === "an") n = 1;
+    else if (ONES.includes(w)) n += ONES.indexOf(w) + 1;
+    else if (TENS.includes(w)) n = n >= 100 ? n + tens(w) : tens(w);
+    else if (w === "hundred") n = (n || 1) * 100;
+    else if (w === "thousand") n = (n || 1) * 1000;
+    else if (w !== "and") n = 0;
+  }
+  return n;
+}
+const tens = (w: string) => (TENS.indexOf(w) + 2) * 10;
+
+/** Every length of time a claim gives: "some sixteen to twenty years" -> 20. */
+const lengths = (text: string) =>
+  [...text.matchAll(/((?:[\w,-]+\s+){1,4})years?\b/gi)]
+    .map((m) => figure(m[1].trim()))
+    .filter((n) => n > 0);
+
+/**
+ * The dates a claim gives, each as the years it could be, BC below zero:
+ * "586 BC", "6 and 4 BC", "AD 27 to 29", "the 800s BC", "the 5th century BC".
+ */
+function dates(text: string) {
+  const out: [number, number][] = [];
+  const add = (a: number, b: number, bc: boolean) =>
+    out.push(bc ? [-Math.max(a, b), -Math.min(a, b)] : [a, b]);
+  const two = "(\\d+)(?:\\s*(?:to|or|and|-|–)\\s*(\\d+))?";
+  for (const m of text.matchAll(new RegExp(`\\b${two} BC\\b`, "g")))
+    add(Number(m[1]), Number(m[2] ?? m[1]), true);
+  for (const m of text.matchAll(new RegExp(`\\bAD ${two}\\b(?!s)`, "g")))
+    add(Number(m[1]), Number(m[2] ?? m[1]), false);
+  for (const m of text.matchAll(/\b(\d*?)(\d)(0+)s( BC)?\b/g)) {
+    const from = Number(m[1] + m[2] + m[3]);
+    const wide = m[3].length > 1 ? 99 : 9;
+    add(from, from + wide, !!m[4]);
+  }
+  for (const m of text.matchAll(/\b(\d+)(?:st|nd|rd|th) century( BC)?\b/g))
+    add((Number(m[1]) - 1) * 100 + 1, Number(m[1]) * 100, !!m[2]);
+  return out;
+}
+
+/** How far a claim's figure may be from the prose's: "about" covers a fifth. */
+const LEEWAY = 0.2;
+
+/** Whether a claim gives about this many years, or dates that far apart. */
+export function backsSpan(span: string, claim: string) {
+  const n = figure(
+    span
+      .replace(/ years .*$/i, "")
+      .replace(/^(?:about|nearly|almost|over|some|more than) /i, ""),
+  );
+  const low = n * (1 - LEEWAY);
+  const high = n * (1 + LEEWAY);
+  if (lengths(claim).some((x) => x >= low && x <= high)) return true;
+  const when = dates(claim);
+  return when.some(([a1, a2], i) =>
+    when.slice(i + 1).some(([b1, b2]) => {
+      const [first, then] =
+        a1 <= b1
+          ? [
+              [a1, a2],
+              [b1, b2],
+            ]
+          : [
+              [b1, b2],
+              [a1, a2],
+            ];
+      return then[1] - first[0] >= low && then[0] - first[1] <= high;
+    }),
+  );
+}
 
 /** One path's echoes and year spans, and its prose for the Bible check. */
 function readPath(p: WritingPath) {
@@ -138,11 +231,13 @@ function readPath(p: WritingPath) {
       if (!text) continue;
       texts.push({ path: `${at}.${field}`, text });
       const claims = (s.claims ?? []).filter((c) => c.section === section);
-      const spans = yearSpans(text);
-      if (spans.length > 0 && !claims.some((c) => NAMES_TIME.test(c.text)))
+      const spans = yearSpans(text).filter(
+        (span) => !claims.some((c) => backsSpan(span, c.text)),
+      );
+      if (spans.length > 0)
         out.push({
           path: `${at}.${field}`,
-          message: `a span of years nothing backs (${spans.map((x) => `“${x}”`).join(", ")}): add a claim that names the years, section "${section}"`,
+          message: `a span of years nothing backs (${spans.map((x) => `“${x}”`).join(", ")}): add a claim that gives about that many years, or dates that far apart, section "${section}"`,
         });
     }
     if (!before) continue;

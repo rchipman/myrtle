@@ -11,6 +11,9 @@
  * rest of the chapter the path leaves, and the lead-up to where it lands (from
  * the start of the chapter before, in a book the path hasn't read). A stop
  * that starts before where the path has already read has no gap; it says so.
+ * An idea reads its first ref and the refs that carry on from it, in the same
+ * chapter or the next. A ref further off or in another book is a
+ * cross-reference: listed, never counted as read.
  * Side stops are left out: they hang off the road, not in it.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -24,23 +27,34 @@ import {
 } from "../../src/lib/bible/reference";
 import { getChapter } from "../../src/lib/bible/text-core";
 
-export type GapIdea = { id: string; verses?: string[]; whereToRead: string[] };
+export type GapIdea = { id: string; verses?: string[]; whereToRead?: string[] };
 export type GapStop = { id: string; ideas: GapIdea[] };
 /** A run of verses the path passes over. */
 export type Gap = { ref: string; verses: { key: string; text: string }[] };
 
 /** The refs a stop's ideas read, in the ideas' order. */
 export const ideaRefs = (k: GapIdea) =>
-  k.verses?.length ? k.verses : k.whereToRead.slice(0, 1);
+  k.verses?.length ? k.verses : (k.whereToRead ?? []).slice(0, 1);
 
 const before = (a: VerseId, b: VerseId) =>
   a.chapter - b.chapter || a.verse - b.verse;
 
-/** Every verse a stop reads. */
+/** Every verse a stop reads: each idea's passage, without cross-references. */
 const stopVerses = (stop: GapStop) =>
-  stop.ideas.flatMap(ideaRefs).flatMap((r) => {
-    if (!parseRef(r)) throw new Error(`${stop.id}: can't read "${r}"`);
-    return expandRef(r);
+  stop.ideas.flatMap((k) => {
+    const read: VerseId[] = [];
+    for (const r of ideaRefs(k)) {
+      if (!parseRef(r)) throw new Error(`${stop.id}: can't read "${r}"`);
+      const verses = expandRef(r);
+      const last = read[read.length - 1];
+      if (
+        !last ||
+        (verses[0].book === last.book &&
+          Math.abs(verses[0].chapter - last.chapter) <= 1)
+      )
+        read.push(...verses);
+    }
+    return read;
   });
 
 /** The verses after `from` and before `to`, in one book; null if none. */
@@ -112,8 +126,8 @@ export function pathGaps(stops: GapStop[]) {
 
 function readIdeas() {
   const out = new Map<string, GapIdea>();
-  const roots = readdirSync("content/books").map((b) =>
-    join("content/books", b, "ideas"),
+  const roots = ["content/books", "content/beyond"].flatMap((root) =>
+    readdirSync(root).map((b) => join(root, b, "ideas")),
   );
   for (const dir of roots.filter((d) => existsSync(d)))
     for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {

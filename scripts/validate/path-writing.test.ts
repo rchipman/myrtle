@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  backsSpan,
   bsbVerbatim,
   pathWritingIssues,
   sharedRun,
@@ -123,11 +124,63 @@ describe("year spans", () => {
     expect(at([claim("The temple fell about 586 BC.", "when")])).toEqual([
       "sessions.0.recap",
     ]);
-    expect(at([claim("The temple fell about 586 BC.")])).toEqual([]);
+    expect(at([claim("The temple fell about 586 BC.")])).toEqual([
+      "sessions.0.recap",
+    ]);
+    expect(
+      at([claim("The temple fell in 586 BC, Jesus was born by 4 BC.")]),
+    ).toEqual([]);
     expect(
       issues({
         sessions: [stop("a", { bridge: { before: recap } })],
       }).map((i) => i.path),
     ).toEqual(["sessions.0.bridge.before"]);
+  });
+
+  it("needs the claim's years or dates to fit the span", () => {
+    const fits = [
+      [
+        "Five hundred years pass",
+        "Jerusalem fell in 586 BC; Jesus was born between 6 and 4 BC.",
+      ],
+      [
+        "About 70 years later",
+        "It split about 931 BC, and Ahab ruled in the mid 800s BC.",
+      ],
+      ["twenty years after", "It was some sixteen to twenty years before."],
+      ["Four hundred years pass", "Exodus gives 430 years for the stay."],
+      [
+        "thirteen years after",
+        "The LORD next appeared to him thirteen years later.",
+      ],
+      [
+        "A hundred years on",
+        "The kingdom divided about 931 BC; Athaliah ruled 841 to 835 BC.",
+      ],
+      [
+        "About thirty years pass",
+        "He died in AD 64 or 65, and it is dated to about AD 95.",
+      ],
+    ];
+    const misses = [
+      // whole-story's to-rome: two years held is not ten years passing
+      ["About ten years pass", "Paul is held two years at Caesarea."],
+      ["A hundred years on", "Joash stayed hidden six years."],
+      [
+        "About thirty years pass",
+        "Roman forces destroyed the temple in AD 70.",
+      ],
+    ];
+    for (const [span, claim] of fits)
+      expect([claim, backsSpan(span, claim)]).toEqual([claim, true]);
+    for (const [span, claim] of misses)
+      expect([claim, backsSpan(span, claim)]).toEqual([claim, false]);
+  });
+});
+
+describe("bsbVerbatim", () => {
+  it("finds a passage that crosses from one chapter into the next", () => {
+    const run = "was morning the sixth day thus the heavens and the";
+    expect(bsbVerbatim(new Set([run])).get(run)).toBe("Gen 1");
   });
 });
