@@ -30,7 +30,7 @@
 //   (--for names the status item the run is for; --why says why clips with
 //   unchanged words are voiced again. Each fetch adds its line to
 //   data/audio/voicing-ledger.jsonl: npm run audio:ledger)
-//   then: <venv>/bin/python -I scripts/audio/align-narration.py <path>
+//   then: node ~/Dev/studio/kit/heavy.mjs run myrtle align-narration -- <venv>/bin/python -I scripts/audio/align-narration.py <path>
 //   (trims the spoken lead off each clip and times every word)
 //
 // Output: public/audio/paths/<path>/<key>.mp3 and the manifest

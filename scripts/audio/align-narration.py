@@ -3,7 +3,10 @@ Times every word of a path's narration clips (narration-reads-prompt), so a
 Path stop read aloud can light each word as it is heard (narration-captions,
 path-narration-follow-along).
 
-  <venv>/bin/python -I scripts/audio/align-narration.py <path> [--only k1,k2] [--check] [--mps]
+  node ~/Dev/studio/kit/heavy.mjs run myrtle align-narration -- \\
+    <venv>/bin/python -I scripts/audio/align-narration.py <path> [--only k1,k2] [--check] [--mps]
+
+Always through heavy.mjs: it loads torch (about 3 GB), one at a time on the Mac.
 
 --only times just those clips and keeps the rest of the timings file.
 --trim-at k=ms[,k=ms] cuts those clips at ms (where the words begin, after
