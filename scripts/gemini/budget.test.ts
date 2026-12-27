@@ -36,11 +36,19 @@ describe("Gemini prices", () => {
       promptTokenCount: 1000,
       candidatesTokenCount: 1220,
       thoughtsTokenCount: 100,
-      candidatesTokensDetails: [{ modality: "IMAGE", tokenCount: 1120 }],
+      candidatesTokensDetails: [
+        { modality: "TEXT", tokenCount: 100 },
+        { modality: "IMAGE", tokenCount: 1120 },
+      ],
     };
     expect(
       pictureCost({ model: IMAGE, service: "batch", usage, when: DAY }),
     ).toBeCloseTo((1000 * 0.5 + 200 * 3 + 1120 * 60) / 1e6, 8);
+    // with no split it is all counted as picture
+    const bare = { candidatesTokenCount: 1120, candidatesTokensDetails: [] };
+    expect(
+      pictureCost({ model: IMAGE, service: "batch", usage: bare, when: DAY }),
+    ).toBeCloseTo(0.0672, 8);
   });
 });
 
@@ -78,12 +86,14 @@ describe("what the budget has paid for", () => {
       { date: DAY, batch: "batches/c", lines: {}, usd: 1 },
       { date: DAY, batch: "batches/d", lines: {}, usd: 1 },
       { date: DAY, batch: "batches/d", failed: "JOB_STATE_FAILED" },
+      { date: DAY, batch: "batches/e", lines: {}, usd: 0.5 },
+      { date: DAY, batch: "batches/e", failed: "JOB_STATE_EXPIRED" },
     ];
     expect(tally({ spend, sent, ledgers })).toEqual({
       spent: 6,
-      waiting: 1,
-      left: 43,
-      voice: 5,
+      waiting: 1.5,
+      left: 42.5,
+      voice: 5.5,
       pictures: 2,
     });
   });
@@ -129,7 +139,7 @@ describe("the scripts that pay Gemini", () => {
         { id: "a", name: "Eli", say: "EE-lye", line: "Eli sat down." },
       ]),
     );
-    const usage = `{ promptTokenCount: 200, candidatesTokenCount: 1120 }`;
+    const usage = `{ promptTokenCount: 200, candidatesTokenCount: Number(process.env.FAKE_TOKENS ?? 1120) }`;
     const answer = `{ candidates: [{ content: { parts: [{ inlineData: { data: "aGk=" } }] } }], usageMetadata: ${usage} }`;
     writeFileSync(
       path.join(dir, "fake-fetch.mjs"),
@@ -249,6 +259,23 @@ describe("the scripts that pay Gemini", () => {
     expect(r.status).not.toBe(0);
     const spend = jsonl(path.join(data, "gemini-spend.jsonl"));
     expect(tally({ spend }).left).toBe(BUDGET.usd);
+  });
+
+  it("one a gateway timed out on stays counted", () => {
+    script(...RUNS[0], { FAKE_STATUS: "504" });
+    const spend = jsonl(path.join(data, "gemini-spend.jsonl"));
+    expect(tally({ spend }).waiting).toBeGreaterThan(0.13);
+  });
+
+  it("stops part way when a picture cost more than was thought", () => {
+    spentAlready(BUDGET.usd - 0.15);
+    const r = script("scripts/art/generate.mjs", ["wax-seal-gold", "2"], {
+      FAKE_TOKENS: "2000",
+    });
+    expect(r.text).toContain("Stopped: $0.03 is left");
+    expect(calls()).toHaveLength(1);
+    const lines = jsonl(path.join(dir, "data/art/picture-ledger.jsonl"));
+    expect(lines[0]).toMatchObject({ asked: 1, usd: 0.1201 });
   });
 
   it("sends nothing while another run is sending", () => {

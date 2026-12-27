@@ -87,14 +87,12 @@ export function pictureCost({ model, service, usage, when }) {
   if (usage?.candidatesTokenCount == null) return null;
   const p = priceOf(model, service, when);
   const out = usage.candidatesTokenCount;
-  const split = usage.candidatesTokensDetails;
-  // with no split, all of it is counted as picture, the dearer kind
-  const image = split
-    ? split
-        .filter((d) => d.modality === "IMAGE")
-        .reduce((a, d) => a + (d.tokenCount ?? 0), 0)
-    : out;
-  const text = Math.max(0, out - image) + (usage.thoughtsTokenCount ?? 0);
+  // whatever Gemini doesn't say was words is counted as picture, the dearer
+  const words = (usage.candidatesTokensDetails ?? [])
+    .filter((d) => d.modality === "TEXT")
+    .reduce((a, d) => a + (d.tokenCount ?? 0), 0);
+  const image = Math.max(0, out - words);
+  const text = words + (usage.thoughtsTokenCount ?? 0);
   return (
     ((usage.promptTokenCount ?? 0) * p.in + text * p.text + image * p.image) /
     1e6

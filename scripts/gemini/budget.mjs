@@ -94,7 +94,10 @@ export function tally(
     if (l.paid != null && !run.settled)
       Object.assign(run, { usd: l.paid, settled: true });
   }
-  const failed = new Set(sent.filter((l) => l.failed).map((l) => l.batch));
+  // one cancelled or expired may have been paid for in part: it counts
+  const failed = new Set(
+    sent.filter((l) => /FAILED/.test(l.failed ?? "")).map((l) => l.batch),
+  );
   for (const l of sent)
     if (l.lines && !failed.has(l.batch) && !byRef.has(l.batch))
       add(
@@ -224,6 +227,12 @@ export function openRun({
         throw new Error(
           `${what}: a request of ${money(cost)} is more than is left of the run's estimate, ${money(unsent)}`,
         );
+      // an earlier request of this run may have cost more than its estimate
+      const { left } = tally();
+      if (cost > left && !ok)
+        throw new Error(
+          `Stopped: ${money(left)} is left of Myrtle's Gemini budget, and the next request is about ${money(cost)}`,
+        );
       unsent -= cost;
       const id = randomUUID();
       const date = new Date().toISOString();
@@ -247,7 +256,9 @@ export function openRun({
         body: JSON.stringify(body),
       });
       if (!res.ok) {
-        settle(id, 0);
+        // refused outright, so not paid for; after a server or gateway error
+        // Google may still have taken it, and it stays counted
+        if (res.status < 500 && res.status !== 408) settle(id, 0);
         throw new Error(
           `HTTP ${res.status}: ${(await res.text()).slice(0, 600)}`,
         );
