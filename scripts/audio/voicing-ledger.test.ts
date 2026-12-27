@@ -4,6 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   LEDGER,
+  NOT_PROCESSED,
   USD_PER_SEC,
   appendSent,
   manifestDiff,
@@ -207,7 +208,22 @@ describe("voicing ledger", () => {
     const t = totals(lines);
     const spent = lines.reduce((a, l) => a + l.usd, 0);
     expect(t.all.spentUsd).toBeCloseTo(spent, 1);
-    expect(t.all.saved).toBe(lines.reduce((a, l) => a + l.saved, 0));
+    // saved by its run, or refused there and saved by a re-cut of its batch
+    const refused = new Set(
+      lines.flatMap((l) =>
+        l.refused.map((r: { key: string }) => `${l.batches?.[0]} ${r.key}`),
+      ),
+    );
+    const recovered = new Set(
+      lines.flatMap((l) =>
+        Object.keys(l.recut ?? {})
+          .map((k) => `${l.batches?.[0]} ${k}`)
+          .filter((k) => refused.has(k)),
+      ),
+    );
+    expect(t.all.saved).toBe(
+      lines.reduce((a, l) => a + l.saved, 0) + recovered.size,
+    );
     for (const l of lines) expect(Object.keys(l.kept).length).toBe(l.saved);
   });
 
@@ -236,5 +252,26 @@ describe("voicing ledger", () => {
     // by its words too: an edited line has another hash and may be sent
     expect([...waiting("p", readSent(f), ledger)]).toEqual(["a h1", "d h5"]);
     rmSync(dir, { recursive: true, force: true });
+  });
+
+  it("lets go of a line a second fetch of its batch refused, at no cost", () => {
+    const sent = [
+      { path: "p", batch: "batches/1", lines: { a: "h1", b: "h2" } },
+    ];
+    const first = run("i", {
+      batches: ["batches/1"],
+      asked: 2,
+      clips: [
+        { key: "a", sec: 10, keptSec: null, refused: NOT_PROCESSED },
+        { key: "b", sec: 10, keptSec: null, refused: NOT_PROCESSED },
+      ],
+    });
+    const again = run("i", {
+      batches: ["batches/1"],
+      refusedAgain: [{ key: "a", why: "too long" }],
+    });
+    expect([...waiting("p", sent, [first])]).toEqual(["a h1", "b h2"]);
+    expect([...waiting("p", sent, [first, again])]).toEqual(["b h2"]);
+    expect(totals([first, again]).all).toEqual(totals([first]).all);
   });
 });

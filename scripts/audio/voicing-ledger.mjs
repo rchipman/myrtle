@@ -90,6 +90,7 @@ export function waiting(pathId, sent = readSent(), ledger = readLedger()) {
         ...(l.refused ?? [])
           .filter((r) => r.why !== NOT_PROCESSED)
           .map((r) => r.key),
+        ...(l.refusedAgain ?? []).map((r) => r.key),
         ...(l.noAudio ?? []),
       ].flatMap((k) => (l.batches ?? []).map((b) => `${b} ${k}`)),
     ),
@@ -112,6 +113,8 @@ export function waiting(pathId, sent = readSent(), ledger = readLedger()) {
  * clip it saved over: { key, sec, why }. `recut` is each clip a fetch of a
  * batch already in the ledger saved again, paid for by that batch's line:
  * { key, keptSec, hash, wasSec (the published clip it saved over, if another) }.
+ * `refusedAgain` is each clip such a fetch refused ({ key, why }): counted and
+ * paid for already, so it only settles the line (`waiting`).
  */
 export function runLine({
   date = new Date().toISOString(),
@@ -124,6 +127,7 @@ export function runLine({
   clips,
   replaced = [],
   recut = [],
+  refusedAgain = [],
   inTokens = null,
   source,
 }) {
@@ -172,6 +176,7 @@ export function runLine({
         ]),
       ),
     }),
+    ...(refusedAgain.length && { refusedAgain }),
     source,
   };
 }
@@ -235,7 +240,7 @@ export function totals(lines, live = () => null) {
     ];
     for (const g of groups) {
       // a re-cut alone is not a run: nothing was voiced
-      if (l.returned || !l.recut) g.runs++;
+      if (l.returned || !(l.recut || l.refusedAgain)) g.runs++;
       g.clips += l.returned;
       g.saved += l.saved;
       g.refused += l.refused.length;

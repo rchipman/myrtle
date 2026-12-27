@@ -302,23 +302,17 @@ const headers = { "Content-Type": "application/json", "x-goog-api-key": key };
 
 /**
  * One submit a path at a time: two at once would pick the same lines and pay
- * for both. The lock holds the pid, so one a crash left behind is taken over.
+ * for both. A lock a crash left behind is removed by hand: taking it over
+ * here would let two submits take it at once.
  */
 function lockSubmit() {
   const file = path.join(os.tmpdir(), `myrtle-voicing-${pathId}.lock`);
   try {
     writeFileSync(file, String(process.pid), { flag: "wx" });
   } catch {
-    const pid = Number(readFileSync(file, "utf8"));
-    let alive = true;
-    try {
-      process.kill(pid, 0);
-    } catch {
-      alive = false;
-    }
-    if (alive || !pid)
-      throw new Error(`another submit of ${pathId} is running (${file})`);
-    writeFileSync(file, String(process.pid));
+    throw new Error(
+      `another submit of ${pathId} is running, or one crashed. If process ${readFileSync(file, "utf8")} is gone, delete ${file} and run this again`,
+    );
   }
   process.on("exit", () => rmSync(file, { force: true }));
 }
@@ -497,6 +491,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
       );
   const replaced = [];
   const recut = [];
+  const refusedAgain = [];
   const byKey = new Map(lines().map((l) => [l.key, l]));
   const m = manifest();
   const tmp = mkdtempSync(path.join(os.tmpdir(), "narrate-"));
@@ -558,6 +553,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
         console.error(`${k}: refused, ${why}`);
         refused.push(k);
         clip.refused = why;
+        if (paid) refusedAgain.push({ key: k, why });
         continue;
       }
       const h = sent.hash ?? hash(text);
@@ -591,7 +587,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
     // later one stopped the fetch (the ledger first: a paid batch is never
     // lost to a manifest that can't be written)
     try {
-      if (clips.length || recut.length) {
+      if (clips.length || recut.length || refusedAgain.length) {
         const line = appendRun(
           runLine({
             item,
@@ -603,6 +599,7 @@ async function fetchBatch(name, { only, because, item, paid }) {
             clips,
             replaced,
             recut,
+            refusedAgain,
             inTokens: paid ? null : all.reduce((a, x) => a + x.inTokens, 0),
             source: "narrate.mjs",
           }),

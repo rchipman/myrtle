@@ -3,7 +3,7 @@ Times every word of a path's narration clips (narration-reads-prompt), so a
 Path stop read aloud can light each word as it is heard (narration-captions,
 path-narration-follow-along).
 
-  <venv>/bin/python -I scripts/audio/align-narration.py <path> [--only k1,k2] [--check]
+  <venv>/bin/python -I scripts/audio/align-narration.py <path> [--only k1,k2] [--check] [--mps]
 
 --only times just those clips and keeps the rest of the timings file.
 --trim-at k=ms[,k=ms] cuts those clips at ms (where the words begin, after
@@ -18,6 +18,8 @@ direction narrate.mjs sends ("Say warmly:"; this TTS model speaks any
 direction, and Rob heard the old style note read out, 2026-12-20). Such a
 clip is trimmed just before its first word, faded in again, and timed
 again, and it is named in the output. Run it after every fetch.
+
+--mps runs the model on a Mac's GPU, for a run of hundreds of clips.
 
 --check prints what the item's Done when asks for and exits 1 on a miss:
 the fit of clip length against words (its fixed overhead), clips that still
@@ -65,7 +67,25 @@ def spoken(w: str) -> str:
 
 
 bundle = torchaudio.pipelines.MMS_FA
-model = bundle.get_model(with_star=True)
+GPU = "--mps" in sys.argv
+
+
+def on_device(net):
+    """The model, on the GPU with --mps; its answer always comes back on the
+    CPU, where the aligning is done."""
+    if not GPU:
+        return net
+    net = net.to("mps")
+
+    def run(w):
+        out = net(w.to("mps"))[0].cpu()
+        torch.mps.empty_cache()
+        return out, None
+
+    return run
+
+
+model = on_device(bundle.get_model(with_star=True))
 dictionary = bundle.get_dict(star="*")
 
 
@@ -125,7 +145,7 @@ def opening(mp3: str) -> str:
     (no wildcard, greedy): "saywarmlybacktotheroad..." for a clip that still
     has its lead, "backtotheroad..." for a clean one."""
     global plain
-    plain = plain or (bundle.get_model(with_star=False), bundle.get_dict())
+    plain = plain or (on_device(bundle.get_model(with_star=False)), bundle.get_dict())
     m, d = plain
     letters = {i: c for c, i in d.items()}
     w = load(mp3)[:, : bundle.sample_rate * 3]
@@ -278,7 +298,11 @@ def main():
         ms = duration_ms(mp3)
         if v["ms"] != ms:
             v["ms"], changed = ms, True
-        out[k] = align(mp3, v["text"])
+        # the aligner can put the last word's end in the silent pad
+        end = ms - PAD_MS
+        out[k] = [
+            [a, b, min(s, end), min(e, end)] for a, b, s, e in align(mp3, v["text"])
+        ]
         if heard_lead(mp3, v["text"]):
             still.append(k)
         if i % 50 == 0:
