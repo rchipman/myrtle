@@ -217,3 +217,54 @@ test("the switch turns them off, on a stop's first question", async ({
   await page.waitForTimeout(6000);
   expect((await said(page)).filter((f) => /-ask/.test(f))).toEqual([]);
 });
+
+/** The first question at a stop, being read. */
+async function atFirst(page: Page) {
+  await chooseMode(page, "scholar");
+  await listen(page);
+  await page.goto("/path/jonah-runs#check-1");
+  await page.waitForLoadState("networkidle");
+  await ring(page, "Play").click();
+  return asked(page);
+}
+
+test("the switch turned off stops the question being read", async ({
+  page,
+}) => {
+  await atFirst(page);
+  await page.getByRole("switch", { name: "Read the questions" }).click();
+  await waits(page);
+  const heard = await said(page);
+  await page.waitForTimeout(2500);
+  expect(await said(page)).toEqual(heard);
+});
+
+test("an answer after Pause all is not read", async ({ page }) => {
+  const { q, choice } = await atFirst(page);
+  await waits(page);
+  await page.locator('button[popovertarget="stop-sound"]:visible').click();
+  await page.getByRole("button", { name: "Pause all" }).click();
+  await page.keyboard.press("Escape");
+  const heard = await said(page);
+  await choice(wrongOf(q)).click();
+  await expect(page.getByText("Not quite.")).toBeVisible();
+  await page.waitForTimeout(1500);
+  expect(await said(page)).toEqual(heard);
+});
+
+test("a miss at once is not talked over by the question", async ({ page }) => {
+  await atFirst(page);
+  await right(page);
+  await waits(page);
+  await page.keyboard.press("ArrowRight");
+  // the second question's wrong choice, before its reading begins
+  const prompt = (await page
+    .locator("[data-prompt]:visible")
+    .first()
+    .textContent())!.trim();
+  const { quiz, q } = all.find((x) => x.q.prompt === prompt)!;
+  await page.keyboard.press(String(wrongOf(q) + 1));
+  await expect.poll(() => last(page)).toMatch(/nudge-\d+\.mp3/);
+  await page.waitForTimeout(2000);
+  expect(await said(page)).not.toContain(`${quiz}--${q.id}-ask.mp3`);
+});

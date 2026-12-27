@@ -25,8 +25,9 @@ import { voice } from "@/components/path/narrator-voice";
 import { keepInView, lightWord, wordRanges } from "@/lib/follow-words";
 import { mediaUrl } from "@/lib/media";
 import { litAt } from "@/lib/path-follow";
-import { getPrefs, useFollowAlong } from "@/lib/prefs";
+import { getPrefs, useFollowAlong, useReadQuestions } from "@/lib/prefs";
 import type { Clip, QuestionVoices } from "@/lib/question-voices";
+import { getSound } from "@/lib/sound/controller";
 
 /** One line said: where its words stand on the page, or a caption. */
 export type QuestionLine = {
@@ -38,6 +39,8 @@ export type QuestionLine = {
 type Askable = {
   el: HTMLElement;
   solved: boolean;
+  /** Read or picked already: it is not read again on its own. */
+  begun: boolean;
   ask: () => QuestionLine[];
   why: () => QuestionLine[];
 };
@@ -63,6 +66,11 @@ const subscribe = (f: () => void) => {
   subs.add(f);
   return () => void subs.delete(f);
 };
+
+/** Whether it may speak without a press of Play: on, the switch on, and no
+ * Pause all (which stops what plays, not a reader waiting for a pick). */
+const mayAnswer = () =>
+  state.on && getPrefs().readQuestions && !getSound().held;
 
 const asked = new Set<Askable>();
 /** Whose lines these are, so a card that goes takes its words with it. */
@@ -123,6 +131,7 @@ function play() {
 function say(from: Askable, lines: QuestionLine[], then?: () => void) {
   halt();
   into = 0;
+  from.begun = true;
   speaker = from;
   after = then;
   set({ playing: lines.length > 0, lines, at: 0, take: state.take + 1 });
@@ -238,6 +247,7 @@ export function useAskable(
     const card: Askable = {
       el,
       solved: false,
+      begun: false,
       ask: () => [
         ...(lead ? [{ clip: lead }] : []),
         {
@@ -256,8 +266,7 @@ export function useAskable(
       current === undefined
         ? 0
         : window.setTimeout(() => {
-            if (state.on && !card.solved && getPrefs().readQuestions)
-              say(card, card.ask());
+            if (mayAnswer() && !card.begun) say(card, card.ask());
           }, 400);
     return () => {
       window.clearTimeout(t);
@@ -275,8 +284,9 @@ export function useAskable(
     const clips = voices?.asked[id];
     if (!card || !clips) return;
     card.solved = right;
+    card.begun = true;
     // the reading stops as a choice is picked, whichever it is
-    if (!state.on || !getPrefs().readQuestions) {
+    if (!mayAnswer()) {
       if (speaker === card) quietQuestions();
       return;
     }
@@ -312,6 +322,11 @@ export function useQuestionReader({
 }) {
   const s = useQuestionState();
   const following = useFollowAlong();
+  // the switch turned off: what is being said stops, and nothing is kept
+  const wanted = useReadQuestions();
+  useEffect(() => {
+    if (!wanted) stopQuestions();
+  }, [wanted]);
   const line = s.lines[s.at];
   useEffect(() => {
     level = Math.min(1, volume);
