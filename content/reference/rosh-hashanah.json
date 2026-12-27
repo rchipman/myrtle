@@ -1,0 +1,38 @@
+{
+  "id": "rosh-hashanah",
+  "kind": "custom",
+  "placeholder": "artifact",
+  "term": "Rosh Hashanah",
+  "forms": [],
+  "summary": "The Jewish New Year, kept in early autumn with the sounding of the shofar. The Bible calls it a day of trumpet blasts.",
+  "body": [
+    "Rosh Hashanah means “head of the year.” It begins on the first day of Tishrei, usually in September, and most Jews keep it for two days, though many Reform congregations keep one. It opens the ten days that lead to Yom Kippur.",
+    "The Bible gives the day but not this name. Leviticus sets a rest day on the first of the seventh month, “a sacred assembly announced by trumpet blasts” (Leviticus 23:24; Numbers 29:1). It does not call it a new year. That is first explained in the Mishnah, written down about the year 200, which also says that all people pass before God on this day to be judged.",
+    "Today the shofar, a ram’s horn, is blown in the synagogue as a call to wake up and turn back to God. The birth of Isaac is read on the first day and the binding of Isaac on the second. The day is also called the Day of Remembrance."
+  ],
+  "refs": ["Lev 23:24-25", "Num 29:1"],
+  "claims": [
+    {
+      "text": "On the first day of the seventh month Israel was to rest and hold a sacred assembly, with trumpet blasts.",
+      "certainty": "scripture",
+      "refs": ["Lev 23:24-25", "Num 29:1"]
+    },
+    {
+      "text": "Leviticus and Numbers do not describe the day as a new year. Its place as a Jewish New Year first appears in rabbinic writings.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rosh-hashanah", "mishnah-rosh-hashanah-1"]
+    },
+    {
+      "text": "All people pass before God for judgement on Rosh Hashanah.",
+      "certainty": "tradition",
+      "sources": ["mishnah-rosh-hashanah-1", "talmud-rosh-hashanah-16b"]
+    },
+    {
+      "text": "Rosh Hashanah is kept with the shofar and prayer, for two days in most communities. The birth of Isaac is read on the first day and the binding of Isaac on the second.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rosh-hashanah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

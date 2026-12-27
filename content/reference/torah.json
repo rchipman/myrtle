@@ -1,0 +1,116 @@
+{
+  "id": "torah",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Torah",
+  "forms": ["Pentateuch"],
+  "summary": "The first five books of the Bible, Genesis to Deuteronomy. The Hebrew word means teaching or instruction.",
+  "body": [
+    "The Torah is the first five books of the Bible: Genesis, Exodus, Leviticus, Numbers and Deuteronomy. English Bibles often translate the word as “the Law,” but the Hebrew means teaching or instruction. It holds stories as well as commands.",
+    "Jews also use the word more widely. It can mean the whole Hebrew Bible, or all Jewish teaching, including the oral Torah that rabbinic Jews believe God gave to Moses along with the written one.",
+    "Christians read the same five books at the start of the Old Testament. Muslims believe that God gave Moses a scripture called the Tawrat, the Arabic word for Torah."
+  ],
+  "refs": ["Exod 24:12", "Deut 31:9", "Josh 1:8", "Neh 8:1-8", "Matt 5:17-18"],
+  "claims": [
+    {
+      "text": "The Torah is the first five books of the Hebrew Bible, and the word means teaching or instruction.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-torah"]
+    },
+    {
+      "text": "Ezra read the Book of the Law of Moses aloud to the people in Jerusalem, and it was explained so they could understand.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:1-8"]
+    },
+    {
+      "text": "Jesus said that he had not come to abolish the Law or the Prophets, but to fulfill them.",
+      "certainty": "scripture",
+      "refs": ["Matt 5:17-18"]
+    },
+    {
+      "text": "Who wrote the Torah?",
+      "certainty": "debated",
+      "refs": ["Deut 31:9", "Deut 31:24-26"],
+      "sources": ["wikipedia-torah"],
+      "positions": [
+        {
+          "label": "Moses",
+          "text": "Jewish and Christian tradition holds that Moses wrote it as God gave it to him. The Talmud says Joshua wrote the last eight verses, about his death. Orthodox Jews and many conservative Christians still hold this view.",
+          "sources": ["wikipedia-torah"]
+        },
+        {
+          "label": "Several writers over centuries",
+          "text": "Most modern scholars think that several writers and editors worked on it over centuries, and that it was largely complete in the Persian period. They disagree about the steps.",
+          "sources": ["wikipedia-torah"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "The Torah is the first five books of the Bible, from the creation of the world to the death of Moses. In Hebrew the word means teaching. For Jews it is the heart of Scripture, read aloud from a handwritten scroll in the synagogue.[^wikipedia-torah] Jesus quoted it, and Christians keep it as the opening of the Old Testament. Muslims honour the Torah as a scripture God gave to Moses.[^wikipedia-quran]"
+      ],
+      "kind": [
+        "The Torah is a set of five books, also called the Pentateuch, from a Greek word for five scrolls, or the Five Books of Moses.[^wikipedia-torah] In the Bible itself the word can be smaller. It may mean a single instruction, or a book such as the “Book of the Law” that Moses gave to the Levites (Deuteronomy 31:24-26).",
+        "Greek-speaking Jews translated it as nomos, law, and English Bibles followed.[^wikipedia-torah] Law is part of it, but so are Noah, Abraham and the Exodus. “Teaching” covers both.",
+        "In Judaism the written Torah has a partner, the oral Torah, which rabbinic Jews believe was also given at Sinai. It was later written down in the Mishnah and the Talmud.[^wikipedia-torah]"
+      ],
+      "how": [
+        "The five books tell one long story. Genesis runs from creation to Joseph in Egypt. Exodus brings Israel out of slavery to Mount Sinai. Leviticus teaches worship and holiness, Numbers crosses the wilderness, and Deuteronomy gives Moses' last speeches and his death.[^wikipedia-torah]",
+        "The commands sit inside the story. The laws of Passover come in the middle of the escape from Egypt, and the Ten Commandments come at Sinai.[^wikipedia-torah]",
+        "In a synagogue the Torah is read from a scroll written by hand in Hebrew. A section is read each Sabbath, so that in many communities the whole Torah is read through in a year.[^wikipedia-torah]"
+      ],
+      "today-terms": [
+        "In today's terms, the Torah is a founding story and a founding law in one, the kind of text a people returns to in order to know who they are. The king of Israel was told to write out his own copy and “read from it all the days of his life” (Deuteronomy 17:18-19).",
+        "The yearly reading has its own party. At the festival of Simchat Torah the last portion is finished and the first begun again.[^wikipedia-torah]"
+      ],
+      "why": [
+        "The rest of the Bible leans on the Torah. Joshua is told to “meditate on it day and night” (Joshua 1:8). A psalm calls it “perfect, reviving the soul” (Psalm 19:7). Isaiah sees a day when many peoples will come to Jerusalem to be taught, “for the law will go forth from Zion” (Isaiah 2:3).",
+        "The New Testament argues over it because it matters so much. Jesus says he came not to abolish the Law “but to fulfill” it (Matthew 5:17). Paul calls the law “our guardian to lead us to Christ” (Galatians 3:24). Christians have understood those lines in different ways, above all on which commands still bind them."
+      ],
+      "changed": [
+        "The Bible says that Moses wrote down “this law” (Deuteronomy 31:9), and tradition came to credit all five books to him. Most modern scholars see the work of several writers over centuries, largely complete by the Persian period, about 450 to 350 BC. How it came together is still argued.[^wikipedia-torah]",
+        "Nehemiah describes a great public reading after the return from Babylon. Ezra read “from daybreak until noon,” and the Levites helped people understand it (Nehemiah 8:1-8). By the first century, James could say that Moses “is read in the synagogues on every Sabbath” (Acts 15:21).",
+        "The Samaritans have kept their own form of the Torah, the Samaritan Pentateuch, written in their own script.[^wikipedia-torah]"
+      ],
+      "today": [
+        "Jews hear the Torah read on Sabbaths and festivals, and on Monday and Thursday mornings. Many stand when the scroll is lifted out or carried.[^wikipedia-torah] Jews differ on where it came from and how it binds them. Orthodox Jews hold that Moses received it from God, while Reform Jews do not hold that he wrote it.[^wikipedia-torah]",
+        "Muslims believe that God revealed the Tawrat to Moses. The Qur'an says that in it “is guidance and a light” (5:44).[^quran-pickthall] Many Muslims believe that the text was later altered, while others have held that it was mainly its meaning that was twisted.[^wikipedia-quran]"
+      ]
+    },
+    "hover": {
+      "today-terms": "Founding story and law in one",
+      "why": "The rest of the Bible leans on it"
+    },
+    "stats": {
+      "kind": [
+        {
+          "value": "5",
+          "label": "books, Genesis to Deuteronomy",
+          "source": "wikipedia-torah"
+        }
+      ],
+      "changed": [
+        {
+          "value": "450-350 BC",
+          "label": "when many scholars think it was completed",
+          "source": "wikipedia-torah"
+        }
+      ]
+    },
+    "callouts": {
+      "how": {
+        "kind": "did-you-know",
+        "text": "In Hebrew the five books are named from words in their opening lines. Genesis is Bereshit, “In the beginning,” and Exodus is Shemot, “Names.”[^wikipedia-torah]"
+      },
+      "changed": {
+        "kind": "in-dispute",
+        "text": "Did Moses write the Torah? Jewish and Christian tradition says yes, and the Talmud gives the last eight verses to Joshua. Most modern scholars think several writers worked on it over centuries.[^wikipedia-torah]"
+      }
+    }
+  }
+}

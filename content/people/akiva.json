@@ -1,0 +1,198 @@
+{
+  "kind": "person",
+  "id": "akiva",
+  "name": "Akiva",
+  "say": {
+    "respell": "ah-KEE-vah"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "עֲקִיבָא",
+    "translit": "Aqiva"
+  },
+  "aliases": [
+    "Rabbi Akiva",
+    "Akiva ben Yosef",
+    "Akiva ben Joseph",
+    "Rabbi Akiba"
+  ],
+  "placeholder": "elder",
+  "summary": "A Jewish teacher of about AD 50 to 135, among the most honoured rabbis. The Talmud says he died saying the Shema.",
+  "claims": [
+    {
+      "text": "Akiva was one of the leading rabbis of the late first and early second centuries, and his students shaped the Mishnah.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rabbi-akiva"],
+      "section": "role"
+    },
+    {
+      "text": "Akiva was born about AD 50, of humble parents.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rabbi-akiva"],
+      "section": "when-where"
+    },
+    {
+      "text": "Some sources say that Akiva was descended from converts to Judaism.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-rabbi-akiva"],
+      "section": "family"
+    },
+    {
+      "text": "The Talmud says that Akiva was an unschooled shepherd whose wife agreed to marry him if he would study Torah.",
+      "certainty": "tradition",
+      "sources": ["sefaria-ketubot-62b", "sefaria-nedarim-50a"],
+      "section": "story"
+    },
+    {
+      "text": "The Talmud tells how Moses visited Akiva's classroom and could not follow the lesson.",
+      "certainty": "tradition",
+      "sources": ["sefaria-menachot-29b"],
+      "section": "later"
+    },
+    {
+      "text": "Akiva called the Song of Songs the “holy of holies” among the writings.",
+      "certainty": "tradition",
+      "sources": ["mishnah-yadayim-3-5"],
+      "section": "words"
+    },
+    {
+      "text": "The Jerusalem Talmud says that Akiva applied the star of Numbers 24:17 to Simon bar Kokhba, leader of the revolt of 132, and he regarded him as the Messiah.",
+      "certainty": "tradition",
+      "refs": ["Num 24:17"],
+      "sources": ["wikipedia-simon-bar-kokhba", "wikipedia-rabbi-akiva"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "The Talmud says that Akiva was put to death by Rome for teaching Torah, and died reciting the Shema.",
+      "certainty": "tradition",
+      "refs": ["Deut 6:4-5"],
+      "sources": ["sefaria-berakhot-61b"],
+      "section": "end"
+    },
+    {
+      "text": "Did Akiva take part in the revolt against Rome?",
+      "certainty": "debated",
+      "sources": ["wikipedia-rabbi-akiva"],
+      "section": "questions",
+      "positions": [
+        {
+          "label": "He backed it",
+          "text": "He hailed its leader as the Messiah, and some modern scholars argue that many of his students died fighting for him.",
+          "sources": ["wikipedia-rabbi-akiva"]
+        },
+        {
+          "label": "He died for teaching",
+          "text": "The old accounts say he was put to death for teaching Torah, a religious offence, which may count against a part in the fighting.",
+          "sources": ["wikipedia-rabbi-akiva"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 6:4-5", "Lev 19:18", "Num 24:17", "Zech 8:4"],
+    "people": ["moses"],
+    "places": ["jerusalem"],
+    "time": {
+      "from": 50,
+      "to": 135,
+      "certainty": "consensus",
+      "sources": ["wikipedia-rabbi-akiva"]
+    }
+  },
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "sections": {
+      "short": [
+        "Akiva was a Jewish teacher who lived from about AD 50 to 135, after the time of the Bible. The Talmud says he was a poor shepherd who began to study at forty and became one of the greatest rabbis. He taught that every letter of the Torah has something to say. Rome put him to death, and the Talmud says he died with the Shema on his lips.[^wikipedia-rabbi-akiva][^sefaria-berakhot-61b]"
+      ],
+      "when-where": [
+        "Akiva was born about AD 50, some twenty years before the Romans destroyed the temple. One tradition makes Lod his home town. He studied there, and later moved his own school to Bene Berak.[^wikipedia-rabbi-akiva]",
+        "His last years fell around the Jewish revolt against Rome that began in 132, led by Simon bar Kokhba. His death is usually placed about 135, though some argue for a few years earlier.[^wikipedia-rabbi-akiva]"
+      ],
+      "family": [
+        "Akiva's father was named Joseph, and his family was humble. Some sources say they were descended from converts.[^wikipedia-rabbi-akiva] The Talmud says he worked as a shepherd for Ben Kalba Savua, a wealthy man of Jerusalem, and that the man's daughter saw his good character. She said she would marry him if he would go and study.[^sefaria-ketubot-62b]",
+        "Her father cut her off, and the couple were so poor that they slept in straw.[^sefaria-nedarim-50a] The early sources do not give her name. A later form of the story calls her Rachel.[^wikipedia-rabbi-akiva]"
+      ],
+      "role": [
+        "Akiva was a rabbi, a teacher of Torah, and an organizer of what others had taught. He sorted the oral teaching by subject. His arrangement, passed on by his student Rabbi Meir, is said to stand behind the Mishnah, which Judah ha-Nasi completed about AD 200.[^wikipedia-rabbi-akiva]",
+        "He was also known for how he read. For Akiva nothing in the Torah was there by accident, not even a letter, and he drew laws from small details that others passed over.[^wikipedia-rabbi-akiva]"
+      ],
+      "story": [
+        "The Talmud says that Akiva left home to study for twelve years. Coming back, he overheard his wife say that she would gladly have him study for twelve more. He turned around and went. When he came home at last with thousands of students, they tried to push her away. He told them that all his learning, and theirs, was hers.[^sefaria-ketubot-62b]",
+        "Another passage says that he had twelve thousand pairs of students, and that they died between one Passover and the next Shavuot (Pentecost), “because they did not treat each other with respect.” Akiva began again with five new students, and the Talmud says that they kept the Torah alive.[^sefaria-yevamot-62b]",
+        "Once he walked with friends past the ruins of the temple, and a fox ran out of the place where the Holy of Holies had stood. The others wept. Akiva laughed. If the prophets' warning of ruin had come true, he said, then so would the promise that old men and women would again sit in the streets of Jerusalem (Micah 3:12; Zechariah 8:4).[^talmud-makkot-24b]"
+      ],
+      "words": [
+        "Many sayings are handed down in his name. Two of the best known are in the Mishnah. “Beloved is man for he was created in the image [of God],” and “Everything is foreseen yet freedom of choice is granted.”[^sefaria-pirkei-avot-3]",
+        "He called “love your neighbor as yourself” (Leviticus 19:18) a great principle in the Torah.[^jerusalem-talmud-nedarim-9-4] Of the Song of Songs he said that “all the writings are holy but the Song of Songs is the holy of holies.”[^mishnah-yadayim-3-5]"
+      ],
+      "character": [
+        "The stories show a patient man who gave others credit and looked for hope. He is remembered for kindness to the sick and the poor, and he served as an overseer of the poor.[^wikipedia-rabbi-akiva]",
+        "He could be stubborn too. He would act on his own reading of the law even in the house of Rabban Gamaliel, the leading rabbi of the day.[^wikipedia-rabbi-akiva]"
+      ],
+      "allies-rivals": [
+        "His teachers included Rabbi Eliezer and Rabbi Joshua. Rabbi Ishmael, a colleague, protested against at least one of his readings.[^wikipedia-rabbi-akiva] His later students, among them Rabbi Meir and Rabbi Shimon, became the leading teachers of the next generation.[^sefaria-yevamot-62b]",
+        "He hailed Simon bar Kokhba, leader of the revolt, as the Messiah. The Jerusalem Talmud says he read “A star will come forth from Jacob” (Numbers 24:17) as being about him.[^wikipedia-simon-bar-kokhba] The revolt failed.",
+        "The Roman governor, called Turnus Rufus in Jewish sources, appears in the stories both as his opponent in debate and as the man who ordered his death.[^wikipedia-rabbi-akiva]"
+      ],
+      "end": [
+        "The Talmud says that Rome banned the study of Torah, and that Akiva went on teaching in public. A man named Pappos asked if he was not afraid. Akiva answered with a fable. A fox invited the fish to escape the nets by coming up on dry land. The fish replied that if they were in danger in the water, they would be worse off out of it. So it is, he said, with Israel and the Torah.[^sefaria-berakhot-61b]",
+        "He was arrested, tortured and put to death at the hour for saying the Shema, and he said it. His students asked how he could, even then. All his life, he told them, he had wondered whether he would ever be able to love God “with all your soul” (Deuteronomy 6:5), which he took to mean even at the cost of his life. He held the last word, “One,” until he died.[^sefaria-berakhot-61b]"
+      ],
+      "later": [
+        "The Talmud sets Akiva beside Moses. In one story Moses sees God tying crowns onto the letters of the Torah and is told that Akiva will one day draw heaps of laws from them. Moses sits at the back of Akiva's class and cannot follow. Then a student asks where a ruling comes from, and Akiva says it was given to Moses at Sinai. Moses is comforted.[^sefaria-menachot-29b]",
+        "The story does not end there. Moses asks what reward such a man will have, and is shown his death. When he protests, God tells him to be silent, for so it has been decided.[^sefaria-menachot-29b] The Talmud leaves the question open.",
+        "Akiva is counted among the Ten Martyrs, rabbis killed by Rome who are remembered in a poem recited on Yom Kippur.[^wikipedia-ten-martyrs] Many Jews still hope to say the Shema as their last words, as he did.[^wikipedia-shema]"
+      ],
+      "outside": [
+        "Almost everything told about Akiva comes from Jewish writings set down after his death, some of them centuries later. The Talmud gives two versions of how he began to study, and the details differ.[^sefaria-nedarim-50a][^sefaria-ketubot-62b]",
+        "One early Christian writer, Epiphanius, does mention a “Mishnah” under the name of Rabbi Akiva.[^wikipedia-rabbi-akiva] The revolt itself is well attested. Documents found in the Judean desert in the 20th century give its leader's name as Simon bar Koseva.[^wikipedia-simon-bar-kokhba]"
+      ],
+      "questions": [
+        "Did Akiva join the revolt? He believed in its leader, and some modern scholars argue that many of his students died fighting for him. That idea is only about 200 years old, though. The oldest accounts say only that he died for teaching Torah.[^wikipedia-rabbi-akiva]",
+        "How much of his life story is history? The outline is widely accepted: a great teacher, a school of students and a death under Rome. The numbers and the conversations are the Talmud's way of telling what he meant to those who came after."
+      ]
+    },
+    "hover": {
+      "role": "Rabbi who ordered the oral teaching",
+      "when-where": "Land of Israel, about AD 50 to 135",
+      "story": "A shepherd who began study at 40"
+    },
+    "stats": {
+      "story": [
+        {
+          "value": "40",
+          "label": "his age when he began to study, by tradition",
+          "source": "wikipedia-rabbi-akiva"
+        },
+        {
+          "value": "24",
+          "label": "years he studied away from home",
+          "source": "sefaria-ketubot-62b"
+        }
+      ],
+      "end": [
+        {
+          "value": "about 135",
+          "label": "AD, the usual date of his death",
+          "source": "wikipedia-rabbi-akiva"
+        }
+      ]
+    },
+    "callouts": {
+      "later": {
+        "kind": "look-closer",
+        "text": "Why would the rabbis tell a story in which Moses cannot follow a lesson on his own Torah? It lets the teaching grow and still belong to him: Akiva says his ruling came from Moses at Sinai.[^sefaria-menachot-29b]"
+      },
+      "family": {
+        "kind": "did-you-know",
+        "text": "The Talmud says that Akiva's daughter did what her mother had done. She promised to marry Ben Azzai, a simple man, and sent him off to study.[^sefaria-ketubot-62b]"
+      },
+      "questions": {
+        "kind": "in-dispute",
+        "text": "Akiva's part in the revolt of 132 is debated. That he hailed its leader as Messiah is widely accepted. Whether he did more is not known.[^wikipedia-rabbi-akiva]"
+      }
+    }
+  }
+}

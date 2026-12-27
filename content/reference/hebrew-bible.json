@@ -1,0 +1,33 @@
+{
+  "id": "hebrew-bible",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Hebrew Bible",
+  "forms": ["Tanakh"],
+  "summary": "The Scriptures of Judaism: the Torah, the Prophets and the Writings. Christians have these same books in the Old Testament.",
+  "body": [
+    "The Hebrew Bible is the Bible of the Jewish people. Most of it is in Hebrew, with a few parts in Aramaic. Its Jewish name, Tanakh, is made from the first letters of its three parts: Torah (teaching), Nevi’im (Prophets) and Ketuvim (Writings). Jesus speaks in a similar way of “the Law of Moses, the Prophets, and the Psalms” (Luke 24:44).",
+    "All of its books are also in the Christian Old Testament. A Protestant Old Testament has the same contents, but counts them as 39 books instead of 24 and puts them in a different order. Catholic and Orthodox Bibles add further books, most of which come from the Septuagint, the old Greek translation.",
+    "“Old Testament” is a Christian name. It sets these books beside a New Testament, which Jews do not have as Scripture. Scholars often say “Hebrew Bible” because it favours neither side."
+  ],
+  "refs": ["Luke 24:44"],
+  "claims": [
+    {
+      "text": "Jesus spoke of what was written about him in the Law of Moses, the Prophets and the Psalms.",
+      "certainty": "scripture",
+      "refs": ["Luke 24:44"]
+    },
+    {
+      "text": "The Hebrew Bible has 24 books in three parts: Torah, Prophets and Writings. The name Tanakh comes from their Hebrew first letters.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tanakh"]
+    },
+    {
+      "text": "A Protestant Old Testament has the same contents, divided into 39 books in a different order. Catholic and Orthodox Old Testaments contain more books.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tanakh", "wikipedia-old-testament"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

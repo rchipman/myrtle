@@ -1,0 +1,38 @@
+{
+  "id": "jubilees-book",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Jubilees",
+  "forms": ["Book of Jubilees"],
+  "summary": "An ancient Jewish book that retells Genesis and the start of Exodus. It was written in the 100s BC and is outside most Bibles.",
+  "body": [
+    "Jubilees is a Jewish book, probably written about 160 to 150 BC. It retells the Bible's story from creation to Mount Sinai as something an angel revealed to Moses, and it adds many details. It counts time in blocks of 49 years, called jubilees, which gives the book its name.",
+    "In one of its stories young Abram tells his father that idols are useless, and later burns down the house where they are kept (Jubilees 12).",
+    "Copies were found among the Dead Sea Scrolls, so some Jews valued it highly. Ethiopian Jews and the Ethiopian and Eritrean Orthodox churches count it as Scripture. Other Jews and Christians do not."
+  ],
+  "refs": ["Exod 24:12-18", "Gen 11:27-32", "Lev 25:8-10"],
+  "claims": [
+    {
+      "text": "Jubilees retells Genesis and the beginning of Exodus as a revelation to Moses on Mount Sinai. Many scholars date it to about 160 to 150 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jubilees"]
+    },
+    {
+      "text": "About fifteen Hebrew scrolls of Jubilees were found in caves at Qumran, among the Dead Sea Scrolls.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jubilees"]
+    },
+    {
+      "text": "In Jubilees 12, Abram urges his father to leave his idols, and later sets fire to the house of the idols.",
+      "certainty": "tradition",
+      "sources": ["jubilees-charles-1913"]
+    },
+    {
+      "text": "Ethiopian Jews and the Ethiopian and Eritrean Orthodox churches count Jubilees as Scripture. Most other Jews and Christians do not.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-book-of-jubilees"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

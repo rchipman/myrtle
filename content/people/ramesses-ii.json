@@ -1,0 +1,68 @@
+{
+  "kind": "person",
+  "id": "ramesses-ii",
+  "name": "Ramesses II",
+  "say": {
+    "respell": "RAM-uh-seez thuh SEK-und"
+  },
+  "aliases": ["Ramses II", "Ramesses the Great"],
+  "placeholder": "egyptian",
+  "summary": "King of Egypt from about 1279 to 1213 BC and a great builder. Many link him with the exodus, but the Bible does not name its pharaoh.",
+  "claims": [
+    {
+      "text": "Ramesses II was the third king of Egypt's 19th Dynasty. He ruled for 66 years, from about 1279 to 1213 BC, and his son Merneptah followed him.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ramesses-ii"],
+      "section": "when-where"
+    },
+    {
+      "text": "Ramesses II made Pi-Ramesses, in the Nile Delta, Egypt's new capital. He also built the great temple of Abu Simbel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ramesses-ii"],
+      "section": "role"
+    },
+    {
+      "text": "Ramesses II fought the Hittites at Kadesh in Syria in his fifth year, and later made a peace treaty with them.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-ramesses-ii"],
+      "section": "story"
+    },
+    {
+      "text": "Israel's forced labor built the store cities Pithom and Rameses.",
+      "certainty": "scripture",
+      "refs": ["Exod 1:11"],
+      "section": "later"
+    },
+    {
+      "text": "The Bible never names the pharaoh of the exodus. Who he was, and whether he can be found in history, is debated.",
+      "certainty": "debated",
+      "refs": ["Exod 1:11"],
+      "sources": ["wikipedia-pharaohs-in-the-bible", "wikipedia-the-exodus"],
+      "section": "questions",
+      "positions": [
+        {
+          "label": "Ramesses II, in the 1200s BC",
+          "text": "This is the most common choice. Exodus names a store city Rameses, and most scholars who look for a date choose the 13th century BC.",
+          "sources": ["wikipedia-pharaohs-in-the-bible"]
+        },
+        {
+          "label": "Thutmose III, in the 1400s BC",
+          "text": "Counting back 480 years from Solomon's temple, as 1 Kings 6:1 does, lands in his reign. Some who hold this early date name his son Amenhotep II instead.",
+          "sources": ["wikipedia-pharaohs-in-the-bible"]
+        },
+        {
+          "label": "Another king, or none",
+          "text": "Others name other kings. No period of Egyptian history matches the Bible's account. Most scholars think that the story has some historical basis but is not a record of events, so it may not fit any one reign.",
+          "sources": ["wikipedia-pharaohs-in-the-bible", "wikipedia-the-exodus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 1:11"],
+    "people": ["moses", "thutmose-iii"],
+    "places": ["egypt", "rameses", "hittites"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

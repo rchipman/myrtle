@@ -1,0 +1,33 @@
+{
+  "id": "seder",
+  "kind": "custom",
+  "placeholder": "artifact-harvest",
+  "term": "Seder",
+  "forms": ["seder", "Passover Seder"],
+  "summary": "The Jewish family meal that opens Passover, when the story of leaving Egypt is told in a set order with food, wine, questions and songs.",
+  "body": [
+    "Seder is Hebrew for “order.” On the first night of Passover, Jews gather around a table to eat, sing and retell how God brought Israel out of Egypt. Outside Israel many hold a second Seder the next night. The order comes from a book called the Haggadah.",
+    "Exodus says to tell your child, “This is because of what the LORD did for me when I came out of Egypt” (Exodus 13:8). At the Seder the story is tasted as well as told. Matzah, flat bread, recalls both slavery and freedom, bitter herbs stand for slavery, and people lean back as free people do.",
+    "The Bible commands the meal and the telling, but not the Seder as it is kept now. The Mishnah, written down about the year 200, already has its main parts: four cups of wine, matzah, bitter herbs and a child’s questions."
+  ],
+  "refs": ["Exod 13:8", "Exod 12:26-27", "Exod 13:14"],
+  "claims": [
+    {
+      "text": "Israel was to explain Passover to its children, because of what the LORD did when they came out of Egypt.",
+      "certainty": "scripture",
+      "refs": ["Exod 13:8", "Exod 12:26-27"]
+    },
+    {
+      "text": "The Seder is held on the first night of Passover, and often on the second night outside Israel. The Exodus is retold from the Haggadah with four cups of wine, matzah and bitter herbs.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-passover-seder"]
+    },
+    {
+      "text": "The Mishnah describes a Passover night with four cups of wine, even for the poorest, and a son who asks why this night is different.",
+      "certainty": "consensus",
+      "sources": ["mishnah-pesachim-10"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

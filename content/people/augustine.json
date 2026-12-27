@@ -1,0 +1,61 @@
+{
+  "kind": "person",
+  "id": "augustine",
+  "name": "Augustine",
+  "say": {
+    "respell": "aw-GUS-tin"
+  },
+  "aliases": ["Augustine of Hippo"],
+  "placeholder": "elder",
+  "summary": "A North African bishop (354 to 430) whose sermons and books on the Bible shaped Christian thought in the West.",
+  "claims": [
+    {
+      "text": "Augustine was born in 354 in Thagaste, now Souk Ahras in Algeria. His mother, Monica, was a devout Christian.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-augustine-of-hippo"],
+      "section": "family"
+    },
+    {
+      "text": "As a young man Augustine followed the Manichaean faith. He turned to Christianity, and Ambrose, the bishop of Milan, baptized him at Easter in 387.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-augustine-of-hippo"],
+      "section": "story"
+    },
+    {
+      "text": "Augustine became a bishop in Hippo, on the coast of North Africa, about 395. He wrote the Confessions, about his own life, and The City of God, begun after Rome was sacked in 410.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-augustine-of-hippo"],
+      "section": "role"
+    },
+    {
+      "text": "Augustine wrote a commentary on Matthew 5 to 7, called On the Sermon on the Mount. He found in the sermon “a perfect standard of the Christian life.”",
+      "certainty": "consensus",
+      "sources": ["augustine-sermon-on-the-mount-1"],
+      "section": "words"
+    },
+    {
+      "text": "Augustine read Solomon's temple as a shadow of Christ, who builds a house for God made of people.",
+      "certainty": "consensus",
+      "sources": ["augustine-city-of-god-17"],
+      "section": "words"
+    },
+    {
+      "text": "Augustine died in 430 while the Vandals were besieging Hippo.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-augustine-of-hippo"],
+      "section": "end"
+    },
+    {
+      "text": "Catholics count Augustine among their greatest teachers. Many Protestants, above all Lutherans and Calvinists, look to him too. Orthodox Christians honor him but dispute some of his teaching.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-augustine-of-hippo"],
+      "section": "outside"
+    }
+  ],
+  "tags": {
+    "passages": ["Matt 5:1-12", "1Kgs 6:7"],
+    "people": ["jerome"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

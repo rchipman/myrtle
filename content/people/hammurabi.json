@@ -1,0 +1,62 @@
+{
+  "kind": "person",
+  "id": "hammurabi",
+  "name": "Hammurabi",
+  "say": {
+    "respell": "hah-moo-RAH-bee"
+  },
+  "placeholder": "babylonian",
+  "summary": "King of Babylon from about 1792 to 1750 BC. His laws, carved on a tall black stone, share some cases with the laws in Exodus.",
+  "claims": [
+    {
+      "text": "Hammurabi was the sixth king of his line in Babylon, and an Amorite. He reigned from about 1792 to 1750 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hammurabi"],
+      "section": "when-where"
+    },
+    {
+      "text": "Hammurabi conquered rival cities, among them Larsa, Eshnunna and Mari, which he destroyed about 1761 to 1759 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hammurabi"],
+      "section": "story"
+    },
+    {
+      "text": "Hammurabi's laws were written about 1753 BC. The stone that holds them, about 2.25 metres tall, was found at Susa in Iran in 1901 and is now in the Louvre in Paris.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-code-of-hammurabi"],
+      "section": "role"
+    },
+    {
+      "text": "Hammurabi's laws and Exodus 21 to 23 both have an eye for an eye and a case of an ox that gores. Why they are alike is debated.",
+      "certainty": "debated",
+      "refs": ["Exod 21:23-25", "Exod 21:28-32"],
+      "sources": ["wikipedia-code-of-hammurabi"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A shared tradition",
+          "text": "Most scholars think both drew on legal traditions common across the region.",
+          "sources": ["wikipedia-code-of-hammurabi"]
+        },
+        {
+          "label": "Direct use",
+          "text": "David P. Wright argues that the laws in Exodus depend directly on Hammurabi's.",
+          "sources": ["wikipedia-code-of-hammurabi"]
+        }
+      ]
+    },
+    {
+      "text": "The Bible does not name Hammurabi. In the early 1900s many scholars took him to be Amraphel, king of Shinar, in Genesis 14:1, but that view is now largely rejected.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-hammurabi"],
+      "section": "questions"
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 21:23-32"],
+    "people": ["moses"],
+    "places": ["babylon", "mari", "susa"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

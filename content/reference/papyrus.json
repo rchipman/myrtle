@@ -1,0 +1,37 @@
+{
+  "id": "papyrus",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "papyrus",
+  "forms": ["papyri"],
+  "summary": "A writing sheet made from a reed that grew along the Nile. The word also means an old document written on it.",
+  "body": [
+    "Papyrus is a tall marsh plant, and also the writing sheet made from its stem. Egypt was using it by about 2550 BC, and it spread around the Mediterranean. Our word “paper” comes from it. The Bible knows the plant: Moses’ mother hides him in “a papyrus basket” (Exodus 2:3), and Job asks, “Does papyrus grow where there is no marsh?” (Job 8:11).",
+    "A papyrus can also be a document written on the sheet. Scholars call these papyri, and name them after a finder, an owner or a library. Damp destroys them, so most of those we have come from the dry ground of Egypt. They include letters, contracts, stories and some of the oldest copies of the New Testament, such as P52, a scrap of John’s Gospel."
+  ],
+  "refs": ["Exod 2:3", "Job 8:11"],
+  "claims": [
+    {
+      "text": "Moses’ mother placed him in a papyrus basket coated with tar and pitch, and Job speaks of papyrus growing in the marsh.",
+      "certainty": "scripture",
+      "refs": ["Exod 2:3", "Job 8:11"]
+    },
+    {
+      "text": "The oldest known papyrus documents, found at Wadi al-Jarf in Egypt, date from about 2560 to 2550 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-papyrus"]
+    },
+    {
+      "text": "Papyrus lasts in a dry climate such as Egypt’s but rots in damp. The word is also used for a document written on it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-papyrus"]
+    },
+    {
+      "text": "P52, a fragment with part of John’s Gospel, is among the earliest surviving pieces of a codex.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

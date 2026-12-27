@@ -1,0 +1,59 @@
+{
+  "kind": "place",
+  "id": "nuzi",
+  "name": "Nuzi",
+  "say": {
+    "respell": "NOO-zee"
+  },
+  "placeholder": "place-mesopotamian-small",
+  "summary": "A small ancient town in northern Iraq. Its clay tablets record family customs that scholars have compared with the stories of Abraham and Jacob.",
+  "claims": [
+    {
+      "text": "Nuzi is now Yorghan Tepe, near Kirkuk in northern Iraq. In the 1400s and 1300s BC most people there were Hurrians, a people of northern Mesopotamia.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nuzi"],
+      "section": "history"
+    },
+    {
+      "text": "Digging at Nuzi ran from 1925 to 1931. About 5,000 tablets are known, mostly legal and business records, and a quarter of them concern one family.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-nuzi", "wikipedia-nuzi-texts"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Abram fears that a servant of his house will be his heir, and Sarai, who has no children, gives him her maidservant Hagar.",
+      "certainty": "scripture",
+      "refs": ["Gen 15:2-3", "Gen 16:1-2"]
+    },
+    {
+      "text": "Some Nuzi tablets tell of a slave made heir, and of a wife without children who gives her husband another woman. What this says about the age of the Genesis stories is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-nuzi-texts"],
+      "section": "daily-life",
+      "positions": [
+        {
+          "label": "Signs of an early date",
+          "text": "Earlier scholars took the shared customs as evidence that the stories of Abraham's family are very old.",
+          "sources": ["wikipedia-nuzi-texts"]
+        },
+        {
+          "label": "Background only",
+          "text": "Most scholars now doubt this. The customs lasted into the first millennium BC, so they cannot date the stories, though they help readers picture that world.",
+          "sources": ["wikipedia-nuzi-texts"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 15:2-3", "Gen 16:1-2"],
+    "people": ["abraham", "sarah", "hagar"]
+  },
+  "location": {
+    "lat": 35.369972,
+    "lon": 44.254917,
+    "confidence": "certain",
+    "sources": ["wikipedia-nuzi"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

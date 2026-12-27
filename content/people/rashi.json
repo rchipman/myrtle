@@ -1,0 +1,68 @@
+{
+  "kind": "person",
+  "id": "rashi",
+  "name": "Rashi",
+  "say": {
+    "respell": "RAH-shee"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רש״י",
+    "translit": "Rashi",
+    "meaning": "short for Rabbi Shlomo Yitzchaki"
+  },
+  "aliases": ["Shlomo Yitzchaki"],
+  "placeholder": "man",
+  "summary": "A French rabbi (1040 to 1105) whose clear notes on the Bible and the Talmud are still where many Jewish readers begin.",
+  "claims": [
+    {
+      "text": "Rashi was a rabbi of Troyes in northern France who wrote commentaries on the Hebrew Bible and nearly all of the Babylonian Talmud.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rashi"]
+    },
+    {
+      "text": "Rashi was born in Troyes in 1040, studied in Worms in Germany, and died in 1105.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rashi"],
+      "section": "when-where"
+    },
+    {
+      "text": "Rashi founded a school in Troyes about 1070, and several of his grandsons became leading Talmud scholars.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rashi"],
+      "section": "role"
+    },
+    {
+      "text": "Rashi said that he was concerned with the plain sense of Scripture, and with those older teachings that fit its words.",
+      "certainty": "consensus",
+      "refs": ["Gen 3:8"],
+      "sources": ["rashi-genesis-3-8"],
+      "section": "words"
+    },
+    {
+      "text": "On the water from the rock, Rashi wrote that God would have been honoured before all the people if Moses had spoken to it.",
+      "certainty": "consensus",
+      "refs": ["Num 20:12"],
+      "sources": ["rashi-numbers-20-12"],
+      "section": "story"
+    },
+    {
+      "text": "Rashi's commentary on the Torah, printed in Italy in 1475, is the first Hebrew printed book with a date.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-rashi"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 3:8", "Num 20:12"],
+    "people": ["moses"],
+    "time": {
+      "from": 1040,
+      "to": 1105,
+      "certainty": "consensus",
+      "sources": ["wikipedia-rashi"]
+    }
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

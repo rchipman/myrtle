@@ -150,6 +150,9 @@ const NOT_THIS_NAME = new RegExp(
   "gu",
 );
 
+/** The same for terms, which have no other guard: the chronicle Seder Olam is not a seder. */
+const NOT_THIS_TERM = /\bSeder Olam\b/gu;
+
 /** Words that may stand before a name without making it part of a longer one. */
 const TITLES = new Set(
   (
@@ -218,6 +221,8 @@ function passesGuards(
 ) {
   if (entry.id.startsWith(MENTION))
     return standsAlone(entry, text, start, end, known);
+  for (const m of text.matchAll(NOT_THIS_TERM))
+    if (m.index < end && m.index + m[0].length > start) return false;
   if (!MEASURE_KINDS.has(entry.kind)) return true;
   // `**` emphasis markers (src/lib/emphasis.ts) don't break the count: "twenty **shekels**".
   return (

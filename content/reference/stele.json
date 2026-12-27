@@ -1,0 +1,38 @@
+{
+  "id": "stele",
+  "kind": "word",
+  "placeholder": "artifact",
+  "term": "stele",
+  "forms": ["stelae", "stela"],
+  "summary": "An upright stone slab carved with words or pictures, set up to mark a grave, a border, a law or a king’s victory.",
+  "body": [
+    "A stele is a standing slab, usually of stone and taller than it is wide. Ancient peoples carved them with writing or pictures and set them up where they would be seen. They marked graves and borders, announced laws and praised kings. The word is Greek; you will also see stela, and stelae for more than one.",
+    "Several help us read the Bible. The Merneptah Stele from Egypt, about 1208 BC, has the oldest known mention of Israel. The Tel Dan Stele, from the 800s BC, is widely read as naming the “House of David.” A king’s stele tells his side of the story, so it is evidence, but not a neutral report.",
+    "The Bible does not use the word, but it knows the custom of stones that speak for people. Moses tells Israel to set up large stones and write the law on them (Deuteronomy 27:2-3), and Absalom puts up a pillar to keep his name alive (2 Samuel 18:18)."
+  ],
+  "refs": ["Deut 27:2-3", "2 Sam 18:18"],
+  "claims": [
+    {
+      "text": "Israel was to set up large plastered stones with the law written on them, and Absalom set up a pillar so that his name would be remembered.",
+      "certainty": "scripture",
+      "refs": ["Deut 27:2-3", "2 Sam 18:18"]
+    },
+    {
+      "text": "Stelae were used in the ancient world for graves, borders, laws and the deeds of rulers.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-stele"]
+    },
+    {
+      "text": "The Merneptah Stele, carved about 1208 BC, has the earliest known mention of a people called Israel. Most scholars read the name that way.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-merneptah-stele"]
+    },
+    {
+      "text": "The Tel Dan Stele, usually dated to the 800s BC, is generally accepted as naming the House of David, though a minority of scholars disagree.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-tel-dan-stele"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,149 @@
+{
+  "id": "day-of-atonement",
+  "kind": "custom",
+  "placeholder": "high-priest-old",
+  "term": "Day of Atonement",
+  "forms": ["Yom Kippur"],
+  "summary": "The holiest day of the Jewish year, called Yom Kippur in Hebrew. It is a day of fasting and prayer for the forgiveness of sins.",
+  "body": [
+    "Leviticus sets one day a year, the tenth day of the seventh month, for cleansing Israel from sin. The people stopped work and humbled themselves, and the high priest went behind the veil into the Most Holy Place (Leviticus 16:29-34).",
+    "There has been no temple since the year 70, but the day is still kept. Jews fast from one evening to the next, confess their sins and ask one another for forgiveness.",
+    "The letter to the Hebrews explains the death of Jesus by this day. The high priest went in every year; Christ, it says, entered “once for all by His own blood” (Hebrews 9:12)."
+  ],
+  "refs": ["Lev 16:29-34", "Lev 23:26-32", "Heb 9:7-12"],
+  "claims": [
+    {
+      "text": "The tenth day of the seventh month was set for making atonement once a year for all Israel’s sins. The people were to humble themselves and do no work.",
+      "certainty": "scripture",
+      "refs": ["Lev 16:29-34", "Lev 23:26-32"]
+    },
+    {
+      "text": "Yom Kippur is the holiest day of the Jewish year, kept with a fast from sunset until after dark the next day, prayer and confession.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-yom-kippur"]
+    },
+    {
+      "text": "The Mishnah teaches that the day atones for sins against God, but not for wrongs done to another person until that person has been appeased.",
+      "certainty": "tradition",
+      "sources": ["mishnah-yoma-8"]
+    },
+    {
+      "text": "Hebrews says that Christ entered the Most Holy Place once for all by his own blood, unlike the high priest who went in every year.",
+      "certainty": "scripture",
+      "refs": ["Heb 9:11-12", "Heb 9:24-26"]
+    },
+    {
+      "text": "When the day began to be kept in its full form is debated.",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "From Moses",
+          "text": "The Bible presents it as one of the holy days that God gave through Moses.",
+          "sources": ["je-atonement-day-of"]
+        },
+        {
+          "label": "After the exile",
+          "text": "Critical scholars such as Jastrow and Margolis argue that it reached its full form after Ezra, because Nehemiah describes a fast on the twenty-fourth of that month and not on the tenth.",
+          "sources": ["je-atonement-day-of"]
+        }
+      ],
+      "sources": ["je-atonement-day-of"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "The Day of Atonement is the holiest day of the Jewish year. You may know it by its Hebrew name, Yom Kippur. In the Bible it is the one day when the high priest went into the Most Holy Place, “to make atonement once a year for the Israelites because of all their sins” (Leviticus 16:34). Today Jews spend it fasting, praying and asking for forgiveness.[^wikipedia-yom-kippur]"
+      ],
+      "kind": [
+        "It is a yearly holy day, but a fast and not a feast. Leviticus calls it “a Sabbath of complete rest” and tells everyone to “humble yourselves” (Leviticus 16:31). Jews have long understood that as fasting.[^wikipedia-yom-kippur]",
+        "The Hebrew name in the Bible is Yom ha-Kippurim. The shorter form, Yom Kippur, came later, among the rabbis.[^je-atonement-day-of] With Rosh Hashanah it makes up the High Holy Days.[^wikipedia-yom-kippur]"
+      ],
+      "how": [
+        "Leviticus 16 gives the order of the day. Aaron bathed and put on plain linen (16:4). He carried burning incense behind the veil, so that its cloud covered the mercy seat (16:12-13). Then he brought in the blood of a bull for himself and his household, and the blood of a goat for the people (16:14-17).",
+        "A second goat stayed alive. Aaron laid both hands on its head and confessed Israel’s sins over it, and a man led it away. “The goat will carry on itself all their iniquities into a solitary place” (Leviticus 16:21-22)."
+      ],
+      "today-terms": [
+        "Think of a day set aside each year to put things right, first with other people and then with God. In the days before it, many Jews go to those they have hurt and ask to be forgiven.[^wikipedia-yom-kippur]",
+        "The rule is in the Mishnah, written down about the year 200. The day atones for sins against God, but not for wrongs against another person until that person has been appeased. It also warns anyone who plans to sin and let Yom Kippur make up for it: for them it does not atone.[^mishnah-yoma-8]"
+      ],
+      "why": [
+        "It stands at the centre of Leviticus’ teaching about sin. Israel’s wrongs were not only a private matter. They made the holy place itself unclean, and God lived there “in the midst of their impurities” (Leviticus 16:16). Once a year the sanctuary and the people were cleansed together (Leviticus 16:30, 33).",
+        "It also gave the first Christians words for the cross. Without this day, much of Hebrews 9 and 10 is hard to follow. The word “scapegoat” comes from here too.[^wikipedia-yom-kippur]"
+      ],
+      "when": [
+        "It falls on 10 Tishrei, the seventh month, nine days after Rosh Hashanah begins. On today’s calendar that is late September or early October.[^wikipedia-yom-kippur] It is kept from evening to evening (Leviticus 23:32).",
+        "In Acts, Paul warns that sailing has become dangerous “because it was after the Fast” (Acts 27:9). That is this day, used as a marker for the coming storms of autumn.[^cambridge-bible-acts-27]"
+      ],
+      "remembers": [
+        "In Leviticus the day does not mark an event. It is for cleansing: “you will be clean from all your sins before the LORD” (Leviticus 16:30).",
+        "Rabbinic tradition ties it to a story as well. On this day, it says, Moses came down from Sinai with the second set of tablets, after the golden calf, and told Israel that they were forgiven.[^wikipedia-yom-kippur] Another tradition says that God writes each person’s judgement on Rosh Hashanah and seals it on Yom Kippur.[^wikipedia-yom-kippur]"
+      ],
+      "kept": [
+        "The Mishnah remembers how it was kept in the temple. The high priest moved into a temple room seven days before, and practised the service.[^mishnah-yoma-1] On the day he bathed five times.[^mishnah-yoma-3] The goat was led out along a road with ten booths, to a cliff, and pushed over it.[^mishnah-yoma-6]",
+        "Today observant Jews fast from sunset until after dark the next day. They also do without washing, leather shoes, scented oils and sex. Health comes first: anyone in danger must eat.[^wikipedia-yom-kippur] Many wear white.[^wikipedia-yom-kippur]",
+        "The evening opens with the prayer Kol Nidre. Through the next day people confess together, hear the book of Jonah, and recall the high priest’s service in a long poem. At nightfall the shofar sounds and the fast is over.[^wikipedia-yom-kippur]"
+      ],
+      "jesus": [
+        "The Gospels do not describe Jesus keeping this day. The letter to the Hebrews uses it to explain his death. The high priest entered “only once a year, and never without blood” (Hebrews 9:7). Christ “entered the Most Holy Place once for all by His own blood, thus securing eternal redemption” (Hebrews 9:12).",
+        "Hebrews says that he went not into a copy but into “heaven itself” (Hebrews 9:24). So his followers may come near to God with confidence (Hebrews 10:19-22). It also compares the animals burned outside the camp with Jesus, who “suffered outside the city gate” (Hebrews 13:11-12).",
+        "Jews do not read the day this way. For them it is still the yearly day of return to God, with repentance, prayer and mending wrongs.[^wikipedia-yom-kippur]"
+      ],
+      "changed": [
+        "When Rome destroyed the temple in the year 70, the sacrifices and the high priest’s service ended. The day did not. Prayer, fasting and repentance carried it on, and the old service is now retold in the synagogue.[^wikipedia-yom-kippur]",
+        "The mood has changed too. The Mishnah remembers it as one of the most joyful days in Israel’s year, when the young women of Jerusalem went out in white.[^mishnah-taanit-4-8]"
+      ],
+      "today": [
+        "Many Jews who keep no other holy day keep this one, and synagogues are at their fullest. In Israel shops close, broadcasts stop and the roads are nearly empty.[^wikipedia-yom-kippur] Samaritans keep the day as well.[^wikipedia-yom-kippur]",
+        "Islam has a fast with a link to it. Hadith tell that Muhammad found the Jews of Medina fasting and told Muslims to fast too. This is Ashura, now a voluntary fast for Sunni Muslims. For Shia Muslims, Ashura is a day of mourning for Husayn.[^wikipedia-ashura]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A yearly day to put things right",
+      "why": "How Hebrews explains the cross"
+    },
+    "stats": {
+      "when": [
+        {
+          "value": "10 Tishrei",
+          "label": "in late September or early October",
+          "source": "wikipedia-yom-kippur"
+        }
+      ],
+      "kept": [
+        {
+          "value": "60.5%",
+          "label": "of Jewish Israelis planned to fast in 2019",
+          "source": "wikipedia-yom-kippur"
+        },
+        {
+          "value": "5",
+          "label": "times the high priest bathed that day",
+          "source": "mishnah-yoma-3"
+        },
+        {
+          "value": "7 days",
+          "label": "he spent getting ready in the temple",
+          "source": "mishnah-yoma-1"
+        }
+      ]
+    },
+    "callouts": {
+      "kept": {
+        "kind": "did-you-know",
+        "text": "The high priest was kept awake all night before the day. If he began to nod off, young priests snapped their fingers and told him to stand on the cold floor. Scholars read to him from Job, Ezra and Chronicles.[^mishnah-yoma-1]"
+      },
+      "changed": {
+        "kind": "in-dispute",
+        "text": "How old is the day in this form? The Bible presents it as given through Moses. Jastrow and Margolis, writing in the early 1900s, noted that Nehemiah 9:1 has a fast on the twenty-fourth of this month and does not mention the tenth. They argued that the day took its full form after Ezra.[^je-atonement-day-of]"
+      },
+      "today-terms": {
+        "kind": "look-closer",
+        "text": "Why is Jonah read in the afternoon? Its theme is God’s readiness to forgive those who turn back. The morning reading from Isaiah says what sort of fast God wants: one that goes with doing right (Isaiah 58:6-7).[^wikipedia-yom-kippur]"
+      }
+    }
+  }
+}

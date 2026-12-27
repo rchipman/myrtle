@@ -1,0 +1,125 @@
+{
+  "id": "quran",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Qur'an",
+  "forms": ["Qur’an", "Quran", "Koran"],
+  "summary": "The holy book of Islam. Muslims believe it is the word of God, revealed in Arabic to the prophet Muhammad between about 610 and 632.",
+  "body": [
+    "The Qur'an is the scripture of Islam. Muslims believe it is God's own word, brought to Muhammad by the angel Gabriel over about 23 years. It has 114 chapters, called suras.",
+    "Muhammad was born in Mecca, in Arabia, about AD 570 and died in 632. Muslims believe he is the last of the prophets, after Adam, Noah, Abraham, Moses and Jesus. Reports of what he said and did, called hadith, guide Muslims alongside the Qur'an.",
+    "The Qur'an is later than the Bible and separate from it, but it speaks of many of the same people. Abraham (Ibrahim), Ishmael, Moses (Musa) and Jesus (Isa) are all prophets in it. Its accounts sometimes match the Bible's and sometimes differ."
+  ],
+  "refs": ["Gen 21:17-20", "Gen 17:20", "Exod 2:3"],
+  "claims": [
+    {
+      "text": "The Qur'an is the central religious text of Islam, and has 114 chapters called suras.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-quran"]
+    },
+    {
+      "text": "Muslims believe that God revealed the Qur'an to Muhammad through the angel Gabriel from about AD 610 until his death in 632.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-quran", "wikipedia-muhammad"]
+    },
+    {
+      "text": "Muhammad was an Arab religious and political leader, born in Mecca about AD 570. Muslims believe he is the last prophet.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-muhammad"]
+    },
+    {
+      "text": "Moses is named in the Qur'an more often than anyone else, about 136 times.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-quran"]
+    },
+    {
+      "text": "How did the Qur'an come to be one written book?",
+      "certainty": "debated",
+      "sources": ["wikipedia-quran"],
+      "positions": [
+        {
+          "label": "Gathered soon after 632",
+          "text": "Muslim tradition says that the first caliph, Abu Bakr, had it collected, and that the caliph Uthman set a standard text, between 644 and 656.",
+          "sources": ["wikipedia-quran"]
+        },
+        {
+          "label": "A longer process",
+          "text": "Some modern scholars argue from early manuscripts and other sources that its text was gathered and settled more gradually.",
+          "sources": ["wikipedia-quran"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "The Qur'an is the holy book of Islam. Muslims believe it is the word of God, spoken in Arabic through the angel Gabriel to the prophet Muhammad, who lived in Arabia from about 570 to 632. It has 114 chapters.[^wikipedia-quran] Many people from the Bible appear in it, among them Abraham, Moses, Mary and Jesus, and it is often worth hearing their stories side by side."
+      ],
+      "kind": [
+        "The Qur'an is a scripture, and first of all one to be heard. Its name means “the recitation.”[^wikipedia-quran] Muslims do not think of Muhammad as its author. They believe he received it and passed it on, a part at a time, and that it completes the messages God gave to earlier prophets.[^wikipedia-quran]",
+        "Muhammad was born in Mecca about 570 and orphaned young. He was about 40, praying in a cave named Hira, when he reported his first visit from the angel Gabriel. He preached that God is one. Facing persecution, he moved to Medina in 622, the year from which the Muslim calendar counts. He died in 632.[^wikipedia-muhammad]",
+        "Muslims call him the Seal of the Prophets, meaning the last of them, from the Qur'an's own words (33:40).[^quran-pickthall][^wikipedia-muhammad]"
+      ],
+      "how": [
+        "The Qur'an's chapters are called suras. They are not in order of time. In general the longer ones come first.[^wikipedia-quran] The opening sura, seven verses long, is recited in every daily prayer.[^wikipedia-quran] A reference such as 2:127 gives the sura and the verse.",
+        "It does not tell its stories from beginning to end as Genesis does. It often recalls a scene its hearers already know and draws a lesson from it.[^wikipedia-quran] The mother of Moses, for example, is told by God to put him in the river and not to fear (28:7).[^quran-pickthall] Exodus tells that scene with a basket among the reeds (Exodus 2:3)."
+      ],
+      "today-terms": [
+        "In today's terms, people often call the Qur'an “the Muslim Bible,” but the match is loose. The Bible is a library by many writers over many centuries. Muslims receive the Qur'an as one message, given to one prophet within about 23 years.[^wikipedia-quran]",
+        "It also lives by ear and by heart. A person who has memorized all of it is called a hafiz, and in prayer it is recited only in Arabic.[^wikipedia-quran]"
+      ],
+      "why": [
+        "Muslims, Jews and Christians share many of the people in these pages. The Qur'an tells Muslims to say that they believe in what was revealed “unto Abraham, and Ishmael, and Isaac, and Jacob, and the tribes,” and in what “Moses and Jesus received” (2:136).[^quran-pickthall] Moses is named about 136 times, more than anyone else.[^wikipedia-quran]",
+        "The stories do not always agree with the Bible's. In sura 37 Abraham is ready to sacrifice his son, and the verse does not name the son (37:102).[^quran-pickthall] Most Muslims today hold that he was Ishmael, and they remember the story at the festival of Eid al-Adha.[^wikipedia-abraham-in-islam] Genesis names Isaac (Genesis 22:2). Knowing both helps each reader understand a neighbour."
+      ],
+      "changed": [
+        "Muslim tradition says that the Qur'an was learned by heart and written on whatever was at hand, such as palm stalks and flat stones. After Muhammad's death the first caliph, Abu Bakr, had it collected. The caliph Uthman later set a standard text, between 644 and 656.[^wikipedia-quran]",
+        "Some modern scholars think the process was longer and less tidy. They point to early manuscripts, such as those found at Sana'a in Yemen in 1972.[^wikipedia-quran]"
+      ],
+      "today": [
+        "The Qur'an is recited in Muslim prayer every day, and some Muslims recite all of it during the nights of Ramadan. Many wash before reading it and take care where they set it down.[^wikipedia-quran]",
+        "It also speaks of earlier scriptures. It says that God revealed the Torah and the Gospel (3:3).[^quran-pickthall] Many Muslims believe those texts were later altered. Others have held that the texts were kept and that the trouble lay in how people interpreted them.[^wikipedia-quran]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A scripture learned by heart",
+      "why": "Shares Abraham, Moses and Jesus"
+    },
+    "stats": {
+      "kind": [
+        {
+          "value": "610 to 632",
+          "label": "AD, when Muslims believe it was revealed",
+          "source": "wikipedia-quran"
+        }
+      ],
+      "how": [
+        {
+          "value": "114",
+          "label": "suras, or chapters",
+          "source": "wikipedia-quran"
+        }
+      ],
+      "why": [
+        {
+          "value": "about 136",
+          "label": "times Moses is named",
+          "source": "wikipedia-quran"
+        }
+      ]
+    },
+    "callouts": {
+      "kind": {
+        "kind": "did-you-know",
+        "text": "You will see the name spelled Qur'an, Quran and Koran. All three are ways of writing the same Arabic word in English letters.[^wikipedia-quran]"
+      },
+      "changed": {
+        "kind": "in-dispute",
+        "text": "How quickly was the Qur'an gathered into one text? Muslim tradition places it within about 25 years of Muhammad's death. Some modern scholars argue for a more gradual process.[^wikipedia-quran]"
+      }
+    }
+  }
+}

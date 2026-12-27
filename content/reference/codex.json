@@ -1,0 +1,33 @@
+{
+  "id": "codex",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "codex",
+  "forms": ["codices"],
+  "summary": "A handwritten book with pages bound along one edge, the form that replaced the scroll. Early Christians copied their Scriptures in it.",
+  "body": [
+    "A codex is an early book: sheets of papyrus or parchment, stacked and bound along one side, with writing on both faces of the page. It is the ancestor of the books we use now. The Romans developed it from wooden writing tablets.",
+    "It had clear advantages over a scroll. It was compact, used less material, and let a reader turn straight to a page. Christians took to it early. By the 100s it seems to have been their usual choice, while most other books were still scrolls. They did not invent it, and why they liked it so much is uncertain.",
+    "The Bible itself does not mention the codex. In its pages people read from scrolls, as Jesus does in Nazareth (Luke 4:17-20). The change matters because many of the oldest copies of the New Testament are pieces of codices."
+  ],
+  "refs": ["Luke 4:17-20"],
+  "claims": [
+    {
+      "text": "In the synagogue at Nazareth, Jesus unrolled a scroll of Isaiah, read from it and rolled it up again.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:17-20"]
+    },
+    {
+      "text": "The Romans developed the codex from wax tablets. It was as common as the scroll by about 300 and had replaced it in the Greek and Roman world by the 500s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex"]
+    },
+    {
+      "text": "Christians preferred the codex from early in the 100s, but how far they led the change is uncertain.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-codex"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

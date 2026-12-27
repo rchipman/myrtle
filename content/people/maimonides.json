@@ -1,0 +1,65 @@
+{
+  "kind": "person",
+  "id": "maimonides",
+  "name": "Maimonides",
+  "say": {
+    "respell": "my-MON-ih-deez"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "רמב״ם",
+    "translit": "Rambam",
+    "meaning": "short for our Rabbi, Moses son of Maimon"
+  },
+  "aliases": ["Rambam", "Moses Maimonides", "Moses ben Maimon"],
+  "placeholder": "man",
+  "summary": "A Jewish teacher of law, philosopher and doctor of the 1100s, born in Spain and settled in Egypt. Also called the Rambam.",
+  "claims": [
+    {
+      "text": "Maimonides was a rabbi, philosopher and physician, and one of the most influential Torah scholars of the Middle Ages.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"]
+    },
+    {
+      "text": "Maimonides was born in Córdoba in Spain in 1138 or 1135, and died in 1204.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"],
+      "section": "when-where"
+    },
+    {
+      "text": "His family left Córdoba after the Almohads conquered it in 1148 and forced Jews and Christians to convert, leave or die. He settled in Egypt by about 1168.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"],
+      "section": "story"
+    },
+    {
+      "text": "His Mishneh Torah, in fourteen books, gathers the binding laws of the Talmud into one ordered code.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"],
+      "section": "role"
+    },
+    {
+      "text": "He served as a doctor at the court of Saladin, and drew up thirteen principles of Jewish faith.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"],
+      "section": "role"
+    },
+    {
+      "text": "His Guide for the Perplexed was controversial in its day, and later influenced Christian thinkers such as Thomas Aquinas.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"],
+      "section": "later"
+    }
+  ],
+  "tags": {
+    "people": ["moses"],
+    "time": {
+      "from": 1138,
+      "to": 1204,
+      "certainty": "consensus",
+      "sources": ["wikipedia-maimonides"]
+    }
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

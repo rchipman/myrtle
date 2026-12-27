@@ -1,0 +1,140 @@
+{
+  "id": "synagogue",
+  "kind": "custom",
+  "placeholder": "artifact-scroll",
+  "term": "synagogue",
+  "forms": ["synagogues"],
+  "summary": "A Jewish community’s gathering, and the building where it meets to read Scripture, pray and learn. Jesus and Paul both taught in synagogues.",
+  "body": [
+    "A synagogue is a Jewish congregation and the place where it meets. The word is Greek for “assembly.” In the first century people met there above all on the Sabbath, to hear the Law and the Prophets read aloud and explained (Acts 13:14-15; 15:21).",
+    "Jesus taught in the synagogues of Galilee, and in Nazareth he stood up to read from Isaiah (Luke 4:15-21). Paul usually began in the synagogue when he reached a new city (Acts 17:1-2).",
+    "A synagogue was not a second temple. Sacrifices belonged to the temple in Jerusalem. After Rome destroyed the temple in the year 70, the synagogue became the main place of Jewish worship, and it still is."
+  ],
+  "refs": ["Luke 4:15-21", "Acts 13:14-15", "Acts 15:21", "Acts 17:1-2"],
+  "claims": [
+    {
+      "text": "Jesus taught in synagogues and read from Isaiah in the synagogue at Nazareth. Paul reasoned from the Scriptures in the synagogue at Thessalonica, as was his custom.",
+      "certainty": "scripture",
+      "refs": ["Luke 4:15-21", "Acts 17:1-2"]
+    },
+    {
+      "text": "The Law of Moses was read in the synagogues every Sabbath.",
+      "certainty": "scripture",
+      "refs": ["Acts 15:21"]
+    },
+    {
+      "text": "The first firm evidence for synagogues comes from Egypt in the 200s BC, where they were called houses of prayer. By the first century AD they were central to Jewish community life.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-synagogue"]
+    },
+    {
+      "text": "The Theodotos inscription shows a synagogue in Jerusalem built for reading the Law and teaching the commandments. Most scholars date it before the year 70.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-theodotos-inscription"]
+    },
+    {
+      "text": "How the synagogue began is debated.",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "In exile",
+          "text": "For a long time the most widely held view was that it began among the Jews in Babylon, after the temple was destroyed in 587 or 586 BC.",
+          "sources": ["wikipedia-synagogue"]
+        },
+        {
+          "label": "In the city gate",
+          "text": "Lee Levine argues that it grew slowly between the 400s and 100s BC, out of the public life that used to go on at the city gate.",
+          "sources": ["wikipedia-synagogue"]
+        },
+        {
+          "label": "In Egypt",
+          "text": "Others look to Jewish communities living in Egypt under Greek rule, where the earliest firm evidence comes from.",
+          "sources": ["wikipedia-synagogue"]
+        }
+      ],
+      "sources": ["wikipedia-synagogue"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "A synagogue is a Jewish congregation, and the building where it meets to read Scripture, pray and learn. When you read that Jesus “entered the synagogue on the Sabbath” (Luke 4:16), picture the whole town together, listening as a scroll is read aloud. No sacrifices were made there; those belonged to the temple in Jerusalem. Jews still gather in synagogues all over the world.[^wikipedia-synagogue]"
+      ],
+      "kind": [
+        "A synagogue is first a gathering of people, and then the place they gather in. The Greek word synagoge means “assembly.” The Hebrew name, bet knesset, means “house of assembly.” Many Jews today say shul, from Yiddish.[^wikipedia-synagogue]",
+        "The oldest name known is different again. Jewish communities in Egypt in the 200s BC called theirs a “house of prayer.”[^wikipedia-synagogue] In the New Testament the word is nearly always used of Jewish meeting places. James uses it once for a gathering of believers in Jesus, where the BSB has “meeting” (James 2:2).[^wikipedia-synagogue]"
+      ],
+      "how": [
+        "The main event was reading the Torah aloud, above all on the Sabbath.[^wikipedia-synagogue] In Pisidian Antioch the Law and the Prophets are read first, and then visitors are asked for “a word of encouragement for the people” (Acts 13:15). In Nazareth Jesus stands up to read, hands the scroll back to the attendant, and sits down to teach (Luke 4:16-21).",
+        "Each synagogue had leaders, such as Jairus (Mark 5:22). The building could serve as a school, a court, a hostel and a place for shared meals.[^wikipedia-synagogue] A Greek inscription from Jerusalem says that Theodotos, a priest, built a synagogue for reading the Law and teaching the commandments. It also had guest rooms for visitors from abroad.[^wikipedia-theodotos-inscription]",
+        "First-century synagogues found at Gamla and Magdala had one main hall. The walls at Magdala were painted in bright colours, and a carved stone there shows a seven-branched menorah.[^wikipedia-gamla][^wikipedia-magdala]"
+      ],
+      "today-terms": [
+        "A synagogue is a place of worship, a classroom and a community centre in one. Many have a school, a library and a kitchen as well as a prayer hall.[^wikipedia-synagogue]",
+        "It is often compared to a church, but the closer match is the people, not the building. Jewish communal prayer needs ten adults, called a minyan, and they can meet in any room.[^wikipedia-synagogue]"
+      ],
+      "why": [
+        "Much of the Gospels and Acts happens in synagogues. Jesus went through Galilee “teaching in their synagogues” (Matthew 4:23). In Nazareth he read from Isaiah and said, “Today this Scripture is fulfilled in your hearing” (Luke 4:21). In Capernaum he healed a man there on the Sabbath (Mark 1:21-26).",
+        "Synagogues also help explain how the news about Jesus spread. In city after city Paul went to the synagogue first. There he met Jews, and Greeks who worshipped God with them (Acts 17:1-4). James could say that Moses “is read in the synagogues on every Sabbath” (Acts 15:21)."
+      ],
+      "changed": [
+        "Nobody knows quite how synagogues began. The Bible has no story of the first one, though Ezra’s public reading of the Law from a wooden platform looks like a forerunner (Nehemiah 8:1-8).[^wikipedia-synagogue] The first firm evidence is from Egypt in the 200s BC. By the first century AD there were probably hundreds.[^wikipedia-synagogue]",
+        "While the temple stood, the synagogue worked beside it, not against it. When Rome destroyed the temple in the year 70, the synagogue became the centre of Jewish worship. Jewish synagogues are turned towards Jerusalem.[^wikipedia-synagogue]",
+        "Some were richly decorated. The one at Dura-Europos in Syria, finished about 244, had walls covered in Bible scenes. Its paintings are now in the National Museum of Damascus.[^wikipedia-dura-europos-synagogue]"
+      ],
+      "today": [
+        "The Torah scrolls are kept in a cabinet called the ark, usually on the side that faces Jerusalem. They are read from a raised platform, the bimah. Many congregations read the whole Torah in a year. A lamp is kept burning near the ark to honour God’s presence.[^wikipedia-synagogue]",
+        "Customs differ. In Orthodox synagogues men and women sit apart. In Reform synagogues, and in many Conservative ones, they sit together.[^wikipedia-synagogue] Samaritans also call their houses of worship synagogues, and theirs face Mount Gerizim.[^wikipedia-synagogue]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A house of prayer and study",
+      "why": "Where Jesus and Paul taught"
+    },
+    "stats": {
+      "kind": [
+        {
+          "value": "56",
+          "label": "times the word is used in the New Testament",
+          "source": "wikipedia-synagogue"
+        }
+      ],
+      "changed": [
+        {
+          "value": "200s BC",
+          "label": "first firm evidence, from Egypt",
+          "source": "wikipedia-synagogue"
+        },
+        {
+          "value": "AD 244",
+          "label": "last building phase at Dura-Europos",
+          "source": "wikipedia-dura-europos-synagogue"
+        }
+      ],
+      "today": [
+        {
+          "value": "10",
+          "label": "adults needed for communal prayer",
+          "source": "wikipedia-synagogue"
+        }
+      ]
+    },
+    "callouts": {
+      "why": {
+        "kind": "in-dispute",
+        "text": "Were there synagogue buildings in Jesus’ day? In 1995 Howard Clark Kee argued that they were not yet a developed part of Jewish life before the war of 66 to 73, and that the Gospels describe a later world. But first-century synagogues have been found, and Chris Keith and Anders Runesson think it almost certain that Jesus preached in such places.[^wikipedia-synagogue]"
+      },
+      "how": {
+        "kind": "look-closer",
+        "text": "What does the Theodotos inscription leave out? It lists reading the Law, teaching the commandments and guest rooms, but not prayer. Margaret Williams suggests that in Jerusalem people went to the temple for that. Others think prayer may still have taken place there.[^wikipedia-theodotos-inscription]"
+      },
+      "changed": {
+        "kind": "did-you-know",
+        "text": "The Dura-Europos paintings survived because of a war. The synagogue stood against the city wall, and defenders filled part of it with sand to strengthen the wall. The town fell to the Persians in about 256 and was never lived in again, so the walls stayed buried until 1932.[^wikipedia-dura-europos-synagogue]"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "haggadah",
+  "kind": "custom",
+  "placeholder": "artifact-scroll",
+  "term": "Haggadah",
+  "forms": ["haggadah", "Passover Haggadah"],
+  "summary": "The book read aloud at the Passover Seder. It gives the order of the meal and tells how God brought Israel out of Egypt.",
+  "body": [
+    "Haggadah is Hebrew for “telling.” It is the book on the table at the Seder, the meal that opens Passover. It sets out the blessings, the four cups of wine, the child’s questions, the story of the Exodus and the songs.",
+    "Reading it is how Jews keep the command to tell their children about leaving Egypt (Exodus 13:8). At its heart is a short passage from Deuteronomy, which begins, “My father was a wandering Aramean” (Deuteronomy 26:5-9).",
+    "No one person wrote it. It grew over centuries from the Bible, the Mishnah and the sayings of the rabbis, and communities have their own versions. In the Middle Ages some copies were richly painted, such as the Golden Haggadah and the Sarajevo Haggadah, both from the 1300s."
+  ],
+  "refs": ["Exod 13:8", "Deut 26:5-9"],
+  "claims": [
+    {
+      "text": "Israel was to tell its children what the LORD did in bringing them out of Egypt, and to recite the story of the Exodus before him.",
+      "certainty": "scripture",
+      "refs": ["Exod 13:8", "Deut 26:5-9"]
+    },
+    {
+      "text": "The Haggadah sets the order of the Seder. It grew over time and has no single author, though its exact dates are unknown.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-passover-haggadah"]
+    },
+    {
+      "text": "The Golden Haggadah, probably made in Barcelona about 1320, and the Sarajevo Haggadah, from the late 1300s, are among the best-known painted copies.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-passover-haggadah"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

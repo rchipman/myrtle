@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "dura-europos",
+  "name": "Dura-Europos",
+  "say": {
+    "respell": "DOOR-uh yoo-ROH-pus"
+  },
+  "placeholder": "place-mesopotamian-medium",
+  "summary": "A ruined frontier town on the Euphrates in Syria, known for a synagogue painted with Bible scenes about AD 244 and an early house church.",
+  "claims": [
+    {
+      "text": "Dura-Europos was founded about 300 BC by Seleucus I, one of the kings who followed Alexander the Great. Rome captured it in AD 165.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dura-europos"],
+      "section": "history"
+    },
+    {
+      "text": "The synagogue at Dura-Europos was finished about AD 244. Scenes from the Hebrew Bible covered its walls, among them the binding of Isaac, Moses and the visions of Ezekiel.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dura-europos-synagogue"],
+      "section": "stood"
+    },
+    {
+      "text": "A house at Dura-Europos was used as a church. It is the earliest house church yet found, and its paintings, from about AD 235, include early pictures of Jesus.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dura-europos"],
+      "section": "stood"
+    },
+    {
+      "text": "The Persians took the town after a siege in AD 256 to 257, and it was left empty. Earth piled against the wall for defense had buried the synagogue, which kept its paintings safe until it was dug up in 1932.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dura-europos", "wikipedia-dura-europos-synagogue"],
+      "section": "archaeology"
+    },
+    {
+      "text": "The synagogue's paintings are now in the National Museum of Damascus. The site itself was looted and badly damaged between 2011 and 2014, during Syria's civil war.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dura-europos", "wikipedia-dura-europos-synagogue"],
+      "section": "today"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 22:9-13", "Exod 3:1-6", "Ezek 37:1-14"],
+    "people": ["moses", "ezekiel", "isaac"],
+    "places": ["syria"]
+  },
+  "location": {
+    "lat": 34.747,
+    "lon": 40.73,
+    "confidence": "certain",
+    "sources": ["wikipedia-dura-europos"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

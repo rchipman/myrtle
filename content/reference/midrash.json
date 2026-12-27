@@ -1,0 +1,34 @@
+{
+  "id": "midrash",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Midrash",
+  "forms": ["midrash", "Midrashim", "midrashim"],
+  "summary": "A Jewish way of reading the Bible closely, asking what its gaps and odd details mean. Also the books that collect such readings.",
+  "body": [
+    "Midrash is a Hebrew word for study or interpretation, from a verb that means to seek or ask. The rabbis noticed every word of Scripture, including what it leaves out, and answered with teachings and stories. Those answers, and the books that gather them, are called midrash.",
+    "One example is young Abram and the idols. Genesis says little about him before God calls him (Genesis 11:27-12:1). The midrash Genesis Rabbah tells how he smashed the idols in his father's shop and was thrown into a fire by Nimrod.",
+    "A midrash does not claim to be another chapter of the Bible. It is a way of thinking with the text, and more than one reading can stand side by side."
+  ],
+  "refs": ["Gen 11:27-12:1", "2 Chr 13:22"],
+  "claims": [
+    {
+      "text": "Midrash means study or interpretation, from a Hebrew root that means to seek or inquire. It names both a way of reading the Bible and the collections of such readings.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-midrash"]
+    },
+    {
+      "text": "Genesis Rabbah tells how Abram smashed the idols in his father's shop and was thrown into a fire by Nimrod.",
+      "certainty": "tradition",
+      "sources": ["sefaria-genesis-rabbah-38-13"]
+    },
+    {
+      "text": "The Hebrew word midrash appears twice in the Bible, both times in Chronicles, where its exact meaning is uncertain. The BSB translates it “Treatise.”",
+      "certainty": "consensus",
+      "refs": ["2 Chr 13:22", "2 Chr 24:27"],
+      "sources": ["wikipedia-midrash"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

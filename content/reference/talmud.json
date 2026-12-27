@@ -1,0 +1,128 @@
+{
+  "id": "talmud",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Talmud",
+  "forms": ["Babylonian Talmud", "Jerusalem Talmud"],
+  "summary": "The great collection of rabbis' teaching, debate and stories, built on the Mishnah. It is central to Jewish law and study.",
+  "body": [
+    "The Talmud is a library of Jewish learning. It has two layers: the Mishnah, a collection of teachings put together about AD 200, and the Gemara, later rabbis' long discussion of it. It holds law, Bible interpretation, sayings and stories.",
+    "There are two Talmuds. The Jerusalem Talmud was made in Galilee in the late 300s or early 400s. The Babylonian Talmud came later, probably in the 500s, and is the one people usually mean.",
+    "The Talmud is later than the Bible, so the Bible never names it. It works from the Bible's words. Its first page asks when to say the Shema, starting from “when you lie down and when you get up” (Deuteronomy 6:7)."
+  ],
+  "refs": ["Deut 6:4-7", "Exod 24:12", "Josh 1:8"],
+  "claims": [
+    {
+      "text": "The Talmud is made up of the Mishnah and the Gemara, a commentary on it by later rabbis.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-talmud-dating"]
+    },
+    {
+      "text": "The Jerusalem Talmud was compiled in Galilee in the late fourth or early fifth century, and the Babylonian Talmud later, probably in the sixth.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-talmud-dating"]
+    },
+    {
+      "text": "Who finished the Babylonian Talmud, and when?",
+      "certainty": "debated",
+      "sources": ["wikipedia-talmud-dating"],
+      "positions": [
+        {
+          "label": "Rav Ashi and Ravina",
+          "text": "Jewish tradition credits two Babylonian sages, Rav Ashi and Ravina II, and places the end of their work around AD 500. Many who hold this view still allow for later editing.",
+          "sources": ["wikipedia-talmud-dating"]
+        },
+        {
+          "label": "Later, by unnamed editors",
+          "text": "Many modern scholars place its making later, in the sixth century.",
+          "sources": ["wikipedia-talmud-dating"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud opens with a discussion of when to recite the Shema in the evening, drawn from the words “when you lie down.”",
+      "certainty": "consensus",
+      "refs": ["Deut 6:7"],
+      "sources": ["sefaria-berakhot-2a"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "The Talmud is a huge collection of Jewish teaching, in which generations of rabbis discuss how to understand the Torah and live by it. It is made of the Mishnah, from about AD 200, and a long discussion of it called the Gemara. Many stories about Bible people that Jews have told for centuries are found here, such as Moses visiting Rabbi Akiva's classroom. It is not part of the Bible, but it is a central text of Jewish life.[^wikipedia-talmud-dating]"
+      ],
+      "kind": [
+        "The Talmud is a set of books that grew out of teaching and argument. Its name is Hebrew for “study” or “learning.”[^wikipedia-talmud-dating] Rabbinic Jews hold that God gave Moses more than the written Torah. An oral Torah came with it, explained and handed on from teacher to student.[^wikipedia-oral-torah] The Talmud gathers that teaching.",
+        "Its core is the Mishnah, which is short and mostly in Hebrew. Around it runs the Gemara, a commentary mostly in Aramaic. The Gemara tests each ruling, looks for its root in the Bible and compares it with other teachings.[^wikipedia-talmud-dating]",
+        "Not everything in it is law. About a third of the Babylonian Talmud is other material, including stories, sayings and readings of Scripture. This is called aggadah.[^wikipedia-talmud-dating]"
+      ],
+      "how": [
+        "A Talmud discussion often starts with a line of the Mishnah and then asks questions of it. One voice objects and another answers.[^wikipedia-talmud-dating] The first page shows the pattern. The Mishnah asks how late a person may say the evening Shema. Rabbi Eliezer gives one answer, the other sages give a second, and Rabban Gamaliel gives a third. All of them are reading the words “when you lie down” (Deuteronomy 6:7).[^sefaria-berakhot-2a]",
+        "The losing side of an argument is often kept, not cut out. A reader meets the whole debate, with the names of the teachers who took part.",
+        "Stories work beside the law. In one, Moses finds God tying small crowns onto the letters of the Torah. God says that a man named Akiva will one day draw heaps of laws from them. Moses visits his class, cannot follow it, and is comforted when Akiva calls one ruling a law given to Moses at Sinai.[^sefaria-menachot-29b]"
+      ],
+      "today-terms": [
+        "In today's terms, the Talmud is something like the full record of a long-running seminar, with the debates left in. A page looks the part. The Mishnah and Gemara sit in the middle, with later commentaries, including Rashi's, printed around them.[^wikipedia-talmud-dating]",
+        "It is usually cited by a page number and a side, a or b. “Menachot 29b” means the second side of leaf 29 in the volume called Menachot.[^wikipedia-talmud-dating]"
+      ],
+      "why": [
+        "The Talmud shows how Jews have read the Bible since the temple fell. When a Path or a deep dive says “the rabbis asked,” the question often comes from here. It fills gaps in the Bible's stories, and it asks hard things of them too, such as why a good teacher like Akiva died as he did.[^sefaria-menachot-29b]",
+        "Christians and other readers use it as well, with care. It was written down centuries after the events of the Bible, so a story in the Talmud tells us first how the rabbis understood a passage. Scholars differ on how much older history it keeps.[^wikipedia-mishnah]"
+      ],
+      "changed": [
+        "The Talmud grew over centuries. The Jerusalem Talmud came first. It was made in Galilee, not in Jerusalem, and is shorter and harder to follow. The Babylonian Talmud took shape in the Jewish academies of what is now Iraq. It became the more widely accepted of the two.[^wikipedia-talmud-dating]",
+        "It also met opposition. In 1240 rabbis had to defend it before the French court in Paris, and copies were burned there in 1242. More were burned in Rome in 1553.[^wikipedia-talmud-dating]",
+        "Printing fixed its shape. Daniel Bomberg printed the first complete Babylonian Talmud in Venice between 1520 and 1523, and almost every edition since has kept his page numbers.[^wikipedia-talmud-dating]"
+      ],
+      "today": [
+        "Orthodox and Conservative Jews treat the Talmud as the basis for later Jewish law. Reform and Reconstructionist Jews value it as part of the Jewish story but do not treat it as binding law.[^wikipedia-torah] Karaite Jews do not accept it, and hold to the Hebrew Bible alone.[^wikipedia-oral-torah]",
+        "It is easier to open than it used to be. In 2017 a full modern English translation went online free at Sefaria.[^wikipedia-talmud-dating]"
+      ]
+    },
+    "hover": {
+      "today-terms": "The debates, with every side kept",
+      "why": "How the rabbis read the Bible"
+    },
+    "stats": {
+      "kind": [
+        {
+          "value": "about 200",
+          "label": "AD, when its core, the Mishnah, was gathered",
+          "source": "wikipedia-torah"
+        }
+      ],
+      "how": [
+        {
+          "value": "2.5 million",
+          "label": "words, roughly, in the Babylonian Talmud",
+          "source": "wikipedia-talmud-dating"
+        }
+      ],
+      "changed": [
+        {
+          "value": "2,711",
+          "label": "double-sided pages in the Vilna edition",
+          "source": "wikipedia-talmud-dating"
+        },
+        {
+          "value": "1523",
+          "label": "first complete printing finished, in Venice",
+          "source": "wikipedia-talmud-dating"
+        }
+      ]
+    },
+    "callouts": {
+      "kind": {
+        "kind": "did-you-know",
+        "text": "The Jerusalem Talmud was not made in Jerusalem. It comes from Galilee, from towns such as Tiberias and Sepphoris, along with Caesarea on the coast.[^wikipedia-talmud-dating]"
+      },
+      "changed": {
+        "kind": "in-dispute",
+        "text": "When was the Babylonian Talmud finished? Tradition credits Rav Ashi and Ravina II, around the year 500. Many modern scholars place it later in the 500s.[^wikipedia-talmud-dating]"
+      }
+    }
+  }
+}

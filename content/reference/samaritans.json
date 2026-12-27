@@ -1,0 +1,55 @@
+{
+  "id": "samaritans",
+  "kind": "word",
+  "placeholder": "crowd-first-century",
+  "term": "Samaritans",
+  "forms": ["Samaritan"],
+  "summary": "A people of Samaria who worship Israel’s God, follow the Law of Moses and hold Mount Gerizim holy. A small community still lives today.",
+  "body": [
+    "Samaritans worship the God of Israel and keep the five books of Moses as their only Scripture. The great difference from Judaism is the place: they believe God chose Mount Gerizim, near Shechem, and not Jerusalem. They had a temple there until the Jewish ruler John Hyrcanus had it destroyed about 111 BC.",
+    "By Jesus’ time the two peoples kept apart: “Jews do not associate with Samaritans” (John 4:9). That gives several stories their force. Jesus asks a Samaritan woman for water, makes a Samaritan the hero of a parable, and notes that the one healed man who came back to thank him was a Samaritan (Luke 10:33-37; 17:15-18).",
+    "Where they came from is disputed. They call themselves descendants of Israel’s northern tribes. 2 Kings tells of foreigners settled in Samaria by Assyria (2 Kings 17:24-41). Today about 900 Samaritans live on Mount Gerizim and in Holon, near Tel Aviv."
+  ],
+  "refs": ["John 4:9", "John 4:19-24", "Luke 10:33-37", "2 Kgs 17:24-41"],
+  "claims": [
+    {
+      "text": "Jews and Samaritans did not associate with each other, and they disagreed about whether to worship on the mountain or in Jerusalem.",
+      "certainty": "scripture",
+      "refs": ["John 4:9", "John 4:20"]
+    },
+    {
+      "text": "Samaritans hold only their own Torah as Scripture and believe that Mount Gerizim is the place God chose. About 900 live today on Mount Gerizim and in Holon.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-samaritans"]
+    },
+    {
+      "text": "The Samaritan temple on Mount Gerizim was destroyed on the orders of John Hyrcanus about 111 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-gerizim"]
+    },
+    {
+      "text": "Where the Samaritans came from is debated.",
+      "certainty": "debated",
+      "positions": [
+        {
+          "label": "Samaritan tradition",
+          "text": "They descend from the tribes of Ephraim, Manasseh and Levi, and kept the true place of worship when others left it in the time of the priest Eli.",
+          "sources": ["wikipedia-samaritans"]
+        },
+        {
+          "label": "Jewish tradition",
+          "text": "They descend from the peoples Assyria settled in Samaria, as 2 Kings 17 tells it. Rabbinic writings call them Cutheans, after the city of Cuthah.",
+          "sources": ["wikipedia-samaritans"]
+        },
+        {
+          "label": "Many modern scholars",
+          "text": "Many Israelites were never deported. The Samaritans come largely from them, mixed with some of the settlers, and the split from the Jews grew over centuries.",
+          "sources": ["wikipedia-samaritans"]
+        }
+      ],
+      "sources": ["wikipedia-samaritans"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

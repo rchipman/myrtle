@@ -1,0 +1,67 @@
+{
+  "kind": "person",
+  "id": "thutmose-iii",
+  "name": "Thutmose III",
+  "say": {
+    "respell": "thoot-MOH-suh thuh THURD"
+  },
+  "placeholder": "egyptian",
+  "summary": "King of Egypt from about 1479 to 1425 BC, known for his wars in Canaan and Syria. Some who date the exodus early place it in his reign.",
+  "claims": [
+    {
+      "text": "Thutmose III was a king of Egypt's 18th Dynasty, from about 1479 to 1425 BC. For about the first 22 years he shared the throne with Hatshepsut, his stepmother and aunt.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thutmose-iii"],
+      "section": "when-where"
+    },
+    {
+      "text": "Thutmose III led at least 16 campaigns in about 20 years. He won a famous battle at Megiddo in Canaan about 1457 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thutmose-iii"],
+      "section": "story"
+    },
+    {
+      "text": "Amenhotep II, his son, ruled beside him at the end and then followed him as king.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-thutmose-iii"],
+      "section": "family"
+    },
+    {
+      "text": "First Kings says Solomon began the temple in the 480th year after Israel came out of Egypt.",
+      "certainty": "scripture",
+      "refs": ["1Kgs 6:1"],
+      "section": "later"
+    },
+    {
+      "text": "The Bible never names the pharaoh of the exodus. Who he was, and whether he can be found in history, is debated.",
+      "certainty": "debated",
+      "refs": ["1Kgs 6:1"],
+      "sources": ["wikipedia-pharaohs-in-the-bible", "wikipedia-the-exodus"],
+      "section": "questions",
+      "positions": [
+        {
+          "label": "Thutmose III, in the 1400s BC",
+          "text": "Counting back 480 years from Solomon's temple, as 1 Kings 6:1 does, lands in his reign. Some who hold this early date name his son Amenhotep II instead.",
+          "sources": ["wikipedia-pharaohs-in-the-bible"]
+        },
+        {
+          "label": "Ramesses II, in the 1200s BC",
+          "text": "This is the most common choice. Exodus names a store city Rameses, and most scholars who look for a date choose the 13th century BC.",
+          "sources": ["wikipedia-pharaohs-in-the-bible"]
+        },
+        {
+          "label": "Another king, or none",
+          "text": "Others name other kings. No period of Egyptian history matches the Bible's account. Most scholars think that the story has some historical basis but is not a record of events, so it may not fit any one reign.",
+          "sources": ["wikipedia-pharaohs-in-the-bible", "wikipedia-the-exodus"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["1Kgs 6:1"],
+    "people": ["moses", "solomon", "ramesses-ii"],
+    "places": ["egypt", "megiddo"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

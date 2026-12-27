@@ -1,0 +1,56 @@
+{
+  "kind": "person",
+  "id": "origen",
+  "name": "Origen",
+  "say": {
+    "respell": "OR-ih-jen"
+  },
+  "aliases": ["Origen of Alexandria"],
+  "placeholder": "greek",
+  "summary": "A Christian teacher and Bible scholar of the 200s, from Alexandria in Egypt. He looked for deeper meanings beneath the plain story.",
+  "claims": [
+    {
+      "text": "Origen was born in Alexandria, Egypt, about 185. His father was put to death for being a Christian.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-origen"],
+      "section": "family"
+    },
+    {
+      "text": "Origen taught new Christians in Alexandria from the age of 18, and later founded a school in Caesarea.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-origen"],
+      "section": "role"
+    },
+    {
+      "text": "Origen made the Hexapla, a critical edition of the Hebrew Bible. In his sermons he often read Bible stories as allegory, as pictures of something deeper.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-origen"],
+      "section": "role"
+    },
+    {
+      "text": "Origen is the first writer known to name Mount Tabor as the mountain where Jesus was transfigured. The Gospels do not name it.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mount-of-transfiguration"],
+      "section": "outside"
+    },
+    {
+      "text": "Under the emperor Decius, Origen was jailed and tortured but would not give up his faith. He died not long after his release, aged 69.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-origen"],
+      "section": "end"
+    },
+    {
+      "text": "Three centuries after his death, some of what Origen taught was condemned. The emperor Justinian called him a heretic in 543, and a church council did so in 553.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-origen"],
+      "section": "outside"
+    }
+  ],
+  "tags": {
+    "passages": ["Mark 9:2-8"],
+    "people": ["eusebius"],
+    "places": ["caesarea", "mount-tabor"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

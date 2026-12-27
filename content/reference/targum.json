@@ -1,0 +1,38 @@
+{
+  "id": "targum",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Targum",
+  "forms": ["Targums"],
+  "summary": "An Aramaic translation of the Hebrew Bible, made for Jews who spoke Aramaic. It often explains as it translates.",
+  "body": [
+    "Targum means translation. When many Jews spoke Aramaic more easily than Hebrew, a translator in the synagogue would put the Bible reading into Aramaic, often adding explanations. In time these versions were written down.",
+    "The two best known are Targum Onkelos on the Torah and Targum Jonathan on the Prophets. Because they explain as they go, they show how Jews in the early centuries AD understood a passage.",
+    "People often connect the custom with Nehemiah 8:8, where the Levites read the Law aloud, “explaining it and giving insight.” The verse does not say whether that included translating."
+  ],
+  "refs": ["Neh 8:8"],
+  "claims": [
+    {
+      "text": "A targum began as a spoken translation of the Hebrew Bible into Aramaic, and often added explanation. The word now usually means a written one.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-targum"]
+    },
+    {
+      "text": "Targum Onkelos on the Torah and Targum Jonathan on the Prophets are the two most important for use in the synagogue.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-targum"]
+    },
+    {
+      "text": "The Talmud says that Onkelos, a convert, translated the Torah and that Jonathan ben Uzziel translated the Prophets.",
+      "certainty": "tradition",
+      "sources": ["sefaria-megillah-3a"]
+    },
+    {
+      "text": "The Levites read from the Book of the Law of God and explained it so that the people could understand.",
+      "certainty": "scripture",
+      "refs": ["Neh 8:8"]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27"
+}

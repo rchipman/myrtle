@@ -1,0 +1,118 @@
+{
+  "id": "mishnah",
+  "kind": "word",
+  "placeholder": "artifact-scroll",
+  "term": "Mishnah",
+  "forms": [],
+  "summary": "The first great written collection of the rabbis' oral teaching, gathered about AD 200 by Judah ha-Nasi. The Talmud is built on it.",
+  "body": [
+    "The Mishnah is a collection of Jewish teachings on how to live by the Torah. It covers prayer, farming, Sabbaths and festivals, marriage, courts, the temple and purity. It often records more than one rabbi's opinion.",
+    "Judah ha-Nasi, a leader of the Jews in Galilee, is credited with putting it together about AD 200. The temple had been gone for more than a century, and teaching that had been passed on by word of mouth was in danger of being lost.",
+    "The Bible never names the Mishnah, which is later. The Gospels do mention an earlier stage of such teaching, “the tradition of the elders” (Mark 7:3-5)."
+  ],
+  "refs": ["Mark 7:3-5", "Deut 6:7", "Exod 24:12"],
+  "claims": [
+    {
+      "text": "The Mishnah is the first written collection of the Jewish oral traditions, compiled in the late second or early third century AD.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mishnah"]
+    },
+    {
+      "text": "Judah ha-Nasi is credited with the final editing of the Mishnah.",
+      "certainty": "tradition",
+      "sources": ["wikipedia-mishnah", "wikipedia-judah-ha-nasi"]
+    },
+    {
+      "text": "The Pharisees of Jesus' day kept a “tradition of the elders,” which included washing hands before eating.",
+      "certainty": "scripture",
+      "refs": ["Mark 7:3-5"]
+    },
+    {
+      "text": "How far can the Mishnah be used as history for the time before it was written?",
+      "certainty": "debated",
+      "sources": ["wikipedia-mishnah"],
+      "positions": [
+        {
+          "label": "With great caution",
+          "text": "Some scholars think its sayings were so reshaped by editors that most cannot be dated or tied to a named teacher.",
+          "sources": ["wikipedia-mishnah"]
+        },
+        {
+          "label": "As a serious source",
+          "text": "Others think that many of its statements and events happened more or less as described, once later editing is allowed for.",
+          "sources": ["wikipedia-mishnah"]
+        }
+      ]
+    }
+  ],
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "term",
+    "sections": {
+      "short": [
+        "The Mishnah is the first great collection of the rabbis' teaching, put together in the land of Israel about AD 200. For generations that teaching had been learned by heart, and the Mishnah set it in order by subject. It covers prayer, festivals, marriage, courts and the temple, and it often gives more than one rabbi's view. The Talmud is a long discussion of it.[^wikipedia-mishnah]"
+      ],
+      "kind": [
+        "The Mishnah is a book of teachings, most of them about practice. Its name comes from a Hebrew verb that means “to repeat” or “to study,” which fits teaching learned by saying it over and over.[^wikipedia-mishnah]",
+        "Rabbinic Jews see it as part of the oral Torah, the teaching they believe God gave Moses at Sinai along with the written one.[^wikipedia-mishnah] One of its books, Pirkei Avot, begins with that chain. Moses “received the Torah at Sinai” and passed it to Joshua, who passed it to the elders, and they to the prophets.[^sefaria-pirkei-avot-1-1]"
+      ],
+      "how": [
+        "The Mishnah is sorted by topic, not by Bible verse. It has six parts, called orders: Seeds, Festival, Women, Damages, Holy Things and Purities. These hold 63 smaller books called tractates.[^wikipedia-mishnah]",
+        "It is brief, and it leaves disagreements standing. On how late the evening Shema may be said, Rabbi Eliezer gives one limit, the sages say midnight, and Rabban Gamaliel says until dawn.[^sefaria-berakhot-2a]",
+        "It usually states a rule without quoting the verse behind it. Finding that verse became one of the jobs of the Gemara, the later layer of the Talmud.[^wikipedia-mishnah][^wikipedia-talmud-dating]"
+      ],
+      "today-terms": [
+        "In today's terms, the Mishnah is close to a handbook written by a committee that printed the minority views too. The Torah says to keep the Sabbath day holy and do no work on it (Exodus 20:8-10). The Mishnah asks what counts as work.",
+        "A reference such as “Avot 5:3” gives the tractate, the chapter and the paragraph. A single paragraph is also called a mishnah.[^wikipedia-mishnah]"
+      ],
+      "why": [
+        "The Romans destroyed the temple in AD 70. Priests could no longer offer sacrifices there, and Jewish life had to find its way without it. The Mishnah helped by showing how the Torah's commands could shape everyday life.[^wikipedia-mishnah]",
+        "For readers of the New Testament it gives useful background. Jesus argues with Pharisees over “the tradition of the elders” (Mark 7:3-5), and Paul says he was zealous “for the traditions of my fathers” (Galatians 1:14). The Mishnah was finished more than a century after them, so it may not match the customs of their day at every point.[^wikipedia-mishnah]"
+      ],
+      "changed": [
+        "Judah ha-Nasi did not start from nothing. He worked from earlier collections, and the Talmud links the unnamed rulings to the school of Rabbi Akiva.[^wikipedia-mishnah] He lived from about AD 135 to 217, and some of his own teachers had been Akiva's students.[^wikipedia-judah-ha-nasi]",
+        "Small additions were made after him. One passage even looks back on his death.[^wikipedia-mishnah] Rabbis in Galilee and in Babylonia went on to discuss the Mishnah line by line, and their discussions became the two Talmuds.[^wikipedia-talmud-dating]"
+      ],
+      "today": [
+        "The Mishnah is still studied, both alone and as part of the Talmud. Most Orthodox Jews, and some others, hold it to be authoritative.[^wikipedia-mishnah] Karaite Jews do not accept the oral Torah.[^wikipedia-oral-torah]",
+        "Some communities learned to chant it. Recordings of Jews singing the Mishnah to many different melodies are kept in archives in Jerusalem.[^wikipedia-mishnah]"
+      ]
+    },
+    "hover": {
+      "today-terms": "A handbook that keeps both sides",
+      "why": "Jewish life after the temple fell"
+    },
+    "stats": {
+      "how": [
+        {
+          "value": "6",
+          "label": "orders, or main parts",
+          "source": "wikipedia-mishnah"
+        },
+        {
+          "value": "63",
+          "label": "tractates, the smaller books inside them",
+          "source": "wikipedia-mishnah"
+        }
+      ],
+      "changed": [
+        {
+          "value": "135 to 217",
+          "label": "AD, about when Judah ha-Nasi lived",
+          "source": "wikipedia-judah-ha-nasi"
+        }
+      ]
+    },
+    "callouts": {
+      "how": {
+        "kind": "look-closer",
+        "text": "Why keep an opinion that lost? The Mishnah often names both sides of a dispute. On the evening Shema it gives three different time limits, each with a name or a group behind it.[^sefaria-berakhot-2a]"
+      },
+      "changed": {
+        "kind": "did-you-know",
+        "text": "The Talmud says that Judah ha-Nasi was born on the day Rabbi Akiva died, so that God had already given the people another great teacher.[^wikipedia-judah-ha-nasi]"
+      }
+    }
+  }
+}

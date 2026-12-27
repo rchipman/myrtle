@@ -264,6 +264,17 @@ today.
 | Seals, trumpets and the dragon | Revelation, "The seven seals", "The seven trumpets", "The little scroll and the two witnesses", "The woman and the dragon", "The beast and its number", "Babylon the great" | Four riders seen from far off on a hill road under a storm sky (6:1-8), no gore; seven angels with trumpets beside a golden altar of incense (8:2-5); a woman clothed with the sun and a red dragon in a night sky (12:1-4); a merchant ship's crew watching smoke rise from a far city (18:17-19). **Commons** in place: Dürer's Four Horsemen, Four Avenging Angels, Apocalyptic Woman, Michael, Beast with Lamb's Horns and Whore of Babylon; Duvet's Beast, Harlot, Fall of Babylon and Winepress; Bamberg pages; Papyrus 115; Luther's 1522 woodcut |
 | All things new | Revelation, "The rider on the white horse", "The thousand years", "A new heaven and a new earth", "The river of life" | A rider on a white horse leading a host on white horses across a sunrise sky (19:11-14); an angel with a great key and chain at the mouth of a pit (20:1-3); a shining city of gold and jewels coming down, with gates of pearl (21:10-21); a clear river from a throne with the tree of life on both banks (22:1-2). **Commons** in place: Duvet's Rider, Satan Bound, New Jerusalem and Fountain of Living Water; Dürer's Angel with the Key; a Byzantine icon of John and Prochoros |
 | Shalmaneser III | person page (elsewhere-bible-links, 2026-12-20); the Gonghe regency and Tushpa event sheets | A likeness from life survives, so his face comes from it, not a painting: the Black Obelisk panel of the king receiving Jehu, or the Kurkh Monolith's standing king. **Commons** only; a stand-in shows today |
+| Akiva | glossary sheet; Moses dive, The Ark, Whole Story (glossary-new-terms-sweep, 2026-12-27) | Old rabbi in Roman Judea, about AD 130; scroll; no halo |
+| Rashi | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Scholar in Troyes, northern France, about 1090; quill and open book |
+| Maimonides | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Jewish physician and scholar in Egypt, about 1180; turban, book |
+| Hammurabi | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Likeness from the top of his law stele (Louvre), not invented |
+| Domitian | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Likeness from a surviving Roman portrait bust |
+| Ramesses II | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Likeness from a surviving statue (Turin, British Museum) |
+| Thutmose III | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Likeness from a surviving statue (Luxor Museum) |
+| Augustine | glossary entry (glossary-new-terms-sweep, 2026-12-27) | North African bishop, about 400; plain robe, book |
+| Jerome | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Lean old scholar at a desk in Bethlehem, about 400; scrolls; no lion, no cardinal's hat |
+| Origen | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Teacher in Alexandria and Caesarea, about 230; columns of a book |
+| Eusebius | glossary entry (glossary-new-terms-sweep, 2026-12-27) | Bishop of Caesarea, about 320, in a library of scrolls and codices |
 
 ## Scenes
 

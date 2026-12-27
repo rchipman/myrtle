@@ -1,0 +1,71 @@
+{
+  "kind": "person",
+  "id": "domitian",
+  "name": "Domitian",
+  "say": {
+    "respell": "duh-MISH-un"
+  },
+  "placeholder": "roman",
+  "summary": "Roman emperor from AD 81 to 96. Many scholars think Revelation was written near the end of his reign, though its date is debated.",
+  "claims": [
+    {
+      "text": "Domitian was born in Rome in AD 51, the younger son of the emperor Vespasian. He followed his brother Titus as emperor in AD 81.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-domitian"],
+      "section": "family"
+    },
+    {
+      "text": "Domitian was killed by court officials in AD 96, and the Senate condemned his memory.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-domitian"],
+      "section": "end"
+    },
+    {
+      "text": "Whether Revelation was written in Domitian's reign is debated.",
+      "certainty": "debated",
+      "refs": ["Rev 1:9"],
+      "sources": ["wikipedia-book-of-revelation", "wikipedia-preterism"],
+      "section": "later",
+      "positions": [
+        {
+          "label": "About 95, under Domitian",
+          "text": "Irenaeus, about 180, wrote that the vision was seen “towards the end of Domitian's reign.” The book is commonly dated to about 95.",
+          "sources": [
+            "irenaeus-against-heresies-5-30",
+            "wikipedia-book-of-revelation"
+          ]
+        },
+        {
+          "label": "Before AD 70",
+          "text": "Some Christians hold that it was written before Jerusalem was destroyed in AD 70. Many of them see the emperor Nero in its beast.",
+          "sources": ["wikipedia-preterism"]
+        }
+      ]
+    },
+    {
+      "text": "How far Domitian persecuted Christians is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-domitian", "eusebius-church-history-3"],
+      "section": "outside",
+      "positions": [
+        {
+          "label": "A persecutor",
+          "text": "Eusebius, writing in the 300s, says Domitian stirred up a persecution, and that John was sent to Patmos in that time.",
+          "sources": ["eusebius-church-history-3"]
+        },
+        {
+          "label": "Little firm evidence",
+          "text": "No writer of Domitian's own time describes trials of Christians for their faith. The historian Brian Jones argues there was no such persecution.",
+          "sources": ["wikipedia-domitian"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:9"],
+    "people": ["john-son-of-zebedee", "eusebius"],
+    "places": ["rome", "patmos"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "person",
+  "id": "eusebius",
+  "name": "Eusebius",
+  "say": {
+    "respell": "yoo-SEE-bee-us"
+  },
+  "aliases": ["Eusebius of Caesarea"],
+  "placeholder": "greek",
+  "summary": "Bishop of Caesarea in the early 300s, who wrote a history of the church from the apostles to his own day, and a guide to the places of the Bible.",
+  "claims": [
+    {
+      "text": "Eusebius was born about 260 to 265, became bishop of Caesarea about 314, and died in 339.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eusebius"],
+      "section": "when-where"
+    },
+    {
+      "text": "Eusebius wrote the Church History, which runs from the apostles to his own time. He worked from a library that had grown out of Origen's books.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eusebius"],
+      "section": "role"
+    },
+    {
+      "text": "Eusebius also wrote the Onomasticon, a guide to places named in the Bible.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-eusebius"],
+      "section": "role"
+    },
+    {
+      "text": "Eusebius records that John was sent to live on the island of Patmos in the time of Domitian.",
+      "certainty": "tradition",
+      "sources": ["eusebius-church-history-3"],
+      "section": "words"
+    },
+    {
+      "text": "How far to trust Eusebius as a historian is debated.",
+      "certainty": "debated",
+      "sources": ["wikipedia-eusebius"],
+      "section": "questions",
+      "positions": [
+        {
+          "label": "A careful witness, with limits",
+          "text": "J. B. Lightfoot defended his honesty, but warned that he did not always tell genuine documents from false ones.",
+          "sources": ["wikipedia-eusebius"]
+        },
+        {
+          "label": "A flatterer of the emperor",
+          "text": "Jacob Burckhardt called him dishonest, and critics since ancient times have said he praised Constantine too much.",
+          "sources": ["wikipedia-eusebius"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Rev 1:9"],
+    "people": ["origen", "domitian", "john-son-of-zebedee"],
+    "places": ["caesarea", "patmos"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

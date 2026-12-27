@@ -1,0 +1,86 @@
+{
+  "kind": "place",
+  "id": "dead-sea",
+  "name": "Dead Sea",
+  "say": {
+    "respell": "DED see"
+  },
+  "original": {
+    "lang": "hebrew",
+    "text": "יָם הַמֶּלַח",
+    "translit": "Yam ha-Melach",
+    "meaning": "sea of salt"
+  },
+  "aliases": ["Salt Sea"],
+  "placeholder": "place-water",
+  "summary": "A very salty lake below sea level where the Jordan River ends. The Bible mostly calls it the Salt Sea.",
+  "claims": [
+    {
+      "text": "The Dead Sea lies between Jordan on the east and the West Bank and Israel on the west. In 2025 its surface was about 440 metres below sea level.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea"],
+      "section": "facts"
+    },
+    {
+      "text": "The Dead Sea is about 34 percent salt. Rivers flow in, but no stream flows out.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea"],
+      "section": "facts"
+    },
+    {
+      "text": "The Salt Sea marks part of the border of the land promised to Israel.",
+      "certainty": "scripture",
+      "refs": ["Num 34:3", "Num 34:12"],
+      "section": "part-in-life"
+    },
+    {
+      "text": "When Israel crossed the Jordan, the water flowing down toward the Salt Sea was cut off.",
+      "certainty": "scripture",
+      "refs": ["Josh 3:16"],
+      "section": "events"
+    },
+    {
+      "text": "Ezekiel sees a river flow from the temple and turn the Dead Sea fresh, so that fishermen spread their nets on its shore.",
+      "certainty": "scripture",
+      "refs": ["Ezek 47:8-10"],
+      "section": "meaning"
+    },
+    {
+      "text": "The Dead Sea Scrolls, hundreds of Jewish writings from about 150 BC to AD 70, were found in caves near Qumran, by the lake, in the 1940s and 1950s.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea"],
+      "section": "people"
+    },
+    {
+      "text": "The Dead Sea has been shrinking fast since the 1960s, because much of the Jordan's water is now drawn off before it arrives.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-dead-sea"],
+      "section": "today"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 14:3", "Num 34:3-12", "Josh 3:16", "Ezek 47:8-10"],
+    "places": ["jordan-river", "sodom", "engedi"]
+  },
+  "location": {
+    "lat": 31.5,
+    "lon": 35.5,
+    "confidence": "certain",
+    "sources": ["wikipedia-dead-sea"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27",
+  "sheet": {
+    "type": "landmark",
+    "hover": {
+      "today": "Salt lake, shrinking since the 1960s",
+      "meaning": "Salt water that will turn fresh"
+    },
+    "eras": {
+      "patriarchs": "The Salt Sea, by Siddim",
+      "exodus": "Edge of the promised land",
+      "conquest-judges": "The Jordan stops short of it",
+      "exile": "Ezekiel sees its water turn fresh"
+    }
+  }
+}

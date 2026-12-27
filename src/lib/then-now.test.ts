@@ -52,6 +52,12 @@ describe("findTerms", () => {
       "So [Rabbi Akiva→@person-akiva] sat by Rabbi Tarfon.",
     );
   });
+  it("leaves the chronicle Seder Olam alone but marks a seder", () => {
+    const seder = { ...ENTRIES[0], id: "seder", term: "Seder", forms: [] };
+    expect(marked("Seder Olam dates it. At the Seder they ask.", [seder])).toBe(
+      "Seder Olam dates it. At the [Seder→seder] they ask.",
+    );
+  });
   it("matches terms and forms on word boundaries", () => {
     expect(marked("Joseph is sold for twenty shekels of silver.")).toBe(
       "Joseph is sold for twenty [shekels→shekel] of silver.",

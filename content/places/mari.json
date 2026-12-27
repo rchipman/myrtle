@@ -1,0 +1,55 @@
+{
+  "kind": "place",
+  "id": "mari",
+  "name": "Mari",
+  "say": {
+    "respell": "MAH-ree"
+  },
+  "placeholder": "place-mesopotamian-large",
+  "summary": "An ancient trading city on the Euphrates in Syria. Its royal letters, from about 1800 to 1750 BC, show the world of herding tribes and prophets.",
+  "claims": [
+    {
+      "text": "Mari is now Tell Hariri, a mound in eastern Syria near the border with Iraq. It was a strong trading city from about 2900 BC to about 1759 BC.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mari-syria"],
+      "section": "history"
+    },
+    {
+      "text": "Hammurabi of Babylon captured Mari and then razed it, about 1761 to 1759 BC. Its last great king was Zimri-Lim.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mari-syria", "wikipedia-hammurabi"],
+      "section": "rulers"
+    },
+    {
+      "text": "Mari was found in 1933, and André Parrot led the first 21 seasons of digging. More than 25,000 clay tablets have come from the site, most of them from the time of Zimri-Lim.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mari-syria"],
+      "section": "archaeology"
+    },
+    {
+      "text": "Prophets at Mari took part in temple festivals and gave advice to the king.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mari-syria"],
+      "section": "daily-life"
+    },
+    {
+      "text": "Looters did great damage to the site during Syria's civil war.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-mari-syria"],
+      "section": "today"
+    }
+  ],
+  "tags": {
+    "passages": ["Gen 12:1-9"],
+    "people": ["hammurabi", "abraham"],
+    "places": ["haran", "babylon", "syria"]
+  },
+  "location": {
+    "lat": 34.54944,
+    "lon": 40.89,
+    "confidence": "certain",
+    "sources": ["wikipedia-mari-syria"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}

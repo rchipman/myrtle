@@ -1,0 +1,49 @@
+{
+  "kind": "person",
+  "id": "jerome",
+  "name": "Jerome",
+  "say": {
+    "respell": "juh-ROHM"
+  },
+  "placeholder": "elder",
+  "summary": "A Christian scholar who died in 420. He made the Latin Bible later called the Vulgate, and did much of his work in Bethlehem.",
+  "claims": [
+    {
+      "text": "Jerome was born in Stridon about 342 to 347 and studied in Rome. He later lived in a monastery in Bethlehem, paid for by Paula, a wealthy Roman widow.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jerome"],
+      "section": "when-where"
+    },
+    {
+      "text": "Pope Damasus I asked Jerome to work on the Latin Bible. The result came to be known as the Vulgate.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jerome"],
+      "section": "role"
+    },
+    {
+      "text": "Jerome translated the Old Testament from Hebrew. Most Christians of his day, Augustine among them, preferred the old Greek translation, the Septuagint.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jerome"],
+      "section": "allies-rivals"
+    },
+    {
+      "text": "At Exodus 34:29 Jerome's Latin says the face of Moses was horned. The Hebrew word is close to the word for horn, and many artists after him gave Moses horns.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-horns-of-moses"],
+      "section": "art"
+    },
+    {
+      "text": "Jerome died in 420. Catholics count him among the four great Latin Fathers of the Church, and Orthodox, Lutheran and Anglican Christians honor him too.",
+      "certainty": "consensus",
+      "sources": ["wikipedia-jerome"],
+      "section": "end"
+    }
+  ],
+  "tags": {
+    "passages": ["Exod 34:29"],
+    "people": ["augustine", "moses"],
+    "places": ["bethlehem", "rome"]
+  },
+  "status": "draft",
+  "checked": "2026-12-27"
+}
