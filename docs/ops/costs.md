@@ -63,8 +63,19 @@ sends its warnings through Resend's API too, at most 50 a day.
 
 **Google AI Studio (Gemini art and narration).** Used from Rob's Mac only, never
 by the site, so readers can't run it up. Batch and Flash only (images never
-Pro). Spend shows in Google Cloud billing on Rob's account; set a budget alert
-there if one isn't on (Google's budgets alert, they don't stop spend).
+Pro). Two things hold it:
+
+- **Our own budget: $50 in all from 2026-12-27**, pictures and voice together,
+  until Rob sets a new one. `npm run gemini:budget` prints what is spent and
+  left. Every paid request goes through `scripts/gemini/budget.mjs`, which
+  refuses a run that would pass the limit before it sends anything, unless
+  `--rob-ok` carries Rob's words. Prices, with their dates and source, are in
+  `scripts/gemini/prices.mjs`; the voice price doubles on 2027-01-01.
+- **AI Studio's monthly spend cap**, set per project on its Spend page
+  (aistudio.google.com/spend). It stops requests, but about ten minutes late,
+  and a batch already running can go past it. Google calls it experimental.
+
+Google Cloud billing has the real bill; its budgets only alert.
 
 **GitHub, Zoho Mail, the domains.** GitHub is free for a public repo, Actions
 included. Zoho Mail is on its free plan. myrtlebible.org and .com renew through

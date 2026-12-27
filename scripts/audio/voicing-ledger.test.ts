@@ -2,10 +2,10 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { usdPerSec } from "../gemini/prices.mjs";
 import {
   LEDGER,
   NOT_PROCESSED,
-  USD_PER_SEC,
   appendSent,
   manifestDiff,
   readLedger,
@@ -17,12 +17,13 @@ import {
   writeReport,
 } from "./voicing-ledger.mjs";
 
+const MODEL = "gemini-3.8-flash-tts";
 const run = (item: string, over: Record<string, unknown>) =>
   runLine({
     date: "2026-12-21T00:00:00Z",
     item,
     path: "p",
-    model: "m",
+    model: MODEL,
     voice: "v",
     batches: [],
     asked: 0,
@@ -51,7 +52,24 @@ describe("voicing ledger", () => {
       keptSec: 9,
       refusedSec: 30,
     });
-    expect(l.usd).toBeCloseTo(40 * USD_PER_SEC, 6);
+    expect(l.usd).toBeCloseTo(40 * usdPerSec(l.date, MODEL), 6);
+    expect(l.usd).toBeCloseTo(0.0045, 6);
+  });
+
+  it("prices a run at its own day, and what it lost at the price it was made at", () => {
+    const clips = [{ key: "x", sec: 100, keptSec: 100 }];
+    const old = run("a", { clips });
+    const now = run("b", {
+      date: "2027-01-04T00:00:00Z",
+      clips,
+      replaced: [{ key: "x", sec: 100, why: "rewrite" }],
+    });
+    expect([old.usd, now.usd]).toEqual([0.0113, 0.0225]);
+    // done in December, fetched in January
+    const late = { date: now.date, pricedAt: "2026-12-31T20:00:00Z", clips };
+    expect(run("c", late).usd).toBe(0.0113);
+    expect(totals([old, now]).byItem.a.thrownUsd).toBe(0.01);
+    expect(totals([now, old]).all.spentUsd).toBe(0.03);
   });
 
   it("charges a replaced clip to the item that made it", () => {

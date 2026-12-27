@@ -208,8 +208,11 @@ describe("several words past a cut clip's end", () => {
 describe("every voicing download goes through voicedClip", () => {
   // a script that asks Gemini for speech (a speechConfig, or a TTS model)
   const voices = /speechConfig|-tts\b/;
-  // the ledger names the model of past runs but voices nothing
-  const notVoicing = new Set(["scripts/audio/voicing-ledger.mjs"]);
+  // the ledger and the price list name the model but voice nothing
+  const notVoicing = new Set([
+    "scripts/audio/voicing-ledger.mjs",
+    "scripts/gemini/prices.mjs",
+  ]);
   const scripts = (dir: string): string[] =>
     readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
       e.isDirectory()

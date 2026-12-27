@@ -24,6 +24,7 @@ import {
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { usdPerSec } from "../gemini/prices.mjs";
 
 export const LEDGER = "data/audio/voicing-ledger.jsonl";
 /** Rob's copy, a section of it (between the markers) is written each time. */
@@ -32,15 +33,6 @@ export const REPORT = path.join(
   "Projects/tfl/product/myrtle/reports/voicing-usage.md",
 );
 
-/** Gemini Flash TTS: 25 audio tokens a second of speech. */
-export const AUDIO_TOKENS_PER_SEC = 25;
-/**
- * Batch price of an audio token: $4.50 a million, half the $9 list price
- * (through 2026-12-31). The text sent is billed too, at well under 1% of the
- * audio, so it is counted (inTokens) but not costed.
- */
-export const USD_PER_AUDIO_TOKEN = 4.5 / 1e6;
-export const USD_PER_SEC = AUDIO_TOKENS_PER_SEC * USD_PER_AUDIO_TOKEN;
 /**
  * Backfill only: what a clip ran before it was kept. Each was voiced after
  * "Say warmly: " (about a second, cut by align-narration.py) and trimmed of
@@ -49,7 +41,15 @@ export const USD_PER_SEC = AUDIO_TOKENS_PER_SEC * USD_PER_AUDIO_TOKEN;
 export const LEAD_SEC = 1;
 
 const round = (n, d = 2) => Math.round(n * 10 ** d) / 10 ** d;
-export const usd = (sec) => round(sec * USD_PER_SEC, 4);
+/**
+ * What a run's audio cost on Batch, at the price of its day (prices.mjs).
+ * The text sent is billed too, at about 1% of the audio, so it is counted
+ * (inTokens) but not costed.
+ */
+export const usd = (sec, when, model) => round(sec * usdPerSec(when, model), 4);
+/** A run's price a second: what it paid, or its day's where it paid nothing. */
+const rate = (l) =>
+  l.audioSec ? l.usd / l.audioSec : usdPerSec(l.date, l.model);
 
 /** Every line of the ledger, oldest first. */
 export function readLedger(file = LEDGER) {
@@ -118,6 +118,8 @@ export function waiting(pathId, sent = readSent(), ledger = readLedger()) {
  */
 export function runLine({
   date = new Date().toISOString(),
+  // when Gemini did the work, if that was before the fetch: the price's day
+  pricedAt = date,
   item,
   path: pathId,
   model,
@@ -166,7 +168,7 @@ export function runLine({
       1,
     ),
     inTokens,
-    usd: usd(audioSec),
+    usd: usd(audioSec, pricedAt, model),
     replaced: replaced.map((r) => ({ ...r, sec: round(r.sec, 1) })),
     ...(recut.length && {
       recut: Object.fromEntries(
@@ -197,7 +199,8 @@ export const replacedWhy = (oldText, newText, because) =>
 /**
  * Totals over the ledger, overall, by path and by item. Spent is every
  * second of audio paid for; thrown away is what was refused, plus every
- * kept clip a later run replaced, charged to the item that made it; kept is
+ * kept clip a later run replaced, charged to the item that made it at the
+ * price it was made at; kept is
  * what is left. Trimmed is the part of a kept clip's audio cut before it
  * was published (the spoken lead, the silences, the static). `live(path,
  * key, hash)` gives a clip's length as published now, or null when that
@@ -220,6 +223,7 @@ export function totals(lines, live = () => null) {
     spentSec: 0,
     refusedSec: 0,
     replacedSec: 0,
+    thrownUsd: 0,
     madeSec: 0,
     spentUsd: 0,
     estimates: 0,
@@ -246,6 +250,7 @@ export function totals(lines, live = () => null) {
       g.refused += l.refused.length;
       g.spentSec += l.audioSec;
       g.refusedSec += l.refusedSec;
+      g.thrownUsd += l.refusedSec * rate(l);
       g.spentUsd += l.usd;
       if (l.estimate) g.estimates++;
     }
@@ -254,12 +259,14 @@ export function totals(lines, live = () => null) {
     const replace = (was, sec) => {
       const owner = was?.item ?? "before the ledger";
       const charged = [all, byPath[l.path], (byItem[owner] ??= blank())];
+      const lost = sec * (was?.rate ?? rate(l));
       for (const g of charged) {
         g.replaced++;
         g.replacedSec += sec;
+        g.thrownUsd += lost;
       }
       // kept on the take, so a re-cut that publishes it again can undo it
-      if (was) Object.assign(was, { sec, charged });
+      if (was) Object.assign(was, { sec, charged, lost });
     };
     for (const r of l.replaced)
       replace(current.get(`${l.path}|${r.key}`), r.sec);
@@ -274,6 +281,7 @@ export function totals(lines, live = () => null) {
         for (const g of t.charged) {
           g.replaced--;
           g.replacedSec -= t.sec;
+          g.thrownUsd -= t.lost;
         }
         t.charged = null;
       }
@@ -283,6 +291,7 @@ export function totals(lines, live = () => null) {
         for (const g of t.groups) {
           g.refused--;
           g.refusedSec -= t.sec;
+          g.thrownUsd -= t.sec * t.rate;
           g.saved++;
         }
         made.push(t);
@@ -298,6 +307,7 @@ export function totals(lines, live = () => null) {
         item: l.item,
         groups,
         sec: r.sec ?? 0,
+        rate: rate(l),
         refused: true,
       });
     for (const [key, [sec, hash]] of Object.entries(l.kept ?? {})) {
@@ -305,6 +315,7 @@ export function totals(lines, live = () => null) {
         item: l.item,
         groups,
         sec: live(l.path, key, hash) ?? sec,
+        rate: rate(l),
         refused: false,
       };
       takes.set(take(key), clip);
@@ -326,7 +337,7 @@ export function totals(lines, live = () => null) {
       trimmedSec: round(g.spentSec - g.refusedSec - madeSec, 1),
       spentUsd: round(g.spentUsd, 2),
       thrownSec: round(thrownSec, 1),
-      thrownUsd: round(usd(thrownSec), 2),
+      thrownUsd: round(g.thrownUsd, 2),
       keptSec: round(keptSec, 1),
       keptShare: g.spentSec ? round(keptSec / g.spentSec, 3) : 0,
     };

@@ -21,19 +21,21 @@ import {
 import os from "node:os";
 import path from "node:path";
 import { voicedClip } from "./narration-clip.mjs";
+import { appendRun, readLedger, runLine } from "./voicing-ledger.mjs";
+import { openRun, settle, takeOk } from "../gemini/budget.mjs";
 import {
-  appendRun,
-  readLedger,
-  runLine,
   AUDIO_TOKENS_PER_SEC,
-} from "./voicing-ledger.mjs";
+  batchEnds,
+  usdPerSec,
+} from "../gemini/prices.mjs";
 
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const MODEL = "gemini-3.8-flash-tts";
 const VOICE = "Sulafat";
 const LEAD = "Say warmly: ";
 const OUT = "data/audio/names-audit/tryout.json";
-const [cmd, arg, ...rest] = process.argv.slice(2);
+const [robOk, argv] = takeOk(process.argv.slice(2));
+const [cmd, arg, ...rest] = argv;
 const headers = {
   "Content-Type": "application/json",
   "x-goog-api-key": process.env.GEMINI_API_KEY,
@@ -55,18 +57,27 @@ if (cmd === "submit") {
     },
     metadata: { key: c.id },
   }));
-  const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
-    method: "POST",
-    headers,
-    body: JSON.stringify({
+  // 2.2 words a second and the spoken lead, as narrate.mjs counts
+  const words = spec.reduce((a, c) => a + sent(c).split(" ").length + 2, 0);
+  const usd = (words / 2.2) * usdPerSec(batchEnds(), MODEL);
+  const run = openRun({
+    kind: "voice",
+    what: "names tryout",
+    model: MODEL,
+    service: "batch",
+    usd,
+    ok: robOk,
+  });
+  const { json: job } = await run.post({
+    usd,
+    body: {
       batch: {
         display_name: "myrtle-names-tryout",
         input_config: { requests: { requests } },
       },
-    }),
+    },
   });
-  const job = await res.json();
-  if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
+  run.close();
   writeFileSync(OUT, JSON.stringify(spec, null, 1) + "\n");
   console.log(
     `${job.name}, ${spec.length} clips; then: fetch ${job.name} --for <item>`,
@@ -82,8 +93,10 @@ if (cmd === "submit") {
       throw new Error(`${arg}: ${JSON.stringify(job).slice(0, 400)}`);
     const state = job.metadata?.state ?? job.state ?? "";
     if (/SUCCEEDED/.test(state)) break;
-    if (/FAILED|CANCELLED|EXPIRED/.test(state))
+    if (/FAILED|CANCELLED|EXPIRED/.test(state)) {
+      if (/FAILED/.test(state)) settle(arg, 0);
       throw new Error(`${arg}: ${state}`);
+    }
     console.log(new Date().toISOString().slice(11, 19), state);
     await new Promise((r) => setTimeout(r, 30_000));
   }
@@ -140,8 +153,10 @@ if (cmd === "submit") {
       recut: [],
       inTokens: null,
       source: "names-tryout.mjs",
+      pricedAt: job.metadata?.endTime,
     }),
   );
+  settle(arg, line.usd);
   console.log(
     `saved ${clips.length}; $${line.usd.toFixed(3)} (${AUDIO_TOKENS_PER_SEC} tokens/s)`,
   );

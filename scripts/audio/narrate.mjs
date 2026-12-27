@@ -26,6 +26,7 @@
 // Usage:
 //   node scripts/audio/narrate.mjs lines <path>            what would be voiced, and a cost estimate
 //   node --env-file=.env scripts/audio/narrate.mjs submit <path> [--only <prefix>[,<prefix>...]]
+//   (refused when it would pass Myrtle's Gemini budget: scripts/gemini/budget.mjs)
 //   node --env-file=.env scripts/audio/narrate.mjs fetch <path> <batches/ID> --for <item> [--only <key prefix>] [--why "reason"]
 //   (--for names the status item the run is for; --why says why clips with
 //   unchanged words are voiced again. Each fetch adds its line to
@@ -60,10 +61,8 @@ import {
 import { stamp } from "./clip-versions.mjs";
 import { sendBatches } from "./send-batches.mjs";
 import {
-  AUDIO_TOKENS_PER_SEC,
   NOT_PROCESSED,
   SENT,
-  USD_PER_SEC,
   appendRun,
   appendSent,
   readLedger,
@@ -71,6 +70,12 @@ import {
   runLine,
   waiting,
 } from "./voicing-ledger.mjs";
+import { openRun, settle, summary, takeOk, tally } from "../gemini/budget.mjs";
+import {
+  AUDIO_TOKENS_PER_SEC,
+  batchEnds,
+  usdPerSec,
+} from "../gemini/prices.mjs";
 import { misread, pronounced, spoken } from "./spoken.mjs";
 import { diveLines } from "./dive-lines.mjs";
 import { QUESTIONS, questionLines } from "./question-lines.mjs";
@@ -88,11 +93,12 @@ const VOICE = "Sulafat";
 const LEAD = "Say warmly: ";
 // ~2.2 words a second paid for, the lead and the silences counted (for the
 // estimate; measured on the questions pilot. narration-clip.mjs judges each
-// clip at 2.6); the price is the ledger's (voicing-ledger.mjs).
+// clip at 2.6); the price is the day's (scripts/gemini/prices.mjs).
 const WORDS_PER_SEC = 2.2;
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
-const [cmd, pathId, ...rest] = process.argv.slice(2);
+const [robOk, argv] = takeOk(process.argv.slice(2));
+const [cmd, pathId, ...rest] = argv;
 const dive = pathId?.startsWith("dive-") ? pathId.slice(5) : null;
 // clips in a batch; a question's are short (about 9 s), and 6,000 of them in
 // forties would be 150 batches, past the 100 Gemini lets wait at once
@@ -299,7 +305,11 @@ function todo(only) {
 function estimate(ls) {
   const words = ls.reduce((a, l) => a + l.text.split(" ").length, 0);
   const secs = words / WORDS_PER_SEC;
-  return { words, minutes: Math.round(secs / 60), usd: secs * USD_PER_SEC };
+  return {
+    words,
+    minutes: Math.round(secs / 60),
+    usd: secs * usdPerSec(batchEnds(), MODEL),
+  };
 }
 
 const key = process.env.GEMINI_API_KEY;
@@ -351,29 +361,37 @@ async function submit() {
   // gigabyte of base64, more than one JSON string can hold.
   const fetchLine = (names) =>
     `then: node --env-file=.env scripts/audio/narrate.mjs fetch ${pathId} ${names.join(" ")} --for <item>`;
+  const e = estimate(ls);
+  const run = openRun({
+    kind: "voice",
+    what: `narration ${pathId}`,
+    model: MODEL,
+    service: "batch",
+    usd: e.usd,
+    ok: robOk,
+  });
   const names = await sendBatches(
     Math.ceil(requests.length / CHUNK),
     async (n) => {
       const i = n * CHUNK;
-      const res = await fetch(`${API}/models/${MODEL}:batchGenerateContent`, {
-        method: "POST",
-        headers,
-        body: JSON.stringify({
+      const { usd } = estimate(ls.slice(i, i + CHUNK));
+      const { json: job } = await run.post({
+        usd,
+        body: {
           batch: {
             display_name: `myrtle-narration-${pathId}-${n + 1}`,
             input_config: {
               requests: { requests: requests.slice(i, i + CHUNK) },
             },
           },
-        }),
+        },
       });
-      const job = await res.json();
-      if (!res.ok) throw new Error(JSON.stringify(job).slice(0, 600));
       // on disk before the next is sent: these lines are paid for now
       const line = {
         date: new Date().toISOString(),
         path: pathId,
         batch: job.name,
+        usd: Math.round(usd * 1e4) / 1e4,
         lines: Object.fromEntries(
           requests
             .slice(i, i + CHUNK)
@@ -392,7 +410,7 @@ async function submit() {
     },
     fetchLine,
   );
-  const e = estimate(ls);
+  run.close();
   console.log(
     `${names.length} batches, ${ls.length} clips, ~${e.minutes} min, ~$${e.usd.toFixed(2)}`,
   );
@@ -477,6 +495,9 @@ async function fetchBatch(name, { only, because, item, paid }) {
         batch: name,
         failed: state,
       });
+      // one cancelled or expired may have been paid for in part, so it stays
+      // in the budget at its estimate
+      if (/FAILED/.test(state)) settle(name, 0);
       throw new Error(`${name}: ${state}`);
     }
     console.log(new Date().toISOString().slice(11, 19), state);
@@ -611,8 +632,10 @@ async function fetchBatch(name, { only, because, item, paid }) {
             refusedAgain,
             inTokens: paid ? null : all.reduce((a, x) => a + x.inTokens, 0),
             source: "narrate.mjs",
+            pricedAt: job.metadata?.endTime,
           }),
         );
+        if (!paid) settle(name, line.usd);
         console.log(
           paid
             ? `ledger: ${recut.length} clips re-cut from ${name}, logged before`
@@ -648,6 +671,7 @@ if (cmd === "lines" && rest.includes("--json")) {
   console.log(
     `${all.length} lines, ${waiting(pathId).size} sent and not fetched, ${t.length} to voice: ${e.words} words, ~${e.minutes} min of audio, ~$${e.usd.toFixed(2)} on Batch`,
   );
+  console.log(summary(tally(), e.usd));
   if (rest.includes("--list"))
     for (const l of t) console.log(l.key, "|", l.text.slice(0, 90));
   const odd = all.flatMap((l) =>

@@ -52,6 +52,7 @@
     "audio:names-audit": "\"${MYRTLE_DATA:-$HOME/Library/Application Support/myrtle}/align-venv/bin/python\" -I scripts/audio/names-audit.py",
     "audio:names-audit-report": "node scripts/audio/names-audit-report.mjs",
     "audio:clip-tails": "node scripts/audio/clip-tails.mjs",
+    "gemini:budget": "node scripts/gemini/budget.mjs",
     "audio:ledger": "node scripts/audio/voicing-ledger.mjs",
     "build:main": "sh scripts/build-main.sh",
     "art:card-glass": "tsx --conditions=react-server scripts/art/card-back-glass.ts",

@@ -190,7 +190,7 @@ If the host is down, blocked or capped, pages keep working
   sent and the lines it holds, so `narrate.mjs submit` never pays twice.
 - `data/audio/voicing-ledger.jsonl` is not media: it is the record of every
   voicing run and what it cost (`npm run audio:ledger`), kept in git and
-  never synced.
+  never synced. `data/art/picture-ledger.jsonl` is the same for pictures.
 - The sync reads its settings in Next.js's order (`ENV_FILES`: the
   environment, `.env.production.local`, `.env.local`, `.env.production`,
   `.env`), so it agrees with the build about whether the host is on.
