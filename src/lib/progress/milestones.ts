@@ -114,8 +114,13 @@ export function gatedStationIndex(
   catalog: Catalog,
   stations: Array<Pick<Station, "id" | "xp">>,
   t = Infinity,
+  // The answer at each moment already looked at. Without it every waiting
+  // review doubles the work, and about 25 of them freeze the page.
+  known = new Map<number, number>(),
 ): number {
   if (stations.length === 0) return 0;
+  const seen = known.get(t);
+  if (seen !== undefined) return seen;
   const s = Number.isFinite(t) ? asOf(state, t) : state;
   const byXp = stationFor(xpBreakdown(s, catalog).total, stations)!.index;
   let cap = byXp;
@@ -125,7 +130,7 @@ export function gatedStationIndex(
     if (!(m.openedAt - 1 < t)) continue;
     cap = Math.min(
       cap,
-      gatedStationIndex(state, catalog, stations, m.openedAt - 1),
+      gatedStationIndex(state, catalog, stations, m.openedAt - 1, known),
     );
   }
   let idx = 0;
@@ -137,6 +142,7 @@ export function gatedStationIndex(
     }
     idx++;
   }
+  known.set(t, idx);
   return idx;
 }
 
