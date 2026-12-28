@@ -68,16 +68,18 @@ export default function BibleTimelinePage() {
             never half empty; on phones the way in comes before the list */}
         <div className="mt-10 grid grid-cols-1 gap-(--space-7) lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div className="lg:sticky lg:top-24 lg:self-start">
-            <section aria-labelledby="short-title">
-              <SectionHeading id="short-title" title="In short" />
-              <div className="mt-3 max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read">
-                {page.short.map((p, i) => (
-                  <p key={i}>{p}</p>
-                ))}
-              </div>
-            </section>
+            {page.short.length > 0 && (
+              <section aria-labelledby="short-title">
+                <SectionHeading id="short-title" title="In short" />
+                <div className="mt-3 max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read">
+                  {page.short.map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                </div>
+              </section>
+            )}
 
-            <div className="mt-6 flex flex-wrap gap-3">
+            <div className="not-first:mt-6 flex flex-wrap gap-3">
               <ButtonLink href={page.eras[0].href}>
                 Start at the beginning
               </ButtonLink>

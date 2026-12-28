@@ -96,12 +96,16 @@ export default async function GospelQuestionPage({
       <script
         {...breadcrumbs([
           ["Home", "/"],
+          ["The Bible timeline", "/eras"],
+          ["The Life of Jesus", "/eras/jesus"],
           [page.title, FOUR_GOSPELS_HREF],
           [d.title, gospelQuestionHref(d.id)],
         ])}
       />
       <Breadcrumb
         items={[
+          { label: "Bible timeline", href: "/eras" },
+          { label: "The Life of Jesus", href: "/eras/jesus" },
           { label: page.title, href: FOUR_GOSPELS_HREF },
           { label: d.title },
         ]}

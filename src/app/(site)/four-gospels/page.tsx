@@ -149,16 +149,15 @@ export default function Page() {
         <section
           id="why"
           aria-labelledby="why-title"
-          className="mt-16 scroll-mt-20 border-t border-rule pt-10"
+          className="mt-16 scroll-mt-20"
         >
           <div className="max-w-3xl">
             <p className={KICKER}>The big picture</p>
-            <h2
+            <SectionHeading
               id="why-title"
-              className="mt-1 font-read text-read-2 leading-read-tight font-medium text-balance"
-            >
-              {page.why.title}
-            </h2>
+              title={page.why.title}
+              className="mt-1"
+            />
             <div className={`mt-5 ${GOSPEL_PROSE}`}>
               {page.why.body.map((p, i) => (
                 <Marked key={i} text={p} />
@@ -178,15 +177,14 @@ export default function Page() {
         <section
           id="decide"
           aria-labelledby="decide-title"
-          className="mt-16 max-w-3xl scroll-mt-20 border-t border-rule pt-10"
+          className="mt-16 max-w-3xl scroll-mt-20"
         >
           <p className={KICKER}>Over to you</p>
-          <h2
+          <SectionHeading
             id="decide-title"
-            className="mt-1 font-read text-read-2 leading-read-tight font-medium"
-          >
-            You decide
-          </h2>
+            title="You decide"
+            className="mt-1"
+          />
           <p className="mt-5 max-w-(--read-measure) font-read text-read-1 leading-read">
             {page.decide}
           </p>
