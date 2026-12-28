@@ -281,6 +281,34 @@ describe("milestone gates", () => {
     expect(pendingMilestones(s, catalog, stations).length).toBeGreaterThan(0);
   });
 
+  it("many reviews left waiting don't freeze the page", () => {
+    // 40 one-card books, each collected a minute apart and never reviewed:
+    // 44 waiting milestones, which doubled the work each until 2026-12-28.
+    const books = Array.from({ length: 40 }, (_, i) => `book-${i + 1}`);
+    const many: Catalog = {
+      books: books.map((id) => ({
+        id,
+        title: id,
+        ideas: [`${id}-idea`],
+        questions: [{ quiz: `${id}-quiz`, q: "q1" }],
+        cards: [{ idea: `${id}-idea`, quiz: `${id}-quiz`, questions: ["q1"] }],
+      })),
+    };
+    const s = state({
+      answers: books.map((id, i) => ({
+        ...answer(`${id}-idea`, "q1", true, T0 + i * MIN),
+        quiz: `${id}-quiz`,
+        book: id,
+      })),
+    });
+    const start = performance.now();
+    // The first book's review opened with the first card: held at the start.
+    expect(gatedStationIndex(s, many, stations)).toBe(0);
+    // Every book's review, and the newest of the four card counts.
+    expect(pendingMilestones(s, many, stations)).toHaveLength(41);
+    expect(performance.now() - start).toBeLessThan(2000);
+  });
+
   it("passing a later card milestone covers earlier ones", () => {
     const s = state({ milestones: [sitting("cards:30", 5, 5, T0)] });
     expect(isPassed(s, { id: "cards:10", kind: "cards", of: "10" })).toBe(true);

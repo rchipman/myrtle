@@ -52,8 +52,17 @@ describe("review presets", () => {
     for (const p of REVIEW_PRESETS) {
       expect(p.name).toMatch(/^[a-z0-9-]+$/);
       expect(p.shows.length).toBeGreaterThan(10);
+      // The summary too: a state can build and still hang the page it opens.
       if (p.recipe)
-        expect(() => buildRecipe(p.recipe!, content, NOW)).not.toThrow();
+        expect(() =>
+          journeySummary(
+            buildRecipe(p.recipe!, content, NOW),
+            content.catalog,
+            content.stations!,
+            content.awards!,
+            localDay(NOW),
+          ),
+        ).not.toThrow();
     }
   });
 
