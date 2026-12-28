@@ -474,9 +474,9 @@ export const Quiz = z.object({
   chapter: z.number().int().min(1).max(150).optional(),
   book: Id,
   /**
-   * A chapter quiz only: the chapter in two plain sentences, shown above its
-   * Bible text as "In short" (seo-landing-pages). What happens, not what it
-   * means; no summary, no block.
+   * A chapter quiz only: the chapter in two plain sentences, shown below its
+   * Bible text as "In short", and above the next chapter's as its refresher
+   * (chapter-refresher). What happens, not what it means.
    */
   summary: z.string().min(80).max(300).optional(),
   questions: z.array(QuizQuestion).min(1),

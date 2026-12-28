@@ -19,7 +19,7 @@ export function HardNote({ note }: { note: string }) {
       aria-label="About this chapter"
       className={cn(
         PANEL_INSET,
-        "hard-note mb-6 flex max-w-prose items-start gap-2.5 px-3 py-2.5 font-ui type-ui-caption text-ink",
+        "hard-note mb-6 flex items-start gap-2.5 px-3 py-2.5 font-ui type-ui-caption text-ink",
       )}
     >
       <BookOpen aria-hidden className="mt-0.5 size-4 shrink-0 text-ink-muted" />

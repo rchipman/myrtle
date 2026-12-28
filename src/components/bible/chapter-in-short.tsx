@@ -4,31 +4,25 @@ import Link from "@/components/myrtle/link";
 import { OpenCue } from "@/components/myrtle/open-cue";
 import { Portrait } from "@/components/myrtle/portrait";
 import { ThemeMedallion } from "@/components/myrtle/theme-medallion";
+import { Disclosure } from "@/components/myrtle/disclosure";
 import type { ChapterLead } from "@/lib/content/chapter-lead";
+import type { ChapterRefresher as Refresher } from "@/lib/content/chapter-refresher";
 import { cn } from "@/lib/cn";
 import { CARD_LINK } from "@/lib/ui";
 
 /**
- * Myrtle's own two sentences above a chapter's Bible text (seo-landing-pages,
- * Rob 2026-12-28: "only the two-sentence summary goes above the Bible text").
- * A chapter with no summary written has no block.
+ * One closed line above the Bible text: what happened just before, for a
+ * reader who wants it, and nothing about the chapter being opened
+ * (chapter-refresher, Rob 2026-12-28). Which chapters have one:
+ * src/lib/content/chapter-refresher.ts.
  */
-export function ChapterInShort({
-  kicker,
-  summary,
-}: {
-  /** "Genesis 1 · Creation and the Flood" */
-  kicker: string;
-  summary: string;
-}) {
+export function ChapterRefresher({ from, summary }: Refresher) {
   return (
-    <section aria-labelledby="in-short" className="mb-8">
-      <p className="type-kicker text-ink-muted">{kicker}</p>
-      <h2 id="in-short" className="mt-1 type-ui-heading text-ink">
-        In short
-      </h2>
-      <p className="mt-2 font-read text-read-1 leading-read">{summary}</p>
-    </section>
+    <Disclosure title="Need a refresher?" flat className="mb-8">
+      <p className="font-read text-read-1 leading-read">
+        In {from}: {summary}
+      </p>
+    </Disclosure>
   );
 }
 
@@ -36,17 +30,29 @@ const CHIP =
   "inline-flex min-h-11 items-center gap-2 rounded-full border border-rule bg-surface-raised py-1 pr-3.5 pl-1 type-ui-label text-ink hover:border-ink-muted focus-visible:outline-2 focus-visible:outline-focus";
 
 /**
- * Below the text: who and where the chapter names that Myrtle has written
- * about, and the key ideas that read it (the same decision: "people and key
- * idea go below it"). Each part shows only when it has something to show.
+ * Below the text: the chapter's own two sentences as a recap (In short), who
+ * and where it names that Myrtle has written about, and the key ideas that
+ * read it. Each part shows only when it has something to show.
  */
-export function ChapterAround({ names, ideas }: ChapterLead) {
-  if (!names.length && !ideas.length) return null;
+export function ChapterAround({
+  summary,
+  names,
+  ideas,
+}: ChapterLead & { summary?: string }) {
+  if (!summary && !names.length && !ideas.length) return null;
   return (
     <section aria-label="More on this chapter" className="mt-10">
+      {summary && (
+        <>
+          <h2 className="type-ui-heading text-ink">In short</h2>
+          <p className="mt-2 font-read text-read-1 leading-read">{summary}</p>
+        </>
+      )}
       {names.length > 0 && (
         <>
-          <h2 className="type-ui-heading text-ink">Who and where</h2>
+          <h2 className={cn("type-ui-heading text-ink", summary && "mt-8")}>
+            Who and where
+          </h2>
           <ul className="mt-3 flex flex-wrap gap-2">
             {names.map((n) => (
               <li key={n.href}>
@@ -77,7 +83,7 @@ export function ChapterAround({ names, ideas }: ChapterLead) {
           <h2
             className={cn(
               "type-ui-heading text-ink",
-              names.length > 0 && "mt-8",
+              (summary || names.length > 0) && "mt-8",
             )}
           >
             {ideas.length === 1 ? "Key idea" : "Key ideas"}

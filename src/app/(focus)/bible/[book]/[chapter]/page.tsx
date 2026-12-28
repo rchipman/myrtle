@@ -52,12 +52,12 @@ import {
   journeyCatalog,
   quizView,
 } from "@/lib/content/site-content";
-import { ERAS } from "@/lib/story";
 import { curl } from "@/lib/curly";
 import { chapterLead } from "@/lib/content/chapter-lead";
+import { chapterRefresher } from "@/lib/content/chapter-refresher";
 import {
   ChapterAround,
-  ChapterInShort,
+  ChapterRefresher,
 } from "@/components/bible/chapter-in-short";
 import { HardNote } from "@/components/bible/hard-note";
 import { ChapterCheck } from "@/components/progress/chapter-check";
@@ -238,6 +238,7 @@ export default async function Page({
   }
   arcs.sort((a, b) => a.from - b.from);
   const quiz = chapterQuiz(id, chapter);
+  const refresher = chapterRefresher(book, chapter);
   const after = neighbours(book.osis, chapter).next;
   const next = after && {
     href: bibleHref(after.osis, after.chapter),
@@ -245,7 +246,6 @@ export default async function Page({
   };
   const links = chapterLinks(book.osis, chapter);
   const eraId = chapterEra(book.osis, chapter);
-  const era = ERAS.find((e) => e.id === eraId)?.label;
   // a hard chapter's note: above the text, and the read-along's autoplay
   // waits on it (MVP goal 13)
   const hard = hardNote(book.osis, chapter);
@@ -375,12 +375,7 @@ export default async function Page({
             </div>
           </header>
           {hard && <HardNote note={hard} />}
-          {quiz?.summary && (
-            <ChapterInShort
-              kicker={era ? `${title} · ${era}` : title}
-              summary={curl(quiz.summary)}
-            />
-          )}
+          {refresher && <ChapterRefresher {...refresher} />}
           <ChapterMentions texts={texts} scope={scope}>
             {TRANSLATIONS.map((t, i) => {
               const { blocks, views } = texts[i];
@@ -443,7 +438,10 @@ export default async function Page({
                 : undefined
             }
           />
-          <ChapterAround {...chapterLead(id, book.osis, chapter)} />
+          <ChapterAround
+            summary={quiz?.summary && curl(quiz.summary)}
+            {...chapterLead(id, book.osis, chapter)}
+          />
           <PassageMark />
           <VerseMenu
             book={id}

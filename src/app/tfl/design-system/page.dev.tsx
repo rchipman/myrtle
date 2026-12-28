@@ -2234,7 +2234,7 @@ export default function DesignPage() {
           <Section
             id="gospel-pages"
             title="Four Gospels, Bible timeline & chapters"
-            note="The hub's six cards (GospelPicture, then OpenCue, the Open → every clickable card ends with), one question's page (Marked, Accounts, Views, HowWeKnow), the eras in order, and a chapter with Myrtle's words around its text (ChapterInShort above, ChapterAround below). Live."
+            note="The hub's six cards (GospelPicture, then OpenCue, the Open → every clickable card ends with), one question's page (Marked, Accounts, Views, HowWeKnow), the eras in order, and a chapter with Myrtle's words around its text (ChapterRefresher above, closed; ChapterAround below, opening on In short). Live."
             height={120}
           >
             <ScreenSpecimen
@@ -2247,7 +2247,7 @@ export default function DesignPage() {
                   src: "/four-gospels/temple",
                 },
                 { id: "timeline", label: "Bible timeline", src: "/eras" },
-                { id: "chapter", label: "A chapter", src: "/bible/gen/1" },
+                { id: "chapter", label: "A chapter", src: "/bible/gen/22" },
               ]}
             />
           </Section>
