@@ -5,8 +5,14 @@
  */
 import { ClaimLine } from "@/components/myrtle/claim-line";
 import { Disclosure } from "@/components/myrtle/disclosure";
-import { QuoteBlock, type QuoteView } from "@/components/myrtle/quote-block";
+import {
+  QuoteBlock,
+  QuoteDivider,
+  type QuoteView,
+} from "@/components/myrtle/quote-block";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 import { SourcesList } from "@/components/myrtle/sources-list";
+import { VerseRule } from "@/components/myrtle/verse-rule";
 import { formatRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { claimSourceIds } from "@/lib/content/read";
@@ -59,41 +65,49 @@ export function Marked({ text }: { text: string }) {
   );
 }
 
-/** Four columns, one per Gospel, stacking on phones. */
+/**
+ * Four columns, one per Gospel, stacking on phones: one set of passages, so
+ * the open-book rule once over all four, the short gilt mark between them
+ * where they stack, and one closing rule. Each row's verses start level.
+ */
 export function Accounts({
   accounts,
 }: {
   accounts: GospelDifference["accounts"];
 }) {
   return (
-    <ol
-      aria-label="The four accounts"
-      className="mt-8 grid grid-cols-1 gap-x-5 gap-y-6 sm:grid-cols-2 xl:grid-cols-4"
-    >
-      {GOSPELS.map((g) => {
-        const a = accounts[g];
-        return (
-          <li
-            key={g}
-            className="flex min-w-0 flex-col border-t-2 border-rule-strong pt-3"
-          >
-            <p className="font-read text-read-0 leading-tight font-medium">
-              {GOSPEL_NAME[g]}
-            </p>
-            <p className="mt-1 font-ui text-sm leading-snug text-ink-muted">
-              {a.note}
-            </p>
-            {a.quote ? (
-              <QuoteBlock quote={gospelQuote(a.quote)} className="mt-2" />
-            ) : (
-              <p className="mt-3 font-ui text-sm text-ink-muted italic">
-                Not told in {GOSPEL_NAME[g]}.
-              </p>
-            )}
-          </li>
-        );
-      })}
-    </ol>
+    <div className="relative mt-(--space-6) border-b border-rule pt-(--space-6) pb-(--space-5)">
+      <VerseRule />
+      <ol
+        aria-label="The four accounts"
+        className="grid grid-cols-1 gap-x-(--space-5) sm:grid-cols-2 sm:gap-y-(--space-6) xl:grid-cols-4"
+      >
+        {GOSPELS.map((g, i) => {
+          const a = accounts[g];
+          return (
+            <li
+              key={g}
+              className="row-span-2 grid min-w-0 grid-rows-subgrid gap-y-(--space-3)"
+            >
+              <div>
+                {i > 0 && <QuoteDivider className="sm:hidden" />}
+                <h3 className="font-read text-read-1 leading-read-tight font-medium text-ink">
+                  {GOSPEL_NAME[g]}
+                </h3>
+                <p className="mt-1 type-ui-body text-ink-muted">{a.note}</p>
+              </div>
+              {a.quote ? (
+                <QuoteBlock framed quote={gospelQuote(a.quote)} />
+              ) : (
+                <p className="type-ui-body text-ink-muted italic">
+                  Not told in {GOSPEL_NAME[g]}.
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   );
 }
 
@@ -101,17 +115,26 @@ export function Accounts({
 export function Views({
   views,
   sources,
+  as,
 }: {
   views: GospelView[];
   sources: SourceTitles;
+  /** h3 inside a titled section, as on the hub. */
+  as?: "h2" | "h3";
 }) {
   return (
-    <div className="mt-8">
-      <p className="type-kicker text-ink">How it is explained</p>
+    <div className="mt-12">
+      <SectionHeading as={as} title="How it is explained" />
       <p className="mt-1 font-ui text-sm text-ink-muted">
         Each view in its strongest form, in no order of merit.
       </p>
-      <ul className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <ul
+        className={cn(
+          "mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2",
+          // two fill the row; never a third left empty
+          views.length > 2 && "lg:grid-cols-3",
+        )}
+      >
         {views.map((v) => (
           <li
             key={v.label}
@@ -137,15 +160,15 @@ export function Views({
 export function HowWeKnow({ claims }: { claims: Claim[] }) {
   if (claims.length === 0) return null;
   return (
-    <Disclosure title="How we know" className="mt-6 max-w-3xl">
-      <ul className="space-y-4">
+    <Disclosure title="How we know" className="mt-6">
+      <ul className="max-w-3xl space-y-4">
         {claims.map((c, i) => (
           <li key={i}>
             <ClaimLine claim={c} />
           </li>
         ))}
       </ul>
-      <div className="mt-4">
+      <div className="mt-4 max-w-3xl">
         <SourcesList sources={sourcesById(claimSourceIds(claims))} />
       </div>
     </Disclosure>

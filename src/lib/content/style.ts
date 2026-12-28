@@ -133,5 +133,8 @@ export function lintProse(paragraphs: string[]): StyleIssue[] {
  */
 export function sentenceCount(text: string): number {
   const stops = text.match(/[.?!]["”'’]?(?=\s+["“]?[A-Z]|\s*$)/g)?.length ?? 0;
-  return /[.?!]["”'’]?\s*$/.test(text) ? stops : stops + 1;
+  return endsSentence(text) ? stops : stops + 1;
 }
+
+/** Whether a line stops where a sentence does, not part-way through one. */
+export const endsSentence = (text: string) => /[.?!]["”'’]?\s*$/.test(text);

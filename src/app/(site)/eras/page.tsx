@@ -4,6 +4,7 @@ import { ButtonLink } from "@/components/myrtle/button";
 import Link from "@/components/myrtle/link";
 import { OpenCue } from "@/components/myrtle/open-cue";
 import { RoundPic } from "@/components/myrtle/round-pic";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { bibleTimeline } from "@/lib/content/era-door";
 import {
@@ -49,8 +50,8 @@ export default function BibleTimelinePage() {
           { label: "Bible timeline" },
         ]}
       />
-      <article className="mt-8 max-w-3xl">
-        <header>
+      <article className="mt-8">
+        <header className="max-w-3xl">
           <p className={KICKER}>{page.kicker}</p>
           <h1 className="mt-2 font-read text-read-3 leading-read-tight font-medium text-balance">
             {page.title}
@@ -63,59 +64,60 @@ export default function BibleTimelinePage() {
           )}
         </header>
 
-        <section aria-labelledby="short-title" className="mt-10">
-          <h2 id="short-title" className="type-ui-heading text-ink">
-            In short
-          </h2>
-          <div className="mt-3 max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read">
-            {page.short.map((p, i) => (
-              <p key={i}>{p}</p>
-            ))}
+        {/* the summary and the way in beside the eras, so a wide screen is
+            never half empty; on phones the way in comes before the list */}
+        <div className="mt-10 grid grid-cols-1 gap-(--space-7) lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+          <div className="lg:sticky lg:top-24 lg:self-start">
+            <section aria-labelledby="short-title">
+              <SectionHeading id="short-title" title="In short" />
+              <div className="mt-3 max-w-(--read-measure) space-y-4 font-read text-read-1 leading-read">
+                {page.short.map((p, i) => (
+                  <p key={i}>{p}</p>
+                ))}
+              </div>
+            </section>
+
+            <div className="mt-6 flex flex-wrap gap-3">
+              <ButtonLink href={page.eras[0].href}>
+                Start at the beginning
+              </ButtonLink>
+              {gospels && (
+                <ButtonLink variant="secondary" href={FOUR_GOSPELS_HREF}>
+                  {gospels.title}
+                </ButtonLink>
+              )}
+            </div>
           </div>
-        </section>
-
-        <section aria-labelledby="unfolds-title" className="mt-12">
-          <h2 id="unfolds-title" className="type-ui-heading text-ink">
-            How it unfolds
-          </h2>
-          <ol className="mt-(--space-4) space-y-(--space-5)">
-            {page.eras.map((e, i) => (
-              <li
-                key={e.id}
-                className="relative not-last:before:absolute not-last:before:top-14 not-last:before:-bottom-(--space-5) not-last:before:left-[27px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
-              >
-                <Link
-                  href={e.href}
-                  className="group flex gap-(--space-4) rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+          <section aria-labelledby="unfolds-title">
+            <SectionHeading id="unfolds-title" title="How it unfolds" />
+            <ol className="mt-(--space-4) space-y-(--space-5)">
+              {page.eras.map((e, i) => (
+                <li
+                  key={e.id}
+                  className="relative not-last:before:absolute not-last:before:top-14 not-last:before:-bottom-(--space-5) not-last:before:left-[27px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
                 >
-                  <RoundPic src={e.picture} n={i + 1} size={56} />
-                  <span className="min-w-0 pt-0.5">
-                    <span className="block type-kicker text-ink-muted">
-                      {e.when}
+                  <Link
+                    href={e.href}
+                    className="group flex gap-(--space-4) rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+                  >
+                    <RoundPic src={e.picture} n={i + 1} size={56} />
+                    <span className="min-w-0 pt-0.5">
+                      <span className="block type-kicker text-ink">
+                        {e.when}
+                      </span>
+                      <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium text-balance text-ink group-hover:underline group-hover:decoration-rule-strong group-hover:underline-offset-4">
+                        {e.title}
+                      </h3>
+                      <span className="mt-1 block type-ui-body text-ink-muted">
+                        {e.dek}
+                      </span>
+                      <OpenCue className="mt-1.5" />
                     </span>
-                    <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium text-balance text-ink group-hover:underline group-hover:decoration-rule-strong group-hover:underline-offset-4">
-                      {e.title}
-                    </h3>
-                    <span className="mt-1 block type-ui-body text-ink-muted">
-                      {e.dek}
-                    </span>
-                    <OpenCue className="mt-1.5" />
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        <div className="mt-10 flex flex-wrap gap-3">
-          <ButtonLink href={page.eras[0].href}>
-            Start at the beginning
-          </ButtonLink>
-          {gospels && (
-            <ButtonLink variant="secondary" href={FOUR_GOSPELS_HREF}>
-              {gospels.title}
-            </ButtonLink>
-          )}
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </section>
         </div>
       </article>
     </div>

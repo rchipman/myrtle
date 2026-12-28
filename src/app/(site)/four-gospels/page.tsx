@@ -15,6 +15,7 @@ import { GospelPicture } from "@/components/gospels/gospel-picture";
 import { OpenCue } from "@/components/myrtle/open-cue";
 import { QuoteStack } from "@/components/myrtle/quote-block";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import {
@@ -92,9 +93,7 @@ export default function Page() {
         </header>
 
         <section aria-labelledby="short-title" className="mt-10 max-w-3xl">
-          <h2 id="short-title" className="type-ui-heading text-ink">
-            In short
-          </h2>
+          <SectionHeading id="short-title" title="In short" />
           <div className={`mt-3 ${GOSPEL_PROSE}`}>
             {page.short.map((p, i) => (
               <Marked key={i} text={p} />
@@ -104,9 +103,11 @@ export default function Page() {
 
         <section aria-labelledby="six-title" className="mt-12">
           <p className={KICKER}>Six differences</p>
-          <h2 id="six-title" className="mt-1 type-ui-heading text-ink">
-            Where the accounts part ways
-          </h2>
+          <SectionHeading
+            id="six-title"
+            title="Where the accounts part ways"
+            className="mt-1"
+          />
           <ul className="mt-4 grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
             {page.differences.map((d) => (
               // the id keeps old links to a part of the one long page landing
@@ -125,7 +126,7 @@ export default function Page() {
                     />
                   )}
                   <span className="flex flex-1 flex-col p-(--space-4)">
-                    <span className="type-kicker text-ink-muted">
+                    <span className="type-kicker text-ink">
                       {KIND_LABEL[d.kind]}
                     </span>
                     <span className="mt-1 font-read text-read-1 leading-read-tight font-medium text-balance text-ink">
@@ -170,7 +171,7 @@ export default function Page() {
               />
             )}
           </div>
-          <Views views={page.why.views} sources={all} />
+          <Views as="h3" views={page.why.views} sources={all} />
           <HowWeKnow claims={page.why.claims} />
         </section>
 
@@ -202,13 +203,8 @@ export default function Page() {
           </p>
         </section>
 
-        <section
-          aria-labelledby="sources-title"
-          className="mt-16 max-w-3xl border-t border-rule pt-10"
-        >
-          <h2 id="sources-title" className="type-ui-heading text-ink">
-            Sources
-          </h2>
+        <section aria-labelledby="sources-title" className="mt-16 max-w-3xl">
+          <SectionHeading id="sources-title" title="Sources" />
           <div className="mt-4">
             <SourcesList sources={sourcesById(everySource)} heading={null} />
           </div>

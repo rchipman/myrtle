@@ -12,6 +12,7 @@ import {
 import { GospelPicture } from "@/components/gospels/gospel-picture";
 import { ButtonLink } from "@/components/myrtle/button";
 import { ReadingSurface } from "@/components/myrtle/reading-surface";
+import { SectionHeading } from "@/components/myrtle/section-heading";
 import { SourcesList } from "@/components/myrtle/sources-list";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { contentDates } from "@/lib/content-dates";
@@ -126,9 +127,7 @@ export default async function GospelQuestionPage({
               )}
             </header>
             <section aria-labelledby="short-title" className="mt-8">
-              <h2 id="short-title" className="type-ui-heading text-ink">
-                In short
-              </h2>
+              <SectionHeading id="short-title" title="In short" />
               <div className={`mt-3 ${GOSPEL_PROSE}`}>
                 {d.short.map((p, i) => (
                   <Marked key={i} text={p} />
@@ -147,7 +146,11 @@ export default async function GospelQuestionPage({
         </div>
 
         <section aria-labelledby="accounts-title" className="mt-12">
-          <h2 id="accounts-title" className="type-ui-heading text-ink">
+          {/* no rule of its own: the open-book rule sits just under it */}
+          <h2
+            id="accounts-title"
+            className="font-read text-read-2 leading-read-tight font-medium text-ink"
+          >
             The four accounts
           </h2>
           <Accounts accounts={d.accounts} />
@@ -156,7 +159,7 @@ export default async function GospelQuestionPage({
         <Views views={d.views} sources={titles} />
 
         {d.stake && (
-          <p className="mt-6 max-w-(--read-measure) rounded-lg bg-surface p-4 font-read text-read-0 leading-read">
+          <p className="mt-6 max-w-(--read-measure) font-read text-read-0 leading-read">
             <span className="type-kicker text-ink">What they agree on</span>
             <br />
             {d.stake}
@@ -165,13 +168,8 @@ export default async function GospelQuestionPage({
 
         <HowWeKnow claims={d.claims} />
 
-        <section
-          aria-labelledby="sources-title"
-          className="mt-12 max-w-3xl border-t border-rule pt-(--space-6)"
-        >
-          <h2 id="sources-title" className="type-ui-heading text-ink">
-            Sources
-          </h2>
+        <section aria-labelledby="sources-title" className="mt-12 max-w-3xl">
+          <SectionHeading id="sources-title" title="Sources" />
           <div className="mt-4">
             <SourcesList sources={sourcesById(sources)} heading={null} />
           </div>
@@ -190,7 +188,6 @@ export default async function GospelQuestionPage({
           {prev ? prev.title : page.title}
         </ButtonLink>
         <ButtonLink
-          variant="quiet"
           href={
             next ? gospelQuestionHref(next.id) : `${FOUR_GOSPELS_HREF}#decide`
           }

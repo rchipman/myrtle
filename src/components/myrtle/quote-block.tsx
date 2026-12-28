@@ -130,6 +130,7 @@ export function QuoteBlock({
   quote,
   alternate,
   bare = false,
+  framed = false,
   open = false,
   className,
 }: {
@@ -146,13 +147,18 @@ export function QuoteBlock({
    * once for every passage (speechLegend, SiteTranslationSwitch).
    */
   bare?: boolean;
+  /**
+   * No rules or book mark, its reference and controls kept: one passage of a
+   * set whose holder draws the one frame (the four Gospel accounts).
+   */
+  framed?: boolean;
   className?: string;
 }) {
   const alt = quote.alt ?? alternate;
-  if (bare)
+  if (bare || framed)
     return (
       <figure className={className}>
-        <Passage quote={alt ? { ...quote, alt } : quote} bare />
+        <Passage quote={alt ? { ...quote, alt } : quote} bare={bare} />
       </figure>
     );
   return (

@@ -45,7 +45,11 @@ import {
   type Status,
   type Tags,
 } from "../../src/lib/content/schema";
-import { lintProse, sentenceCount } from "../../src/lib/content/style";
+import {
+  lintProse,
+  endsSentence,
+  sentenceCount,
+} from "../../src/lib/content/style";
 import { portraitShelf } from "../../src/lib/art";
 import {
   SHEETS,
@@ -1161,7 +1165,7 @@ export function validate(
     if (q.questions.length < 3 || q.questions.length > 4)
       err(q.file, "questions", "a chapter quiz has three or four questions");
     if (q.summary) {
-      if (sentenceCount(q.summary) !== 2)
+      if (sentenceCount(q.summary) !== 2 || !endsSentence(q.summary))
         err(q.file, "summary", "a chapter's summary is two sentences");
       prose(q.file, "summary", [q.summary]);
     }
