@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { STAMP_GREEN } from "@/components/myrtle/book-stamp";
 import { TierMark, type BookWon } from "@/components/progress/journey-row";
 import { METAL } from "@/lib/tiers";
+import { cn } from "@/lib/utils";
 
 /**
  * The wreath the whole Bible's award alone wears (awards-look; Rob,
@@ -15,6 +16,7 @@ const TONE: Record<BookWon, { line: string; wash: number }> = {
   silver: { line: METAL.silver.ink, wash: 22 },
   gold: { line: "var(--gilt)", wash: 55 },
 };
+const FAINT = { line: "var(--rule-strong)", wash: 22 };
 /** Pairs of leaves up each side, and the turn from one to the next. */
 const PAIRS = 11;
 const TURN = 13;
@@ -24,16 +26,19 @@ export function Wreath({
   won,
   reflected,
   size,
+  faint,
   children,
 }: {
   won: BookWon;
   /** Explorer plus: the small diamond inside the open one. */
   reflected?: boolean;
   size: number;
+  /** Not earned yet: every tier in the same faint ink. */
+  faint?: boolean;
   /** The stamp or seal it goes round. */
   children: ReactNode;
 }) {
-  const { line, wash } = TONE[won];
+  const { line, wash } = faint ? FAINT : TONE[won];
   return (
     <span
       className="relative grid place-items-center"
@@ -42,7 +47,10 @@ export function Wreath({
       <svg
         aria-hidden
         viewBox="0 0 200 200"
-        className="absolute inset-0 size-full overflow-visible text-ink"
+        className={cn(
+          "absolute inset-0 size-full overflow-visible",
+          faint && "grayscale",
+        )}
       >
         <g
           stroke={line}
@@ -98,8 +106,15 @@ export function Wreath({
           strokeLinecap="round"
           strokeDasharray="0 1"
         />
-        <g transform="translate(100 9) scale(1.5)">
-          <TierMark won={won} reflected={reflected} />
+        <g
+          transform="translate(100 9) scale(1.5)"
+          className={faint ? "text-ink-faint" : "text-ink"}
+        >
+          <TierMark
+            won={won}
+            reflected={reflected}
+            bar={faint ? "var(--rule-strong)" : undefined}
+          />
         </g>
       </svg>
       {children}

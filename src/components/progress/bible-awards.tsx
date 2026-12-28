@@ -139,12 +139,7 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
   const has = award.earned.has(tier);
   const words = TIER[tier];
   return (
-    <li
-      className={cn(
-        "flex flex-col items-center gap-(--space-1) text-center @max-5xl:shrink-0 @max-5xl:snap-start",
-        whole ? "@max-5xl:w-32" : "@max-5xl:w-26",
-      )}
-    >
+    <li className="flex flex-col items-center gap-(--space-1) text-center @max-5xl:w-32 @max-5xl:shrink-0 @max-5xl:snap-start">
       <span
         role="img"
         aria-label={`${award.name}, ${words.award}${has ? "" : ", not yet"}`}
@@ -159,7 +154,10 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
         <svg
           aria-hidden
           viewBox="-26 -7 52 14"
-          className={cn("h-3.5 w-13", has ? "text-ink" : "text-ink-faint")}
+          className={cn(
+            "h-3.5 w-13",
+            has ? "text-ink" : "text-ink-faint grayscale",
+          )}
         >
           <TierMark
             {...mark(tier)}
@@ -196,12 +194,21 @@ function BibleTierArt({
   const { won, reflected } = mark(tier);
   // drawn as if earned: what is to come shows its own tier, only fainter
   const stamp = (size: number): ReactNode => (
-    <BookAward
-      book={award.name}
-      tier={won === "stamp" ? null : won}
-      earned
-      size={size}
-    />
+    <span
+      className={cn(
+        "grid",
+        !earned && "opacity-35 grayscale",
+        // on ink the cream disc would still glow; the dark wax doesn't
+        !earned && won !== "gold" && "ink:opacity-20",
+      )}
+    >
+      <BookAward
+        book={award.name}
+        tier={won === "stamp" ? null : won}
+        earned
+        size={size}
+      />
+    </span>
   );
   return (
     <span
@@ -209,11 +216,10 @@ function BibleTierArt({
         "grid place-items-center",
         // a narrow panel's are the same drawing, smaller
         whole ? "@max-5xl:scale-[0.78]" : "@max-5xl:scale-[0.825]",
-        !earned && "opacity-35 grayscale",
       )}
     >
       {whole ? (
-        <Wreath won={won} reflected={reflected} size={156}>
+        <Wreath won={won} reflected={reflected} size={156} faint={!earned}>
           {stamp(won === "gold" ? 99 : 112)}
         </Wreath>
       ) : (
