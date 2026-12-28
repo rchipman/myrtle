@@ -1,0 +1,59 @@
+{
+  "id": "destroy-this-temple-quiz",
+  "idea": "destroy-this-temple",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What had the temple courts become, according to Jesus?",
+      "choices": ["A fortress", "A palace", "A marketplace", "A court of law"],
+      "answer": 2,
+      "explanation": "“How dare you turn My Father’s house into a marketplace!”",
+      "ref": "John 2:16",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Which words from a psalm did the disciples remember?",
+      "choices": [
+        "“The LORD is my shepherd”",
+        "“Zeal for Your house will consume Me”",
+        "“Lift up your heads, O gates”",
+        "“How lovely is Your dwelling place”"
+      ],
+      "answer": 1,
+      "explanation": "His disciples remembered that it is written: “Zeal for Your house will consume Me.”",
+      "ref": "John 2:17",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Jesus' answer about three days sound impossible?",
+      "choices": [
+        "No one could enter the temple at Passover",
+        "The temple was already in ruins",
+        "Only a king could build a temple",
+        "The temple had taken forty-six years to build"
+      ],
+      "answer": 3,
+      "explanation": "“This temple took forty-six years to build,” they replied, “and You are going to raise it up in three days?”",
+      "ref": "John 2:20",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "When did the disciples remember what Jesus had said?",
+      "choices": [
+        "After he was raised from the dead",
+        "On the road home from the feast",
+        "When they were next in the temple",
+        "At a wedding in Cana"
+      ],
+      "answer": 0,
+      "explanation": "After he was raised from the dead, his disciples remembered that he had said this.",
+      "ref": "John 2:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

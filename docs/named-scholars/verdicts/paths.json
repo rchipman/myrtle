@@ -808,5 +808,33 @@
     "verdict": "ok",
     "sources": [],
     "note": "A position's label, not a scholar."
+  },
+  "content/paths/the-temple.json#1a70c6b0f6": {
+    "sentence": "Streane in the Cambridge Bible dates it to the start of Jehoiakim's reign, following Jeremiah 26:1.",
+    "names": ["Streane"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-jeremiah-7"],
+    "note": "the source is Streane's own commentary"
+  },
+  "content/paths/the-temple.json#487983b211": {
+    "sentence": "Wellhausen and Marti, as Streane reports, date it earlier, to the crisis brought on by Josiah's death at Megiddo.",
+    "names": ["Streane", "Wellhausen"],
+    "verdict": "ok",
+    "sources": ["cambridge-bible-jeremiah-7"],
+    "note": "Streane's note on Jer 7 reports both men's earlier date"
+  },
+  "content/paths/the-temple.json#68f0a15c0f": {
+    "sentence": "Shiloh's destruction by the Philistines was proposed by Albright, then disputed, and has support in more recent digs.",
+    "names": ["Albright"],
+    "verdict": "ok",
+    "sources": ["wikipedia-shiloh"],
+    "note": "the Shiloh article names Albright's proposal and the later dispute"
+  },
+  "content/paths/the-temple.json#8b4295ec4b": {
+    "sentence": "Ellicott's commentary explains the torn veil by way of Hebrews 10.",
+    "names": ["Ellicott"],
+    "verdict": "ok",
+    "sources": ["ellicott-matthew-27"],
+    "note": "the source is the commentary in Ellicott's series"
   }
 }

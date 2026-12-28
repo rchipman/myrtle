@@ -3299,6 +3299,26 @@
     "status": "draft"
   },
   {
+    "id": "path-the-temple",
+    "title": "The dwelling place",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "the-temple"
+    },
+    "summary": "You walked from a threshing floor on a hill to a city with no temple in it.",
+    "meaning": [
+      "Solomon built God a house and said that even the highest heavens couldn't contain God.",
+      "At the end of Revelation nobody has to go to a house to find God. The whole city is lit by God's glory."
+    ],
+    "quote": {
+      "ref": "1Kgs 8:27",
+      "translation": "BSB",
+      "text": "But will God indeed dwell upon the earth? The heavens, even the highest heavens, cannot contain You, much less this temple I have built."
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

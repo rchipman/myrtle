@@ -1,0 +1,1109 @@
+{
+  "id": "the-temple",
+  "title": "The temple: where God lives",
+  "summary": "From a threshing floor to a city that needs no temple, and the question under all of it: where does God live?",
+  "kind": "entity",
+  "follows": "thing",
+  "structure": {
+    "name": "Where the glory goes",
+    "why": "In 1 Kings the glory of the LORD fills the temple. In Ezekiel it leaves, and in Haggai it is promised again. The New Testament writers speak of God living in a person, a people and a city. The path follows the glory."
+  },
+  "lesson": "Solomon asked it on the day his house was opened: would God really live on the earth? The glory fills that house, and in Ezekiel's vision it goes. Haggai says more glory is coming. John says he saw God's glory in Jesus. Paul tells a quarrelling church that God's Spirit lives in them, and Revelation shows a city lit by God's glory. Jews and Christians have answered Solomon in different ways. Both have gone on praying without the house, trusting God to hear.",
+  "scene": "scene-door-paths",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "the-place-is-chosen",
+      "title": "The place is chosen",
+      "era": "kingdom",
+      "when": "Late in David's reign",
+      "recap": "In Chronicles, David counts his fighting men, and it is a sin. A plague follows. An angel stands with a drawn sword by the threshing floor of Ornan the Jebusite. “Enough!” God tells the angel. David is told to build an altar there, and goes to buy the floor. Ornan offers it free, with oxen and wheat. David insists on “paying the full price.” He gives six hundred shekels of gold, and fire from heaven falls on his altar. “Here shall be the house of the LORD God,” he says.",
+      "world": "Samuel tells this story too. There the owner is Araunah, and David pays fifty shekels of silver for the floor and the oxen. Chronicles says Solomon built on this very floor, and calls the hill Mount Moriah. Genesis uses the name Moriah for the land where Abraham bound Isaac. Today the hill is called the Temple Mount. Jews, Christians and Muslims all hold it holy, and Jews still turn toward it to pray.",
+      "ideas": ["the-place-for-the-temple"],
+      "seeIt": {
+        "place": "temple-mount",
+        "ref": "1 Chr 22:1",
+        "caption": "The Temple Mount. David buys a threshing floor here and builds an altar."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "temple-mount"
+      },
+      "quizzes": ["the-place-for-the-temple-quiz"],
+      "reflect": "David wouldn't offer God something that cost him nothing. What have you given that cost you?",
+      "bridge": {
+        "after": "David stores up iron, bronze and cedar for a house he won't build. God has told him that his son will."
+      },
+      "stamp": {
+        "place": "ORNAN'S FLOOR"
+      },
+      "claims": [
+        {
+          "text": "The census and the purchase come in David's reign, before he gives the throne to Solomon.",
+          "certainty": "scripture",
+          "refs": ["1Chr 21:1-2", "1Chr 23:1"],
+          "section": "when"
+        },
+        {
+          "text": "David orders a count of the fighting men, admits it as sin, and a plague falls on Israel.",
+          "certainty": "scripture",
+          "refs": ["1Chr 21:1-14"],
+          "section": "recap"
+        },
+        {
+          "text": "God tells the angel “Enough!” by Ornan's threshing floor, and David sees the angel with a drawn sword.",
+          "certainty": "scripture",
+          "refs": ["1Chr 21:15-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Ornan offers the floor, oxen, sledges and wheat; David pays the full price, six hundred shekels of gold, and fire from heaven answers him.",
+          "certainty": "scripture",
+          "refs": ["1Chr 21:22-26"],
+          "section": "recap"
+        },
+        {
+          "text": "David says the house of the LORD God will be here.",
+          "certainty": "scripture",
+          "refs": ["1Chr 22:1"],
+          "section": "recap"
+        },
+        {
+          "text": "In Samuel the owner is Araunah, and David pays fifty shekels of silver for the floor and the oxen.",
+          "certainty": "scripture",
+          "refs": ["2Sam 24:18-24"],
+          "section": "world"
+        },
+        {
+          "text": "Solomon builds on Mount Moriah, on the threshing floor of Ornan; Genesis sets the binding of Isaac in the land of Moriah.",
+          "certainty": "scripture",
+          "refs": ["2Chr 3:1", "Gen 22:2"],
+          "section": "world"
+        },
+        {
+          "text": "The Temple Mount is holy to Jews, Christians and Muslims, and Jews face it in prayer.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-mount"],
+          "section": "world"
+        },
+        {
+          "text": "David builds an altar on the floor he buys and says the house will stand there.",
+          "certainty": "scripture",
+          "refs": ["1Chr 21:26", "1Chr 22:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "David gathers iron, bronze and cedar, and says God told him his son Solomon would build the house.",
+          "certainty": "scripture",
+          "refs": ["1Chr 22:3-10"],
+          "section": "bridge"
+        },
+        {
+          "text": "The angel has Gad tell David to build an altar on the threshing floor.",
+          "certainty": "scripture",
+          "refs": ["1Chr 21:18-19"],
+          "section": "recap"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/a-house-on-moriah.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of David kneeling at a new altar on a threshing floor, with an angel in the sky above.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "can-god-live-on-earth",
+      "title": "Can God live on earth?",
+      "era": "kingdom",
+      "when": "In Solomon's reign",
+      "recap": "The house is finished, and the ark is carried in. Then a cloud fills it, so thick that the priests can't stand to serve: “the glory of the LORD filled the house of the LORD.” Solomon spreads out his hands to pray, and asks a question. “But will God indeed dwell upon the earth?” Even the highest heavens can't contain God, he says, much less this house. So he asks God to listen when people pray toward it: Israelites, foreigners from distant lands, even captives far from home.",
+      "world": "Solomon calls the house “a place for You to dwell forever.” He also calls heaven “Your dwelling place.” He says both in one day. God's answer comes later. His Name will be in the house, and “My eyes and My heart will be there for all time.” A warning comes with it. If the people turn to other gods, the house will become “a heap of rubble.” No remains of it have been positively identified, and there have been no recent digs on the hill.",
+      "ideas": ["solomons-prayer"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "1 Kgs 8:10-11",
+        "caption": "The temple in Jerusalem. The cloud fills it on the day the ark comes in."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "solomon"
+      },
+      "quizzes": ["solomons-prayer-quiz"],
+      "reflect": "Solomon builds a house for God and says God can't fit in it. Where do you go when you want to be near God?",
+      "bridge": {
+        "before": "Solomon builds the house on the floor his father bought.",
+        "after": "God warns Solomon afterward that the house could fall. Many kings later, people in Jerusalem talk as if it can't."
+      },
+      "stamp": {
+        "place": "FIRST HOUSE"
+      },
+      "claims": [
+        {
+          "text": "Solomon builds the temple and dedicates it as king.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 6:1", "1Kgs 8:1-2"],
+          "section": "when"
+        },
+        {
+          "text": "When the ark is in place a cloud fills the house, the priests can't stand to serve, and the glory of the LORD fills it.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:6-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Solomon spreads out his hands and asks whether God will dwell on the earth, when the highest heavens can't contain him.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:22", "1Kgs 8:27"],
+          "section": "recap"
+        },
+        {
+          "text": "He asks God to hear Israel, the foreigner and captives in another land when they pray toward this place.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:30", "1Kgs 8:41-43", "1Kgs 8:46-49"],
+          "section": "recap"
+        },
+        {
+          "text": "Solomon calls the house a place for God to dwell forever, and heaven God's dwelling place.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:13", "1Kgs 8:30"],
+          "section": "world"
+        },
+        {
+          "text": "God puts his Name, eyes and heart in the house, and warns that it will become a heap of rubble if Israel turns to other gods.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 9:3", "1Kgs 9:6-8"],
+          "section": "world"
+        },
+        {
+          "text": "No positively identified remains of Solomon's temple have been found, and no recent excavations have been made on the Temple Mount.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-solomons-temple"],
+          "section": "world"
+        },
+        {
+          "text": "The cloud fills the house when the priests have set the ark in place.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:6-11"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Solomon builds on the threshing floor David had prepared.",
+          "certainty": "scripture",
+          "refs": ["2Chr 3:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "God warns Solomon that the house can fall; in Jeremiah's day people trust in the temple to keep them safe.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 9:6-8", "Jer 7:4", "Jer 7:14"],
+          "section": "bridge"
+        },
+        {
+          "text": "God answers Solomon after the temple and the palace are finished.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 9:1-3"],
+          "section": "world"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/wisdom-and-a-temple.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of Solomon with arms raised before a crowd, as bright cloud pours from the temple door.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "do-not-trust-in-these-words",
+      "title": "Do not trust in these words",
+      "era": "divided-kingdom",
+      "when": "As Jehoiakim's reign begins",
+      "recap": "God sends Jeremiah to stand at the temple gate and speak to the people coming in to worship. They have a saying: “This is the temple of the LORD, the temple of the LORD, the temple of the LORD.” Don't trust in it, he says. The house won't protect people who oppress the foreigner, the fatherless and the widow. They have made it “a den of robbers.” Go and see what God did to Shiloh. The priests, the prophets and the crowd seize him. “You must surely die!”",
+      "world": "The tent and the ark had stood at Shiloh once. The Bible doesn't tell how the town fell. Many have thought the Philistines destroyed it, though that has been disputed. People had a reason to feel safe in Jerusalem. In Hezekiah's day an Assyrian army had come for the city, and it was saved. At Jeremiah's trial some elders bring up Hezekiah too. Micah warned him that the temple hill would be a wooded ridge, they say, and Hezekiah listened. Jeremiah lives.",
+      "ideas": ["the-temple-sermon"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "Jer 7:2",
+        "caption": "The temple gate, where Jeremiah stops people on their way in."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jeremiah"
+      },
+      "quizzes": ["the-temple-sermon-quiz"],
+      "reflect": "The people in Jeremiah's day repeat words that make them feel safe. What do you tell yourself so that you don't have to change?",
+      "bridge": {
+        "before": "Solomon's house is still standing. Some of the kings since have set up other gods inside it.",
+        "after": "Some years later Babylon carries many people away, while the house still stands. One of them is a priest named Ezekiel."
+      },
+      "stamp": {
+        "place": "TEMPLE GATE"
+      },
+      "claims": [
+        {
+          "text": "When was the sermon of Jeremiah 7 given?",
+          "certainty": "debated",
+          "sources": ["cambridge-bible-jeremiah-7"],
+          "positions": [
+            {
+              "label": "Early in Jehoiakim's reign",
+              "text": "Streane in the Cambridge Bible dates it to the start of Jehoiakim's reign, following Jeremiah 26:1.",
+              "sources": ["cambridge-bible-jeremiah-7"]
+            },
+            {
+              "label": "Just before Jehoiakim",
+              "text": "Wellhausen and Marti, as Streane reports, date it earlier, to the crisis brought on by Josiah's death at Megiddo.",
+              "sources": ["cambridge-bible-jeremiah-7"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "God tells Jeremiah to stand in the temple gate and speak to all who come in to worship, and not to trust the words “the temple of the LORD.”",
+          "certainty": "scripture",
+          "refs": ["Jer 7:2-4"],
+          "section": "recap"
+        },
+        {
+          "text": "He names the foreigner, the fatherless and the widow, calls the house a den of robbers, and points to Shiloh.",
+          "certainty": "scripture",
+          "refs": ["Jer 7:5-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Priests, prophets and people seize Jeremiah and say he must die.",
+          "certainty": "scripture",
+          "refs": ["Jer 26:7-9"],
+          "section": "recap"
+        },
+        {
+          "text": "The tent was set up at Shiloh, and the ark was there until it was taken into battle.",
+          "certainty": "scripture",
+          "refs": ["Josh 18:1", "1Sam 4:3-4"],
+          "section": "world"
+        },
+        {
+          "text": "Shiloh's destruction by the Philistines was proposed by Albright, then disputed, and has support in more recent digs.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shiloh"],
+          "section": "world"
+        },
+        {
+          "text": "The Assyrian army withdrew from Jerusalem in Hezekiah's day.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 19:32-36"],
+          "section": "world"
+        },
+        {
+          "text": "Elders recall Micah's words about the temple hill and how Hezekiah answered; Jeremiah is not put to death.",
+          "certainty": "scripture",
+          "refs": ["Jer 26:16-19", "Jer 26:24"],
+          "section": "world"
+        },
+        {
+          "text": "Jeremiah stands in the gate of the house of the LORD.",
+          "certainty": "scripture",
+          "refs": ["Jer 7:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Manasseh put altars and a carved Asherah pole in the temple.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 21:4-7"],
+          "section": "bridge"
+        },
+        {
+          "text": "Babylon carries King Jehoiachin and many of Jerusalem's people away, and Ezekiel is a priest among the exiles.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 24:14-16", "Ezek 1:1-3"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "the-glory-leaves",
+      "title": "The glory leaves",
+      "era": "exile",
+      "when": "The sixth year of the exile",
+      "recap": "Ezekiel is living with the exiles in Babylon. In a vision he is lifted up and carried to Jerusalem. He sees idols on the temple walls, and men with their backs to the temple, bowing to the sun. Then the glory moves. It goes to the threshold. It stops at the east gate, above the cherubim and their wheels. It rises from the city and stands over the mountain to the east. Years later a man reaches Babylon and says, “The city has been taken!”",
+      "world": "The same vision has a word for the exiles. God says that “for a little while” he has been “a sanctuary for them” in the lands where they were sent. Later the rabbis taught that wherever Israel was exiled, the Shekhinah, God's presence, went with them. Near the end of the book Ezekiel sees another temple, and the glory comes home to it by the east gate. Readers disagree about that temple. Some expect it to be built. Others take it as a picture.",
+      "ideas": ["the-glory-departs"],
+      "seeIt": {
+        "place": "mount-of-olives",
+        "ref": "Ezek 11:23",
+        "caption": "The Mount of Olives, east of the city. The glory stops over a mountain here in Ezekiel's vision."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "ezekiel"
+      },
+      "quizzes": ["the-glory-departs-quiz"],
+      "reflect": "The exiles thought they were far from God. When have you found God somewhere you didn't expect?",
+      "bridge": {
+        "before": "Jeremiah said the house could fall as Shiloh did. In Ezekiel's vision, the glory goes out of it first.",
+        "after": "Babylon burns the house down. About fifty years on, a Persian king lets the exiles go home to build another."
+      },
+      "stamp": {
+        "place": "THE EAST GATE"
+      },
+      "claims": [
+        {
+          "text": "The vision comes in the sixth year, counted from King Jehoiachin's exile.",
+          "certainty": "scripture",
+          "refs": ["Ezek 1:2", "Ezek 8:1"],
+          "section": "when"
+        },
+        {
+          "text": "Ezekiel is a priest among the exiles, and is carried to Jerusalem in visions of God.",
+          "certainty": "scripture",
+          "refs": ["Ezek 1:1-3", "Ezek 8:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "He sees idols on the walls and about twenty-five men bowing to the sun with their backs to the temple.",
+          "certainty": "scripture",
+          "refs": ["Ezek 8:10", "Ezek 8:16"],
+          "section": "recap"
+        },
+        {
+          "text": "The glory moves to the threshold, to the east gate above the cherubim, and to the mountain east of the city.",
+          "certainty": "scripture",
+          "refs": ["Ezek 10:4", "Ezek 10:18-19", "Ezek 11:22-23"],
+          "section": "recap"
+        },
+        {
+          "text": "A fugitive brings Ezekiel the news that the city has been taken.",
+          "certainty": "scripture",
+          "refs": ["Ezek 33:21"],
+          "section": "recap"
+        },
+        {
+          "text": "God says he has been a sanctuary for the exiles for a little while in the lands where they went.",
+          "certainty": "scripture",
+          "refs": ["Ezek 11:16"],
+          "section": "world"
+        },
+        {
+          "text": "The rabbis taught that wherever Israel was exiled, the Shekhinah went with them.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-shekhinah"],
+          "section": "world"
+        },
+        {
+          "text": "The glory returns from the east and fills the temple Ezekiel sees at the end of the book.",
+          "certainty": "scripture",
+          "refs": ["Ezek 43:1-5"],
+          "section": "world"
+        },
+        {
+          "text": "What is the temple of Ezekiel's last vision?",
+          "certainty": "debated",
+          "sources": ["wikipedia-ezekiels-temple"],
+          "positions": [
+            {
+              "label": "A temple to build",
+              "text": "Some read it as the temple the returning exiles should have built, or as a real temple still to come.",
+              "sources": ["wikipedia-ezekiels-temple"]
+            },
+            {
+              "label": "A picture",
+              "text": "Some Christians read it as a symbol of the church's worship, or of God's reign that never ends.",
+              "sources": ["wikipedia-ezekiels-temple"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The mountain east of the city in Ezekiel 11:23 is the Mount of Olives.",
+          "certainty": "consensus",
+          "sources": ["cambridge-ezekiel-11"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jeremiah says God will do to the house what he did to Shiloh.",
+          "certainty": "scripture",
+          "refs": ["Jer 7:14"],
+          "section": "bridge"
+        },
+        {
+          "text": "Babylon burns the temple, and Cyrus of Persia sends the exiles home to build a house for God.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 25:8-9", "Ezra 1:1-3"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jerusalem fell in 587 or 586 BC, and work on the second temple began under Cyrus in about 538 BC.",
+          "certainty": "consensus",
+          "sources": [
+            "wikipedia-siege-of-jerusalem-587-bc",
+            "wikipedia-temple-mount"
+          ],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "finished-at-last",
+      "title": "Finished at last",
+      "era": "return",
+      "when": "About 516 BC",
+      "recap": "When the exiles lay the new foundation, old people who remember the first temple weep out loud. Others shout for joy, and no one can tell the sounds apart. Then neighbors frighten the builders, and the work stops. Years later the prophets Haggai and Zechariah speak, and Zerubbabel and Jeshua start again. The governor asks who gave them permission. A search turns up King Cyrus's order on a scroll. Darius says to leave the builders alone, and pays the cost. They finish, and dedicate the house with joy.",
+      "world": "The gold and silver dishes that Babylon had carried off came back to this house. The ark didn't. Ancient Jewish writings list what the second temple lacked: the ark, the Urim and Thummim, the sacred fire. When Solomon's house was opened, Kings told of a cloud and of glory. Ezra tells of offerings and joy, and of priests and Levites back at their work. He says nothing about a cloud.",
+      "ideas": ["the-temple-finished"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "Ezra 6:15",
+        "caption": "The second temple, finished in the sixth year of King Darius."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "zerubbabel"
+      },
+      "quizzes": ["the-temple-finished-quiz"],
+      "reflect": "Some wept and some shouted at the same new wall. When have you been glad and sad about the same thing?",
+      "bridge": {
+        "before": "The king is Cyrus. He sends back the temple dishes that Babylon's king had taken. The exiles build an altar first.",
+        "after": "Go back a few years, to when the walls were still going up. Haggai has a word for the builders."
+      },
+      "stamp": {
+        "place": "SECOND HOUSE"
+      },
+      "claims": [
+        {
+          "text": "The Second Temple was finished in about 516 BC, though some argue for a later date.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-temple"],
+          "section": "when"
+        },
+        {
+          "text": "Older people who had seen the first temple weep at the new foundation while others shout for joy, and the sounds can't be told apart.",
+          "certainty": "scripture",
+          "refs": ["Ezra 3:10-13"],
+          "section": "recap"
+        },
+        {
+          "text": "The people of the land frighten the builders, and the work stops until the second year of Darius.",
+          "certainty": "scripture",
+          "refs": ["Ezra 4:4-5", "Ezra 4:24"],
+          "section": "recap"
+        },
+        {
+          "text": "Haggai and Zechariah prophesy, Zerubbabel and Jeshua build again, and the governor Tattenai asks who authorized it.",
+          "certainty": "scripture",
+          "refs": ["Ezra 5:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Cyrus's order is found on a scroll, and Darius tells the governor to leave the work alone and pay its cost.",
+          "certainty": "scripture",
+          "refs": ["Ezra 6:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "The house is finished and dedicated with joy.",
+          "certainty": "scripture",
+          "refs": ["Ezra 6:14-16"],
+          "section": "recap"
+        },
+        {
+          "text": "The gold and silver articles Nebuchadnezzar took are to go back to the temple.",
+          "certainty": "scripture",
+          "refs": ["Ezra 1:7-11", "Ezra 6:5"],
+          "section": "world"
+        },
+        {
+          "text": "Jewish tradition says the Second Temple lacked the ark, the Urim and Thummim and the sacred fire.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-second-temple"],
+          "section": "world"
+        },
+        {
+          "text": "Kings tells of cloud and glory at Solomon's dedication; Ezra tells of offerings, joy, priests and Levites.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 8:10-11", "Ezra 6:16-18"],
+          "section": "world"
+        },
+        {
+          "text": "The temple is completed in the sixth year of King Darius.",
+          "certainty": "scripture",
+          "refs": ["Ezra 6:15"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Cyrus sends the exiles home with the temple articles Nebuchadnezzar had taken, and they build the altar before the foundation is laid.",
+          "certainty": "scripture",
+          "refs": ["Ezra 1:1-11", "Ezra 3:2-6"],
+          "section": "bridge"
+        },
+        {
+          "text": "Haggai speaks in Darius's second year, before the house is finished in his sixth.",
+          "certainty": "scripture",
+          "refs": ["Hag 2:1-3", "Ezra 4:24", "Ezra 6:15"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "greater-than-the-first",
+      "title": "Greater than the first",
+      "era": "return",
+      "when": "The second year of King Darius",
+      "recap": "The builders have been back at work for less than a month. God tells Haggai to ask them something out loud. Who is left who saw this house in its former glory? “Does it not appear to you like nothing in comparison?” Haggai doesn't tell them they're wrong. “Be strong,” God says to the governor, the high priest and the people. “Work! For I am with you.” Then comes a promise: “I will fill this house with glory.” The latter glory will be greater than the former.",
+      "world": "Haggai speaks on the twenty-first day of the seventh month. That falls in the Feast of Booths, when Israel lived in shelters to remember the road out of Egypt. God brings up that road too: “My Spirit remains among you; do not be afraid.” Readers have explained the promise in different ways. In the Talmud, one rabbi says the second temple was the greater building, and another that it stood longer. Augustine said the promise was kept in the church.",
+      "ideas": ["the-latter-glory"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Hag 2:3",
+        "caption": "Jerusalem. The temple is going up again, and some people remember the first one."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "haggai"
+      },
+      "quizzes": ["the-latter-glory-quiz"],
+      "reflect": "Haggai's builders are told to work on something that looks like nothing. What small thing are you tempted to give up on?",
+      "bridge": {
+        "before": "Darius has been king for a year or so. The new house isn't much to look at yet.",
+        "after": "The Old Testament never tells of a cloud filling this second house. Centuries later John writes, “We have seen His glory.” He is writing about Jesus."
+      },
+      "stamp": {
+        "place": "BUILDING SITE"
+      },
+      "claims": [
+        {
+          "text": "Haggai speaks in the second year of King Darius.",
+          "certainty": "scripture",
+          "refs": ["Hag 1:15", "Hag 2:1"],
+          "section": "when"
+        },
+        {
+          "text": "Work starts on the twenty-fourth day of the sixth month, and Haggai speaks again on the twenty-first day of the seventh.",
+          "certainty": "scripture",
+          "refs": ["Hag 1:14-15", "Hag 2:1"],
+          "section": "recap"
+        },
+        {
+          "text": "He asks who saw the house in its former glory, and whether it now looks like nothing.",
+          "certainty": "scripture",
+          "refs": ["Hag 2:3"],
+          "section": "recap"
+        },
+        {
+          "text": "God tells Zerubbabel, Joshua and the people to be strong and work, and promises to fill the house with a greater glory.",
+          "certainty": "scripture",
+          "refs": ["Hag 2:4-9"],
+          "section": "recap"
+        },
+        {
+          "text": "The Feast of Booths begins on the fifteenth day of the seventh month and lasts seven days, to recall the shelters after Egypt.",
+          "certainty": "scripture",
+          "refs": ["Lev 23:34", "Lev 23:42-43"],
+          "section": "world"
+        },
+        {
+          "text": "God recalls the promise made when Israel came out of Egypt.",
+          "certainty": "scripture",
+          "refs": ["Hag 2:5"],
+          "section": "world"
+        },
+        {
+          "text": "How was the latter glory greater than the former?",
+          "certainty": "debated",
+          "sources": [
+            "talmud-bava-batra-3a",
+            "rashi-on-haggai",
+            "augustine-city-of-god-18"
+          ],
+          "positions": [
+            {
+              "label": "In size or in years",
+              "text": "The Talmud records two rabbis: one says the second temple was greater in its building, the other that it stood longer. Rashi counts 420 years against 410.",
+              "sources": ["talmud-bava-batra-3a", "rashi-on-haggai"]
+            },
+            {
+              "label": "In the church",
+              "text": "Augustine argues the promise was not fulfilled in the rebuilt temple but in the church of Christ.",
+              "sources": ["augustine-city-of-god-18"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Some who are left had seen the house in its former glory.",
+          "certainty": "scripture",
+          "refs": ["Hag 2:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The work stood still until the second year of Darius, when the people began again.",
+          "certainty": "scripture",
+          "refs": ["Ezra 4:24", "Hag 1:14-15"],
+          "section": "bridge"
+        },
+        {
+          "text": "Ezra's account of the dedication has no cloud, and John writes that in Jesus “We have seen His glory.”",
+          "certainty": "scripture",
+          "refs": ["Ezra 6:16-18", "John 1:14"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/zerubbabel-the-signet.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of an old prophet speaking to Zerubbabel over a table of plans, while builders raise a stone wall behind them.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "destroy-this-temple",
+      "title": "Destroy this temple",
+      "era": "jesus",
+      "when": "Near Passover",
+      "recap": "In the temple courts, Jesus drives out the animals and pours out the money changers' coins. This is “My Father’s house,” he says. Some there ask him for a sign. What gives him the right? “Destroy this temple, and in three days I will raise it up again,” he answers. But it has taken forty-six years to build, they say. Then John stops to explain: Jesus “was speaking about the temple of His body.” His disciples, he says, remembered the words after Jesus was raised from the dead.",
+      "world": "The house they were standing in was the second temple. King Herod had begun to rebuild it, in the eighteenth year of his reign, Josephus says. John's book opens with older words for God's house. The Word “made His dwelling among us,” he writes, and “We have seen His glory.” The Greek behind “made His dwelling” is close to the word for a tent. Many readers hear in it the tent in the wilderness, which the glory filled.",
+      "ideas": ["destroy-this-temple"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "John 2:14",
+        "caption": "The temple courts in Jerusalem, crowded for Passover."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesus"
+      },
+      "quizzes": ["destroy-this-temple-quiz"],
+      "reflect": "The disciples only understood these words later. What have you understood long after you first heard it?",
+      "bridge": {
+        "before": "The second temple is still standing, and Herod has made it larger. John sets this scene near the start of his book.",
+        "after": "The building has its own end coming. Mark has Jesus speak of that too, in his last week."
+      },
+      "stamp": {
+        "place": "TEMPLE COURTS"
+      },
+      "claims": [
+        {
+          "text": "The Passover was near when Jesus went up to Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["John 2:13"],
+          "section": "when"
+        },
+        {
+          "text": "Jesus drives the animals from the temple courts, pours out the coins and speaks of his Father's house.",
+          "certainty": "scripture",
+          "refs": ["John 2:14-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Asked for a sign, he says he will raise this temple in three days; they answer that it took forty-six years to build.",
+          "certainty": "scripture",
+          "refs": ["John 2:18-20"],
+          "section": "recap"
+        },
+        {
+          "text": "John says he meant his body, and that the disciples remembered it after he was raised.",
+          "certainty": "scripture",
+          "refs": ["John 2:21-22"],
+          "section": "recap"
+        },
+        {
+          "text": "Josephus says Herod began to rebuild the temple in the eighteenth year of his reign.",
+          "certainty": "consensus",
+          "sources": ["josephus-antiquities-15"],
+          "section": "world"
+        },
+        {
+          "text": "John writes that the Word made his dwelling among us, and that we have seen his glory.",
+          "certainty": "scripture",
+          "refs": ["John 1:14"],
+          "section": "world"
+        },
+        {
+          "text": "The verb John uses for “made His dwelling” is related to the Greek word for a tent, and readers hear the tabernacle in it.",
+          "certainty": "consensus",
+          "sources": ["cambridge-john-1"],
+          "section": "world"
+        },
+        {
+          "text": "The glory of the LORD filled the tabernacle.",
+          "certainty": "scripture",
+          "refs": ["Exod 40:34-35"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus finds sellers and money changers in the temple courts near Passover.",
+          "certainty": "scripture",
+          "refs": ["John 2:13-14"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The temple of Jesus' day was the second temple, enlarged by Herod.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-temple"],
+          "section": "bridge"
+        },
+        {
+          "text": "In Mark, Jesus says the temple's stones will all be thrown down.",
+          "certainty": "scripture",
+          "refs": ["Mark 13:1-2"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/the-temple-cleared.webp",
+        "focus": [0.5, 0.45],
+        "alt": "A sketch of Jesus in the temple courts among overturned tables, spilled coins and sheep.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "not-one-stone-on-another",
+      "title": "Not one stone on another",
+      "era": "jesus",
+      "when": "The week Jesus dies",
+      "recap": "As they leave the temple, a disciple stops to admire it. “Teacher, look at the magnificent stones and buildings!” Jesus looks too. “Not one stone here will be left on another; every one will be thrown down.” Later, on the Mount of Olives, facing the temple, four of them ask him when. He tells them what comes first. No one knows the day or hour, he says. Keep watch. Days later he is crucified. In Matthew, the temple's great curtain rips as he dies, “from top to bottom.”",
+      "world": "Herod had made the second temple larger. In AD 70, in a war with Rome, soldiers under Titus destroyed it. An arch in Rome shows its lampstand being carried away. Great stones fallen from the walls were found lying in the street below. Jews still mourn both temples every year on Tisha B'Av. Matthew doesn't explain the torn curtain. Many Christians read it beside Hebrews, which speaks of a way opened “through the curtain.”",
+      "ideas": ["keep-watch", "truly-this-was-the-son-of-god"],
+      "seeIt": {
+        "place": "mount-of-olives",
+        "ref": "Mark 13:3",
+        "caption": "The Mount of Olives. Jesus sits here with the temple in front of him."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "mount-of-olives"
+      },
+      "quizzes": ["keep-watch-quiz", "truly-this-was-the-son-of-god-quiz"],
+      "reflect": "The disciple saw great stones and Jesus saw them fallen. What do you count on that may not last?",
+      "bridge": {
+        "before": "Passover is days away, and Jesus has been teaching in the temple.",
+        "after": "Rome destroyed the house in the end. Years before that, Paul was already writing to a church in Corinth."
+      },
+      "stamp": {
+        "place": "OLIVET"
+      },
+      "claims": [
+        {
+          "text": "Mark sets this talk shortly before the Passover when Jesus dies.",
+          "certainty": "scripture",
+          "refs": ["Mark 13:1", "Mark 14:1"],
+          "section": "when"
+        },
+        {
+          "text": "A disciple admires the stones, and Jesus says not one will be left on another.",
+          "certainty": "scripture",
+          "refs": ["Mark 13:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "On the Mount of Olives, Peter, James, John and Andrew ask him when, and he tells them no one knows the day and to keep watch.",
+          "certainty": "scripture",
+          "refs": ["Mark 13:3-4", "Mark 13:32-37"],
+          "section": "recap"
+        },
+        {
+          "text": "When Jesus dies the veil of the temple is torn in two from top to bottom.",
+          "certainty": "scripture",
+          "refs": ["Matt 27:50-51"],
+          "section": "recap"
+        },
+        {
+          "text": "The second temple was enlarged by Herod and destroyed by the Romans under Titus in AD 70.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-temple"],
+          "section": "world"
+        },
+        {
+          "text": "The Arch of Titus in Rome shows the temple's lampstand carried off as spoil.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-arch-of-titus"],
+          "section": "world"
+        },
+        {
+          "text": "Stones from Herod's walls were found fallen on the street beside the Western Wall.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-temple-mount"],
+          "section": "world"
+        },
+        {
+          "text": "Jews mourn the destruction of the First and Second Temples on Tisha B'Av.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tisha-bav"],
+          "section": "world"
+        },
+        {
+          "text": "Ellicott's commentary explains the torn veil by way of Hebrews 10.",
+          "certainty": "tradition",
+          "sources": ["ellicott-matthew-27"],
+          "section": "world"
+        },
+        {
+          "text": "Hebrews speaks of a new and living way opened through the curtain.",
+          "certainty": "scripture",
+          "refs": ["Heb 10:19-20"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus sits on the Mount of Olives opposite the temple.",
+          "certainty": "scripture",
+          "refs": ["Mark 13:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jesus teaches in the temple in the days before the Passover.",
+          "certainty": "scripture",
+          "refs": ["Mark 12:35", "Mark 14:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "The temple fell in AD 70, and 1 Corinthians is usually dated to about AD 53 to 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-second-temple", "wikipedia-first-corinthians"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus tells them what will come before the end.",
+          "certainty": "scripture",
+          "refs": ["Mark 13:5-10"],
+          "section": "recap"
+        }
+      ],
+      "minutes": 15
+    },
+    {
+      "id": "you-are-the-temple",
+      "title": "You are the temple",
+      "era": "early-church",
+      "when": "About AD 53 to 57, and after",
+      "recap": "The church in Corinth is split over its teachers. Paul asks them, “Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?” The “you” is plural. He means all of them, together, quarrels and all. The letter called 1 Peter says it with stones. Jesus is “the living stone, rejected by men but chosen” by God. Those who come to him are living stones too, and are “being built into a spiritual house.” The letter went to readers across what is now Turkey.",
+      "world": "Corinth had temples already. Seven columns of its temple of Apollo are still in place. In Jerusalem, Acts says, the first believers went on meeting every day in the temple courts. They hadn't walked away from it. Jewish teaching also found God's presence in a gathering of people. “Whenever ten are gathered for prayer,” the rabbis said, “there the Shekhinah rests.”",
+      "ideas": ["living-stones"],
+      "seeIt": {
+        "place": "corinth",
+        "ref": "1 Cor 3:16",
+        "caption": "Corinth. Paul writes to a divided church in a city with temples of its own."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "peter"
+      },
+      "quizzes": ["living-stones-quiz"],
+      "reflect": "Paul calls a quarrelling church God's temple. Who are you being built together with?",
+      "bridge": {
+        "before": "Jesus spoke of his body as a temple. Now two letters say something like it about the people who follow him.",
+        "after": "In these letters the house is made of people. The Bible's last vision shows a city."
+      },
+      "stamp": {
+        "place": "CORINTH"
+      },
+      "claims": [
+        {
+          "text": "1 Corinthians is usually dated to about AD 53 to 57.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-first-corinthians"],
+          "section": "when"
+        },
+        {
+          "text": "The church in Corinth quarrels over Paul and Apollos, and Paul tells them they are God's temple.",
+          "certainty": "scripture",
+          "refs": ["1Cor 3:3-4", "1Cor 3:16-17"],
+          "section": "recap"
+        },
+        {
+          "text": "In 1 Corinthians 3:16 Paul speaks of the church as a whole; in 6:19 he speaks of each believer's body.",
+          "certainty": "consensus",
+          "sources": ["cambridge-1-corinthians-3"],
+          "section": "recap"
+        },
+        {
+          "text": "1 Peter calls Jesus the living stone and its readers living stones being built into a spiritual house.",
+          "certainty": "scripture",
+          "refs": ["1Pet 2:4-5"],
+          "section": "recap"
+        },
+        {
+          "text": "The letter is addressed to people scattered through Pontus, Galatia, Cappadocia, Asia and Bithynia.",
+          "certainty": "scripture",
+          "refs": ["1Pet 1:1"],
+          "section": "recap"
+        },
+        {
+          "text": "Corinth's temple of Apollo had thirty-eight columns, and seven are still in place.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ancient-corinth"],
+          "section": "world"
+        },
+        {
+          "text": "The first believers met daily in the temple courts.",
+          "certainty": "scripture",
+          "refs": ["Acts 2:46"],
+          "section": "world"
+        },
+        {
+          "text": "Rabbinic teaching says that whenever ten are gathered for prayer, the Shekhinah rests there.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-shekhinah"],
+          "section": "world"
+        },
+        {
+          "text": "Paul writes to a church where there is jealousy and division.",
+          "certainty": "scripture",
+          "refs": ["1Cor 1:2", "1Cor 3:3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jesus speaks of the temple of his body, and Paul calls the church God's temple.",
+          "certainty": "scripture",
+          "refs": ["John 2:21", "1Cor 3:16"],
+          "section": "bridge"
+        },
+        {
+          "text": "John sees no temple in the new Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:22"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/letters-read-aloud.webp",
+        "focus": [0.5, 0.45],
+        "alt": "A sketch of a small church gathered in a house, listening as a man reads a letter by lamplight.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "no-temple-in-the-city",
+      "title": "No temple in the city",
+      "era": "early-church",
+      "when": "Near the end of the first century",
+      "recap": "John sees the new Jerusalem coming down out of heaven. A voice says, “the dwelling place of God is with man, and He will dwell with them.” The city is as high as it is long and wide. “But I saw no temple in the city, because the Lord God Almighty and the Lamb are its temple.” It needs no sun, because God's glory lights it. A river runs from the throne, and the leaves of the tree beside it heal the nations.",
+      "world": "Read this beside Ezekiel. He saw water trickle from under a temple door until it was too deep to cross, with trees on its banks whose leaves were for healing. In John's city the water comes from the throne. The inner room of Solomon's house was a cube, and so is this city. Many Jews still pray for a temple to be built again, and some Christians expect one. The last words of Ezekiel's book name his city: “THE LORD IS THERE.”",
+      "ideas": ["the-river-of-life"],
+      "seeIt": {
+        "place": "patmos",
+        "ref": "Rev 21:22",
+        "caption": "Patmos, the island where John says he was when he saw his visions."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "patmos"
+      },
+      "quizzes": ["the-river-of-life-quiz"],
+      "reflect": "John's city has no building set apart for God. What would change if God were that near?",
+      "bridge": {
+        "before": "Paul wrote to one church in one city. John sees a whole city filled with God's glory.",
+        "after": "The path began at a threshing floor, where David said God's house would stand. It ends in a city where God lives with people."
+      },
+      "stamp": {
+        "place": "THE CITY"
+      },
+      "claims": [
+        {
+          "text": "When was Revelation written?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-book-of-revelation",
+            "irenaeus-against-heresies-5-30",
+            "wikipedia-preterism"
+          ],
+          "positions": [
+            {
+              "label": "About 95, under Domitian",
+              "text": "Irenaeus, about 180, wrote that the vision was seen near the end of Domitian's reign, and many scholars date the book to about 95.",
+              "sources": [
+                "wikipedia-book-of-revelation",
+                "irenaeus-against-heresies-5-30"
+              ]
+            },
+            {
+              "label": "The 60s, after Nero",
+              "text": "Others date it to the late 60s, after Nero's persecution and before the temple fell in AD 70.",
+              "sources": ["wikipedia-preterism"]
+            }
+          ],
+          "section": "when"
+        },
+        {
+          "text": "John sees the new Jerusalem come down, and a voice from the throne says God will dwell with people.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "The city's length, width and height are equal.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:16"],
+          "section": "recap"
+        },
+        {
+          "text": "John sees no temple there, and God's glory gives the city light.",
+          "certainty": "scripture",
+          "refs": ["Rev 21:22-23"],
+          "section": "recap"
+        },
+        {
+          "text": "The river of life flows from the throne, and the leaves of the tree of life are for healing the nations.",
+          "certainty": "scripture",
+          "refs": ["Rev 22:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Ezekiel sees water flow from under the temple threshold until it is too deep to cross, with trees whose leaves are for healing.",
+          "certainty": "scripture",
+          "refs": ["Ezek 47:1-12"],
+          "section": "world"
+        },
+        {
+          "text": "The inner sanctuary of Solomon's temple was twenty cubits long, wide and high.",
+          "certainty": "scripture",
+          "refs": ["1Kgs 6:20"],
+          "section": "world"
+        },
+        {
+          "text": "Orthodox Jewish prayer looks for the temple to be rebuilt, and some Christians expect a third temple.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-third-temple"],
+          "section": "world"
+        },
+        {
+          "text": "Ezekiel's book ends with the city's name, THE LORD IS THERE.",
+          "certainty": "scripture",
+          "refs": ["Ezek 48:35"],
+          "section": "world"
+        },
+        {
+          "text": "John was on Patmos when he was told to write what he saw.",
+          "certainty": "scripture",
+          "refs": ["Rev 1:9-11"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Paul calls the church in Corinth God's temple.",
+          "certainty": "scripture",
+          "refs": ["1Cor 3:16"],
+          "section": "bridge"
+        },
+        {
+          "text": "David says the house of God will stand on Ornan's threshing floor, and the voice in Revelation says God will dwell with people.",
+          "certainty": "scripture",
+          "refs": ["1Chr 22:1", "Rev 21:3"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/all-things-new.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of a golden walled city, with a river running from it between trees in fruit.",
+        "status": "draft"
+      }
+    }
+  ]
+}

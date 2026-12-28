@@ -165,6 +165,64 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M28 57 q4 -3 8 0 t8 0 t8 0 t6 0" />
     </>
   ),
+  // David's altar on the threshing floor, answered with fire
+  altarfire: () => (
+    <>
+      <path d="M6 56 H58 M16 56 V38 H48 V56 M13 38 H51 V33 H13 Z" />
+      <path d="M16 47 H48 M27 38 V47 M38 38 V47 M22 47 V56 M33 47 V56 M43 47 V56" />
+      <path d="M32 33 C22 30 22 22 28 17 C28 21 30 22 31 22 C30 16 32 11 36 7 C35 14 43 18 42 25 C42 29 38 32 32 33 Z" />
+      <path d="M32 33 C28 30 30 26 33 24 C33 28 37 28 32 33" />
+    </>
+  ),
+  // the cloud that filled Solomon's house
+  cloudhouse: () => (
+    <>
+      <path d="M8 57 H56 M12 53 H52 M14 53 V30 M50 53 V30 M10 30 H54 V25 H10 Z" />
+      <path d="M22 53 V34 M42 53 V34 M20 34 H24 M40 34 H44" />
+      <path d="M27 53 C24 50 25 46 28 46 C26 42 30 39 32 41 C35 38 39 42 37 45 C40 47 39 51 37 53" />
+      <path d="M18 21 C12 21 12 14 18 14 C19 8 27 7 30 11 C34 6 43 8 43 14 C50 13 51 21 45 21 Z" />
+    </>
+  ),
+  // the gate where Jeremiah stood
+  templegate: () => (
+    <>
+      <path d="M10 52 V14 H54 V52 M7 14 H57 V9 H7 Z M6 52 H58 M3 57 H61" />
+      <path d="M20 52 V28 a12 12 0 0 1 24 0 V52" />
+      <path d="M20 28 L27 32 V52 M44 28 L37 32 V52" />
+      <path d="M10 26 H18 M46 26 H54 M10 39 H20 M44 39 H54" />
+    </>
+  ),
+  // the wheels beside the cherubim, as the glory leaves
+  wheels: () => (
+    <>
+      <circle cx="21" cy="43" r="14" />
+      <circle cx="21" cy="43" r="3" />
+      <path d="M21 29 V40 M21 46 V57 M7 43 H18 M24 43 H35 M11 33 L19 41 M23 45 L31 53 M31 33 L23 41 M19 45 L11 53" />
+      <path d="M35 33 a14 14 0 1 1 0 20" />
+      <circle cx="45" cy="43" r="3" />
+      <path d="M45 29 V40 M45 46 V57 M48 43 H59 M47 41 L55 33 M47 45 L55 53 M43 41 L38 36 M43 45 L38 50" />
+      <path d="M33 25 C29 13 17 7 4 8 C6 12 9 14 13 15 C11 16 11 17 10 18 C14 21 18 21 21 20 C20 22 21 23 20 24 C25 26 30 27 33 25 C36 27 41 26 46 24 C45 23 46 22 45 20 C48 21 52 21 56 18 C55 17 55 16 53 15 C57 14 60 12 62 8 C49 7 37 13 33 25" />
+    </>
+  ),
+  // new walls going up on the old foundation
+  courses: () => (
+    <>
+      <path d="M5 56 H59 M8 56 V46 H56 V56 M8 46 V36 H56 V46 M8 36 V26 H36 V36" />
+      <path d="M22 56 V46 M40 56 V46 M15 46 V36 M31 46 V36 M47 46 V36 M22 36 V26" />
+      <path d="M50 36 V8 H26 M50 14 L43 8 M30 8 V14 M25 14 H35 V21 H25 Z" />
+    </>
+  ),
+  // a mason's mallet and chisel: "Work! For I am with you"
+  mallet: () => (
+    <>
+      <path d="M8 58 V44 H56 V58 Z M8 51 H26 M38 51 H56" />
+      <path d="M29 24 H35 V34 H29 Z M30 34 L28 44 H36 L34 34" />
+      <g transform="rotate(-10 32 14)">
+        <path d="M21 6 H42 V20 H21 Z M42 10 H61 V16 H42" />
+      </g>
+      <path d="M22 40 L17 36 M42 40 L47 36 M21 31 L15 29 M43 31 L49 29" />
+    </>
+  ),
   // Ruth and Naomi's road up to Bethlehem
   homeward: () => (
     <>

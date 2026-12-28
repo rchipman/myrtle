@@ -526,6 +526,32 @@ const RUTH = [
   ]),
 ];
 
+const THE_TEMPLE = [
+  part("I", "The Glory Comes", "1 Chronicles, 1 Kings", INK.gold, [
+    ["the-place-is-chosen", "ORNAN'S FLOOR", "King David", "altarfire"],
+    ["can-god-live-on-earth", "FIRST HOUSE", "King Solomon", "cloudhouse"],
+  ]),
+  part("II", "The Glory Leaves", "Jeremiah, Ezekiel", INK.red, [
+    [
+      "do-not-trust-in-these-words",
+      "TEMPLE GATE",
+      "King Jehoiakim",
+      "templegate",
+    ],
+    ["the-glory-leaves", "THE EAST GATE", "The exile", "wheels"],
+  ]),
+  part("III", "Promised Again", "Ezra, Haggai", INK.blue, [
+    ["finished-at-last", "SECOND HOUSE", "About 516 BC", "courses"],
+    ["greater-than-the-first", "BUILDING SITE", "King Darius", "mallet"],
+  ]),
+  part("IV", "A Living House", "John to Revelation", INK.green, [
+    ["destroy-this-temple", "TEMPLE COURTS", "Near Passover", "tomb"],
+    ["not-one-stone-on-another", "OLIVET", "His last week", "menorah"],
+    ["you-are-the-temple", "CORINTH", "AD 53 to 57", "letter"],
+    ["no-temple-in-the-city", "THE CITY", "First century", "newcity"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -556,6 +582,7 @@ const PARTS: Record<string, Arc[]> = {
   "the-cross": reached(THE_CROSS, 0),
   david: reached(DAVID, 0),
   ruth: reached(RUTH, 0),
+  "the-temple": reached(THE_TEMPLE, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

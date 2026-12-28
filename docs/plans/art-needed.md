@@ -593,6 +593,10 @@ Wanted:
 | Ruth | under-his-wings | none fits; sketch Boaz handing Ruth roasted grain as they sit with the harvesters, a water jar beside them (Ruth 2:14) |
 | Ruth | one-who-can-redeem | none fits; sketch a heap of grain on a threshing floor by moonlight, Ruth holding out her shawl as Boaz pours in barley (Ruth 3:15) |
 | Ruth | a-sandal-at-the-gate | none fits; sketch a man holding out his sandal to Boaz in a town gate, ten elders seated around (Ruth 4:8) |
+| The temple | do-not-trust-in-these-words | none fits; sketch Jeremiah standing in the temple gate, one hand raised, worshippers stopping on their way in (Jer 7:2) |
+| The temple | the-glory-leaves | none fits; sketch a great light above the city's east gate, moving toward the Mount of Olives, the temple dark behind it (Ezek 10:18-19, 11:23) |
+| The temple | finished-at-last | none fits; sketch a new foundation with a crowd around it, old men weeping and young people shouting for joy (Ezra 3:12-13) |
+| The temple | not-one-stone-on-another | none fits; sketch Jesus and four disciples sitting on the Mount of Olives, the temple across the valley (Mark 13:3) |
 
 ## Key ideas still short of two pictures
 
