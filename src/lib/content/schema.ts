@@ -1994,12 +1994,23 @@ export const GospelDifferenceKind = z.enum(["order", "wording", "who"]);
 
 /** One place the Gospels differ, set side by side, with the ways it is explained. */
 export const GospelDifference = z.object({
-  /** Its anchor on the page. */
+  /** Its page: /four-gospels/<id>. */
   id: Id,
   kind: GospelDifferenceKind,
   title: z.string().min(3).max(80),
   /** The question, asked plainly. */
   question: z.string().min(10).max(160),
+  /** Its page's title in search results, as a searcher would ask it; under
+   * 52 characters, so the site's name still fits after it. */
+  search: z.string().min(10).max(52),
+  /** A sketch that shows it, on its card and its page; none, and both close up. */
+  picture: z
+    .object({
+      src: z.string().startsWith("/art/"),
+      alt: z.string().min(10),
+      focus: z.tuple([z.number(), z.number()]).optional(),
+    })
+    .optional(),
   /** In short: what differs, a paragraph or two. */
   short: z.array(z.string().min(20)).min(1).max(3),
   accounts: z.object({

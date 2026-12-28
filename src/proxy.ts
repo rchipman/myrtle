@@ -50,6 +50,7 @@ export const config = {
     "/reference/:id",
     "/deep-dives/:path+",
     "/eras/:era",
+    "/four-gospels/:question",
     "/read/:path+",
     "/paths/:path",
     "/paths/:path/test",

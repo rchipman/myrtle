@@ -63,6 +63,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **The sources a page rests on**: `SourcesList` (myrtle/sources-list.tsx), the list that ends every page; `IdeaSourcesPage` (myrtle/idea-sources-page.tsx) as the card reader's last page; `SourcesBrowser` (myrtle/sources-browser.tsx) on /sources. Pages: every page with sources. Specimen: #chips.
 - **How sure we are**: `CertaintyBadge` (myrtle/certainty-badge.tsx), icon, label and border by level, never colour; `ClaimLine` (myrtle/claim-line.tsx) for one claim with its badge and passage. Pages: idea pages, glossary, deep dives. Specimen: #chips.
 - **Scripture quoted**: `QuoteBlock`, the one way to show Scripture, a whole passage in Where to read included (`PassageReader` wraps it) (myrtle/quote-block.tsx) under a `VerseRule` (myrtle/verse-rule.tsx) with the open book; words from outside the Bible are a `WorkQuoteBlock` (myrtle/work-quote.tsx), never the open book. Pages: every reading page. Specimen: #speech.
+- **The four Gospels side by side**: `Accounts`, `Views` and `HowWeKnow` (gospels/gospel-accounts.tsx), four columns that stack on a phone, then each explanation with who holds it. Pages: /four-gospels, /four-gospels/[question]. Specimen: #gospel-pages.
 
 ### Names in the text
 
@@ -186,6 +187,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/button.tsx`: `ButtonLink`, `Button`. The one pill button, as a link or a button.
 - `myrtle/card-back.tsx`: `CardBack`. A key-idea card from the back: painting, gilt frame, flower in glass.
 - `myrtle/card-deck.tsx`: `CardDeck`. The frame around an idea's cards.
+- `myrtle/open-cue.tsx`: `OpenCue`. The Open → a clickable card or row ends with.
 - `myrtle/reading-slide.tsx`: `ReadingSlide`, `LeadIn`. A reading's slide on a narrated stop: its ref, the narrator's lead-in lit as said, the verse block.
 - `myrtle/card-pages.tsx`: `CardPagesContext`, `PagePill`. In the card reader, a pill that turns to another page.
 - `myrtle/certainty-badge.tsx`: `CertaintyBadge`. Certainty by icon, label and border.

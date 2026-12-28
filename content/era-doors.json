@@ -1,5 +1,14 @@
 {
   "$comment": "Each era's front door (Rob, 2026-12-08: the story ribbon's eras open these; \"era front door\", never \"deep dive\"). Only what can't be gathered from the books, ideas, Atlas and world events lives here: the era's name in full, a one-line dek, the two In short paragraphs and its quick facts, each with its source. See src/lib/content/era-door.ts.",
+  "timeline": {
+    "title": "The Bible timeline",
+    "kicker": "Eleven eras · about 2100 BC to AD 1650",
+    "dek": "The whole Bible story in eleven eras, from a garden at the start to the church that copied the Bible out for the world. Each era has its own front door, with its people, places and dates.",
+    "short": [
+      "The Bible was written over more than a thousand years, and it tells a story that runs longer still. Dates before the kings of Israel are given as “about”, because scholars weigh the evidence in more than one way. Creation and the Flood carry no dates at all."
+    ],
+    "status": "draft"
+  },
   "eras": {
     "creation": {
       "title": "Creation and the Flood",

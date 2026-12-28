@@ -210,6 +210,7 @@ const ROUTES: [
     () => <IndexSkeleton label="the deep dives" variant="grid" />,
   ],
   [/^\/eras\/[^/]+/, () => <ArticleSkeleton label="the era" />],
+  [/^\/eras\/?$/, () => <IndexSkeleton label="the timeline" variant="list" />],
   [
     /^\/glossary\/[b-z]\/?$/,
     () => <IndexSkeleton label="the glossary" variant="list" />,

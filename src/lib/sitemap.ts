@@ -4,9 +4,11 @@ import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { ECHO_PAIR_MIN, echoVerseCounts } from "@/lib/bible/xrefs";
 import { eventSheetHref, eventSheetIds } from "@/lib/content/event-sheet";
-import { eraDoorIds } from "@/lib/content/era-door";
+import { bibleTimeline, eraDoorIds } from "@/lib/content/era-door";
 import {
   FOUR_GOSPELS_HREF,
+  gospelQuestionHref,
+  gospelQuestions,
   visibleFourGospels,
 } from "@/lib/content/four-gospels";
 import { isVisible } from "@/lib/content/load";
@@ -99,11 +101,18 @@ function entries(kind: SitemapKind): Entry[] {
         path: "/about/hard-stories",
         files: ["content/hard-chapters.json"],
       });
+      if (bibleTimeline())
+        out.push({ path: "/eras", files: ["content/era-doors.json"] });
       for (const e of eraDoorIds())
         out.push({ path: `/eras/${e}`, files: ["content/era-doors.json"] });
       if (visibleFourGospels())
         out.push({
           path: FOUR_GOSPELS_HREF,
+          files: ["content/four-gospels.json"],
+        });
+      for (const d of gospelQuestions())
+        out.push({
+          path: gospelQuestionHref(d.id),
           files: ["content/four-gospels.json"],
         });
       return out;

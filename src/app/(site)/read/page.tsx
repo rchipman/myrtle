@@ -198,7 +198,11 @@ export default function Page() {
         <p className="max-w-prose type-ui-body text-ink-muted">
           The shelf keeps the books in Bible order. Here they are in story order
           instead: each book sits in the age it tells of, or the age it was
-          written in.
+          written in.{" "}
+          <Link href="/eras" className={LINK}>
+            The Bible timeline
+          </Link>{" "}
+          gives each age its dates.
         </p>
         <ol className="grid grid-cols-1 gap-(--space-4) sm:grid-cols-2 lg:grid-cols-3">
           {arc.map((era, i) => {

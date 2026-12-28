@@ -271,9 +271,19 @@ function lone(lines: string[], i: number): boolean {
   while (own > 0 && !/^\s*<[A-Za-z]/.test(lines[own])) own--;
   const level = indent(lines[own]);
   let from = own - 1;
+  // indents of tags already closed above the pill: siblings, not its parent
+  const closed: number[] = [];
   for (; from >= 0; from--) {
     const l = lines[from];
     if (!l.trim() || indent(l) >= level) continue;
+    if (/^\s*<\//.test(l)) {
+      closed.push(indent(l));
+      continue;
+    }
+    if (/^\s*<[A-Za-z>]/.test(l) && closed.at(-1) === indent(l)) {
+      closed.pop();
+      continue;
+    }
     // the parent element: a tag that opens here and doesn't close on this line
     if (/^\s*<[A-Za-z>]/.test(l) && !/<\/|\/>\s*$/.test(l)) break;
     if (/(?:return|=>)\s*\(\s*$/.test(l)) return false; // component root

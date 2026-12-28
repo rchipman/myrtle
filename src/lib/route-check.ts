@@ -24,6 +24,8 @@ export type RouteKeys = {
   dives: Record<string, string[]>;
   /** /eras/[era] */
   eras: string[];
+  /** /four-gospels/[question] */
+  gospels: string[];
   /** /read/[book]/[idea] and /read/[book]/open/[idea]: visible book → its ideas. */
   ideas: Record<string, string[]>;
   /** /read/[book]/echoes/[other]: visible book → the books it has echoes with. */
@@ -46,6 +48,7 @@ export const ROUTE_CHECK_MATCHER = [
   "/reference/:id",
   "/deep-dives/:path+",
   "/eras/:era",
+  "/four-gospels/:question",
   "/read/:path+",
   "/paths/:path",
   "/paths/:path/test",
@@ -86,6 +89,8 @@ export function pageMissing(pathname: string, keys: RouteKeys): boolean {
       return false;
     case "eras":
       return n === 2 && !has(keys.eras, a);
+    case "four-gospels":
+      return n === 2 && !has(keys.gospels, a);
     case "paths":
       if (n === 2) return !has(keys.paths, a);
       if (n === 3 && b === "test") return !has(keys.pathTests, a);

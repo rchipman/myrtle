@@ -129,6 +129,12 @@ describe("design rules: each fails on a planted break", () => {
   );
 }`;
     expect(rules("src/a.tsx", paired)).toEqual([]);
+    // the filled one's words wrapped onto a line of their own
+    const wrapped = paired.replace(
+      "<Button>Go on</Button>",
+      "<Button>\n          Go on\n        </Button>",
+    );
+    expect(rules("src/a.tsx", wrapped)).toEqual([]);
     const constant = `const CHOICE = buttonClass("secondary");
 export function A() {
   return (

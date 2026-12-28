@@ -71,11 +71,11 @@ export function siteTarget(href: string, c: Lookup): SiteTarget | undefined {
       return at(`Deep dive: ${e?.name ?? d.id}`);
     }
     case "four-gospels": {
-      // the page, or one of its differences: "/four-gospels#temple"
+      // the page, or one of its differences' own: "/four-gospels/temple"
       const g = c.fourGospels;
-      if (!g || parts.length !== 1) return;
-      if (!hash) return at(g.title);
-      const d = g.differences.find((x) => x.id === hash);
+      if (!g || parts.length > 2 || hash) return;
+      if (parts.length === 1) return at(g.title);
+      const d = g.differences.find((x) => x.id === parts[1]);
       return d && at(`${g.title}: ${d.title}`);
     }
     case "bible": {

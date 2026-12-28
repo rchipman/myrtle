@@ -468,6 +468,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "keep",
     "Framed live: the credits-side pages.",
   ],
+  [
+    "gospel-pages",
+    "Four Gospels & Bible timeline",
+    "keep",
+    "Framed live: Rob picked mock A (2026-12-28), a page per question.",
+  ],
 ] as const;
 
 /** The sidebar and the page, by page template: shared pieces first (Rob, 2026-12-13). Every SECTIONS id sits in exactly one group. */
@@ -539,7 +545,10 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
       "celebrations",
     ],
   ],
-  ["Reference pages", ["glossary-pages", "deep-dive-pages", "reference-pages"]],
+  [
+    "Reference pages",
+    ["glossary-pages", "deep-dive-pages", "reference-pages", "gospel-pages"],
+  ],
 ];
 if (
   GROUPS.flatMap(([, ids]) => ids)
@@ -2218,6 +2227,26 @@ export default function DesignPage() {
                 { id: "sources", label: "Sources", src: "/sources" },
                 { id: "sounds", label: "Sounds", src: "/sounds" },
                 { id: "art", label: "Generated art", src: "/generated-art" },
+              ]}
+            />
+          </Section>
+
+          <Section
+            id="gospel-pages"
+            title="Four Gospels & Bible timeline"
+            note="The hub's six cards (GospelPicture, then OpenCue, the Open → every clickable card ends with), one question's page (Marked, Accounts, Views, HowWeKnow) and the eras in order. Live."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="Four Gospels & Bible timeline"
+              screens={[
+                { id: "hub", label: "Four Gospels", src: "/four-gospels" },
+                {
+                  id: "question",
+                  label: "One question",
+                  src: "/four-gospels/temple",
+                },
+                { id: "timeline", label: "Bible timeline", src: "/eras" },
               ]}
             />
           </Section>

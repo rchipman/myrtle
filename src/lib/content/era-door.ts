@@ -42,8 +42,19 @@ const Door = z.object({
     .default([]),
   status: z.enum(["draft", "approved"]),
 });
+/** The words over the list of eras, /eras. */
+const Timeline = z.object({
+  title: z.string(),
+  kicker: z.string(),
+  dek: z.string(),
+  short: z.array(z.string().min(20)).min(1).max(3),
+  status: z.enum(["draft", "approved"]),
+});
 const parsed = z
-  .object({ eras: z.partialRecord(z.enum(ERAS.map((e) => e.id)), Door) })
+  .object({
+    timeline: Timeline,
+    eras: z.partialRecord(z.enum(ERAS.map((e) => e.id)), Door),
+  })
   .parse(doors);
 
 /** Eras with a front door written, in story order. */
@@ -64,6 +75,29 @@ export function eraSpan(era: EraId) {
     : from < 0
       ? `About ${-from} BC to AD ${to}`
       : `About AD ${from} to ${to}`;
+}
+
+/**
+ * The Bible timeline (/eras): its words, and each era with a front door as
+ * one row. Light: none of the gathering eraDoor does.
+ */
+export function bibleTimeline() {
+  if (!isVisible(parsed.timeline)) return undefined;
+  return {
+    ...parsed.timeline,
+    eras: eraDoorIds().map((id) => {
+      const { title, dek, hero } = parsed.eras[id]!;
+      return {
+        id,
+        title,
+        dek,
+        picture: hero?.src,
+        // Creation alone has no years (ERA_YEARS); it says so, and where it is told
+        when: eraSpan(id) ?? "No dates given · Genesis 1–11",
+        href: `/eras/${id}`,
+      };
+    }),
+  };
 }
 
 export function eraDoor(era: EraId) {

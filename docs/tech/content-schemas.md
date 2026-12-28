@@ -29,6 +29,12 @@ The main shapes:
   the era's events), sorted by each part's `when`, a year
   (`src/lib/content/era-timeline.ts`); validate requires `when` on every part
   on a dated era's timeline.
+- `content/era-doors.json`: the words of each era's front door (`eras`) and of
+  the Bible timeline at `/eras` that lists them (`timeline`).
+- `content/four-gospels.json`: the hub at `/four-gospels` and its
+  `differences`, each a page of its own at `/four-gospels/<id>`. `search` is
+  that page's title in search results (52 characters at most) and `picture` an
+  optional sketch. A did-you-know's `from` points at the page, never at a hash.
 - `content/paths/`, `journeys/`, `deep-dives/`: the Path engine's sessions, the
   Atlas routes and the long essays.
 - `content/journey/stations.json` and `awards.json`: the rules the progress

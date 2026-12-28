@@ -114,6 +114,7 @@ export default async function EraDoorPage({
       <script
         {...breadcrumbs([
           ["Home", "/"],
+          ["The Bible timeline", "/eras"],
           [door.title, `/eras/${door.era}`],
         ])}
       />
@@ -148,6 +149,7 @@ export default async function EraDoorPage({
                   <Breadcrumb
                     items={[
                       { label: "Atlas", href: `/atlas?era=${door.era}` },
+                      { label: "Bible timeline", href: "/eras" },
                       { label: door.title },
                     ]}
                   />

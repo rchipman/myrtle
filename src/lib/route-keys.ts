@@ -9,6 +9,7 @@ import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { pairEchoes } from "@/lib/bible/xrefs";
 import { eraDoorIds } from "@/lib/content/era-door";
 import { eventSheetKeys } from "@/lib/content/event-sheet";
+import { gospelQuestions } from "@/lib/content/four-gospels";
 import { isVisible } from "@/lib/content/load";
 import { MAIN_PATH } from "@/lib/path-href";
 import { sessionIds, visiblePaths } from "@/lib/content/paths";
@@ -41,6 +42,7 @@ export function routeKeys(): RouteKeys {
       visibleDives().map((d) => [d.id, (d.sittings ?? []).map((s) => s.id)]),
     ),
     eras: eraDoorIds(),
+    gospels: gospelQuestions().map((d) => d.id),
     ideas: Object.fromEntries(
       visibleBooks().map((b) => [b.id, visibleIdeas(b.id).map((i) => i.id)]),
     ),
