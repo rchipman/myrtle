@@ -119,11 +119,13 @@ export default async function Page({ params }: PageProps<"/reference/[id]">) {
     <div className="pb-16">
       <script
         {...breadcrumbs([
-          ["Then & Now", "/glossary"],
+          ["Then & Now", "/reference"],
           [name, `/reference/${entry.id}`],
         ])}
       />
-      <Breadcrumb items={[{ label: "Then & Now" }, { label: name }]} />
+      <Breadcrumb
+        items={[{ label: "Then & Now", href: "/reference" }, { label: name }]}
+      />
 
       <div className="mt-6 xl:grid xl:grid-cols-[minmax(0,48rem)_14rem] xl:gap-16">
         <article className="min-w-0 max-w-3xl">

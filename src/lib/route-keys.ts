@@ -21,12 +21,16 @@ import {
   visibleIdeas,
   visibleReference,
 } from "@/lib/content/site-content";
-import { glossaryKey } from "@/lib/glossary";
+import { glossaryKey, glossaryLetters } from "@/lib/glossary";
 import type { RouteKeys } from "@/lib/route-check";
 
 export function routeKeys(): RouteKeys {
   return {
     glossary: [
+      // the letter pages, /glossary/b to z; A is /glossary itself
+      ...glossaryLetters()
+        .filter((l) => l !== "A")
+        .map((l) => l.toLowerCase()),
       ...getContent()
         .entities.filter(isVisible)
         .map((e) => glossaryKey(e.kind, e.id)),

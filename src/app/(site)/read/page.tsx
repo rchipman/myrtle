@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
+import { glossaryListHref } from "@/lib/glossary-letters";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { CoverFan } from "@/components/myrtle/cover-fan";
@@ -417,7 +418,7 @@ function ThreadList({
             )}
             <div className="min-w-0 flex-1">
               <Link
-                href={`/glossary#${t.key}`}
+                href={glossaryListHref(t.name, t.key)}
                 className="font-reading text-lg font-medium hover:underline"
               >
                 {t.name}

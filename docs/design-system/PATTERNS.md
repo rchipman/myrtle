@@ -215,7 +215,8 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/focus-start.tsx`: `FocusStart`. The way back into focus mode from a book's overview.
 - `myrtle/footnote.tsx`: `Footnote`, `Footnotes`, `Cited`. Cite numbers and runs, lighting their Sources rows.
 - `myrtle/gloss-chip.tsx`: `GlossChip`. A marked word in the reader, when marks are on.
-- `myrtle/glossary-browser.tsx`: `GlossaryBrowser`. The glossary list: search, filters, A to Z.
+- `myrtle/glossary-browser.tsx`: `GlossaryBrowser`. The glossary list: search, filters, and a link per letter; on /reference, the Then & Now terms by group.
+- `myrtle/glossary-letter-page.tsx`: `GlossaryLetterPage`. One letter of the glossary, with Next letter at its foot (/glossary is A).
 - `myrtle/god-mark.tsx`: `GodMark`. God's mark where a person has a portrait: a hand from the clouds.
 - `myrtle/growing-sprig.tsx`: `GrowingSprig`. The sprig that grows as a reward.
 - `myrtle/hover-facts.tsx`: `HoverFacts`. The two or three facts a hover card lifts from a sheet.

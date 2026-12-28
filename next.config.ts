@@ -108,6 +108,8 @@ const config = (phase: string): NextConfig => ({
             permanent: false,
           }))
         : []),
+      // A is the glossary's own page (seo-glossary-split).
+      { source: "/glossary/a", destination: "/glossary", permanent: true },
       { source: "/threads", destination: "/paths", permanent: true },
       // One sources page (Rob, 2026-12-08).
       { source: "/about/sources", destination: "/sources", permanent: true },

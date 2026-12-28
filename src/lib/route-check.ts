@@ -16,7 +16,7 @@
 export const ROUTE_KEYS_FILE = ".snapshot/route-keys.json";
 
 export type RouteKeys = {
-  /** /glossary/[key]: entity sheets and event sheets. */
+  /** /glossary/[key]: the letter pages, entity sheets and event sheets. */
   glossary: string[];
   /** /reference/[id] */
   reference: string[];

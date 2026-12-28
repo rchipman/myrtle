@@ -15,6 +15,7 @@ import {
   visibleIdeas,
   visibleReference,
 } from "@/lib/content/site-content";
+import { letterOf } from "@/lib/glossary-letters";
 import { THEN_NOW_KIND_LABEL } from "@/lib/then-now";
 
 /** The filter groups, in the order the page offers them. */
@@ -30,7 +31,7 @@ export const GLOSSARY_GROUPS = [
 export type GlossaryGroup = (typeof GLOSSARY_GROUPS)[number];
 
 export type GlossaryEntry = {
-  /** Anchor on the glossary page: `person-adam`, `term-cubit`. */
+  /** Anchor on its letter's page: `person-adam`, `term-cubit`. */
   key: string;
   group: GlossaryGroup;
   /** Shown above the name: "Person", "Concept", "Length". */
@@ -135,3 +136,19 @@ export function glossaryEntries(): GlossaryEntry[] {
     a.name.localeCompare(b.name, "en", { sensitivity: "base" }),
   );
 }
+
+/**
+ * The entries as the pages send them to the browser: only the "Read in" links
+ * a card shows, with how many there were. The full lists were 454 KB of the
+ * page (the audit, 2026-12-09).
+ */
+export const glossaryCards = (): GlossaryEntry[] =>
+  glossaryEntries().map((e) => ({
+    ...e,
+    appears: e.appears.slice(0, GLOSSARY_SHOWN),
+    appearsTotal: e.appears.length,
+  }));
+
+/** The letters with a page: those some entry is filed under, in order. */
+export const glossaryLetters = (): string[] =>
+  [...new Set(glossaryEntries().map((e) => letterOf(e.name)))].sort();

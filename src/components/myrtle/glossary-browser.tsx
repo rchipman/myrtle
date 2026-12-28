@@ -1,93 +1,198 @@
 "use client";
 /**
- * The glossary's list: a search box, a row of group filters, an A–Z index
- * and the entries under their letters. Searching matches names, other names,
- * the original Hebrew or Greek (and its transliteration) and summaries, ignoring case and accents. An entry linked to directly
- * (/glossary#person-adam) is outlined, and the filters clear so it can show.
+ * The glossary's list: a search box, a row of group filters and the entries in
+ * sections. On the glossary it holds one letter's entries (seo-glossary-split)
+ * with a row of links to the other letters; on /reference, every Then & Now
+ * term by group. Searching matches names, other names, the original Hebrew or
+ * Greek (and its transliteration) and summaries, ignoring case and accents. It
+ * covers every letter: the full list is fetched when a reader goes to search.
+ * An entry linked to directly (/glossary#person-adam) is outlined and the
+ * filters clear so it can show; one filed under another letter is sent there.
  */
 import Link from "@/components/myrtle/link";
 import { ArrowRight, Search } from "lucide-react";
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import {
+  type ReactNode,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Portrait } from "./portrait";
 import { OriginalName, SayName } from "./say-name";
 import type { GlossaryEntry, GlossaryGroup } from "@/lib/glossary";
 import { FilterPill } from "@/components/myrtle/filter-pill";
+import { cn } from "@/lib/cn";
+import {
+  fold,
+  glossaryListHref,
+  letterHref,
+  letterOf,
+} from "@/lib/glossary-letters";
 import { CloseButton } from "@/components/myrtle/close-button";
-
-const fold = (s: string) =>
-  s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-
-const letterOf = (name: string) => {
-  const l = fold(name).charAt(0).toUpperCase();
-  return /[A-Z]/.test(l) ? l : "#";
-};
 
 /** Ideas named under an entry before "and N more". */
 const SHOWN = 3;
 
+const ALPHABET = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+
+const LETTER =
+  "inline-flex size-10 items-center justify-center type-ui-label sm:size-7";
+
+const plural = (n: number) => `${n} ${n === 1 ? "entry" : "entries"}`;
+
+const matches = (e: GlossaryEntry, q: string, raw: string) =>
+  fold(e.name).includes(q) ||
+  e.aliases.some((a) => fold(a).includes(q)) ||
+  (e.original !== undefined &&
+    (fold(e.original.translit).includes(q) || e.original.text.includes(raw))) ||
+  fold(e.summary).includes(q);
+
+/** The whole glossary, fetched once a visit. */
+let whole: Promise<GlossaryEntry[]> | undefined;
+const loadWhole = () =>
+  (whole ??= fetch("/api/glossary")
+    .then((r) => {
+      if (!r.ok) throw new Error(`/api/glossary: ${r.status}`);
+      return r.json() as Promise<GlossaryEntry[]>;
+    })
+    .catch((err) => {
+      whole = undefined; // the next search tries again
+      throw err;
+    }));
+
+export type GlossaryBy =
+  /** One letter's page, among the letters that have one. */
+  | { kind: "letter"; letter: string; letters: string[]; total: number }
+  /** Every entry given, in sections by group. */
+  | { kind: "group" };
+
 export function GlossaryBrowser({
   entries,
   groups,
+  by,
+  foot,
 }: {
   entries: GlossaryEntry[];
   groups: readonly GlossaryGroup[];
+  by: GlossaryBy;
+  /** Closes the list; hidden while searching. */
+  foot?: ReactNode;
 }) {
   const [query, setQuery] = useState("");
   const [group, setGroup] = useState<GlossaryGroup | null>(null);
-  const q = fold(useDeferredValue(query).trim());
+  const [all, setAll] = useState<GlossaryEntry[] | "failed" | null>(null);
+  const letterRow = useRef<HTMLUListElement>(null);
+  const raw = useDeferredValue(query).trim();
+  const q = fold(raw);
+  const letter = by.kind === "letter" ? by.letter : undefined;
 
-  // Arriving at /glossary#key (from a tooltip or sheet): make sure it shows.
+  const load = () => {
+    if (letter && !Array.isArray(all))
+      loadWhole().then(setAll, () => setAll("failed"));
+  };
+
+  // Arriving at #key (from a tooltip or sheet): make sure it shows. An old
+  // link to an entry or a letter that has moved goes on to its page, as a
+  // full load, so the entry is outlined there (:target).
   useEffect(() => {
+    let left = false;
     const show = () => {
-      const key = decodeURIComponent(location.hash.slice(1));
-      if (!entries.some((e) => e.key === key)) return;
-      setQuery("");
-      setGroup(null);
-      requestAnimationFrame(() =>
-        document.getElementById(key)?.scrollIntoView({ block: "center" }),
+      const key = location.hash.slice(1); // keys are plain ASCII
+      if (!key) return;
+      if (entries.some((e) => e.key === key)) {
+        setQuery("");
+        setGroup(null);
+        requestAnimationFrame(() =>
+          document.getElementById(key)?.scrollIntoView({ block: "center" }),
+        );
+        return;
+      }
+      if (!letter) return;
+      const old = /^letter-([A-Z])$/.exec(key)?.[1];
+      if (old) {
+        if (old !== letter) location.replace(letterHref(old));
+        return;
+      }
+      if (!/^[a-z]+-/.test(key)) return;
+      loadWhole().then(
+        (list) => {
+          const e = list.find((x) => x.key === key);
+          if (e && !left) location.replace(glossaryListHref(e.name, e.key));
+        },
+        () => {}, // the letter's page still stands
       );
     };
     show();
     window.addEventListener("hashchange", show);
-    return () => window.removeEventListener("hashchange", show);
-  }, [entries]);
+    return () => {
+      left = true;
+      window.removeEventListener("hashchange", show);
+    };
+  }, [entries, letter]);
+
+  // On a phone the letters scroll sideways: start with this one in view.
+  useEffect(() => {
+    const row = letterRow.current;
+    const here = row?.querySelector<HTMLElement>("[aria-current]");
+    if (!row || !here) return;
+    const r = row.getBoundingClientRect();
+    const h = here.getBoundingClientRect();
+    row.scrollLeft += h.left - r.left - (r.width - h.width) / 2;
+  }, [letter]);
+
+  // A search reads every letter, so it waits for the full list.
+  const everywhere = q !== "" && letter !== undefined;
+  const waiting = everywhere && all === null;
+  const source = everywhere && Array.isArray(all) ? all : entries;
 
   const shown = useMemo(
     () =>
-      entries.filter(
-        (e) =>
-          (!group || e.group === group) &&
-          (!q ||
-            fold(e.name).includes(q) ||
-            e.aliases.some((a) => fold(a).includes(q)) ||
-            (e.original &&
-              (fold(e.original.translit).includes(q) ||
-                e.original.text.includes(query.trim()))) ||
-            fold(e.summary).includes(q)),
-      ),
-    [entries, group, q, query],
+      waiting
+        ? []
+        : source.filter(
+            (e) => (!group || e.group === group) && (!q || matches(e, q, raw)),
+          ),
+    [source, waiting, group, q, raw],
   );
 
-  const letters = useMemo(() => {
-    const by = new Map<string, GlossaryEntry[]>();
+  const sections = useMemo(() => {
+    const m = new Map<string, GlossaryEntry[]>();
+    if (!letter) for (const g of groups) m.set(g, []);
     for (const e of shown) {
-      const l = letterOf(e.name);
-      by.set(l, [...(by.get(l) ?? []), e]);
+      const s = letter ? letterOf(e.name) : e.group;
+      const list = m.get(s);
+      if (list) list.push(e);
+      else m.set(s, [e]);
     }
-    return by;
-  }, [shown]);
+    return [...m].filter(([, list]) => list.length > 0);
+  }, [shown, letter, groups]);
 
   const counts = useMemo(() => {
     const c = new Map<GlossaryGroup, number>();
-    for (const e of entries) c.set(e.group, (c.get(e.group) ?? 0) + 1);
+    for (const e of source) c.set(e.group, (c.get(e.group) ?? 0) + 1);
     return c;
-  }, [entries]);
+  }, [source]);
+
+  const under = letter && !(everywhere && Array.isArray(all));
+  const count = waiting
+    ? "Searching every letter…"
+    : shown.length === 0
+      ? "Nothing matches. Try a shorter word, or clear the filter."
+      : shown.length < source.length
+        ? `${shown.length} of ${plural(source.length)}${under ? ` under ${letter}` : ""}`
+        : by.kind === "letter" && under
+          ? `${plural(source.length)} under ${letter} · ${by.total} in all`
+          : plural(source.length);
 
   return (
     <div>
       <div className="sticky top-0 z-10 -mx-2 bg-page/95 px-2 pt-(--space-3) pb-(--space-3) backdrop-blur-sm">
         <label className="relative block max-w-xl">
-          <span className="sr-only">Search the glossary</span>
+          <span className="sr-only">
+            {letter ? "Search the glossary" : "Search then and now"}
+          </span>
           <Search
             aria-hidden
             className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-ink-muted"
@@ -95,8 +200,16 @@ export function GlossaryBrowser({
           <input
             type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search people, places, words…"
+            onFocus={load}
+            onChange={(e) => {
+              load();
+              setQuery(e.target.value);
+            }}
+            placeholder={
+              letter
+                ? "Search people, places, words…"
+                : "Search measures, customs, words…"
+            }
             className="min-h-11 w-full rounded-full border border-rule bg-surface-raised py-2 pr-10 pl-10 type-ui-body text-ink placeholder:text-ink-muted focus-visible:border-ink-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus [&::-webkit-search-cancel-button]:hidden"
           />
           {query && (
@@ -114,12 +227,12 @@ export function GlossaryBrowser({
           className="pill-row mt-(--space-3) flex flex-wrap gap-2"
         >
           {groups
-            .filter((g) => counts.get(g))
+            .filter((g) => counts.get(g) || g === group)
             .map((g) => (
               <FilterPill
                 key={g}
                 on={group === g}
-                count={counts.get(g)}
+                count={counts.get(g) ?? 0}
                 onClick={() => setGroup(group === g ? null : g)}
               >
                 {g}
@@ -127,64 +240,90 @@ export function GlossaryBrowser({
             ))}
         </div>
 
-        <nav aria-label="Jump to a letter" className="mt-(--space-3)">
-          <ul className="pill-row flex flex-wrap gap-0.5">
-            {[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => (
-              <li key={l}>
-                {letters.has(l) ? (
-                  <a
-                    href={`#letter-${l}`}
-                    className="inline-flex size-10 items-center justify-center rounded-sm type-ui-label sm:size-7 text-ink hover:bg-surface-sunken"
-                  >
-                    {l}
-                  </a>
-                ) : (
-                  <span
-                    aria-hidden
-                    className="inline-flex size-10 items-center justify-center type-ui-label text-rule-strong sm:size-7"
-                  >
-                    {l}
-                  </span>
-                )}
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {by.kind === "letter" && (
+          <nav aria-label="Glossary by letter" className="mt-(--space-3)">
+            <ul ref={letterRow} className="pill-row flex flex-wrap gap-0.5">
+              {ALPHABET.map((l) => (
+                <li key={l}>
+                  {by.letters.includes(l) ? (
+                    <Link
+                      href={letterHref(l)}
+                      aria-current={l === letter && !q ? "page" : undefined}
+                      onClick={() => {
+                        setQuery("");
+                        setGroup(null);
+                      }}
+                      className={cn(
+                        LETTER,
+                        "rounded-sm text-ink hover:bg-surface-sunken",
+                        l === letter &&
+                          !q &&
+                          "font-medium underline decoration-gilt decoration-2 underline-offset-[0.35em]",
+                      )}
+                    >
+                      {l}
+                    </Link>
+                  ) : (
+                    <span
+                      aria-hidden
+                      className={cn(LETTER, "text-rule-strong")}
+                    >
+                      {l}
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        <p
+          aria-live="polite"
+          className="mt-(--space-2) type-ui-caption text-ink-muted"
+        >
+          {count}
+          {everywhere &&
+            all === "failed" &&
+            " The other letters didn\u2019t load; type again to retry."}
+        </p>
       </div>
 
-      <p
-        aria-live="polite"
-        className="mt-(--space-2) type-ui-caption text-ink-muted"
-      >
-        {shown.length === entries.length
-          ? `${entries.length} entries`
-          : shown.length === 0
-            ? "Nothing matches. Try a shorter word, or clear the filter."
-            : `${shown.length} of ${entries.length} entries`}
-      </p>
-
-      {[...letters].map(([l, list]) => (
-        <section
-          key={l}
-          id={`letter-${l}`}
-          aria-labelledby={`letter-${l}-h`}
-          className="mt-(--space-6) scroll-mt-48"
-        >
-          <h2
-            id={`letter-${l}-h`}
-            className="border-b border-rule pb-1 font-display text-3xl text-ink"
+      {sections.map(([name, list]) => {
+        const id = letter ? `letter-${name}` : fold(name).replaceAll(" ", "-");
+        return (
+          <section
+            key={name}
+            id={id}
+            aria-labelledby={`${id}-h`}
+            className="mt-(--space-6) scroll-mt-48"
           >
-            {l}
-          </h2>
-          <ul className="mt-(--space-3) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-4) md:grid-cols-2">
-            {list.map((e) => (
-              <li key={e.key}>
-                <Entry entry={e} />
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+            <h2
+              id={`${id}-h`}
+              className="border-b border-rule pb-1 font-display text-3xl text-ink"
+            >
+              {name}
+              {!letter && (
+                <span className="ml-2 type-ui-caption text-ink-muted tabular-nums">
+                  {list.length}
+                </span>
+              )}
+            </h2>
+            <ul className="mt-(--space-3) grid grid-cols-1 gap-x-(--space-6) gap-y-(--space-4) md:grid-cols-2">
+              {list.map((e) => (
+                <li key={e.key}>
+                  <Entry entry={e} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+
+      {foot && !q && (
+        <div className="mt-(--space-6) flex flex-wrap items-center justify-between gap-(--space-3) border-t border-rule pt-(--space-4)">
+          {foot}
+        </div>
+      )}
     </div>
   );
 }

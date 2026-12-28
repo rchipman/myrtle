@@ -210,12 +210,20 @@ const ROUTES: [
     () => <IndexSkeleton label="the deep dives" variant="grid" />,
   ],
   [/^\/eras\/[^/]+/, () => <ArticleSkeleton label="the era" />],
+  [
+    /^\/glossary\/[b-z]\/?$/,
+    () => <IndexSkeleton label="the glossary" variant="list" />,
+  ],
   [/^\/glossary\/[^/]+/, () => <ArticleSkeleton label="the entry" />],
   [
     /^\/glossary\/?$/,
     () => <IndexSkeleton label="the glossary" variant="list" />,
   ],
   [/^\/reference\/[^/]+/, () => <ArticleSkeleton label="the page" />],
+  [
+    /^\/reference\/?$/,
+    () => <IndexSkeleton label="then and now" variant="list" />,
+  ],
   [
     /^\/(about|beyond|four-gospels|how-we-built-this)(\/|$)/,
     () => <ArticleSkeleton label="the page" />,

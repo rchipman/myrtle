@@ -56,7 +56,9 @@ import {
 } from "@/lib/content/site-content";
 import { chipParagraphs } from "@/lib/then-now";
 import { ProseText } from "@/components/myrtle/prose-text";
-import { glossaryKey } from "@/lib/glossary";
+import { glossaryKey, glossaryLetters } from "@/lib/glossary";
+import { glossaryListHref, letterFromKey } from "@/lib/glossary-letters";
+import { GlossaryLetterPage } from "@/components/myrtle/glossary-letter-page";
 import { prerenderFew } from "@/lib/prerender";
 import { PANEL_RAISED, PANEL_HEADING } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -83,13 +85,26 @@ export function generateStaticParams() {
     ...visible().map((e) => ({ key: glossaryKey(e.kind, e.id) })),
     ...eventSheetKeys().map((key) => ({ key })),
   ];
-  return params.length > 0 ? prerenderFew(params) : [{ key: "__none__" }];
+  // the letter pages are ways in to every sheet, so all are built ahead
+  const letters = glossaryLetters()
+    .slice(1)
+    .map((l) => ({ key: l.toLowerCase() }));
+  return params.length > 0
+    ? [...letters, ...prerenderFew(params)]
+    : [{ key: "__none__" }];
 }
 
 export async function generateMetadata({
   params,
 }: PageProps<"/glossary/[key]">): Promise<Metadata> {
   const key = (await params).key;
+  const letter = letterFromKey(key);
+  if (letter)
+    return {
+      title: `Bible glossary: names and words in ${letter}`,
+      description: `The people, places, objects, ideas and old words in the Bible that begin with ${letter}, each with what it means and where to read about it.`,
+      ...canonical(`/glossary/${key}`),
+    };
   const ev = eventSheetByKey(key);
   if (ev)
     return {
@@ -312,6 +327,10 @@ function readIn(e: Entity) {
 
 export default async function Page({ params }: PageProps<"/glossary/[key]">) {
   const key = (await params).key;
+  // a single letter is that letter's page of the list (seo-glossary-split)
+  const letter = letterFromKey(key);
+  if (letter && glossaryLetters().includes(letter))
+    return <GlossaryLetterPage letter={letter} />;
   // a world event's sheet (elsewhere-sheets) sits beside the entries
   if (eventSheetByKey(key)) return <EventSheetPage sheetKey={key} />;
   const e = byKey(key);
@@ -585,7 +604,10 @@ export default async function Page({ params }: PageProps<"/glossary/[key]">) {
       <CountOpen kind="glossary" id={glossaryKey(e.kind, e.id)} />
       <Breadcrumb
         items={[
-          { label: "Glossary", href: `/glossary#${glossaryKey(e.kind, e.id)}` },
+          {
+            label: "Glossary",
+            href: glossaryListHref(e.name, glossaryKey(e.kind, e.id)),
+          },
           { label: e.name },
         ]}
       />

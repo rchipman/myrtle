@@ -12,6 +12,8 @@ const PAGES = [
   "/deep-dives",
   "/deep-dives/abraham",
   "/glossary",
+  "/glossary/b",
+  "/reference",
   "/glossary/person-aaron",
   "/reference/abba",
   "/paths",

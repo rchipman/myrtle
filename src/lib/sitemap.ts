@@ -19,7 +19,8 @@ import {
   visibleIdeas,
   visibleReference,
 } from "@/lib/content/site-content";
-import { glossaryKey } from "@/lib/glossary";
+import { glossaryKey, glossaryLetters } from "@/lib/glossary";
+import { letterHref } from "@/lib/glossary-letters";
 import { SITE_URL } from "@/lib/site";
 
 /**
@@ -56,6 +57,7 @@ const SECTIONS = [
   "/read",
   "/deep-dives",
   "/glossary",
+  "/reference",
   "/paths",
   "/path",
   "/atlas",
@@ -84,6 +86,9 @@ function entries(kind: SitemapKind): Entry[] {
       const out: Entry[] = SECTIONS.filter((path) => !paths.has(path)).map(
         (path) => ({ path, files: [] }),
       );
+      // the glossary's other letters (A is /glossary, above)
+      for (const l of glossaryLetters().slice(1))
+        out.push({ path: letterHref(l), files: [] });
       // The group page walks the main path, so it is listed with it.
       if (paths.has(pathHref(MAIN_PATH)))
         out.push({
