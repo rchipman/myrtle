@@ -87,11 +87,17 @@ function standing({ id, highest, next }: BibleAward) {
 /**
  * The Bible's awards (awards-look; Rob, 2026-12-28): the whole Bible and each
  * testament, five tiers side by side, the ones to come drawn faint. The whole
- * Bible alone wears the wreath. On a phone a row's tiers swipe sideways.
+ * Bible alone wears the wreath. Where the
+ * five don't fit beside the name (a phone, a tablet), a row's tiers swipe sideways.
  */
 export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
   return (
-    <div className={cn(PANEL_RAISED, "px-5 py-5 sm:px-6")}>
+    <div
+      className={cn(
+        PANEL_RAISED,
+        "@container px-(--pad) py-5 [--pad:1.25rem] sm:[--pad:1.5rem]",
+      )}
+    >
       <p className="text-right font-ui text-sm text-ink-muted tabular-nums">
         {bibleAwardsEarned(awards)} of {BIBLE_AWARDS_TOTAL} earned
       </p>
@@ -99,7 +105,7 @@ export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
         {awards.map((a) => (
           <li
             key={a.id}
-            className="grid grid-cols-[minmax(0,1fr)] gap-(--space-3) py-(--space-5) sm:grid-cols-[13rem_minmax(0,1fr)] sm:items-center"
+            className="grid grid-cols-[minmax(0,1fr)] gap-(--space-3) py-(--space-5) @5xl:grid-cols-[13rem_minmax(0,1fr)] @5xl:items-center"
           >
             <div>
               <h3
@@ -116,7 +122,7 @@ export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
                 {standing(a)}
               </p>
             </div>
-            <ul className="grid grid-cols-5 gap-(--space-2) [scrollbar-width:none] max-sm:-mx-5 max-sm:flex max-sm:snap-x max-sm:snap-mandatory max-sm:scroll-px-5 max-sm:overflow-x-auto max-sm:px-5">
+            <ul className="grid grid-cols-5 gap-(--space-2) [scrollbar-width:none] @max-5xl:-mx-(--pad) @max-5xl:flex @max-5xl:snap-x @max-5xl:snap-mandatory @max-5xl:scroll-px-(--pad) @max-5xl:overflow-x-auto @max-5xl:px-(--pad)">
               {BIBLE_TIERS.map((t) => (
                 <TierItem key={t} award={a} tier={t} />
               ))}
@@ -135,16 +141,16 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
   return (
     <li
       className={cn(
-        "flex flex-col items-center gap-(--space-1) text-center max-sm:shrink-0 max-sm:snap-start",
-        whole ? "max-sm:w-32" : "max-sm:w-26",
+        "flex flex-col items-center gap-(--space-1) text-center @max-5xl:shrink-0 @max-5xl:snap-start",
+        whole ? "@max-5xl:w-32" : "@max-5xl:w-26",
       )}
     >
       <span
         role="img"
         aria-label={`${award.name}, ${words.award}${has ? "" : ", not yet"}`}
         className={cn(
-          "grid w-full place-items-center",
-          whole ? "h-33 sm:h-42" : "h-23 sm:h-28",
+          "grid w-full grid-cols-[minmax(0,1fr)] grid-rows-[minmax(0,1fr)] place-items-center",
+          whole ? "h-33 @5xl:h-42" : "h-23 @5xl:h-28",
         )}
       >
         <BibleTierArt award={award} tier={tier} earned={has} />
@@ -163,7 +169,7 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
       )}
       <span
         className={cn(
-          "font-reading text-xs leading-tight sm:text-sm",
+          "font-reading text-xs leading-tight @5xl:text-sm",
           !has && "text-ink-muted",
         )}
       >
@@ -201,8 +207,8 @@ function BibleTierArt({
     <span
       className={cn(
         "grid place-items-center",
-        // a phone's are the same drawing, smaller
-        whole ? "max-sm:scale-[0.78]" : "max-sm:scale-[0.825]",
+        // a narrow panel's are the same drawing, smaller
+        whole ? "@max-5xl:scale-[0.78]" : "@max-5xl:scale-[0.825]",
         !earned && "opacity-35 grayscale",
       )}
     >
