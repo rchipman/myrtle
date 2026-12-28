@@ -89,7 +89,7 @@ for (const [w, h] of [
   });
 }
 
-test("a phone on its side has no room for the move: a plain cut", async ({
+test("a phone on its side has no room for the move: no board between", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 844, height: 390 });
