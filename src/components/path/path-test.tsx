@@ -42,7 +42,8 @@ const SEAL_LINE: Record<BookmarkTier, string> = {
 type Item = TestItem & { step: number; idea: string };
 type Phase =
   | { name: "intro" }
-  | { name: "item"; items: Item[] }
+  /** `before`: the tier when the sitting began, as each answer counts once given. */
+  | { name: "item"; items: Item[]; before: BookmarkTier | null }
   | {
       name: "result";
       items: Item[];
@@ -72,21 +73,28 @@ export function PathTest({
 
   function start() {
     setPartyDone(false);
-    const before = getProgress().milestones.filter(
+    const sat = getProgress().milestones.filter(
       (m) => m.milestone === pathTestId(path.id),
     ).length;
-    const items = drawPathTest(path, `${path.id}#${before}`).flatMap((d) => {
+    const items = drawPathTest(path, `${path.id}#${sat}`).flatMap((d) => {
       const quiz = quizzes[d.quiz];
       const q = quiz?.questions.find((x) => x.id === d.q);
       return quiz && q ? [{ step: d.step, idea: d.idea, quiz, q }] : [];
     });
-    setPhase({ name: "item", items });
+    setPhase({
+      name: "item",
+      items,
+      before: pathTestStanding(getProgress(), path).tier,
+    });
   }
 
-  function finish(items: Item[], results: boolean[]) {
+  function finish(
+    items: Item[],
+    results: boolean[],
+    before: BookmarkTier | null,
+  ) {
     const got = results.filter(Boolean).length;
     const res = { right: got, total: items.length };
-    const before = pathTestStanding(getProgress(), path).tier;
     recordMilestoneReview({
       milestone: pathTestId(path.id),
       ...res,
@@ -123,7 +131,7 @@ export function PathTest({
         name={name}
         items={phase.items}
         from={(x) => `step ${x.step}: ${stepOf(x)?.title}`}
-        onDone={(results) => finish(phase.items, results)}
+        onDone={(results) => finish(phase.items, results, phase.before)}
       />
     );
 

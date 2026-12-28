@@ -100,6 +100,7 @@ export function TestResult<I extends TestItem>({
   place,
   back,
   onRetry,
+  busy,
   children,
 }: {
   name: string;
@@ -110,6 +111,8 @@ export function TestResult<I extends TestItem>({
   place: (item: I) => { href: string; label: string };
   back: { href: string; label: string };
   onRetry: () => void;
+  /** The next sitting is on its way. */
+  busy?: boolean;
   /** What the sitting raised, and where the reader stands. */
   children: ReactNode;
 }) {
@@ -191,8 +194,12 @@ export function TestResult<I extends TestItem>({
         </section>
       )}
       <div className="mt-8 flex flex-wrap items-center gap-4">
-        <Button onClick={onRetry} variant={passed ? "secondary" : "primary"}>
-          Take a fresh test
+        <Button
+          onClick={onRetry}
+          disabled={busy}
+          variant={passed ? "secondary" : "primary"}
+        >
+          {busy ? "Getting the questions…" : "Take a fresh test"}
         </Button>
         <ButtonLink href={back.href} variant={passed ? "primary" : "secondary"}>
           {back.label}

@@ -38,12 +38,12 @@ const AWARDS = "/journey/awards";
 type Item = TestItem & { book: string; chapter: number };
 type Phase =
   | { name: "intro" }
-  | { name: "item"; items: Item[] }
+  | { name: "item"; items: Item[]; before: BookmarkTier | null }
   | {
       name: "result";
       items: Item[];
       results: boolean[];
-      /** The tier as it stood before this sitting was kept. */
+      /** The tier as it stood when the sitting began: each answer counts as it is given. */
       before: BookmarkTier | null;
     };
 
@@ -67,7 +67,8 @@ export function TestamentTest({ testament }: { testament: Testament }) {
   const testamentName = TESTAMENT_NAME[testament];
   const name = `${testamentName} test`;
 
-  async function start() {
+  async function start(before: BookmarkTier | null) {
+    if (fetching === "yes") return;
     setFetching("yes");
     try {
       const r = await fetch(`/api/journey/tests/${TESTAMENT_SLUG[testament]}`);
@@ -87,7 +88,7 @@ export function TestamentTest({ testament }: { testament: Testament }) {
         const quiz = quizzes.get(d.quiz)!;
         return { ...d, quiz, q: quiz.questions.find((x) => x.id === d.q)! };
       });
-      setPhase({ name: "item", items });
+      setPhase({ name: "item", items, before });
       setFetching("no");
     } catch {
       setPhase({ name: "intro" });
@@ -103,9 +104,12 @@ export function TestamentTest({ testament }: { testament: Testament }) {
     );
   const s = j.facts.testamentTests![testament];
 
-  function finish(items: Item[], results: boolean[]) {
+  function finish(
+    items: Item[],
+    results: boolean[],
+    before: BookmarkTier | null,
+  ) {
     const res = { right: results.filter(Boolean).length, total: items.length };
-    const before = s.tier;
     const quizzes = (xs: Item[]) => [...new Set(xs.map((x) => x.quiz.id))];
     recordMilestoneReview({
       milestone: id,
@@ -124,7 +128,7 @@ export function TestamentTest({ testament }: { testament: Testament }) {
         name={name}
         items={phase.items}
         from={(x) => place(x).label}
-        onDone={(results) => finish(phase.items, results)}
+        onDone={(results) => finish(phase.items, results, phase.before)}
       />
     );
 
@@ -137,7 +141,8 @@ export function TestamentTest({ testament }: { testament: Testament }) {
         results={phase.results}
         place={place}
         back={{ href: AWARDS, label: "Back to your awards" }}
-        onRetry={start}
+        onRetry={() => start(s.tier)}
+        busy={fetching === "yes"}
       >
         {raised && s.tier && (
           <p className="mt-5 font-ui text-base leading-relaxed">
@@ -166,7 +171,7 @@ export function TestamentTest({ testament }: { testament: Testament }) {
           </p>
           <Button
             className="mt-6"
-            onClick={start}
+            onClick={() => start(s.tier)}
             disabled={fetching === "yes"}
           >
             {fetching === "yes"

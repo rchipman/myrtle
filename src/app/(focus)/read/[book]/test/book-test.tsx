@@ -10,6 +10,7 @@ import {
   drawBookTest,
   TIER_LABEL,
   tierRank,
+  type BookmarkTier,
   type BookTestStanding,
   type ChapterQuizRef,
 } from "@/lib/progress/chapters";
@@ -34,7 +35,8 @@ export type TestChapter = { chapter: number; quiz: QuizView };
 type Item = TestItem & { chapter: number };
 type Phase =
   | { name: "intro" }
-  | { name: "item"; items: Item[] }
+  /** `before`: the tier when the sitting began, as each answer counts once given. */
+  | { name: "item"; items: Item[]; before: BookmarkTier | null }
   | {
       name: "result";
       items: Item[];
@@ -73,24 +75,31 @@ export function BookTest({
   }));
 
   function start() {
-    const before = getProgress().milestones.filter(
+    const sat = getProgress().milestones.filter(
       (m) => m.milestone === bookTestId(book),
     ).length;
-    const items = drawBookTest(refs, `${book}#${before}`).flatMap((d) => {
+    const items = drawBookTest(refs, `${book}#${sat}`).flatMap((d) => {
       const c = chapters.find((x) => x.chapter === d.chapter)!;
       const q = c.quiz.questions.find((x) => x.id === d.q);
       return q ? [{ chapter: d.chapter, quiz: c.quiz, q }] : [];
     });
-    setPhase({ name: "item", items });
+    setPhase({
+      name: "item",
+      items,
+      before: bookTestStanding(getProgress(), book, refs).tier,
+    });
   }
 
-  function finish(items: Item[], results: boolean[]) {
+  function finish(
+    items: Item[],
+    results: boolean[],
+    before: BookmarkTier | null,
+  ) {
     const got = results.filter(Boolean).length;
     const missed = [
       ...new Set(items.filter((_, i) => !results[i]).map((x) => x.chapter)),
     ];
     const res = { right: got, total: items.length };
-    const before = bookTestStanding(getProgress(), book, refs).tier;
     recordMilestoneReview({
       milestone: bookTestId(book),
       ...res,
@@ -130,7 +139,7 @@ export function BookTest({
         name={name}
         items={phase.items}
         from={(x) => `${title} ${x.chapter}`}
-        onDone={(results) => finish(phase.items, results)}
+        onDone={(results) => finish(phase.items, results, phase.before)}
       />
     );
 
