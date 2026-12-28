@@ -35,21 +35,30 @@ export function chapterLead(
   const lord = getContent().entities.find(
     (e) => e.kind === "person" && e.id === "lord" && isVisible(e),
   );
-  const names: ChapterLead["names"] = [];
+  // people and places together by first verse, so a big cast doesn't push
+  // out the places the chapter opens on
+  const found: { at: number; name: ChapterLead["names"][number] }[] = [];
   if (links.god && lord)
-    names.push({
-      name: "God",
-      href: glossaryListHref(lord.name, "person-lord"),
-      god: true,
+    found.push({
+      at: links.god.verses[0],
+      name: {
+        name: "God",
+        href: glossaryListHref(lord.name, "person-lord"),
+        god: true,
+      },
     });
   for (const m of [...links.people, ...links.places])
     if (m.ours && m.ours.id !== "lord")
-      names.push({
-        name: m.name,
-        href: glossaryListHref(m.ours.name, `${m.ours.kind}-${m.ours.id}`),
-        portrait: m.portrait,
-        place: m.kind === "place",
+      found.push({
+        at: m.verses[0],
+        name: {
+          name: m.name,
+          href: glossaryListHref(m.ours.name, `${m.ours.kind}-${m.ours.id}`),
+          portrait: m.portrait,
+          place: m.kind === "place",
+        },
       });
+  const names = found.sort((a, b) => a.at - b.at).map((f) => f.name);
   // two ideas on one theme don't show the same medallion twice
   const used = new Set<string>();
   const ideas = visibleIdeas(bookId)

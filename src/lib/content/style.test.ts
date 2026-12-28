@@ -9,5 +9,6 @@ describe("sentenceCount", () => {
       1,
     );
     expect(sentenceCount("One, two: three. Four? Five.")).toBe(3);
+    expect(sentenceCount("One. Two. An unfinished third")).toBe(3);
   });
 });

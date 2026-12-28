@@ -79,13 +79,15 @@ export function eraSpan(era: EraId) {
 
 /**
  * The Bible timeline (/eras): its words, and each era with a front door as
- * one row. Light: none of the gathering eraDoor does.
+ * one row. Light: none of the gathering eraDoor does. Up whenever an era page
+ * is, whatever its own words' status, since every era page links back to it.
  */
 export function bibleTimeline() {
-  if (!isVisible(parsed.timeline)) return undefined;
+  const ids = eraDoorIds();
+  if (!ids.length) return undefined;
   return {
     ...parsed.timeline,
-    eras: eraDoorIds().map((id) => {
+    eras: ids.map((id) => {
       const { title, dek, hero } = parsed.eras[id]!;
       return {
         id,

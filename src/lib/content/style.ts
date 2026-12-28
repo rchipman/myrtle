@@ -127,9 +127,11 @@ export function lintProse(paragraphs: string[]): StyleIssue[] {
 
 /**
  * How many sentences a line runs to: a stop, any closing quote, then a
- * capital or the end. A quoted "Hosanna!" mid-sentence before a capitalised
- * name would count twice; reword it.
+ * capital or the end; words left after the last stop count as one more. A
+ * quoted "Hosanna!" mid-sentence before a capitalised name would count twice;
+ * reword it.
  */
 export function sentenceCount(text: string): number {
-  return text.match(/[.?!]["”'’]?(?=\s+["“]?[A-Z]|\s*$)/g)?.length ?? 0;
+  const stops = text.match(/[.?!]["”'’]?(?=\s+["“]?[A-Z]|\s*$)/g)?.length ?? 0;
+  return /[.?!]["”'’]?\s*$/.test(text) ? stops : stops + 1;
 }
