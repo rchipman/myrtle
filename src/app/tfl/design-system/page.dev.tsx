@@ -2148,7 +2148,7 @@ export default function DesignPage() {
           <Section
             id="awards"
             title="Awards"
-            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
+            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). The Bible: BibleAwards, five tiers for the whole Bible and each testament, the whole Bible alone in its Wreath. Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
             height={420}
           >
             <Both>

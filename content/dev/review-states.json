@@ -106,6 +106,40 @@
     }
   },
   {
+    "name": "bible-unread",
+    "group": "Bible awards",
+    "shows": "Nothing read yet: every award of the Bible and its testaments still to earn, 0 of 15",
+    "path": "/journey/awards"
+  },
+  {
+    "name": "new-testament-read",
+    "group": "Bible awards",
+    "shows": "Every chapter of the New Testament read, none of its books reflected on: its Explorer stamp, 1 of 15",
+    "path": "/journey/awards",
+    "recipe": {
+      "mode": "explorer",
+      "days": 30,
+      "chapters": {
+        "new-testament": "all"
+      }
+    }
+  },
+  {
+    "name": "bible-reflected",
+    "group": "Bible awards",
+    "shows": "The whole Bible read and every book reflected on: Explorer plus on all three rows, 6 of 15",
+    "path": "/journey/awards",
+    "recipe": {
+      "mode": "explorer",
+      "days": 90,
+      "chapters": {
+        "old-testament": "all",
+        "new-testament": "all"
+      },
+      "reflect": ["old-testament", "new-testament"]
+    }
+  },
+  {
     "name": "genesis-deck",
     "group": "Decks",
     "shows": "Every Genesis card collected by answering: a gold deck",

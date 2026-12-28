@@ -32,6 +32,9 @@ const METAL = {
   },
 } as const;
 
+/** The Explorer's green, for what is drawn round its stamp (the wreath). */
+export const STAMP_GREEN = METAL.green;
+
 /** A hand-pressed look: each book's stamp sits 15 to 25 degrees off true, always the same for that book. */
 function hash(book: string) {
   let h = 0;

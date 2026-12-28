@@ -141,6 +141,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/all-marks.tsx`: `AllMarks`. My Journey's notes and highlights, book by book.
 - `progress/award-badge.tsx`: `AwardBadge`. The award stamp for habits, in four tiers.
 - `progress/award-lifts.tsx`: `AwardLift`. Plays an award's celebration where it is earned, then marks it seen.
+- `progress/bible-awards.tsx`: `BibleAwards`. The Awards page's rows for the whole Bible and each testament, five tiers each.
 - `progress/book-button.tsx`: `BookButton`. The book being read as a progress object in the reader's top bar; opens the book.
 - `progress/book-celebration.tsx`: `BookCelebration`. The celebration when a book is won: stamp or seal pressed in.
 - `progress/book-open.tsx`: `OpenBook`, `OpeningBook`. A book opened on its chapters; OpeningBook lifts it open with LiftBook.
@@ -158,7 +159,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up.
 - `progress/journal-parts.tsx`: `JournalReflections`, `JournalQuestions`. The journal's reflections and answered questions.
 - `progress/journey-book.tsx`: `JourneyBook`. A book as the reader's own: leather cover that lifts and opens on its chapters.
-- `progress/journey-row.tsx`: `Glance`, `CoverFrame`, `FitTitle`, `BookCover`, `ShelfBar`, `PassportCard`, `DeckCard`. My Journey's row: fans of decks, book covers and passports, each cover's framing and fitted title.
+- `progress/journey-row.tsx`: `Glance`, `CoverFrame`, `FitTitle`, `BookCover`, `ShelfBar`, `PassportCard`, `DeckCard`, `TierMark`. My Journey's row: fans of decks, book covers and passports, each cover's framing and fitted title.
 - `progress/lift-shell.tsx`: `LiftShell`. The frame every celebration shares: dim, lift, play, set back.
 - `progress/look-it-up.tsx`: `LookItUp`. A pane of notes, highlights and the Bible during a review.
 - `progress/marks.tsx`: `CardMark`, `BookEmblem`. A collected card's corner mark; a book's round emblem.
@@ -292,3 +293,4 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/translation-switch.tsx`: `SiteTranslationSwitch`, `TranslationSwitch`. BSB or KJV.
 - `myrtle/verse-rule.tsx`: `VerseRule`, `VerseLink`. The rule over a quote with its kind's icon.
 - `myrtle/work-quote.tsx`: `WorkQuoteBlock`. Words quoted from outside the Bible.
+- `myrtle/wreath.tsx`: `Wreath`. The laurel, 66 beads and tier diamonds round the whole Bible's award, and no other.

@@ -54,6 +54,12 @@ import {
   usageCounts,
   usageEarned,
 } from "@/components/progress/usage-awards";
+import { BibleAwards } from "@/components/progress/bible-awards";
+import {
+  BIBLE_AWARDS_TOTAL,
+  bibleAwards,
+  bibleAwardsEarned,
+} from "@/lib/progress/bible-awards";
 import {
   JournalQuestions,
   JournalReflections,
@@ -303,7 +309,7 @@ export function JourneyView({
           </div>
         </>
       ) : section === "awards" ? (
-        <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
+        <div className="mt-8">
           <Awards j={j} />
         </div>
       ) : (
@@ -364,10 +370,10 @@ function Hub({
               : `${due} questions are ready`,
         }
       : undefined;
-  // the awards page shows the usage awards alone now
-  const awardsEarned = usageEarned(
-    usageCounts(j.progress, j.facts.longestStreak),
-  );
+  // as many as the awards page shows: the Bible's and the habits'
+  const awardsEarned =
+    bibleAwardsEarned(bibleAwards(j.bible)) +
+    usageEarned(usageCounts(j.progress, j.facts.longestStreak));
   const ideasDone = j.books.filter((b) => b.complete).length;
   const levelUpDue = useLevelUpDue(j.xp.total);
 
@@ -486,7 +492,7 @@ function Hub({
             sketch="awards"
             icon={AwardIcon}
             title="Awards"
-            detail={`${awardsEarned} of ${USAGE_AWARDS.length * 4} earned`}
+            detail={`${awardsEarned} of ${BIBLE_AWARDS_TOTAL + USAGE_AWARDS.length * 4} earned`}
           />
         </ul>
       </nav>
@@ -863,17 +869,27 @@ const isBookmark = (a: Award) =>
   a.rule.type === "bible-book" || a.rule.type === "bible-arc";
 
 /**
- * The awards: the usage awards panel alone. The Paths, People and Habits
- * rows below it are dropped for now (Rob, 2026-12-12; habits may come back).
+ * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the habits
+ * (UsageAwards). A single book's, path's or deck's award shows on it instead.
  */
 function Awards({ j }: { j: Journey }) {
   return (
-    <section aria-labelledby="awards">
-      <RuledHeading id="awards">Awards</RuledHeading>
-      <div className="mt-6">
-        <UsageAwards counts={usageCounts(j.progress, j.facts.longestStreak)} />
-      </div>
-    </section>
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-(--space-7)">
+      <section aria-labelledby="bible-awards">
+        <RuledHeading id="bible-awards">The Bible</RuledHeading>
+        <div className="mt-6">
+          <BibleAwards awards={bibleAwards(j.bible)} />
+        </div>
+      </section>
+      <section aria-labelledby="habits">
+        <RuledHeading id="habits">Habits</RuledHeading>
+        <div className="mt-6">
+          <UsageAwards
+            counts={usageCounts(j.progress, j.facts.longestStreak)}
+          />
+        </div>
+      </section>
+    </div>
   );
 }
 

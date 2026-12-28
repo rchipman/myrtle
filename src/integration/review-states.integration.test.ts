@@ -27,6 +27,7 @@ import { reachedKeys } from "@/lib/progress/rules";
 import { bookTestStanding } from "@/lib/progress/chapters";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { pathTestStanding } from "@/lib/progress/path-test";
+import { bibleAwards, bibleAwardsEarned } from "@/lib/progress/bible-awards";
 import { bibleBookProgress } from "@/lib/progress/rules";
 
 const NOW = new Date(2026, 11, 15, 9, 30).getTime();
@@ -76,6 +77,13 @@ describe("review presets", () => {
     expect(pathProgress(build("passport-half"), whole).completed).toBe(14);
     expect(pathProgress(build("passport-full"), whole).finished).toBe(true);
     expect(pathTestStanding(build("passport-sealed"), whole).tier).toBe("gold");
+  });
+
+  it("earn the Bible's awards as they say", () => {
+    const earned = (name: string) =>
+      bibleAwardsEarned(bibleAwards(bibleBookProgress(build(name))));
+    expect(earned("new-testament-read")).toBe(1);
+    expect(earned("bible-reflected")).toBe(6);
   });
 
   it("land with nothing left to celebrate, unless they ask for it", () => {

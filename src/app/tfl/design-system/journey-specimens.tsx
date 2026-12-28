@@ -22,6 +22,10 @@ import { DeckButton } from "@/components/progress/deck-button";
 import { BookButton } from "@/components/progress/book-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
+import { BibleAwards } from "@/components/progress/bible-awards";
+import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
+import { bibleAwards } from "@/lib/progress/bible-awards";
+import type { Tier } from "@/lib/tiers";
 import { USAGE_AWARDS } from "@/components/progress/usage-awards";
 import {
   BookCover,
@@ -237,6 +241,18 @@ export function DeckSpecimen({
   );
 }
 
+/** The Bible's awards with these testaments read, and perhaps reflected on and tested. */
+const bible = (read: Testament[] = [], reflected = false, test?: Tier) =>
+  bibleAwards(
+    BOOKS.filter((b) => read.includes(b.testament)).map((b) => ({
+      id: bookSlug(b),
+      chaptersRead: b.chapters,
+      chaptersTotal: b.chapters,
+      reflected,
+    })),
+    { OT: test, NT: test },
+  );
+
 /** The marks a reader earns: book stamps and seals, path stamps and seals, and the usage badges. */
 export function AwardSpecimen() {
   const [kind, setKind] = useState("book");
@@ -262,6 +278,34 @@ export function AwardSpecimen() {
             label: `${t[0].toUpperCase()}${t.slice(1)} seal`,
             node: <BookAward book="Ruth" earned tested tier={t} size={140} />,
           })),
+        ]}
+      />
+    ),
+    bible: (
+      <States
+        label="Bible awards"
+        initial="reflected"
+        states={[
+          {
+            id: "none",
+            label: "Not yet",
+            node: <BibleAwards awards={bible()} />,
+          },
+          {
+            id: "nt",
+            label: "New Testament read",
+            node: <BibleAwards awards={bible(["NT"])} />,
+          },
+          {
+            id: "reflected",
+            label: "Read and reflected on",
+            node: <BibleAwards awards={bible(["OT", "NT"], true)} />,
+          },
+          {
+            id: "gold",
+            label: "Every tier",
+            node: <BibleAwards awards={bible(["OT", "NT"], true, "gold")} />,
+          },
         ]}
       />
     ),
@@ -321,6 +365,7 @@ export function AwardSpecimen() {
         label="Award kind"
         options={[
           { value: "book", label: "Books" },
+          { value: "bible", label: "The Bible" },
           { value: "path", label: "Passports" },
           { value: "usage", label: "Habits" },
         ]}

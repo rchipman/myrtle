@@ -660,6 +660,38 @@ function WonDiamonds({
   ];
 }
 
+/**
+ * A tier's diamonds on their short bar, off a cover: under an award on the
+ * Awards page, and in the wreath's gap. Drawn in the text's colour about 0,0,
+ * 52 by 14, the bar broken round each diamond as a cover's is.
+ */
+export function TierMark({
+  won,
+  reflected,
+  bar = "var(--gilt)",
+}: {
+  won: BookWon;
+  reflected?: boolean;
+  /** The bar's colour. */
+  bar?: string;
+}) {
+  const half = 26;
+  const gaps = DIAMONDS[won].map(([x, r]) => [x - r - CLEAR, x + r + CLEAR]);
+  const starts = [-half, ...gaps.map(([, b]) => b)];
+  const ends = [...gaps.map(([a]) => a), half];
+  return (
+    <>
+      <path
+        d={starts.map((x, i) => `M${x} 0H${ends[i]}`).join("")}
+        fill="none"
+        stroke={bar}
+        strokeWidth={1}
+      />
+      <WonDiamonds won={won} ink="currentColor" reflected={reflected} />
+    </>
+  );
+}
+
 /* a celebration's bar, drawn as by two pens from the ends in toward the middle:
    the bar up to a diamond, the diamond itself from its outer point to its inner
    one, then the bar on; a middle diamond is met by both pens; a solid diamond

@@ -7,6 +7,7 @@ const PROPER: Record<string, string> = {
   genesis: "Genesis",
   exodus: "Exodus",
   torah: "Torah",
+  testament: "Testament",
   kjv: "KJV",
   ai: "AI",
 };
@@ -33,6 +34,7 @@ export function pageName(path = "/") {
   if (p === "/") return "Home";
   if (p === "/journey") return "My Journey";
   if (p === "/journey/review") return "the review";
+  if (p === "/journey/awards") return "Awards";
   if (p === "/path") return "the path you're on";
   if (p === "/read") return "Read";
   if (p === "/atlas") return "the Atlas";

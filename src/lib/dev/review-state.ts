@@ -63,7 +63,8 @@ export type Recipe = {
   mode?: ReaderMode;
   /** Activity spread over this many days up to today (a streak of that length). Default 1. */
   days?: number;
-  /** Bible chapters read, from chapter 1, by book slug. "all" earns the book's stamp. */
+  /** Bible chapters read, from chapter 1, by book slug. "all" earns the book's stamp.
+   * "old-testament" or "new-testament" is each of its books. */
   chapters?: Record<string, Amount>;
   /** Key ideas read, in reading order, by book. */
   ideas?: Record<string, Amount>;
@@ -82,7 +83,8 @@ export type Recipe = {
    * missed both show. */
   chapterQuizzes?: Record<string, Amount>;
   /** Books reflected on (an answer long enough to count); "genesis-12" is
-   * the arc starting at Genesis 12 (arcReflectionKey). */
+   * the arc starting at Genesis 12 (arcReflectionKey), "new-testament" each
+   * of its books. */
   reflect?: string[];
   /** The book test passed at this tier: every chapter read and its questions right (the Scholar seal). */
   bookTest?: Record<string, Tier>;
@@ -143,6 +145,15 @@ const TEST_RIGHT: Record<Tier, number> = { gold: 10, silver: 9, bronze: 8 };
 const REFLECTION =
   "This book surprised me. I noticed how often the story turns on a promise kept, and how slowly the people in it learn to trust it.";
 
+/** A testament's name as each of its books, or the one id as it is. */
+const TESTAMENT = { "old-testament": "OT", "new-testament": "NT" } as const;
+const booksIn = (id: string) =>
+  id in TESTAMENT
+    ? BOOKS.filter(
+        (b) => b.testament === TESTAMENT[id as keyof typeof TESTAMENT],
+      ).map(bookSlug)
+    : [id];
+
 const firstN = <T>(xs: readonly T[], n: Amount | undefined) =>
   n === undefined ? [] : n === "all" ? [...xs] : xs.slice(0, Math.max(0, n));
 
@@ -189,7 +200,11 @@ export function buildRecipe(
     return info.chapters;
   };
 
-  const chapters = { ...recipe.chapters };
+  const chapters = Object.fromEntries(
+    Object.entries(recipe.chapters ?? {}).flatMap(([id, n]) =>
+      booksIn(id).map((b) => [b, n] as const),
+    ),
+  );
   for (const id of Object.keys(recipe.bookTest ?? {})) chapters[id] = "all";
   for (const [id, n] of Object.entries(chapters)) {
     const total = bibleChapters(id);
@@ -226,7 +241,7 @@ export function buildRecipe(
     for (const [k, q] of firstN(d.questions, n).entries())
       answer({ quiz: d.quiz, q, dive: id, correct: k >= missed });
   }
-  for (const id of recipe.reflect ?? [])
+  for (const id of (recipe.reflect ?? []).flatMap(booksIn))
     events.push((t) =>
       s.reflections.push({
         session: bookReflectionKey(id),
