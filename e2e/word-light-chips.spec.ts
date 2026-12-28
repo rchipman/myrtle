@@ -46,7 +46,7 @@ test("the word light lands on a name's chip, 390", async ({ page }) => {
 
 /**
  * The page curls the apostrophes its narration has straight
- * (design-review-rule-breaks, lib/curly): the first stop's opening shows
+ * (design-review-rule-breaks, lib/curly): the first stop's Read 1 shows
  * "God\u2019s", and it is lit when "God's" is said.
  */
 test("the word light lands on a word with a curly apostrophe", async ({
@@ -59,7 +59,7 @@ test("the word light lands on a word with a curly apostrophe", async ({
     const rects = Range.prototype.getClientRects;
     Range.prototype.getClientRects = function () {
       const el = this.startContainer.parentElement;
-      if (el?.closest('[data-said="opening"]')) w.__lit.push(this.toString());
+      if (el?.closest("[data-said]")) w.__lit.push(this.toString());
       return rects.call(this);
     };
   });
@@ -68,6 +68,8 @@ test("the word light lands on a word with a curly apostrophe", async ({
     content: "nextjs-portal { display: none !important; }",
   });
   await expect(page.locator('[data-said="opening"]')).not.toContainText("'");
+  // from Read 1: on the first part a first visit waits after the options
+  await page.getByRole("button", { name: /Part 2 of/ }).click();
   await page.getByRole("button", { name: /^Play/ }).first().click();
   await expect
     .poll(

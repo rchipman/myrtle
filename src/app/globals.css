@@ -478,8 +478,9 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
 /* A chip and the comma or full stop after it, on one line (HeldChip). A
  * button is one box to the browser, which breaks the line after a box unless
  * the element holding it says not to, so the span is no-wrap and the chip and
- * its cards inside it are set back. */
-.held-chip {
+ * its cards inside it are set back. With the marks off there is no chip, only
+ * words, which wrap as any others do. */
+.held-chip:has(.then-now-chip, .mention-chip) {
   white-space: nowrap;
 }
 .held-chip :is(.then-now-chip, .mention-chip) {
