@@ -50,13 +50,14 @@ async function signIn(browser: Browser, email: string): Promise<Page> {
   const ctx = await browser.newContext();
   const page = await ctx.newPage();
   await page.goto("/journey/settings#account");
-  await page.getByLabel("Sign in with a link by email").fill(email);
-  await page.getByRole("button", { name: "Email me a link" }).click();
+  await page.getByLabel("Email me a sign-in link").fill(email);
+  await page.getByRole("button", { name: "Send the link" }).click();
   await expect(
     page.getByText(`We sent a sign-in link to ${email}`),
   ).toBeVisible();
   await page.goto(await linkFor(email));
-  await expect(page.locator("#account")).toContainText(`Signed in as ${email}`);
+  await expect(page.locator("#account")).toContainText("You’re signed in");
+  await expect(page.locator("#account")).toContainText(email);
   return page;
 }
 
@@ -84,10 +85,9 @@ test("sign in on two browsers, sign out, delete", async ({ browser }) => {
   expect(seenA[0]).not.toBe(seenB[0]);
 
   await a.getByRole("button", { name: "Sign out" }).click();
-  await expect(a.locator("#account")).toContainText("Sign in with Google");
-  await expect(a.locator("#account")).toContainText("Sign in with Facebook");
-  await expect(a.locator("#account")).toContainText("Sign in with Apple");
-  await expect(b.locator("#account")).toContainText("Signed in as");
+  await expect(a.locator("#account")).toContainText("Continue with Google");
+  await expect(a.locator("#account")).toContainText("Continue with Apple");
+  await expect(b.locator("#account")).toContainText("You’re signed in");
 
   const token = await b.evaluate(
     () =>
@@ -98,9 +98,12 @@ test("sign in on two browsers, sign out, delete", async ({ browser }) => {
       ).access_token,
   );
   await b.getByRole("button", { name: "Delete my account" }).click();
-  await b.getByRole("button", { name: "Yes, delete my account" }).click();
+  await b
+    .getByRole("group", { name: "Delete my account" })
+    .getByRole("button", { name: "Delete my account" })
+    .click();
   await expect(b.locator("#account")).toContainText("Your account is deleted");
-  await expect(b.locator("#account")).toContainText("Sign in with Google");
+  await expect(b.locator("#account")).toContainText("Continue with Google");
 
   // The deleted reader's old token now reads nothing.
   const r = await fetch(`${SUPABASE}/rest/v1/accounts?select=id`, {

@@ -2030,15 +2030,40 @@ export default function DesignPage() {
           <Section
             id="account"
             title="Account"
-            note="AccountPanel (account/account-panel.tsx), Settings' Account section, only while accounts are on (src/lib/account/flag.ts). Signed out: one row of pills, Sign in with Google filled, Facebook and Apple outlined beside it (stacking on a phone), an or rule, then an email-link field with a quiet button (Mock A). Signed in: Sign out beside who you are, Delete my account in its own row, which asks twice. Buttons here do nothing."
+            note="AccountPanel (account/account-panel.tsx), the band across the top of Settings, only while accounts are on (src/lib/account/flag.ts). Your medallion and what an account does on the left; signed out, Continue with Google filled on the right, Apple outlined under it, an or rule, then an email-link field (mock B). Signed in: Sign out on the right, Delete my account in its own row, which asks in place. On Settings the progress file is the band's foot. Google's mark keeps its own colours, as Google requires. Buttons here do nothing, but for the used-up invite's code field."
             height={420}
           >
             <Both>
-              <div className="grid grid-cols-1 gap-6">
-                <AccountSpecimen state="out" />
-                <AccountSpecimen state="in" />
-                <AccountSpecimen state="confirm" />
-              </div>
+              <States
+                label="Account"
+                states={[
+                  {
+                    id: "out",
+                    label: "Signed out",
+                    node: <AccountSpecimen state="out" />,
+                  },
+                  {
+                    id: "in",
+                    label: "Signed in",
+                    node: <AccountSpecimen state="in" />,
+                  },
+                  {
+                    id: "confirm",
+                    label: "Deleting",
+                    node: <AccountSpecimen state="confirm" />,
+                  },
+                  {
+                    id: "invited",
+                    label: "Invited",
+                    node: <AccountSpecimen state="invited" />,
+                  },
+                  {
+                    id: "used-up",
+                    label: "Invite used up",
+                    node: <AccountSpecimen state="used-up" />,
+                  },
+                ]}
+              />
             </Both>
           </Section>
 

@@ -1,8 +1,8 @@
 "use client";
 /**
- * The invite's note at the top of the Account section (account-invite-codes,
+ * The invite's note in the Account band (account-invite-codes,
  * mock A): a PANEL_INSET note with a ticket. Open: sign-in is open on this
- * browser, and the sign-in buttons follow as ever. Used up, ended or
+ * browser, under the band's words, and the sign-in buttons follow as ever. Used up, ended or
  * unknown: says so plainly in place of the buttons, with a field for
  * another code built like the email-link field. Shows only after an invite
  * link was opened here, so a reader who never had one sees none of it.
@@ -55,7 +55,7 @@ function Note({
 
 export function InviteOpenNote() {
   return (
-    <Note className="mb-4">
+    <Note className="mt-(--space-4)">
       <p className="text-sm leading-relaxed text-ink">
         An invite opened sign-in on this browser. To sign in on another device
         too, open the same link there: it won&rsquo;t use up another place.
@@ -104,11 +104,11 @@ export function InviteClosedNote({ status }: { status: Closed }) {
             spellCheck={false}
             value={code}
             onChange={(e) => setCode(e.target.value)}
-            className="min-h-11 min-w-0 flex-1 basis-56 rounded-lg border border-rule bg-page px-3 font-ui tracking-[0.08em] text-ink uppercase focus-visible:outline-2 focus-visible:outline-focus"
+            className="min-h-11 min-w-0 flex-1 basis-56 rounded-pill border border-rule-strong bg-page px-(--space-4) font-ui tracking-[0.08em] text-ink uppercase focus-visible:outline-2 focus-visible:outline-focus"
           />
           <Button
             type="submit"
-            variant="quiet"
+            className="w-full"
             disabled={busy || code.trim().length < 4}
           >
             Use this code

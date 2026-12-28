@@ -10,6 +10,8 @@
  * Supabase's own sign-in tables (auth.*) aren't ours to change; what they
  * keep is AUTH_STORES, said by hand.
  */
+import { orList, SERVICE_NAME, shownServices } from "./service";
+
 export const STORED: Record<string, string> = {
   "accounts.id": "a random number that stands for your account",
   "accounts.created_at": "when your account was made",
@@ -38,8 +40,7 @@ export const STORED: Record<string, string> = {
 };
 
 /** What Supabase's sign-in keeps beside our tables. */
-export const AUTH_STORES =
-  "your email address, when you signed in, and which way you signed in (an email link, Google, Facebook or Apple), with the name or id that service gave us";
+export const AUTH_STORES = `your email address, when you signed in, and which way you signed in (${orList(["an email link", ...shownServices().map((p) => SERVICE_NAME[p])])}), with the name or id that service gave us`;
 
 /** The caps the page states; the test holds them to progress_caps(). */
 export const CAPS = { reflection: 2000, note: 4000, bytes: 6_000_000 };

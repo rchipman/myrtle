@@ -15,6 +15,7 @@
  */
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { ACCOUNTS } from "./flag";
+import type { Provider } from "./service";
 import {
   hasEmail,
   SETTINGS_EDITED_KEY,
@@ -56,19 +57,16 @@ export type AccountError = { error: string };
 
 /**
  * The sign-in services a reader can choose, beside the email link. Each goes
- * through Supabase's OAuth redirect: no Google, Meta or Apple script on any
+ * through Supabase's OAuth redirect: no Google or Apple script on any
  * page.
  */
-export type Provider = "google" | "facebook" | "apple";
-
 /**
- * What each asks for: Facebook only the public profile and email; Apple only
- * the email, which the reader may hide behind Apple's private relay (Apple
- * sends no name through this redirect flow, so none is asked for).
+ * What each asks for: Apple only the email, which the reader may hide behind
+ * Apple's private relay (Apple sends no name through this
+ * redirect flow, so none is asked for).
  */
 const SCOPES: Record<Provider, string | undefined> = {
   google: undefined,
-  facebook: "public_profile email",
   apple: "email",
 };
 
@@ -83,10 +81,6 @@ export async function signInWith(
   });
   return error ? { error: friendly(error.message) } : null;
 }
-
-export const signInWithGoogle = () => signInWith("google");
-export const signInWithFacebook = () => signInWith("facebook");
-export const signInWithApple = () => signInWith("apple");
 
 /** A plain check before Supabase sees it; the server checks again. */
 export function looksLikeEmail(s: string) {

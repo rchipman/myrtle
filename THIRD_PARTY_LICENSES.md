@@ -50,6 +50,9 @@ Portrait tokens in `public/art/` are AI-assisted illustrations made for Myrtle (
 and `content/art/portraits.json`); they are labelled "illustration" in the UI and are never presented as
 historical likenesses.
 
+- **Google's "G" mark** (`src/components/account/google-g.png`), on the Continue with Google button. A trademark of Google LLC,
+  from its Sign in with Google assets, used unchanged under Google's branding guidelines; not under Myrtle's licences.
+
 ## Packages pulled in by Next.js
 
 These come with `next` and are covered by reviewed exceptions in `scripts/check/licenses.ts`:

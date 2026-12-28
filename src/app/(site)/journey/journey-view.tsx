@@ -65,6 +65,7 @@ import {
   useLevelUpDue,
 } from "./levels-header";
 import { levelStanding } from "@/lib/progress/levels";
+import { usePortrait } from "@/lib/progress/use-portrait";
 import {
   useFetchedJson,
   useJourney,
@@ -101,7 +102,7 @@ import { CARD, PANEL_INSET, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
 import { JourneySkeleton } from "@/components/myrtle/skeletons";
-import { AccountPanel } from "@/components/account/account-panel";
+import { AccountPanel, BAND_FOOT } from "@/components/account/account-panel";
 import { accountsOn } from "@/lib/account/flag";
 import { useInvite, useSignInHere } from "@/lib/account/invite";
 import { SESSION_KEY } from "@/lib/account/client";
@@ -270,31 +271,37 @@ export function JourneyView({
         /* Rob, 2026-12-15: one Settings page, reached from the badge menu,
            with a left nav to jump between short sections (one sticky line
            on phones) instead of one long scroll */
-        <div className="mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-(--space-5) lg:grid-cols-[11rem_minmax(0,1fr)]">
-          <SettingsNav sections={settingsSections(showAccount)} />
-          <div className="grid max-w-2xl grid-cols-[minmax(0,1fr)] gap-(--space-5)">
-            <SettingsPanel id="appearance" title="Appearance">
-              <div className="mb-(--space-2)">
-                <Preview />
-              </div>
-              <ReadingSettingsControls part="look" />
-            </SettingsPanel>
-            <SettingsPanel id="reading" title="Reading">
-              <ReadingSettingsControls part="text" />
-            </SettingsPanel>
-            <SettingsPanel id="narration" title="Narration">
-              <ReadingSettingsControls part="narration" />
-            </SettingsPanel>
-            <SettingsPanel id="art" title="Art">
-              <ArtSettingsControls />
-            </SettingsPanel>
-            <SettingsPanel id="questions" title="Questions">
-              <ModeSetting />
-            </SettingsPanel>
-            <YourData data={data!} />
-            {showAccount && <AccountPanel />}
+        <>
+          {showAccount && (
+            <div className="mt-8">
+              <AccountBand j={j} data={data!} />
+            </div>
+          )}
+          <div className="mt-8 grid grid-cols-[minmax(0,1fr)] items-start gap-(--space-5) lg:grid-cols-[11rem_minmax(0,1fr)]">
+            <SettingsNav sections={settingsSections(showAccount)} />
+            <div className="grid max-w-2xl grid-cols-[minmax(0,1fr)] gap-(--space-5)">
+              <SettingsPanel id="appearance" title="Appearance">
+                <div className="mb-(--space-2)">
+                  <Preview />
+                </div>
+                <ReadingSettingsControls part="look" />
+              </SettingsPanel>
+              <SettingsPanel id="reading" title="Reading">
+                <ReadingSettingsControls part="text" />
+              </SettingsPanel>
+              <SettingsPanel id="narration" title="Narration">
+                <ReadingSettingsControls part="narration" />
+              </SettingsPanel>
+              <SettingsPanel id="art" title="Art">
+                <ArtSettingsControls />
+              </SettingsPanel>
+              <SettingsPanel id="questions" title="Questions">
+                <ModeSetting />
+              </SettingsPanel>
+              {!showAccount && <YourData data={data!} />}
+            </div>
           </div>
-        </div>
+        </>
       ) : section === "awards" ? (
         <div className="mt-8 [&>section:first-child>h2:first-child]:sr-only">
           <Awards j={j} />
@@ -1042,15 +1049,17 @@ function downloadProgress() {
 /** One group of settings on the Settings page, as a card. */
 function settingsSections(account: boolean): Array<[string, string]> {
   return [
+    // Only while sign-in shows here (account-signin, account-invite-codes),
+    // and the band holds the progress file (account-band-top).
+    ...(account ? [["account", "Account"] as [string, string]] : []),
     ["appearance", "Appearance"],
     ["reading", "Reading"],
     ["narration", "Narration"],
     ["art", "Art"],
     ["questions", "Questions"],
-    ["your-data", "Your progress file"],
-    // Only while sign-in shows here (account-signin, account-invite-codes):
-    // off, no entry shows.
-    ...(account ? [["account", "Account"] as [string, string]] : []),
+    ...(account
+      ? []
+      : [["your-data", "Your progress file"] as [string, string]]),
   ];
 }
 
@@ -1077,7 +1086,30 @@ function SettingsPanel({
   );
 }
 
-function YourData({ data }: { data: JourneyData }) {
+/** The band's quiet links for the progress file. */
+const FILE_LINK =
+  "link-underline inline-flex min-h-11 cursor-pointer items-center gap-(--space-2) type-ui-label text-ink focus-visible:outline-2 focus-visible:outline-focus";
+
+/** The Account band, with the reader's portrait and the file at its foot. */
+function AccountBand({ j, data }: { j: Journey; data: JourneyData }) {
+  const portrait = usePortrait(levelStanding(j.xp.total).level);
+  const stored = useSignedIn();
+  return (
+    <AccountPanel
+      portrait={portrait}
+      stored={stored}
+      file={(signedIn) => (
+        <YourData data={data} band={signedIn ? "in" : "out"} />
+      )}
+    />
+  );
+}
+
+/**
+ * The progress file: its own card, or the Account band's foot (`band`), two
+ * quiet links there instead of two pills.
+ */
+function YourData({ data, band }: { data: JourneyData; band?: "in" | "out" }) {
   const input = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<Pending | null>(null);
   // Replace asks twice: it removes this browser's progress.
@@ -1184,6 +1216,130 @@ function YourData({ data }: { data: JourneyData }) {
   const plural = (n: number, one: string, many: string) =>
     `${n} ${n === 1 ? one : many}`;
 
+  const picker = (
+    <input
+      ref={input}
+      type="file"
+      accept="application/json,.json"
+      className="sr-only"
+      tabIndex={-1}
+      aria-hidden
+      onChange={(e) => void choose(e.target.files?.[0])}
+    />
+  );
+  const rest = (
+    <>
+      {pending && (
+        <div
+          role="region"
+          aria-label="Confirm import"
+          className={cn(PANEL_RAISED, "mt-5 p-5")}
+        >
+          <p className="font-semibold">Import this file?</p>
+          <p className="mt-1 text-sm">
+            It has {plural(pending.counts.reads, "read", "reads")} and{" "}
+            {plural(pending.counts.answers, "quiz answer", "quiz answers")}
+            {pending.exportedAt &&
+              `, saved ${new Date(pending.exportedAt).toLocaleDateString()}`}
+            .
+          </p>
+          <p className="mt-2 text-sm text-ink-muted">
+            Combine keeps everything from both. Replace removes this
+            browser&apos;s progress first.
+          </p>
+          {confirmReplace ? (
+            <>
+              <p className="mt-3 text-sm font-semibold">
+                Replace removes everything this browser has: your reading,
+                answers, notes and awards here. Replace it with the file&apos;s
+                progress?
+              </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <Button onClick={() => apply("replace")}>Yes, replace</Button>
+                <Button
+                  variant="secondary"
+                  onClick={() => setConfirmReplace(false)}
+                >
+                  Back
+                </Button>
+              </div>
+            </>
+          ) : (
+            <div className="mt-4 flex flex-wrap gap-3">
+              <Button onClick={() => apply("combine")}>Combine</Button>
+              <Button
+                variant="secondary"
+                onClick={() => setConfirmReplace(true)}
+              >
+                Replace
+              </Button>
+              <Button variant="secondary" onClick={() => setPending(null)}>
+                Cancel
+              </Button>
+            </div>
+          )}
+        </div>
+      )}
+
+      <p
+        role={message?.error ? "alert" : "status"}
+        className={cn(
+          "text-sm",
+          (!band || message) && "mt-4",
+          message?.error && "font-semibold",
+        )}
+      >
+        {message?.text}
+        {message?.undo && (
+          <>
+            {" "}
+            <button
+              type="button"
+              onClick={undo}
+              className="link-underline font-semibold text-ink"
+            >
+              Undo import
+            </button>
+          </>
+        )}
+      </p>
+    </>
+  );
+
+  if (band)
+    return (
+      <div
+        id="your-data"
+        role="group"
+        aria-label="Your progress file"
+        className={BAND_FOOT}
+      >
+        <div className="flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-2)">
+          <p className="max-w-[30rem] type-ui-body text-ink-muted">
+            {band === "in"
+              ? "You can keep a copy of your progress in a file too."
+              : "No account? Keep your progress in a file instead."}
+          </p>
+          <div className="-mb-(--space-3) flex flex-wrap gap-x-(--space-5) sm:-my-(--space-3)">
+            <button type="button" onClick={download} className={FILE_LINK}>
+              <Download aria-hidden className="size-4 text-ink-muted" />
+              Download my progress
+            </button>
+            <button
+              type="button"
+              onClick={() => input.current?.click()}
+              className={FILE_LINK}
+            >
+              <Upload aria-hidden className="size-4 text-ink-muted" />
+              Import a progress file
+            </button>
+            {picker}
+          </div>
+        </div>
+        {rest}
+      </div>
+    );
+
   return (
     <section
       id="your-data"
@@ -1214,87 +1370,10 @@ function YourData({ data }: { data: JourneyData }) {
               Import<span className="hidden sm:inline"> a progress file</span>
             </span>
           </Button>
-          <input
-            ref={input}
-            type="file"
-            accept="application/json,.json"
-            className="sr-only"
-            tabIndex={-1}
-            aria-hidden
-            onChange={(e) => void choose(e.target.files?.[0])}
-          />
+          {picker}
         </div>
 
-        {pending && (
-          <div
-            role="region"
-            aria-label="Confirm import"
-            className={cn(PANEL_RAISED, "mt-5 p-5")}
-          >
-            <p className="font-semibold">Import this file?</p>
-            <p className="mt-1 text-sm">
-              It has {plural(pending.counts.reads, "read", "reads")} and{" "}
-              {plural(pending.counts.answers, "quiz answer", "quiz answers")}
-              {pending.exportedAt &&
-                `, saved ${new Date(pending.exportedAt).toLocaleDateString()}`}
-              .
-            </p>
-            <p className="mt-2 text-sm text-ink-muted">
-              Combine keeps everything from both. Replace removes this
-              browser&apos;s progress first.
-            </p>
-            {confirmReplace ? (
-              <>
-                <p className="mt-3 text-sm font-semibold">
-                  Replace removes everything this browser has: your reading,
-                  answers, notes and awards here. Replace it with the
-                  file&apos;s progress?
-                </p>
-                <div className="mt-4 flex flex-wrap gap-3">
-                  <Button onClick={() => apply("replace")}>Yes, replace</Button>
-                  <Button
-                    variant="secondary"
-                    onClick={() => setConfirmReplace(false)}
-                  >
-                    Back
-                  </Button>
-                </div>
-              </>
-            ) : (
-              <div className="mt-4 flex flex-wrap gap-3">
-                <Button onClick={() => apply("combine")}>Combine</Button>
-                <Button
-                  variant="secondary"
-                  onClick={() => setConfirmReplace(true)}
-                >
-                  Replace
-                </Button>
-                <Button variant="secondary" onClick={() => setPending(null)}>
-                  Cancel
-                </Button>
-              </div>
-            )}
-          </div>
-        )}
-
-        <p
-          role={message?.error ? "alert" : "status"}
-          className={cn("mt-4 text-sm", message?.error && "font-semibold")}
-        >
-          {message?.text}
-          {message?.undo && (
-            <>
-              {" "}
-              <button
-                type="button"
-                onClick={undo}
-                className="link-underline font-semibold text-ink"
-              >
-                Undo import
-              </button>
-            </>
-          )}
-        </p>
+        {rest}
       </div>
     </section>
   );
