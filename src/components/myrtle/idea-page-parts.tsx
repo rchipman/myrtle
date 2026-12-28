@@ -8,6 +8,11 @@ import { ReadingSurface } from "./reading-surface";
 import { ArtSwap } from "./art-swap";
 import { PictureCredit } from "@/components/myrtle/outside-picture";
 
+/** A deck page with little on it sits in the middle of the card's height
+ * (idea-deck-order, mock B); a longer one grows from there and scrolls. */
+export const DECK_MIDDLE =
+  "flex min-h-[calc(100cqh-3rem)] flex-col justify-center";
+
 /**
  * One page of an idea card: the words first, at the top; the picture below
  * them on a phone and beside them on a wider screen, where it stays in view
@@ -16,12 +21,15 @@ import { PictureCredit } from "@/components/myrtle/outside-picture";
 export function IdeaPage({
   picture,
   stacked,
+  middle,
   children,
 }: {
   picture?: ReactNode;
   /** The picture below the words at every width (the opening page, where
    * there is no paragraph to sit beside). */
   stacked?: boolean;
+  /** Words alone, in the middle of the card (DECK_MIDDLE). */
+  middle?: boolean;
   children: ReactNode;
 }) {
   return (
@@ -29,12 +37,21 @@ export function IdeaPage({
       className={cn(
         // A title page: see .idea-opening in globals.css.
         stacked && "idea-opening",
+        middle && DECK_MIDDLE,
         picture &&
           !stacked &&
           "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:items-start md:gap-8",
       )}
     >
-      <div className="idea-opening-words min-w-0">{children}</div>
+      <div
+        className={cn(
+          "idea-opening-words min-w-0",
+          // one column at the reader's own measure, in the middle of the card
+          middle && "mx-auto w-full max-w-(--read-measure)",
+        )}
+      >
+        {children}
+      </div>
       {picture && (
         <div
           className={

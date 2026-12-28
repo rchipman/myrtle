@@ -1,9 +1,16 @@
 "use client";
 import { ArrowLeft, X } from "lucide-react";
-import { useEffect, type MouseEvent, type ReactNode } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  type MouseEvent,
+  type ReactNode,
+} from "react";
 import { usePathname } from "next/navigation";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "@/components/myrtle/button";
+import { cameFrom, setCameFrom } from "@/components/shell/came-from";
 import { PANEL_FLOATING } from "@/lib/ui";
 import {
   arriveAtPage,
@@ -12,12 +19,13 @@ import {
   returnCardDue,
   returnHref,
   returnLabel,
+  returnTo,
   setPageReturn,
   useReturn,
 } from "@/lib/path-return";
 
 /**
- * Wraps a key idea's page: a link followed from it into the Bible remembers
+ * Wraps a key idea's page, or its deck: a link followed from it into the Bible remembers
  * the page, so the reader offers the way back to it (the bar, the end of the
  * chapter). Back on the page, that is done with. A Path stop does the same
  * for its steps (SessionFrame).
@@ -31,6 +39,15 @@ export function ReturnFrame({
   title: string;
   children: ReactNode;
 }) {
+  // Its close button goes where the page was first opened from, not to the
+  // chapter just left. Before the close reads it (useCameFrom, an effect).
+  const from = useRef<string | undefined>(undefined);
+  useLayoutEffect(() => {
+    const here = location.pathname;
+    const back = returnTo(here);
+    if (back) setCameFrom(here, back.from);
+    from.current = cameFrom(here);
+  }, []);
   useEffect(() => arriveAtPage(page), [page]);
 
   function onClickCapture(e: MouseEvent<HTMLDivElement>) {
@@ -40,7 +57,7 @@ export function ReturnFrame({
       return;
     const url = new URL(a.href, location.href);
     if (url.origin === location.origin && url.pathname.startsWith("/bible/"))
-      setPageReturn(page, title);
+      setPageReturn(page, title, from.current);
   }
 
   return <div onClickCapture={onClickCapture}>{children}</div>;

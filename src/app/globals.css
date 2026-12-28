@@ -2573,7 +2573,8 @@ html[data-ai-art="off"] .atlas-sketches {
   }
   .idea-opening-figure figcaption {
     width: max-content;
-    max-width: min(100cqw, 40rem);
+    /* no wider than the picture, until that is too narrow to read under */
+    max-width: min(100cqw, max(100%, 26rem));
     margin-inline: auto;
     position: relative;
     left: 50%;

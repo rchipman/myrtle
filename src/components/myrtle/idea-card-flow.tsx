@@ -2,27 +2,32 @@
 import Link from "@/components/myrtle/link";
 import { useRouter } from "./nav-skeleton";
 import { useCameFrom } from "@/components/shell/came-from";
-import { ArrowLeft, ArrowRight, RotateCcw } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { ArrowLeft, ArrowRight, FileText, RotateCcw } from "lucide-react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { Nudge, type QuizView } from "@/components/progress/quiz";
 import { QuestionVoicesProvider } from "@/components/progress/question-voices";
 import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
-import type { Source } from "@/lib/content/schema";
 import { useProgress } from "@/lib/progress/hooks";
 import { readerMode } from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
 import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
-import { slideReadKey, unreadIn } from "@/lib/progress/slide-reads";
+import { unreadPages, type DeckPlace } from "@/lib/idea-deck";
 import { useReadMark } from "@/lib/progress/use-read-mark";
-import { buttonClass } from "@/components/myrtle/button";
+import { buttonClass, type ButtonVariant } from "@/components/myrtle/button";
+import { ReturnFrame } from "@/components/path/return-bar";
 import { useChoiceKeys } from "@/lib/choice-keys";
 import { FocusCard } from "./focus-card";
 import type { Backdrop } from "./art-swap";
 import { BookStamp } from "./book-stamp";
 import { GrowingSprig } from "./growing-sprig";
-import { SourcesSheet } from "./sources-sheet";
 import { CardPagesContext } from "./card-pages";
 import { markRows } from "./footnote";
 import { QuizChoice, type ChoiceState } from "./quiz-choice";
@@ -33,6 +38,12 @@ import { nextNudge, nextRight, RIGHT } from "@/lib/quiz-lines";
 import { useReadQuestions } from "@/lib/prefs";
 
 type Step = { href: string; title: string };
+export type DeckPage = DeckPlace & {
+  content: ReactNode;
+  /** The page sends the reader elsewhere (the chapter): its own button is the
+   * filled one, and the way on is outlined. */
+  invites?: boolean;
+};
 type Answer = {
   picked: number | null;
   tried: number[];
@@ -47,8 +58,11 @@ const LETTERS = "ABCDE";
  * A key idea read as one card, a page at a time, in the manner of Deepstash.
  * The frame stays put: the close button and a segmented progress bar at the
  * top, the controls at the foot; only what is inside changes. The opening
- * page, then each page of reading (a picture and a paragraph or two) slides
- * up into place; going back slides down. Then three questions, one at a time:
+ * page, then each page of reading (a picture and a paragraph or two), the
+ * idea's verses, the invitation to read the chapter and its sources
+ * (lib/idea-deck.ts) slide up into place; going back slides down. The page
+ * shown is in the address (#verses), so the reader's way back from the
+ * chapter lands on it (ReturnFrame). Then the questions, one at a time:
  * a miss gives a nudge, and offers to go back to the page that explains it,
  * then to try again, and never shows the answer; read aloud from the foot bar
  * where they are voiced (questions-read-aloud). Each right answer unfurls leaves on a myrtle
@@ -61,6 +75,7 @@ export function IdeaCardFlow({
   idea,
   book,
   bookTitle,
+  title,
   overline,
   opening,
   pages,
@@ -70,7 +85,6 @@ export function IdeaCardFlow({
   next,
   finish,
   readMore,
-  sources = [],
   sourcesPage,
   backdrops = [],
   voices,
@@ -79,12 +93,14 @@ export function IdeaCardFlow({
   book: string;
   /** The book's name, on the Explorer stamp the questions ink in. */
   bookTitle: string;
+  /** The idea's title: what the way back from the Bible is called. */
+  title: string;
   /** "Ruth · idea 3 of 10". */
   overline: string;
-  /** The opening page: picture, title and what is ahead. */
+  /** The opening page: the passage, title, opening line and picture. */
   opening: ReactNode;
-  /** Each page of reading. */
-  pages: ReactNode[];
+  /** Each page to read, in order. */
+  pages: DeckPage[];
   quiz?: QuizView;
   /** The card collected at the end, when the idea has one. */
   face?: CardFaceDisplay;
@@ -95,8 +111,6 @@ export function IdeaCardFlow({
   finish: Step;
   /** The idea on one page, with its passage, sources and people. */
   readMore: string;
-  /** The idea's sources, behind a quiet link in the top bar. */
-  sources?: Source[];
   /** Which of `pages` (counted from 1) lists the sources, for footnotes to
    * turn to (idea-inline-sources). */
   sourcesPage?: number;
@@ -137,7 +151,7 @@ export function IdeaCardFlow({
 
   // Each page of reading gets its read mark, as a Path stop's slides do
   // (idea-card-needs-every-card-read): on screen long enough to read it.
-  const pageKey = (page: number) => slideReadKey(idea, "page", page - 1);
+  const pageKey = (page: number) => pages[page - 1].mark;
   const page = useRef<HTMLDivElement>(null);
   const seen = progress?.seen;
   useReadMark(isPage && step > 0 ? pageKey(step) : null, () => page.current, {
@@ -149,6 +163,18 @@ export function IdeaCardFlow({
   const bgStep = isPage ? step : (questions[qi]?.page ?? 0);
   const bg = backdrops[bgStep] ?? backdrops[0];
   const router = useRouter();
+
+  // Open on the page the address names (#chapter), before it is painted.
+  const ids = pages.map((p) => p.id).join(" ");
+  useLayoutEffect(() => {
+    const fromHash = () => {
+      const at = ids.split(" ").indexOf(location.hash.slice(1));
+      if (at >= 0) setStep(at + 1);
+    };
+    fromHash();
+    window.addEventListener("hashchange", fromHash);
+    return () => window.removeEventListener("hashchange", fromHash);
+  }, [ids]);
 
   useEffect(() => {
     // Not on arrival: only when the reader moves through the idea.
@@ -166,6 +192,12 @@ export function IdeaCardFlow({
     setDir(to >= step ? "up" : "down");
     setRow(anchor === undefined ? null : [anchor].flat());
     setStep(to);
+    const id = pages[to - 1]?.id;
+    history.replaceState(
+      history.state,
+      "",
+      id ? `#${id}` : location.pathname + location.search,
+    );
   };
 
   const readQuestions = useReadQuestions();
@@ -223,26 +255,11 @@ export function IdeaCardFlow({
   // into the questions and Take the card show only then (Rob, 2026-12-25:
   // "same for the card on an idea deck"). Moving on from the last page reads
   // it. A card already had asks nothing.
-  const unreadPages = seen
-    ? unreadIn(
-        idea,
-        [
-          {
-            id: "page",
-            label: "page",
-            slides: P,
-            names: pages.map((_, i) => `page ${i + 1}`),
-          },
-        ],
-        seen,
-      )
-    : [];
+  const unread = seen ? unreadPages(pages, seen) : [];
   // `had` is also true with no card or before progress loads, so this is the
   // one that says a card is there and still to be earned.
   const toEarn = !!face && Q > 0 && !!progress && !had;
-  const pagesLeft = toEarn
-    ? unreadPages.filter((u) => !(isPage && u.slide === step - 1))
-    : [];
+  const pagesLeft = toEarn ? unread.filter((n) => !(isPage && n === step)) : [];
   const readFirst = pagesLeft[0];
   const mayTake = canTake && !readFirst;
   // The bar at the top fills a page once it is read, not for being passed, so
@@ -293,13 +310,15 @@ export function IdeaCardFlow({
   // What the arrow keys do: the same as the buttons showing.
   let onForward: (() => void) | null = null;
   let onBack: (() => void) | null = null;
+  const look: ButtonVariant =
+    isPage && pages[step - 1]?.invites ? "secondary" : "primary";
   const primary = (label: ReactNode, onClick: () => void) => {
     onForward = onClick;
     return (
       <button
         type="button"
         onClick={onClick}
-        className={`${buttonClass()} ml-auto whitespace-nowrap`}
+        className={`${buttonClass(look)} ml-auto whitespace-nowrap`}
       >
         {label}
         <ArrowRight aria-hidden className="size-4" />
@@ -352,10 +371,10 @@ export function IdeaCardFlow({
               data-pages-left
               className="text-right type-ui-caption text-pretty text-ink-muted sm:max-w-56"
             >
-              {P - unreadPages.length} of {P} pages read. The card waits for
-              them all.
+              {P - unread.length} of {P} pages read. The card waits for them
+              all.
             </p>
-            {primary(`Read ${readFirst.name}`, () => go(readFirst.slide + 1))}
+            {primary(`Read page ${readFirst}`, () => go(readFirst))}
           </div>
         ) : (
           primary("Check your understanding", () => {
@@ -411,7 +430,7 @@ export function IdeaCardFlow({
   // ---- what is inside the frame
   let content: ReactNode;
   if (step === 0) content = opening;
-  else if (isPage) content = pages[step - 1];
+  else if (isPage) content = pages[step - 1].content;
   else if (!done)
     content = (
       <QuestionPage
@@ -454,7 +473,6 @@ export function IdeaCardFlow({
       label={overline}
       caption={overline}
       status={label}
-      tools={sources.length > 0 && <SourcesSheet sources={sources} count />}
       deck={book}
       leave={{ href: leaveTo, label: "Close the idea" }}
       progress={{
@@ -488,19 +506,27 @@ export function IdeaCardFlow({
     >
       <ReadTracker idea={idea} book={book}>
         <CardPagesContext value={{ go, sources: sourcesPage }}>
-          <div
-            key={step}
-            ref={page}
-            data-dir={dir}
-            className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
+          <ReturnFrame
+            page={
+              `/read/${book}/open/${idea}` +
+              (isPage && step > 0 ? `#${pages[step - 1].id}` : "")
+            }
+            title={title}
           >
-            <h2 ref={heading} tabIndex={-1} className="sr-only">
-              {where}
-            </h2>
-            <QuestionVoicesProvider voices={voices}>
-              {content}
-            </QuestionVoicesProvider>
-          </div>
+            <div
+              key={step}
+              ref={page}
+              data-dir={dir}
+              className="idea-page px-5 pt-2 pb-8 sm:px-7 md:px-10 md:pt-4"
+            >
+              <h2 ref={heading} tabIndex={-1} className="sr-only">
+                {where}
+              </h2>
+              <QuestionVoicesProvider voices={voices}>
+                {content}
+              </QuestionVoicesProvider>
+            </div>
+          </ReturnFrame>
         </CardPagesContext>
       </ReadTracker>
     </FocusCard>
@@ -699,9 +725,10 @@ function DonePage({
       )}
       <Link
         href={readMore}
-        className="mt-5 type-ui-label text-ink-muted link-underline hover:text-ink"
+        className="mt-3 inline-flex min-h-11 items-center gap-1.5 type-ui-label text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
       >
-        Read more: the whole idea on one page, with its passage
+        <FileText aria-hidden className="size-4" />
+        <span className="link-underline">Read on one page</span>
       </Link>
     </div>
   );

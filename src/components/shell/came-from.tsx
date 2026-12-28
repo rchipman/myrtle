@@ -6,7 +6,8 @@ import { useEffect, useState } from "react";
  * than to a fixed place (Rob, 2026-12-06: a key idea opened from the opened
  * book's last spread closed onto the whole-book page). Each in-app link
  * clicked records the page and spread it was clicked on; a run of key-idea
- * cards keeps the place the first was opened from.
+ * cards keeps the place the first was opened from, and so does an idea a
+ * reader comes back to from the Bible (ReturnFrame, path/return-bar.tsx).
  */
 const KEY = "myrtle:came-from";
 const CARD = /^\/read\/[^/]+\/open\/[^/]+$/;
@@ -19,6 +20,21 @@ function read(): Entry | null {
   } catch {
     return null;
   }
+}
+
+/** Where the page at `path` was opened from, if a link here led to it. */
+export function cameFrom(path: string): string | undefined {
+  const e = read();
+  return e?.to === path ? e.from : undefined;
+}
+
+/** Says again where the page at `path` was opened from, after a trip out of it
+ * that comes back; nowhere, when no link here led to it. */
+export function setCameFrom(path: string, from?: string) {
+  try {
+    if (from) sessionStorage.setItem(KEY, JSON.stringify({ from, to: path }));
+    else sessionStorage.removeItem(KEY);
+  } catch {}
 }
 
 /** On a page without a spread in its hash, the section the link was in, so

@@ -20,6 +20,7 @@ import {
   returnCardDue,
   returnHref,
   returnSession,
+  returnTo,
   setPageReturn,
   setReturn,
   subscribeReturn,
@@ -111,8 +112,32 @@ describe("the way back to an idea's page", () => {
     expect(returnHref(getReturn()!)).toBe("/path/ruth-1#read");
   });
 
+  it("leads to the page of a deck, and is done with on any of its pages", () => {
+    const deck = "/read/ruth/open/boaz-notices";
+    setPageReturn(`${deck}#chapter`, "Boaz notices", "/journey#cards");
+    expect(returnHref(getReturn()!)).toBe(`${deck}#chapter`);
+    expect(returnTo(deck)?.from).toBe("/journey#cards");
+    // the idea on one page is another page
+    arriveAtPage("/read/ruth/boaz-notices");
+    expect(returnTo(deck)).not.toBeNull();
+    arriveAtPage(`${deck}#page-1`);
+    expect(getReturn()).toBeNull();
+  });
+
+  it("forgets where the page was opened from when that isn't here", () => {
+    for (const from of ["https://x.example", "//x.example/a", "/\\x", 4])
+      expect(
+        parseReturn(JSON.stringify({ page, title: "x", at: 5, from })),
+      ).toEqual({ page, title: "x", at: 5 });
+  });
+
   it("refuses an address that isn't an idea's page", () => {
-    for (const bad of ["https://x.example/a/b", "//x/y", "/read/ruth"])
+    for (const bad of [
+      "https://x.example/a/b",
+      "//x/y",
+      "/read/ruth",
+      "/read/ruth/open/boaz-notices#a/b",
+    ])
       expect(
         parseReturn(JSON.stringify({ page: bad, title: "x", at: 5 })),
       ).toBeNull();

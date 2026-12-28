@@ -8,9 +8,11 @@ import { IdeaPage, PagePicture } from "@/components/myrtle/idea-page-parts";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import { IdeaSourcesPage } from "@/components/myrtle/idea-sources-page";
 import { QuoteStack } from "@/components/myrtle/quote-block";
+import { ChapterInvitation } from "@/components/myrtle/read-it-in-scripture";
+import { SourcesSheet } from "@/components/myrtle/sources-sheet";
 import { ViewRecorder } from "@/components/progress/reading";
 import { EscapeTo } from "@/components/shell/escape-to";
-import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { chapterLabel, formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { displayFace } from "@/lib/card-faces";
 import { ideaCardArt } from "@/lib/card-art";
@@ -29,7 +31,9 @@ import { questionVoices } from "@/lib/content/question-clips";
 import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPictures } from "@/lib/idea-art";
 import { backdropOf } from "@/components/myrtle/art-swap";
-import { quoteSlot } from "@/lib/idea-cards";
+import { curl } from "@/lib/curly";
+import { deckPlaces } from "@/lib/idea-deck";
+import { quotesTogether } from "@/lib/idea-quotes";
 import { prerenderFew } from "@/lib/prerender";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -71,9 +75,10 @@ export const instant = false;
 /**
  * One key idea read as a card, a page at a time (IdeaCardFlow): the opening
  * page, a page for each paragraph of the body and of "More to know", each with
- * its picture (content/art/ideas.json, else the idea's illustrated tiles,
- * else a placeholder) and the passages quoted beside it, a page of its
- * sources, then the idea's questions and the card to collect. X or Escape goes back to the book.
+ * its picture (content/art/ideas.json, else the idea's illustrated tiles, else
+ * none), all its verses together, the invitation to read the chapter, a page
+ * of its sources (the order in lib/idea-deck.ts), then the idea's questions and
+ * the card to collect. X or Escape goes back to the book.
  */
 export default async function Page({
   params,
@@ -103,26 +108,23 @@ export default async function Page({
     ) : null;
   };
 
-  // Passages that fall on the same page read as one (QuoteStack).
-  const quotes = (page: number) => {
-    const here = idea.quotes.flatMap((q, i) =>
-      quoteSlot(i, idea.body.length) === page
-        ? [
-            {
-              ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
-              translation: q.translation,
-              text: q.text,
-              ...quoteExtras(q),
-            },
-          ]
-        : [],
-    );
-    return here.length ? <QuoteStack className="mt-5" quotes={here} /> : null;
-  };
+  // All its verses, on one page once the idea is told.
+  const quotes = quotesTogether(idea.quotes).map((q) => ({
+    ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+    translation: q.translation,
+    text: q.text,
+    ...quoteExtras(q),
+  }));
+  const passages = idea.whereToRead.map((ref) =>
+    isValidRef(ref) ? formatRef(ref) : ref,
+  );
+  const chapter = idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]);
+  const line = idea.opening ?? idea.card?.summary;
 
-  const pages: ReactNode[] = [
+  const reading = [
     ...prose.body.map((text, i) => (
-      <IdeaPage key={`b${i}`} picture={picture(i + 1, i === 0)}>
+      <Reading key={`b${i}`} picture={picture(i + 1, i === 0)}>
+        {i > 0 && idea.heads?.[i - 1] && <Head>{idea.heads[i - 1]}</Head>}
         <div className="prose-myrtle">
           {i === 0 ? (
             <DropCapParagraph rest={text}>{idea.body[0]}</DropCapParagraph>
@@ -130,50 +132,64 @@ export default async function Page({
             <p>{text}</p>
           )}
         </div>
-        {quotes(i)}
-      </IdeaPage>
+      </Reading>
     )),
     ...prose.deeper.map((text, i) => (
-      <IdeaPage key={`d${i}`} picture={picture(idea.body.length + i + 1)}>
-        {i === 0 && <p className="mb-2 type-kicker text-ink">More to know</p>}
+      <Reading key={`d${i}`} picture={picture(idea.body.length + i + 1)}>
+        {i === 0 && <Head>More to know</Head>}
         <div className="prose-myrtle">
           <p>{text}</p>
         </div>
-      </IdeaPage>
+      </Reading>
     )),
   ];
-  // after the reading, before the questions (idea-inline-sources)
-  const sourcesPage = sources.length > 0 ? pages.length + 1 : undefined;
-  if (sourcesPage)
-    pages.push(
+  const places = deckPlaces(idea.id, {
+    reading: reading.length,
+    verses: quotes.length > 0,
+    chapter: !!chapter,
+    sources: sources.length > 0,
+  });
+  const after: Record<string, ReactNode> = {
+    verses: (
+      <IdeaPage middle>
+        <Head>{quotes.length === 1 ? "The verse" : "The verses"}</Head>
+        <QuoteStack plain className="mt-(--space-4)" quotes={quotes} />
+      </IdeaPage>
+    ),
+    chapter: chapter && <ChapterInvitation refs={passages} chapter={chapter} />,
+    // before the questions (idea-inline-sources)
+    sources: (
       <IdeaSourcesPage
-        key="sources"
         sources={sources}
         notes={notes}
         pages={citedPages(idea)}
         ideaHref={leave}
-      />,
-    );
+      />
+    ),
+  };
+  const pages = places.map((p, i) => ({
+    ...p,
+    content: reading[i] ?? after[p.id],
+    ...(p.id === "chapter" && { invites: true }),
+  }));
+  const sourcesPage = places.findIndex((p) => p.id === "sources") + 1;
 
   const quiz = ideaQuiz(book.id, idea.id);
   const face = cardFaces().find(
     (f) => f.idea === idea.id && f.book === book.id,
   );
   const overline = `${book.title} · idea ${at} of ${ideas.length}`;
-  const questions = quiz?.questions.length ?? 0;
 
   const opening = (
     <IdeaPage picture={picture(0, true, true)} stacked>
-      <p className="type-kicker text-ink">
-        Idea {at} of {ideas.length} in {book.title}
-      </p>
+      <p className="type-kicker text-ink">{passages[0] ?? book.title}</p>
       <h1 className="mt-1 type-headline-l text-balance">{idea.title}</h1>
-      <p className="mt-3 type-ui-caption text-ink-muted">
-        {pages.length} short pages
-        {questions > 0 &&
-          `, then ${questions} ${questions === 1 ? "question" : "questions"}`}
-        {face && " and a card to collect"}.
-      </p>
+      {line && (
+        <p className="mx-auto mt-(--space-3) max-w-[30rem] type-lead text-pretty text-ink-muted">
+          {curl(stripEmphasis(line))}
+        </p>
+      )}
+      <SourcesSheet sources={sources} />
     </IdeaPage>
   );
 
@@ -190,6 +206,7 @@ export default async function Page({
         idea={idea.id}
         book={book.id}
         bookTitle={book.title}
+        title={idea.title}
         overline={overline}
         opening={opening}
         pages={pages}
@@ -208,13 +225,30 @@ export default async function Page({
           title: `Back to ${book.title}`,
         }}
         readMore={`/read/${book.id}/${idea.id}`}
-        sources={sources}
-        sourcesPage={sourcesPage}
+        sourcesPage={sourcesPage || undefined}
         backdrops={Array.from({ length: pages.length + 1 }, (_, n) =>
-          // the Sources page keeps the last reading page's picture
-          backdropOf(slots[n === sourcesPage ? n - 1 : n]?.image),
+          // the pages after the reading keep its last picture
+          backdropOf(slots[Math.min(n, reading.length)]?.image),
         )}
       />
     </>
   );
 }
+
+/** A page's heading, over its words. */
+const Head = ({ children }: { children: ReactNode }) => (
+  <h3 className="mb-(--space-3) type-headline-m text-balance">{children}</h3>
+);
+
+/** A page of the idea: beside its picture, or in the middle without one. */
+const Reading = ({
+  picture,
+  children,
+}: {
+  picture: ReactNode;
+  children: ReactNode;
+}) => (
+  <IdeaPage picture={picture} middle={!picture}>
+    {children}
+  </IdeaPage>
+);

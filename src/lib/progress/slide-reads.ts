@@ -23,7 +23,7 @@
  */
 
 /** The `seen` key that a slide was read: a stop's (owner its id, step a
- * step's id), or a key idea deck's page (owner the idea, step "page"). */
+ * step's id), or a key idea deck's page (owner the idea; lib/idea-deck.ts). */
 export const slideReadKey = (owner: string, step: string, n: number) =>
   `slide:${owner}:${step}:${n}`;
 
@@ -42,25 +42,6 @@ export function readDwellMs(words: number): number {
 export const wordCount = (text: string) =>
   text.split(/\s+/).filter((w) => /\w/.test(w)).length;
 
-export type SlideStep = {
-  id: string;
-  /** How many slides the step holds (one unless it is a deck). */
-  slides: number;
-  /** Each slide's name, where the step is a deck. */
-  names?: string[] | null;
-  /** The step's own name, for a step of one slide. */
-  label: string;
-};
-
-export type UnreadSlide = {
-  /** Index of the step in the list given. */
-  step: number;
-  /** The slide in the step, from 0. */
-  slide: number;
-  /** Its name in the parts list: the slide's, else its step's. */
-  name: string;
-};
-
 /** The step a stop's stamp is given on, after its Reflect. */
 export const STAMP_STEP = "stamp";
 
@@ -73,25 +54,3 @@ export const stepsBeforeStamp = (steps: { id: string }[]) =>
     0,
     steps.findIndex((s) => s.id === "reflect"),
   );
-
-/**
- * The pages of a key idea's deck without a read mark, in order
- * (idea-card-needs-every-card-read). `owner` is the idea's id. A Path stop's
- * are named line by line as its parts list names them (stop-parts.tsx,
- * unreadLines).
- */
-export function unreadIn(
-  owner: string,
-  steps: SlideStep[],
-  seen: Record<string, number>,
-): UnreadSlide[] {
-  return steps.flatMap((s, step) =>
-    Array.from({ length: Math.max(1, s.slides) }, (_, slide) => slide)
-      .filter((slide) => !Object.hasOwn(seen, slideReadKey(owner, s.id, slide)))
-      .map((slide) => ({
-        step,
-        slide,
-        name: s.names?.[slide] || s.label,
-      })),
-  );
-}

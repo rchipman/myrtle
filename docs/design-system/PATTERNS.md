@@ -38,7 +38,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 ### Cards
 
 - **A key idea's card**: `DeckCard` (progress/deck-card.tsx), face up once collected, face down (`CardBack`, myrtle/card-back.tsx) until then; never a greyed face. Pages: /journey, /read/[book]/open/[idea], path steps, the reader. Specimen: #cards.
-- **A key idea read a page at a time**: `IdeaCardFlow` (myrtle/idea-card-flow.tsx) inside `FocusCard` (myrtle/focus-card.tsx), each page an `IdeaPage` (myrtle/idea-page-parts.tsx). Pages: /read/[book]/open/[idea]. Specimen: #key-ideas.
+- **A key idea read a page at a time**: `IdeaCardFlow` (myrtle/idea-card-flow.tsx) inside `FocusCard` (myrtle/focus-card.tsx), each page an `IdeaPage` (myrtle/idea-page-parts.tsx): the idea, its verses in one `QuoteStack plain`, the invitation to read the chapter (`ChapterInvitation`, myrtle/read-it-in-scripture.tsx), its sources; the order is `deckPlaces` (lib/idea-deck.ts). Pages: /read/[book]/open/[idea]. Specimen: #key-ideas.
 - **A card that opens a page**: `CARD_LINK` (src/lib/ui.ts), ending in "Open →" or a named action. Pages: home, /read, /paths. Specimen: #panels.
 - **A box of content**: `PANEL_RAISED`, `PANEL_INSET` or `PANEL_FLOATING` (src/lib/ui.ts), titled by `PANEL_HEADING`. Pages: everywhere. Specimen: #panels.
 - **A book, as the reader's own**: `BookCover` (progress/journey-row.tsx) in its `CoverFrame` with `FitTitle`; fanned three at a time by `CoverFan` (myrtle/cover-fan.tsx). Pages: /journey, home. Specimen: #book-covers.
@@ -255,7 +255,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/open-on-hash.tsx`: `OpenOnHash`. Opens the folds around a linked element. Nothing to see.
 - `myrtle/ornament.tsx`: `Sprig`, `SprigDivider`, `RuledHeading`. The small sprig, a sprig divider and a ruled heading.
 - `myrtle/outside-picture.tsx`: `OutsidePicture`, `PictureCredit`. An outside picture, rounded and credited.
-- `myrtle/read-it-in-scripture.tsx`: `ReadItInScripture`, `ReadItInScriptureButton`, `OtherPassages`. The button that opens the Bible reader at an idea's passage (in a Path, the Ruth pilot): as "Read Genesis 22" on an idea page, which the reader leads back to (`ReturnFrame`), alone in a Path step footer's centre, and the passages after the first as reader links.
+- `myrtle/read-it-in-scripture.tsx`: `ReadItInScripture`, `ChapterInvitation`, `ReadItInScriptureButton`, `OtherPassages`. The button that opens the Bible reader at an idea's passage (in a Path, the Ruth pilot): as "Read Genesis 22" on an idea page, and on a page of its own after the verses in the idea's deck, which the reader leads back to (`ReturnFrame`), alone in a Path step footer's centre, and the passages after the first as reader links.
 - `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline, as a `QuoteBlock` (Listen, translation, gold words, notes, numbers, headings).
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.

@@ -222,7 +222,7 @@ function SkSpan({
 }: {
   /** A width class. */
   w: string;
-  size?: "caption" | "ui" | "body" | "kicker" | "title";
+  size?: "caption" | "ui" | "body" | "kicker" | "title" | "lead";
   className?: string;
 }) {
   return (
@@ -236,6 +236,7 @@ function SkSpan({
           body: "type-body-reading",
           kicker: "type-kicker",
           title: "type-headline-l",
+          lead: "type-lead",
         }[size],
         className,
       )}
@@ -606,8 +607,8 @@ export function StopSkeleton({
 
 /**
  * A key idea's opening (/read/<book>/open/<idea>): the book's name is real,
- * as the link says it; the kicker, the title in large centred lines and the
- * line under it wait over a plain rounded frame for the picture with its
+ * as the link says it; the passage, the title in large centred lines, the
+ * opening line and the small link to the sources wait over a plain rounded frame for the picture with its
  * enlarge button, and Start reading at the foot.
  */
 export function IdeaSkeleton({
@@ -637,23 +638,16 @@ export function IdeaSkeleton({
         </>
       }
       status={
-        // the sources (sources-sheet.tsx: the icon alone on a phone) and
-        // where in the idea
-        <>
-          <span className="inline-flex min-h-11 shrink-0 items-center gap-1.5 text-ink-muted">
-            <Library aria-hidden className="size-3.5 max-sm:size-4" />
-            <SkSpan w="w-14" className="max-sm:hidden" />
-          </span>
-          {/* empty on a phone, but its gap stays, as the page's does */}
-          <span className="shrink-0">
-            <SkSpan w="w-12" className="max-sm:hidden" />
-          </span>
-        </>
+        // where in the idea: empty on a phone, but its gap stays, as the
+        // page's does
+        <span className="shrink-0">
+          <SkSpan w="w-12" className="max-sm:hidden" />
+        </span>
       }
       bar={
         <SkSegments
-          steps={Array.from({ length: 11 }, () => [1])}
-          shortFrom={7}
+          steps={Array.from({ length: 13 }, () => [1])}
+          shortFrom={9}
         />
       }
       foot={
@@ -666,12 +660,20 @@ export function IdeaSkeleton({
       <div className="flex flex-col items-center px-5 pt-3 md:px-8 md:pt-5">
         <SkSpan w="w-40" size="kicker" />
         <div className="mt-1 flex w-full flex-col items-center">
-          {["w-56", "w-66", "w-58"].map((w, i) => (
+          {["w-56", "w-66"].map((w, i) => (
             <SkSpan key={i} w={w} size="title" className="md:hidden" />
           ))}
           <SkSpan w="w-[46rem]" size="title" className="max-md:hidden" />
         </div>
-        <SkSpan w="w-78" className="mt-2" />
+        <div className="mt-(--space-3) flex w-full max-w-[30rem] flex-col items-center">
+          <SkSpan w="w-78" size="lead" />
+          <SkSpan w="w-72" size="lead" />
+          <SkSpan w="w-66" size="lead" />
+        </div>
+        <span className="inline-flex min-h-11 items-center gap-1.5 text-ink-muted">
+          <Library aria-hidden className="size-3.5" />
+          <SkSpan w="w-12" />
+        </span>
         <div className="relative mt-6 aspect-[35/24] w-full max-w-[39rem] md:aspect-[3/2]">
           <SkBlock className="absolute inset-0 rounded-md" />
           <SkCircle size={36} className="absolute top-2 right-2" />

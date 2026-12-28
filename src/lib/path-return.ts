@@ -38,8 +38,12 @@ export type StepReturn = Leaving & {
 
 /** Back to a key idea's page. */
 export type PageReturn = Leaving & {
-  /** The page's address ("/read/genesis/binding-of-isaac"). */
+  /** The page's address ("/read/genesis/binding-of-isaac"), or a page of its
+   * deck ("/read/genesis/open/binding-of-isaac#chapter"). */
   page: string;
+  /** Where the page itself was opened from (came-from.tsx), so its close
+   * button still goes there once the reader is back. */
+  from?: string;
   /** The Path step the reader had come to that page from. */
   then?: StepReturn;
 };
@@ -47,7 +51,10 @@ export type PageReturn = Leaving & {
 export type ReturnTarget = StepReturn | PageReturn;
 
 const SLUG = /^[a-z0-9-]{1,80}$/;
-const IDEA_PAGE = /^\/read\/[a-z0-9-]{1,80}\/[a-z0-9-]{1,80}$/;
+const IDEA_PAGE =
+  /^\/read\/[a-z0-9-]{1,80}(\/open)?\/[a-z0-9-]{1,80}(#[a-z0-9-]{1,40})?$/;
+/** An address on this site, never another's ("//x"). */
+const OWN = /^\/(?![/\\])[^\s]{0,300}$/;
 
 /** A stored way back, checked; null when it isn't one. */
 function target(v: Partial<StepReturn & PageReturn>): ReturnTarget | null {
@@ -70,6 +77,9 @@ function target(v: Partial<StepReturn & PageReturn>): ReturnTarget | null {
     return {
       ...leaving,
       page: v.page,
+      ...(typeof v.from === "string" && OWN.test(v.from)
+        ? { from: v.from }
+        : {}),
       ...(then && "session" in then ? { then } : {}),
     };
   }
@@ -134,17 +144,31 @@ export function setReturn(step: Omit<StepReturn, "at" | "chapter">) {
 
 /** The reader follows a link from an idea's page into the Bible. A Path step's
  * way back waits under it. */
-export function setPageReturn(page: string, title: string) {
+export function setPageReturn(page: string, title: string, from?: string) {
   const now = getReturn();
   const then = now && ("session" in now ? now : now.then);
-  write({ page, title, at: Date.now(), ...(then ? { then } : {}) });
+  write({
+    page,
+    title,
+    at: Date.now(),
+    ...(from ? { from } : {}),
+    ...(then ? { then } : {}),
+  });
 }
 
-/** The reader is on `page` again: its way back is done with, and the Path
+const pathOf = (address: string) => address.split("#")[0];
+
+/** The way back, when it leads to the page at `path`. */
+export function returnTo(path: string): PageReturn | null {
+  const now = getReturn();
+  return now && "page" in now && pathOf(now.page) === path ? now : null;
+}
+
+/** The reader is on `page` again, whichever of its deck's pages: its way back is done with, and the Path
  * step's under it, if any, is offered again. */
 export function arriveAtPage(page: string) {
-  const now = getReturn();
-  if (!now || !("page" in now) || now.page !== page) return;
+  const now = returnTo(pathOf(page));
+  if (!now) return;
   if (now.then) write(now.then);
   else clearReturn();
 }

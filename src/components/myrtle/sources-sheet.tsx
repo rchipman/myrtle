@@ -63,7 +63,7 @@ export function SourcesSheet({
           // A click on the dialog element itself is a click on the backdrop.
           if (e.target === e.currentTarget) e.currentTarget.close();
         }}
-        className={cn(SHEET, SHEET_SIDE)}
+        className={cn(SHEET, SHEET_SIDE, "text-left")}
       >
         <div className="flex shrink-0 items-center gap-2 border-b border-rule py-1 pr-2 pl-5">
           <Library aria-hidden className="size-4 text-ink-muted" />

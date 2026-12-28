@@ -1,6 +1,8 @@
-import { BookOpen } from "lucide-react";
+import { ArrowRight, BookOpen } from "lucide-react";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "./button";
+import { DECK_MIDDLE } from "./idea-page-parts";
+import { cn } from "@/lib/cn";
 import { passageLink } from "@/lib/bible/verse-link";
 
 /**
@@ -36,8 +38,7 @@ export function ReadItInScripture({
       <div className="flex flex-wrap items-center gap-x-(--space-4) gap-y-(--space-3)">
         <ButtonLink href={first.href}>
           <BookOpen aria-hidden className="size-4" />
-          {/* one of them is a psalm */}
-          Read {chapter.replace(/^Psalms (?=\d+$)/, "Psalm ")}
+          Read {chapterName(chapter)}
         </ButtonLink>
         {more.map((l) => (
           <Link
@@ -50,6 +51,72 @@ export function ReadItInScripture({
         ))}
       </div>
       <p className="type-ui-caption text-ink-muted">
+        A bar in the reader brings you back to this page.
+      </p>
+    </div>
+  );
+}
+
+const chapterName = (chapter: string) =>
+  // one of them is a psalm
+  chapter.replace(/^Psalms (?=\d+$)/, "Psalm ");
+
+/**
+ * A key idea's deck, after its verses (idea-deck-order, mock B): the
+ * invitation to read the chapter, a page of its own with the only filled
+ * button on it. Any other passages follow as links, and the reader's bar
+ * comes back to this page (ReturnFrame).
+ */
+export function ChapterInvitation({
+  refs,
+  chapter,
+}: {
+  refs: string[];
+  /** The first passage's chapter: "Genesis 22", "Genesis 37–50", "Jude". */
+  chapter: string;
+}) {
+  const [first, ...more] = linksOf(refs);
+  if (!first) return null;
+  const name = chapterName(chapter);
+  const whole = !/\d$/.test(name)
+    ? "book"
+    : name.includes("–")
+      ? "chapters"
+      : "chapter";
+  return (
+    <div className={cn(DECK_MIDDLE, "items-center text-center")}>
+      <BookOpen
+        aria-hidden
+        className="size-10 text-ink-muted"
+        strokeWidth={1.25}
+      />
+      <h3 className="mt-(--space-4) type-headline-m text-balance">
+        Now read the whole {whole}
+      </h3>
+      <p className="mt-(--space-3) max-w-[26rem] type-lead text-pretty text-ink-muted">
+        You have the idea and its verses. Read it where it stands, in {name}.
+      </p>
+      <ButtonLink href={first.href} className="mt-(--space-5)">
+        Read {name}
+        <ArrowRight aria-hidden className="size-4" />
+      </ButtonLink>
+      {more.length > 0 && (
+        <p className="mt-(--space-2) flex max-w-[30rem] flex-wrap items-center justify-center gap-x-(--space-4) type-ui-label text-ink-muted">
+          {more.map((l, i) => (
+            <Link
+              key={l.ref}
+              href={l.href}
+              className="inline-flex min-h-11 items-center hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+            >
+              <span className="link-underline">
+                {i === 0 && "Then "}
+                {l.ref}
+              </span>
+            </Link>
+          ))}
+        </p>
+      )}
+      <p className="mt-(--space-4) type-ui-caption text-ink-muted">
         A bar in the reader brings you back to this page.
       </p>
     </div>

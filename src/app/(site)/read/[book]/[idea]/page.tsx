@@ -28,13 +28,7 @@ import { ReturnFrame } from "@/components/path/return-bar";
 import { IdeaStart } from "@/components/progress/idea-start";
 import { ViewRecorder } from "@/components/progress/reading";
 import { ArrowLeft, ChevronDown } from "lucide-react";
-import {
-  chapterLabel,
-  formatRef,
-  isValidRef,
-  parseRef,
-  verseKey,
-} from "@/lib/bible/reference";
+import { chapterLabel, formatRef, isValidRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { ideaCardArt } from "@/lib/card-art";
 import { neighbours } from "@/lib/content/read";
@@ -47,7 +41,9 @@ import {
   visibleBooks,
   visibleIdeas,
 } from "@/lib/content/site-content";
+import { curl } from "@/lib/curly";
 import { stripEmphasis } from "@/lib/emphasis";
+import { quotesTogether } from "@/lib/idea-quotes";
 import { ideaPageArt } from "@/lib/idea-art";
 import { IdeaNeighbour } from "@/components/myrtle/idea-neighbour";
 import { bookArt } from "@/lib/book-art";
@@ -142,26 +138,12 @@ export default async function Page({
   const chapter = idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]);
   const opening = idea.opening ?? idea.card?.summary;
 
-  // a verse quoted alone and again inside a longer quote reads once; the
-  // same words in two places (a refrain) stay
-  const quotes = idea.quotes
-    .filter(
-      (q, i) =>
-        !idea.quotes.some(
-          (o, k) =>
-            k !== i &&
-            o.translation === q.translation &&
-            within(q.ref, o.ref) &&
-            o.text.includes(q.text) &&
-            (o.text !== q.text || k < i),
-        ),
-    )
-    .map((q) => ({
-      ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
-      translation: q.translation,
-      text: q.text,
-      ...quoteExtras(q),
-    }));
+  const quotes = quotesTogether(idea.quotes).map((q) => ({
+    ref: isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
+    translation: q.translation,
+    text: q.text,
+    ...quoteExtras(q),
+  }));
 
   const entities = taggedEntities(idea.tags);
   const kinds = KINDS.filter(([k]) => entities.some((e) => e.kind === k));
@@ -252,7 +234,7 @@ export default async function Page({
               </h1>
               {opening && (
                 <p className="mt-(--space-3) max-w-[34rem] type-lead text-pretty text-ink-muted">
-                  {stripEmphasis(opening)}
+                  {curl(stripEmphasis(opening))}
                 </p>
               )}
               <div className="mt-(--space-5) print:hidden">
@@ -471,20 +453,6 @@ function listed(words: string[]) {
   const all =
     words.length > 1 ? `${words.slice(0, -1).join(", ")} and ${last}` : last;
   return all.charAt(0).toUpperCase() + all.slice(1);
-}
-
-/** Whether every verse of one reference is in the other. */
-function within(ref: string, whole: string) {
-  const a = parseRef(ref);
-  const b = parseRef(whole);
-  if (!a || !b) return ref === whole;
-  return a.ranges.every((r) =>
-    b.ranges.some(
-      (w) =>
-        verseKey(w.start) <= verseKey(r.start) &&
-        verseKey(r.end) <= verseKey(w.end),
-    ),
-  );
 }
 
 /** An answer as a sentence before its why: a full stop unless it has its own. */
