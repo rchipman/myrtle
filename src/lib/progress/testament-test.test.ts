@@ -158,6 +158,12 @@ describe("the testament test's standing", () => {
     expect(s.tier).toBe("silver");
   });
 
+  it("holds the tier back while a chapter is unread, as the award does", () => {
+    const state = sealed({ test: [25, 25] });
+    state.chapters = state.chapters.filter((c) => c.book !== "jude");
+    expect(standing(state)).toMatchObject({ open: true, tier: null });
+  });
+
   it("gives the whole Bible the lower testament's tier", () => {
     const read = BOOKS.map((b) => ({
       id: bookSlug(b),

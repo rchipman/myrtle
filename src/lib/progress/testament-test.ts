@@ -89,7 +89,7 @@ export type TestamentTestStanding = {
   questions: { answered: number; right: number; total: number };
   open: boolean;
   best: ReturnType<typeof bestSitting>;
-  /** For a Scholar only. */
+  /** For a Scholar with every chapter of the testament read, as its award asks. */
   tier: BookmarkTier | null;
 };
 
@@ -124,7 +124,7 @@ export function testamentTestStanding(
     open,
     best,
     tier:
-      open && best
+      open && best && books.every((id) => read.has(id))
         ? tierFor(questions.right / questions.total, best.share)
         : null,
   };

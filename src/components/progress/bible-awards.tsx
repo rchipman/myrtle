@@ -82,9 +82,10 @@ const mark = (tier: BibleTier): { won: BookWon; reflected?: boolean } =>
     : { won: tier };
 
 /** "Explorer plus. Next: 80% on its test". A test that is open and not yet
- * passed comes first, as its button stands under this line. */
+ * passed comes first once its chapters are read, as its button stands under
+ * this line. */
 function standing({ id, highest, next }: BibleAward, testWaits: boolean) {
-  const words = testWaits ? TIER.bronze : next && TIER[next];
+  const words = testWaits && highest ? TIER.bronze : next && TIER[next];
   return [
     highest ? `${TIER[highest].name}.` : "Not earned yet.",
     words
