@@ -14,7 +14,7 @@
  * done; and fields this build doesn't know are carried through, not dropped.
  */
 import { z } from "zod/mini";
-import { DAY_RE, localDay } from "./dates";
+import { DAY_RE, dayNumber, fromDayNumber, localDay } from "./dates";
 
 export const PROGRESS_KEY = "myrtle-progress-2";
 /** Where version 1 lived. Left for a tab still open on an older build. */
@@ -280,6 +280,65 @@ export const UseRecord = z.union([
 ]);
 export type UseRecord = z.infer<typeof UseRecord>;
 
+/** A day that is really in the calendar ("2027-02-30" isn't). */
+const RealDay = Day.check(
+  z.refine((d) => fromDayNumber(dayNumber(d)) === d, "no such day"),
+);
+/** The longest a plan can run: the whole Bible at five minutes a day fits. */
+export const PLAN_MAX_DAYS = 3660;
+
+/**
+ * A reading plan (reading-plans-engine): what to read and between which days.
+ * Which day holds what, and what is done, are worked out from it and never
+ * stored (./plans.ts). Each edit is a new record with the same id and the
+ * latest counts, as marks are.
+ */
+export const PlanRecord = z
+  .object({
+    ...meta,
+    id: Id,
+    /** What to read, in reading order: "bible", "testament:nt",
+     * "book:ruth", "ideas", "path:whole-story". A name this build doesn't
+     * know is kept and adds nothing. */
+    what: z
+      .array(
+        z
+          .string()
+          .check(
+            z.regex(/^[a-z]+(?::[a-z0-9]+(?:-[a-z0-9]+)*)?$/),
+            z.maxLength(80),
+          ),
+      )
+      .check(z.minLength(1), z.maxLength(100)),
+    start: RealDay,
+    /** The last day, itself a reading day. */
+    end: RealDay,
+    /** The minutes a day it was made for, when the reader chose that. */
+    minutes: opt(z.int().check(z.minimum(1), z.maximum(600))),
+    /** Dated by the church year, not evenly: Lent's weeks (group-plan.ts). */
+    shape: opt(z.enum(["lent"])),
+    /** The day what was left was last spread out again (catching up). */
+    from: opt(RealDay),
+    /** Over: read to the end, or stopped by the reader. */
+    closed: opt(z.enum(["finished", "ended"])),
+    /** When it was started, the same in every edit: the plan started last is
+     * the one running. */
+    begun: Stamp,
+    at: At,
+    day: Day,
+  })
+  .check(
+    z.refine((p) => {
+      const days = dayNumber(p.end) - dayNumber(p.start);
+      return days >= 0 && days < PLAN_MAX_DAYS;
+    }, "ends before it starts, or runs too long"),
+    z.refine(
+      (p) => !p.from || (p.from >= p.start && p.from <= p.end),
+      "spread out from a day outside it",
+    ),
+  );
+export type PlanRecord = z.infer<typeof PlanRecord>;
+
 /**
  * How many times the reader has started over (Start over, or Replace on
  * import). A merge keeps the higher generation and drops what was made in a
@@ -326,6 +385,7 @@ export type ProgressState = {
   takes: TakeRecord[];
   echoes: EchoRecord[];
   uses: UseRecord[];
+  plans: PlanRecord[];
   lastViewed: ViewRecord | null;
   mode: ModeRecord | null;
   /** Celebrations already shown: "station:ur", "award:seven-days" → when. */
@@ -352,6 +412,7 @@ const LISTS = {
   takes: TakeRecord,
   echoes: EchoRecord,
   uses: UseRecord,
+  plans: PlanRecord,
 } as const;
 type ListName = keyof typeof LISTS;
 const LIST_NAMES = Object.keys(LISTS) as ListName[];
@@ -412,6 +473,7 @@ export const EMPTY_PROGRESS: ProgressState = Object.freeze({
   takes: [],
   echoes: [],
   uses: [],
+  plans: [],
   lastViewed: null,
   mode: null,
   seen: {},
@@ -464,6 +526,7 @@ const naturalKey: { [K in ListName]: (r: ProgressState[K][number]) => string } =
     echoes: (e) => `echo|${echoId(e)}|${e.at}|${e.gone ?? ""}`,
     uses: (u) =>
       "secs" in u ? `use|${u.kind}|${u.day}` : `use|${u.kind}|${u.key}`,
+    plans: (p) => `plan|${p.id}`,
   };
 
 type Ordered = { seq?: number; at: number; id?: string };
@@ -844,6 +907,15 @@ export function normalize(s: ProgressState): ProgressState {
       byJson(r, p)) > 0;
   const marks = keepOne(ready("marks"), (m) => m.id, goneFirst);
   const echoes = keepOne(ready("echoes"), echoId, goneFirst);
+  // The latest edit per plan. Its beginning can't be later than the edit
+  // itself (a forged file), or it would outrank every plan started after it.
+  const plans = keepOne(
+    ready("plans").map((p) =>
+      afterStamp(p.begun, stampOf(p)) > 0 ? { ...p, begun: stampOf(p) } : p,
+    ),
+    (p) => p.id,
+    (r, p) => (compareOrder(r, p) || byJson(r, p)) > 0,
+  );
   // The first take of each idea.
   const takes = keepOne(ready("takes"), (t) => t.idea, earlier);
   // A day's time on a device: the larger count. An opening: the first.
@@ -871,6 +943,7 @@ export function normalize(s: ProgressState): ProgressState {
     takes: takes.sort(byTime),
     echoes: echoes.sort(byTime),
     uses: uses.sort(byTime),
+    plans: plans.sort(byTime),
     lastViewed:
       s.lastViewed && (s.lastViewed.g ?? 0) >= gen ? s.lastViewed : null,
     mode: s.mode ?? null,

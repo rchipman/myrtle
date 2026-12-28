@@ -100,6 +100,7 @@ const GOOD: ProgressState = {
   takes: [],
   echoes: [ECHO],
   uses: [],
+  plans: [],
   lastViewed: {
     kind: "idea",
     id: "ruth/loyal",

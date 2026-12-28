@@ -25,6 +25,7 @@ import {
   EMPTY_PROGRESS,
   echoId,
   ID_RE,
+  PlanRecord,
   PROGRESS_KEY,
   PROGRESS_V1_KEY,
   combinedWith,
@@ -509,6 +510,58 @@ export function removeEcho(
     ...p,
     echoes: [...(p.echoes ?? []), stamp(record)],
   }));
+}
+
+/** What a reader chooses for a plan (PlanRecord), without its bookkeeping. */
+export type PlanChoice = Pick<PlanRecord, "what" | "start" | "end"> &
+  Partial<Pick<PlanRecord, "minutes" | "shape">>;
+
+/** Writes one state of a plan. False, with the plans as they were, when it isn't one. */
+function writePlan(
+  make: (stamp: Stamp) => Omit<PlanRecord, "seq" | "g">,
+): boolean {
+  let ok = false;
+  update((p, stamp) => {
+    // without the fields a change took off
+    const plan = JSON.parse(JSON.stringify(make(stamp))) as PlanRecord;
+    ok = PlanRecord.safeParse(plan).success;
+    return ok ? { ...p, plans: [...p.plans, plan] } : p;
+  });
+  return ok;
+}
+
+/**
+ * Starts a reading plan and returns its id, or null when its dates make no
+ * plan. It is the one running from now on (runningPlan, ./plans.ts); any
+ * plan before it is kept.
+ */
+export function startPlan(
+  choice: PlanChoice,
+  at: number = Date.now(),
+): string | null {
+  const id = newId();
+  const ok = writePlan((stamp) => {
+    const made = stamp({ ...choice, id, at, day: localDay(at) });
+    return { ...made, begun: [made.seq ?? 0, at] };
+  });
+  return ok ? id : null;
+}
+
+/**
+ * Changes a plan: its dates or minutes, a catch-up (spreadLeft and moveEnd in
+ * ./plans.ts say what to change), or `closed` when it is over. False when
+ * there is no such plan, or the change makes no sense.
+ */
+export function changePlan(
+  id: string,
+  change: Partial<PlanChoice & Pick<PlanRecord, "from" | "closed">>,
+  at: number = Date.now(),
+): boolean {
+  const prev = getProgress().plans.find((p) => p.id === id);
+  if (!prev) return false;
+  return writePlan((stamp) =>
+    stamp({ ...prev, ...change, at, day: localDay(at) }),
+  );
 }
 
 /** Remembers the page the reader opened last, for "Continue where you left off". */

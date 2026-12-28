@@ -7,7 +7,8 @@ awards and reviews are a separate layer, only named here.
 
 Source files: `src/lib/progress/model.ts` (shapes, merge, export and import),
 `src/lib/progress/store.ts` (the browser copy), `src/lib/progress/hooks.ts`
-(React side), `src/lib/progress/rules.ts` (what the records mean), and
+(React side), `src/lib/progress/rules.ts` (what the records mean),
+`src/lib/progress/plans.ts` (a reading plan's days), and
 `src/lib/progress/dates.ts` (the local day).
 
 ## One value, records not counters
@@ -44,6 +45,11 @@ The lists are:
 - `uses`: seconds a day spent listening or watching on each device (`dev`,
   from `myrtle-device`), summed when counted and capped at a day; and the
   first opening of each glossary entry and Atlas place.
+- `plans`: a reading plan: what to read, its first and last day, and when it
+  was begun. No page starts one yet. What is done is never stored: `plans.ts`
+  works it out from the reads, chapters and Path records since the first day,
+  and shares the parts over the days by the minutes in
+  `src/lib/content/plan-catalog.ts`.
 - `lastViewed`: the one thing last opened, for the Continue pill.
 - `mode`: Explorer or Scholar. It changes how progress is read, never what is
   kept.
@@ -77,6 +83,8 @@ wrong clock can't decide which edit wins. The keys and tie-breaks:
 - takes: the first take of each idea.
 - uses: a device's day of time keeps the larger count; an opening keeps the
   first.
+- plans: the last edit per id. The one running is the one begun last
+  (`runningPlan`), so an edit to an older plan never takes its place.
 - `lastViewed` and `mode`: the later one. `seen`: the earlier time, but a
   chapter's `opened:` key keeps the later.
 - `reset`: the higher generation; the other copy's records, celebrations and

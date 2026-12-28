@@ -140,6 +140,46 @@ const WEEKS: Array<Omit<PlanWeek, "label">> = [
   },
 ];
 
+/** A run of days and the stops they hold, in path order. */
+export type LentSpan = { from: string; to: string; stops: string[] };
+
+/**
+ * The same weeks as days, for a reading plan (lib/progress/plans.ts): each
+ * week's days with its stops, Holy Week split so a stop with a day of its own
+ * (`on`) falls on that day, and the week after Easter last. Every day from
+ * Ash Wednesday to the Sunday after Easter is in one span.
+ */
+export function lentSpans(year: number): LentSpan[] {
+  const { ashWednesday, palmSunday, easter } = lentDates(year);
+  const iso = (d: Date) => d.toISOString().slice(0, 10);
+  const span = (from: Date, to: Date, stops: PlanStop[]): LentSpan => ({
+    from: iso(from),
+    to: iso(to),
+    stops: stops.map((s) => s.id),
+  });
+  const own: Record<string, Date> = {
+    "Good Friday": plus(easter, -2),
+    "Easter Sunday": easter,
+  };
+  return WEEKS.flatMap((w, i) => {
+    if (w.after) return [span(plus(easter, 1), plus(easter, 7), w.stops)];
+    if (!w.holy) {
+      const from = i === 0 ? ashWednesday : plus(easter, -42 + 7 * (i - 1));
+      const to = plus(easter, -43 + 7 * i);
+      return [span(from, to, w.stops)];
+    }
+    const out: LentSpan[] = [];
+    let next = palmSunday;
+    for (const stop of w.stops) {
+      const day = own[stop.on!];
+      if (day > next) out.push(span(next, plus(day, -1), []));
+      out.push(span(day, day, [stop]));
+      next = plus(day, 1);
+    }
+    return out;
+  });
+}
+
 /**
  * The plan for a year's Lent: week 1 from Ash Wednesday, weeks 2 to 6 from
  * the Sundays after it, week 7 Holy Week (Palm Sunday to Easter Sunday), then

@@ -26,7 +26,9 @@ import {
   CORRUPT_BACKUP_KEY,
   _resetStoreForTests,
   addUseTime,
+  changePlan,
   combineProgress,
+  exportProgress,
   getProgress,
   markChapter,
   progressIsSaved,
@@ -36,8 +38,10 @@ import {
   saveMark,
   saveReflection,
   startOver,
+  startPlan,
   syncProgress,
 } from "./store";
+import { pastPlans, runningPlan } from "./plans";
 
 const V1_EXPORT = readFileSync(
   join(__dirname, "fixtures", "v1-export.json"),
@@ -109,6 +113,7 @@ afterEach(() => {
 });
 
 const HOUR = 3_600_000;
+const DAY = "2026-12-20";
 const T = Date.UTC(2026, 11, 20, 23); // 3pm in California, 8am next day in Tokyo
 
 describe("two devices", () => {
@@ -303,6 +308,67 @@ describe("two devices", () => {
   });
 });
 
+describe("reading plans", () => {
+  const NT = {
+    what: ["testament:nt"],
+    start: "2026-12-20",
+    end: "2027-01-18",
+    minutes: 30,
+  };
+  const RUTH = { what: ["book:ruth"], start: "2026-12-21", end: "2026-12-24" };
+  const running = (d: Device) => on(d, () => runningPlan(getProgress()));
+
+  it("agree on two devices, the one started last running", () => {
+    const a = device("Europe/London");
+    const b = device("Asia/Tokyo");
+    const first = on(a, () => startPlan(NT, T));
+    sync(a, b);
+    expect(running(b)).toMatchObject({ id: first, ...NT });
+    const second = on(b, () => startPlan(RUTH, T + HOUR));
+    // a hasn't heard of it, and changes the first plan more than once
+    on(a, () => changePlan(first!, { end: "2027-01-31" }, T + 2 * HOUR));
+    on(a, () => changePlan(first!, { from: "2026-12-22" }, T + 3 * HOUR));
+    sync(a, b);
+    for (const d of [a, b]) {
+      expect(running(d)?.id).toBe(second);
+      expect(on(d, () => pastPlans(getProgress()))).toMatchObject([
+        { id: first, end: "2027-01-31", from: "2026-12-22", minutes: 30 },
+      ]);
+    }
+    expect(serialize(on(a, getProgress))).toBe(serialize(on(b, getProgress)));
+  });
+
+  it("take a field off, and refuse a change that makes no plan", () => {
+    const d = device("Europe/London");
+    const id = on(d, () => startPlan({ ...RUTH, shape: "lent" }, T))!;
+    on(d, () => changePlan(id, { shape: undefined }, T + 1));
+    expect(running(d)).not.toHaveProperty("shape");
+    const before = running(d);
+    expect(on(d, () => changePlan(id, { end: "2026-12-01" }))).toBe(false);
+    expect(on(d, () => changePlan("nosuchplan", {}))).toBe(false);
+    expect(on(d, () => startPlan({ ...RUTH, end: "2020-01-01" }))).toBeNull();
+    expect(running(d)).toEqual(before);
+  });
+
+  it("export and import, and go with a Start over for good", () => {
+    const a = device("Europe/London");
+    const b = device("Asia/Tokyo");
+    on(a, () => startPlan(NT, T));
+    sync(a, b);
+    const file = parseImportFile(
+      on(a, () => exportProgress(T)),
+      T,
+    );
+    if (!file.ok) throw new Error(file.error);
+    expect(file.state.plans).toEqual(on(a, getProgress).plans);
+    on(a, () => startOver(T + HOUR));
+    sync(a, b);
+    for (const d of [a, b]) expect(on(d, getProgress).plans).toEqual([]);
+    on(a, () => combineProgress(file.state));
+    expect(running(a)).toMatchObject(NT);
+  });
+});
+
 describe("merge", () => {
   const states = (): ProgressState[] => {
     const a = device("Europe/London");
@@ -312,6 +378,8 @@ describe("merge", () => {
     on(a, () => markChapter("ruth", 1, true, T));
     on(b, () => markChapter("ruth", 1, false, T - HOUR));
     on(b, () => saveReflection("book-ruth", "B", T));
+    on(a, () => startPlan({ what: ["ideas"], start: DAY, end: DAY }, T));
+    on(b, () => startPlan({ what: ["bible"], start: DAY, end: DAY }, T));
     on(c, () => addUseTime("watch", 60, T));
     on(c, () => startOver(T));
     on(c, () => recordIdeaRead("glean", "ruth", T + 1));

@@ -290,10 +290,25 @@ describe("two devices", () => {
     expect(other.reset?.gen).toBe(1);
   });
 
+  it("keep a reading plan, with no change to the table", async () => {
+    const made = {
+      id: "plan00000001",
+      seq: 1,
+      what: ["testament:nt"],
+      start: "2026-11-04",
+      end: "2026-12-03",
+      begun: [1, T] as [number, number],
+      at: T,
+      day,
+    };
+    await sync(A, { ...EMPTY_PROGRESS, plans: [made], clock: 1 });
+    expect((await sync(A, EMPTY_PROGRESS)).plans).toEqual([made]);
+  });
+
   it("keeps what an older build doesn't know, and an older build can't write over a newer copy", async () => {
     const future = {
       ...JSON.parse(serialize(EMPTY_PROGRESS)),
-      plans: [{ id: "x1x1x1x1x1x1", seq: 1 }],
+      prayers: [{ id: "x1x1x1x1x1x1", seq: 1 }],
     };
     await push(A, 0, future);
     const pulled = await pull(A);
@@ -301,7 +316,7 @@ describe("two devices", () => {
       JSON.stringify(joinJournal(pulled.doc!, pulled.journal)),
     ).state;
     const back = JSON.parse(serialize(mergeProgress(EMPTY_PROGRESS, kept)));
-    expect(back.plans).toEqual([{ id: "x1x1x1x1x1x1", seq: 1 }]);
+    expect(back.prayers).toEqual([{ id: "x1x1x1x1x1x1", seq: 1 }]);
 
     await push(A, pulled.rev, { ...future, v: 3 });
     expect(

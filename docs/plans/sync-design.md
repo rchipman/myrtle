@@ -53,6 +53,7 @@ can't tell old work from new without the generation.
 | takes | idea | first in order |
 | time uses | id (one per kind, day and device) | the larger seconds |
 | open uses | kind and key | first in order |
+| plans | id | last in order; the plan running is the one started last (`begun`), so an edit to an older plan never takes its place |
 | `lastViewed`, `mode` | the copy | last in order |
 | `seen` | key | the earlier time; a chapter's `opened:` the later |
 | values a newer build wrote | name | lists joined by id; anything else one of the two, the same either way |
