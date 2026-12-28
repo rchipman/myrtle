@@ -88,12 +88,13 @@ export function validate(
   content: Content,
   {
     publicDir = join(process.cwd(), "public"),
-    requireBookAwards = true,
+    wholeLibrary = true,
   }: {
     /** Where served images live (card tiles are checked against it). */
     publicDir?: string;
-    /** Every book of the Bible must have its award (off for small fixtures). */
-    requireBookAwards?: boolean;
+    /** The whole library is here: every book has its award and every chapter its
+     *  quiz file (off for small fixtures). */
+    wholeLibrary?: boolean;
   } = {},
 ): Issue[] {
   const issues: Issue[] = [];
@@ -1238,6 +1239,17 @@ export function validate(
     }
   }
 
+  // Every chapter has its quiz file, which holds the summary it opens with.
+  const quizzedChapters = new Set(
+    content.quizzes.map((q) => `${q.book}/${q.chapter}`),
+  );
+  for (const b of wholeLibrary ? content.books : []) {
+    const chapters = BOOK_BY_OSIS.get(b.osis)?.chapters ?? 0;
+    for (let n = 1; n <= chapters; n++)
+      if (!quizzedChapters.has(`${b.id}/${n}`))
+        err(b.file, "chapters", `chapter ${n} has no quiz file, so no summary`);
+  }
+
   // ---- then & now
   const terms = new Map<string, string>();
   for (const t of content.reference) {
@@ -1790,10 +1802,7 @@ export function validate(
       arcs.set(a.rule.book, [...(arcs.get(a.rule.book) ?? []), a.rule]);
   }
   for (const b of bibleBooks.keys())
-    if (
-      (bookmarked.get(b) ?? 0) > 1 ||
-      (requireBookAwards && !bookmarked.get(b))
-    )
+    if ((bookmarked.get(b) ?? 0) > 1 || (wholeLibrary && !bookmarked.get(b)))
       err(
         "content/journey/awards.json",
         "",

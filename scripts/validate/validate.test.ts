@@ -73,11 +73,7 @@ const RUTH = {
   status: "draft",
 };
 
-function issuesFor(
-  over: Files = {},
-  publicDir?: string,
-  requireBookAwards = false,
-) {
+function issuesFor(over: Files = {}, publicDir?: string, wholeLibrary = false) {
   const root = mkdtempSync(join(tmpdir(), "myrtle-content-"));
   const files: Files = {
     "sources.json": SOURCES,
@@ -95,7 +91,7 @@ function issuesFor(
     );
   }
   const { content, issues } = loadContent(root);
-  return [...issues, ...validate(content, { publicDir, requireBookAwards })];
+  return [...issues, ...validate(content, { publicDir, wholeLibrary })];
 }
 const only = (
   level: "error" | "warning",
@@ -110,6 +106,15 @@ const run = (over: Files = {}, publicDir?: string) =>
 const warnings = (over: Files = {}) => only("warning", over);
 
 describe("content validator", () => {
+  it("wants a quiz file, and so a summary, for every chapter", () => {
+    const missing = issuesFor({}, undefined, true).filter((i) =>
+      i.message.includes("has no quiz file"),
+    );
+    expect(missing.map((i) => i.message)).toEqual(
+      [1, 2, 3, 4].map((n) => `chapter ${n} has no quiz file, so no summary`),
+    );
+  });
+
   it("passes good content", () => expect(run()).toEqual([]));
 
   describe("collectible cards", () => {
