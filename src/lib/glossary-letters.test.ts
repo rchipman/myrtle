@@ -9,6 +9,8 @@ import {
   letterOf,
 } from "./glossary-letters";
 import { routeKeys } from "./route-keys";
+import { siteTarget } from "./content/targets";
+import { getContent } from "./content/site-content";
 import { pageMissing } from "./route-check";
 
 describe("the glossary's letter pages (seo-glossary-split)", () => {
@@ -38,5 +40,17 @@ describe("the glossary's letter pages (seo-glossary-split)", () => {
       expect(pageMissing(letterHref(l), keys), l).toBe(false);
     for (const e of glossaryCards())
       expect(letters, e.key).toContain(letterOf(e.name));
+  });
+
+  it("takes a content link to an entry only on its own letter's page", () => {
+    const content = getContent();
+    expect(siteTarget("/glossary/n#person-noah", content)?.label).toBe(
+      "Glossary: Noah",
+    );
+    expect(siteTarget("/glossary#person-aaron", content)?.label).toBe(
+      "Glossary: Aaron",
+    );
+    for (const href of ["/glossary/b#person-noah", "/glossary/n#person-nobody"])
+      expect(siteTarget(href, content), href).toBeUndefined();
   });
 });

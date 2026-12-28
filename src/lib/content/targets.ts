@@ -6,6 +6,7 @@
  */
 import { BOOK_BY_OSIS } from "../bible/books";
 import { bookFromSlug } from "../bible/bible-href";
+import { glossaryListHref } from "../glossary-letters";
 import type { Content } from "./load";
 
 export type SiteTarget = {
@@ -50,8 +51,10 @@ export function siteTarget(href: string, c: Lookup): SiteTarget | undefined {
       return;
     }
     case "glossary": {
-      if (parts.length !== 1 || !hash) return;
-      const e = c.entities.find((x) => `${x.kind}-${x.id}` === hash);
+      // an entry sits on its letter's page: "/glossary/n#person-noah"
+      const e = c.entities.find(
+        (x) => glossaryListHref(x.name, `${x.kind}-${x.id}`) === href,
+      );
       return e && at(`Glossary: ${e.name}`);
     }
     case "reference": {
