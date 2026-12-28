@@ -18,6 +18,7 @@ const PATHS = [
   "mary",
   "egypt",
   "the-tablets",
+  "moses",
   "christmas",
   "the-exodus",
   "the-ark",

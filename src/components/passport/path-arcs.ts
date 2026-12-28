@@ -610,6 +610,29 @@ const THE_TABLETS = [
   ]),
 ];
 
+const MOSES = [
+  part("I", "Sent", "Exodus", INK.red, [
+    ["a-basket-and-a-well", "MIDIAN", "Before the exodus", "well"],
+    ["send-someone-else", "HOREB", "The burning bush", "horeb"],
+    ["arms-held-up", "REPHIDIM", "The road to Sinai", "raisedarms"],
+  ]),
+  part("II", "Between God and the People", "Exodus, Numbers", INK.violet, [
+    ["blot-me-out", "SINAI", "The day of the calf", "blottedbook"],
+    ["show-me-your-glory", "THE CLEFT", "After the calf", "cleft"],
+    ["his-sister-and-brother", "HAZEROTH", "Soon after Sinai", "tentcloud"],
+  ]),
+  part("III", "To the Edge", "Numbers to Hebrews", INK.green, [
+    ["twice-with-the-staff", "KADESH", "Near the end", "struckrock"],
+    ["he-saw-the-land", "NEBO", "The fortieth year", "nebo"],
+    [
+      "on-the-mountain-with-jesus",
+      "THE MOUNTAIN",
+      "Jesus' day",
+      "threeshining",
+    ],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -644,6 +667,7 @@ const PARTS: Record<string, Arc[]> = {
   mary: reached(MARY, 0),
   egypt: reached(EGYPT, 0),
   "the-tablets": reached(THE_TABLETS, 0),
+  moses: reached(MOSES, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

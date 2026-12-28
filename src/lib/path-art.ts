@@ -65,6 +65,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     focus: [0.5, 0.08],
     status: "draft",
   },
+  moses: ["deuteronomy", "hero"], // West, Moses Shown the Promised Land
   egypt: {
     src: "/art/paths/egypt-path.webp",
     alt: "Pale temples and palm trees on an island in the wide Nile, with ruins and a few small figures on the near bank.",

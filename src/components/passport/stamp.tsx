@@ -64,6 +64,84 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M6 57 Q12 54 18 57 T30 57 T42 57 T56 57" />
     </>
   ),
+  // the well in Midian, its rope and jar
+  well: () => (
+    <>
+      <path d="M10 56 V42 M54 56 V42 M6 56 H58 M10 42 a22 6 0 0 1 44 0 a22 6 0 0 1 -44 0 Z" />
+      <path d="M10 49 Q32 58 54 49 M22 53 V47 M42 53 V47 M32 56 V51" />
+      <path d="M16 40 V12 M48 40 V12 M12 12 H52 M32 12 V24" />
+      <path d="M28 24 H36 L38 34 Q32 38 26 34 Z" />
+    </>
+  ),
+  // Moses seated on the hill, a friend holding up each arm
+  raisedarms: () => (
+    <>
+      <path d="M4 58 C16 50 48 50 60 58" />
+      <circle cx="32" cy="19" r="4.5" />
+      <path d="M26 50 L28 27 H36 L38 50 Z M28 28 L18 14 M36 28 L46 14" />
+      <circle cx="13" cy="27" r="3.5" />
+      <path d="M9 52 L11 33 H16 L18 52 M15 33 L20 18" />
+      <circle cx="51" cy="27" r="3.5" />
+      <path d="M46 52 L48 33 H53 L55 52 M49 33 L44 18" />
+      <path d="M46 14 L50 5" />
+    </>
+  ),
+  // the open book, one line of it blotted
+  blottedbook: () => (
+    <>
+      <path d="M32 18 C26 12 14 12 6 15 V51 C14 48 26 48 32 54 C38 48 50 48 58 51 V15 C50 12 38 12 32 18 Z M32 18 V54" />
+      <path d="M12 23 Q19 21 26 24 M12 30 Q19 28 26 31 M12 37 Q19 35 26 38 M12 44 Q19 42 26 45" />
+      <path d="M38 24 Q45 21 52 23 M38 45 Q45 42 52 44" />
+      <path d="M39 34 C38 29 44 30 46 29 C51 28 53 32 50 34 C53 38 47 39 45 38 C41 40 38 38 39 34 Z M42 34 H49" />
+    </>
+  ),
+  // the cleft in the rock, and glory going by
+  cleft: () => (
+    <>
+      <path d="M5 57 L9 36 L15 30 L17 17 L27 9 L31 22 L28 34 L31 57 M37 57 L35 40 L38 30 L36 18 L44 13 L50 27 L56 34 L60 57 Z M5 57 H37" />
+      <circle cx="33.5" cy="44" r="2" />
+      <path d="M12 44 L18 40 M46 40 L52 46 M20 24 L25 28" />
+      <path d="M34 4 V9 M44 5 L42 9 M53 10 L49 14 M58 19 L53 21" />
+    </>
+  ),
+  // the tent of meeting, the pillar of cloud at its door
+  tentcloud: () => (
+    <>
+      <path d="M3 57 H61 M5 57 L20 28 L35 57 M20 28 V22 M20 36 L14 57 M20 36 L26 57" />
+      <path d="M43 57 C38 53 41 48 40 44 C36 40 39 35 40 32 C34 29 35 21 40 20 C39 12 47 8 51 13 C58 11 61 19 57 23 C61 28 58 33 55 34 C58 39 55 44 55 48 C57 52 55 56 52 57" />
+      <path d="M45 22 q3 -3 6 0 M45 33 q3 -3 6 0 M45 44 q3 -3 6 0" />
+    </>
+  ),
+  // the rock at Kadesh, struck twice
+  struckrock: () => (
+    <>
+      <path d="M8 56 L12 38 L20 32 L24 20 L36 17 L44 28 L52 34 L56 56" />
+      <path d="M31 33 C28 40 34 44 30 50 C28 54 24 56 20 58 M36 33 C34 40 40 44 37 50 C37 54 41 56 45 58" />
+      <path d="M31 33 L34 29 L36 33 M4 58 H14 M50 58 H60" />
+      <path d="M58 6 L38 25 M27 10 L30 14 M35 7 V12 M20 15 L24 17" />
+    </>
+  ),
+  // the summit of Nebo, a staff set down, the land beyond
+  nebo: () => (
+    <>
+      <path d="M4 57 L16 38 L24 31 L34 31 L42 42 L48 57" />
+      <path d="M29 31 V14 C29 8 37 8 37 13 C37 16 33 16 33 13" />
+      <path d="M42 33 L47 25 L51 30 L56 22 L61 31 M44 38 H61" />
+      <path d="M46 43 q3.5 -3 7 0 t7 0 M48 48 q3 -3 6 0 t6 0 M4 57 H60" />
+    </>
+  ),
+  // three on the mountain, the middle one shining
+  threeshining: () => (
+    <>
+      <path d="M4 58 L18 44 H46 L60 58" />
+      <circle cx="32" cy="18" r="4" />
+      <path d="M27 44 L29 25 H35 L37 44" />
+      <circle cx="18" cy="24" r="3.2" />
+      <path d="M13.5 44 L15.5 30 H20.5 L22.5 44 M46 24 m-3.2 0 a3.2 3.2 0 1 0 6.4 0 a3.2 3.2 0 1 0 -6.4 0" />
+      <path d="M41.5 44 L43.5 30 H48.5 L50.5 44" />
+      <path d="M32 9 V4 M25 12 L21 7 M39 12 L43 7 M24 18 H20 M40 18 H44" />
+    </>
+  ),
   // the first tablets, in pieces at the foot of the mountain
   brokentablets: () => (
     <>

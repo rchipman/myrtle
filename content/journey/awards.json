@@ -3379,6 +3379,26 @@
     "status": "draft"
   },
   {
+    "id": "path-moses",
+    "title": "As a friend",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "moses"
+    },
+    "summary": "You followed Moses from the basket to the mountain.",
+    "meaning": [
+      "Moses asked God to send someone else. God sent him, and he spent the rest of his life going between God and the people.",
+      "He pleaded, he complained and he lost his temper. God spoke with him the way you talk to a friend."
+    ],
+    "quote": {
+      "ref": "Exod 33:11",
+      "translation": "BSB",
+      "text": "Thus the LORD would speak to Moses face to face, as a man speaks to his friend."
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

@@ -1,0 +1,732 @@
+{
+  "id": "moses",
+  "title": "Moses: the man who said, send someone else",
+  "summary": "A frightened, tired, stubborn man who argued with God, mostly for other people.",
+  "kind": "entity",
+  "follows": "person",
+  "structure": {
+    "name": "The man who argued with God",
+    "why": "Moses tells God to send someone else, and God sends him anyway. He gets tired, he loses his temper, and he pleads for people who complain about him. He sees the land and never enters it. As you go, listen for what he says to God."
+  },
+  "lesson": "Moses asked God to send someone else, and God sent him, with his brother to speak for him. He kept arguing with God, but now it was mostly for other people. At Kadesh he struck the rock, God said he had not trusted him, and he lost the land. He asked God for someone to lead after him, and laid his hands on Joshua. Then he climbed a mountain to look at what he would not have. Deuteronomy remembers him as a prophet “whom the LORD knew face to face.”",
+  "scene": "scene-door-paths",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "a-basket-and-a-well",
+      "title": "A basket and a well",
+      "era": "exodus",
+      "when": "Before the exodus",
+      "recap": "A Hebrew mother hides her baby in a basket by the Nile, and Pharaoh's daughter raises him. Grown up, Moses sees an Egyptian beating a Hebrew. He looks “this way and that,” kills the man and hides him in the sand. The next day a Hebrew asks him, “Who made you ruler and judge over us?” Moses is afraid, and Pharaoh wants him dead. He runs to Midian and sits down by a well. When shepherds drive seven sisters away from it, he gets up and helps them.",
+      "world": "Exodus tells about the killing without saying whether it was right, and readers differ. In the Midrash, the rabbis' teaching on the Bible, one rabbi says Moses looked for anyone else who would act, and there was no one. In another telling he asks the angels first, and they agree the man deserves to die. Augustine, an early Christian bishop, called it wrong, because Moses had no right to kill him. In Acts, Stephen says Moses thought his own people would see that God was rescuing them through him.",
+      "ideas": ["drawn-from-the-water"],
+      "seeIt": {
+        "place": "midian",
+        "ref": "Exod 2:15",
+        "caption": "Midian, where Moses ran from Pharaoh and sat down by a well."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "moses"
+      },
+      "quizzes": ["drawn-from-the-water-quiz"],
+      "reflect": "Moses steps in when he sees people being wronged, and once he kills a man. How do you decide how far to go to help?",
+      "bridge": {
+        "after": "Moses marries Zipporah, one of the seven sisters, and keeps her father's sheep. Back in Egypt, Israel is still enslaved and crying out."
+      },
+      "stamp": {
+        "place": "MIDIAN"
+      },
+      "claims": [
+        {
+          "text": "Moses is hidden in a basket and raised by Pharaoh's daughter; he kills an Egyptian, is challenged by a Hebrew and flees to Midian.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:1-15"],
+          "section": "recap"
+        },
+        {
+          "text": "At the well Moses helps the seven daughters of the priest of Midian against the shepherds.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:15-17"],
+          "section": "recap"
+        },
+        {
+          "text": "In Shemot Rabbah, Rabbi Yehuda says there was no man who would act on God's behalf; in another telling Moses consults the angels, who agree the Egyptian deserves death.",
+          "certainty": "tradition",
+          "sources": ["shemot-rabbah-1-29"],
+          "section": "world"
+        },
+        {
+          "text": "Augustine says it was wrong for Moses, who had no legal authority, to kill the Egyptian, even though the man was the aggressor.",
+          "certainty": "tradition",
+          "sources": ["augustine-against-faustus-22"],
+          "section": "world"
+        },
+        {
+          "text": "Stephen says Moses assumed his own people would understand that God was using him to deliver them, but they did not.",
+          "certainty": "scripture",
+          "refs": ["Acts 7:23-25"],
+          "section": "world"
+        },
+        {
+          "text": "Moses fled to Midian and sat down beside a well.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:15"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses marries Zipporah and tends Jethro's flock; the Israelites cry out in their slavery.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:21-25", "Exod 3:1"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/slaves-in-egypt.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Pharaoh's daughter and her maids lifting a baby in a basket from the reeds, while his sister watches.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "send-someone-else",
+      "title": "Please send someone else",
+      "era": "exodus",
+      "when": "At the burning bush",
+      "recap": "God calls Moses by name from a burning bush, and Moses says, “Here I am.” Then he hears the job: go to Pharaoh and bring Israel out. Now he has one worry after another. “Who am I?” What if they ask God's name? What if they don't believe him? He is “slow of speech and tongue.” God answers each one. At last Moses just says, “Please, Lord, send someone else.” God is angry. He says Moses' brother Aaron can do the talking, but Moses still has to go.",
+      "world": "Why did Moses hold back so long? Rashi, a medieval Jewish teacher in France, passes on an old answer. God spent seven days at the bush trying to persuade him, Rashi says, and Moses kept refusing because he didn't want to be raised above Aaron, his older brother. His last answer is also less clear in Hebrew than in English. It is close to “send by the hand of whomever You will send.” One older Christian commentary hears a yes in it, but an unwilling one.",
+      "ideas": ["burning-bush"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 3:1",
+        "caption": "Horeb, the mountain of God, where Moses had taken the sheep."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "aaron"
+      },
+      "quizzes": ["burning-bush-quiz"],
+      "reflect": "Moses had a reason for every no. What are you putting off, and what reason do you give?",
+      "bridge": {
+        "before": "Moses ran from Egypt to save his life. Now God wants to send him back.",
+        "after": "Moses goes, and at first things get worse. “Is this why You sent me?” he asks God. But Israel does walk out of Egypt, and now all these people are his to lead."
+      },
+      "stamp": {
+        "place": "HOREB"
+      },
+      "claims": [
+        {
+          "text": "God calls Moses from the bush and sends him to Pharaoh; Moses objects again and again, and God answers.",
+          "certainty": "scripture",
+          "refs": ["Exod 3:4-14", "Exod 4:1-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Moses asks God to send someone else; God is angry and appoints Aaron to speak for him.",
+          "certainty": "scripture",
+          "refs": ["Exod 4:13-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Rashi says God tried to persuade Moses for seven days, and that Moses was unwilling to be placed above his older brother Aaron.",
+          "certainty": "tradition",
+          "sources": ["rashi-exodus-4-10"],
+          "section": "world"
+        },
+        {
+          "text": "The Hebrew of Exodus 4:13 is literally “send by the hand of whom You will send”; the Cambridge Bible reads it as an unwilling and unclear assent.",
+          "certainty": "speculative",
+          "sources": ["cambridge-exodus-4"],
+          "section": "world"
+        },
+        {
+          "text": "Moses led the flock to Horeb, the mountain of God.",
+          "certainty": "scripture",
+          "refs": ["Exod 3:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses fled when Pharaoh tried to kill him.",
+          "certainty": "scripture",
+          "refs": ["Exod 2:15"],
+          "section": "bridge"
+        },
+        {
+          "text": "After Pharaoh makes the work harder, Moses asks God why He sent him; later Israel leaves Egypt.",
+          "certainty": "scripture",
+          "refs": ["Exod 5:22", "Exod 12:51"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/the-burning-bush-v2.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Moses kneeling barefoot and shielding his eyes from a burning bush, his sandals beside him.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "arms-held-up",
+      "title": "You will wear yourself out",
+      "era": "exodus",
+      "when": "On the way to Sinai",
+      "recap": "Israel is attacked at Rephidim. Moses stands on a hill with his staff. While his hands are up, Israel wins; when he lowers them, Israel loses. His arms get heavy, so Aaron and Hur sit him on a stone and hold them up until sunset. Then his father-in-law Jethro comes to visit. He watches Moses judge the people's cases alone from morning until evening. “What you are doing is not good,” he says. Share the work. This time Moses doesn't argue. He does it.",
+      "world": "What did raised hands have to do with a battle? The Mishnah, an early collection of Jewish law and teaching, asks the same thing. Did the hands of Moses make war? Its answer is that Israel won as long as they looked up and gave their hearts to their Father in heaven. An older Christian commentary sees two things in the raised hands: hard effort, and a call to God for help.",
+      "ideas": ["jethros-advice"],
+      "seeIt": {
+        "place": "rephidim",
+        "ref": "Exod 17:8",
+        "caption": "Rephidim, where Aaron and Hur held up Moses' hands."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jethro"
+      },
+      "quizzes": ["jethros-advice-quiz"],
+      "reflect": "Who holds your arms up when they get heavy? Who might need you to do it for them?",
+      "bridge": {
+        "before": "Moses said he was the wrong man, and God promised to be with him. Now there is a battle to win, and people crowd around him with their disputes all day long.",
+        "after": "Moses has people to share the work now. But he goes up Mount Sinai into the cloud and stays forty days, and the people below get tired of waiting."
+      },
+      "stamp": {
+        "place": "REPHIDIM"
+      },
+      "claims": [
+        {
+          "text": "Israel wins while Moses' hands are raised; Aaron and Hur hold them up until sunset.",
+          "certainty": "scripture",
+          "refs": ["Exod 17:8-13"],
+          "section": "recap"
+        },
+        {
+          "text": "Jethro tells Moses that judging alone is not good, and Moses does everything he says.",
+          "certainty": "scripture",
+          "refs": ["Exod 18:13-24"],
+          "section": "recap"
+        },
+        {
+          "text": "The Mishnah asks whether Moses' hands made war, and answers that Israel prevailed when they looked up and submitted their hearts to their Father in heaven.",
+          "certainty": "tradition",
+          "sources": ["mishnah-rosh-hashanah-3-8"],
+          "section": "world"
+        },
+        {
+          "text": "The Cambridge Bible reads the raised hands as a sign of energy and of appeal to God for help.",
+          "certainty": "speculative",
+          "sources": ["cambridge-exodus-17"],
+          "section": "world"
+        },
+        {
+          "text": "Aaron and Hur held up Moses' hands at Rephidim.",
+          "certainty": "scripture",
+          "refs": ["Exod 17:8-12"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God promises to be with Moses; the people stand around him from morning until evening.",
+          "certainty": "scripture",
+          "refs": ["Exod 3:12", "Exod 18:13"],
+          "section": "bridge"
+        },
+        {
+          "text": "Moses is on the mountain forty days, and the people see that he is slow to come down.",
+          "certainty": "scripture",
+          "refs": ["Exod 24:18", "Exod 32:1"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "blot-me-out",
+      "title": "Blot me out",
+      "era": "exodus",
+      "when": "The day of the calf",
+      "recap": "On the mountain, God tells Moses that Israel has made a calf to worship. “Now leave Me alone,” God says. He will destroy them and make Moses into a great nation instead. Moses doesn't leave him alone. He pleads for Israel, and God relents. Back in camp Moses is furious, and about three thousand people die by the sword on his order, given in God's name. The next day he asks God to forgive the rest. “But if not, please blot me out of the book that You have written.”",
+      "world": "“Leave Me alone” is a strange thing for God to say. Who could stop him? In the Talmud, a rabbi says Moses heard an opening in it. If God asks me to let him be, Moses thinks, this must depend on me. So he stands and prays. Another rabbi says Moses held on to God the way a man grabs a friend by his clothes, and would not let go until God forgave them. No one could say such a thing, he adds, if the verse hadn't said it first.",
+      "ideas": ["golden-calf"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 32:30-32",
+        "caption": "Mount Sinai, which Moses climbed again to plead for Israel."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "mount-sinai"
+      },
+      "quizzes": ["golden-calf-quiz"],
+      "reflect": "God offered to start again with Moses alone, and he said no. Who would you plead for like that?",
+      "bridge": {
+        "before": "At the bush, Moses asked God to send someone else. Now God offers to start over with Moses, and destroy everyone else.",
+        "after": "God won't blot Moses out. He tells him to lead the people on, but says he will not go with them himself."
+      },
+      "stamp": {
+        "place": "SINAI"
+      },
+      "claims": [
+        {
+          "text": "God tells Moses to leave Him alone so that He can destroy Israel and make Moses a great nation; Moses pleads, and the LORD relents.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:7-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Moses is angry, and at his word, given in the LORD's name, the Levites kill about three thousand.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:19", "Exod 32:26-28"],
+          "section": "recap"
+        },
+        {
+          "text": "The next day Moses asks God to forgive Israel or blot him out of His book.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:30-32"],
+          "section": "recap"
+        },
+        {
+          "text": "In the Talmud, Moses reasons from “leave Me be” that the matter depends on him; Rabbi Abbahu says he held on to God as a man holds a friend by his garment.",
+          "certainty": "tradition",
+          "sources": ["talmud-berakhot-32a"],
+          "section": "world"
+        },
+        {
+          "text": "Moses went back up to the LORD to seek atonement for the people.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:30-32"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses asked God to send someone else; God offers to make him into a great nation.",
+          "certainty": "scripture",
+          "refs": ["Exod 4:13", "Exod 32:10"],
+          "section": "bridge"
+        },
+        {
+          "text": "God refuses to blot Moses out, sends him on, and says He will not go with the people.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:33-34", "Exod 33:3"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/a-tent-and-a-calf.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Moses standing on the mountain path, looking down at people dancing round a golden calf.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "show-me-your-glory",
+      "title": "Show me Your glory",
+      "era": "exodus",
+      "when": "After the calf",
+      "recap": "Moses doesn't want the land without God. “If Your Presence does not go with us,” he says, “do not lead us up from here.” God agrees to go. So Moses asks for more: “Please show me Your glory.” No one can see God's face and live, God tells him. But he will put Moses in a cleft of the rock, cover him with his hand as he passes, and let him see his back. When Moses comes down again his face is shining, and he doesn't know it.",
+      "world": "What did Moses see? In the Talmud, one rabbi pictures God wearing tefillin, the small leather boxes with Bible verses that many Jews tie on for prayer. Moses, he says, was shown the knot at the back of the head. An older Christian commentary speaks of an afterglow, the light left behind once God had passed. Exodus itself doesn't describe it. It tells us what Moses heard: “The LORD, the LORD God, is compassionate and gracious.”",
+      "ideas": ["goodness-passes-by"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 33:21-22",
+        "caption": "Mount Sinai, where God said he would hide Moses in a cleft of the rock."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "grace"
+      },
+      "quizzes": ["goodness-passes-by-quiz"],
+      "reflect": "Moses had already talked with God for weeks, and he still asked to see more. What would you ask God to show you?",
+      "bridge": {
+        "before": "God has offered to send an angel ahead of them instead. Moses wants more than an angel.",
+        "after": "Israel breaks camp and heads for the land, and the people start to complain. “I cannot carry all these people by myself,” Moses tells God."
+      },
+      "stamp": {
+        "place": "THE CLEFT"
+      },
+      "claims": [
+        {
+          "text": "Moses asks for God's Presence and to see His glory; God will shelter him in a cleft and let him see His back.",
+          "certainty": "scripture",
+          "refs": ["Exod 33:12-23"],
+          "section": "recap"
+        },
+        {
+          "text": "Moses comes down from Sinai unaware that his face is radiant.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:29"],
+          "section": "recap"
+        },
+        {
+          "text": "In the Talmud, Rabbi Shimon Hasida says God showed Moses the knot of the tefillin on the back of His head.",
+          "certainty": "tradition",
+          "sources": ["talmud-berakhot-7a"],
+          "section": "world"
+        },
+        {
+          "text": "Tefillin are small leather boxes holding Torah verses, worn by many Jews at weekday morning prayer.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-tefillin"],
+          "section": "world"
+        },
+        {
+          "text": "The Cambridge Bible describes God's back as only the afterglow left behind Him.",
+          "certainty": "speculative",
+          "sources": ["cambridge-exodus-33"],
+          "section": "world"
+        },
+        {
+          "text": "The LORD passes by and proclaims Himself compassionate and gracious.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:5-7"],
+          "section": "world"
+        },
+        {
+          "text": "God says He will put Moses in a cleft of the rock.",
+          "certainty": "scripture",
+          "refs": ["Exod 33:21-22"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God offers to send an angel ahead of Israel but says He will not go with them.",
+          "certainty": "scripture",
+          "refs": ["Exod 33:2-3"],
+          "section": "bridge"
+        },
+        {
+          "text": "Israel leaves Sinai, the people complain, and Moses says he cannot carry them alone.",
+          "certainty": "scripture",
+          "refs": ["Num 10:11-13", "Num 11:1-14"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "his-sister-and-brother",
+      "title": "His own sister and brother",
+      "era": "exodus",
+      "when": "Soon after Sinai",
+      "recap": "Miriam and Aaron criticize Moses because of his Cushite wife. Then comes another complaint: “Does the LORD speak only through Moses?” No answer from Moses is recorded, only that he was very humble. God answers for him. Prophets get visions and dreams, but with Moses, God says, “I speak with him face to face.” When the cloud lifts, Miriam's skin is white with disease. Aaron begs Moses, and Moses cries out, “O God, please heal her!” She spends seven days outside the camp, and the people wait for her.",
+      "world": "Who was this wife? Cush was usually the land south of Egypt, so some readers think Moses had married a woman from there. Others, Rashi among them, say she is Zipporah, the woman he met at the well. Rashi takes “Cushite” as praise for her beauty. Others point to a place in Arabia with a similar name. Numbers doesn't settle it. It doesn't say why they minded, either, and when God speaks, he speaks only about Moses.",
+      "ideas": ["face-to-face"],
+      "seeIt": {
+        "place": "hazeroth",
+        "ref": "Num 12:15-16",
+        "caption": "Hazeroth, which the people did not leave until Miriam was back."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "miriam"
+      },
+      "quizzes": ["face-to-face-quiz"],
+      "reflect": "Moses prayed for the sister who had just spoken against him. Who would be hard for you to pray for?",
+      "bridge": {
+        "before": "God gives Moses seventy elders to share the load. There is trouble over food, and then trouble from inside his own family.",
+        "after": "Israel comes to the edge of the land, sends in spies, and loses its nerve. God says the adults who left Egypt, all but Caleb and Joshua, will die in the wilderness. The years go by."
+      },
+      "stamp": {
+        "place": "HAZEROTH"
+      },
+      "claims": [
+        {
+          "text": "Miriam and Aaron speak against Moses over his Cushite wife and his standing; the LORD says He speaks with Moses face to face.",
+          "certainty": "scripture",
+          "refs": ["Num 12:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Miriam is struck with a skin disease, Moses prays for her, and the people wait seven days.",
+          "certainty": "scripture",
+          "refs": ["Num 12:9-15"],
+          "section": "recap"
+        },
+        {
+          "text": "Who was Moses' Cushite wife?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-zipporah",
+            "rashi-numbers-12-1",
+            "cambridge-numbers-12"
+          ],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Another wife",
+              "text": "Cush usually means the land south of Egypt, and the verse seems to speak of a recent marriage, so she is a second wife from there.",
+              "sources": ["wikipedia-zipporah", "cambridge-numbers-12"]
+            },
+            {
+              "label": "Zipporah",
+              "text": "She is the Midianite wife Moses already had. Rashi takes “Cushite” as a word for her beauty; others link it to a people or place in Arabia.",
+              "sources": ["rashi-numbers-12-1", "cambridge-numbers-12"]
+            }
+          ]
+        },
+        {
+          "text": "God's answer to Miriam and Aaron speaks only of Moses as a prophet and servant.",
+          "certainty": "scripture",
+          "refs": ["Num 12:6-8"],
+          "section": "world"
+        },
+        {
+          "text": "The people did not set out from Hazeroth until Miriam was brought back in.",
+          "certainty": "scripture",
+          "refs": ["Num 11:35", "Num 12:15-16"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God puts His Spirit on seventy elders to share the burden; then come the quail and a plague.",
+          "certainty": "scripture",
+          "refs": ["Num 11:16-17", "Num 11:24-25", "Num 11:31-34"],
+          "section": "bridge"
+        },
+        {
+          "text": "The people refuse to enter the land, and God says that generation will die in the wilderness.",
+          "certainty": "scripture",
+          "refs": ["Num 14:1-4", "Num 14:29-34"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "twice-with-the-staff",
+      "title": "He struck the rock",
+      "era": "exodus",
+      "when": "Near the end of the forty years",
+      "recap": "At Kadesh, Miriam dies and is buried. There is no water, and the people quarrel with Moses again. God tells him to take the staff and speak to the rock. Moses and Aaron gather everyone. “Listen now, you rebels, must we bring you water out of this rock?” he says, and he hits it twice. Water pours out, and everyone drinks. But God says Moses and Aaron did not trust him, so they won't bring Israel into the land.",
+      "world": "Deuteronomy looks at it from more than one side. Three times Moses tells the people that God was angry with him because of them, once while retelling the story of the spies. But God tells Moses that he and Aaron broke faith at Meribah. Psalm 106 says trouble came to Moses because of the people, and that he spoke rashly. Ramban, a medieval Jewish teacher in Spain, says the people were far from innocent that day. One older Christian commentary says the brothers' sin “is not clearly defined.”",
+      "ideas": ["water-from-the-rock"],
+      "seeIt": {
+        "place": "kadesh",
+        "ref": "Num 20:1",
+        "caption": "Kadesh, where Miriam was buried and Moses struck the rock."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "kadesh"
+      },
+      "quizzes": ["water-from-the-rock-quiz"],
+      "reflect": "At this rock Moses calls his own people rebels. What happens to your words when you're worn out?",
+      "bridge": {
+        "before": "Nearly forty years have passed since Egypt. Most of the people at this rock are the children of the ones who left.",
+        "after": "Moses pleads to cross the Jordan after all. “That is enough,” God answers. Joshua will lead instead, and Moses lays his hands on him."
+      },
+      "stamp": {
+        "place": "KADESH"
+      },
+      "claims": [
+        {
+          "text": "Miriam dies at Kadesh; Moses is told to speak to the rock, but rebukes the people and strikes it twice.",
+          "certainty": "scripture",
+          "refs": ["Num 20:1-11"],
+          "section": "recap"
+        },
+        {
+          "text": "God says Moses and Aaron did not trust Him and will not bring Israel into the land.",
+          "certainty": "scripture",
+          "refs": ["Num 20:12"],
+          "section": "recap"
+        },
+        {
+          "text": "In Deuteronomy Moses says three times that God was angry with him on the people's account.",
+          "certainty": "scripture",
+          "refs": ["Deut 1:34-37", "Deut 3:26", "Deut 4:21"],
+          "section": "world"
+        },
+        {
+          "text": "Psalm 106 says it went badly for Moses because of the people, and that he spoke rashly.",
+          "certainty": "scripture",
+          "refs": ["Ps 106:32-33"],
+          "section": "world"
+        },
+        {
+          "text": "In Deuteronomy 32 God says Moses and Aaron both broke faith with Him at Meribah-kadesh.",
+          "certainty": "scripture",
+          "refs": ["Deut 32:51"],
+          "section": "world"
+        },
+        {
+          "text": "Ramban cites Deuteronomy 1:37 and Psalm 106:32 against the view that the people did no wrong at Meribah.",
+          "certainty": "tradition",
+          "sources": ["ramban-numbers-20-8"],
+          "section": "world"
+        },
+        {
+          "text": "The Cambridge Bible says the sin Moses and Aaron committed “is not clearly defined.”",
+          "certainty": "speculative",
+          "sources": ["cambridge-bible-numbers-20"],
+          "section": "world"
+        },
+        {
+          "text": "Miriam died and was buried at Kadesh.",
+          "certainty": "scripture",
+          "refs": ["Num 20:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The generation that left Egypt was to die over forty years; Aaron's death, just after this, is dated to the fortieth year.",
+          "certainty": "scripture",
+          "refs": ["Num 14:29-34", "Num 20:23-29", "Num 33:38"],
+          "section": "bridge"
+        },
+        {
+          "text": "God refuses Moses' plea to cross and has him commission Joshua, on whom Moses lays his hands.",
+          "certainty": "scripture",
+          "refs": ["Deut 3:23-28", "Num 27:15-23"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "he-saw-the-land",
+      "title": "The view from Nebo",
+      "era": "exodus",
+      "when": "The fortieth year",
+      "recap": "Moses is a hundred and twenty, and his eyes are still good. He climbs Mount Nebo, and God shows him the whole land. “I have let you see it with your own eyes, but you will not cross into it.” Moses dies there in Moab. Deuteronomy says God buried him, and that no one knows where. Israel weeps for thirty days, and then follows Joshua. No prophet since, the book says, has been like Moses, “whom the LORD knew face to face.”",
+      "world": "Later storytellers imagined him fighting it to the end. In one Midrash, Moses hears that he has to die. He draws a small circle on the ground, stands inside it in sackcloth and says he won't move until God changes the sentence. He prays five hundred and fifteen times, a number the rabbis found in the Hebrew letters of the word for “I pleaded.” God had listened every time he prayed for Israel, he thinks, so surely God will listen now. The answer is still no.",
+      "ideas": ["the-view-from-nebo"],
+      "seeIt": {
+        "place": "mount-nebo",
+        "ref": "Deut 34:1",
+        "caption": "Mount Nebo, across the Jordan from Jericho."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joshua"
+      },
+      "quizzes": ["the-view-from-nebo-quiz"],
+      "reflect": "Moses gave his life to something he only saw from far away. What are you helping to build that other people will finish?",
+      "bridge": {
+        "before": "God has told Moses no. He has also told him to climb up and look.",
+        "after": "Deuteronomy ends with Moses outside the land. The Gospels bring him back once, on another mountain."
+      },
+      "stamp": {
+        "place": "NEBO"
+      },
+      "claims": [
+        {
+          "text": "Moses, aged 120, sees the whole land from Nebo and dies in Moab; God buries him, and Israel mourns thirty days.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Israel obeys Joshua; no prophet like Moses has risen since.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:9-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Devarim Rabbah tells how Moses stood in a circle in sackcloth, prayed 515 times to enter the land, and was refused.",
+          "certainty": "tradition",
+          "sources": ["devarim-rabbah-11-10"],
+          "section": "world"
+        },
+        {
+          "text": "Mount Nebo faces Jericho.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God refuses Moses' plea and tells him to go up Pisgah and look.",
+          "certainty": "scripture",
+          "refs": ["Deut 3:26-27"],
+          "section": "bridge"
+        },
+        {
+          "text": "Moses dies in Moab; he appears with Jesus on a high mountain.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:5", "Matt 17:1-3"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/from-the-mountaintop.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of old Moses on a high ridge, leaning on his staff and looking out over the Jordan valley.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "on-the-mountain-with-jesus",
+      "title": "On the mountain with Jesus",
+      "era": "jesus",
+      "when": "Jesus' ministry",
+      "recap": "In Matthew, Jesus takes Peter, James and John up a high mountain, and his face shines like the sun. Moses is there with Elijah, talking with him. Peter wants to put up three shelters, one for each. Then a voice speaks from a bright cloud: “Listen to Him!” When the disciples look up, only Jesus is there. Later the writer of Hebrews sets the two side by side. Moses was faithful in God's house as a servant, the writer says, and Christ is faithful as the Son.",
+      "world": "Hebrews takes its words from the day Miriam and Aaron complained, when God called Moses “faithful in all My house.” It says Jesus is worthy of greater glory, and it says so by honoring Moses first. Jews don't share that belief about Jesus. For them Moses is the greatest of the prophets, and Moshe Rabbenu, “our teacher Moses.” Some Christians have long pointed to Mount Tabor in Galilee as the mountain; others suggest Mount Hermon. For those who picture it at Tabor, Moses reaches the land after all.",
+      "ideas": ["listen-to-him", "today-if-you-hear-his-voice"],
+      "seeIt": {
+        "place": "mount-tabor",
+        "ref": "Matt 17:1",
+        "caption": "Mount Tabor in Galilee, the traditional mountain. Matthew doesn't name it."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "elijah"
+      },
+      "quizzes": ["listen-to-him-quiz", "today-if-you-hear-his-voice-quiz"],
+      "reflect": "Think back to the bush. What might this Moses say to the man who said, “send someone else”?",
+      "bridge": {
+        "before": "Centuries have passed since Nebo. Now three of Jesus' disciples see Moses."
+      },
+      "stamp": {
+        "place": "THE MOUNTAIN"
+      },
+      "claims": [
+        {
+          "text": "Jesus is transfigured before Peter, James and John; Moses and Elijah talk with him, and a voice says to listen to him.",
+          "certainty": "scripture",
+          "refs": ["Matt 17:1-8"],
+          "section": "recap"
+        },
+        {
+          "text": "Hebrews says Moses was faithful as a servant in God's house, and Christ as the Son over it.",
+          "certainty": "scripture",
+          "refs": ["Heb 3:1-6"],
+          "section": "recap"
+        },
+        {
+          "text": "In Numbers God calls Moses faithful in all His house; Hebrews repeats it and calls Jesus worthy of greater glory.",
+          "certainty": "scripture",
+          "refs": ["Num 12:7", "Heb 3:2-3"],
+          "section": "world"
+        },
+        {
+          "text": "Hebrews 3 draws its description of Moses from Numbers 12:7.",
+          "certainty": "consensus",
+          "sources": ["cambridge-hebrews-3"],
+          "section": "world"
+        },
+        {
+          "text": "Jewish tradition holds Moses to be the greatest prophet and calls him Moshe Rabbenu, “our teacher Moses.”",
+          "certainty": "tradition",
+          "sources": ["wikipedia-moses"],
+          "section": "world"
+        },
+        {
+          "text": "The Gospels do not name the mountain; some Christians have identified it with Mount Tabor since the 3rd century, and others suggest Mount Hermon.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-transfiguration-of-jesus"],
+          "section": "world"
+        },
+        {
+          "text": "Mount Tabor is the traditional site of the Transfiguration.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-transfiguration-of-jesus"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses died in Moab; Peter, James and John see him with Jesus.",
+          "certainty": "scripture",
+          "refs": ["Deut 34:5", "Matt 17:1-3"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    }
+  ]
+}

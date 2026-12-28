@@ -131,6 +131,7 @@ export const TONES: Record<string, Tone> = {
   mary: leather(INK.blue), // the blue painters gave her cloak
   egypt: leather(INK.gold), // desert sand, and grain
   "the-tablets": leather(INK.silver), // cut stone
+  moses: leather(INK.red), // the fire in the bush
   // the gold of the award metals, darkened to leather: a royal ochre
   "line-of-david": [
     darker(METAL.gold.ink, 80),
@@ -342,6 +343,22 @@ const EMBLEM: Record<string, ReactNode> = {
       <path d="M0 17 C-14 7 -19 0 -19 -7 C-19 -14 -14 -18 -9 -18 C-5 -18 -2 -16 0 -12 C2 -16 5 -18 9 -18 C14 -18 19 -14 19 -7 C19 0 14 7 0 17 Z" />
       <path d="M0 9 V-3 M0 5 C-5 4 -7 1 -7 -3 C-3 -2 -1 1 0 5 M0 2 C5 1 7 -2 7 -6 C3 -5 1 -2 0 2" />
       <path d="M0 -3 C-3 -5 -3 -8 0 -11 C3 -8 3 -5 0 -3" opacity=".7" />
+    </g>
+  ),
+  // Moses' staff, and the bush burning beside it
+  moses: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-11 21 V-13 C-11 -21 -1 -21 -1 -14 C-1 -10 -6 -10 -6 -13" />
+      <path d="M8 21 V9 M8 15 L2 9 M8 13 L14 7" />
+      <path d="M8 9 C0 9 -2 1 3 -5 C4 -1 6 -2 7 -10 C12 -6 11 -2 13 -4 C18 2 16 9 8 9 Z" />
+      <path d="M8 6 C5 4 6 1 8 -2 C10 1 11 4 8 6" opacity=".7" />
+      <path d="M-17 21 H17" opacity=".7" />
     </g>
   ),
   // the two tablets, one of them cracked across

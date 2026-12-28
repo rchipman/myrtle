@@ -607,6 +607,11 @@ Wanted:
 | Egypt | blessed-be-egypt | none fits; sketch travellers from two directions meeting at an altar beside the Nile (Isa 19:19-23) |
 | The tablets | cut-two-more | none fits; sketch Moses climbing at first light with two blank stone slabs in his arms (Exod 34:4) |
 | The tablets | not-one-stroke | none fits; sketch Jesus seated on a Galilee hillside, teaching a crowd (Matt 5:1-2) |
+| Moses | arms-held-up | none fits; sketch Moses seated on a stone on a hilltop, Aaron and Hur holding up his arms, the battle far below (Exod 17:12) |
+| Moses | show-me-your-glory | none fits; sketch Moses pressed into a cleft of rock as light passes outside (Exod 33:22) |
+| Moses | his-sister-and-brother | none fits; sketch Miriam and Aaron facing Moses at the tent door, the pillar of cloud behind (Num 12:4-5) |
+| Moses | twice-with-the-staff | none fits (in-the-wilderness shows the bronze snake too); sketch an old, angry Moses with his staff raised over the rock (Num 20:11) |
+| Moses | on-the-mountain-with-jesus | none fits; sketch Jesus shining on a mountaintop with Moses and Elijah, three disciples on the ground (Matt 17:2-6) |
 
 ## Key ideas still short of two pictures
 
