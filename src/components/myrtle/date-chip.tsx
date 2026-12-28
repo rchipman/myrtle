@@ -1,8 +1,9 @@
 import { useId, type ReactNode } from "react";
 import { CalendarDays } from "lucide-react";
-import { findDates } from "@/lib/then-now";
+import { findDates, trailingMarks } from "@/lib/then-now";
 import { eventsAround } from "@/lib/world-events";
 import { DateCards } from "./date-cards";
+import { HeldChip, HeldGlyph } from "./mark-glyph";
 
 /**
  * This year, read once when the module loads (at build) rather than during a
@@ -36,11 +37,15 @@ export function DateChip({
         aria-haspopup="dialog"
         className="then-now-chip"
       >
-        {text}
-        <CalendarDays
-          aria-hidden
-          className="then-now-glyph"
-          strokeWidth={1.75}
+        <HeldGlyph
+          text={text}
+          glyph={
+            <CalendarDays
+              aria-hidden
+              className="then-now-glyph"
+              strokeWidth={1.75}
+            />
+          }
         />
         <span className="sr-only"> (date)</span>
       </button>
@@ -66,14 +71,17 @@ export function DatedText({ text }: { text: string }) {
   let at = 0;
   dates.forEach((d, i) => {
     out.push(text.slice(at, d.start));
-    out.push(
+    const chip = (
       <DateChip
         key={i}
         text={text.slice(d.start, d.end)}
         popId={`d${id}-${i}`}
-      />,
+      />
     );
-    at = d.end;
+    // up to the next date, which has marks of its own
+    const [marks] = trailingMarks(text.slice(d.end, dates[i + 1]?.start));
+    out.push(marks ? <HeldChip key={i} chip={chip} tail={marks} /> : chip);
+    at = d.end + marks.length;
   });
   out.push(text.slice(at));
   return out;

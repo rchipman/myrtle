@@ -15,6 +15,15 @@ export const ERAS = [
 export type EraId = (typeof ERAS)[number]["id"];
 
 /**
+ * The era the ribbon lights: on an era's own page (/eras/<era>) that era,
+ * anywhere else the reader's place on the path, or the start.
+ */
+export function ribbonEra(page: string | null, onPath?: string): string {
+  const own = page?.match(/^\/eras\/([^/]+)\/?$/)?.[1];
+  return ERAS.find((e) => e.id === own)?.id ?? onPath ?? ERAS[0].id;
+}
+
+/**
  * Each era's rough span in signed years (BC negative), for setting it beside
  * world history: the Atlas's "Elsewhere in the world" and the Worlds. Broad
  * on purpose. Before the kings the dates are traditional and debated (the

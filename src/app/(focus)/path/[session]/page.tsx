@@ -68,6 +68,7 @@ import {
 } from "@/lib/content/paths";
 import { ideaBackdrop, stopPictures } from "@/lib/content/slide-pictures";
 import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
+import { curl } from "@/lib/curly";
 import { stepLeads, stepReadings } from "@/lib/content/stop-narration";
 import { scriptFor } from "@/lib/content/path-scripts";
 import { CardDeck } from "@/components/myrtle/card-deck";
@@ -468,7 +469,12 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     script ? stepReadings(script[step]) : undefined;
   const whereReadings = readings("where") ?? [];
   // each reading's lead-in, printed on its slide (mock B)
-  const leads = (step: string) => (script ? stepLeads(script[step]) : {});
+  const leads = (step: string): Record<string, string> =>
+    Object.fromEntries(
+      Object.entries(script ? stepLeads(script[step]) : {}).map(
+        ([ref, said]) => [ref, curl(said)],
+      ),
+    );
 
   // Where we are, with a reading the narrator leads into there: a slide for
   // the opening and one for each reading, in the order read (mock B)

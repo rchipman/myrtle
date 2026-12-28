@@ -6,7 +6,7 @@ describe("a stop's stamp card names its stamp truly (step-stamp-label)", () => {
     expect(stampName(false, "moriah", "moriah")).toBe("Next stamp");
   });
   it("says this stop's stamp for a later stop opened first", () => {
-    expect(stampName(false, "moriah", "babel")).toBe("This step's stamp");
+    expect(stampName(false, "moriah", "babel")).toBe("This step’s stamp");
   });
   it("says Stamped once it is got", () => {
     expect(stampName(true, "moriah", "babel")).toBe("Stamped");

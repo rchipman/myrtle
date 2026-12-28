@@ -122,7 +122,8 @@ const usable = (id: string | undefined) => {
 function mentions(text: string, name: string) {
   const bare = name
     .replace(/^the /i, "")
-    .replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    .replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    .replace(/['’]/g, "['’]"); // the stop's text is curled (lib/curly)
   return (text.match(new RegExp(`\\b${bare}\\b`, "gi")) ?? []).length;
 }
 

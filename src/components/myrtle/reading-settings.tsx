@@ -158,7 +158,7 @@ export function ReadQuestionsSwitch() {
   return (
     <Switch
       label="Read the questions"
-      hint="Each question, its choices and the answer's why, read aloud."
+      hint="Each question, its choices and the answer’s why, read aloud."
       checked={on}
       onChange={setReadQuestions}
     />
@@ -480,7 +480,7 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
           />
           <Switch
             label="Captions"
-            hint="The narrator's own words, over the slide while they are said."
+            hint="The narrator’s own words, over the slide while they are said."
             checked={captions}
             onChange={setCaptions}
           />

@@ -468,8 +468,12 @@ export function StopSkeleton({
       }
       bar={<SkSegments steps={STOP_STEPS} />}
       aside={
-        // stop-parts.tsx StopPartsAside, open, under the floating controls
-        <div className="hidden w-64 shrink-0 flex-col border-r border-rule pt-[calc(var(--space-8)+var(--space-1))] mask-b-from-80% lg:flex [html[data-ai-art=off]_&]:pt-0">
+        // stop-parts.tsx StopPartsAside, open; data-stop-list places it and
+        // the controls as on the page (globals.css, Bleeding lead)
+        <div
+          data-stop-list
+          className="hidden w-64 shrink-0 flex-col border-r border-rule mask-b-from-80% lg:flex"
+        >
           <div className="flex shrink-0 items-center gap-1 pt-3 pr-1 pl-5">
             <p className={cn(KICKER, "flex-1")}>In the order it is told</p>
             <span

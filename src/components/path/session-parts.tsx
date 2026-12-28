@@ -493,9 +493,9 @@ export function SessionCards({
         {s
           ? s.questionsLeft === 0
             ? faces.length === 1
-              ? "Collected. It's on your shelf in My Journey."
-              : "All collected. They're on your shelf in My Journey."
-            : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this step's card" : "this step's cards"}. Go through them again whenever you like.`
+              ? "Collected. It’s on your shelf in My Journey."
+              : "All collected. They’re on your shelf in My Journey."
+            : `${capital(count(s.questionsLeft, "question", "questions"))} left to collect ${faces.length === 1 ? "this step’s card" : "this step’s cards"}. Go through them again whenever you like.`
           : "Answer every question about an idea right to collect its card."}
       </p>
       <ul className="mt-(--space-4) grid grid-cols-[repeat(auto-fill,240px)] justify-center gap-x-6 gap-y-8 sm:justify-start">
@@ -736,8 +736,8 @@ function ReflectCards({
   const words =
     has === n
       ? n === 1
-        ? "Collected. It's on your shelf in My Journey."
-        : "All collected. They're on your shelf in My Journey."
+        ? "Collected. It’s on your shelf in My Journey."
+        : "All collected. They’re on your shelf in My Journey."
       : has === 0
         ? n === 1
           ? "Not collected yet. Tap to open it."

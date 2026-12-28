@@ -229,7 +229,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/link.tsx`: `Link`. Myrtle's link, prefetching on intent.
 - `myrtle/loading.tsx`: `Loading`. The one loading line.
 - `myrtle/nav-skeleton.tsx`: `NavSkeleton`, `LinkPending`, `skeletonFor`. The page type's skeleton while a followed link loads.
-- `myrtle/mark-glyph.tsx`: `MarkGlyph`. A marked name's glyph.
+- `myrtle/mark-glyph.tsx`: `MarkGlyph`, `HeldGlyph`, `HeldChip`. A marked name's glyph, held to its last word, and a chip held to the comma or full stop after it.
 - `myrtle/mention-button.tsx`: `MentionEntries`, `MentionButton`. A name in the reader's prose that opens its panel entry.
 - `myrtle/map-copy.tsx`: `MapCopy`. One mounted copy of a place map drawn once on the server, with its own mask id.
 - `myrtle/mention-cards.tsx`: `MentionCards`. A name's hover card and sheet, drawn in the browser from its view.

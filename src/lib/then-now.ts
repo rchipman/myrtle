@@ -534,3 +534,14 @@ export function withPossessives(list: readonly Segment[]): Segment[] {
   }
   return out;
 }
+
+/**
+ * The marks a chip keeps on its line, off the front of the text after it, and
+ * the rest: ", to work it" is "," and " to work it"
+ * (design-review-rule-breaks). A chip ends in a glyph, a picture to the
+ * browser, so the line may otherwise break between the two.
+ */
+export function trailingMarks(after: string): [string, string] {
+  const marks = after.match(/^[,.;:!?…)\]’”'"—–-]+/)?.[0] ?? "";
+  return [marks, after.slice(marks.length)];
+}

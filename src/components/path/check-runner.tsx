@@ -294,7 +294,7 @@ function Reinforce({ turn, checkpoint }: { turn: Turn; checkpoint: boolean }) {
       {!checkpoint && (
         <p className="text-sm text-ink-muted">
           {turn.again
-            ? "Hold on to that one. It'll come round again in a later review."
+            ? "Hold on to that one. It’ll come round again in a later review."
             : "Hold on to that. It comes back once more before this step ends."}
         </p>
       )}

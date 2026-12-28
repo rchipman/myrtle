@@ -92,7 +92,7 @@ export function ReturnCard({ onClose }: { onClose: () => void }) {
         className={`${PANEL_FLOATING} pointer-events-auto flex max-w-full items-center gap-3 p-3 pl-4 font-ui`}
       >
         <p className="type-ui-caption text-ink-muted max-sm:hidden">
-          That&apos;s the chapter.
+          That’s the chapter.
         </p>
         <ReturnButton variant="primary" className="min-w-0" />
         <button

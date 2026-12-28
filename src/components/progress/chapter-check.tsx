@@ -9,7 +9,12 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Button } from "@/components/myrtle/button";
 import { useProgress } from "@/lib/progress/hooks";
-import { latestRight, quizScore, readerMode } from "@/lib/progress/rules";
+import {
+  chaptersRead,
+  latestRight,
+  quizScore,
+  readerMode,
+} from "@/lib/progress/rules";
 import { OPEN_CHECK } from "@/lib/chapter-finish";
 import { useReaderName } from "@/lib/prefs";
 import { QuestionCard, Quiz, type QuizView } from "./quiz";
@@ -17,15 +22,20 @@ import { QuestionCard, Quiz, type QuizView } from "./quiz";
 export function ChapterCheck({
   quiz,
   title,
+  book,
+  chapter,
 }: {
   quiz: QuizView;
   /** The chapter: "Genesis 12". */
   title: string;
+  /** The book's slug and the chapter, as its read mark names them. */
+  book: string;
+  chapter: number;
 }) {
   const progress = useProgress();
   const name = useReaderName();
   // "OK, Rob, let's see what you learned." Only before the questions, never on an answer.
-  const hello = name ? `OK, ${name}, let's see what you learned. ` : "";
+  const hello = name ? `OK, ${name}, let’s see what you learned. ` : "";
   const box = useRef<HTMLElement>(null);
   /** The questions in the order asked, fixed when the reader starts. */
   const [order, setOrder] = useState<string[] | null>(null);
@@ -63,7 +73,7 @@ export function ChapterCheck({
         <Quiz
           quiz={quiz}
           title={`Check ${title}`}
-          intro={`${hello}A few questions on what you've just read. Get them all right to pass the chapter.`}
+          intro={`${hello}A few questions on what you’ve just read. Get them all right to pass the chapter.`}
           headingId="chapter-check"
         />
       </div>
@@ -75,6 +85,8 @@ export function ChapterCheck({
   const answered = id !== undefined && id in results;
   const asked = Object.keys(results).length;
   const right = Object.values(results).filter(Boolean).length;
+  // the card's one filled pill is Mark read until the chapter is read, then this
+  const marked = progress && chaptersRead(progress).get(book)?.has(chapter);
   const allRight = stored && stored.correct === stored.total;
 
   return (
@@ -98,10 +110,14 @@ export function ChapterCheck({
         <>
           <p className="mt-1 text-[0.9375rem] text-ink-muted">
             {allRight
-              ? `You've answered all ${total} questions on ${title} right. Try them again any time.`
+              ? `You’ve answered all ${total} questions on ${title} right. Try them again any time.`
               : `${hello}${total} questions on ${title}, one at a time. Stop whenever you like.`}
           </p>
-          <Button className="mt-4" onClick={start}>
+          <Button
+            variant={marked ? "primary" : "secondary"}
+            className="mt-4"
+            onClick={start}
+          >
             {allRight ? "Ask me again" : "Try a question"}
           </Button>
         </>

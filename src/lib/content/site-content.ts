@@ -3,6 +3,7 @@
  * per request (React `cache`), and applies the draft rule (`isVisible`: drafts show while
  * SHOW_DRAFTS is on).
  */
+import { curl } from "@/lib/curly";
 import { markOfSheet } from "@/lib/marks";
 import { sheetTypeOf } from "@/lib/one-sheet";
 import { hoverFacts } from "./one-sheet-view";
@@ -761,10 +762,10 @@ export function quizView(quiz: IdeaQuiz): QuizView {
     ...(quiz.idea ? { idea: quiz.idea } : {}),
     questions: quiz.questions.map((q) => ({
       id: q.id,
-      prompt: q.prompt,
-      choices: q.choices,
+      prompt: curl(q.prompt),
+      choices: q.choices.map(curl),
       answer: q.answer,
-      explanation: q.explanation,
+      explanation: curl(q.explanation),
       refLabel: !q.ref ? "" : isValidRef(q.ref) ? formatRef(q.ref) : q.ref,
       ...(q.page ? { page: q.page } : {}),
     })),

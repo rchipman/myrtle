@@ -59,7 +59,7 @@ export type ChapterDoneProps = {
    * then earned by the chapter questions and the book test (chapters.ts).
    */
   test?: ChapterQuizRef[];
-  /** The book's sketch, faint behind the card; gone with AI art off. */
+  /** The book's sketch, a band across the top of the card; gone with AI art off. */
   sketch?: string;
   /** The chapter's questions, in the same card (Rob, 2026-12-10: "lets combine these cards"). */
   children?: ReactNode;
@@ -112,7 +112,9 @@ export function ChapterDone({
     arc && arcDone && (p.chapter === arc.to || !wroteUnder(notes, arcKey));
 
   return (
-    <section aria-label={`Reading ${p.name}`} className="mt-14">
+    // over the reader's fixed landscape (reading-scene.tsx, z 5), which is
+    // drawn above the text and would wash the cards' words out
+    <section aria-label={`Reading ${p.name}`} className="relative z-[6] mt-14">
       {/* the end of the text, then one card for where the reader stands
           (Rob, 2026-12-08: "that whole bottom section ... looks just tacked
           on") */}
@@ -123,22 +125,20 @@ export function ChapterDone({
         </svg>
         <span className="h-px flex-1 bg-rule" />
       </div>
-      {/* one card, over the book's sketch like the book test on its overview
-          page (Rob, 2026-12-10) */}
-      <div
-        className={cn(CARD, "relative isolate mt-8 overflow-hidden font-ui")}
-      >
+      {/* one card, the book's sketch a wordless band across its top: text
+          never sits on a painting (RULES.md; design-review-rule-breaks) */}
+      <div className={cn(CARD, "mt-8 overflow-hidden font-ui")}>
         {sketch && (
           <div
             aria-hidden
-            className="absolute inset-0 -z-10 opacity-45 mask-l-from-20% mask-l-to-75% max-md:mask-t-from-10% max-md:mask-l-from-0% dark:opacity-15 [html[data-ai-art=off]_&]:hidden"
+            data-ai-art-hide
+            className="relative -mx-(--space-5) -mt-(--space-5) mb-(--space-4) h-34 mask-b-from-60% md:h-48 dark:opacity-50"
           >
-            {/* the card is as wide as the reading column; on a phone the crop is a little wider than the screen */}
             <Image
               src={sketch}
               alt=""
               fill
-              sizes="(min-width: 48rem) 48rem, max(100vw, 30rem)"
+              sizes="(min-width: 48rem) 48rem, 100vw"
               className="object-cover object-[center_40%]"
             />
           </div>

@@ -67,7 +67,9 @@ export function ChartLocator({
               : { left: `calc(${left}% - 8px)`, top: `${top}%` }
           }
         >
-          <span className="atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink bg-ink" />
+          {/* open, as the Atlas's pins are: on a filled dot the dashed and
+              dotted rings can't be told from the solid one */}
+          <span className="atlas-dot block size-4 shrink-0 rounded-full border-2 border-ink bg-page" />
           <span className="rounded-sm bg-page/85 px-1 font-ui text-xs leading-5 font-semibold whitespace-nowrap text-ink">
             {place.name}
           </span>

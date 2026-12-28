@@ -16,6 +16,7 @@ import {
 import { CertaintyBadge } from "./certainty-badge";
 import { ChipHoverCard } from "./chip-hover-card";
 import { HoverFacts } from "./hover-facts";
+import { HeldGlyph } from "./mark-glyph";
 import type { HoverFact } from "@/lib/content/one-sheet-view";
 import type { Certainty, ThenNow } from "@/lib/content/schema";
 import {
@@ -133,8 +134,12 @@ export function ThenNowChip({
         data-then-now={view.id}
         className="then-now-chip"
       >
-        {text}
-        <Icon aria-hidden className="then-now-glyph" strokeWidth={1.75} />
+        <HeldGlyph
+          text={text}
+          glyph={
+            <Icon aria-hidden className="then-now-glyph" strokeWidth={1.75} />
+          }
+        />
         <span className="sr-only"> (Then and Now)</span>
       </button>
       <ChipHoverCard popId={popId}>{card()}</ChipHoverCard>

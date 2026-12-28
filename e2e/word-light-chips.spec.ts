@@ -43,3 +43,41 @@ test("the word light lands on a name's chip, 390", async ({ page }) => {
   const chip = page.locator("button.mention-chip:visible").first();
   await expect(chip).toHaveCSS("appearance", "none");
 });
+
+/**
+ * The page curls the apostrophes its narration has straight
+ * (design-review-rule-breaks, lib/curly): the first stop's opening shows
+ * "God\u2019s", and it is lit when "God's" is said.
+ */
+test("the word light lands on a word with a curly apostrophe", async ({
+  page,
+}) => {
+  test.setTimeout(150_000);
+  await page.addInitScript(() => {
+    const w = window as unknown as { __lit: string[] };
+    w.__lit = [];
+    const rects = Range.prototype.getClientRects;
+    Range.prototype.getClientRects = function () {
+      const el = this.startContainer.parentElement;
+      if (el?.closest('[data-said="opening"]')) w.__lit.push(this.toString());
+      return rects.call(this);
+    };
+  });
+  await page.goto("/path/in-the-beginning");
+  await page.addStyleTag({
+    content: "nextjs-portal { display: none !important; }",
+  });
+  await expect(page.locator('[data-said="opening"]')).not.toContainText("'");
+  await page.getByRole("button", { name: /^Play/ }).first().click();
+  await expect
+    .poll(
+      () =>
+        page.evaluate(() =>
+          (window as unknown as { __lit: string[] }).__lit.includes(
+            "God\u2019s",
+          ),
+        ),
+      { timeout: 100_000 },
+    )
+    .toBe(true);
+});

@@ -26,7 +26,7 @@ export const placeName = (s: string) =>
  * finishing the stop, gilt once its questions are answered. */
 export function stampName(got: boolean, id: string, firstOpen?: string) {
   if (got) return "Stamped";
-  return id === firstOpen ? "Next stamp" : "This step's stamp";
+  return id === firstOpen ? "Next stamp" : "This step’s stamp";
 }
 
 /** The path's passport pages as the reader has them, and their stamp count. */

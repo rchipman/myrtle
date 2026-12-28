@@ -295,7 +295,7 @@ function Result({
         tabIndex={-1}
         className="mt-1 type-headline-l outline-none"
       >
-        {passed ? "Test passed" : "Let's go over these once more"}
+        {passed ? "Test passed" : "Let’s go over these once more"}
       </h1>
       <div className="mt-5 flex items-baseline gap-3" role="status">
         <p className="font-reading text-5xl leading-none tabular-nums">

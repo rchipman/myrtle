@@ -1,8 +1,10 @@
 import type { ReactNode } from "react";
 import type { ChapterBlock, ChapterVerse } from "@/lib/content/bible-chapter";
+import { trailingMarks } from "@/lib/then-now";
 import { DropCapInitial, splitDropCap } from "./drop-cap";
 import { placeMap, type MentionView } from "./mention-chip";
 import { MentionCards } from "./mention-cards";
+import { HeldChip } from "./mark-glyph";
 import { MentionButton, MentionEntries } from "./mention-button";
 import { GlossChip } from "./gloss-chip";
 import { TextNoteMark } from "./text-note";
@@ -72,9 +74,13 @@ function Verse({
   lead?: number;
 }) {
   let at = lead ?? 0;
+  // the marks a name has taken off the front of the piece after it
+  let taken = 0;
   return verse.pieces.map((p, i) => {
     let text = typeof p === "string" ? p : p.text;
     if (i === 0 && lead) text = text.slice(lead);
+    text = text.slice(taken);
+    taken = 0;
     const from = at;
     at += text.length;
     if (typeof p === "string") return plain(text, from, verse.speech, `${i}`);
@@ -93,13 +99,20 @@ function Verse({
       </GlossChip>
     );
     const said = saidAt(verse.speech, from, at);
-    return said ? (
+    const name = said ? (
       <Spoken key={i} said={said}>
         {chip}
       </Spoken>
     ) : (
       chip
     );
+    const next = verse.pieces[i + 1];
+    const [marks] = typeof next === "string" ? trailingMarks(next) : [""];
+    if (!marks) return name;
+    taken = marks.length;
+    const tail = plain(marks, at, verse.speech, `${i}t`);
+    at += marks.length;
+    return <HeldChip key={i} chip={name} tail={tail} />;
   });
 }
 

@@ -475,6 +475,20 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   }
 }
 
+/* A chip and the comma or full stop after it, on one line (HeldChip). A
+ * button is one box to the browser, which breaks the line after a box unless
+ * the element holding it says not to, so the span is no-wrap and the chip and
+ * its cards inside it are set back. */
+.held-chip {
+  white-space: nowrap;
+}
+.held-chip :is(.then-now-chip, .mention-chip) {
+  white-space: normal;
+}
+.held-chip [popover] {
+  white-space: normal;
+}
+
 /* The hover card beside a chip, on screens with a pointer. Portaled to
  * <body> and placed in JS (below the word, above it when there is more room,
  * inside the screen at the sides), and it stays open while the pointer is on
@@ -1501,6 +1515,46 @@ html:not([data-ai-art="off"])
     )
     > .focus-card-head {
     background: var(--surface-raised);
+  }
+}
+
+/* Beside a parts list the controls span the list as well as the sketch, so
+   colours set by the sketch are lost on the list when the theme is the other
+   way (a light sketch in the dark theme, a dark one in the light). There the
+   controls take a row of their own in the theme's colours, with the list and
+   the sketch under it (design-review-rule-breaks). */
+@media (min-width: 64rem) {
+  html[data-theme="ink"]:not([data-ai-art="off"])
+    .focus-card:has([data-stop-list]):has(
+      [data-bleed]:not([data-tone="dark"])
+    ):not(:has([data-bleed] img[data-failed]))
+    > .focus-card-head,
+  html[data-theme="parchment"]:not([data-ai-art="off"])
+    .focus-card:has([data-stop-list]):has([data-bleed][data-tone="dark"]):not(
+      :has([data-bleed] img[data-failed])
+    )
+    > .focus-card-head {
+    position: relative;
+    padding-bottom: 0.5rem;
+    --ink: inherit;
+    --ink-muted: inherit;
+    --rule: inherit;
+    --rule-strong: inherit;
+    --surface-raised: inherit;
+    background: var(--surface-raised);
+    box-shadow: 0 1px 0 var(--rule);
+  }
+  html[data-theme="ink"]:not([data-ai-art="off"])
+    .focus-card:has([data-stop-list]):has(
+      [data-bleed]:not([data-tone="dark"])
+    ):not(:has([data-bleed] img[data-failed]))
+    [data-stop-list],
+  html[data-theme="parchment"]:not([data-ai-art="off"])
+    .focus-card:has([data-stop-list]):has([data-bleed][data-tone="dark"]):not(
+      :has([data-bleed] img[data-failed])
+    )
+    [data-stop-list] {
+    padding-top: 0;
   }
 }
 

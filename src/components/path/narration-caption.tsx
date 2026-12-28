@@ -15,6 +15,7 @@
  */
 import { useEffect, useRef } from "react";
 import type { Timed } from "@/lib/content/stop-narration";
+import { curl } from "@/lib/curly";
 import { wordAt } from "@/lib/path-follow";
 
 export type Caption = {
@@ -110,7 +111,7 @@ export function NarrationCaption({
             className="narr-band-lines font-reading text-lg leading-snug [word-spacing:0.08em] text-pretty md:text-read-1"
           >
             <span className="sr-only">The narrator: </span>
-            <Words text={caption.text} words={words} />
+            <Words text={curl(caption.text)} words={words} />
           </p>
         </div>
       </div>

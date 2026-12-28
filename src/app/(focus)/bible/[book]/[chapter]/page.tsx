@@ -447,7 +447,14 @@ export default async function Page({
             arcs={arcs}
             sketch={bookSketchSrc(id)}
           >
-            {quiz && <ChapterCheck quiz={quizView(quiz)} title={title} />}
+            {quiz && (
+              <ChapterCheck
+                quiz={quizView(quiz)}
+                title={title}
+                book={id}
+                chapter={chapter}
+              />
+            )}
           </ChapterDone>
         </article>
         <ChapterNav osis={book.osis} chapter={chapter} />

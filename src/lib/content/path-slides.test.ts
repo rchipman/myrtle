@@ -3,6 +3,7 @@ import { unrespell } from "@/lib/pronounce";
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
+import { curl } from "@/lib/curly";
 import { isValidRef } from "@/lib/bible/reference";
 import { readAlongCards } from "@/lib/idea-cards";
 import { isWorkQuote } from "./schema";
@@ -120,7 +121,8 @@ describe(
         const caption = see?.caption;
         if (!caption) continue;
         seen++;
-        if (unrespell(clips[`${s.id}/see-it`]?.text ?? "") !== caption)
+        // as the page shows it, its apostrophes curled (lib/curly)
+        if (curl(unrespell(clips[`${s.id}/see-it`]?.text ?? "")) !== caption)
           off.push(s.id);
         // a lead-in is full sentences naming the place the chip names
         const name = see.place

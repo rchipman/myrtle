@@ -5,6 +5,7 @@
  * a session left with no visible idea drops out of the path.
  */
 import "server-only";
+import { curl, curlClaim } from "@/lib/curly";
 import { MAIN_PATH } from "@/lib/path-href";
 import { isVisible } from "./load";
 import type { AnyQuote, KeyIdea, Path, Session, SideStop } from "./schema";
@@ -39,6 +40,49 @@ export type PathIdea = Omit<KeyIdea, "quotes"> & {
 export type SessionWithIdeas = Session & { ideaViews: PathIdea[] };
 export type SideStopWithIdeas = SideStop & { ideaViews: PathIdea[] };
 
+type IdeaProse = Pick<
+  KeyIdea,
+  "title" | "opening" | "body" | "heads" | "deeper" | "claims" | "cited"
+>;
+
+/**
+ * An idea's own words with curly apostrophes, for the Path's pages (lib/curly:
+ * one character for one, so the narration's word timings still fit). Its
+ * quotes stay as their texts have them.
+ */
+const curlIdea = <T extends IdeaProse>(k: T): T => ({
+  ...k,
+  title: curl(k.title),
+  ...(k.opening && { opening: curl(k.opening) }),
+  body: k.body.map(curl),
+  ...(k.heads && { heads: k.heads.map(curl) }),
+  deeper: k.deeper.map(curl),
+  claims: k.claims.map(curlClaim),
+  ...(k.cited && {
+    cited: { body: k.cited.body.map(curl), deeper: k.cited.deeper.map(curl) },
+  }),
+});
+
+/** A stop's own words, the same way. */
+const curlStop = <S extends Session>(s: S): S => ({
+  ...s,
+  title: curl(s.title),
+  recap: curl(s.recap),
+  ...(s.when && { when: curl(s.when) }),
+  ...(s.world && { world: curl(s.world) }),
+  ...(s.reflect && { reflect: curl(s.reflect) }),
+  ...(s.bridge && {
+    bridge: {
+      ...(s.bridge.before && { before: curl(s.bridge.before) }),
+      ...(s.bridge.after && { after: curl(s.bridge.after) }),
+    },
+  }),
+  ...(s.seeIt?.caption && {
+    seeIt: { ...s.seeIt, caption: curl(s.seeIt.caption) },
+  }),
+  claims: s.claims.map(curlClaim),
+});
+
 /** Visible key ideas by id, from the books and from Beyond. */
 function ideasById(): ReadonlyMap<string, PathIdea> {
   return once("pathIdeasById", buildIdeasById);
@@ -48,10 +92,10 @@ function buildIdeasById() {
   const out = new Map<string, PathIdea>();
   for (const { book, ideas } of visibleIdeasByBook())
     for (const k of ideas)
-      out.set(k.id, { ...k, bookTitle: book.title, home: "book" });
+      out.set(k.id, { ...curlIdea(k), bookTitle: book.title, home: "book" });
   for (const { era, idea } of visibleBeyondIdeas())
     out.set(idea.id, {
-      ...idea,
+      ...curlIdea(idea),
       book: era.id,
       arc: "",
       whereToRead: [],
@@ -89,7 +133,7 @@ function buildVisiblePath(id: string): VisiblePath | null {
       (s) => {
         const ideaViews = s.ideas.flatMap((id) => ideas.get(id) ?? []);
         return ideaViews.length
-          ? [{ ...s, ideas: ideaViews.map((k) => k.id), ideaViews }]
+          ? [{ ...curlStop(s), ideas: ideaViews.map((k) => k.id), ideaViews }]
           : [];
       },
     );
@@ -97,14 +141,19 @@ function buildVisiblePath(id: string): VisiblePath | null {
   if (sessions.length === 0) return null;
   return {
     id: path.id,
-    title: path.title,
-    summary: path.summary,
+    title: curl(path.title),
+    summary: curl(path.summary),
     kind: path.kind,
     ...(path.follows && { follows: path.follows }),
     status: path.status,
     ...(path.scene && { scene: path.scene }),
-    ...(path.structure && { structure: path.structure }),
-    ...(path.lesson && { lesson: path.lesson }),
+    ...(path.structure && {
+      structure: {
+        name: curl(path.structure.name),
+        why: curl(path.structure.why),
+      },
+    }),
+    ...(path.lesson && { lesson: curl(path.lesson) }),
     arcs: path.arcs,
     sessions,
     sideStops: withIdeas(path.sideStops),
