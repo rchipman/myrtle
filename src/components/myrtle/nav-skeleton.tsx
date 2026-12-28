@@ -222,7 +222,7 @@ const ROUTES: [
   [/^\/reference\/[^/]+/, () => <ArticleSkeleton label="the page" />],
   [
     /^\/reference\/?$/,
-    () => <IndexSkeleton label="then and now" variant="list" />,
+    () => <IndexSkeleton label="Then & Now" variant="list" />,
   ],
   [
     /^\/(about|beyond|four-gospels|how-we-built-this)(\/|$)/,

@@ -24,7 +24,7 @@ export const GLOSSARY_GROUPS = [
   "Places",
   "Objects",
   "Concepts",
-  "Measures and money",
+  "Measures, money and time",
   "Roles and customs",
   "Words",
 ] as const;
@@ -66,11 +66,11 @@ const ENTITY = {
 } as const;
 
 const TERM_GROUP: Record<ThenNow["kind"], GlossaryGroup> = {
-  length: "Measures and money",
-  weight: "Measures and money",
-  money: "Measures and money",
-  volume: "Measures and money",
-  time: "Measures and money",
+  length: "Measures, money and time",
+  weight: "Measures, money and time",
+  money: "Measures, money and time",
+  volume: "Measures, money and time",
+  time: "Measures, money and time",
   role: "Roles and customs",
   custom: "Roles and customs",
   word: "Words",

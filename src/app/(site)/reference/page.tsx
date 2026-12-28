@@ -19,7 +19,7 @@ export default function Page() {
   return (
     <div className="pb-16">
       <header className="max-w-2xl py-6">
-        <h1 className="type-headline-l">Then and now</h1>
+        <h1 className="type-headline-l">Then &amp; Now</h1>
         <p className="mt-3 type-lead text-ink-muted">
           The old measures, money, hours, roles, customs and words in the
           stories, each set beside what it means today.

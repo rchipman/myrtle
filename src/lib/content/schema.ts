@@ -759,7 +759,7 @@ export const DidYouKnow = z.object({
   /**
    * The Myrtle page the fact comes from, where the card's link goes: a key
    * idea (/read/ruth/line-to-david), a path step (/path/<session>), a deep
-   * dive, a glossary entry (/glossary#person-<id>), a Then & Now entry, or a
+   * dive, a glossary entry (/glossary/p#person-<id>), a Then & Now entry, or a
    * Bible chapter (/bible/mark/15). The validator checks that it exists.
    */
   from: z

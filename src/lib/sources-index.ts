@@ -7,6 +7,7 @@
  */
 import "server-only";
 import { basename } from "node:path";
+import { glossaryListHref } from "@/lib/glossary-letters";
 import { isVisible } from "@/lib/content/load";
 import type { Source } from "@/lib/content/schema";
 import {
@@ -112,7 +113,7 @@ export function sourceEntries(): {
 
   for (const e of content.entities.filter(isVisible))
     cite(e, {
-      href: `/glossary#${e.kind}-${e.id}`,
+      href: glossaryListHref(e.name, `${e.kind}-${e.id}`),
       title: e.name,
       where: "Glossary",
     });

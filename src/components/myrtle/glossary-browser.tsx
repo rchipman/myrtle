@@ -11,6 +11,7 @@
  */
 import Link from "@/components/myrtle/link";
 import { ArrowRight, Search } from "lucide-react";
+import { useRouter } from "next/navigation";
 import {
   type ReactNode,
   useDeferredValue,
@@ -68,18 +69,25 @@ export type GlossaryBy =
   /** Every entry given, in sections by group. */
   | { kind: "group" };
 
-export function GlossaryBrowser({
-  entries,
-  groups,
-  by,
-  foot,
-}: {
+type BrowserProps = {
   entries: GlossaryEntry[];
   groups: readonly GlossaryGroup[];
   by: GlossaryBy;
   /** Closes the list; hidden while searching. */
   foot?: ReactNode;
-}) {
+};
+
+/**
+ * Next keeps a visited page's state, so a letter filtered earlier would open
+ * filtered from a link. Keyed on the visit, each link opens it whole, while
+ * back and forward still return to the search the reader left.
+ */
+export function GlossaryBrowser(props: BrowserProps) {
+  const { bfcacheId } = useRouter();
+  return <Browser key={bfcacheId} {...props} />;
+}
+
+function Browser({ entries, groups, by, foot }: BrowserProps) {
   const [query, setQuery] = useState("");
   const [group, setGroup] = useState<GlossaryGroup | null>(null);
   const [all, setAll] = useState<GlossaryEntry[] | "failed" | null>(null);
@@ -191,7 +199,7 @@ export function GlossaryBrowser({
       <div className="sticky top-0 z-10 -mx-2 bg-page/95 px-2 pt-(--space-3) pb-(--space-3) backdrop-blur-sm">
         <label className="relative block max-w-xl">
           <span className="sr-only">
-            {letter ? "Search the glossary" : "Search then and now"}
+            {letter ? "Search the glossary" : "Search Then & Now"}
           </span>
           <Search
             aria-hidden
@@ -250,6 +258,7 @@ export function GlossaryBrowser({
                       href={letterHref(l)}
                       aria-current={l === letter && !q ? "page" : undefined}
                       onClick={() => {
+                        if (l !== letter) return;
                         setQuery("");
                         setGroup(null);
                       }}
@@ -258,7 +267,7 @@ export function GlossaryBrowser({
                         "rounded-sm text-ink hover:bg-surface-sunken",
                         l === letter &&
                           !q &&
-                          "font-medium underline decoration-gilt decoration-2 underline-offset-[0.35em]",
+                          "font-bold! underline decoration-gilt decoration-2 underline-offset-[0.35em]",
                       )}
                     >
                       {l}
@@ -299,7 +308,10 @@ export function GlossaryBrowser({
           >
             <h2
               id={`${id}-h`}
-              className="border-b border-rule pb-1 font-display text-3xl text-ink"
+              className={cn(
+                "border-b border-rule pb-1 text-ink",
+                letter ? "font-display text-3xl" : "type-headline-m",
+              )}
             >
               {name}
               {!letter && (
@@ -356,7 +368,7 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
       <div className="min-w-0 flex-1">
         <p className="gloss-label">
           {e.label}
-          {e.aliases.length > 0 && e.group !== "Measures and money" && (
+          {e.aliases.length > 0 && e.group !== "Measures, money and time" && (
             <span> · also {e.aliases.join(", ")}</span>
           )}
         </p>
@@ -374,14 +386,12 @@ function Entry({ entry: e }: { entry: GlossaryEntry }) {
             e.name
           )}
         </h3>
-        {/* no pronunciation: keep its line, so the arrow beside the
-            medallion never sits on the summary */}
-        {e.say ? (
-          <SayName name={e.name} say={e.say} className={above} />
-        ) : (
-          <span aria-hidden className="block h-4" />
-        )}
-        <p className="gloss-summary text-[0.9375rem]">{e.summary}</p>
+        {e.say && <SayName name={e.name} say={e.say} className={above} />}
+        {/* no pronunciation: the summary sits beside the medallion's arrow,
+            so it keeps clear of it */}
+        <p className={cn("gloss-summary text-[0.9375rem]", !e.say && "pr-6")}>
+          {e.summary}
+        </p>
         {e.original && <OriginalName original={e.original} className="mt-1" />}
         {e.appears.length > 0 && (
           <p className="gloss-read">

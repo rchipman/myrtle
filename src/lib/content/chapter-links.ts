@@ -25,6 +25,7 @@ import type { LocatorPlace } from "@/components/myrtle/chart-locator";
 import { getPortrait, namePortrait, stagePortrait } from "@/lib/art";
 import { allScenes } from "@/lib/scenes";
 import { chapterArt } from "@/lib/chapter-art";
+import { glossaryListHref } from "@/lib/glossary-letters";
 import { SHOW_DRAFTS } from "@/lib/drafts";
 import { tagged } from "./bible-chapter";
 import { chapterCues, type ChapterThing } from "./chapter-cues";
@@ -247,7 +248,7 @@ function buildChapterLinks(osis: string, chapter: number): ChapterLinks {
         if (own.kind === "place")
           links.push({ href: `/atlas?focus=${own.id}`, title: "On the Atlas" });
         links.push({
-          href: `/glossary#${own.kind}-${own.id}`,
+          href: glossaryListHref(own.name, `${own.kind}-${own.id}`),
           title: "In the glossary",
         });
       }
