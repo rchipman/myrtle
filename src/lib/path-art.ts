@@ -62,7 +62,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     credit: "Gemäldegalerie, Berlin. Public domain, via Wikimedia Commons",
     sourceUrl:
       "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
-    focus: [0.5, 0.3],
+    focus: [0.5, 0.08],
     status: "draft",
   },
   egypt: {
