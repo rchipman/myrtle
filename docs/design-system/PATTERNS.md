@@ -159,7 +159,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up.
 - `progress/journal-parts.tsx`: `JournalReflections`, `JournalQuestions`. The journal's reflections and answered questions.
 - `progress/journey-book.tsx`: `JourneyBook`. A book as the reader's own: leather cover that lifts and opens on its chapters.
-- `progress/journey-row.tsx`: `Glance`, `CoverFrame`, `FitTitle`, `BookCover`, `ShelfBar`, `PassportCard`, `DeckCard`, `TierMark`. My Journey's row: fans of decks, book covers and passports, each cover's framing and fitted title.
+- `progress/journey-row.tsx`: `Glance`, `CoverFrame`, `FitTitle`, `BookCover`, `ShelfBar`, `PassportCard`, `DeckCard`. My Journey's row: fans of decks, book covers and passports, each cover's framing and fitted title.
 - `progress/lift-shell.tsx`: `LiftShell`. The frame every celebration shares: dim, lift, play, set back.
 - `progress/look-it-up.tsx`: `LookItUp`. A pane of notes, highlights and the Bible during a review.
 - `progress/marks.tsx`: `CardMark`, `BookEmblem`. A collected card's corner mark; a book's round emblem.
@@ -175,6 +175,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/testament-test.tsx`: `TestamentTest`. The Old or New Testament's test: 25 questions from its chapter quizzes, for a Scholar with a seal on every book of it.
 - `progress/testament-test-page.tsx`: `TestamentTestPage`. A testament's test page, over the sketch of the book the testament opens with.
 - `progress/test-parts.tsx`: `TestBackdrop`, `TestTally`, `TierStanding`. A test's faint backdrop, its tally and the tier it stands at.
+- `progress/tier-mark.tsx`: `WonDiamonds`, `TierMark`, `TierLine`. A tier's diamonds on their short line, off a cover: the Awards page, the wreath's gap and a test's standing.
 - `progress/usage-awards.tsx`: `UsageAwards`. The awards for using Myrtle: streaks, listening, notes.
 
 ### myrtle

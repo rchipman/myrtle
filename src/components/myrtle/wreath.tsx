@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { STAMP_GREEN } from "@/components/myrtle/book-stamp";
-import { TierMark, type BookWon } from "@/components/progress/journey-row";
+import { TierMark, type BookWon } from "@/components/progress/tier-mark";
 import { METAL } from "@/lib/tiers";
 import { cn } from "@/lib/cn";
 

@@ -1,14 +1,14 @@
 import Image from "@/components/myrtle/media-image";
+import { TierLine } from "@/components/progress/tier-mark";
 import { cn } from "@/lib/cn";
 import { TIER_LABEL, TIERS, type BookmarkTier } from "@/lib/progress/chapters";
 import { PANEL_RAISED } from "@/lib/ui";
-import { TIER_DIAMONDS } from "@/lib/tiers";
 
 /*
  * The pieces the book test and the path test share (Rob, 2026-12-13: "not
  * super flashy, just up to the standards of the rest of Myrtle"): the faint
  * sketch behind them, a tally of the sitting so far, and the three tiers as
- * the diamonds a won book carries on its bar.
+ * the marks the Awards page draws.
  */
 
 const pct = (n: number) => `${Math.round(n * 100)}%`;
@@ -81,43 +81,8 @@ export function TestTally({
   );
 }
 
-/** One tier's diamonds, as many as a won book's bar carries: 1, 2 or 3. */
-function Diamonds({
-  tier,
-  won,
-  fresh,
-}: {
-  tier: BookmarkTier;
-  won: boolean;
-  fresh: boolean;
-}) {
-  const n = TIER_DIAMONDS[tier];
-  return (
-    <svg
-      aria-hidden
-      viewBox={`0 0 ${n * 12} 12`}
-      className="h-4 shrink-0"
-      style={{ width: `${n}rem` }}
-    >
-      {Array.from({ length: n }, (_, i) => (
-        <path
-          key={i}
-          d={`M${i * 12 + 6} 1.5L${i * 12 + 10.5} 6L${i * 12 + 6} 10.5L${i * 12 + 1.5} 6Z`}
-          className={cn(
-            won ? "fill-ink stroke-ink" : "fill-none stroke-ink-faint",
-            fresh && "tier-fresh",
-          )}
-          style={fresh ? { animationDelay: `${200 + i * 120}ms` } : undefined}
-          strokeWidth={1.2}
-          strokeLinejoin="miter"
-        />
-      ))}
-    </svg>
-  );
-}
-
 /**
- * Where the reader stands: the three tiers as diamonds, the ones won in ink,
+ * Where the reader stands: the three tiers as the Awards page marks them, the ones won in ink,
  * and the two scores that both have to reach a tier.
  */
 export function TierStanding({
@@ -129,7 +94,7 @@ export function TierStanding({
   award,
 }: {
   tier: BookmarkTier | null;
-  /** Won in the sitting just finished: the new diamonds set in. */
+  /** Won in the sitting just finished: its diamonds set in. */
   fresh?: boolean;
   questions: { right: number; total: number };
   /** "Chapter questions" or "Card questions". */
@@ -151,9 +116,9 @@ export function TierStanding({
               tier === t.tier && "bg-surface-raised",
             )}
           >
-            <Diamonds
-              tier={t.tier}
-              won={won(t.tier)}
+            <TierLine
+              won={t.tier}
+              earned={won(t.tier)}
               fresh={fresh && tier === t.tier}
             />
             <span

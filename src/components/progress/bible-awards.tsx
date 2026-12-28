@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { BookAward } from "@/components/myrtle/book-stamp";
 import { Wreath } from "@/components/myrtle/wreath";
-import { TierMark, type BookWon } from "@/components/progress/journey-row";
+import { TierLine, type BookWon } from "@/components/progress/tier-mark";
 import { cn } from "@/lib/cn";
 import {
   BIBLE_AWARDS_TOTAL,
@@ -236,21 +236,7 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
       >
         <BibleTierArt award={award} tier={tier} earned={has} />
       </span>
-      {!whole && (
-        <svg
-          aria-hidden
-          viewBox="-26 -7 52 14"
-          className={cn(
-            "h-3.5 w-13",
-            has ? "text-ink" : "text-ink-faint grayscale",
-          )}
-        >
-          <TierMark
-            {...mark(tier)}
-            bar={has ? undefined : "var(--rule-strong)"}
-          />
-        </svg>
-      )}
+      {!whole && <TierLine {...mark(tier)} earned={has} />}
       <span
         className={cn(
           "font-reading text-xs leading-tight @5xl:text-sm",
