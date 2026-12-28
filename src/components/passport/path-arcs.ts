@@ -60,7 +60,7 @@ const CHRISTMAS = [
   part("II", "The Birth", "Luke 1 and 2, Matthew 1", INK.gold, [
     ["his-name-is-john", "JUDEA", "John is born", "letter"],
     ["josephs-dream", "NAZARETH", "A dream", "wisdom"],
-    ["no-room", "BETHLEHEM", "The birth", "keptheart"],
+    ["no-room", "BETHLEHEM", "The birth", "manger"],
     ["shepherds-and-angels", "THE FIELDS", "That night", "tekoa"],
   ]),
   part("III", "The Light", "Luke 2, Matthew 2, John 1", INK.green, [
