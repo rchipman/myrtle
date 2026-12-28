@@ -4,6 +4,7 @@ import { BookOpen, Footprints, Users } from "lucide-react";
 import Image from "@/components/myrtle/media-image";
 import { notFound } from "next/navigation";
 import { canonical } from "@/lib/seo";
+import { QR_SIZE, qrPath } from "@/lib/qr";
 import { SITE_URL } from "@/lib/site";
 import { MAIN_PATH } from "@/lib/path-href";
 import { visiblePath } from "@/lib/content/paths";
@@ -87,7 +88,9 @@ function Medallion({
  * Printed, it is a one-page handout for groups that meet in a room
  * (groups-print-handout, Rob's pick: a print stylesheet): the title, the
  * weeks with their dates, stops and question, and Myrtle's name and link at
- * the foot; no nav, buttons, pictures or the how-it-works notes.
+ * the foot, with a QR code that opens this page on a phone
+ * (group-handout-qr); no nav, buttons, pictures, Draft badge or the
+ * how-it-works notes.
  */
 export default function Page() {
   const path = visiblePath(MAIN_PATH);
@@ -125,7 +128,7 @@ export default function Page() {
           <header>
             <div className="flex items-center gap-3">
               <p className={KICKER}>For Lent {YEAR}</p>
-              <DraftBadge />
+              <DraftBadge className="print:hidden" />
             </div>
             <h1 className="mt-3 font-reading text-4xl font-medium print:mt-1 print:text-2xl">
               Use Myrtle with a group
@@ -309,16 +312,30 @@ export default function Page() {
         says how every page is checked.
       </p>
       <PrintInParchment />
-      {/* the handout's foot: who made it and where the path is */}
-      <p className="hidden font-ui text-xs text-ink-muted print:block">
-        Myrtle, free with no sign-up:{" "}
-        <span className="font-semibold text-ink">
-          {SITE_URL.replace(/^https:\/\//, "")}
-          {HREF}
-        </span>
-        . Each stop is about {perStop} minutes; your place is kept on your own
-        phone or computer.
-      </p>
+      {/* the handout's foot: who made it and where the path is; the gap keeps
+          the clear space a QR code needs beside it */}
+      <div className="hidden break-inside-avoid items-center gap-(--space-5) print:flex">
+        <svg
+          data-qr
+          viewBox={`0 0 ${QR_SIZE} ${QR_SIZE}`}
+          shapeRendering="crispEdges"
+          role="img"
+          aria-label="QR code that opens this page"
+          className="size-[0.9in] shrink-0"
+        >
+          <rect width={QR_SIZE} height={QR_SIZE} fill="white" />
+          <path d={qrPath(`${SITE_URL}${HREF}`)} fill="black" />
+        </svg>
+        <p className="font-ui text-xs text-ink-muted">
+          Myrtle, free with no sign-up:{" "}
+          <span className="font-semibold text-ink">
+            {SITE_URL.replace(/^https:\/\//, "")}
+            {HREF}
+          </span>
+          . Each stop is about {perStop} minutes; your place is kept on your own
+          phone or computer.
+        </p>
+      </div>
     </article>
   );
 }
