@@ -106,7 +106,8 @@ describe("planParts", () => {
   });
 
   it("adds nothing for a name it doesn't know", () => {
-    expect(planParts(["path:gone", "podcasts", "book:x"], catalog)).toEqual([]);
+    const names = ["path:gone", "podcasts", "book:x", "ideas:ruth", "bible:x"];
+    expect(planParts(names, catalog)).toEqual([]);
   });
 });
 
@@ -210,6 +211,68 @@ describe("planDone", () => {
     });
   });
 
+  it("counts a stamp on the reader's day, whatever zone it is read in", () => {
+    // 00:30 on the 10th in Tokyo, the plan's first day
+    const t = Date.UTC(2027, 0, 9, 15, 30);
+    const seen = { [stopFinishedKey("road", "two")]: t };
+    const reads = [{ ...read("i3", "2027-01-10", "two"), at: t - 60_000 }];
+    const tz = process.env.TZ;
+    try {
+      for (const zone of ["Asia/Tokyo", "Europe/London"]) {
+        process.env.TZ = zone;
+        expect(done({ seen, reads }), zone).toEqual({
+          "stop:road:two": "2027-01-10",
+        });
+      }
+    } finally {
+      process.env.TZ = tz;
+    }
+  });
+
+  it("wins a stop again only with every latest answer right", () => {
+    const two: PathInfo = {
+      ...road,
+      sessions: [
+        {
+          ...stop("one", ["i1"]),
+          cards: [{ idea: "i1", quiz: "q-i1", questions: ["a", "b"] }],
+        },
+      ],
+    };
+    const answer = (q: string, correct: boolean, day: Day) => ({
+      quiz: "q-i1",
+      q,
+      book: "genesis",
+      idea: "i1",
+      choice: 0,
+      correct,
+      session: "one",
+      at: at(day),
+      day,
+    });
+    const stops = (answers: ProgressState["answers"]) =>
+      Object.fromEntries(
+        planDone(
+          { start: "2027-01-10" },
+          planParts(["path:road"], { ...catalog, paths: [two] }),
+          progress({
+            seen: { [stopFinishedKey("road", "one")]: at("2026-12-01") },
+            answers,
+          }),
+          { paths: [two] },
+        ),
+      );
+    const some = [
+      answer("a", true, "2027-01-11"),
+      answer("a", false, "2027-01-12"),
+      answer("b", true, "2027-01-13"),
+    ];
+    expect(stops(some)).toEqual({});
+    expect(stops([...some, answer("a", true, "2027-01-14")])).toEqual({
+      "stop:road:one": "2027-01-14",
+    });
+  });
+
   it("counts a stop won by its questions, as its path does", () => {
     const answer = {
       quiz: "q-i3",
@@ -308,6 +371,15 @@ describe("catching up", () => {
     expect(shape(s.days.slice(-4))).toEqual([1, 1, 1, 1]);
     // Again: the pace is still the plan's, not thinned by the days missed.
     expect(moveEnd(moved, parts, done, "2027-03-01")?.end).toBe("2027-03-04");
+  });
+
+  it("keeps the pace when some of today's reading is done", () => {
+    const two = doneOn(parts, { 0: "2027-01-03", 1: "2027-01-03" });
+    const moved = plan(moveEnd(plan(), parts, two, "2027-01-03")!);
+    expect(moved.end).toBe("2027-01-08");
+    expect(shape(planDays(moved, parts, two))).toEqual([
+      0, 0, 1, 1, 1, 1, 1, 1,
+    ]);
   });
 
   it("offers nothing to move when all is read", () => {

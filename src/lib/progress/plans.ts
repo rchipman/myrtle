@@ -18,6 +18,7 @@
 import { lentSpans } from "@/lib/group-plan";
 import { addDays, daysBetween, localDay, type Day } from "./dates";
 import {
+  EMPTY_PROGRESS,
   PLAN_MAX_DAYS,
   type PlanRecord,
   type ProgressState,
@@ -25,8 +26,13 @@ import {
   compareOrder,
   sessionSide,
 } from "./model";
-import { pathProgress, stopFinishedKey, type PathInfo } from "./path";
-import { questionKey } from "./rules";
+import {
+  asCatalog,
+  pathProgress,
+  stopFinishedKey,
+  type PathInfo,
+} from "./path";
+import { collectedCards } from "./rules";
 
 /** Words read in a minute: one pace for everything a plan holds. */
 export const WORDS_A_MINUTE = 200;
@@ -63,14 +69,16 @@ export function planParts(
     );
   const of = (name: string): PlanPart[] => {
     const [kind, id] = name.split(":");
-    switch (kind) {
+    // The whole Bible and every idea take no id: with one, it is a name from
+    // a newer build.
+    switch (id === undefined ? name : `${kind}:`) {
       case "bible":
         return chapters(catalog.books);
-      case "testament":
+      case "testament:":
         return chapters(
           catalog.books.filter((b) => b.testament.toLowerCase() === id),
         );
-      case "book":
+      case "book:":
         return chapters(catalog.books.filter((b) => b.id === id));
       case "ideas":
         return catalog.ideas.map((i) => ({
@@ -80,7 +88,7 @@ export function planParts(
           idea: i.id,
           minutes: i.minutes,
         }));
-      case "path":
+      case "path:":
         // The road only: a side stop is never required (./path.ts).
         return catalog.paths
           .filter((p) => p.id === id)
@@ -213,19 +221,22 @@ function stopsDone(
   if (wanted.size === 0) return out;
   const side = sessionSide(state);
   const read = first(side.reads.map((r) => [r.idea, r.day]));
-  const right = first(
-    side.answers
-      .filter((a) => a.correct)
-      .map((a) => [questionKey(a.quiz, a.q), a.day]),
-  );
+  const answers = side.answers.filter((a) => a.day >= start);
   for (const path of paths) {
     if (!wanted.has(path.id)) continue;
     const progress = pathProgress(state, path);
+    // Cards won again since the start, by the rule that wins them at first.
+    const won = new Map(
+      collectedCards(
+        { ...EMPTY_PROGRESS, answers },
+        asCatalog(path, path.sessions),
+      ).map((c) => [c.idea, answers.find((a) => a.at === c.at)?.day]),
+    );
     path.sessions.forEach((s, i) => {
       if (!progress.sessions[i].complete) return;
       const key = stopFinishedKey(path.id, s.id);
       const stamped = Object.hasOwn(state.seen, key)
-        ? localDay(state.seen[key])
+        ? stampDay(state.seen[key], s.id, side)
         : "";
       if (stamped >= start) {
         out.set(key, stamped);
@@ -234,11 +245,7 @@ function stopsDone(
       // Stamped before the plan, or by its cards: done on the day its last
       // idea was read since, or won by its questions (pathProgress).
       const days = s.ideas.map((idea) => {
-        const card = s.cards.find((c) => c.idea === idea);
-        const won = card?.questions.length
-          ? card.questions.map((q) => right.get(questionKey(card.quiz, q)))
-          : [undefined];
-        const wonOn = won.every((d) => d !== undefined) ? latest(won) : null;
+        const wonOn = won.get(idea);
         const readOn = read.get(idea);
         return readOn && wonOn
           ? readOn < wonOn
@@ -250,6 +257,19 @@ function stopsDone(
     });
   }
   return out;
+}
+
+/**
+ * The reader's day for a stop's stamp, which keeps only its time. Read back in
+ * another time zone that time can fall on another day, so it takes the day of
+ * the stop's last read or answer in the hour before, the same on every device.
+ */
+function stampDay(at: number, stop: string, side: ProgressState): Day {
+  let near: { at: number; day: Day } | null = null;
+  for (const r of [...side.reads, ...side.answers])
+    if (r.session === stop && r.at <= at && r.at > (near?.at ?? at - 3_600_000))
+      near = r;
+  return near?.day ?? localDay(at);
 }
 
 const latest = (days: Array<Day | null | undefined>): Day =>
@@ -388,9 +408,10 @@ export function moveEnd(
     .filter((d) => d.day >= since)
     .map((d) => d.parts);
   const pace = minutesOf(planned.flat()) / planned.length;
-  const left = parts.filter((p) => !done.has(p.key));
-  if (left.length === 0 || !(pace > 0)) return null;
+  if (parts.every((p) => done.has(p.key)) || !(pace > 0)) return null;
   const from = today > plan.start ? today : plan.start;
+  // What planDays spreads from then on: today's reading is part of today.
+  const left = parts.filter((p) => !(done.get(p.key)! < from));
   // No plan may run past its longest, however late it is picked up again.
   const last = addDays(plan.start, PLAN_MAX_DAYS - 1);
   if (from > last) return null;

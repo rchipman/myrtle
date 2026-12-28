@@ -123,7 +123,10 @@ export type PathProgress = {
   started: boolean;
 };
 
-const asCatalog = (path: PathInfo, sessions: PathSessionInfo[]): Catalog => ({
+export const asCatalog = (
+  path: PathInfo,
+  sessions: PathSessionInfo[],
+): Catalog => ({
   books: [
     {
       id: path.id,

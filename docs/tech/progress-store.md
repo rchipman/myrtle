@@ -48,6 +48,8 @@ The lists are:
 - `plans`: a reading plan: what to read, its first and last day, and when it
   was begun. No page starts one yet. What is done is never stored: `plans.ts`
   works it out from the reads, chapters and Path records since the first day,
+  taking a stop's day from its last read or answer in the hour before the stamp
+  (a stamp keeps only its time, which another time zone puts on another day),
   and shares the parts over the days by the minutes in
   `src/lib/content/plan-catalog.ts`.
 - `lastViewed`: the one thing last opened, for the Continue pill.
