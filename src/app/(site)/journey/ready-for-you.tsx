@@ -16,6 +16,13 @@ import type { OpenMilestone } from "@/lib/progress/milestones";
 import type { PathInfo } from "@/lib/progress/path";
 import { pathTestStanding } from "@/lib/progress/path-test";
 import type { ProgressState } from "@/lib/progress/model";
+import type { AwardFacts } from "@/lib/progress/rules";
+import {
+  TESTAMENTS,
+  TESTAMENT_NAME,
+  testamentTestHref,
+  testamentTestId,
+} from "@/lib/progress/testament-test";
 import { CARD } from "@/lib/ui";
 
 type Item = {
@@ -42,11 +49,13 @@ export function ReadyForYou({
   pending,
   canReview,
   paths,
+  testaments,
 }: {
   progress: ProgressState;
   pending: OpenMilestone[];
   canReview: boolean;
   paths: PathInfo[];
+  testaments: AwardFacts["testamentTests"];
 }) {
   const books = useFetchedJson<BookTestRefs[]>("/api/journey/tests");
   const items: Item[] = [];
@@ -96,6 +105,20 @@ export function ReadyForYou({
       detail: s.best
         ? `Best so far ${pct(s.best.share)}; a good score seals your passport`
         : "Every step is gilt: the Scholar's test is open",
+    });
+  }
+
+  for (const t of TESTAMENTS) {
+    const s = testaments?.[t];
+    if (!s?.open || s.tier) continue;
+    items.push({
+      key: testamentTestId(t),
+      href: testamentTestHref(t),
+      icon: ScrollText,
+      title: `The ${TESTAMENT_NAME[t]} test`,
+      detail: s.best
+        ? `Best so far ${pct(s.best.share)}; ${pct(BRONZE)} earns Scholar bronze`
+        : "Every book has its seal: the test is open",
     });
   }
 

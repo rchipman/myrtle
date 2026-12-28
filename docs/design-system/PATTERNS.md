@@ -171,6 +171,9 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/reading.tsx`: `ViewRecorder`, `ReadTracker`, `ReadMark`, `IdeaStatus`, `BookProgressLine`. Records reading; the read tick and the progress captions.
 - `progress/saved-echoes.tsx`: `SavedEchoes`. The journal's saved echoes with the reader's notes.
 - `progress/step-stamp-celebration.tsx`: `StepStampCelebration`. One step's stamp pressed into the passport.
+- `progress/test-sitting.tsx`: `TestIntro`, `TestSitting`, `TestResult`. A test's three screens, the same for a book's, a path's and a testament's: its name and what opens it, the questions one at a time, how it went.
+- `progress/testament-test.tsx`: `TestamentTest`. The Old or New Testament's test: 25 questions from its chapter quizzes, for a Scholar with a seal on every book of it.
+- `progress/testament-test-page.tsx`: `TestamentTestPage`. A testament's test page, over the sketch of the book the testament opens with.
 - `progress/test-parts.tsx`: `TestBackdrop`, `TestTally`, `TierStanding`. A test's faint backdrop, its tally and the tier it stands at.
 - `progress/usage-awards.tsx`: `UsageAwards`. The awards for using Myrtle: streaks, listening, notes.
 

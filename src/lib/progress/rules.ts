@@ -34,8 +34,12 @@ import {
   type BookTestStanding,
   type ChapterQuizRef,
 } from "./chapters";
+import {
+  testamentTestStanding,
+  type TestamentTestStanding,
+} from "./testament-test";
 import type { Award, Station } from "@/lib/content/schema";
-import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
 import { addDays, daysBetween, weekStart, type Day } from "./dates";
 import {
   bookSide,
@@ -752,6 +756,8 @@ export type AwardFacts = {
   notes: Set<string>;
   /** Books whose every chapter has a quiz: their test standing, for the seal's tier. */
   bookTests?: Map<string, BookTestStanding>;
+  /** Each testament's test, for its Scholar tiers (bible-awards.ts). */
+  testamentTests?: Record<Testament, TestamentTestStanding>;
   /** Each deep dive's questions answered right, of its total. */
   dives: Map<string, { right: number; total: number }>;
   /** Each path's sessions complete, of its total (the Path's own rule). */
@@ -915,6 +921,14 @@ export function summarize<
   const notes = reflectedSessions(state);
   const bible = bibleBookProgress(state, chapters);
   const steadyCache = new Map<number, number>();
+  const bookTests = new Map(
+    catalog.books.flatMap((b) => {
+      const info = BOOKS.find((x) => bookSlug(x) === b.id);
+      return b.chapters?.length && info && b.chapters.length === info.chapters
+        ? [[b.id, bookTestStanding(state, b.id, b.chapters)] as const]
+        : [];
+    }),
+  );
   const facts: AwardFacts = {
     longestStreak: streak.longest,
     steady: (perWeek) => {
@@ -928,14 +942,11 @@ export function summarize<
     ),
     chapters,
     notes,
-    bookTests: new Map(
-      catalog.books.flatMap((b) => {
-        const info = BOOKS.find((x) => bookSlug(x) === b.id);
-        return b.chapters?.length && info && b.chapters.length === info.chapters
-          ? [[b.id, bookTestStanding(state, b.id, b.chapters)] as const]
-          : [];
-      }),
-    ),
+    bookTests,
+    testamentTests: {
+      OT: testamentTestStanding(state, "OT", bookTests, bible),
+      NT: testamentTestStanding(state, "NT", bookTests, bible),
+    },
     dives: new Map(
       diveProgress(state, catalog).map((d) => [
         d.id,

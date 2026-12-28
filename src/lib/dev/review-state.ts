@@ -37,6 +37,7 @@ import {
 } from "@/lib/progress/model";
 import type { PathInfo } from "@/lib/progress/path";
 import { pathTestId } from "@/lib/progress/path-test";
+import { testamentTestId } from "@/lib/progress/testament-test";
 import {
   bookReflectionKey,
   reachedKeys,
@@ -86,8 +87,12 @@ export type Recipe = {
    * the arc starting at Genesis 12 (arcReflectionKey), "new-testament" each
    * of its books. */
   reflect?: string[];
-  /** The book test passed at this tier: every chapter read and its questions right (the Scholar seal). */
+  /** The book test passed at this tier: every chapter read and its questions right
+   * (the Scholar seal). "old-testament" or "new-testament" is each of its books. */
   bookTest?: Record<string, Tier>;
+  /** A testament's test passed at this tier, by "old-testament" or "new-testament":
+   * its own record only, so seal the books with bookTest. */
+  testamentTest?: Partial<Record<keyof typeof TESTAMENT, Tier>>;
   /** Path steps done along the road, by path id: each step's ideas read and its cards collected. */
   paths?: Record<string, Amount>;
   /** The path test passed at this tier (a Scholar's seal on a finished passport). */
@@ -205,7 +210,10 @@ export function buildRecipe(
       booksIn(id).map((b) => [b, n] as const),
     ),
   );
-  for (const id of Object.keys(recipe.bookTest ?? {})) chapters[id] = "all";
+  const bookTests = Object.entries(recipe.bookTest ?? {}).flatMap(
+    ([id, tier]) => booksIn(id).map((b) => [b, tier] as const),
+  );
+  for (const [id] of bookTests) chapters[id] = "all";
   for (const [id, n] of Object.entries(chapters)) {
     const total = bibleChapters(id);
     const upTo = n === "all" ? total : Math.min(total, n);
@@ -249,13 +257,10 @@ export function buildRecipe(
         ...t,
       }),
     );
-  for (const [id, tier] of Object.entries(recipe.bookTest ?? {})) {
-    for (const c of book(id).chapters ?? [])
-      for (const q of c.questions)
-        answer({ quiz: c.quiz, q, book: id, correct: true });
+  const test = (milestone: string, tier: Tier) =>
     events.push((t) =>
       s.milestones.push({
-        milestone: bookTestId(id),
+        milestone,
         right: TEST_RIGHT[tier],
         total: TEST_SIZE,
         shown: [],
@@ -263,7 +268,14 @@ export function buildRecipe(
         ...t,
       }),
     );
+  for (const [id, tier] of bookTests) {
+    for (const c of book(id).chapters ?? [])
+      for (const q of c.questions)
+        answer({ quiz: c.quiz, q, book: id, correct: true });
+    test(bookTestId(id), tier);
   }
+  for (const [id, tier] of Object.entries(recipe.testamentTest ?? {}))
+    test(testamentTestId(TESTAMENT[id as keyof typeof TESTAMENT]), tier);
 
   const pathById = new Map(content.paths.map((p) => [p.id, p]));
   const path = (id: string) => {
@@ -296,16 +308,7 @@ export function buildRecipe(
           });
     }
   for (const [id, tier] of Object.entries(recipe.pathTest ?? {}))
-    events.push((t) =>
-      s.milestones.push({
-        milestone: pathTestId(path(id).id),
-        right: TEST_RIGHT[tier],
-        total: TEST_SIZE,
-        shown: [],
-        missed: [],
-        ...t,
-      }),
-    );
+    test(pathTestId(path(id).id), tier);
 
   // Misses go first, on the oldest day, so they fall due by today.
   const missed: typeof events = [];

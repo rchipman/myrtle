@@ -35,6 +35,8 @@ The lists are:
 - `answers`: every quiz answer kept; `rules.ts` decides which count.
 - `milestones`: each sitting of a review (`station:ur`, `cards:10`,
   `book:ruth`), passed or not.
+  Tests are kept here too, by id: `test:<book>`, `pathtest:<path>` and
+  `testamenttest:<old-testament or new-testament>`.
 - `reflections`: a private note for a Path session or a book's end, one per
   session and day on a device (saving again edits it).
 - `chapters`: a chapter marked read or unmarked, with how it was finished.

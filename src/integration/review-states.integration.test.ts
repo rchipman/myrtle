@@ -27,7 +27,10 @@ import { reachedKeys } from "@/lib/progress/rules";
 import { bookTestStanding } from "@/lib/progress/chapters";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import { pathTestStanding } from "@/lib/progress/path-test";
-import { bibleAwards, bibleAwardsEarned } from "@/lib/progress/bible-awards";
+import {
+  bibleAwardsEarned,
+  journeyBibleAwards,
+} from "@/lib/progress/bible-awards";
 import { bibleBookProgress } from "@/lib/progress/rules";
 
 const NOW = new Date(2026, 11, 15, 9, 30).getTime();
@@ -80,10 +83,27 @@ describe("review presets", () => {
   });
 
   it("earn the Bible's awards as they say", () => {
+    const summary = (name: string) =>
+      journeySummary(
+        build(name),
+        content.catalog,
+        content.stations!,
+        content.awards!,
+        localDay(NOW),
+      );
     const earned = (name: string) =>
-      bibleAwardsEarned(bibleAwards(bibleBookProgress(build(name))));
+      bibleAwardsEarned(journeyBibleAwards(summary(name)));
     expect(earned("new-testament-read")).toBe(1);
     expect(earned("bible-reflected")).toBe(6);
+    expect(earned("new-testament-sealed")).toBe(1);
+    expect(earned("new-testament-silver")).toBe(3);
+    expect(earned("bible-sealed")).toBe(8);
+
+    const { OT, NT } = summary("new-testament-sealed").facts.testamentTests!;
+    expect(NT).toMatchObject({ open: true, best: null, tier: null });
+    expect(NT.books).toEqual({ sealed: 27, total: 27, next: null });
+    expect(OT.open).toBe(false);
+    expect(OT.books).toEqual({ sealed: 0, total: 39, next: "genesis" });
   });
 
   it("land with nothing left to celebrate, unless they ask for it", () => {

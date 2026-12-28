@@ -16,6 +16,7 @@
  * Pure.
  */
 import {
+  bestSitting,
   drawBookTest,
   tierFor,
   type BookmarkTier,
@@ -65,19 +66,6 @@ export function drawPathTest(path: PathInfo, seed: string): PathTestItem[] {
   }));
 }
 
-/** The best sitting so far, if any. */
-export function bestPathTest(state: ProgressState, path: string) {
-  const id = pathTestId(path);
-  let best: { right: number; total: number; share: number } | null = null;
-  for (const m of state.milestones) {
-    if (m.milestone !== id) continue;
-    const share = m.right / m.total;
-    if (!best || share > best.share)
-      best = { right: m.right, total: m.total, share };
-  }
-  return best;
-}
-
 export type PathTestStanding = {
   scholar: boolean;
   /** Every step stamped in ink. */
@@ -88,7 +76,7 @@ export type PathTestStanding = {
   questions: { answered: number; right: number; total: number };
   /** A Scholar with a full passport: the test is open. */
   open: boolean;
-  best: ReturnType<typeof bestPathTest>;
+  best: ReturnType<typeof bestSitting>;
   /** The seal, for a Scholar only. */
   tier: BookmarkTier | null;
 };
@@ -113,7 +101,7 @@ export function pathTestStanding(
         answered++;
         if (a.correct) right++;
       }
-  const best = bestPathTest(state, path.id);
+  const best = bestSitting(state, pathTestId(path.id));
   return {
     scholar,
     finished,

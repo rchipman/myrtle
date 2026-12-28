@@ -140,6 +140,53 @@
     }
   },
   {
+    "name": "new-testament-sealed",
+    "group": "Bible awards",
+    "shows": "A Scholar with a gold seal on every New Testament book: its test is open and not yet taken, 1 of 15",
+    "path": "/journey/awards",
+    "recipe": {
+      "mode": "scholar",
+      "days": 60,
+      "bookTest": {
+        "new-testament": "gold"
+      }
+    }
+  },
+  {
+    "name": "new-testament-silver",
+    "group": "Bible awards",
+    "shows": "A Scholar who has passed the New Testament's test: Explorer, Scholar bronze and Scholar silver on its row, 3 of 15",
+    "path": "/journey/awards",
+    "recipe": {
+      "mode": "scholar",
+      "days": 60,
+      "bookTest": {
+        "new-testament": "gold"
+      },
+      "testamentTest": {
+        "new-testament": "silver"
+      }
+    }
+  },
+  {
+    "name": "bible-sealed",
+    "group": "Bible awards",
+    "shows": "Both testaments' tests passed, the Old's bronze and the New's gold: Scholar bronze on the whole Bible, 8 of 15",
+    "path": "/journey/awards",
+    "recipe": {
+      "mode": "scholar",
+      "days": 90,
+      "bookTest": {
+        "old-testament": "gold",
+        "new-testament": "gold"
+      },
+      "testamentTest": {
+        "old-testament": "bronze",
+        "new-testament": "gold"
+      }
+    }
+  },
+  {
     "name": "genesis-deck",
     "group": "Decks",
     "shows": "Every Genesis card collected by answering: a gold deck",

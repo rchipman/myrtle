@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { BookAward } from "@/components/myrtle/book-stamp";
 import { Wreath } from "@/components/myrtle/wreath";
@@ -10,6 +11,13 @@ import {
   type BibleAward,
   type BibleTier,
 } from "@/lib/progress/bible-awards";
+import {
+  testamentTestHref,
+  type TestamentTestStanding,
+} from "@/lib/progress/testament-test";
+import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
+import Link from "@/components/myrtle/link";
+import { buttonClass } from "@/components/myrtle/button";
 import { PANEL_RAISED } from "@/lib/ui";
 
 type TierWords = {
@@ -73,9 +81,10 @@ const mark = (tier: BibleTier): { won: BookWon; reflected?: boolean } =>
     ? { won: "stamp", reflected: tier === "plus" }
     : { won: tier };
 
-/** "Explorer plus. Next: 80% on its test". */
-function standing({ id, highest, next }: BibleAward) {
-  const words = next && TIER[next];
+/** "Explorer plus. Next: 80% on its test". A test that is open and not yet
+ * passed comes first, as its button stands under this line. */
+function standing({ id, highest, next }: BibleAward, testWaits: boolean) {
+  const words = testWaits ? TIER.bronze : next && TIER[next];
   return [
     highest ? `${TIER[highest].name}.` : "Not earned yet.",
     words
@@ -89,8 +98,15 @@ function standing({ id, highest, next }: BibleAward) {
  * testament, five tiers side by side, the ones to come drawn faint. The whole
  * Bible alone wears the wreath. Where the
  * five don't fit beside the name (a phone, a tablet), a row's tiers swipe sideways.
+ * A testament's row is also the way to its test (`tests`, testament-tests).
  */
-export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
+export function BibleAwards({
+  awards,
+  tests,
+}: {
+  awards: readonly BibleAward[];
+  tests?: Record<Testament, TestamentTestStanding>;
+}) {
   return (
     <div
       className={cn(
@@ -119,8 +135,11 @@ export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
                 {a.books} books, {a.chapters.toLocaleString("en-US")} chapters
               </p>
               <p className="mt-1 font-ui text-xs text-ink-muted">
-                {standing(a)}
+                {standing(a, a.id !== "whole" && waits(tests?.[a.id]))}
               </p>
+              {tests && a.id !== "whole" && (
+                <TestLink testament={a.id} award={a} test={tests[a.id]} />
+              )}
             </div>
             <ul
               // so the keyboard can reach a row that swipes, in Safari too
@@ -136,6 +155,67 @@ export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
         ))}
       </ul>
     </div>
+  );
+}
+
+/** A test that is open, with no tier yet. */
+const waits = (t?: TestamentTestStanding) => !!t?.open && !t.tier;
+
+/**
+ * The way to a testament's test, under its standing. A Scholar sees how many
+ * books are sealed, with a link to the next one, then a button once the test
+ * opens; after a tier, a quiet link to sit it again. An Explorer who has a
+ * stamp here gets a link to the test's page, which says who it is for.
+ */
+function TestLink({
+  testament,
+  award,
+  test,
+}: {
+  testament: Testament;
+  award: BibleAward;
+  test: TestamentTestStanding;
+}) {
+  const { sealed, total, next } = test.books;
+  if (!test.open && !award.highest && !sealed) return null;
+  const href = testamentTestHref(testament);
+  const quiet =
+    "inline-flex min-h-11 items-center font-ui text-sm text-ink link-underline";
+  if (test.tier || !test.scholar) {
+    const words = test.tier ? "Take its test again" : "See how its test opens";
+    return (
+      <Link
+        href={href}
+        aria-label={`${words}: ${award.name}`}
+        className={quiet}
+      >
+        {words}
+      </Link>
+    );
+  }
+  return (
+    <>
+      <p className="mt-1 font-ui text-xs text-ink-muted tabular-nums">
+        {sealed} of {total} books sealed.{" "}
+        {test.open ? "The test is open." : `The test opens at all ${total}.`}
+      </p>
+      {test.open ? (
+        <Link
+          href={href}
+          aria-label={`Take the test: ${award.name}`}
+          className={cn("mt-(--space-3)", buttonClass("primary"))}
+        >
+          Take the test
+          <ArrowRight aria-hidden className="size-4" />
+        </Link>
+      ) : (
+        next && (
+          <Link href={`/read/${next}#test`} className={quiet}>
+            Go to {BOOKS.find((b) => bookSlug(b) === next)?.name}
+          </Link>
+        )
+      )}
+    </>
   );
 }
 

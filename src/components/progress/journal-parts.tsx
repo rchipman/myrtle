@@ -10,6 +10,7 @@ import { bibleHref } from "@/lib/bible/bible-href";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import type { ProgressState, ReflectionRecord } from "@/lib/progress/model";
 import { parseReflectionKey } from "@/lib/progress/rules";
+import { testamentTestName } from "@/lib/progress/testament-test";
 import type { PathInfo } from "@/lib/progress/path";
 import type { JourneyData } from "@/lib/progress/hooks";
 import { PANEL_RAISED } from "@/lib/ui";
@@ -216,7 +217,7 @@ export function JournalQuestions({
                 ? `${book.name} test`
                 : kind === "pathtest" && pathTitles.get(id)
                   ? `${pathTitles.get(id)} test`
-                  : "Review",
+                  : (testamentTestName(m.milestone) ?? "Review"),
         right: m.right,
         total: m.total,
         at: m.at,

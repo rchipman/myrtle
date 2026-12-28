@@ -10,7 +10,8 @@
  */
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
 import { TIERS, type Tier } from "@/lib/tiers";
-import type { BibleBookProgress } from "./rules";
+import type { AwardFacts, BibleBookProgress } from "./rules";
+import { TESTAMENT_NAME } from "./testament-test";
 
 /** The five tiers, lowest first. */
 export const BIBLE_TIERS = ["explorer", "plus", ...TIERS] as const;
@@ -40,8 +41,7 @@ type BookRead = Pick<
 
 const NAMES: Record<BibleAwardId, string> = {
   whole: "The whole Bible",
-  OT: "Old Testament",
-  NT: "New Testament",
+  ...TESTAMENT_NAME,
 };
 
 function award(
@@ -94,6 +94,16 @@ export function bibleAwards(
     nt,
   ];
 }
+
+/** The awards as a journey summary has them, each testament's test included. */
+export const journeyBibleAwards = (j: {
+  bible: readonly BookRead[];
+  facts: Pick<AwardFacts, "testamentTests">;
+}) =>
+  bibleAwards(j.bible, {
+    OT: j.facts.testamentTests?.OT.tier,
+    NT: j.facts.testamentTests?.NT.tier,
+  });
 
 /** How many tiers there are to earn, and how many of them are. */
 export const BIBLE_AWARDS_TOTAL = 3 * BIBLE_TIERS.length;

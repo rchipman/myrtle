@@ -137,9 +137,8 @@ export function drawBookTest(
   return out.sort((a, b) => a.chapter - b.chapter);
 }
 
-/** The best book test sitting so far, if any. */
-export function bestTest(state: ProgressState, book: string) {
-  const id = bookTestId(book);
+/** The best sitting so far of the test kept under a milestone id, if any. */
+export function bestSitting(state: ProgressState, id: string) {
   let best: { right: number; total: number; share: number } | null = null;
   for (const m of state.milestones) {
     if (m.milestone !== id) continue;
@@ -159,6 +158,10 @@ export function tierFor(
   return TIERS.find((t) => low >= t.share)?.tier ?? null;
 }
 
+/** Tiers in order, for telling whether a sitting raised one: none is 0, gold highest. */
+export const tierRank = (t: BookmarkTier | null) =>
+  t ? TIERS.length - TIERS.findIndex((x) => x.tier === t) : 0;
+
 export type BookTestStanding = {
   /** Chapters with a quiz, and how many of them are passed. */
   chapters: number;
@@ -166,7 +169,7 @@ export type BookTestStanding = {
   questions: { answered: number; right: number; total: number };
   /** Every chapter question answered: the test is open. */
   open: boolean;
-  best: ReturnType<typeof bestTest>;
+  best: ReturnType<typeof bestSitting>;
   tier: BookmarkTier | null;
 };
 
@@ -176,7 +179,7 @@ export function bookTestStanding(
   chapters: ChapterQuizRef[],
 ): BookTestStanding {
   const questions = chapterQuestions(state, chapters);
-  const best = bestTest(state, book);
+  const best = bestSitting(state, bookTestId(book));
   return {
     chapters: chapters.length,
     chaptersPassed: passedChapters(state, chapters).size,

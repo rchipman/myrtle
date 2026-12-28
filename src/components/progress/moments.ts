@@ -3,6 +3,7 @@
  * the wording and the order are tested (moments.test.ts). Tone: warm and short,
  * glad the reader is learning (docs/STYLE_GUIDE.md, "Feedback tone").
  */
+import { testamentTestName } from "@/lib/progress/testament-test";
 import {
   CHOICE_NOTE_KEY,
   pendingCelebrations,
@@ -181,6 +182,16 @@ export function nextMoment(
     const id = pending.milestones[0];
     const opened = openedBy(id, stationIndex, data.stations);
     const m = parseMilestoneId(id);
+    const test = testamentTestName(id);
+    if (test)
+      return {
+        keys: [`milestone:${id}`],
+        overline: "Test passed",
+        title: `The ${test}`,
+        text: "It counts toward your Scholar award.",
+        placeholder: test,
+        href: "/journey/awards",
+      };
     const subject =
       m.kind === "cards"
         ? `${countWord(Number(m.of))} cards`

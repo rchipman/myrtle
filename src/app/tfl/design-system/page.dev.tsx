@@ -1901,7 +1901,7 @@ export default function DesignPage() {
           <Section
             id="path-test"
             title="Tests"
-            note="A test, full screen over its own backdrop: the questions one at a time, the tally, and the standing it earns (PathTestPage, PathTest, TestBackdrop, TestTally, TierStanding). Live; the Whole Story's test and Ruth's book test."
+            note="A test, full screen over its own backdrop: the questions one at a time, the tally, and the standing it earns (PathTestPage, PathTest, TestBackdrop, TestTally, TierStanding). Live; the Whole Story's test, Ruth's book test and the New Testament's."
             height={120}
           >
             <ScreenSpecimen
@@ -1909,6 +1909,11 @@ export default function DesignPage() {
               screens={[
                 { id: "path", label: "Path test", src: "/path/test" },
                 { id: "book", label: "Ruth test", src: "/read/ruth/test" },
+                {
+                  id: "testament",
+                  label: "New Testament test",
+                  src: "/journey/awards/new-testament/test",
+                },
               ]}
             />
           </Section>

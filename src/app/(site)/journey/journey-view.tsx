@@ -57,8 +57,8 @@ import {
 import { BibleAwards } from "@/components/progress/bible-awards";
 import {
   BIBLE_AWARDS_TOTAL,
-  bibleAwards,
   bibleAwardsEarned,
+  journeyBibleAwards,
 } from "@/lib/progress/bible-awards";
 import {
   JournalQuestions,
@@ -372,7 +372,7 @@ function Hub({
       : undefined;
   // as many as the awards page shows: the Bible's and the habits'
   const awardsEarned =
-    bibleAwardsEarned(bibleAwards(j.bible)) +
+    bibleAwardsEarned(journeyBibleAwards(j)) +
     usageEarned(usageCounts(j.progress, j.facts.longestStreak));
   const ideasDone = j.books.filter((b) => b.complete).length;
   const levelUpDue = useLevelUpDue(j.xp.total);
@@ -456,6 +456,7 @@ function Hub({
         pending={j.pending}
         canReview={j.canReview}
         paths={paths}
+        testaments={j.facts.testamentTests}
       />
 
       <nav aria-label="Your journey" className="mt-6">
@@ -878,7 +879,10 @@ function Awards({ j }: { j: Journey }) {
       <section aria-labelledby="bible-awards">
         <RuledHeading id="bible-awards">The Bible</RuledHeading>
         <div className="mt-6">
-          <BibleAwards awards={bibleAwards(j.bible)} />
+          <BibleAwards
+            awards={journeyBibleAwards(j)}
+            tests={j.facts.testamentTests}
+          />
         </div>
       </section>
       <section aria-labelledby="habits">
