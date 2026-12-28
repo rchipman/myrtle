@@ -88,3 +88,26 @@ for (const [w, h] of [
     await expect(page.locator("[data-letterbox]")).toHaveCount(0);
   });
 }
+
+test("a phone on its side has no room for the move: a plain cut", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 844, height: 390 });
+  await page.goto("/path/in-the-beginning#stamp");
+  const on = page.locator("[data-go-on]").first();
+  await expect(on).toBeVisible();
+  await page.evaluate(() => {
+    const w = window as unknown as { barred: number };
+    w.barred = 0;
+    const tick = () => {
+      if (document.querySelector("[data-letterbox]")) w.barred++;
+      requestAnimationFrame(tick);
+    };
+    tick();
+  });
+  await on.click();
+  await page.waitForURL("**/path/flood-and-tower**", { timeout: 60_000 });
+  expect(
+    await page.evaluate(() => (window as unknown as { barred: number }).barred),
+  ).toBe(0);
+});

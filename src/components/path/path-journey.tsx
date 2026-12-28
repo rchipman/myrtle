@@ -347,8 +347,15 @@ export function PathJourney({
       markDeckUp(m.to);
       router.push(`/path/${m.to}`);
     };
-    // Reduced motion, or a stop this board doesn't know: a plain cut.
-    if (reducedMotion() || from < 0 || to < 0) return finish();
+    // Reduced motion, a stop this board doesn't know, or a window too short
+    // for the stop to show whole between the bars (a phone on its side): a
+    // plain cut.
+    const short = (stageRef.current?.clientHeight ?? 0) < MOVE_MIN;
+    if (reducedMotion() || short || from < 0 || to < 0) {
+      setMove(null);
+      setDrawing(null);
+      return finish();
+    }
 
     setMove(m);
     setChosen(from);
@@ -994,6 +1001,10 @@ function StopToken({
 
 /** The side stop strip's height at the top of the map, kept clear. */
 const SIDE_STRIP = 76;
+
+/** The least map height a move is shown in: the foot of the medallion on the
+ * shortest map drawn (H 400: centred at 176, 160 across). */
+const MOVE_MIN = 256;
 
 /** Where cloud item k of n sits: around the medallion, clear of the caption below. */
 function placement(

@@ -1859,10 +1859,19 @@ html[data-atlas-cinema] .cinema-show {
     animation: none;
   }
 }
-.atlas-cinema-bar {
+.atlas-cinema-bar,
+[data-letterbox] {
   --cinema-bar: oklch(0.14 0.005 60);
+}
+.atlas-cinema-bar {
   background: color-mix(in oklab, var(--cinema-bar) 92%, transparent);
   animation: atlas-cinema-in 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+/* The Path's bars on the move between stops (path-journey.tsx's Letterbox):
+ * the parchment ink on the day map, the Atlas's near-black on the ink one,
+ * where that brown clashes. */
+[data-theme="ink"] [data-letterbox] {
+  background: var(--cinema-bar);
 }
 .atlas-cinema-line {
   /* parchment, so the card reads as lifted off the black bar */
