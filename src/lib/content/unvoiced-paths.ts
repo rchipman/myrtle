@@ -13,4 +13,5 @@ export const UNVOICED_PATHS: string[] = [
   "david", // path-david-narration
   "ruth", // path-ruth-narration
   "the-temple", // path-the-temple-narration
+  "mary", // path-mary-narration
 ];

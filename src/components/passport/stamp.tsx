@@ -165,6 +165,59 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M28 57 q4 -3 8 0 t8 0 t8 0 t6 0" />
     </>
   ),
+  // the manger, and the heart that kept the night
+  keptheart: () => (
+    <>
+      <path d="M12 34 H52 L46 48 H18 Z M20 48 L13 59 M44 48 L51 59 M18 59 L24 48 M46 59 L40 48" />
+      <path d="M15 41 H49 M14 34 L10 29 M22 34 L20 29 M42 34 L44 29 M50 34 L54 29" />
+      <path d="M32 27 C22 20 19 16 19 11 C19 5 28 3 32 10 C36 3 45 5 45 11 C45 16 42 20 32 27 Z" />
+    </>
+  ),
+  // Simeon's words to Mary
+  swordheart: () => (
+    <>
+      <path d="M32 55 C14 42 8 34 8 25 C8 12 25 9 32 21 C39 9 56 12 56 25 C56 34 50 42 32 55 Z" />
+      <path d="M54 5 L36 28 M59 9 L41 32 M36 28 L41 32 M48 4 L62 15" />
+      <path d="M26 41 L19 50 L18 56 L23 53 L30 44 Z" />
+    </>
+  ),
+  // the temple steps, and a teacher's scroll
+  templesteps: () => (
+    <>
+      <path d="M4 58 H60 M9 58 V51 H55 V58 M15 51 V44 H49 V51" />
+      <path d="M20 14 H44 V36 H20 Z M16 11 H20 V39 H16 Z M44 11 H48 V39 H44 Z" />
+      <path d="M18 11 V7 M18 39 V43 M46 11 V7 M46 39 V43" />
+      <path d="M25 20 H39 M25 25 H37 M25 30 H39" />
+    </>
+  ),
+  // three of the six stone jars at Cana
+  stonejars: () => (
+    <>
+      <path d="M4 57 H60 M24 26 H40 M26 26 C26 31 19 34 19 42 C19 50 24 57 27 57 H37 C40 57 45 50 45 42 C45 34 38 31 38 26" />
+      <path d="M19 42 H45 M20 37 H44" />
+      <path d="M5 34 H15 M7 34 C7 38 3 40 3 46 C3 52 6 57 8 57 M13 34 C13 36 15 38 17 40" />
+      <path d="M49 34 H59 M57 34 C57 38 61 40 61 46 C61 52 58 57 56 57 M51 34 C51 36 49 38 47 40" />
+      <path d="M32 7 C28 13 27 15 27 17 a5 5 0 0 0 10 0 C37 15 36 13 32 7 Z" />
+    </>
+  ),
+  // the full house, seen from outside its door
+  housedoor: () => (
+    <>
+      <path d="M4 57 H60 M9 57 V19 H55 V57 M5 19 H59 V13 H5 Z" />
+      <path d="M24 57 V31 H40 V57 M24 31 L35 35 V57" />
+      <path d="M31 46 h0.1" strokeWidth={2.6} />
+      <path d="M13 27 H19 V34 H13 Z M45 27 H51 V34 H45 Z" />
+    </>
+  ),
+  // the upstairs room in Jerusalem, its lamp lit
+  upperroom: () => (
+    <>
+      <path d="M4 58 H60 M10 58 V10 H54 V58 M6 10 H58 M10 38 H54" />
+      <path d="M32 10 V17 M25 23 C25 28 39 28 39 23 Z M32 23 C29 21 30 18 32 16 C34 18 35 21 32 23" />
+      <path d="M15 58 V53 H22 V48 H29 V43 H36 V38" />
+      <path d="M21 20 L17 17 M20 26 H15 M43 20 L47 17 M44 26 H49" />
+    </>
+  ),
   // David's altar on the threshing floor, answered with fire
   altarfire: () => (
     <>

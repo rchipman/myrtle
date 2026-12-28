@@ -1,0 +1,833 @@
+{
+  "id": "mary",
+  "title": "Mary: she kept these things in her heart",
+  "summary": "From a yes in Nazareth to an upper room in Jerusalem: the life of Jesus' mother, with the years after Christmas given their due.",
+  "kind": "entity",
+  "follows": "person",
+  "structure": {
+    "name": "A life in three acts",
+    "why": "Mary's story comes in three acts. She says yes to an angel. Then come years when her son's words and choices puzzle her. At last, in John, she stands near his cross, and in Acts she is praying with his friends."
+  },
+  "lesson": "The Gospels give Mary few scenes and few words. Luke tells us what she did with the things she couldn't yet explain: she kept them. She says yes to an angel, hears about a sword, and finds her son after three days, but doesn't understand his answer. Mark leaves her standing outside a crowded house. John puts her near the cross. The last time the Bible names her, she is praying with Jesus' friends. Christians honor her in different ways, and they read the same few scenes.",
+  "scene": "scene-door-paths",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "let-it-be-to-me",
+      "title": "Let it be to me",
+      "era": "jesus",
+      "when": "Elizabeth's sixth month",
+      "recap": "The angel Gabriel comes to Nazareth, to a young woman named Mary. She is pledged to marry Joseph. His greeting troubles her, Luke says, and she wonders what it means. She has found favor with God, Gabriel tells her. She will have a son named Jesus, and his kingdom will never end. Mary asks one question: “How can this be, since I am a virgin?” Gabriel answers it. Then she answers him: “I am the Lord’s servant.” Let it happen to her, she says, just as he has said.",
+      "world": "Matthew tells this from Joseph's side. Joseph learns that Mary is expecting, and he plans to end the engagement quietly, until an angel speaks to him in a dream. Luke stays with Mary. He tells us what troubled her, what she asked and what she said. In AD 431 a church council at Ephesus upheld her title Theotokos, “God-bearer.” Orthodox Christians still use it as one of her main titles, and Catholics call her the Mother of God. Protestants differ on which titles they use.",
+      "ideas": ["gabriel-and-mary"],
+      "seeIt": {
+        "place": "nazareth",
+        "ref": "Luke 1:26",
+        "caption": "Nazareth in Galilee, the town where Gabriel came to Mary."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "mary-mother-of-jesus"
+      },
+      "quizzes": ["gabriel-and-mary-quiz"],
+      "reflect": "Mary asked her question, and then she said yes. When have you said yes before you had every answer?",
+      "bridge": {
+        "after": "Gabriel has told her about Elizabeth, her relative, who is expecting too. Mary gets ready and hurries to see her."
+      },
+      "stamp": {
+        "place": "NAZARETH"
+      },
+      "claims": [
+        {
+          "text": "Gabriel comes in the sixth month, which is Elizabeth's sixth month.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:26", "Luke 1:36"],
+          "section": "when"
+        },
+        {
+          "text": "Gabriel is sent to Mary in Nazareth; his greeting troubles her, and he tells her she will have a son named Jesus.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:26-33"],
+          "section": "recap"
+        },
+        {
+          "text": "Mary asks how it can be, hears the answer and calls herself the Lord’s servant.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:34-38"],
+          "section": "recap"
+        },
+        {
+          "text": "In Matthew, Joseph plans to end the engagement quietly until an angel speaks to him in a dream.",
+          "certainty": "scripture",
+          "refs": ["Matt 1:18-21"],
+          "section": "world"
+        },
+        {
+          "text": "The Council of Ephesus in AD 431 upheld Mary’s title Theotokos, or God-bearer. It is one of her main titles among the Orthodox, and the titles in use vary among Protestants.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mary-mother-of-jesus"],
+          "section": "world"
+        },
+        {
+          "text": "Nazareth was a town in Galilee.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:26"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Gabriel tells Mary that Elizabeth is expecting, and Mary hurries to visit her.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:36", "Luke 1:39-40"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/let-it-be.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Gabriel's visit to Mary in Nazareth.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "her-song",
+      "title": "Her song",
+      "era": "jesus",
+      "when": "About three months",
+      "recap": "Mary goes into the house of Zechariah, Elizabeth's husband, and greets her. The baby in Elizabeth's womb leaps, and Elizabeth cries out that Mary is blessed, because she believed what the Lord told her. Mary answers with a song. It begins with what God has done for her, his servant. From now on every generation will call her blessed. Then it opens out, to the proud and the humble, the hungry and the rich, and to Israel. Mary stays about three months. Then she goes home.",
+      "world": "Mary sings as if it has all happened already: God has scattered the proud, God has filled the hungry. Yet Herod is still king of Judea. Christians have gone on singing her words. Catholics, Anglicans and Lutherans sing or say them at evening prayer. Orthodox churches sing them in the morning service, Matins. So Christians who honor Mary in different ways often pray in her words.",
+      "ideas": ["marys-song"],
+      "seeIt": {
+        "place": "judea",
+        "ref": "Luke 1:39",
+        "caption": "The hill country of Judah. Luke doesn't name the town where Elizabeth lived."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "elizabeth"
+      },
+      "quizzes": ["marys-song-quiz"],
+      "reflect": "Mary had Elizabeth to go to. Who do you go to first with big news?",
+      "bridge": {
+        "before": "Gabriel had spoken of Elizabeth, and she is the one Mary goes to.",
+        "after": "Mary goes home to Nazareth. Later, Luke says, a census takes her and Joseph to Bethlehem, and there her baby is born."
+      },
+      "stamp": {
+        "place": "HILL COUNTRY"
+      },
+      "claims": [
+        {
+          "text": "Mary stayed with Elizabeth about three months.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:56"],
+          "section": "when"
+        },
+        {
+          "text": "Elizabeth’s baby leaps at Mary’s greeting, and Elizabeth calls her blessed for believing.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:39-45"],
+          "section": "recap"
+        },
+        {
+          "text": "Mary sings of what God has done for her, then of the proud, the humble, the hungry, the rich and Israel.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:46-55"],
+          "section": "recap"
+        },
+        {
+          "text": "Herod was king of Judea when Luke’s story begins.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:5"],
+          "section": "world"
+        },
+        {
+          "text": "The song is part of evening prayer for Catholics, Anglicans and Lutherans, and of Matins for the Orthodox.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-magnificat"],
+          "section": "world"
+        },
+        {
+          "text": "Luke does not name the town in the hill country.",
+          "certainty": "consensus",
+          "sources": ["cambridge-luke-1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "A census takes Joseph and Mary from Nazareth to Bethlehem, where her son is born.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:1-7"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/two-mothers-and-a-song.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of Mary visiting Elizabeth.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "she-kept-these-things",
+      "title": "She kept these things",
+      "era": "jesus",
+      "when": "The night of the birth",
+      "recap": "Mary's son is born in Bethlehem. She wraps him in cloths and lays him in a manger, because there is no room for them in the inn. That night shepherds hurry in from the fields and find Mary, Joseph and the baby. They tell what they heard about this child, and everyone is amazed. Mary, Luke says, “treasured up all these things” and pondered them in her heart. On the eighth day he is named Jesus, the name Gabriel gave her.",
+      "world": "The Greek word behind “pondered” means something like “putting together.” The Cambridge commentary on Luke explains it as comparing one thing with another, and thinks Mary didn't yet see all that it meant. She has a good deal to compare: what Gabriel said, what Elizabeth cried out, and now what strangers heard in a field. How did Luke know what was in her heart? He doesn't say. Some readers think the story goes back to Mary herself.",
+      "ideas": ["shepherds-and-angels"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Luke 2:4",
+        "caption": "Bethlehem in Judea, the town of Joseph's family."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "bethlehem"
+      },
+      "quizzes": ["shepherds-and-angels-quiz"],
+      "reflect": "Everyone else that night was talking. When has it helped you to be quiet first?",
+      "bridge": {
+        "before": "All this happens far from home, in the town of Joseph's family.",
+        "after": "When the baby is about forty days old, Mary and Joseph take him to the temple in Jerusalem. A man named Simeon has been waiting for this."
+      },
+      "stamp": {
+        "place": "BETHLEHEM"
+      },
+      "claims": [
+        {
+          "text": "The angel came to the shepherds at night, on the day Jesus was born.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:8-11"],
+          "section": "when"
+        },
+        {
+          "text": "Mary lays her newborn son in a manger because there is no room in the inn.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:6-7"],
+          "section": "recap"
+        },
+        {
+          "text": "The shepherds find them and tell what they heard; everyone is amazed, and Mary ponders it.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:15-19"],
+          "section": "recap"
+        },
+        {
+          "text": "On the eighth day he is named Jesus, the name the angel had given.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:21", "Luke 1:31"],
+          "section": "recap"
+        },
+        {
+          "text": "The word for “pondered” literally means putting or casting together, comparing. Mary did not at once understand it all.",
+          "certainty": "consensus",
+          "sources": ["cambridge-luke-2"],
+          "section": "world"
+        },
+        {
+          "text": "Some readers trace Luke’s account of the birth back to Mary herself.",
+          "certainty": "speculative",
+          "sources": ["ellicott-luke-2"],
+          "section": "world"
+        },
+        {
+          "text": "Joseph went to Bethlehem because he was of the house and line of David.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The time of purification after the birth of a son was forty days in all, and then they brought the child to Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["Lev 12:2-4", "Luke 2:22", "Luke 2:25-26"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/shepherds-and-angels.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of the shepherds and the angels.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "a-sword-through-your-own-soul",
+      "title": "A sword through your own soul",
+      "era": "jesus",
+      "when": "About forty days after the birth",
+      "recap": "Mary and Joseph bring the baby to the temple, with the birds the Law asks of a mother who can't afford a lamb. A man named Simeon takes the child in his arms and praises God. His parents are amazed at what he says. Then Simeon speaks to Mary. This child will cause many in Israel to fall and rise, he tells her, and he will be a sign that people speak against. The last words are for her alone: “and a sword will pierce your soul as well.”",
+      "world": "Simeon doesn't explain the sword, and Luke doesn't either. Many Christians have looked ahead to the cross, where John says Mary stood. Catholics count this day as the first of the Seven Sorrows of Mary, and paint her with swords in her heart. Some Orthodox Christians keep an icon named “Simeon's Prophecy,” with seven swords. Luke doesn't say what Mary answered, or whether she did.",
+      "ideas": ["simeon-and-anna"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "Luke 2:27",
+        "caption": "The temple courts in Jerusalem, where Simeon met the family."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jerusalem-temple"
+      },
+      "quizzes": ["simeon-and-anna-quiz"],
+      "reflect": "Simeon gave Mary joy and a warning on the same day. What do you do with a hard word you can't understand yet?",
+      "bridge": {
+        "before": "Shepherds had brought Mary good news. Simeon brought good news too, and something harder to hear.",
+        "after": "Matthew tells of wise men, of King Herod's anger and a flight to Egypt. Luke takes the family home to Nazareth, and then he skips ahead to a boy of twelve."
+      },
+      "stamp": {
+        "place": "THE TEMPLE"
+      },
+      "claims": [
+        {
+          "text": "The Law set forty days in all before a mother’s offering for a son.",
+          "certainty": "scripture",
+          "refs": ["Lev 12:2-6", "Luke 2:22"],
+          "section": "when"
+        },
+        {
+          "text": "They bring the offering of two birds, which the Law allowed a mother who could not afford a lamb.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:22-24", "Lev 12:8"],
+          "section": "recap"
+        },
+        {
+          "text": "Simeon praises God, and his parents are amazed. He tells Mary about a sign spoken against, and a sword.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:28-35"],
+          "section": "recap"
+        },
+        {
+          "text": "John says that Mary stood near the cross.",
+          "certainty": "scripture",
+          "refs": ["John 19:25"],
+          "section": "world"
+        },
+        {
+          "text": "The prophecy of Simeon is counted first among the Seven Sorrows, and art shows Mary with swords in her heart. Some Orthodox honor an icon called Simeon’s Prophecy.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-our-lady-of-sorrows"],
+          "section": "world"
+        },
+        {
+          "text": "Simeon came into the temple courts as the parents brought the child in.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:27"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Matthew tells of the wise men, Herod and the flight to Egypt.",
+          "certainty": "scripture",
+          "refs": ["Matt 2:1-15"],
+          "section": "bridge"
+        },
+        {
+          "text": "Luke says the family went home to Nazareth, and next tells of Jesus at twelve.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:39-42"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/simeon-and-anna.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of Simeon and Anna in the temple.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "three-days-looking",
+      "title": "Three days looking",
+      "era": "jesus",
+      "when": "When Jesus is twelve",
+      "recap": "Passover is over, and Mary and Joseph are a day down the road before they learn that Jesus isn't with the group. They go back to look. When they find him in the temple, Mary is the one who speaks. “Child, why have You done this to us?” Didn't they know, he asks her, that he had to be in his Father's house? She has just said “Your father and I.” Neither parent understands. He goes home with them and obeys them, and she keeps this too.",
+      "world": "The Law called Israel's men to the great feasts. Women didn't have to make the journey, though the Cambridge commentary says it was admired when they did. Luke says that Jesus' parents went every year. The same commentary says a boy of twelve stopped being called “little” and began to be called “grown up.” So Mary is looking for a son who is nearly a man. Catholics count these three days among the Seven Sorrows of Mary.",
+      "ideas": ["the-boy-in-the-temple"],
+      "seeIt": {
+        "place": "jerusalem-temple",
+        "ref": "Luke 2:46",
+        "caption": "The temple courts, where Mary and Joseph found Jesus among the teachers."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "joseph-of-nazareth"
+      },
+      "quizzes": ["the-boy-in-the-temple-quiz"],
+      "reflect": "Mary loved her son and still didn’t understand him. Who do you love without fully understanding?",
+      "bridge": {
+        "before": "Jesus is twelve now. Luke hasn't said another word about Simeon's sword.",
+        "after": "Luke tells no more of his boyhood. When John first shows us Mary, her son is a grown man with disciples, and they are all at a wedding."
+      },
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "claims": [
+        {
+          "text": "Jesus was twelve when they went up for this Passover.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:42"],
+          "section": "when"
+        },
+        {
+          "text": "His parents travel a day before they look for him, then go back to Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:43-45"],
+          "section": "recap"
+        },
+        {
+          "text": "They find him in the temple; Mary asks why, he speaks of his Father’s house, and they do not understand.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:46-50"],
+          "section": "recap"
+        },
+        {
+          "text": "He goes home and obeys them, and his mother treasures these things.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:51"],
+          "section": "recap"
+        },
+        {
+          "text": "The Law told the men of Israel to appear before the LORD three times a year.",
+          "certainty": "scripture",
+          "refs": ["Exod 23:17", "Deut 16:16"],
+          "section": "world"
+        },
+        {
+          "text": "Women were not obliged to make the journey, but it was admired.",
+          "certainty": "consensus",
+          "sources": [
+            "cambridge-luke-2",
+            "wikipedia-three-pilgrimage-festivals"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Jesus’ parents went to Jerusalem every year for Passover.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:41"],
+          "section": "world"
+        },
+        {
+          "text": "Up to twelve a Jewish boy was called little, and after that grown up.",
+          "certainty": "consensus",
+          "sources": ["cambridge-luke-2"],
+          "section": "world"
+        },
+        {
+          "text": "The loss of the child in the temple is one of the Seven Sorrows.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-our-lady-of-sorrows"],
+          "section": "world"
+        },
+        {
+          "text": "They found him in the temple courts, among the teachers.",
+          "certainty": "scripture",
+          "refs": ["Luke 2:46"],
+          "section": "seeIt"
+        },
+        {
+          "text": "John first shows Mary at a wedding in Cana, with Jesus and his disciples there too.",
+          "certainty": "scripture",
+          "refs": ["John 2:1-2"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "do-whatever-he-tells-you",
+      "title": "Do whatever he tells you",
+      "era": "jesus",
+      "when": "A wedding at Cana",
+      "recap": "The wine has run out at a wedding, and Mary sees it. She goes to Jesus and tells him, “They have no more wine.” His answer sounds like a no: “Woman, what is that to you and to Me?” His hour hasn't come yet, he says. Mary doesn't argue. She turns to the servants. “Do whatever He tells you.” At Jesus' word they fill six stone jars to the brim with water, and the master of the banquet tastes fine wine. John calls it the first of Jesus' signs.",
+      "world": "“Woman” can sound cold in English. The Cambridge commentary on John says it isn't a rebuke, and that “Lady” would be closer. The commentary does hear a rebuke in the question that follows. John never tells us her name; he calls her the mother of Jesus. Catholic teaching sees Mary here bringing other people's needs to her son. Other readers point to where she sends the servants: to him. Her words to the servants are the last thing the Bible records her saying.",
+      "ideas": ["water-into-wine"],
+      "seeIt": {
+        "place": "cana",
+        "ref": "John 2:1",
+        "caption": "Cana in Galilee, where Mary was at the wedding."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "cana"
+      },
+      "quizzes": ["water-into-wine-quiz"],
+      "reflect": "Mary named the need and left the rest to him. What need could you name like that this week?",
+      "bridge": {
+        "before": "Mary spoke up in the temple. Years later, at a wedding, she speaks up again.",
+        "after": "From Cana Jesus goes down to Capernaum with his mother, his brothers and his disciples. Mark tells what happens to the family when the crowds come."
+      },
+      "stamp": {
+        "place": "CANA"
+      },
+      "claims": [
+        {
+          "text": "The wedding took place at Cana in Galilee, and Jesus’ mother was there.",
+          "certainty": "scripture",
+          "refs": ["John 2:1"],
+          "section": "when"
+        },
+        {
+          "text": "Mary tells Jesus the wine is gone, he answers that his hour has not come, and she tells the servants to do what he says.",
+          "certainty": "scripture",
+          "refs": ["John 2:3-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Six stone jars are filled with water, the master tastes wine, and John calls it the first sign.",
+          "certainty": "scripture",
+          "refs": ["John 2:6-11"],
+          "section": "recap"
+        },
+        {
+          "text": "“Woman” implies no rebuke and might be put as “Lady,” but the question does imply one. John never gives Mary’s name.",
+          "certainty": "consensus",
+          "sources": ["cambridge-john-2"],
+          "section": "world"
+        },
+        {
+          "text": "Catholic teaching sees at Cana the beginning of Mary’s mediation, as she brings people’s needs to her son.",
+          "certainty": "consensus",
+          "sources": ["redemptoris-mater", "wikipedia-marriage-at-cana"],
+          "section": "world"
+        },
+        {
+          "text": "Mary speaks at Cana, and after that the Bible names her but does not record her words.",
+          "certainty": "scripture",
+          "refs": ["John 2:5", "John 19:25-27", "Acts 1:14"],
+          "section": "world"
+        },
+        {
+          "text": "Cana was in Galilee.",
+          "certainty": "scripture",
+          "refs": ["John 2:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "After Cana Jesus went to Capernaum with his mother, his brothers and his disciples.",
+          "certainty": "scripture",
+          "refs": ["John 2:12"],
+          "section": "bridge"
+        },
+        {
+          "text": "Mark tells of the crowd and what his family did when they heard of it.",
+          "certainty": "scripture",
+          "refs": ["Mark 3:20-21"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "who-is-my-mother",
+      "title": "Who is my mother?",
+      "era": "jesus",
+      "when": "As the crowds grow",
+      "recap": "Word reaches Jesus' family that he can't even stop to eat. “He is out of His mind,” they say, and they set out to get him. When they arrive, Mark says who has come: his mother and his brothers. They stand outside the house and send someone in to call him. Inside, Jesus looks at the people sitting around him. “Here are My mother and My brothers!” Whoever does God's will is his family, he says. Mark leaves Mary there outside. We never learn what she was told.",
+      "world": "Did Mary say it too? Mark doesn't tell us. Is Jesus turning his mother away? In Luke's telling nobody says he is out of his mind; the family just can't get through the crowd. There Jesus calls his family “those who hear the word of God and carry it out,” and Luke has already shown Mary doing that. John says Jesus' brothers didn't believe in him, but doesn't say so of Mary. Christians differ on whether these brothers were Mary's sons, Joseph's sons or close relatives.",
+      "ideas": ["who-is-my-mother"],
+      "seeIt": {
+        "place": "capernaum",
+        "ref": "Mark 2:1",
+        "caption": "Capernaum, by the Sea of Galilee. A little earlier Mark says Jesus was at home there."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "james-brother-of-jesus"
+      },
+      "quizzes": ["who-is-my-mother-quiz"],
+      "reflect": "Mary had to stand outside and wait. When have you had to share someone you love with other people?",
+      "bridge": {
+        "before": "At Cana Mary asked, and Jesus acted. This time she and his brothers send for him from outside, and Mark doesn't say he came.",
+        "after": "The Gospels say little about Mary after this. John shows her again in Jerusalem, on the day her son is put to death on a cross."
+      },
+      "stamp": {
+        "place": "OUTSIDE"
+      },
+      "claims": [
+        {
+          "text": "Mark says a crowd had gathered again, so great that they could not eat.",
+          "certainty": "scripture",
+          "refs": ["Mark 3:20"],
+          "section": "when"
+        },
+        {
+          "text": "His family set out to take custody of him; his mother and brothers stood outside and sent for him.",
+          "certainty": "scripture",
+          "refs": ["Mark 3:20-21", "Mark 3:31-32"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus says that whoever does the will of God is his brother and sister and mother.",
+          "certainty": "scripture",
+          "refs": ["Mark 3:33-35"],
+          "section": "recap"
+        },
+        {
+          "text": "Mark does not say who spoke the words about his mind, or name Mary until the family arrives.",
+          "certainty": "scripture",
+          "refs": ["Mark 3:21", "Mark 3:31"],
+          "section": "world"
+        },
+        {
+          "text": "Luke says the family could not reach him because of the crowd, and that his family are those who hear God’s word and do it.",
+          "certainty": "scripture",
+          "refs": ["Luke 8:19-21"],
+          "section": "world"
+        },
+        {
+          "text": "In Luke, Mary answers Gabriel’s message as the Lord’s servant.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:38"],
+          "section": "world"
+        },
+        {
+          "text": "John says that Jesus’ brothers did not believe in him.",
+          "certainty": "scripture",
+          "refs": ["John 7:5"],
+          "section": "world"
+        },
+        {
+          "text": "Who were the brothers of Jesus?",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-brothers-of-jesus",
+            "vatican-catechism-born-of-mary"
+          ],
+          "positions": [
+            {
+              "label": "Mary and Joseph’s children",
+              "text": "Many Protestants take them as younger sons of Mary and Joseph.",
+              "sources": ["wikipedia-brothers-of-jesus"]
+            },
+            {
+              "label": "Joseph’s children",
+              "text": "The Eastern Orthodox Church, which also calls Mary ever-virgin, holds that they were sons of Joseph by an earlier marriage.",
+              "sources": ["wikipedia-brothers-of-jesus"]
+            },
+            {
+              "label": "Close relatives",
+              "text": "The Catholic Church teaches that Mary had no other children, so they are close relatives. Following Jerome, they are often called cousins.",
+              "sources": [
+                "vatican-catechism-born-of-mary",
+                "wikipedia-brothers-of-jesus"
+              ]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Mark says people heard that Jesus was home in Capernaum.",
+          "certainty": "scripture",
+          "refs": ["Mark 2:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "At Cana Mary told Jesus the wine was gone, and he turned water into wine.",
+          "certainty": "scripture",
+          "refs": ["John 2:3-9"],
+          "section": "bridge"
+        },
+        {
+          "text": "John shows Mary near the cross.",
+          "certainty": "scripture",
+          "refs": ["John 19:25"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "near-the-cross",
+      "title": "Near the cross",
+      "era": "jesus",
+      "when": "The day Jesus dies",
+      "recap": "In Mark, the disciples have all run away. In John, Mary is standing near the cross. Her sister is there, and Mary the wife of Clopas, and Mary Magdalene. Jesus sees his mother, and beside her the disciple he loves. “Woman, here is your son,” he says to her. Then he tells the disciple, “Here is your mother.” From that hour, John says, the disciple took her into his home. John doesn't write down anything Mary said.",
+      "world": "John doesn't name the disciple; Christian tradition has most often called him John. Why didn't Jesus leave Mary to his brothers? Many since the early church have answered that she had no other children. Others say the brothers didn't yet believe in him, so he chose a friend standing there. Catholics hear something more: in this disciple, Jesus gives Mary as a mother to everyone. Many Christians have also heard Simeon's words about the sword come true here.",
+      "ideas": ["it-is-finished"],
+      "seeIt": {
+        "place": "golgotha",
+        "ref": "John 19:17",
+        "caption": "Golgotha, the Place of the Skull, outside Jerusalem, where John says Mary stood near the cross."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "mary-magdalene"
+      },
+      "quizzes": ["it-is-finished-quiz"],
+      "reflect": "Mary couldn't stop it, and she stayed near. Who needs you to stay near, even when you can't fix things?",
+      "bridge": {
+        "before": "In Mark, Jesus asked, “Who are My mother and My brothers?” In John, he gives his mother a son.",
+        "after": "Jesus rises from the dead. None of the Gospels tells of him appearing to his mother. Her name comes up once more, in Acts."
+      },
+      "stamp": {
+        "place": "GOLGOTHA"
+      },
+      "claims": [
+        {
+          "text": "Jesus is crucified, with his mother near the cross, and dies that day.",
+          "certainty": "scripture",
+          "refs": ["John 19:25-30"],
+          "section": "when"
+        },
+        {
+          "text": "In Mark, everyone deserts Jesus when he is arrested.",
+          "certainty": "scripture",
+          "refs": ["Mark 14:50"],
+          "section": "recap"
+        },
+        {
+          "text": "Mary stands near the cross with other women; Jesus gives her and the disciple he loved to each other, and he takes her into his home.",
+          "certainty": "scripture",
+          "refs": ["John 19:25-27"],
+          "section": "recap"
+        },
+        {
+          "text": "The disciple Jesus loved is often, though not always, identified with John.",
+          "certainty": "tradition",
+          "sources": ["wikipedia-disciple-whom-jesus-loved"],
+          "section": "world"
+        },
+        {
+          "text": "Why did Jesus give his mother into the disciple’s care?",
+          "certainty": "debated",
+          "sources": ["wikipedia-brothers-of-jesus", "cambridge-john-19"],
+          "positions": [
+            {
+              "label": "She had no other children",
+              "text": "Since the time of the Church Fathers, many have reasoned that there were no other children of hers to look after her.",
+              "sources": ["wikipedia-brothers-of-jesus"]
+            },
+            {
+              "label": "His brothers did not yet believe",
+              "text": "Even if they were Mary’s sons, the Cambridge commentary says, their not believing in him would explain it.",
+              "sources": ["cambridge-john-19"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Catholic teaching hears Jesus’ words from the cross as giving Mary as mother to every person.",
+          "certainty": "tradition",
+          "sources": ["redemptoris-mater"],
+          "section": "world"
+        },
+        {
+          "text": "Christian devotion links Simeon’s sword with Mary’s sorrow at the cross.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-our-lady-of-sorrows"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus was crucified at the place called the Skull, Golgotha, near the city.",
+          "certainty": "scripture",
+          "refs": ["John 19:17-20"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jesus asks who his mother is in Mark, and gives her into the disciple’s care in John.",
+          "certainty": "scripture",
+          "refs": ["Mark 3:33", "John 19:26-27"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus rises, and Mary his mother is named again in Acts.",
+          "certainty": "scripture",
+          "refs": ["Luke 24:6-7", "Acts 1:14"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/the-place-of-the-skull.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of the crucifixion seen from far off, named and not shown up close.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "in-the-upper-room",
+      "title": "In the upper room",
+      "era": "early-church",
+      "when": "Just before Pentecost",
+      "recap": "Jesus has been taken up, and his friends walk back to Jerusalem from the Mount of Olives. They go up to the room where they are staying. Luke names the eleven apostles. With them are the women, “Mary the mother of Jesus,” and his brothers. So the brothers are here now too. Paul says that the risen Jesus appeared to James, and elsewhere he calls a James “the Lord’s brother.” This is the last time the Bible names Mary. She is in a full room, praying with everyone else.",
+      "world": "What happened to Mary after this? The Bible doesn't say. Some old traditions have her living in Jerusalem until she died, and others in Ephesus with John. The Orthodox keep her Dormition, her “falling asleep,” and believe that she was then taken up into heaven. Catholics hold as a dogma that she was taken up body and soul, the Assumption. Some Anglicans and Lutherans believe it too, and other Protestants don't. All of them share this verse, with Mary at prayer among the first believers.",
+      "ideas": ["you-will-be-my-witnesses"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "Acts 1:12-13",
+        "caption": "Jerusalem, where the believers waited and prayed in an upper room."
+      },
+      "spotlight": {
+        "kind": "place",
+        "id": "jerusalem"
+      },
+      "quizzes": ["you-will-be-my-witnesses-quiz"],
+      "reflect": "Mary ends her story praying with other people. Who could you pray or wait with?",
+      "bridge": {
+        "before": "When John's Gospel leaves Mary, she is in the disciple's home. Now more than forty days have passed, and the friends of Jesus are together again.",
+        "after": "Luke first showed Mary in Nazareth, alone with an angel. He leaves her in a full room in Jerusalem, waiting with the others for what Jesus promised."
+      },
+      "stamp": {
+        "place": "UPPER ROOM"
+      },
+      "claims": [
+        {
+          "text": "They are waiting in Jerusalem, as Jesus told them, and the day of Pentecost comes next.",
+          "certainty": "scripture",
+          "refs": ["Acts 1:4-5", "Acts 2:1"],
+          "section": "when"
+        },
+        {
+          "text": "After Jesus is taken up they return to the upper room, and the eleven pray with the women, Mary and his brothers.",
+          "certainty": "scripture",
+          "refs": ["Acts 1:9-14"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul says that Jesus appeared to James, and calls a James the Lord’s brother.",
+          "certainty": "scripture",
+          "refs": ["1 Cor 15:7", "Gal 1:19"],
+          "section": "recap"
+        },
+        {
+          "text": "Some traditions have Mary living in Jerusalem until her death, others in Ephesus with John.",
+          "certainty": "tradition",
+          "sources": ["ellicott-acts-1"],
+          "section": "world"
+        },
+        {
+          "text": "Orthodox Christians keep Mary’s Dormition and believe she was taken into heaven; the Assumption is a Catholic dogma, and some Lutherans and Anglicans accept it.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mary-mother-of-jesus"],
+          "section": "world"
+        },
+        {
+          "text": "Acts 1:14 is the last known fact of Mary’s life, as distinct from later tradition.",
+          "certainty": "consensus",
+          "sources": ["ellicott-acts-1"],
+          "section": "world"
+        },
+        {
+          "text": "They returned to Jerusalem and went to the upper room where they were staying.",
+          "certainty": "scripture",
+          "refs": ["Acts 1:12-13"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The disciple took Mary into his home; the risen Jesus appeared over forty days before he was taken up.",
+          "certainty": "scripture",
+          "refs": ["John 19:27", "Acts 1:3"],
+          "section": "bridge"
+        },
+        {
+          "text": "Luke first shows Mary in Nazareth with the angel, and last in Jerusalem, where the believers wait for what Jesus promised.",
+          "certainty": "scripture",
+          "refs": ["Luke 1:26-28", "Acts 1:4-5", "Acts 1:14"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    }
+  ]
+}

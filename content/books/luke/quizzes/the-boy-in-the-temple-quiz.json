@@ -1,0 +1,59 @@
+{
+  "id": "the-boy-in-the-temple-quiz",
+  "idea": "the-boy-in-the-temple",
+  "book": "luke",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Jesus’ parents travel a whole day without him?",
+      "choices": [
+        "He had asked to stay in Jerusalem",
+        "They thought he was in their company",
+        "They had left him with the teachers",
+        "He had gone ahead to Nazareth"
+      ],
+      "answer": 1,
+      "explanation": "They assumed he was somewhere in the group, and only then looked for him among relatives and friends.",
+      "ref": "Luke 2:44",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What was Jesus doing when they found him?",
+      "choices": [
+        "Helping the priests with the sacrifices",
+        "Reading aloud from a scroll",
+        "Waiting for them at the gate",
+        "Listening to the teachers and asking questions"
+      ],
+      "answer": 3,
+      "explanation": "He was “sitting among the teachers, listening to them and asking them questions.”",
+      "ref": "Luke 2:46",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "How did Mary say that she and Joseph had been searching?",
+      "choices": ["Anxiously", "Quietly", "Angrily", "Without hope"],
+      "answer": 0,
+      "explanation": "“Your father and I have been anxiously searching for You.”",
+      "ref": "Luke 2:48",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What did Mary do with what had happened?",
+      "choices": [
+        "She told it to the priests",
+        "She asked Jesus to explain it again",
+        "She treasured it in her heart",
+        "She told Joseph to forget it"
+      ],
+      "answer": 2,
+      "explanation": "“But His mother treasured up all these things in her heart.”",
+      "ref": "Luke 2:51",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

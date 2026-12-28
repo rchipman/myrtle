@@ -597,6 +597,10 @@ Wanted:
 | The temple | the-glory-leaves | none fits; sketch a great light above the city's east gate, moving toward the Mount of Olives, the temple dark behind it (Ezek 10:18-19, 11:23) |
 | The temple | finished-at-last | none fits; sketch a new foundation with a crowd around it, old men weeping and young people shouting for joy (Ezra 3:12-13) |
 | The temple | not-one-stone-on-another | none fits; sketch Jesus and four disciples sitting on the Mount of Olives, the temple across the valley (Mark 13:3) |
+| Mary | three-days-looking | none fits; sketch Mary and Joseph stopping short at the edge of the temple courts, a boy of twelve sitting among the teachers (Luke 2:46-48) |
+| Mary | do-whatever-he-tells-you | none fits; sketch Mary speaking to two servants beside six stone jars, the wedding guests behind (John 2:5-6) |
+| Mary | who-is-my-mother | none fits; sketch Mary and Jesus' brothers standing outside a crowded doorway, someone turning to pass the word in (Mark 3:31-32) |
+| Mary | in-the-upper-room | none fits; sketch Mary praying in a lamplit upstairs room with men and women around her (Acts 1:13-14) |
 
 ## Key ideas still short of two pictures
 

@@ -1,0 +1,59 @@
+{
+  "id": "who-is-my-mother-quiz",
+  "idea": "who-is-my-mother",
+  "book": "mark",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why couldn’t Jesus and his disciples eat?",
+      "choices": [
+        "They had no money for bread",
+        "It was a day of fasting",
+        "The crowd around them was too great",
+        "The scribes had taken the food"
+      ],
+      "answer": 2,
+      "explanation": "“Once again a crowd gathered, so that He and His disciples could not even eat.”",
+      "ref": "Mark 3:20",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus’ family say about him?",
+      "choices": [
+        "He is out of His mind",
+        "He is the Christ",
+        "He is a prophet",
+        "He is worn out"
+      ],
+      "answer": 0,
+      "explanation": "They went out to take custody of him, saying, “He is out of His mind.”",
+      "ref": "Mark 3:21",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Jesus say cannot stand if it is divided against itself?",
+      "choices": ["A mountain", "A boat", "A vineyard", "A house"],
+      "answer": 3,
+      "explanation": "“If a house is divided against itself, it cannot stand.”",
+      "ref": "Mark 3:25",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where were his mother and brothers when they sent for him?",
+      "choices": [
+        "In the synagogue",
+        "Outside",
+        "By the sea",
+        "Still in Nazareth"
+      ],
+      "answer": 1,
+      "explanation": "They “came and stood outside. They sent someone in to summon Him.”",
+      "ref": "Mark 3:31",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

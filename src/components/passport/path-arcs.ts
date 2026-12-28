@@ -60,7 +60,7 @@ const CHRISTMAS = [
   part("II", "The Birth", "Luke 1 and 2, Matthew 1", INK.gold, [
     ["his-name-is-john", "JUDEA", "John is born", "letter"],
     ["josephs-dream", "NAZARETH", "A dream", "wisdom"],
-    ["no-room", "BETHLEHEM", "The birth", "manger"],
+    ["no-room", "BETHLEHEM", "The birth", "keptheart"],
     ["shepherds-and-angels", "THE FIELDS", "That night", "tekoa"],
   ]),
   part("III", "The Light", "Luke 2, Matthew 2, John 1", INK.green, [
@@ -552,6 +552,24 @@ const THE_TEMPLE = [
   ]),
 ];
 
+const MARY = [
+  part("I", "The Yes", "Luke", INK.blue, [
+    ["let-it-be-to-me", "NAZARETH", "The sixth month", "lily"],
+    ["her-song", "HILL COUNTRY", "Three months", "songbook"],
+    ["she-kept-these-things", "BETHLEHEM", "The birth", "keptheart"],
+    ["a-sword-through-your-own-soul", "THE TEMPLE", "Forty days", "swordheart"],
+  ]),
+  part("II", "Not Yet Understood", "Luke, John, Mark", INK.bronze, [
+    ["three-days-looking", "JERUSALEM", "Age twelve", "templesteps"],
+    ["do-whatever-he-tells-you", "CANA", "A wedding", "stonejars"],
+    ["who-is-my-mother", "OUTSIDE", "The crowds", "housedoor"],
+  ]),
+  part("III", "Still There", "John, Acts", INK.violet, [
+    ["near-the-cross", "GOLGOTHA", "The day he dies", "golgotha"],
+    ["in-the-upper-room", "UPPER ROOM", "Before Pentecost", "upperroom"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -583,6 +601,7 @@ const PARTS: Record<string, Arc[]> = {
   david: reached(DAVID, 0),
   ruth: reached(RUTH, 0),
   "the-temple": reached(THE_TEMPLE, 0),
+  mary: reached(MARY, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

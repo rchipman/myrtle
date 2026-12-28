@@ -55,6 +55,17 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   david: ["psalms", "hero"], // Ter Brugghen, King David Playing the Harp
   ruth: ["ruth", "setting"], // Schnorr von Carolsfeld, Ruth in Boaz's Field
   "the-temple": ["mark", "date"], // Arch of Titus, the temple's lampstand carried off
+  mary: {
+    src: "/art/paths/mary-path.webp",
+    alt: "Mary in a blue veil sits at a reading desk with an open book, one hand lifted toward someone we can't see, against a dark background.",
+    title: "Antonello da Messina, Virgin Annunciate, about 1475",
+    credit:
+      "Galleria Regionale della Sicilia, Palermo. Public domain, via Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Virgin_Annunciate_(by_Antonello_da_Messina)_-_Galleria_Regionale_della_Sicilia,_Palermo.jpg",
+    focus: [0.5, 0.35],
+    status: "draft",
+  },
   "the-cross": {
     src: "/art/paths/the-cross-path.webp",
     alt: "Christ in a red robe and blue cloak, wearing a crown of thorns, holds a heavy wooden cross and looks up.",
