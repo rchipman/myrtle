@@ -1,8 +1,8 @@
 import Image from "@/components/myrtle/media-image";
 import { Fragment, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
-import { formatRef, isValidRef, parseRef } from "@/lib/bible/reference";
-import { chapterArt } from "@/lib/chapter-art";
+import { formatRef, isValidRef } from "@/lib/bible/reference";
+import { readingCardArt } from "@/lib/chapter-art";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { passageText, quoteSegments } from "@/lib/bible/text-core";
 import {
@@ -98,6 +98,9 @@ export type IdeaCardsProps = {
    * them out rather than show one twice, in any of its files
    * (go-further-no-repeat-pictures; slidePictures works out the same). */
   shownArt?: readonly string[];
+  /** The Path stop's id: a few of its readings show no picture
+   * (WRONG_PICTURES in lib/chapter-art.ts). */
+  stop?: string;
   className?: string;
 };
 
@@ -182,6 +185,7 @@ export function IdeaCards({
   readings,
   leads,
   shownArt: alreadyShown = [],
+  stop,
   className,
 }: IdeaCardsProps) {
   const further = withFurther && hasFurther(idea);
@@ -211,8 +215,7 @@ export function IdeaCards({
   const shownArt = new Set<string>(alreadyShown);
   const chapterPictures = cards.map((c, i) => {
     if (c.kind !== "verse" || images[i]) return undefined;
-    const at = parseRef(c.ref)?.ranges[0]?.start;
-    const img = at && chapterArt(at.book, at.chapter);
+    const img = readingCardArt(c.ref, stop);
     const keys = img ? pictureKeys(img) : [];
     if (!img || keys.some((k) => shownArt.has(k))) return undefined;
     keys.forEach((k) => shownArt.add(k));

@@ -45,7 +45,9 @@ The main shapes:
   `[first, last]` verses of the chapter its scene shows: a passage read is
   given the picture of the chapter it starts in only where their verses
   meet, and one with no `verses` only where the passage starts the chapter
-  (passageChapterArt in `src/lib/chapter-art.ts`).
+  (passageChapterArt in `src/lib/chapter-art.ts`). A Path's reading card takes
+  its chapter's picture whatever its verses, except on the stops in
+  `WRONG_PICTURES` there (readingCardArt).
 - `content/sources.json` and `content/sources/*.json`: every source, merged
   into one list. A claim or stat names a source by id, and the id must exist.
 - `content/event-sheets/<event id>.json`: a world event's one sheet

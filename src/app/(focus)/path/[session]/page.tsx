@@ -657,6 +657,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 readings={readings(`read-${i + 1}`)}
                 leads={leads(`read-${i + 1}`)}
                 shownArt={pictures.shownBefore(i)}
+                stop={session.id}
               />
             </ReadTracker>
             {read(k).sources.length > 0 && (

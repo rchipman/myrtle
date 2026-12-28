@@ -14,7 +14,7 @@
 import "server-only";
 import { isValidRef, parseRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
-import { chapterArt, passageChapterArt } from "@/lib/chapter-art";
+import { passageChapterArt, readingCardArt } from "@/lib/chapter-art";
 import { ideaPictures } from "@/lib/idea-art";
 import { assignCardImages, readAlongCards } from "@/lib/idea-cards";
 import { pictureKeys } from "@/lib/picture-work";
@@ -100,8 +100,7 @@ export function slidePictures(
       let swap: string | undefined;
       let keys = src ? [src] : [];
       if (!src && c.kind === "verse") {
-        const at = parseRef(c.ref)?.ranges[0]?.start;
-        const img = at && chapterArt(at.book, at.chapter);
+        const img = readingCardArt(c.ref, session.id);
         if (img && !pictureKeys(img).some((x) => shown.has(x))) {
           src = img.src;
           swap = img.swap?.src;
