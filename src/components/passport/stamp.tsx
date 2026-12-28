@@ -64,6 +64,75 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M6 57 Q12 54 18 57 T30 57 T42 57 T56 57" />
     </>
   ),
+  // domed granaries on the Nile, an ear of wheat between them
+  granary: () => (
+    <>
+      <path d="M4 56 H60 M6 56 V34 C6 23 26 23 26 34 V56 M38 56 V34 C38 23 58 23 58 34 V56" />
+      <path d="M13 56 V46 H19 V56 M45 56 V46 H51 V56 M12 34 H20 M44 34 H52" />
+      <path d="M32 56 V14 M32 22 C27 21 26 17 27 14 C31 15 32 18 32 22 M32 22 C37 21 38 17 37 14 C33 15 32 18 32 22 M32 31 C27 30 26 26 27 23 C31 24 32 27 32 31 M32 31 C37 30 38 26 37 23 C33 24 32 27 32 31 M32 14 C30 11 30 8 32 5 C34 8 34 11 32 14" />
+    </>
+  ),
+  // mud bricks stacked for the store cities, the mould beside them
+  bricks: () => (
+    <>
+      <path d="M4 56 H60 M8 56 V46 H56 V56 M24 46 V56 M40 46 V56" />
+      <path d="M16 46 V36 H48 V46 M32 36 V46 M24 36 V26 H40 V36" />
+      <path d="M8 12 H28 V20 H8 Z M4 12 H8 M28 12 H32 M11 15 H25" />
+      <path d="M48 28 V10 M44 10 H52 M48 28 C45 28 44 30 44 32 H52 C52 30 51 28 48 28" />
+    </>
+  ),
+  // the marked doorway, under the Passover moon
+  markeddoor: () => (
+    <>
+      <path d="M4 58 H60 M14 58 V24 H50 V58 M10 24 V17 H54 V24 Z M22 58 V31 H42 V58" />
+      <path d="M28 18 V22 M32 18 V23 M36 18 V22 M18 34 V42 M18 46 V48 M46 34 V42 M46 46 V48" />
+      <path d="M32 3 a5 5 0 1 0 0.1 0 Z M37 45 h0.1" />
+    </>
+  ),
+  // Solomon's gold shields, and the wheel of a chariot from Egypt
+  shields: () => (
+    <>
+      <path d="M8 42 V20 C8 3 34 3 34 20 V26 M8 42 H28 M13 37 V20 C13 10 29 10 29 20 V30 M13 37 H27" />
+      <path d="M21 21 a4 4 0 1 0 0.1 0 Z" />
+      <path d="M45 29 a14 14 0 1 0 0.1 0 Z M45 40 a3 3 0 1 0 0.1 0 Z M45 29 V40 M45 46 V57 M31 43 H42 M48 43 H59" />
+    </>
+  ),
+  // the staff of reed, splintered, over the river
+  brokenreed: () => (
+    <>
+      <path d="M28 52 V33 L25 28 M33 52 V31 L36 27 M28 42 H33 M28 33 L30.5 29 L33 31" />
+      <path d="M37 25 L52 9 M40 28 L55 12 M52 9 C54 7 57 9 55 12 M44 18 L47 21" />
+      <path d="M14 52 V24 M14 24 C10 20 10 13 14 9 C18 13 18 20 14 24 M14 40 C9 38 7 34 7 30 M50 52 V38 M50 38 C47 35 47 30 50 27 C53 30 53 35 50 38" />
+      <path d="M4 53 Q11 50 18 53 T32 53 T46 53 T60 53 M8 59 Q15 56 22 59 T36 59 T50 59" />
+    </>
+  ),
+  // Pharaoh's gate at Tahpanhes, and the stones Jeremiah hid in the paving
+  tahpanhes: () => (
+    <>
+      <path d="M4 48 H60 M7 48 L11 14 H25 L27 48 M57 48 L53 14 H39 L37 48 M9 14 H27 M37 14 H55" />
+      <path d="M26 27 H38 M27 32 H37 M14 24 H21 M43 24 H50" />
+      <path d="M12 48 L4 60 H60 L52 48 M26 48 L23 60 M38 48 L41 60" />
+      <path d="M28 57 L30 53 H34 L36 57 Z M12 57 L14 54 H18 L19 57 Z M45 57 L46 54 H50 L52 57 Z" />
+    </>
+  ),
+  // the road to Egypt by night
+  nightroad: () => (
+    <>
+      <path d="M22 6 C13 8 11 20 19 25 C24 28 30 26 32 22 C24 23 18 15 22 6 Z" />
+      <path d="M4 46 C16 40 26 44 34 43 C44 42 52 38 60 40 M20 60 C24 53 36 52 33 44 M42 60 C42 53 42 50 36 44" />
+      <path d="M50 40 C51 32 50 26 48 20 M48 20 C43 16 39 18 37 22 M48 20 C44 21 42 25 42 28 M48 20 C53 16 57 18 59 22 M48 20 C52 21 54 25 54 28 M48 20 C47 15 49 12 52 11" />
+      <path d="M36 8 V12 M34 10 H38 M8 30 V34 M6 32 H10" />
+    </>
+  ),
+  // the altar Isaiah saw in Egypt, the river before it
+  nilealtar: () => (
+    <>
+      <path d="M18 48 V30 H46 V48 M15 30 L14 24 L20 27 H44 L50 24 L49 30 Z M12 48 H52" />
+      <path d="M32 26 C24 23 26 16 30 13 C31 10 31 8 31 5 C37 9 41 16 38 21 C37 24 35 25 32 26 Z" />
+      <path d="M23 36 H41 M23 41 H41" />
+      <path d="M4 54 Q11 51 18 54 T32 54 T46 54 T60 54 M8 60 Q15 57 22 60 T36 60 T50 60" />
+    </>
+  ),
   horeb: (paper) => (
     <>
       <path d="M10 55 H54" />

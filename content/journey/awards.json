@@ -3339,6 +3339,26 @@
     "status": "draft"
   },
   {
+    "id": "path-egypt",
+    "title": "My people",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "egypt"
+    },
+    "summary": "You followed the road to Egypt, from Abram's famine to Isaiah's blessing.",
+    "meaning": [
+      "Egypt fed Jacob's family and later enslaved it. Israel was told to remember that it had once been a foreigner there.",
+      "Jesus was carried there as a child and was safe. Isaiah heard God call Egypt his people."
+    ],
+    "quote": {
+      "ref": "Isa 19:22",
+      "translation": "BSB",
+      "text": "And the LORD will strike Egypt with a plague; He will strike them but heal them. They will turn to the LORD, and He will hear their prayers and heal them."
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

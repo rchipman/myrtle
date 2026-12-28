@@ -570,6 +570,29 @@ const MARY = [
   ]),
 ];
 
+const EGYPT = [
+  part("I", "Bread and Bricks", "Genesis, Exodus", INK.gold, [
+    ["down-to-egypt", "THE BORDER", "Abram's day", "egypt"],
+    ["grain-for-the-world", "THE GRANARIES", "Seven lean years", "granary"],
+    [
+      "a-king-who-did-not-know-joseph",
+      "THE BRICKYARD",
+      "Date debated",
+      "bricks",
+    ],
+    ["the-night-they-left", "MIDNIGHT", "One spring night", "markeddoor"],
+  ]),
+  part("II", "Leaning on Egypt", "Kings, Prophets", INK.bronze, [
+    ["horses-and-a-pharaohs-daughter", "GOLD SHIELDS", "900s BC", "shields"],
+    ["a-staff-made-of-reed", "THE NILE", "701 to 587 BC", "brokenreed"],
+    ["back-to-egypt", "TAHPANHES", "After the fall", "tahpanhes"],
+  ]),
+  part("III", "Shelter Again", "Matthew, Isaiah", INK.green, [
+    ["out-of-egypt-a-child", "BY NIGHT", "Herod's last years", "nightroad"],
+    ["blessed-be-egypt", "THE ALTAR", "Isaiah's vision", "nilealtar"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -602,6 +625,7 @@ const PARTS: Record<string, Arc[]> = {
   ruth: reached(RUTH, 0),
   "the-temple": reached(THE_TEMPLE, 0),
   mary: reached(MARY, 0),
+  egypt: reached(EGYPT, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

@@ -1,0 +1,59 @@
+{
+  "id": "egypt-my-people-quiz",
+  "idea": "egypt-my-people",
+  "book": "isaiah",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What does Isaiah say will stand in the center of Egypt one day?",
+      "choices": [
+        "An altar to the LORD",
+        "A statue of Pharaoh",
+        "A new pyramid",
+        "An Assyrian fort"
+      ],
+      "answer": 0,
+      "explanation": "“In that day there will be an altar to the LORD in the center of the land of Egypt.”",
+      "ref": "Isa 19:19",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What will God do when the Egyptians cry out because of their oppressors?",
+      "choices": [
+        "Remind them of the Exodus",
+        "Send them to Babylon",
+        "Send them a savior to rescue them",
+        "Keep silent"
+      ],
+      "answer": 2,
+      "explanation": "“He will send them a savior and defender to rescue them.”",
+      "ref": "Isa 19:20",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "What happens after the LORD strikes Egypt?",
+      "choices": [
+        "Egypt is forgotten",
+        "He heals them, and they turn to him",
+        "The people leave for Canaan",
+        "Assyria takes the land"
+      ],
+      "answer": 1,
+      "explanation": "He will strike them but heal them, and he will hear their prayers.",
+      "ref": "Isa 19:22",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does God call Egypt in the blessing at the end?",
+      "choices": ["My enemy", "My inheritance", "My handiwork", "My people"],
+      "answer": 3,
+      "explanation": "Egypt is “My people,” Assyria “My handiwork” and Israel “My inheritance.”",
+      "ref": "Isa 19:25",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

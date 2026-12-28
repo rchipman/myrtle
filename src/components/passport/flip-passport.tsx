@@ -129,6 +129,7 @@ export const TONES: Record<string, Tone> = {
   ruth: leather(INK.bronze), // a barley field after harvest
   "the-temple": leather(INK.silver), // the pale stone of the house
   mary: leather(INK.blue), // the blue painters gave her cloak
+  egypt: leather(INK.gold), // desert sand, and grain
   // the gold of the award metals, darkened to leather: a royal ochre
   "line-of-david": [
     darker(METAL.gold.ink, 80),
@@ -340,6 +341,20 @@ const EMBLEM: Record<string, ReactNode> = {
       <path d="M0 17 C-14 7 -19 0 -19 -7 C-19 -14 -14 -18 -9 -18 C-5 -18 -2 -16 0 -12 C2 -16 5 -18 9 -18 C14 -18 19 -14 19 -7 C19 0 14 7 0 17 Z" />
       <path d="M0 9 V-3 M0 5 C-5 4 -7 1 -7 -3 C-3 -2 -1 1 0 5 M0 2 C5 1 7 -2 7 -6 C3 -5 1 -2 0 2" />
       <path d="M0 -3 C-3 -5 -3 -8 0 -11 C3 -8 3 -5 0 -3" opacity=".7" />
+    </g>
+  ),
+  // papyrus by the river, one stem whole and one bent
+  egypt: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-5 13 V-6 M-5 -6 L-14 -13 M-5 -6 L-10 -17 M-5 -6 V-19 M-5 -6 L0 -17 M-5 -6 L4 -13 M-14 -13 Q-5 -22 4 -13" />
+      <path d="M7 13 V0 L14 5 M14 5 L19 3 M14 5 L19 8 M14 5 L15 11 M19 3 Q21 9 15 11" />
+      <path d="M-19 15 Q-14 12 -9 15 T1 15 T11 15 T19 15" opacity=".7" />
     </g>
   ),
   // a flame, for the fire on Carmel and the chariot

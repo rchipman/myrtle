@@ -1,0 +1,64 @@
+{
+  "id": "abram-goes-down-to-egypt-quiz",
+  "idea": "abram-goes-down-to-egypt",
+  "book": "genesis",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Why did Abram go down to Egypt?",
+      "choices": [
+        "To find a wife for his nephew",
+        "There was a severe famine in the land",
+        "Pharaoh had invited him",
+        "God told him to settle there"
+      ],
+      "answer": 1,
+      "explanation": "“So Abram went down to Egypt to live there for a while because the famine was severe.”",
+      "ref": "Gen 12:10",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Abram ask Sarai to tell the Egyptians?",
+      "choices": [
+        "That she was a queen",
+        "That she was a widow",
+        "That he was very rich",
+        "That she was his sister"
+      ],
+      "answer": 3,
+      "explanation": "He was afraid the Egyptians would kill him if they knew she was his wife.",
+      "ref": "Gen 12:11-13",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did Abram gain while Sarai was in the palace?",
+      "choices": [
+        "Animals and servants",
+        "A house by the Nile",
+        "A seat at Pharaoh's court",
+        "A map of the road home"
+      ],
+      "answer": 0,
+      "explanation": "Pharaoh treated him well on her account, and he acquired sheep, cattle, donkeys, servants and camels.",
+      "ref": "Gen 12:16",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "How did Sarai's stay in the palace end?",
+      "choices": [
+        "Abram's men broke in at night",
+        "She ran away with Lot",
+        "Plagues struck Pharaoh's household, and he sent her back",
+        "Pharaoh lost interest in her"
+      ],
+      "answer": 2,
+      "explanation": "The LORD sent severe plagues because of Sarai, and Pharaoh told Abram to take her and go.",
+      "ref": "Gen 12:17-19",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

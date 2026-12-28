@@ -55,6 +55,16 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   david: ["psalms", "hero"], // Ter Brugghen, King David Playing the Harp
   ruth: ["ruth", "setting"], // Schnorr von Carolsfeld, Ruth in Boaz's Field
   "the-temple": ["mark", "date"], // Arch of Titus, the temple's lampstand carried off
+  egypt: {
+    src: "/art/paths/egypt-path.webp",
+    alt: "Pale temples and palm trees on an island in the wide Nile, with ruins and a few small figures on the near bank.",
+    title: "David Roberts, View of the Island of Philae, 1838",
+    credit: "Public domain, via Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:David_Roberts_Temple_Island_Philae.jpg",
+    focus: [0.5, 0.5],
+    status: "draft",
+  },
   mary: {
     src: "/art/paths/mary-path.webp",
     alt: "Mary in a blue veil sits at a reading desk with an open book, one hand lifted toward someone we can't see, against a dark background.",

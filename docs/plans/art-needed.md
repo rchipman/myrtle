@@ -601,6 +601,10 @@ Wanted:
 | Mary | do-whatever-he-tells-you | none fits; sketch Mary speaking to two servants beside six stone jars, the wedding guests behind (John 2:5-6) |
 | Mary | who-is-my-mother | none fits; sketch Mary and Jesus' brothers standing outside a crowded doorway, someone turning to pass the word in (Mark 3:31-32) |
 | Mary | in-the-upper-room | none fits; sketch Mary praying in a lamplit upstairs room with men and women around her (Acts 1:13-14) |
+| Egypt | down-to-egypt | none fits; sketch Abram and Sarai at a border post, officials looking past him to her (Gen 12:14-15) |
+| Egypt | a-staff-made-of-reed | none fits; sketch a man leaning on a reed staff that splinters under his hand, the Nile behind (Ezek 29:6-7) |
+| Egypt | back-to-egypt | none fits; sketch a tired line of families walking south, Jeremiah and Baruch among them (Jer 43:5-7) |
+| Egypt | blessed-be-egypt | none fits; sketch travellers from two directions meeting at an altar beside the Nile (Isa 19:19-23) |
 
 ## Key ideas still short of two pictures
 
