@@ -30,7 +30,7 @@ export function WeavingShelf({ weavings }: { weavings: WeavingView[] }) {
       ? `${weavings.length} deep ${weavings.length === 1 ? "dive" : "dives"}, each woven a band at a time as you read`
       : [
           done && `${done} finished`,
-          `${woven} ${woven === 1 ? "sitting" : "sittings"} in all`,
+          `${woven} ${woven === 1 ? "sitting" : "sittings"} read`,
         ]
           .filter(Boolean)
           .join(" · ");

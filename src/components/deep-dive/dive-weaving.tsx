@@ -31,7 +31,9 @@ export function useWeavingStanding(view: WeavingView): WeavingStanding | null {
   return progress ? weavingStanding(progress, view) : null;
 }
 
-/** The cloth in the 300 by 380 drawing: its corner, width and full height. */
+/** The part of the drawing shown: from just above the beam to below the posts. */
+const VIEW = { y: 18, w: 300, h: 342 };
+/** The cloth in that drawing: its corner, width and full height. */
 const CLOTH = { x: 54, y: 58, w: 192, h: 232 };
 const STITCH = 4;
 const SIGNS_ACROSS = 4;
@@ -114,7 +116,7 @@ export function DiveWeaving({
       )}
     >
       <svg
-        viewBox="0 0 300 380"
+        viewBox={`0 ${VIEW.y} ${VIEW.w} ${VIEW.h}`}
         aria-hidden
         className="block h-auto w-full overflow-visible"
       >
@@ -302,10 +304,10 @@ export function DiveWeaving({
         <span
           className="absolute overflow-hidden"
           style={{
-            left: `${(100 * x) / 300}%`,
-            top: `${(100 * y) / 380}%`,
-            width: `${(100 * w) / 300}%`,
-            height: `${(100 * h) / 380}%`,
+            left: `${(100 * x) / VIEW.w}%`,
+            top: `${(100 * (y - VIEW.y)) / VIEW.h}%`,
+            width: `${(100 * w) / VIEW.w}%`,
+            height: `${(100 * h) / VIEW.h}%`,
           }}
         >
           <FoilSheen />
