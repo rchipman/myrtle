@@ -35,7 +35,9 @@ export function ReturnFrame({
 
   function onClickCapture(e: MouseEvent<HTMLDivElement>) {
     const a = (e.target as Element).closest?.<HTMLAnchorElement>("a[href]");
-    if (!a) return;
+    // opened in a new tab, this one never leaves the page
+    if (!a || a.target === "_blank" || e.metaKey || e.ctrlKey || e.shiftKey)
+      return;
     const url = new URL(a.href, location.href);
     if (url.origin === location.origin && url.pathname.startsWith("/bible/"))
       setPageReturn(page, title);
