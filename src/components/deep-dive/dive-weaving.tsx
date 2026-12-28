@@ -24,6 +24,7 @@ import {
   WEAVING_SIGNS,
   type WeavingSign,
 } from "@/lib/weaving";
+import { woodGrain, type Plank } from "@/lib/wood-grain";
 
 /** Where the reader stands on a dive's weaving; null until progress loads. */
 export function useWeavingStanding(view: WeavingView): WeavingStanding | null {
@@ -35,6 +36,18 @@ export function useWeavingStanding(view: WeavingView): WeavingStanding | null {
 const VIEW = { y: 18, w: 300, h: 342 };
 /** The cloth in that drawing: its corner, width and full height. */
 const CLOTH = { x: 54, y: 58, w: 192, h: 232 };
+/** The wood: the beam, with its one knot, and the two posts. */
+const BEAM: Plank = {
+  ...{ x: 14, y: 26, w: 272, h: 30 },
+  along: "x",
+  seed: 11,
+  knot: 0.17,
+};
+const POSTS: Plank[] = [25, 265].map((left, i) => ({
+  ...{ x: left, y: 40, w: 10, h: 314 },
+  along: "y",
+  seed: 5 + i,
+}));
 const STITCH = 4;
 const SIGNS_ACROSS = 4;
 
@@ -75,6 +88,37 @@ function Diamond({
       stroke={stroke}
       strokeWidth="1.6"
     />
+  );
+}
+
+/** A piece of wood's grain, over its colour. */
+function Grain({ plank }: { plank: Plank }) {
+  const g = woodGrain(plank);
+  return (
+    <g fill="none" strokeLinecap="round" data-grain>
+      <path
+        d={g.dark}
+        stroke={LOOM.grainDark}
+        strokeOpacity=".5"
+        strokeWidth=".7"
+      />
+      <path
+        d={g.light}
+        stroke={LOOM.grainLight}
+        strokeOpacity=".32"
+        strokeWidth=".7"
+      />
+      {g.knot && (
+        <path
+          d={g.knot}
+          fill={LOOM.grainDark}
+          fillOpacity=".25"
+          stroke={LOOM.grainDark}
+          strokeOpacity=".6"
+          strokeWidth=".8"
+        />
+      )}
+    </g>
   );
 }
 
@@ -147,12 +191,20 @@ export function DiveWeaving({
 
         {!offLoom && (
           <>
-            <path
-              d="M30 40V352M270 40V352"
-              stroke={LOOM.post}
-              strokeWidth="10"
-              strokeLinecap="round"
-            />
+            {POSTS.map((p) => (
+              <g key={p.x}>
+                <rect
+                  x={p.x}
+                  y={p.y}
+                  width={p.w}
+                  // the grain stops short of the rounded foot
+                  height={p.h + 3}
+                  rx="5"
+                  fill={LOOM.post}
+                />
+                <Grain plank={p} />
+              </g>
+            ))}
             {/* the bare threads, each with its shaded side */}
             <path
               d={Array.from(
@@ -273,13 +325,37 @@ export function DiveWeaving({
         {/* the beam, which becomes the rod the finished cloth hangs from */}
         <g style={{ filter: LOOM.beamShadow }}>
           <rect
-            x="14"
-            y="26"
-            width="272"
-            height="30"
+            x={BEAM.x}
+            y={BEAM.y}
+            width={BEAM.w}
+            height={BEAM.h}
             rx="7"
             fill={`url(#${id}-wood)`}
           />
+          <Grain plank={BEAM} />
+          {/* the beam's sawn ends, which the rod's gold caps cover */}
+          {!offLoom &&
+            [17, 283].map((cx) => (
+              <g key={cx} fill="none" stroke={LOOM.grainDark}>
+                <ellipse cx={cx} cy="41" rx="4.5" ry="14" fill={LOOM.end} />
+                <ellipse
+                  cx={cx}
+                  cy="42"
+                  rx="2.9"
+                  ry="9"
+                  strokeOpacity=".5"
+                  strokeWidth=".7"
+                />
+                <ellipse
+                  cx={cx}
+                  cy="43"
+                  rx="1.3"
+                  ry="4"
+                  strokeOpacity=".5"
+                  strokeWidth=".7"
+                />
+              </g>
+            ))}
           {offLoom && (
             <>
               <circle cx="14" cy="41" r="10" fill={LOOM.gold} />
