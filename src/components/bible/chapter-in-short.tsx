@@ -19,7 +19,7 @@ import { CARD_LINK } from "@/lib/ui";
 export function ChapterRefresher({ from, summary }: Refresher) {
   return (
     <Disclosure title="Need a refresher?" flat className="mb-8">
-      <p className="font-read text-read-1 leading-read">
+      <p className="font-read text-read-0 leading-read">
         In {from}: {summary}
       </p>
     </Disclosure>
@@ -45,7 +45,7 @@ export function ChapterAround({
       {summary && (
         <>
           <h2 className="type-ui-heading text-ink">In short</h2>
-          <p className="mt-2 font-read text-read-1 leading-read">{summary}</p>
+          <p className="mt-2 font-read text-read-0 leading-read">{summary}</p>
         </>
       )}
       {names.length > 0 && (
