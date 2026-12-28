@@ -231,10 +231,12 @@ export default async function Page({
             )}
           >
             <div className="min-w-0">
-              <p className="type-kicker text-ink">
-                {passages[0] ?? book.title} · idea {at} of {ideas.length}
-                {idea.status === "draft" && <DraftBadge className="ml-2" />}
-              </p>
+              <div className="flex flex-wrap items-center gap-2">
+                <p className="type-kicker text-ink">
+                  {passages[0] ?? book.title} · idea {at} of {ideas.length}
+                </p>
+                {idea.status === "draft" && <DraftBadge />}
+              </div>
               <h1 className="mt-(--space-2) type-headline-l text-balance lg:type-headline-xl">
                 {idea.title}
               </h1>
@@ -496,7 +498,7 @@ function Part({
         className,
       )}
     >
-      <h2 id={id} className="scroll-mt-24 type-headline-s">
+      <h2 id={id} className="scroll-mt-24 type-headline-m lg:type-headline-s">
         {name}
       </h2>
       <div className="max-w-[44rem] min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">

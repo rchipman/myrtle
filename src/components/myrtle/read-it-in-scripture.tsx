@@ -1,7 +1,6 @@
 import { BookOpen } from "lucide-react";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "./button";
-import { cn } from "@/lib/cn";
 import { passageLink } from "@/lib/bible/verse-link";
 
 /**
@@ -35,12 +34,20 @@ export function ReadItInScripture({
   return (
     <div className="space-y-(--space-3)">
       <div className="flex flex-wrap items-center gap-x-(--space-4) gap-y-(--space-3)">
-        <ButtonLink href={first.href} variant="secondary">
+        <ButtonLink href={first.href}>
           <BookOpen aria-hidden className="size-4" />
           {/* one of them is a psalm */}
           Read {chapter.replace(/^Psalms (?=\d+$)/, "Psalm ")}
         </ButtonLink>
-        <PassageLinks links={more} className="w-auto" />
+        {more.map((l) => (
+          <Link
+            key={l.ref}
+            href={l.href}
+            className="inline-flex min-h-11 items-center type-ui-label focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            <span className="link-underline">{l.ref}</span>
+          </Link>
+        ))}
       </div>
       <p className="type-ui-caption text-ink-muted">
         A bar in the reader brings you back to this page.
@@ -76,18 +83,10 @@ export function OtherPassages({ refs }: { refs: string[] }) {
   return <PassageLinks links={linksOf(refs).slice(1)} />;
 }
 
-function PassageLinks({
-  links,
-  className,
-}: {
-  links: ReturnType<typeof linksOf>;
-  className?: string;
-}) {
+function PassageLinks({ links }: { links: ReturnType<typeof linksOf> }) {
   if (links.length === 0) return null;
   return (
-    <ul
-      className={cn("flex w-full flex-wrap gap-2 font-ui text-sm", className)}
-    >
+    <ul className="flex w-full flex-wrap gap-2 font-ui text-sm">
       {links.map((l) => (
         <li key={l.ref}>
           <Link

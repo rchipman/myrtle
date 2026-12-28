@@ -10,7 +10,7 @@ import { buttonClass } from "@/components/myrtle/button";
 
 /**
  * The idea page's call to begin: where the reader stands with this idea
- * (read, questions answered, card collected) and the page's one filled button
+ * (read, questions answered, card collected) and the page's filled button
  * into the deck, where the card is earned. Before progress
  * loads, or for a newcomer, it is simply the button. Reads and answers count
  * from anywhere, the book's pages or a path, as the card itself does.
