@@ -688,7 +688,7 @@ export function PathJourney({
               top={
                 move
                   ? // clear of the bar, and of its own float and lean
-                    (bars?.over ?? 0) + 16
+                    (bars?.over ?? 0) + 8
                   : stop.side?.length
                     ? SIDE_STRIP
                     : 0
