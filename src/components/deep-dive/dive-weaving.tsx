@@ -169,17 +169,27 @@ export function DiveWeaving({
               strokeOpacity=".5"
               strokeWidth=".8"
             />
-            {/* where each band to come will end */}
-            <path
-              d={view.sittings
-                .slice(woven.length)
-                .map((_, i) => `M${x} ${edge + (i + 1) * band}h${w}`)
-                .join("")}
-              stroke={dye.wool}
-              strokeOpacity=".7"
-              strokeWidth="1.6"
-              strokeDasharray="5 6"
-            />
+            {/* where each band to come will end; the wool is too dark to
+                show between the threads on Ink, the edging isn't */}
+            {(
+              [
+                [dye.wool, ".7", "ink:hidden"],
+                [dye.edge, "1", "hidden ink:inline"],
+              ] as const
+            ).map(([stroke, opacity, theme]) => (
+              <path
+                key={theme}
+                className={theme}
+                d={view.sittings
+                  .slice(woven.length)
+                  .map((_, i) => `M${x} ${edge + (i + 1) * band}h${w}`)
+                  .join("")}
+                stroke={stroke}
+                strokeOpacity={opacity}
+                strokeWidth="1.6"
+                strokeDasharray="5 6"
+              />
+            ))}
             {/* clay weights hold the threads taut */}
             {Array.from({ length: 8 }, (_, i) => x + 12 + i * 24).map((cx) => (
               <g key={cx}>

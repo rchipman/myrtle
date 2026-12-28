@@ -399,6 +399,22 @@
     }
   },
   {
+    "name": "moses-weaving-finished",
+    "group": "Deep dives",
+    "shows": "Every sitting of Moses' dive finished with two answers wrong: the blue weaving off the loom, its gold diamond still to earn",
+    "path": "/deep-dives/moses",
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "dives": {
+        "moses": "all"
+      },
+      "diveMisses": {
+        "moses": 2
+      }
+    }
+  },
+  {
     "name": "scholar-start",
     "group": "Reader stages",
     "shows": "A Scholar with nothing answered yet: a stop's questions are there, unanswered, and nothing asks for a mode first",
