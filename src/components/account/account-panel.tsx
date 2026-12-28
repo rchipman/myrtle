@@ -547,7 +547,9 @@ function SignedIn({
                   setConfirm(true);
                   requestAnimationFrame(() => ask.current?.focus());
                 }}
-                className="-my-3 link-underline min-h-11 cursor-pointer type-ui-label text-ink"
+                // not until the email shows whose account it is
+                disabled={busy}
+                className="-my-3 link-underline min-h-11 cursor-pointer type-ui-label text-ink disabled:cursor-not-allowed"
               >
                 Delete my account
               </button>

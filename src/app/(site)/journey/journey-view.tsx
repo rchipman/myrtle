@@ -298,7 +298,7 @@ export function JourneyView({
               <SettingsPanel id="questions" title="Questions">
                 <ModeSetting />
               </SettingsPanel>
-              {!showAccount && <YourData data={data!} />}
+              {!showAccount && <ProgressFileCard data={data!} />}
             </div>
           </div>
         </>
@@ -1086,6 +1086,32 @@ function SettingsPanel({
   );
 }
 
+/** Where an import stands: the file asked about, and what was last said. */
+function useHeldFile() {
+  const [pending, setPending] = useState<Pending | null>(null);
+  // Replace asks twice: it removes this browser's progress.
+  const [confirmReplace, setConfirmReplace] = useState(false);
+  const [message, setMessage] = useState<{
+    error: boolean;
+    text: string;
+    undo?: boolean;
+  } | null>(null);
+  return {
+    pending,
+    setPending,
+    confirmReplace,
+    setConfirmReplace,
+    message,
+    setMessage,
+  };
+}
+type HeldFile = ReturnType<typeof useHeldFile>;
+
+/** The progress file in its own card, while accounts are off. */
+function ProgressFileCard({ data }: { data: JourneyData }) {
+  return <YourData data={data} held={useHeldFile()} />;
+}
+
 /** The band's quiet links for the progress file. */
 const FILE_LINK =
   "link-underline inline-flex min-h-11 cursor-pointer items-center gap-(--space-2) type-ui-label text-ink focus-visible:outline-2 focus-visible:outline-focus";
@@ -1094,12 +1120,15 @@ const FILE_LINK =
 function AccountBand({ j, data }: { j: Journey; data: JourneyData }) {
   const portrait = usePortrait(levelStanding(j.xp.total).level);
   const stored = useSignedIn();
+  // Held here, over the signed-in and signed-out bands, so signing out
+  // doesn't lose an import's Undo.
+  const held = useHeldFile();
   return (
     <AccountPanel
       portrait={portrait}
       stored={stored}
       file={(signedIn) => (
-        <YourData data={data} band={signedIn ? "in" : "out"} />
+        <YourData data={data} held={held} band={signedIn ? "in" : "out"} />
       )}
     />
   );
@@ -1109,16 +1138,24 @@ function AccountBand({ j, data }: { j: Journey; data: JourneyData }) {
  * The progress file: its own card, or the Account band's foot (`band`), two
  * quiet links there instead of two pills.
  */
-function YourData({ data, band }: { data: JourneyData; band?: "in" | "out" }) {
+function YourData({
+  data,
+  held,
+  band,
+}: {
+  data: JourneyData;
+  held: HeldFile;
+  band?: "in" | "out";
+}) {
   const input = useRef<HTMLInputElement>(null);
-  const [pending, setPending] = useState<Pending | null>(null);
-  // Replace asks twice: it removes this browser's progress.
-  const [confirmReplace, setConfirmReplace] = useState(false);
-  const [message, setMessage] = useState<{
-    error: boolean;
-    text: string;
-    undo?: boolean;
-  } | null>(null);
+  const {
+    pending,
+    setPending,
+    confirmReplace,
+    setConfirmReplace,
+    message,
+    setMessage,
+  } = held;
 
   function download() {
     downloadProgress();

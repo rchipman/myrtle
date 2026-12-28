@@ -20,7 +20,10 @@ const SESSION = JSON.stringify(
 test("accounts off: no band, the progress file keeps its card", async ({
   page,
 }) => {
-  test.skip(ON, "this server has accounts on");
+  test.skip(
+    ON || Boolean(process.env.ACCOUNTS_E2E),
+    "this server has accounts on",
+  );
   await page.goto(SETTINGS);
   await expect(page.locator("#questions")).toBeVisible();
   await expect(page.locator("#account")).toHaveCount(0);
@@ -83,5 +86,31 @@ test.describe("accounts on", () => {
     await expect(
       band.getByRole("button", { name: "Delete my account" }),
     ).toBeFocused();
+  });
+
+  test("an import's Undo is still there after signing out", async ({
+    page,
+  }) => {
+    await page.goto(SETTINGS);
+    // planted once, not on every load, so signing out holds
+    await page.evaluate(
+      (session) => localStorage.setItem("myrtle-account", session),
+      SESSION,
+    );
+    await page.reload();
+    const band = page.locator("#account");
+    const file = page.waitForEvent("download");
+    await band.getByRole("button", { name: "Download my progress" }).click();
+    await band
+      .locator('input[type="file"]')
+      .setInputFiles(await (await file).path());
+    await band.getByRole("button", { name: "Combine" }).click();
+    const undo = band.getByRole("button", { name: "Undo import" });
+    await expect(undo).toBeVisible();
+    await band.getByRole("button", { name: "Sign out" }).click();
+    await expect(
+      band.getByRole("button", { name: "Continue with Google" }),
+    ).toBeVisible();
+    await expect(undo).toBeVisible();
   });
 });
