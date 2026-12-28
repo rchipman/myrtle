@@ -40,8 +40,12 @@ async function listen(page: Page) {
     HTMLMediaElement.prototype.play = function () {
       const file = this.src.split("/").at(-1)!.split("?")[0];
       if (!this.loop && /\/audio\//.test(this.src)) {
+        const set = window as unknown as {
+          __rate?: number;
+          __slowAsk?: boolean;
+        };
         this.playbackRate =
-          (window as unknown as { __rate?: number }).__rate ?? 6;
+          set.__slowAsk && /-ask\.mp3$/.test(file) ? 0.25 : (set.__rate ?? 6);
         (window as unknown as { __voice: HTMLMediaElement }).__voice = this;
         if (w.__said.at(-1) !== file) w.__said.push(file);
       }
@@ -233,8 +237,12 @@ async function atFirst(page: Page) {
 test("the switch turned off stops the question being read", async ({
   page,
 }) => {
+  // the question slowed from its start, so it cannot reach its end by itself
+  // before the switch is turned off, however busy the machine
+  await page.addInitScript(() => {
+    (window as unknown as { __slowAsk: boolean }).__slowAsk = true;
+  });
   await atFirst(page);
-  // slowed, so it cannot reach its end by itself
   const voice = () =>
     page.evaluate(() => {
       const el = (window as unknown as { __voice: HTMLMediaElement }).__voice;
