@@ -95,7 +95,12 @@ export function CardDeck({
     const fit = () => {
       if (!isDeck()) return el.style.removeProperty("height");
       const pad = parseFloat(getComputedStyle(el).paddingBottom) || 0;
-      el.style.height = `${card.offsetHeight + pad}px`;
+      // offsetHeight rounds to a whole pixel and the track clips: a card
+      // 228.33px tall lost the hairline that closes its verse. The computed
+      // height keeps the fraction (and, unlike the rect, ignores transforms).
+      const tall =
+        parseFloat(getComputedStyle(card).height) || card.offsetHeight;
+      el.style.height = `${Math.ceil(tall) + pad}px`;
     };
     fit();
     const ro = new ResizeObserver(fit);
