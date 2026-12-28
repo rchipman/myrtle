@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { breadcrumbs, canonical, describe } from "@/lib/seo";
+import { canonical, describe } from "@/lib/seo";
+import { googleTrail, gospelsTrail } from "@/lib/timeline-trail";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
 import {
@@ -52,6 +53,7 @@ const LINK = "link-underline";
 export default function Page() {
   const page = visibleFourGospels();
   if (!page) notFound();
+  const trail = gospelsTrail({ label: page.title, href: FOUR_GOSPELS_HREF });
   const all = new Map(getContent().sources.map((s) => [s.id, s]));
   const everySource = [
     ...new Set([
@@ -62,21 +64,8 @@ export default function Page() {
 
   return (
     <div className="pb-16">
-      <script
-        {...breadcrumbs([
-          ["Home", "/"],
-          ["The Bible timeline", "/eras"],
-          ["The Life of Jesus", "/eras/jesus"],
-          [page.title, FOUR_GOSPELS_HREF],
-        ])}
-      />
-      <Breadcrumb
-        items={[
-          { label: "Bible timeline", href: "/eras" },
-          { label: "The Life of Jesus", href: "/eras/jesus" },
-          { label: page.title },
-        ]}
-      />
+      <script {...googleTrail(trail)} />
+      <Breadcrumb items={trail} />
 
       <ReadingSurface as="article" className="mt-8">
         <header className="max-w-3xl">

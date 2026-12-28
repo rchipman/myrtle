@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { article, breadcrumbs, canonical, describe, eraTitle } from "@/lib/seo";
+import { article, canonical, describe, eraTitle } from "@/lib/seo";
+import { googleTrail, timelineTrail } from "@/lib/timeline-trail";
 import { contentDates } from "@/lib/content-dates";
 import { ElsewhereMap } from "@/components/world/elsewhere-map";
 import { shareCard } from "@/lib/share";
@@ -73,6 +74,10 @@ export default async function EraDoorPage({
   const door = doorFor((await params).era);
   if (!door) notFound();
   const eras = rolodexEras();
+  const trail = timelineTrail({
+    label: door.title,
+    href: `/eras/${door.era}`,
+  });
   const eraAt = Math.max(
     0,
     eras.findIndex((e) => e.id === door.era),
@@ -111,13 +116,7 @@ export default async function EraDoorPage({
           dates: contentDates(["content/era-doors.json"]),
         })}
       />
-      <script
-        {...breadcrumbs([
-          ["Home", "/"],
-          ["The Bible timeline", "/eras"],
-          [door.title, `/eras/${door.era}`],
-        ])}
-      />
+      <script {...googleTrail(trail)} />
       <header>
         <div className="relative left-1/2 -mt-(--space-6) w-screen -translate-x-1/2 lg:-mt-(--space-7)">
           <div className="relative h-[22rem] sm:h-[30rem] lg:h-[34rem]">
@@ -146,13 +145,7 @@ export default async function EraDoorPage({
             <div className={cn(CONTAINER, "relative flex h-full flex-col")}>
               <div className="pt-(--space-3)">
                 <div className="inline-block rounded-full bg-surface-raised/80 px-3 py-1 backdrop-blur-sm">
-                  <Breadcrumb
-                    items={[
-                      { label: "Atlas", href: `/atlas?era=${door.era}` },
-                      { label: "Bible timeline", href: "/eras" },
-                      { label: door.title },
-                    ]}
-                  />
+                  <Breadcrumb items={trail} />
                 </div>
               </div>
               <div className="grid flex-1 place-items-center">

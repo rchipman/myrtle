@@ -122,7 +122,7 @@ One line per file: its components, then the job. A component used for a job abov
 ### shell
 
 - `shell/back-to-top.tsx`: `BackToTop`. Back to top, on every long page.
-- `shell/breadcrumb.tsx`: `Breadcrumb`. A plain trail back up the Read hierarchy; the last item is the current page.
+- `shell/breadcrumb.tsx`: `Breadcrumb`. A plain trail back up the Read hierarchy; the last item is the current page. The timeline, era and Four Gospels pages take theirs from `src/lib/timeline-trail.ts`, which gives Google the same one.
 - `shell/came-from.tsx`: `CameFromRecorder`. Records where a page was opened from, so its close button goes back there. Nothing to see.
 - `shell/escape-to.tsx`: `EscapeTo`. In focus mode, Escape goes where the top bar's X goes. Nothing to see.
 - `shell/focus-bar.tsx`: `FocusBar`. The focus-mode top bar: a way out, the page's progress, My Journey.

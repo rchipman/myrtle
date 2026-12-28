@@ -11,7 +11,8 @@ import {
   FOUR_GOSPELS_HREF,
   visibleFourGospels,
 } from "@/lib/content/four-gospels";
-import { breadcrumbs, canonical, describe } from "@/lib/seo";
+import { canonical, describe } from "@/lib/seo";
+import { googleTrail, timelineTrail } from "@/lib/timeline-trail";
 import { KICKER } from "@/lib/ui";
 
 export function generateMetadata(): Metadata {
@@ -36,20 +37,11 @@ export default function BibleTimelinePage() {
   const page = bibleTimeline();
   if (!page) notFound();
   const gospels = visibleFourGospels();
+  const trail = timelineTrail();
   return (
     <div className="pb-16">
-      <script
-        {...breadcrumbs([
-          ["Home", "/"],
-          [page.title, "/eras"],
-        ])}
-      />
-      <Breadcrumb
-        items={[
-          { label: "Atlas", href: "/atlas" },
-          { label: "Bible timeline" },
-        ]}
-      />
+      <script {...googleTrail(trail)} />
+      <Breadcrumb items={trail} />
       <article className="mt-8">
         <header className="max-w-3xl">
           <p className={KICKER}>{page.kicker}</p>

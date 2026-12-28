@@ -26,7 +26,8 @@ import { claimSourceIds } from "@/lib/content/read";
 import type { GospelDifference } from "@/lib/content/schema";
 import { getContent, sourcesById } from "@/lib/content/site-content";
 import { emphasise } from "@/lib/emphasis";
-import { article, breadcrumbs, canonical, describe } from "@/lib/seo";
+import { article, canonical, describe } from "@/lib/seo";
+import { googleTrail, gospelsTrail } from "@/lib/timeline-trail";
 import { KICKER } from "@/lib/ui";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
@@ -72,6 +73,10 @@ export default async function GospelQuestionPage({
   const at = page?.differences.findIndex((x) => x.id === question) ?? -1;
   if (!page || at < 0) notFound();
   const d = page.differences[at];
+  const trail = gospelsTrail(
+    { label: page.title, href: FOUR_GOSPELS_HREF },
+    { label: d.title, href: gospelQuestionHref(d.id) },
+  );
   const prev = page.differences[at - 1];
   const next = page.differences[at + 1];
   const titles = new Map(getContent().sources.map((s) => [s.id, s]));
@@ -93,23 +98,8 @@ export default async function GospelQuestionPage({
           dates: contentDates(["content/four-gospels.json"]),
         })}
       />
-      <script
-        {...breadcrumbs([
-          ["Home", "/"],
-          ["The Bible timeline", "/eras"],
-          ["The Life of Jesus", "/eras/jesus"],
-          [page.title, FOUR_GOSPELS_HREF],
-          [d.title, gospelQuestionHref(d.id)],
-        ])}
-      />
-      <Breadcrumb
-        items={[
-          { label: "Bible timeline", href: "/eras" },
-          { label: "The Life of Jesus", href: "/eras/jesus" },
-          { label: page.title, href: FOUR_GOSPELS_HREF },
-          { label: d.title },
-        ]}
-      />
+      <script {...googleTrail(trail)} />
+      <Breadcrumb items={trail} />
 
       <ReadingSurface as="article" className="mt-8">
         <div className="grid grid-cols-1 items-start gap-(--space-6) lg:grid-cols-[minmax(0,48rem)_minmax(0,1fr)]">
