@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { STAMP_GREEN } from "@/components/myrtle/book-stamp";
 import { TierMark, type BookWon } from "@/components/progress/journey-row";
 import { METAL } from "@/lib/tiers";
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/cn";
 
 /**
  * The wreath the whole Bible's award alone wears (awards-look; Rob,

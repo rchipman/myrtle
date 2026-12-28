@@ -122,7 +122,12 @@ export function BibleAwards({ awards }: { awards: readonly BibleAward[] }) {
                 {standing(a)}
               </p>
             </div>
-            <ul className="grid grid-cols-5 gap-(--space-2) [scrollbar-width:none] @max-5xl:-mx-(--pad) @max-5xl:flex @max-5xl:snap-x @max-5xl:snap-mandatory @max-5xl:scroll-px-(--pad) @max-5xl:overflow-x-auto @max-5xl:px-(--pad)">
+            <ul
+              // so the keyboard can reach a row that swipes, in Safari too
+              tabIndex={0}
+              aria-label={`${a.name}, five awards`}
+              className="grid grid-cols-5 gap-(--space-2) [scrollbar-width:none] @max-5xl:-mx-(--pad) @max-5xl:flex @max-5xl:snap-x @max-5xl:snap-mandatory @max-5xl:scroll-px-(--pad) @max-5xl:overflow-x-auto @max-5xl:px-(--pad)"
+            >
               {BIBLE_TIERS.map((t) => (
                 <TierItem key={t} award={a} tier={t} />
               ))}
