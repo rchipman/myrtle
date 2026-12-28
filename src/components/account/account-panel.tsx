@@ -613,6 +613,8 @@ function ServiceMark({ service }: { service: Provider }) {
       width={24}
       height={24}
       unoptimized
+      // with its button, never a gap where the G belongs
+      loading="eager"
       className="size-6 shrink-0"
     />
   ) : (
