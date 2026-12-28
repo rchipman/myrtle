@@ -52,6 +52,13 @@ import {
   journeyCatalog,
   quizView,
 } from "@/lib/content/site-content";
+import { ERAS } from "@/lib/story";
+import { curl } from "@/lib/curly";
+import { chapterLead } from "@/lib/content/chapter-lead";
+import {
+  ChapterAround,
+  ChapterInShort,
+} from "@/components/bible/chapter-in-short";
 import { HardNote } from "@/components/bible/hard-note";
 import { ChapterCheck } from "@/components/progress/chapter-check";
 import { bookSketchSrc } from "@/components/myrtle/era-sketch";
@@ -237,6 +244,8 @@ export default async function Page({
     label: `${BOOK_BY_OSIS.get(after.osis)!.name} ${after.chapter}`,
   };
   const links = chapterLinks(book.osis, chapter);
+  const eraId = chapterEra(book.osis, chapter);
+  const era = ERAS.find((e) => e.id === eraId)?.label;
   // a hard chapter's note: above the text, and the read-along's autoplay
   // waits on it (MVP goal 13)
   const hard = hardNote(book.osis, chapter);
@@ -304,7 +313,7 @@ export default async function Page({
             book={id}
             chapter={chapter}
             title={title}
-            era={chapterEra(book.osis, chapter)}
+            era={eraId}
             medals={chapterMedals(book.osis, chapter)}
           />
         }
@@ -366,6 +375,12 @@ export default async function Page({
             </div>
           </header>
           {hard && <HardNote note={hard} />}
+          {quiz?.summary && (
+            <ChapterInShort
+              kicker={era ? `${title} · ${era}` : title}
+              summary={curl(quiz.summary)}
+            />
+          )}
           <ChapterMentions texts={texts} scope={scope}>
             {TRANSLATIONS.map((t, i) => {
               const { blocks, views } = texts[i];
@@ -428,6 +443,7 @@ export default async function Page({
                 : undefined
             }
           />
+          <ChapterAround {...chapterLead(id, book.osis, chapter)} />
           <PassageMark />
           <VerseMenu
             book={id}

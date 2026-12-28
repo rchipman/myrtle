@@ -1,0 +1,13 @@
+import { describe, expect, it } from "vitest";
+import { sentenceCount } from "./style";
+describe("sentenceCount", () => {
+  it("counts a chapter summary's sentences, quotes and all", () => {
+    expect(
+      sentenceCount('The crowds shout "Hosanna!" The next day he leaves.'),
+    ).toBe(2);
+    expect(sentenceCount('"Help my unbelief!", he says, and it is done.')).toBe(
+      1,
+    );
+    expect(sentenceCount("One, two: three. Four? Five.")).toBe(3);
+  });
+});

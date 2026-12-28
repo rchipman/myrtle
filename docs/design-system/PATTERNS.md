@@ -65,6 +65,8 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **Scripture quoted**: `QuoteBlock`, the one way to show Scripture, a whole passage in Where to read included (`PassageReader` wraps it) (myrtle/quote-block.tsx) under a `VerseRule` (myrtle/verse-rule.tsx) with the open book; words from outside the Bible are a `WorkQuoteBlock` (myrtle/work-quote.tsx), never the open book. Pages: every reading page. Specimen: #speech.
 - **The four Gospels side by side**: `Accounts`, `Views` and `HowWeKnow` (gospels/gospel-accounts.tsx), four columns that stack on a phone, then each explanation with who holds it. Pages: /four-gospels, /four-gospels/[question]. Specimen: #gospel-pages.
 
+- **Myrtle's words around a chapter**: `ChapterInShort` above the Bible text (two sentences), `ChapterAround` below it, the names we have written about as chips and up to three key ideas as cards (bible/chapter-in-short.tsx). Pages: /bible/[book]/[chapter]. Specimen: #gospel-pages.
+
 ### Names in the text
 
 - **A name the reader can look up**: `GlossChip` (myrtle/gloss-chip.tsx) in the reader, `MentionChip` (myrtle/mention-chip.tsx) in idea prose, `EntityChip` (myrtle/entity-chip.tsx) in a row of tags. Pages: every reading page. Specimen: #chips.

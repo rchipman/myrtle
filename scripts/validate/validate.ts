@@ -45,7 +45,7 @@ import {
   type Status,
   type Tags,
 } from "../../src/lib/content/schema";
-import { lintProse } from "../../src/lib/content/style";
+import { lintProse, sentenceCount } from "../../src/lib/content/style";
 import { portraitShelf } from "../../src/lib/art";
 import {
   SHEETS,
@@ -1160,6 +1160,11 @@ export function validate(
       err(q.file, "chapter", `${info.name} has ${info.chapters} chapters`);
     if (q.questions.length < 3 || q.questions.length > 4)
       err(q.file, "questions", "a chapter quiz has three or four questions");
+    if (q.summary) {
+      if (sentenceCount(q.summary) !== 2)
+        err(q.file, "summary", "a chapter's summary is two sentences");
+      prose(q.file, "summary", [q.summary]);
+    }
     q.questions.forEach((qq, i) => {
       // The Bible-text side is for study: four choices, all of them plausible.
       if (qq.choices.length !== 4)
@@ -1190,6 +1195,8 @@ export function validate(
   for (const q of content.quizzes) {
     if (q.file.includes("/chapters/") && q.chapter === undefined)
       err(q.file, "chapter", "a quiz in chapters/ needs its chapter number");
+    if (q.summary && q.chapter === undefined)
+      err(q.file, "summary", "only a chapter's quiz carries a summary");
     if (!books.has(q.book)) err(q.file, "book", `unknown book "${q.book}"`);
     if (q.idea && !ideaIds.has(q.idea))
       err(q.file, "idea", `unknown key idea "${q.idea}"`);

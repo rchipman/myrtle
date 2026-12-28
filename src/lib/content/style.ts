@@ -124,3 +124,12 @@ export function lintProse(paragraphs: string[]): StyleIssue[] {
     });
   return out;
 }
+
+/**
+ * How many sentences a line runs to: a stop, any closing quote, then a
+ * capital or the end. A quoted "Hosanna!" mid-sentence before a capitalised
+ * name would count twice; reword it.
+ */
+export function sentenceCount(text: string): number {
+  return text.match(/[.?!]["”'’]?(?=\s+["“]?[A-Z]|\s*$)/g)?.length ?? 0;
+}
