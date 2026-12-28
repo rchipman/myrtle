@@ -187,6 +187,49 @@
     }
   },
   {
+    "name": "bible-sections-partway",
+    "group": "Bible awards",
+    "shows": "Partway through the Bible: The Whole Story's first two arcs walked, the Gospels and Acts read, the Law half read (94 of 187 chapters), three of its five decks finished and all of Wisdom's",
+    "path": "/journey/awards",
+    "recipe": {
+      "mode": "explorer",
+      "days": 60,
+      "chapters": {
+        "matthew": "all",
+        "mark": "all",
+        "luke": "all",
+        "john": "all",
+        "acts": "all",
+        "genesis": "all",
+        "exodus": "all",
+        "leviticus": 4
+      },
+      "ideas": {
+        "genesis": "all",
+        "exodus": "all",
+        "leviticus": "all",
+        "job": "all",
+        "psalms": "all",
+        "proverbs": "all",
+        "ecclesiastes": "all",
+        "song-of-songs": "all"
+      },
+      "cards": {
+        "genesis": "all",
+        "exodus": "all",
+        "leviticus": "all",
+        "job": "all",
+        "psalms": "all",
+        "proverbs": "all",
+        "ecclesiastes": "all",
+        "song-of-songs": "all"
+      },
+      "paths": {
+        "whole-story": 9
+      }
+    }
+  },
+  {
     "name": "genesis-deck",
     "group": "Decks",
     "shows": "Every Genesis card collected by answering: a gold deck",
