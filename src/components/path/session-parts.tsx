@@ -779,7 +779,7 @@ function ReflectCards({
       </div>
       <div>
         <h3 id={id} className="type-kicker text-ink">
-          This stop&rsquo;s cards
+          This step&rsquo;s cards
         </h3>
         <p className="mt-1 type-ui-caption text-ink-muted" role="status">
           {words}
@@ -859,7 +859,7 @@ function OpenCards({
   );
   return (
     <Spread
-      deck={{ id: session, title: "This stop’s cards", faces, backs }}
+      deck={{ id: session, title: "This step’s cards", faces, backs }}
       standing={standing}
       start={start}
       onClose={onClose}

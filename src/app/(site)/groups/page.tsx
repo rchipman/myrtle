@@ -25,7 +25,7 @@ const HREF = "/groups";
 export const metadata: Metadata = {
   title: "Use Myrtle with a group",
   ...canonical(HREF),
-  description: `Seven weeks through The Whole Story for Lent ${YEAR}: everyone reads a few short stops each week, and the group meets once to talk about them. Free, with no sign-up.`,
+  description: `Seven weeks through The Whole Story for Lent ${YEAR}: everyone reads a few short steps each week, and the group meets once to talk about them. Free, with no sign-up.`,
 };
 
 function Ring({ icon: Icon }: { icon: LucideIcon }) {
@@ -135,7 +135,7 @@ export default function Page() {
             </h1>
             <p className="mt-4 max-w-prose font-reading text-xl text-ink-muted print:hidden">
               Seven weeks through The Whole Story, from creation to the empty
-              tomb, ending on Easter Sunday. Everyone reads a few short stops on
+              tomb, ending on Easter Sunday. Everyone reads a few short steps on
               their own each week, and the group meets once to talk about them.
             </p>
           </header>
@@ -178,10 +178,10 @@ export default function Page() {
                 <Ring icon={Footprints} />
                 <div>
                   <h3 className={PANEL_HEADING}>
-                    {throughEaster} stops, through Easter Sunday
+                    {throughEaster} steps, through Easter Sunday
                   </h3>
                   <p className="mt-1 font-ui text-sm text-ink-muted">
-                    The Whole Story walks the Bible in order. A stop takes about
+                    The Whole Story walks the Bible in order. A step takes about
                     10 minutes: a short read, a picture, a question or two, and
                     a moment to reflect.
                   </p>
@@ -192,9 +192,9 @@ export default function Page() {
                 <div>
                   <h3 className={PANEL_HEADING}>Read alone, talk together</h3>
                   <p className="mt-1 font-ui text-sm text-ink-muted">
-                    Each person reads the week&rsquo;s stops in their own time.
+                    Each person reads the week&rsquo;s steps in their own time.
                     When you meet, start with the week&rsquo;s question below;
-                    it is the one the path asks at that stop&rsquo;s Reflect.
+                    it is the one the path asks at that step&rsquo;s Reflect.
                   </p>
                 </div>
               </li>
@@ -204,7 +204,7 @@ export default function Page() {
                   <h3 className={PANEL_HEADING}>The hard parts are named</h3>
                   <p className="mt-1 font-ui text-sm text-ink-muted">
                     The flood, the conquest and the exile are in the story, and
-                    the path says so plainly. Every stop shows its sources and
+                    the path says so plainly. Every step shows its sources and
                     how sure we are.
                   </p>
                 </div>
@@ -262,8 +262,8 @@ export default function Page() {
                   </ul>
                   <p className="mt-2 type-ui-caption text-ink-muted print:hidden">
                     {w.after
-                      ? `${w.stops.length} stops to finish the path, for one more meeting or on your own`
-                      : `${w.stops.length} stops · about ${minutes} minutes`}
+                      ? `${w.stops.length} steps to finish the path, for one more meeting or on your own`
+                      : `${w.stops.length} steps · about ${minutes} minutes`}
                   </p>
                 </div>
                 {w.asked && (
@@ -332,7 +332,7 @@ export default function Page() {
             {SITE_URL.replace(/^https:\/\//, "")}
             {HREF}
           </span>
-          . Each stop is about {perStop} minutes; your place is kept on your own
+          . Each step is about {perStop} minutes; your place is kept on your own
           phone or computer.
         </p>
       </div>

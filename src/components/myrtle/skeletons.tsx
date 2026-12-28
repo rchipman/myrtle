@@ -435,7 +435,7 @@ function FocusFrameSkeleton({
  * foot bar with Play in the middle and Continue at the end.
  */
 export function StopSkeleton({
-  label = "the stop",
+  label = "the step",
   from,
 }: {
   label?: string;

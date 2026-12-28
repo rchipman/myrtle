@@ -42,10 +42,10 @@ for (const width of [1280, 390]) {
         await page.goto("/path");
         if (way === "playing") {
           // a move along the road starts the board's beds
-          await page.getByRole("button", { name: "Next stop" }).click();
+          await page.getByRole("button", { name: "Next step" }).click();
           await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
           // back to stop 1, playing on
-          await page.getByRole("button", { name: "Previous stop" }).click();
+          await page.getByRole("button", { name: "Previous step" }).click();
         }
         await page.getByRole("link", { name: /Walk the path/ }).click();
         await page.waitForURL(/\/path\/in-the-beginning/);
@@ -69,7 +69,7 @@ for (const width of [1280, 390]) {
       await page.waitForTimeout(1500);
       expect(await bedsPlaying(page)).toEqual([]);
       // a move along the road leaves the hold alone
-      await page.getByRole("button", { name: "Next stop" }).click();
+      await page.getByRole("button", { name: "Next step" }).click();
       await page.waitForTimeout(1500);
       expect(await bedsPlaying(page)).toEqual([]);
       await expect(play).toBeVisible();

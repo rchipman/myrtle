@@ -256,7 +256,7 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
   };
   return (
     <aside
-      aria-label="Parts of this stop"
+      aria-label="Parts of this step"
       data-stop-list
       data-open={open || undefined}
       className={cn(
@@ -279,7 +279,7 @@ export function StopPartsAside(props: Parameters<typeof PartsList>[0]) {
           aria-expanded={open}
           aria-controls={listId}
           aria-label={open ? "Fold the parts list away" : "Show the parts list"}
-          data-tip={open ? "Fold the list away" : "Parts of this stop"}
+          data-tip={open ? "Fold the list away" : "Parts of this step"}
           className="grid size-10 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
         >
           {open ? (
@@ -312,8 +312,8 @@ export function StopPartsSheet(props: Parameters<typeof PartsList>[0]) {
       <button
         type="button"
         aria-haspopup="dialog"
-        aria-label="Parts of this stop"
-        data-tip="Parts of this stop"
+        aria-label="Parts of this step"
+        data-tip="Parts of this step"
         onClick={() => box.current?.showModal()}
         className="grid size-11 shrink-0 place-items-center rounded-full text-ink-muted hover:bg-ink/5 hover:text-ink focus-visible:outline-2 focus-visible:outline-focus lg:hidden"
       >

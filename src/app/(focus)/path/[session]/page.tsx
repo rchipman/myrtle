@@ -842,8 +842,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     {
       id: STAMP_STEP,
       label: "Your stamp",
-      slide: "The stamp for this stop",
-      title: "The stamp for this stop",
+      slide: "The stamp for this step",
+      title: "The stamp for this step",
       quietTitle: true,
       content: (
         <StampSlide session={session.id}>
@@ -885,7 +885,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                   {
                     id: next.id,
                     title: next.title,
-                    kind: `On the road · Stop ${next.n}`,
+                    kind: `On the road · Step ${next.n}`,
                     minutes: next.minutes,
                     road: true,
                     stop: next.n,

@@ -82,9 +82,9 @@ for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 900 });
     await scholar(page);
     await page.goto("/path");
-    await page.getByRole("button", { name: "Next stop" }).click();
-    await page.getByRole("button", { name: "Next stop" }).click();
-    await expect(page.getByText(/stamp it to open this stop/)).toBeVisible();
+    await page.getByRole("button", { name: "Next step" }).click();
+    await page.getByRole("button", { name: "Next step" }).click();
+    await expect(page.getByText(/stamp it to open this step/)).toBeVisible();
     await expect(page.getByRole("button", { name: /^Listen to / })).toHaveCount(
       0,
     );
@@ -96,12 +96,12 @@ for (const width of [1280, 390]) {
   }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/path");
-    await page.getByRole("button", { name: "Next stop" }).click();
-    await page.getByRole("button", { name: "Next stop" }).click();
+    await page.getByRole("button", { name: "Next step" }).click();
+    await page.getByRole("button", { name: "Next step" }).click();
     await expect(
       page.getByRole("link", { name: /Walk the path/ }),
     ).toBeVisible();
-    await expect(page.getByText(/stamp it to open this stop/)).toHaveCount(0);
+    await expect(page.getByText(/stamp it to open this step/)).toHaveCount(0);
     await expect(
       page.getByRole("button", { name: /^Listen to / }),
     ).toBeVisible();

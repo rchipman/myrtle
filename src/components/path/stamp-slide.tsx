@@ -144,7 +144,7 @@ export function StampSlide({
   const left = useSlidesLeft();
   const { arcs } = usePathArcs();
   const at = stopStamp(arcs, path, session);
-  const place = at ? placeName(at.stop.place) : "This stop";
+  const place = at ? placeName(at.stop.place) : "This step";
   const marks = left?.marks ?? [];
   const read = marks.filter((m) => m.read).length;
   const first = left?.unread[0];

@@ -1181,14 +1181,14 @@ export function StopNarrator({
             onNext={on}
             prevLabel="Back a part"
             nextLabel="On a part"
-            where="Where in this stop"
+            where="Where in this step"
             time={`${clock(before + into)} of ${clock(total)}`}
           />
         </span>
         {(beds.music || beds.scene) && (
           <SoundMix
             id="stop-sound"
-            heading="Under the stop"
+            heading="Under the step"
             end
             clear=".narr-band[data-shown] .atlas-cinema-line"
             bedsOn={beds.started}

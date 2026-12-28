@@ -499,7 +499,7 @@ export function ReadingSettingsControls({ part }: { part?: Part } = {}) {
           <ReadQuestionsSwitch />
           <Switch
             label="Keep the screen on while listening"
-            hint="The screen does not dim or lock while a stop or chapter is read aloud, or the Atlas plays in watch mode."
+            hint="The screen does not dim or lock while a step or chapter is read aloud, or the Atlas plays in watch mode."
             checked={keepOn}
             onChange={setKeepScreenOn}
           />

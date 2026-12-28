@@ -47,7 +47,7 @@ for (const [w, h] of [
           bare.push("header");
         if (foot.bottom < innerHeight) bare.push("foot of the window");
         for (const b of board.querySelectorAll(
-          'ol button, [aria-label="Previous stop"], [aria-label="Next stop"]',
+          'ol button, [aria-label="Previous step"], [aria-label="Next step"]',
         ))
           if (!covered(b.getBoundingClientRect()))
             bare.push(b.getAttribute("aria-label") ?? "a control");
@@ -84,7 +84,7 @@ for (const [w, h] of [
 
     // Back lands on the board itself, its header and numbers showing.
     await page.goBack();
-    await expect(page.getByRole("button", { name: "Next stop" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Next step" })).toBeVisible();
     await expect(page.locator("[data-letterbox]")).toHaveCount(0);
   });
 }

@@ -4,7 +4,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test";
  * Every tooltip, popover and floating card stays on screen near any edge
  * (popover-portal-edge; Rob, 2026-12-21: "let's add a review of all
  * tooltips and popovers to ensure they are all portables and edge aware").
- * His case: the stop's sound menu ("Under the stop") opened from the foot
+ * His case: the stop's sound menu ("Under the step") opened from the foot
  * at 390 on his iPhone ran off the right edge, its sliders cut. "That's
  * safari too so check webkit": each case runs in WebKit (iPhone, 390) and
  * Chromium (1280), and WebKit at 1280 and Chromium at 390 too.

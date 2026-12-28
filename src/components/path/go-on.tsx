@@ -105,7 +105,7 @@ export function GoOnButton({ go }: { go: GoOn }) {
       className={`${buttonClass(variant)} whitespace-nowrap`}
     >
       <span>
-        On to stop {go.to.n}
+        On to step {go.to.n}
         <span className="max-sm:sr-only">
           : {go.to.title} · {go.to.minutes} min
         </span>
@@ -190,7 +190,7 @@ export function stampLeft(
   return (
     <>
       {read}
-      {win} to gild this stop&rsquo;s stamp.
+      {win} to gild this step&rsquo;s stamp.
     </>
   );
 }

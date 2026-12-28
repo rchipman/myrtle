@@ -588,7 +588,7 @@ export function SessionSteps({
                     >
                       <SoundMix
                         id="stop-sound"
-                        heading="Under the stop"
+                        heading="Under the step"
                         voice={false}
                         end
                         mix={beds.mix}

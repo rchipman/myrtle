@@ -68,7 +68,7 @@ export function ReadyForYou({
             ? "Every card in the book collected: a short review of them"
             : m.kind === "cards"
               ? "A short review of the cards you've collected"
-              : "You reached a new stop: a short review of your cards",
+              : "You reached a new step: a short review of your cards",
       });
 
   for (const b of books ?? []) {
@@ -95,7 +95,7 @@ export function ReadyForYou({
       title: `${/^the /i.test(p.title) ? "" : "The "}${p.title} test`,
       detail: s.best
         ? `Best so far ${pct(s.best.share)}; a good score seals your passport`
-        : "Every stop is gilt: the Scholar's test is open",
+        : "Every step is gilt: the Scholar's test is open",
     });
   }
 

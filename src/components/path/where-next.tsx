@@ -89,7 +89,7 @@ function Card({ c }: { c: WhereNextChoice }) {
           {c.title}
         </p>
         <p className="mt-(--space-1) inline-flex items-center gap-1 type-ui-body font-medium text-ink">
-          {c.road ? `On to stop ${c.stop}` : "Take the side stop"}
+          {c.road ? `On to step ${c.stop}` : "Take the side stop"}
           <ArrowRight aria-hidden className="size-4" />
         </p>
       </div>

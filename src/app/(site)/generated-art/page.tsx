@@ -534,8 +534,8 @@ export default async function Page() {
       node: (
         <Group
           id="path-stop-sketches"
-          title="Path stop sketches"
-          note="One for each stop on a path, at the head of its session. With AI art off, the stop's painting or its era's scene shows instead."
+          title="Path step sketches"
+          note="One for each step on a path, at its head. With AI art off, the step's painting or its era's scene shows instead."
         >
           <Pictures
             items={sketches.stops}
@@ -553,7 +553,7 @@ export default async function Page() {
         <Group
           id="deep-dive-sketches"
           title="Deep dive sketches"
-          note="Scenes on the deep dives that no painting or photo shows: a sitting's head, a section's banner, a picture in the text. A dive also borrows Path stop sketches, listed above with the dive among their places. With AI art off, the slot's painting or its hatched placeholder shows instead."
+          note="Scenes on the deep dives that no painting or photo shows: a sitting's head, a section's banner, a picture in the text. A dive also borrows Path step sketches, listed above with the dive among their places. With AI art off, the slot's painting or its hatched placeholder shows instead."
         >
           <Pictures
             items={sketches.dives}

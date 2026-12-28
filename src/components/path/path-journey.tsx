@@ -300,7 +300,7 @@ export function PathJourney({
   // (path-board-sound)
   // the corner widget names it, pauses it and holds the levels: the board
   // has no sound button of its own (global-sound-widget, mock B)
-  const sound = useBoardSound(stops[sel]?.sound, false, `Stop ${sel + 1}`);
+  const sound = useBoardSound(stops[sel]?.sound, false, `Step ${sel + 1}`);
   const hasSound = stops.some((s) => s.sound?.music || s.sound?.scene);
   useLook(hasSound ? { weather: true, scenes: true } : undefined);
 
@@ -536,7 +536,7 @@ export function PathJourney({
   return (
     <section
       ref={board}
-      aria-label="The path, stop by stop"
+      aria-label="The path, step by step"
       aria-roledescription="carousel"
       inert={move ? true : undefined}
       onKeyDown={onKey}
@@ -728,7 +728,7 @@ export function PathJourney({
             style={{ "--paper": PAPER } as React.CSSProperties}
           >
             <p className="type-kicker text-ink">
-              Stop {shown.n} of {stops.length} · {shown.eraLabel}
+              Step {shown.n} of {stops.length} · {shown.eraLabel}
               {shown.linkLabel && ` · ${shown.linkLabel}`}
             </p>
             <h2 className="mt-1 font-read text-2xl leading-tight font-medium text-ink sm:text-3xl">
@@ -901,7 +901,7 @@ function StopToken({
   onSelect: () => void;
 }) {
   const scale = grown ? 1 : small / size;
-  const label = `Stop ${stop.n}: ${stop.title}${
+  const label = `Step ${stop.n}: ${stop.title}${
     state.mastered ? ", mastered" : state.open ? "" : ", not open yet"
   }`;
   return (
@@ -1474,7 +1474,7 @@ function Controls({
         key={s.id}
         type="button"
         onClick={() => go(i)}
-        aria-label={`Stop ${s.n}: ${s.title}${st.mastered ? ", stamped" : ""}`}
+        aria-label={`Step ${s.n}: ${s.title}${st.mastered ? ", stamped" : ""}`}
         aria-current={i === sel ? "step" : undefined}
         data-tip={s.title}
         className={cn(
@@ -1535,7 +1535,7 @@ function Controls({
           className={arrow}
           onClick={() => go(sel - 1)}
           disabled={sel === 0}
-          aria-label="Previous stop"
+          aria-label="Previous step"
         >
           <ChevronLeft className="size-5" />
         </button>
@@ -1553,7 +1553,7 @@ function Controls({
           className={arrow}
           onClick={() => go(sel + 1)}
           disabled={sel === stops.length - 1}
-          aria-label="Next stop"
+          aria-label="Next step"
         >
           <ChevronRight className="size-5" />
         </button>
@@ -1575,7 +1575,7 @@ function Controls({
           <p className="inline-flex items-center gap-2 rounded-full border border-dashed border-rule-strong px-5 py-3 text-center font-ui text-sm text-ink-muted">
             <Lock className="size-4 shrink-0" />
             {prev
-              ? `Finish “${stops[sel - 1].title}” and stamp it to open this stop.`
+              ? `Finish “${stops[sel - 1].title}” and stamp it to open this step.`
               : "Not open yet."}
           </p>
         )}

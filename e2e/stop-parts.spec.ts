@@ -46,7 +46,7 @@ for (const width of [390, 768]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto(STOP);
     await expect(page.locator("[data-stop-list]")).toBeHidden();
-    await page.getByRole("button", { name: "Parts of this stop" }).click();
+    await page.getByRole("button", { name: "Parts of this step" }).click();
     const sheet = page.getByRole("dialog", { name: "In the order it is told" });
     await expect(sheet).toBeVisible();
     await sheet.getByRole("button", { name: "Genesis 9:13–15" }).click();

@@ -41,7 +41,7 @@ async function boardPlaying(page: Page, width: number) {
   await page.addStyleTag({
     content: "nextjs-portal { display: none !important; }",
   });
-  await page.getByRole("button", { name: "Next stop" }).click();
+  await page.getByRole("button", { name: "Next step" }).click();
   await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
   const pill = page.locator("[data-sound-pill]");
   await expect(
@@ -63,7 +63,7 @@ for (const width of [1280, 390]) {
     await expect(page.locator("[data-sound-pill]")).toHaveCount(0);
     // the Continue pill and the footer drop back with it (globals.css)
     // and a move along the road plays the board again
-    await page.getByRole("button", { name: "Next stop" }).click();
+    await page.getByRole("button", { name: "Next step" }).click();
     await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
     await expect(page.locator("[data-sound-pill]")).toHaveCount(1);
   });
@@ -78,7 +78,7 @@ for (const width of [1280, 390]) {
     await expect.poll(() => bedsPlaying(page)).toEqual([]);
     await expect(page.locator("[data-sound-pill]")).toHaveCount(0);
     // the board has no other control: a move along the road plays again
-    await page.getByRole("button", { name: "Next stop" }).click();
+    await page.getByRole("button", { name: "Next step" }).click();
     await expect.poll(() => bedsPlaying(page)).not.toEqual([]);
     await expect(page.locator("[data-sound-pill]")).toHaveCount(1);
   });
