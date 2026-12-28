@@ -605,6 +605,8 @@ Wanted:
 | Egypt | a-staff-made-of-reed | none fits; sketch a man leaning on a reed staff that splinters under his hand, the Nile behind (Ezek 29:6-7) |
 | Egypt | back-to-egypt | none fits; sketch a tired line of families walking south, Jeremiah and Baruch among them (Jer 43:5-7) |
 | Egypt | blessed-be-egypt | none fits; sketch travellers from two directions meeting at an altar beside the Nile (Isa 19:19-23) |
+| The tablets | cut-two-more | none fits; sketch Moses climbing at first light with two blank stone slabs in his arms (Exod 34:4) |
+| The tablets | not-one-stroke | none fits; sketch Jesus seated on a Galilee hillside, teaching a crowd (Matt 5:1-2) |
 
 ## Key ideas still short of two pictures
 

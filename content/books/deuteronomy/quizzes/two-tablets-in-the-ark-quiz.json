@@ -1,0 +1,64 @@
+{
+  "id": "two-tablets-in-the-ark-quiz",
+  "idea": "two-tablets-in-the-ark",
+  "book": "deuteronomy",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did God write on the second pair of tablets?",
+      "choices": [
+        "A new and shorter law",
+        "The names of the twelve tribes",
+        "The Ten Commandments again",
+        "The story of the Exodus"
+      ],
+      "answer": 2,
+      "explanation": "The LORD wrote what had been written before, the Ten Commandments he had spoken from the fire.",
+      "ref": "Deut 10:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Where did Moses put the new tablets?",
+      "choices": [
+        "In the ark",
+        "On an altar",
+        "At the foot of the mountain",
+        "In Joshua's tent"
+      ],
+      "answer": 0,
+      "explanation": "Moses came down the mountain and placed the tablets in the ark, as the LORD had commanded.",
+      "ref": "Deut 10:5",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What was in the ark when it came into Solomon's temple?",
+      "choices": [
+        "The crown of David",
+        "A scroll of the Psalms",
+        "The golden calf",
+        "Only the two stone tablets"
+      ],
+      "answer": 3,
+      "explanation": "Kings says there was nothing in the ark except the two tablets Moses had placed in it at Horeb.",
+      "ref": "1 Kgs 8:9",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Where did God say he would meet with Moses?",
+      "choices": [
+        "At the gate of the camp",
+        "Above the mercy seat, on the ark",
+        "Beside the Jordan",
+        "At the top of Mount Nebo"
+      ],
+      "answer": 1,
+      "explanation": "God said he would meet Moses above the mercy seat, between the two cherubim over the ark.",
+      "ref": "Exod 25:22",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

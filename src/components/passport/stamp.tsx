@@ -64,6 +64,57 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M6 57 Q12 54 18 57 T30 57 T42 57 T56 57" />
     </>
   ),
+  // the first tablets, in pieces at the foot of the mountain
+  brokentablets: () => (
+    <>
+      <path d="M4 28 L18 9 L26 18 L36 5 L60 28" />
+      <path d="M8 55 V41 a7 7 0 0 1 14 0 L18 46 L22 50 V55 Z M27 55 L25 48 L31 45 L36 50 L42 47 V55 Z" />
+      <path d="M28 40 L32 33 a7 7 0 0 1 12 6 L39 43 L35 38 Z M47 55 L49 45 L57 48 L58 55 Z" />
+      <path d="M12 41 H17 M12 45 H15 M34 36 L39 39 M51 50 H55 M4 59 H60" />
+    </>
+  ),
+  // a new tablet, half lettered, with the mallet and chisel
+  chisel: () => (
+    <>
+      <path d="M8 57 V23 a11 11 0 0 1 22 0 V57 Z M4 57 H60" />
+      <path d="M13 24 H25 M13 31 H25 M13 38 H20" />
+      <path d="M26 42 L30 41 L45 26 L42 23 L27 38 Z M41 27 L44 30" />
+      <path d="M40 17 L47 10 L57 20 L50 27 Z M52 15 L59 8" />
+    </>
+  ),
+  // the ark with its lid lifted, the two tablets inside
+  openark: () => (
+    <>
+      <path d="M12 54 V34 H52 V54 Z M12 40 H52 M4 48 H12 M52 48 H60 M16 54 V58 M48 54 V58" />
+      <path d="M20 34 V24 a5.5 5.5 0 0 1 11 0 V34 M33 34 V24 a5.5 5.5 0 0 1 11 0 V34" />
+      <path d="M23 25 H28 M23 29 H28 M36 25 H41 M36 29 H41" />
+      <path d="M10 12 H54 V8 H10 Z M25 8 C25 4 20 3 17 4 M39 8 C39 4 44 3 47 4" />
+    </>
+  ),
+  // the doorway of a house, the words fixed to its post
+  doorpost: () => (
+    <>
+      <path d="M4 58 H60 M12 58 V12 H52 V58 M20 58 V20 H44 V58 M8 12 V6 H56 V12 Z" />
+      <path d="M46 28 L50 26 V38 L46 40 Z" />
+      <path d="M20 58 L34 54 V25 L20 20 M31 40 h0.1" />
+    </>
+  ),
+  // a heart with lines of writing
+  writtenheart: () => (
+    <>
+      <path d="M32 56 C10 40 6 30 8 21 C10 10 26 8 32 20 C38 8 54 10 56 21 C58 30 54 40 32 56 Z" />
+      <path d="M17 25 H27 M37 25 H47 M17 32 H47 M22 39 H42 M28 46 H36" />
+    </>
+  ),
+  // a scroll open at its smallest letter, the yod
+  yod: () => (
+    <>
+      <path d="M14 12 V52 M50 12 V52 M14 14 H50 M14 50 H50" />
+      <path d="M14 8 a4 4 0 0 0 -4 4 V52 a4 4 0 0 0 8 0 V12 a4 4 0 0 0 -4 -4 Z M50 8 a4 4 0 0 0 -4 4 V52 a4 4 0 0 0 8 0 V12 a4 4 0 0 0 -4 -4 Z" />
+      <path d="M28 24 C31 26 35 25 37 27 C38 31 36 35 32 38 C34 34 34 31 32 30 C29 30 27 28 28 24 Z" />
+      <path d="M23 44 H41" />
+    </>
+  ),
   // domed granaries on the Nile, an ear of wheat between them
   granary: () => (
     <>

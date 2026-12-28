@@ -1,0 +1,739 @@
+{
+  "id": "the-tablets",
+  "title": "The tablets: from stone to heart",
+  "summary": "Two stones cut at Sinai, smashed, cut again, and the hope of a law written on hearts.",
+  "kind": "entity",
+  "follows": "thing",
+  "structure": {
+    "name": "The words written again",
+    "why": "God's words are written on stone, and the stone is smashed. They are written again and kept in a chest. Moses wants them on hearts too, and Jeremiah hears God promise to write them there. At each stop, ask what the words are written on."
+  },
+  "lesson": "The first tablets were God's own work, and they were smashed the day Moses carried them down. God wrote the same words again, and Israel kept them in the ark. Moses wanted God's words on hearts and doorposts. Jeremiah heard God promise to write on hearts himself, a promise Jews and Christians read differently. Jesus said not one stroke would leave the Law until all was accomplished. Paul said the Spirit was writing on “tablets of human hearts.”",
+  "scene": "scene-door-paths",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "written-by-gods-finger",
+      "title": "God's own writing",
+      "era": "exodus",
+      "when": "At Mount Sinai",
+      "recap": "At Sinai, Israel hears the Ten Commandments spoken aloud from the fire and smoke. Then God calls Moses up the mountain to receive them in writing: “tablets of stone, with the law and commandments I have written.” Moses is there forty days and forty nights. When God has finished speaking, he hands Moses two tablets “inscribed by the finger of God.” They are written on both sides, front and back. Exodus says the stones and the writing are both God's work.",
+      "world": "Deuteronomy says there were ten commandments on two tablets, but the Bible doesn't number them, and people count them differently. In Jewish tradition “I am the LORD your God” is the first. Catholics and Lutherans count no other gods and no idols as one, and coveting as two. Orthodox and Reformed Christians make no idols a commandment of its own. Nor does the Bible say how they were split. Many pictures put five on each stone, but some readers think each stone held all ten.",
+      "ideas": ["ten-words"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 31:18",
+        "caption": "Mount Sinai, where Moses was given two tablets of stone."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "law"
+      },
+      "quizzes": ["ten-words-quiz"],
+      "reflect": "Israel had heard these words, and God wrote them down as well. What words do you need to have in writing?",
+      "bridge": {
+        "after": "Below the mountain, the people have tired of waiting and made a calf. God has already told Moses."
+      },
+      "stamp": {
+        "place": "THE SUMMIT"
+      },
+      "claims": [
+        {
+          "text": "Israel hears the commandments from the mountain, amid thunder and smoke, and Deuteronomy says out of the fire.",
+          "certainty": "scripture",
+          "refs": ["Exod 20:1-21", "Deut 9:10"],
+          "section": "recap"
+        },
+        {
+          "text": "God calls Moses up to receive tablets of stone he has written, and Moses stays forty days and forty nights.",
+          "certainty": "scripture",
+          "refs": ["Exod 24:12", "Exod 24:18"],
+          "section": "recap"
+        },
+        {
+          "text": "The two tablets are inscribed by the finger of God, on both sides; stones and writing are the work of God.",
+          "certainty": "scripture",
+          "refs": ["Exod 31:18", "Exod 32:15-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Deuteronomy speaks of ten commandments written on two tablets of stone.",
+          "certainty": "scripture",
+          "refs": ["Deut 4:13"],
+          "section": "world"
+        },
+        {
+          "text": "How are the Ten Commandments counted?",
+          "certainty": "debated",
+          "sources": ["wikipedia-ten-commandments"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Jewish",
+              "text": "“I am the LORD your God” is the first; no other gods and no idols together are the second.",
+              "sources": ["wikipedia-ten-commandments"]
+            },
+            {
+              "label": "Catholic and Lutheran",
+              "text": "No other gods and no idols are one commandment, and coveting is two.",
+              "sources": ["wikipedia-ten-commandments"]
+            },
+            {
+              "label": "Orthodox and Reformed",
+              "text": "No idols is a commandment of its own, and coveting is one.",
+              "sources": ["wikipedia-ten-commandments"]
+            }
+          ]
+        },
+        {
+          "text": "How were the words divided between the two stones?",
+          "certainty": "debated",
+          "sources": ["wikipedia-ten-commandments"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Five and five",
+              "text": "Each stone held half of the ten.",
+              "sources": ["wikipedia-ten-commandments"]
+            },
+            {
+              "label": "Ten and ten",
+              "text": "Each stone held all ten, like two copies of an agreement.",
+              "sources": ["wikipedia-ten-commandments"]
+            }
+          ]
+        },
+        {
+          "text": "Moses was given the two tablets on Mount Sinai.",
+          "certainty": "scripture",
+          "refs": ["Exod 31:18"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses comes down with the tablets in his hands; the people had tired of waiting for him.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:1", "Exod 32:15"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/at-the-mountain.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of a crowd standing at the foot of Mount Sinai, its top hidden in fire and dark smoke.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "smashed",
+      "title": "Smashed",
+      "era": "exodus",
+      "when": "The same day",
+      "recap": "Moses comes down the mountain with the tablets in his hands. Joshua hears shouting and thinks it is war. Moses hears singing. Then he sees the calf itself, and the dancing. He burns with anger and throws the tablets down, “shattering them at the base of the mountain.” When Moses tells it again in Deuteronomy, he says he broke them “before your eyes.” The words had forbidden idols, and Israel had already made one.",
+      "world": "Why did Moses break something God had made? Exodus says only that he was angry. In the Talmud, the rabbis say Moses chose to do it himself and God agreed with him. A story quoted by Rashi, a medieval Jewish teacher, goes further. A king goes away, and there is bad talk about his bride. Her friend tears up the marriage contract, so that he can say she isn't the king's wife yet. In that story, Moses breaks the stones to protect Israel.",
+      "ideas": ["golden-calf"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 32:19",
+        "caption": "Mount Sinai, where Moses broke the tablets."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "moses"
+      },
+      "quizzes": ["golden-calf-quiz"],
+      "reflect": "Moses broke the stones where everyone could see. When have you had to face something you broke?",
+      "bridge": {
+        "before": "God made these stones himself. They don't get as far as the camp.",
+        "after": "God doesn't leave the pieces as the last word. He speaks to Moses about stone again."
+      },
+      "stamp": {
+        "place": "THE FOOT"
+      },
+      "claims": [
+        {
+          "text": "Joshua hears war and Moses hears singing; Moses sees the calf and the dancing and shatters the tablets.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:15-19"],
+          "section": "recap"
+        },
+        {
+          "text": "In Deuteronomy Moses says he shattered them before the people’s eyes.",
+          "certainty": "scripture",
+          "refs": ["Deut 9:16-17"],
+          "section": "recap"
+        },
+        {
+          "text": "The commandments had forbidden making an idol.",
+          "certainty": "scripture",
+          "refs": ["Exod 20:4-5"],
+          "section": "recap"
+        },
+        {
+          "text": "The Talmud lists breaking the tablets among three things Moses did by his own judgment and God approved.",
+          "certainty": "tradition",
+          "sources": ["talmud-shabbat-87a"],
+          "section": "world"
+        },
+        {
+          "text": "Rashi passes on the story of the king whose bride’s friend tore the marriage contract, so that she could not be judged as a wife.",
+          "certainty": "tradition",
+          "sources": ["rashi-exodus-34-1"],
+          "section": "world"
+        },
+        {
+          "text": "Moses shattered the tablets at the base of the mountain.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:19"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God tells Moses to cut two new tablets.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:1"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/a-tent-and-a-calf.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Moses standing on the mountain path, looking down at people dancing round a golden calf.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "cut-two-more",
+      "title": "Cut two more",
+      "era": "exodus",
+      "when": "After the calf",
+      "recap": "“Chisel out two stone tablets like the originals,” the LORD tells Moses, “and I will write on them the words that were on the first tablets, which you broke.” So Moses cuts the stones himself, gets up early and carries them up the mountain, blank. There God passes by and speaks his own name: compassionate, slow to anger, forgiving. Forty days later Moses comes down with the second pair. The words are the same, and his face is shining.",
+      "world": "Exodus calls the first stones “the work of God.” The second pair took two: Moses did the cutting. Who did the writing? God says “I will write,” and Deuteronomy says that he did. But Exodus 34:28 says only that “He wrote on the tablets,” just after telling Moses to write. The Cambridge Bible, an older commentary, thinks “he” there means Moses, though it says the line may once have meant God. This Bible's capital H takes it as God.",
+      "ideas": ["goodness-passes-by"],
+      "seeIt": {
+        "place": "mount-sinai",
+        "ref": "Exod 34:4",
+        "caption": "Mount Sinai, which Moses climbed again with two blank stones."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "forgiveness"
+      },
+      "quizzes": ["goodness-passes-by-quiz"],
+      "reflect": "God gave the same words a second time. Where have you been given a second chance?",
+      "bridge": {
+        "before": "The first pair was smashed at the bottom of the mountain.",
+        "after": "Now the tablets need somewhere safe to stay."
+      },
+      "stamp": {
+        "place": "NEW STONES"
+      },
+      "claims": [
+        {
+          "text": "God tells Moses to chisel two new tablets and promises to write the same words; Moses carries them up early in the morning.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "God passes by and proclaims his name, compassionate, slow to anger and forgiving.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:5-7"],
+          "section": "recap"
+        },
+        {
+          "text": "After forty days Moses comes down with the two tablets and a radiant face.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:28-29"],
+          "section": "recap"
+        },
+        {
+          "text": "The first tablets were the work of God; Moses chiseled the second.",
+          "certainty": "scripture",
+          "refs": ["Exod 32:16", "Exod 34:4"],
+          "section": "world"
+        },
+        {
+          "text": "Who wrote on the second tablets?",
+          "certainty": "debated",
+          "sources": ["cambridge-exodus-34"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "God",
+              "text": "God says “I will write,” and Deuteronomy 10:4 says the LORD wrote. The “he” of Exodus 34:28 may once have pointed to God.",
+              "sources": ["cambridge-exodus-34"]
+            },
+            {
+              "label": "Moses",
+              "text": "As Exodus 34:27-28 now stands, Moses is told to write, and he is the one who wrote.",
+              "sources": ["cambridge-exodus-34"]
+            }
+          ]
+        },
+        {
+          "text": "Moses went up Mount Sinai with the two stones.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Moses comes down with the two tablets and is to put them in the ark.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:29", "Deut 10:2"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "nothing-but-the-tablets",
+      "title": "Nothing but the tablets",
+      "era": "exodus",
+      "when": "From Sinai to Solomon",
+      "recap": "Moses puts the new tablets in the ark, a chest of acacia wood. “There they have remained,” he tells Israel in Deuteronomy, about forty years later. Centuries pass. King Solomon builds a temple in Jerusalem, and the priests carry the ark into its innermost room. The writer of Kings tells us what is inside: “There was nothing in the ark except the two stone tablets that Moses had placed in it at Horeb.” Horeb is another name for Sinai.",
+      "world": "What happened to the broken pieces? The Bible doesn't say. The Talmud says they were in the ark too, beside the whole tablets. The rabbis drew a lesson from that. An old scholar who has forgotten what he once knew, through no fault of his own, must still be honored. He is like the broken tablets, and Israel kept those.",
+      "ideas": ["two-tablets-in-the-ark"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "1 Kgs 8:9",
+        "caption": "Jerusalem, where the ark was set in Solomon's temple."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "covenant"
+      },
+      "quizzes": ["two-tablets-in-the-ark-quiz"],
+      "reflect": "The rabbis pictured the broken pieces kept beside the whole ones. What broken thing have you kept, and why?",
+      "bridge": {
+        "before": "God had already told Moses what to put the tablets in.",
+        "after": "The tablets lie in the dark, where hardly anyone will ever see them. Before Israel crossed the Jordan, Moses had told the people to keep God's words in plain sight too."
+      },
+      "stamp": {
+        "place": "THE ARK"
+      },
+      "claims": [
+        {
+          "text": "Moses placed the tablets in an ark of acacia wood, and they remained there.",
+          "certainty": "scripture",
+          "refs": ["Deut 10:1-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Moses speaks in Deuteronomy in the fortieth year after Egypt, about 40 years after Sinai.",
+          "certainty": "scripture",
+          "refs": ["Deut 1:3"],
+          "section": "recap"
+        },
+        {
+          "text": "Priests carry the ark into the inner room of Solomon’s temple; only the two tablets are in it.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 8:6-9"],
+          "section": "recap"
+        },
+        {
+          "text": "The Talmud teaches that the broken pieces of the first tablets were placed in the ark with the second.",
+          "certainty": "tradition",
+          "sources": ["talmud-bava-batra-14b-15a", "talmud-menachot-99a"],
+          "section": "world"
+        },
+        {
+          "text": "From this it teaches respect for a scholar who has forgotten his learning through no fault of his own.",
+          "certainty": "tradition",
+          "sources": ["talmud-menachot-99a", "talmud-berakhot-8b"],
+          "section": "world"
+        },
+        {
+          "text": "The ark was brought to its place in the temple Solomon built in Jerusalem.",
+          "certainty": "scripture",
+          "refs": ["1 Kgs 8:1", "1 Kgs 8:6"],
+          "section": "seeIt"
+        },
+        {
+          "text": "God told Moses to put the tablets in the ark.",
+          "certainty": "scripture",
+          "refs": ["Exod 25:21", "Deut 10:2"],
+          "section": "bridge"
+        },
+        {
+          "text": "In Moab, before the crossing, Moses told Israel to write the words on doorposts and gates.",
+          "certainty": "scripture",
+          "refs": ["Deut 6:1", "Deut 6:6-9"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/the-ark-in-the-temple.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of priests in white carrying the gold ark into the inner room of Solomon's temple, under the wings of two great carved cherubim.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "on-your-doorposts",
+      "title": "On your doorposts",
+      "era": "exodus",
+      "when": "On the plains of Moab",
+      "recap": "Go back to the last weeks of Moses' life. He has just repeated the Ten Commandments to the children of the people who stood at Sinai. Now he says, “Hear, O Israel: The LORD our God, the LORD is One.” Love him with everything you have. These words are “to be upon your hearts,” Moses says. Teach them to your children. Tie them on your hands, bind them on your foreheads, and write them on your doorposts and gates.",
+      "world": "These verses became the Shema, the prayer many Jews say morning and evening. The Mishnah, an early collection of Jewish teaching, says priests in the temple recited the Ten Commandments along with it. The Talmud says rabbis stopped that elsewhere, because of heretics, explained as people who claimed only the ten came from God. A papyrus sheet from Egypt, usually dated about 150 to 100 BC, has both on it: the Ten Commandments, then the start of the Shema.",
+      "ideas": ["hear-o-israel"],
+      "seeIt": {
+        "place": "moab",
+        "ref": "Deut 6:9",
+        "caption": "Moab, where Moses told Israel to write the words on their doorposts."
+      },
+      "spotlight": {
+        "kind": "theme",
+        "id": "love"
+      },
+      "quizzes": ["hear-o-israel-quiz"],
+      "reflect": "Moses wanted these words at the door, on the road and at bedtime. Where in your day would you put them?",
+      "bridge": {
+        "before": "The ark held its words out of sight. Moses wanted a child to see God's words every time someone opened the door.",
+        "after": "Centuries later, Jeremiah says the covenant has been broken. As Jerusalem falls, he and Ezekiel hear God speak about the heart."
+      },
+      "stamp": {
+        "place": "THE DOORPOST"
+      },
+      "claims": [
+        {
+          "text": "Moses repeats the Ten Commandments to the new generation, then gives the call to hear and love the LORD.",
+          "certainty": "scripture",
+          "refs": ["Deut 5:1-22", "Deut 6:4-5"],
+          "section": "recap"
+        },
+        {
+          "text": "The words are to be on hearts, taught to children, tied on hands, bound on foreheads and written on doorposts and gates.",
+          "certainty": "scripture",
+          "refs": ["Deut 6:6-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Deuteronomy 6:4-9 begins the Shema, said morning and evening in Jewish prayer.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shema"],
+          "section": "world"
+        },
+        {
+          "text": "The Mishnah says the temple priests recited the Ten Commandments with the Shema.",
+          "certainty": "tradition",
+          "sources": ["mishnah-tamid-5-1"],
+          "section": "world"
+        },
+        {
+          "text": "The Talmud says this was dropped outside the temple because of heretics’ claims, explained as the claim that only the ten came from God.",
+          "certainty": "tradition",
+          "sources": ["talmud-berakhot-12a"],
+          "section": "world"
+        },
+        {
+          "text": "The Nash Papyrus, found in Egypt and dated by most to about 150 to 100 BC, holds the Ten Commandments and the beginning of the Shema.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-nash-papyrus"],
+          "section": "world"
+        },
+        {
+          "text": "Moses told Israel to write the words on their doorposts.",
+          "certainty": "scripture",
+          "refs": ["Deut 6:9"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jeremiah says the covenant was broken, and he and Ezekiel hear God promise a change of heart.",
+          "certainty": "scripture",
+          "refs": ["Jer 31:32-33", "Ezek 36:26"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/hear-o-israel.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of a father sitting in his doorway at dusk, talking with two children.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "a-heart-of-flesh",
+      "title": "A heart of flesh",
+      "era": "exile",
+      "when": "As Jerusalem falls",
+      "recap": "Jeremiah says Judah's sin is “engraved with a diamond point on the tablets of their hearts.” But he also hears God promise a new covenant with Israel and Judah: “I will put My law in their minds and inscribe it on their hearts.” Far away in Babylon, Ezekiel hears something close to it. God will take away their heart of stone, give them a heart of flesh, and put his Spirit in them.",
+      "world": "God's law isn't replaced in Jeremiah's promise. God says he will write it on their hearts himself. Jewish readers usually take this as the same covenant renewed, with the same Torah kept from the heart. Christians connect it with the Last Supper, where in Luke Jesus speaks of “the new covenant in My blood,” and the letter to the Hebrews quotes Jeremiah's words at length. Both start from the same lines, and in both God does the writing.",
+      "ideas": ["a-new-heart"],
+      "seeIt": {
+        "place": "babylon",
+        "ref": "Ezek 36:26",
+        "caption": "Babylon, where Ezekiel lived among the exiles."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jeremiah"
+      },
+      "quizzes": ["a-new-heart-quiz"],
+      "reflect": "Stone can't be hurt, and it can't feel. Where has your own heart gone hard?",
+      "bridge": {
+        "before": "Jeremiah looks at Judah's heart and finds the wrong thing written there.",
+        "after": "The exiles come home and rebuild, and Ezra reads the Law aloud to them. Centuries later, in Matthew, Jesus sits down on a hillside in Galilee to teach."
+      },
+      "stamp": {
+        "place": "THE HEART"
+      },
+      "claims": [
+        {
+          "text": "Judah’s sin is engraved on the tablets of their hearts.",
+          "certainty": "scripture",
+          "refs": ["Jer 17:1"],
+          "section": "recap"
+        },
+        {
+          "text": "God promises Israel and Judah a new covenant, his law inscribed on their hearts.",
+          "certainty": "scripture",
+          "refs": ["Jer 31:31-33"],
+          "section": "recap"
+        },
+        {
+          "text": "Ezekiel, among the exiles, hears God promise a heart of flesh and his Spirit within them.",
+          "certainty": "scripture",
+          "refs": ["Ezek 1:1", "Ezek 36:26-27"],
+          "section": "recap"
+        },
+        {
+          "text": "How is the new covenant of Jeremiah 31 understood?",
+          "certainty": "debated",
+          "sources": ["wikipedia-jeremiah-31", "wikipedia-new-covenant"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "Jewish readings",
+              "text": "The covenant is renewed and Israel’s commitment to the same law deepened.",
+              "sources": ["wikipedia-new-covenant", "wikipedia-jeremiah-31"]
+            },
+            {
+              "label": "Christian readings",
+              "text": "The promise is connected with Jesus and the cup of the Last Supper.",
+              "sources": ["wikipedia-new-covenant", "wikipedia-jeremiah-31"]
+            }
+          ]
+        },
+        {
+          "text": "Jesus speaks of the new covenant at the Last Supper, and Hebrews quotes Jeremiah’s promise.",
+          "certainty": "scripture",
+          "refs": ["Luke 22:20", "Heb 8:8-12"],
+          "section": "world"
+        },
+        {
+          "text": "Ezekiel lived among the exiles in Babylon.",
+          "certainty": "scripture",
+          "refs": ["Ezek 1:1-3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Exiles return and rebuild, and the Law is read and studied.",
+          "certainty": "scripture",
+          "refs": ["Ezra 6:14-16", "Neh 8:1-8"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus goes up on a mountainside in Galilee, sits down and teaches.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:23", "Matt 5:1-2"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/the-new-covenant.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Jeremiah speaking to a man who is sealing a clay jar, while smoke rises over Jerusalem behind them.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "not-one-stroke",
+      "title": "Not one stroke",
+      "era": "jesus",
+      "when": "Jesus' ministry",
+      "recap": "“Do not think that I have come to abolish the Law or the Prophets,” Jesus says in Matthew. Not a jot, “not a stroke of a pen, will disappear from the Law until everything is accomplished.” Then he takes up two of the ten. You have heard “Do not murder,” he says, but look at your anger. You have heard “Do not commit adultery,” but look at what your heart wants. In Mark, a scribe in Jerusalem asks which commandment matters most. Love God, Jesus answers, and love your neighbor.",
+      "world": "The “jot” is probably yod (י), the smallest letter in the Hebrew alphabet. The word for “stroke” means a horn in Greek. It may be the tiny point that tells one Hebrew letter from another, though people still debate exactly what it was. Either way, Jesus is talking about the smallest marks a scribe could make. When he sums up the Law, he does it with the Law's own words, one line from Deuteronomy 6 and one from Leviticus 19.",
+      "ideas": ["greatest-commandment"],
+      "seeIt": {
+        "place": "galilee",
+        "ref": "Matt 5:18",
+        "caption": "Galilee, where Jesus taught about the smallest letter of the Law."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "jesus"
+      },
+      "quizzes": ["greatest-commandment-quiz"],
+      "reflect": "Jesus follows “Do not murder” back to anger. Which of the ten would you rather keep only on the outside?",
+      "bridge": {
+        "before": "Jesus takes the commandments and asks what is going on inside.",
+        "after": "A few decades later, the apostle Paul is writing to a church in Corinth. The subject of letters of recommendation comes up."
+      },
+      "stamp": {
+        "place": "THE LETTER"
+      },
+      "claims": [
+        {
+          "text": "Jesus has come to fulfill the Law, and not a jot or stroke will disappear from it.",
+          "certainty": "scripture",
+          "refs": ["Matt 5:17-18"],
+          "section": "recap"
+        },
+        {
+          "text": "He takes “Do not murder” to anger and “Do not commit adultery” to the heart.",
+          "certainty": "scripture",
+          "refs": ["Matt 5:21-22", "Matt 5:27-28"],
+          "section": "recap"
+        },
+        {
+          "text": "Asked by a scribe in Jerusalem, he names love of God and love of neighbor.",
+          "certainty": "scripture",
+          "refs": ["Mark 12:28-31"],
+          "section": "recap"
+        },
+        {
+          "text": "The jot is taken as yod, the smallest Hebrew letter.",
+          "certainty": "consensus",
+          "sources": ["cambridge-matthew-5"],
+          "section": "world"
+        },
+        {
+          "text": "What is the “stroke” of Matthew 5:18?",
+          "certainty": "debated",
+          "sources": ["wikipedia-matthew-5-18", "cambridge-matthew-5"],
+          "section": "world",
+          "positions": [
+            {
+              "label": "A point on a letter",
+              "text": "The Greek word means a horn; here it is the little point in which one Hebrew letter differs from another.",
+              "sources": ["cambridge-matthew-5"]
+            },
+            {
+              "label": "Not certain",
+              "text": "What exactly the word refers to is much debated.",
+              "sources": ["wikipedia-matthew-5-18"]
+            }
+          ]
+        },
+        {
+          "text": "The two commands come from Deuteronomy 6 and Leviticus 19.",
+          "certainty": "scripture",
+          "refs": ["Deut 6:4-5", "Lev 19:18"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus was teaching in Galilee when he went up the mountainside.",
+          "certainty": "scripture",
+          "refs": ["Matt 4:23", "Matt 5:1"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Paul asks whether he needs letters of recommendation to the Corinthians.",
+          "certainty": "scripture",
+          "refs": ["2 Cor 3:1"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "letters-on-hearts",
+      "title": "Written on hearts",
+      "era": "early-church",
+      "when": "About AD 55 to 56",
+      "recap": "Does Paul need a letter of recommendation? You are our letter, he tells the church in Corinth, one everybody can read, written “with the Spirit of the living God, not on tablets of stone but on tablets of human hearts.” Then he thinks of Moses coming down with his face shining. The writing on stone came with glory, Paul says, but he believes that glory was passing and the Spirit's is greater. Moses wore a veil. Whoever turns to the Lord, Paul writes, has the veil taken away.",
+      "world": "Paul's words borrow from Jeremiah and Ezekiel. He argues hard here, as a Jew who had come to believe in Jesus, and he can call the writing on stone a “ministry of death.” But in Romans he also wrote that “the law is holy,” and that “the covenants” and “the giving of the law” belong to Israel. This chapter has been used against Jews, but Paul wrote those lines too. In synagogues the Ten Commandments are still read aloud at Shavuot, the festival of the giving of the Torah.",
+      "ideas": ["the-veil-removed"],
+      "seeIt": {
+        "place": "corinth",
+        "ref": "2 Cor 3:3",
+        "caption": "Corinth, whose church Paul called his letter."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "paul"
+      },
+      "quizzes": ["the-veil-removed-quiz"],
+      "reflect": "Paul said people could read the Corinthians like a letter. What would someone learn about God by reading you?",
+      "bridge": {
+        "before": "Jesus spoke of anger and desire, down in the heart. Paul says the Spirit writes there."
+      },
+      "stamp": {
+        "place": "CORINTH"
+      },
+      "claims": [
+        {
+          "text": "2 Corinthians is usually dated to about AD 55 to 56.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-2-corinthians-3"],
+          "section": "when"
+        },
+        {
+          "text": "The Corinthians are Paul’s letter, written by the Spirit on tablets of human hearts.",
+          "certainty": "scripture",
+          "refs": ["2 Cor 3:1-3"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul says the ministry engraved on stone came with glory, and that the Spirit’s is more glorious.",
+          "certainty": "scripture",
+          "refs": ["2 Cor 3:7-11"],
+          "section": "recap"
+        },
+        {
+          "text": "Moses put on a veil; whenever anyone turns to the Lord, the veil is taken away.",
+          "certainty": "scripture",
+          "refs": ["2 Cor 3:13-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Paul’s contrast of stone and heart draws on Jeremiah and Ezekiel.",
+          "certainty": "consensus",
+          "sources": ["cambridge-2-corinthians-3"],
+          "section": "world"
+        },
+        {
+          "text": "Paul calls the writing on stone a ministry of death, and elsewhere calls the law holy and says the covenants and the law are Israel’s.",
+          "certainty": "scripture",
+          "refs": ["2 Cor 3:7", "Rom 7:12", "Rom 9:4"],
+          "section": "world"
+        },
+        {
+          "text": "Medieval Christian art used the veil of this chapter to picture the synagogue as blind.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-ecclesia-and-synagoga"],
+          "section": "world"
+        },
+        {
+          "text": "The Ten Commandments are read in the synagogue at Shavuot, which celebrates the giving of the Torah.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-shavuot"],
+          "section": "world"
+        },
+        {
+          "text": "Paul called the church in Corinth his letter.",
+          "certainty": "scripture",
+          "refs": ["2 Cor 1:1", "2 Cor 3:2-3"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jesus says no stroke will pass from the Law; Paul says the Spirit writes on hearts.",
+          "certainty": "scripture",
+          "refs": ["Matt 5:18", "2 Cor 3:3"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/letters-read-aloud.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of a small church gathered in a house, listening as a man reads a letter by lamplight.",
+        "status": "draft"
+      },
+      "minutes": 10
+    }
+  ]
+}

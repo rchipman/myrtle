@@ -55,6 +55,16 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   david: ["psalms", "hero"], // Ter Brugghen, King David Playing the Harp
   ruth: ["ruth", "setting"], // Schnorr von Carolsfeld, Ruth in Boaz's Field
   "the-temple": ["mark", "date"], // Arch of Titus, the temple's lampstand carried off
+  "the-tablets": {
+    src: "/art/ideas/ancient-israel/moses-rembrandt.webp",
+    alt: "An old man with a white beard lifts two stone tablets written in Hebrew above his head.",
+    title: "Rembrandt, Moses with the Ten Commandments, 1659",
+    credit: "Gemäldegalerie, Berlin. Public domain, via Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+    focus: [0.5, 0.3],
+    status: "draft",
+  },
   egypt: {
     src: "/art/paths/egypt-path.webp",
     alt: "Pale temples and palm trees on an island in the wide Nile, with ruins and a few small figures on the near bank.",

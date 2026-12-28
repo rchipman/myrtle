@@ -1,0 +1,115 @@
+{
+  "id": "two-tablets-in-the-ark",
+  "book": "deuteronomy",
+  "arc": "the-law-retold",
+  "order": 5,
+  "title": "Two tablets in the ark",
+  "body": [
+    "Moses is telling Israel what happened after the golden calf. He had broken the first tablets, and God told him to cut two more and to make a wooden chest for them, the ark. God wrote the same words again, the Ten Commandments. Moses carried the stones down the mountain and **put them in the ark**. “There they have remained,” he says.",
+    "Hundreds of years later, Solomon finishes the temple in Jerusalem. Priests carry the ark into its innermost room and set it under the wings of two carved cherubim. Then the writer of Kings adds a note about what it held. There was nothing in it but the two stone tablets Moses had put there at Horeb, the mountain where God made his covenant with Israel.",
+    "That is why it is called the ark of the covenant. The tablets were the words of the agreement, and the ark's gold lid was called the mercy seat. God told Moses that he would meet him there, above the lid, and speak with him. Moses also told the Levites to put the Book of the Law beside the ark, as a witness."
+  ],
+  "heads": ["What was inside", "Under the mercy seat"],
+  "verses": ["Deut 10:1-5", "1 Kgs 8:6-9", "Exod 25:21-22"],
+  "deeper": [
+    "The letter to the Hebrews lists more inside the ark: a gold jar of manna and Aaron's staff that had budded, along with the tablets (Heb 9:4). Exodus and Numbers put the jar and the staff “in front of the Testimony” instead (Exod 16:34; Num 17:10).",
+    "Some readers think the writer of Hebrews made a slip. Others say the writer was following a Jewish tradition that took “in front of the Testimony” to mean inside the ark. Two medieval Jewish teachers, Levi ben Gershom and Abarbanel, thought both had once been inside and were taken out before Solomon's day.",
+    "In Deuteronomy Moses says he made the ark before he went back up the mountain. In Exodus, Bezalel the craftsman makes it afterward (Exod 37:1). Rashi, a medieval Jewish teacher, thought there were two arks, and that the one Moses made went out with Israel to war. Some scholars think Exodus and Deuteronomy draw on different written sources.[^cambridge-deuteronomy-10]"
+  ],
+  "quotes": [
+    {
+      "ref": "Deut 10:5",
+      "translation": "BSB",
+      "text": "and I went back down the mountain and placed the tablets in the ark I had made, as the LORD had commanded me; and there they have remained."
+    },
+    {
+      "ref": "1 Kgs 8:9",
+      "translation": "BSB",
+      "text": "There was nothing in the ark except the two stone tablets that Moses had placed in it at Horeb, where the LORD had made a covenant with the Israelites after they had come out of the land of Egypt."
+    },
+    {
+      "ref": "Exod 25:21",
+      "translation": "BSB",
+      "text": "Set the mercy seat atop the ark and put the Testimony that I will give you into the ark.",
+      "speech": [
+        {
+          "who": "god",
+          "text": "Set the mercy seat atop the ark and put the Testimony that I will give you into the ark."
+        }
+      ]
+    }
+  ],
+  "whereToRead": ["Deut 10:1-5", "1 Kgs 8:1-11", "Exod 25:10-22"],
+  "claims": [
+    {
+      "text": "God told Moses to cut two new tablets and make an ark; God wrote the Ten Commandments again, and Moses put them in the ark.",
+      "certainty": "scripture",
+      "refs": ["Deut 10:1-5"]
+    },
+    {
+      "text": "When the ark was set in Solomon’s temple, only the two tablets were in it.",
+      "certainty": "scripture",
+      "refs": ["1 Kgs 8:6-9"]
+    },
+    {
+      "text": "The mercy seat was the ark’s gold cover, and God would meet Moses above it.",
+      "certainty": "scripture",
+      "refs": ["Exod 25:17-22"]
+    },
+    {
+      "text": "The Book of the Law was to be placed beside the ark as a witness.",
+      "certainty": "scripture",
+      "refs": ["Deut 31:24-26"]
+    },
+    {
+      "text": "How do the jar and staff in Hebrews 9:4 fit with 1 Kings 8:9?",
+      "certainty": "debated",
+      "sources": ["cambridge-hebrews-9", "cambridge-1-kings-8"],
+      "positions": [
+        {
+          "label": "A slip",
+          "text": "Some have said that the writer of Hebrews made a mistake about the ark.",
+          "sources": ["cambridge-hebrews-9"]
+        },
+        {
+          "label": "A tradition",
+          "text": "The writer follows Jewish tradition, in which “before the Testimony” was taken to mean in the ark.",
+          "sources": ["cambridge-hebrews-9"]
+        },
+        {
+          "label": "Taken out earlier",
+          "text": "Levi ben Gershom and Abarbanel say the jar and the staff were once in the ark, and had been removed before the days of Solomon.",
+          "sources": ["cambridge-hebrews-9"]
+        }
+      ]
+    },
+    {
+      "text": "Who made the ark, and when?",
+      "certainty": "debated",
+      "sources": ["rashi-deuteronomy-10-1", "cambridge-deuteronomy-10"],
+      "positions": [
+        {
+          "label": "Two arks",
+          "text": "Moses made one for war, and Bezalel made the one for the tabernacle.",
+          "sources": ["rashi-deuteronomy-10-1"]
+        },
+        {
+          "label": "Different sources",
+          "text": "Exodus and Deuteronomy draw on different written accounts.",
+          "sources": ["cambridge-deuteronomy-10"]
+        }
+      ]
+    }
+  ],
+  "tags": {
+    "passages": ["Deut 10:1-5", "1 Kgs 8:6-9", "Exod 25:16-22"],
+    "people": ["moses", "solomon"],
+    "places": ["mount-sinai", "jerusalem-temple"],
+    "themes": ["covenant", "law"]
+  },
+  "card": {
+    "summary": "Moses put the second pair of tablets in the ark. In Solomon's temple they were still the only things inside.",
+    "quote": 1
+  },
+  "status": "draft"
+}

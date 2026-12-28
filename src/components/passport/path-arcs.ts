@@ -593,6 +593,23 @@ const EGYPT = [
   ]),
 ];
 
+const THE_TABLETS = [
+  part("I", "Broken", "Exodus", INK.silver, [
+    ["written-by-gods-finger", "THE SUMMIT", "At Mount Sinai", "sinai"],
+    ["smashed", "THE FOOT", "The same day", "brokentablets"],
+  ]),
+  part("II", "Kept", "Exodus to Kings", INK.gold, [
+    ["cut-two-more", "NEW STONES", "After the calf", "chisel"],
+    ["nothing-but-the-tablets", "THE ARK", "Sinai to Solomon", "openark"],
+    ["on-your-doorposts", "THE DOORPOST", "In Moab", "doorpost"],
+  ]),
+  part("III", "Written on the Heart", "Prophets, Gospels, Paul", INK.red, [
+    ["a-heart-of-flesh", "THE HEART", "As Jerusalem falls", "writtenheart"],
+    ["not-one-stroke", "THE LETTER", "Jesus' ministry", "yod"],
+    ["letters-on-hearts", "CORINTH", "About AD 55", "letter"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -626,6 +643,7 @@ const PARTS: Record<string, Arc[]> = {
   "the-temple": reached(THE_TEMPLE, 0),
   mary: reached(MARY, 0),
   egypt: reached(EGYPT, 0),
+  "the-tablets": reached(THE_TABLETS, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),
