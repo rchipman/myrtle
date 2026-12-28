@@ -29,7 +29,6 @@ const PAGES = [
   "/credits",
   "/beyond",
   "/roadmap",
-  "/status",
   "/report",
   "/narrators",
   "/journey",
