@@ -52,8 +52,9 @@ export function Disclosure({
     >
       <summary
         className={cn(
-          "flex cursor-pointer list-none items-center gap-2.5 rounded-xl py-3 text-[0.9375rem] font-medium marker:hidden hover:bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden",
-          !flat && "px-4",
+          "flex cursor-pointer list-none items-center gap-2.5 rounded-xl py-3 text-[0.9375rem] font-medium marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden",
+          // flat sits between hairlines: a rounded fill there looks out of place
+          flat ? "hover:text-ink-muted" : "px-4 hover:bg-surface-raised",
         )}
       >
         <ChevronDown
