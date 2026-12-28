@@ -163,6 +163,8 @@ If the host is down, blocked or capped, pages keep working
   `MediaFailSoft` (shell/) has mounted, since an attribute React didn't
   render is a hydration mismatch. `globals.css` ("Media fail soft") shows
   the hatched picture-to-come slot in their place.
+  The same component marks a picture that loaded `data-loaded`, which takes
+  away the skeleton (`SkPicture`) shown in its frame until then.
 - Listening: with a host set, the boot script loads one small picture from
   it (`MEDIA_PROBE`, with an hourly query so a cached copy can't hide an
   outage). A picture, not a fetch, so neither CORS nor the CSP's

@@ -9,6 +9,7 @@ import {
   SkHeading,
   SkLine,
   SkParagraph,
+  SkPicture,
   SkPill,
   SkRow,
   SkVerses,
@@ -84,6 +85,11 @@ export function SkeletonSamples() {
               <SkCircle size={56} />
               <SkPill size="sm" w="w-16" />
               <SkPill w="w-28" />
+            </div>
+          </Named>
+          <Named name="SkPicture (in a picture's own frame, until it loads)">
+            <div className="relative aspect-[2/1] w-full overflow-hidden rounded-lg bg-surface-sunken">
+              <SkPicture />
             </div>
           </Named>
           <Named name="SkHeading, SkParagraph">

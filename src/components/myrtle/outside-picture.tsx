@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { sourceName } from "@/lib/source-name";
 import { ArtSwap, type Swappable } from "@/components/myrtle/art-swap";
+import { SkPicture } from "@/components/myrtle/skeleton";
 import { creditParts } from "@/lib/credit";
 
 export { sourceName };
@@ -35,17 +36,20 @@ export function OutsidePicture({
           {(pic, paired) => {
             const [fx, fy] = pic.focus ?? [0.5, 0.5];
             return (
-              <Image
-                src={pic.src}
-                alt={pic.alt}
-                fill
-                sizes={sizes}
-                preload={preload && !paired}
-                fetchPriority={preload && !paired ? "high" : undefined}
-                loading={paired ? "lazy" : undefined}
-                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-                className="object-cover"
-              />
+              <>
+                <SkPicture />
+                <Image
+                  src={pic.src}
+                  alt={pic.alt}
+                  fill
+                  sizes={sizes}
+                  preload={preload && !paired}
+                  fetchPriority={preload && !paired ? "high" : undefined}
+                  loading={paired ? "lazy" : undefined}
+                  style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                  className="object-cover"
+                />
+              </>
             );
           }}
         </ArtSwap>

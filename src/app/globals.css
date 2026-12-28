@@ -1374,6 +1374,13 @@ html[data-ai-art="off"] [data-ai-art-main] {
   display: none !important;
 }
 
+/* ---------- Loading pictures ----------
+   SkPicture (components/myrtle/skeleton.tsx) breathes under a picture until
+   the picture is in, or has failed and left its hatched slot. */
+[data-sk-picture]:has(+ img:is([data-loaded], [data-failed])) {
+  display: none;
+}
+
 /* ---------- Media fail soft ----------
    (media-fail-soft) A picture that will not load (the media host down,
    blocked or capped) gets data-failed from the boot script in lib/media.ts

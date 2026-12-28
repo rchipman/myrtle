@@ -8,6 +8,7 @@ import {
   PictureCredit,
 } from "@/components/myrtle/outside-picture";
 import { ArtSwap } from "@/components/myrtle/art-swap";
+import { SkPicture } from "@/components/myrtle/skeleton";
 
 type Shape = "hero" | "banner" | "card";
 
@@ -52,7 +53,8 @@ export function DiveArtFigure({
   const mine = scene
     ? { src: sceneSrc(scene.id), alt: scene.alt, focus: scene.focus }
     : art.sketch;
-  // the sunken fill shows until the picture arrives, never a blank frame
+  // the sunken fill and a breathing skeleton (SkPicture) show until the
+  // picture arrives, never a blank frame
   const frame = cn(
     "relative w-full overflow-hidden bg-surface-sunken",
     ASPECT[shape],
@@ -77,6 +79,7 @@ export function DiveArtFigure({
   const sceneFigure = (
     <figure>
       <div className={frame}>
+        <SkPicture />
         <Image
           src={mine.src}
           alt={mine.alt}
@@ -137,15 +140,18 @@ function Painting({
         {(pic, paired) => {
           const [fx, fy] = pic.focus ?? [0.5, 0.5];
           return (
-            <Image
-              src={pic.src}
-              alt={pic.alt}
-              fill
-              sizes={SIZES(shape)}
-              loading={paired ? "lazy" : "eager"}
-              style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
-              className="object-cover"
-            />
+            <>
+              <SkPicture />
+              <Image
+                src={pic.src}
+                alt={pic.alt}
+                fill
+                sizes={SIZES(shape)}
+                loading={paired ? "lazy" : "eager"}
+                style={{ objectPosition: `${fx * 100}% ${fy * 100}%` }}
+                className="object-cover"
+              />
+            </>
           );
         }}
       </ArtSwap>

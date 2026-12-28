@@ -72,6 +72,22 @@ export function SkBlock({
   );
 }
 
+/**
+ * A picture still loading in a frame that already has its shape. Put it right
+ * before the picture, inside the positioned frame: the picture paints over it,
+ * and globals.css ("Loading pictures") takes it away once the picture has
+ * loaded or failed.
+ */
+export function SkPicture() {
+  return (
+    <span
+      aria-hidden
+      data-sk-picture=""
+      className={cn(SK, "absolute inset-0")}
+    />
+  );
+}
+
 /** A medallion, seal, stamp or avatar. */
 export function SkCircle({
   size = 48,
