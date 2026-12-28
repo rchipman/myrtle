@@ -1,29 +1,28 @@
 /**
- * Where the reader stands on a deep dive's folio (dive-folio-award). A
+ * Where the reader stands on a deep dive's weaving (dive-folio-look). A
  * sitting is finished when every question in it has an answer; each one
- * draws a side of the border, finishing every sitting gilds it, and every
- * question right (the latest answer counts) fills the diamond, which is the
- * dive's journey award (rules.ts, deep-dive-complete).
+ * weaves its band, finishing every sitting takes the cloth off the loom with
+ * gold thread, and every question right (the latest answer counts) sews on
+ * the gold diamond, which is the dive's journey award (rules.ts,
+ * deep-dive-complete).
  */
 import type { ProgressState } from "./model";
 import { quizScore } from "./rules";
 
-/** What the folio needs of a dive: its quiz and each sitting's questions. */
-export type FolioSittings = {
+/** What the weaving needs of a dive: its quiz and each sitting's questions. */
+export type WeavingSittings = {
   quiz: string;
   sittings: Array<{ id: string; questions: string[] }>;
 };
 
-export type FolioStanding = {
+export type WeavingStanding = {
   /** Each sitting, finished or not, in order. */
   finished: boolean[];
   done: number;
   total: number;
-  /** Sides of the border drawn, 0 to 4. */
-  sides: number;
-  /** Every sitting finished: the border is gilt. */
-  gilt: boolean;
-  /** Every question right: the diamond is gilt. */
+  /** Every sitting finished: off the loom, its thread gold. */
+  offLoom: boolean;
+  /** Every question right: the gold diamond is sewn on. */
   diamond: boolean;
   /** Any question answered at all, finished sitting or not. */
   begun: boolean;
@@ -31,10 +30,10 @@ export type FolioStanding = {
   next?: string;
 };
 
-export function folioStanding(
+export function weavingStanding(
   state: ProgressState,
-  dive: FolioSittings,
-): FolioStanding {
+  dive: WeavingSittings,
+): WeavingStanding {
   const finished = dive.sittings.map((s) => {
     const sc = quizScore(state, dive.quiz, s.questions);
     return sc.answered === sc.total;
@@ -46,14 +45,11 @@ export function folioStanding(
   );
   const done = finished.filter(Boolean).length;
   const total = finished.length;
-  const gilt = total > 0 && done === total;
   return {
     finished,
     done,
     total,
-    // four sides however many sittings: the last side waits for the last one
-    sides: gilt ? 4 : total ? Math.min(3, Math.round((4 * done) / total)) : 0,
-    gilt,
+    offLoom: total > 0 && done === total,
     diamond: all.total > 0 && all.correct === all.total,
     begun: all.answered > 0,
     next: dive.sittings[finished.indexOf(false)]?.id,

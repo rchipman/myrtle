@@ -148,6 +148,8 @@ failures):
   `data/audio/questions-waiting.json` names it with why it waits: until it is
   voiced that question is quiet. `scripts/audio/listen.py questions` hears the
   clips against their text.
+- A deep dive in sittings names its weaving's `dye`, and each sitting its
+  `sign`, from `src/lib/weaving.ts`; validate fails on a dive without them.
 - A deep dive's narration file (`content/deep-dives/narration/<dive>.json`)
   holds the narrator's own lines too: per sitting `welcome` and `close`; per
   section an optional `intro`, `inserts` (a lead by the insert's index:

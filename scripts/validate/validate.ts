@@ -1697,6 +1697,12 @@ export function validate(
       });
     });
     if (d.sittings) {
+      if (!d.dye)
+        err(
+          d.file,
+          "dye",
+          "a dive in sittings earns a weaving: name its dye (src/lib/weaving.ts)",
+        );
       const seen = new Set<string>();
       d.sittings.forEach((si, i) => {
         art(`sittings.${i}.hero`, si.hero);

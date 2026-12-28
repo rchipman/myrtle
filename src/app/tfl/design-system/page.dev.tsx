@@ -104,8 +104,8 @@ import {
   ScreenSpecimen,
 } from "./journey-specimens";
 import { journeyStations, visibleDive } from "@/lib/content/site-content";
-import { DiveFolio } from "@/components/deep-dive/dive-folio";
-import { diveFolio } from "@/lib/content/dive-folio";
+import { DiveWeaving } from "@/components/deep-dive/dive-weaving";
+import { diveWeaving } from "@/lib/content/dive-weaving";
 import { AccountSpecimen } from "@/components/account/account-panel";
 
 export const metadata: Metadata = {
@@ -357,10 +357,10 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Every path a passport, every step a stamp.",
   ],
   [
-    "folios",
-    "Folios",
+    "weavings",
+    "Weavings",
     "keep",
-    "Every deep dive a folio, every sitting a side.",
+    "Every deep dive a weaving, every sitting a band.",
   ],
   ["decks", "Decks", "keep", "A book's cards, bundled behind its back."],
   [
@@ -532,7 +532,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
       "books",
       "book-covers",
       "passports",
-      "folios",
+      "weavings",
       "decks",
       "cards",
       "awards",
@@ -2112,11 +2112,11 @@ export default function DesignPage() {
           </Section>
 
           <Section
-            id="folios"
-            title="Folios"
-            note="DiveFolio: a deep dive's award. Each sitting finished draws one side of the vine border, the rest dotted; every sitting finished gilds it; every question right fills the diamond. Here Abraham at each stage: not started, 2 of 4, every sitting finished, every question right."
+            id="weavings"
+            title="Weavings"
+            note="DiveWeaving: a deep dive's award. Each sitting finished weaves one band on the loom, with its own sign in the dive's dye; the last takes the cloth off the loom with gold thread; every question right sews on the gold diamond. Here Abraham and Moses at each stage. The signs and dyes are in lib/weaving.ts, and each dive names its own."
           >
-            <FolioSpecimens />
+            <WeavingSpecimens />
           </Section>
 
           <Section
@@ -2227,38 +2227,47 @@ export default function DesignPage() {
   );
 }
 
-/** Abraham's folio at each stage, drawn from a made-up standing. */
-function FolioSpecimens() {
-  const dive = visibleDive("abraham");
-  const view = dive && diveFolio(dive);
-  if (!view) return null;
-  const n = view.sittings.length;
-  const stage = (done: number, diamond = false) => ({
-    finished: view.sittings.map((_, i) => i < done),
-    done,
-    total: n,
-    sides: done === n ? 4 : Math.min(3, Math.round((4 * done) / n)),
-    gilt: done === n,
-    diamond,
-    begun: done > 0,
+/** Abraham's and Moses' weavings at each stage, drawn from a made-up standing. */
+function WeavingSpecimens() {
+  const views = ["abraham", "moses"].flatMap((id) => {
+    const dive = visibleDive(id);
+    return (dive && diveWeaving(dive)) ?? [];
   });
-  const stages = [
-    ["Not started", stage(0)],
-    ["2 of 4 sittings", stage(2)],
-    ["Every sitting finished", stage(n)],
-    ["Every question right", stage(n, true)],
-  ] as const;
   return (
-    <ul className="grid max-w-4xl grid-cols-2 gap-x-4 gap-y-6 md:grid-cols-4 md:gap-x-8">
-      {stages.map(([label, standing]) => (
-        <li key={label}>
-          <DiveFolio view={view} standing={standing} sizes="200px" />
-          <p className="mt-2 text-center font-ui text-sm text-ink-muted">
-            {label}
-          </p>
-        </li>
-      ))}
-    </ul>
+    <div className="grid max-w-4xl gap-y-10">
+      {views.map((view) => {
+        const n = view.sittings.length;
+        const stage = (done: number, diamond = false) => ({
+          finished: view.sittings.map((_, i) => i < done),
+          done,
+          total: n,
+          offLoom: done === n,
+          diamond,
+          begun: done > 0,
+        });
+        const stages = [
+          ["Not started", stage(0)],
+          [`2 of ${n} sittings`, stage(2)],
+          ["Every sitting finished", stage(n)],
+          ["Every question right", stage(n, true)],
+        ] as const;
+        return (
+          <ul
+            key={view.id}
+            className="grid grid-cols-2 gap-x-4 gap-y-6 md:grid-cols-4 md:gap-x-8"
+          >
+            {stages.map(([label, standing]) => (
+              <li key={label}>
+                <DiveWeaving view={view} standing={standing} />
+                <p className="mt-2 text-center font-ui text-sm text-ink-muted">
+                  {label}
+                </p>
+              </li>
+            ))}
+          </ul>
+        );
+      })}
+    </div>
   );
 }
 

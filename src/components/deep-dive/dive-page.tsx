@@ -7,10 +7,10 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { DiveArtFigure } from "@/components/deep-dive/dive-art";
 import {
-  DiveFolioPanel,
-  FolioLine,
+  DiveWeavingPanel,
+  WeavingLine,
   SittingFinished,
-} from "@/components/deep-dive/dive-folio";
+} from "@/components/deep-dive/dive-weaving";
 import {
   DiveFinish,
   DiveProgressLine,
@@ -25,7 +25,7 @@ import { getPortrait } from "@/lib/art";
 import { formatRef } from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import type { Source } from "@/lib/content/schema";
-import { diveFolio } from "@/lib/content/dive-folio";
+import { diveWeaving } from "@/lib/content/dive-weaving";
 import {
   diveQuizId,
   getContent,
@@ -102,9 +102,9 @@ export function DivePage({
   const award = journeyAwards().find(
     (a) => a.rule.type === "deep-dive-complete" && a.rule.dive === dive.id,
   );
-  // a dive in sittings earns a folio, one side drawn per sitting finished;
+  // a dive in sittings earns a weaving, one band per sitting finished;
   // one without keeps the finish panel at its foot
-  const folio = diveFolio(dive);
+  const weaving = diveWeaving(dive);
   const lastSitting = !!sittings && sittingIx === sittings.length - 1;
   const sectionRefs = dive.sections.map((s) => {
     // a section on another sitting's page is linked there, not as an anchor
@@ -196,7 +196,7 @@ export function DivePage({
 
       <div
         className={
-          folio && overview
+          weaving && overview
             ? "grid gap-(--space-7) lg:grid-cols-[minmax(0,48rem)_minmax(0,1fr)]"
             : undefined
         }
@@ -250,8 +250,8 @@ export function DivePage({
                     {dive.question}
                   </p>
                 )}
-                {folio ? (
-                  <FolioLine view={folio} />
+                {weaving ? (
+                  <WeavingLine view={weaving} />
                 ) : (
                   award && (
                     <DiveProgressLine
@@ -289,13 +289,16 @@ export function DivePage({
                           <span className="block font-ui">
                             <span className="block text-xs text-ink-muted">
                               Sitting {i + 1} · {si.minutes} minutes
-                              {folio && (
-                                <SittingFinished view={folio} sitting={si.id} />
+                              {weaving && (
+                                <SittingFinished
+                                  view={weaving}
+                                  sitting={si.id}
+                                />
                               )}
                             </span>
                             <span className="mt-1 flex items-center gap-2 font-read text-xl leading-tight font-medium">
                               {si.title}
-                              {!folio && (
+                              {!weaving && (
                                 <SectionTick quiz={quiz} questions={qs} />
                               )}
                             </span>
@@ -415,15 +418,15 @@ export function DivePage({
             </nav>
           )}
 
-          {folio && lastSitting && (
-            <DiveFolioPanel
-              view={folio}
+          {weaving && lastSitting && (
+            <DiveWeavingPanel
+              view={weaving}
               sections={sectionRefs}
               className="mt-16"
             />
           )}
 
-          {!folio && award && (!sittings || overview || lastSitting) && (
+          {!weaving && award && (!sittings || overview || lastSitting) && (
             <div className="mt-16">
               <DiveFinish
                 quiz={quiz}
@@ -454,10 +457,10 @@ export function DivePage({
             label={`${sitting!.title} · ${subject.name}`}
           />
         )}
-        {folio && overview && (
-          <DiveFolioPanel
+        {weaving && overview && (
+          <DiveWeavingPanel
             sections={sectionRefs}
-            view={folio}
+            view={weaving}
             className="lg:sticky lg:top-8 lg:mt-10 lg:mr-0 lg:self-start"
           />
         )}

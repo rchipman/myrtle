@@ -9,7 +9,7 @@ import {
   visibleIdeas,
   visibleQuizzes,
 } from "@/lib/content/site-content";
-import { diveFolios } from "@/lib/content/dive-folio";
+import { diveWeavings } from "@/lib/content/dive-weaving";
 import { questionKey } from "@/lib/progress/rules";
 import type { DeckStandins, ReviewQuestion } from "./journey-view";
 
@@ -75,6 +75,6 @@ export function journeyProps() {
       }),
     ) as Record<string, DeckStandins>,
     paths: visiblePaths().flatMap((p) => pathIndex(p.id) ?? []),
-    folios: diveFolios(),
+    weavings: diveWeavings(),
   };
 }

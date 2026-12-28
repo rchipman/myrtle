@@ -34,8 +34,8 @@ import { ModeSetting } from "@/components/myrtle/mode-setting";
 import { SettingsNav } from "@/components/myrtle/settings-nav";
 import { ArtSettingsControls } from "@/components/myrtle/art-settings";
 import { PassportShelf } from "@/components/path/passport-shelf";
-import { FolioShelf } from "@/components/deep-dive/folio-shelf";
-import type { FolioView } from "@/lib/content/dive-folio";
+import { WeavingShelf } from "@/components/deep-dive/weaving-shelf";
+import type { WeavingView } from "@/lib/content/dive-weaving";
 import type { PathInfo } from "@/lib/progress/path";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
@@ -142,7 +142,7 @@ export function JourneyView({
   cardBacks = {},
   section,
   paths = [],
-  folios = [],
+  weavings = [],
 }: {
   /** Each book's deck-back stand-ins, by slug. */
   backs?: Record<string, DeckStandins>;
@@ -151,8 +151,8 @@ export function JourneyView({
   section?: JourneySection;
   /** Every path, for the hub's passports (what their progress needs). */
   paths?: PathInfo[];
-  /** Every deep dive's folio, for the hub's Folios shelf. */
-  folios?: FolioView[];
+  /** Every deep dive's weaving, for the hub's Weavings shelf. */
+  weavings?: WeavingView[];
 }) {
   // fetched once per tab (/api/journey/…), each only where it is used
   const data = useJourneyData();
@@ -314,7 +314,7 @@ export function JourneyView({
           review={review!}
           title={title}
           paths={paths}
-          folios={folios}
+          weavings={weavings}
         />
       )}
     </div>
@@ -330,7 +330,7 @@ function Hub({
   review,
   title,
   paths,
-  folios,
+  weavings,
 }: {
   j: Journey;
   faces: CardFaceDisplay[];
@@ -338,7 +338,7 @@ function Hub({
   review: Record<string, ReviewQuestion>;
   title: string;
   paths: PathInfo[];
-  folios: FolioView[];
+  weavings: WeavingView[];
 }) {
   const signInHere = useSignInHere();
   const last = lastViewedOnSite(j.progress);
@@ -491,8 +491,8 @@ function Hub({
         </ul>
       </nav>
 
-      {/* each deep dive's folio, above the passports (dive-folio-award) */}
-      {folios.length > 0 && <FolioShelf folios={folios} />}
+      {/* each deep dive's weaving, above the passports (dive-folio-look) */}
+      {weavings.length > 0 && <WeavingShelf weavings={weavings} />}
 
       {/* the paths as passports, in place of a Paths row (Rob, 2026-12-12) */}
       {paths.length > 0 && <PassportShelf paths={paths} />}

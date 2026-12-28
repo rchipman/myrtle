@@ -55,8 +55,10 @@ will read".
 - **Short quizzes** along the way (Abraham carries them per section) and a
   Next at the end of each sitting. Questions test the history and the reading
   more than recall of the story.
-- **The award** is the dive's folio, below a book's award and above a card
-  (dive-folio-award; its rule in RULES.md).
+- **The award** is the dive's weaving, below a book's award and above a card
+  (dive-folio-look; its rule in RULES.md). Each dive's file names its `dye` and
+  a `sign` for each sitting, from src/lib/weaving.ts; a new subject may need a
+  new sign drawn there.
 - **Not slides.** Slides and decks are paths; a dive is read.
 
 ## Open questions

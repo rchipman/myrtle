@@ -92,7 +92,7 @@ export type Recipe = {
   pathTest?: Record<string, Tier>;
   /** Deep-dive questions answered, in the dive's order, by dive id: all right but the first `diveMisses`. */
   dives?: Record<string, Amount>;
-  /** Of those, how many of the first are answered wrong (a finished folio without its diamond). */
+  /** Of those, how many of the first are answered wrong (a finished weaving without its diamond). */
   diveMisses?: Record<string, number>;
   /** Leave what was reached uncelebrated, so the celebrations play. Default: all seen. */
   celebrate?: boolean;

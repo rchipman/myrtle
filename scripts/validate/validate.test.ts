@@ -729,6 +729,38 @@ describe("content validator", () => {
       /needs exactly one award with rule deep-dive-complete \(found 0\)/,
     );
 
+    // a dive in sittings earns a weaving: a dye, and a sign for each sitting
+    const sitting = (id: string, sections: string[], more = {}) => ({
+      id,
+      title: id,
+      minutes: 9,
+      question: "What did Ruth leave behind?",
+      bridge: "From the road to the field.",
+      hero: DIVE.hero,
+      sign: "tent",
+      sections,
+      ...more,
+    });
+    const woven = (dye: object, more = {}) =>
+      run({
+        "deep-dives/ruth.json": {
+          ...DIVE,
+          ...dye,
+          sittings: [
+            sitting("the-story", ["story", "history"]),
+            sitting("the-land", ["map", "since"], more),
+          ],
+        },
+        "journey/awards.json": [AWARD],
+      });
+    expect(woven({ dye: "madder" })).toEqual([]);
+    expect(woven({}).join("\n")).toMatch(
+      /dye: a dive in sittings earns a weaving/,
+    );
+    expect(woven({ dye: "madder" }, { sign: undefined }).join("\n")).toMatch(
+      /sittings\W+1\W+sign/,
+    );
+
     // a timeline in order, up to today unless lost; art scenes must exist
     const tl = TIMELINE;
     const withTimeline = (timeline: typeof tl, extra = {}) => ({

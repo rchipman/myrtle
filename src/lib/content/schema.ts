@@ -11,6 +11,12 @@ import { ERAS, type EraId } from "../story";
 import { z } from "zod";
 import { GENRES, PLACEHOLDER_KINDS } from "./enums";
 import { SPEAKERS } from "../speech";
+import {
+  WEAVING_DYES,
+  WEAVING_SIGNS,
+  type WeavingDye,
+  type WeavingSign,
+} from "../weaving";
 
 export { GENRES, PLACEHOLDER_KINDS };
 
@@ -1640,6 +1646,8 @@ export const DiveSitting = z.object({
   /** What the sitting shows, ending on the bridge to the next. */
   bridge: z.string().min(20).max(320),
   hero: DiveArt,
+  /** The sign its band carries in the dive's weaving (lib/weaving.ts). */
+  sign: z.enum(Object.keys(WEAVING_SIGNS) as [WeavingSign, ...WeavingSign[]]),
   /** The ids of its sections, in order. */
   sections: z.array(Id).min(2).max(5),
 });
@@ -1695,6 +1703,10 @@ export const DeepDive = z.object({
   question: z.string().min(10).max(200).optional(),
   /** Sittings, each its own page; absent, the dive is one page of sections. */
   sittings: z.array(DiveSitting).min(2).max(5).optional(),
+  /** The dye of its weaving (lib/weaving.ts); every dive in sittings has one. */
+  dye: z
+    .enum(Object.keys(WEAVING_DYES) as [WeavingDye, ...WeavingDye[]])
+    .optional(),
   sections: z.array(DeepDiveSection).min(4),
   status: Status,
 });
