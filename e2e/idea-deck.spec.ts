@@ -64,7 +64,8 @@ for (const width of [390, 1280]) {
 
     // by the reader's bar
     await read.click();
-    await page.waitForURL(/\/bible\/gen/);
+    // from the chapter's top, not at the passage
+    await page.waitForURL(/\/bible\/gen[a-z]*\/22$/);
     await page
       .getByRole("link", { name: "Back to The test on Mount Moriah" })
       .first()

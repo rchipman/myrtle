@@ -45,7 +45,9 @@ export function ReturnFrame({
   useLayoutEffect(() => {
     const here = location.pathname;
     const back = returnTo(here);
-    if (back) setCameFrom(here, back.from);
+    // on the very page it was left from: a link elsewhere that opens the deck
+    // afresh, at its first page, closes to where that link was
+    if (back?.page === here + location.hash) setCameFrom(here, back.from);
     from.current = cameFrom(here);
   }, []);
   useEffect(() => arriveAtPage(page), [page]);

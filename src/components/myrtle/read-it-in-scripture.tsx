@@ -96,7 +96,8 @@ export function ChapterInvitation({
       <p className="mt-(--space-3) max-w-[26rem] type-lead text-pretty text-ink-muted">
         You have the idea and its verses. Read it where it stands, in {name}.
       </p>
-      <ButtonLink href={first.href} className="mt-(--space-5)">
+      {/* the whole chapter, so from its top, not at the passage */}
+      <ButtonLink href={first.href.split("#")[0]} className="mt-(--space-5)">
         Read {name}
         <ArrowRight aria-hidden className="size-4" />
       </ButtonLink>
