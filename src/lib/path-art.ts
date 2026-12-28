@@ -66,6 +66,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
     status: "draft",
   },
   moses: ["deuteronomy", "hero"], // West, Moses Shown the Promised Land
+  "the-bronze-serpent": ["numbers", "hero"], // Van Dyck, The Brazen Serpent
   egypt: {
     src: "/art/paths/egypt-path.webp",
     alt: "Pale temples and palm trees on an island in the wide Nile, with ruins and a few small figures on the near bank.",

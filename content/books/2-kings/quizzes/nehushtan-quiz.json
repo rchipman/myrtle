@@ -1,0 +1,64 @@
+{
+  "id": "nehushtan-quiz",
+  "idea": "nehushtan",
+  "book": "2-kings",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What did Hezekiah cut down when he became king?",
+      "choices": [
+        "The cedars of Lebanon",
+        "The Asherah poles",
+        "The temple doors",
+        "The king's vineyard"
+      ],
+      "answer": 1,
+      "explanation": "He removed the high places, shattered the sacred pillars, and cut down the Asherah poles.",
+      "ref": "2Kgs 18:4",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "Who had made the bronze snake that Hezekiah broke?",
+      "choices": [
+        "Moses",
+        "Ahaz",
+        "Solomon",
+        "Aaron"
+      ],
+      "answer": 0,
+      "explanation": "He also demolished the bronze snake called Nehushtan that Moses had made",
+      "ref": "2Kgs 18:4",
+      "page": 2
+    },
+    {
+      "id": "q3",
+      "prompt": "Why did Hezekiah destroy the snake?",
+      "choices": [
+        "It was cracked",
+        "The Assyrians wanted it",
+        "He needed the bronze",
+        "Israel burned incense to it"
+      ],
+      "answer": 3,
+      "explanation": "for up to that time the Israelites had burned incense to it.",
+      "ref": "2Kgs 18:4",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "What does 2 Kings say Hezekiah kept?",
+      "choices": [
+        "His father's altars",
+        "A copy of the snake",
+        "The commandments given to Moses",
+        "The treasure of Assyria"
+      ],
+      "answer": 2,
+      "explanation": "he kept the commandments that the LORD had given Moses.",
+      "ref": "2Kgs 18:6",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}

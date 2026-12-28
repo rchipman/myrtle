@@ -1,0 +1,429 @@
+{
+  "id": "the-bronze-serpent",
+  "title": "The bronze serpent: look and live",
+  "summary": "A snake on a pole that healed people, became an idol, was smashed, and came back in a talk at night.",
+  "kind": "entity",
+  "follows": "thing",
+  "structure": {
+    "name": "The cure that became an idol",
+    "why": "The snake heals people. Later people burn incense to it, and a good king smashes it. Then Jesus uses it to explain himself. As you go, ask the same thing at every stop: what are people looking at, and what are they looking for?"
+  },
+  "lesson": "God told Moses to put a snake on a pole, and people who had been bitten looked at it and lived. Centuries later Israel was burning incense to it, and Hezekiah was praised for breaking it. The same bronze had pointed people to God and then got in the way. Paul remembered the snakes as a warning not to test God. In John, Jesus remembered the pole. He said the Son of Man must be lifted up too, “that everyone who believes in Him may have eternal life.”",
+  "scene": "scene-door-paths",
+  "status": "draft",
+  "sessions": [
+    {
+      "id": "a-snake-on-a-pole",
+      "title": "A snake on a pole",
+      "era": "exodus",
+      "when": "Near the end of the forty years",
+      "recap": "Israel is taking the long way around Edom, and the people have had enough. There is no bread or water, they tell God and Moses, “and we detest this wretched food!” The LORD sends venomous snakes, and many people die. The rest come to Moses. “We have sinned,” they say. They want the snakes taken away. Moses prays, and God gives them something else: a snake on a pole. “When anyone who is bitten looks at it, he will live.” So Moses makes one out of bronze.",
+      "world": "How can looking at a snake heal a snakebite? The Wisdom of Solomon, a Jewish book found in Catholic and Orthodox Bibles, says the one who turned toward it was saved “not by what was seen, but by you, the savior of all.” The Mishnah, an early collection of Jewish teaching, agrees that the snake itself healed nobody. At Timna, in the desert north of the Red Sea, archaeologists found a copper snake with a gilded head in a Midianite shrine. Nobody knows that the two are connected.",
+      "ideas": ["the-bronze-snake"],
+      "seeIt": {
+        "place": "mount-hor",
+        "ref": "Num 21:4",
+        "caption": "Mount Hor, where Israel set out to go around Edom."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "moses"
+      },
+      "quizzes": ["the-bronze-snake-quiz"],
+      "reflect": "They asked for the snakes to be taken away and were given a way to live with the bite. When has help come to you in a form you didn't ask for?",
+      "bridge": {
+        "after": "The people live, and Israel moves on. Numbers never says what became of the snake."
+      },
+      "stamp": {
+        "place": "THE POLE"
+      },
+      "claims": [
+        {
+          "text": "On the way around Edom the people speak against God and Moses; the LORD sends venomous snakes and many die.",
+          "certainty": "scripture",
+          "refs": ["Num 21:4-6"],
+          "section": "recap"
+        },
+        {
+          "text": "The people confess and ask for the snakes to be taken away; God tells Moses to put a serpent on a pole, and the bitten who look at the bronze snake live.",
+          "certainty": "scripture",
+          "refs": ["Num 21:7-9"],
+          "section": "recap"
+        },
+        {
+          "text": "The Wisdom of Solomon says the one who turned toward the sign was saved not by what was seen but by God, the savior of all.",
+          "certainty": "tradition",
+          "sources": ["usccb-wisdom-16"],
+          "section": "world"
+        },
+        {
+          "text": "The Mishnah says the serpent neither killed nor gave life; Israel was healed when it looked up and turned its heart to its Father in heaven.",
+          "certainty": "tradition",
+          "sources": ["mishnah-rosh-hashanah-3-8"],
+          "section": "world"
+        },
+        {
+          "text": "A copper snake with a gilded head was found in the Midianite shrine at Timna.",
+          "certainty": "consensus",
+          "sources": ["jvl-timna"],
+          "section": "world"
+        },
+        {
+          "text": "Israel set out from Mount Hor to go around the land of Edom.",
+          "certainty": "scripture",
+          "refs": ["Num 21:4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The Israelites set out again and camped at Oboth.",
+          "certainty": "scripture",
+          "refs": ["Num 21:10"],
+          "section": "bridge"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/in-the-wilderness.webp",
+        "focus": [0.3, 0.4],
+        "alt": "A sketch of a bronze snake wound around a tall pole, with Moses and the people standing near it.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "hezekiah-breaks-it",
+      "title": "Hezekiah breaks it",
+      "era": "divided-kingdom",
+      "when": "About 700 BC",
+      "recap": "Hezekiah becomes king of Judah and starts clearing out. The high places go, and the sacred pillars, and the Asherah poles. Then he comes to the bronze snake. Moses made it, and God told him to. But “up to that time the Israelites had burned incense to it.” It even has a name, Nehushtan. Hezekiah breaks it to pieces. Second Kings doesn't scold him for it. It says he trusted the LORD, and that he kept the commandments the LORD had given Moses.",
+      "world": "Second Kings doesn't say when people began to worship the snake. Jewish teachers in the Talmud wondered why earlier good kings, Asa and Jehoshaphat, had left it standing. One answer was generous: they left Hezekiah something of his own to do. A modern note on the medieval teacher Rashi gives another. People wrongly thought that you couldn't destroy a thing God had told someone to make. Some modern scholars think the snake began as a Canaanite object and was only later linked to Moses.",
+      "ideas": ["nehushtan"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "2Kgs 18:2",
+        "caption": "Jerusalem, where Hezekiah reigned for twenty-nine years."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "hezekiah"
+      },
+      "quizzes": ["nehushtan-quiz"],
+      "reflect": "The snake was a good gift, and it got in the way. What good thing in your life could start to take a place it shouldn't have?",
+      "bridge": {
+        "before": "For centuries the Bible says nothing about the snake. When it turns up again, it is in Hezekiah's kingdom.",
+        "after": "The snake is gone, but its story stays. Some 750 years later, a letter to a church in Greece brings it up."
+      },
+      "stamp": {
+        "place": "JERUSALEM"
+      },
+      "claims": [
+        {
+          "text": "Hezekiah removes the high places, pillars and Asherah poles and breaks up the bronze snake called Nehushtan, because Israel had burned incense to it.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 18:4"],
+          "section": "recap"
+        },
+        {
+          "text": "God told Moses to make the snake.",
+          "certainty": "scripture",
+          "refs": ["Num 21:8-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Hezekiah trusted the LORD and kept the commandments given to Moses.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 18:5-6"],
+          "section": "recap"
+        },
+        {
+          "text": "The Talmud asks why Asa and Jehoshaphat did not destroy the snake, and answers that they left Hezekiah room to distinguish himself.",
+          "certainty": "tradition",
+          "sources": ["talmud-chullin-6b-7a"],
+          "section": "world"
+        },
+        {
+          "text": "A modern note to Rashi on 2 Kings 18:4 says the snake had been left because people wrongly believed that something made at God's command may not be destroyed.",
+          "certainty": "tradition",
+          "sources": ["rashi-2-kings-18-4"],
+          "section": "world"
+        },
+        {
+          "text": "Some scholars, such as H. H. Rowley, think the snake was a Canaanite object taken over by Israel.",
+          "certainty": "speculative",
+          "sources": ["wikipedia-nehushtan"],
+          "section": "world"
+        },
+        {
+          "text": "Hezekiah reigned in Jerusalem for twenty-nine years.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 18:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Hezekiah reigned about 716 to 687 BC, though the dates are debated.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hezekiah"],
+          "section": "bridge"
+        },
+        {
+          "text": "Paul writes to the church in Corinth about the Israelites killed by snakes.",
+          "certainty": "scripture",
+          "refs": ["1Cor 1:2", "1Cor 10:9"],
+          "section": "bridge"
+        },
+        {
+          "text": "Hezekiah reigned about 716 to 687 BC, though the dates are debated.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-hezekiah"],
+          "section": "when"
+        },
+        {
+          "text": "1 Corinthians is usually dated to about AD 53 to 57, some 750 years after Hezekiah's reign.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-first-corinthians", "wikipedia-hezekiah"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "do-not-test-him",
+      "title": "Do not test him as they did",
+      "era": "early-church",
+      "when": "About AD 55",
+      "recap": "Paul is writing to the church in Corinth, where some people feel sure of themselves. He takes them back to the desert. Everyone there passed through the sea and ate the same food from God, and most of them still fell. “We should not test Christ, as some of them did, and were killed by snakes.” These things were written down as warnings for us, he says. If you think you're standing firm, be careful. But God is faithful, and with the temptation “He will also provide an escape.”",
+      "world": "Paul tells only half the story. He mentions the snakes and says nothing about the pole. What did it mean to test God? The Cambridge Bible, an older commentary, says it was trying God to see whether he would really punish wrong, as he had said he would. Old copies of the letter don't all match here, either. Some say “Christ” and others “the Lord.” A few lines on, Paul names the danger that caught up with the snake itself: “flee from idolatry.”",
+      "ideas": ["run-to-win"],
+      "seeIt": {
+        "place": "corinth",
+        "ref": "1Cor 1:2",
+        "caption": "Corinth, the city in Greece where Paul's letter was read."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "paul"
+      },
+      "quizzes": ["run-to-win-quiz"],
+      "reflect": "Paul thought an old story could warn people who felt safe. Which story, from the Bible or your own family, has warned you?",
+      "bridge": {
+        "before": "Hezekiah's story was about the snake people worshiped. Paul goes back before the pole, to the snakes that bit.",
+        "after": "Paul doesn't mention the cure. John's Gospel does. It steps back about twenty-five years, to Jerusalem, where Jesus is talking with a visitor at night."
+      },
+      "stamp": {
+        "place": "CORINTH"
+      },
+      "claims": [
+        {
+          "text": "Paul says Israel's ancestors passed through the sea and ate the same spiritual food, yet most were struck down in the wilderness.",
+          "certainty": "scripture",
+          "refs": ["1Cor 10:1-5"],
+          "section": "recap"
+        },
+        {
+          "text": "He warns against testing Christ as those killed by snakes did, says these things were written as warnings, and promises that God will provide an escape.",
+          "certainty": "scripture",
+          "refs": ["1Cor 10:9-13"],
+          "section": "recap"
+        },
+        {
+          "text": "The Cambridge Bible explains testing God as trying him to see whether he would be as good as his word and punish sin as he had said.",
+          "certainty": "consensus",
+          "sources": ["cambridge-1-corinthians-10"],
+          "section": "world"
+        },
+        {
+          "text": "In 1 Corinthians 10:9 some manuscripts read “Christ” and others “the Lord.”",
+          "certainty": "consensus",
+          "sources": ["cambridge-1-corinthians-10"],
+          "section": "world"
+        },
+        {
+          "text": "Paul goes on to tell the Corinthians to flee from idolatry.",
+          "certainty": "scripture",
+          "refs": ["1Cor 10:14"],
+          "section": "world"
+        },
+        {
+          "text": "The letter is addressed to the church of God in Corinth.",
+          "certainty": "scripture",
+          "refs": ["1Cor 1:2"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Hezekiah broke the snake because Israel had burned incense to it.",
+          "certainty": "scripture",
+          "refs": ["2Kgs 18:4"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus speaks of the snake Moses lifted up when Nicodemus comes to him at night.",
+          "certainty": "scripture",
+          "refs": ["John 3:1-2", "John 3:14"],
+          "section": "bridge"
+        },
+        {
+          "text": "1 Corinthians is usually dated to about AD 53 to 57, some 750 years after Hezekiah's reign.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-first-corinthians", "wikipedia-hezekiah"],
+          "section": "when"
+        }
+      ],
+      "sketch": {
+        "src": "/art/paths/sketch/letters-read-aloud.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of a small church gathered in a house, listening as a man reads a letter by lamplight.",
+        "status": "draft"
+      },
+      "minutes": 10
+    },
+    {
+      "id": "a-talk-at-night",
+      "title": "A talk at night",
+      "era": "jesus",
+      "when": "Early in Jesus' ministry, in John",
+      "recap": "Nicodemus, a Pharisee and a leader of his people, comes to Jesus at night. Jesus talks about being born again and about the wind, and Nicodemus can't follow. “How can this be?” “You are Israel's teacher,” Jesus says, “and you do not understand these things?” So he reaches for a story a teacher would know. “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up.” John's most famous line comes soon after: “For God so loved the world.”",
+      "world": "Early Christians kept returning to this picture. Why a snake? In the 100s, the Christian writer Justin asked a Jewish man named Trypho why the God who banned images had Moses make one. In Justin's telling, one of Trypho's friends says that he has asked his own teachers and never had an answer. Justin's answer was the cross. In the early 400s, the bishop Augustine preached that people looked at a snake so that snakes would lose their power, and that we look at a death so that death will.",
+      "ideas": ["born-from-above"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "John 2:23",
+        "caption": "Jerusalem, where Jesus was staying around the Passover."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "nicodemus"
+      },
+      "quizzes": ["born-from-above-quiz"],
+      "reflect": "Nicodemus knew the story of the snake and hadn't expected to hear it like this. What story do you know so well that you've stopped wondering about it?",
+      "bridge": {
+        "before": "Paul remembered the bite. Jesus remembers the pole.",
+        "after": "Nicodemus goes quiet, but John isn't finished with him. He'll ask for a fair hearing for Jesus, and in the end help to bury him. And Jesus will say “lifted up” again."
+      },
+      "stamp": {
+        "place": "BY NIGHT"
+      },
+      "claims": [
+        {
+          "text": "Nicodemus, a Pharisee and leader, comes to Jesus at night and does not understand what he says about being born again.",
+          "certainty": "scripture",
+          "refs": ["John 3:1-10"],
+          "section": "recap"
+        },
+        {
+          "text": "Jesus says the Son of Man must be lifted up as Moses lifted up the snake; the next lines say God so loved the world that he gave his Son.",
+          "certainty": "scripture",
+          "refs": ["John 3:14-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Justin asks Trypho why God, who forbade images, had Moses make the bronze serpent; one of Trypho's companions says he has asked the teachers and none gave a reason. Justin sees in it the one who was to be crucified.",
+          "certainty": "tradition",
+          "sources": ["justin-dialogue-94"],
+          "section": "world"
+        },
+        {
+          "text": "Augustine preached that a serpent is gazed on so that the serpent may have no power, and a death is gazed on so that death may have no power.",
+          "certainty": "tradition",
+          "sources": ["augustine-tractate-john-12"],
+          "section": "world"
+        },
+        {
+          "text": "Jesus was in Jerusalem at the Passover shortly before Nicodemus came.",
+          "certainty": "scripture",
+          "refs": ["John 2:23"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Nicodemus later asks that Jesus be heard before he is judged, and brings myrrh and aloes for his burial.",
+          "certainty": "scripture",
+          "refs": ["John 7:50-51", "John 19:39"],
+          "section": "bridge"
+        },
+        {
+          "text": "Jesus speaks of being lifted up again in John 8 and 12.",
+          "certainty": "scripture",
+          "refs": ["John 8:28", "John 12:32"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "lifted-up-from-the-earth",
+      "title": "Lifted up",
+      "era": "jesus",
+      "when": "The week Jesus died, in John",
+      "recap": "Jesus says it once more to a crowd at the temple: “When you have lifted up the Son of Man, then you will know that I am He.” Then comes his last Passover. Some Greeks ask to see him, and he says that his hour has come. “And I, when I am lifted up from the earth, will draw everyone to Myself.” John adds that he meant the kind of death he would die. The crowd can't make sense of it. “Who is this Son of Man?” they ask.",
+      "world": "In Greek, “lifted up” can also mean raised to honor. Isaiah has a servant of God who will be “raised and lifted up and highly exalted,” just before the lines about his suffering. Many Christians hear both meanings in John: the cross where Jesus is shamed is also where he is honored. The Cambridge Bible hears only the cross when Jesus speaks to Nicodemus and at the temple, but heaven as well at Passover. The crowd's trouble was a real one. They expected a Christ who would stay forever.",
+      "ideas": ["lifted-up"],
+      "seeIt": {
+        "place": "jerusalem",
+        "ref": "John 12:12",
+        "caption": "Jerusalem at Passover, where the crowd had come for the feast."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "philip"
+      },
+      "quizzes": ["lifted-up-quiz"],
+      "reflect": "The bitten looked at a snake to live, and John points to a man on a cross. What do you see when you look there?",
+      "bridge": {
+        "before": "Nicodemus heard it alone, at night. Now Jesus says it in front of everyone.",
+        "after": "Within days Jesus is on a cross. In John's Gospel, Nicodemus comes back then, in the open, to help carry the body to a tomb."
+      },
+      "stamp": {
+        "place": "LIFTED UP"
+      },
+      "claims": [
+        {
+          "text": "Jesus tells his hearers at the temple that when they have lifted up the Son of Man they will know that he is the one he claims to be.",
+          "certainty": "scripture",
+          "refs": ["John 8:20", "John 8:28"],
+          "section": "recap"
+        },
+        {
+          "text": "Greeks ask to see Jesus; he says the hour has come, and that when he is lifted up he will draw everyone to himself. John says he meant his death. The crowd asks who this Son of Man is.",
+          "certainty": "scripture",
+          "refs": ["John 12:20-23", "John 12:32-34"],
+          "section": "recap"
+        },
+        {
+          "text": "The Greek verb for “lifted up” also means to exalt.",
+          "certainty": "consensus",
+          "sources": ["thayer-hypsoo"],
+          "section": "world"
+        },
+        {
+          "text": "Isaiah says the LORD's servant will be raised, lifted up and highly exalted.",
+          "certainty": "scripture",
+          "refs": ["Isa 52:13-14"],
+          "section": "world"
+        },
+        {
+          "text": "The Cambridge Bible limits “lifted up” in John 3:14 and 8:28 to the crucifixion, but in John 12:32 reads it as raised up to heaven by means of the cross.",
+          "certainty": "consensus",
+          "sources": ["cambridge-john-3", "cambridge-john-12"],
+          "section": "world"
+        },
+        {
+          "text": "The crowd had heard that the Christ will remain forever.",
+          "certainty": "scripture",
+          "refs": ["John 12:34"],
+          "section": "world"
+        },
+        {
+          "text": "A great crowd had come to Jerusalem for the feast.",
+          "certainty": "scripture",
+          "refs": ["John 12:12"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Jesus is crucified, and Nicodemus helps Joseph of Arimathea bury him.",
+          "certainty": "scripture",
+          "refs": ["John 19:17-18", "John 19:38-42"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10
+    }
+  ]
+}

@@ -3399,6 +3399,26 @@
     "status": "draft"
   },
   {
+    "id": "path-the-bronze-serpent",
+    "title": "Look and live",
+    "kind": "path",
+    "rule": {
+      "type": "path-complete",
+      "path": "the-bronze-serpent"
+    },
+    "summary": "You followed the bronze serpent from the desert to a talk at night.",
+    "meaning": [
+      "It was made to save people, and then people burned incense to it. Hezekiah broke it, and the Bible praises him.",
+      "Jesus told Nicodemus that the Son of Man would be lifted up like that snake, so that people could look to him and live."
+    ],
+    "quote": {
+      "ref": "John 3:14",
+      "translation": "BSB",
+      "text": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up,"
+    },
+    "status": "draft"
+  },
+  {
     "id": "margin-notes-1",
     "title": "A note in the margin",
     "kind": "marks",

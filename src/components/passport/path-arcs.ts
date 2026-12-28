@@ -633,6 +633,18 @@ const MOSES = [
   ]),
 ];
 
+const THE_BRONZE_SERPENT = [
+  part("I", "Made and Broken", "Numbers, 2 Kings", INK.bronze, [
+    ["a-snake-on-a-pole", "THE POLE", "Near the end", "serpentpole"],
+    ["hezekiah-breaks-it", "JERUSALEM", "About 700 BC", "brokenserpent"],
+  ]),
+  part("II", "Remembered", "1 Corinthians, John", INK.violet, [
+    ["do-not-test-him", "CORINTH", "About AD 55", "desertsnakes"],
+    ["a-talk-at-night", "BY NIGHT", "Jesus' day", "lamptalk"],
+    ["lifted-up-from-the-earth", "LIFTED UP", "The last week", "wheatcross"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -668,6 +680,7 @@ const PARTS: Record<string, Arc[]> = {
   egypt: reached(EGYPT, 0),
   "the-tablets": reached(THE_TABLETS, 0),
   moses: reached(MOSES, 0),
+  "the-bronze-serpent": reached(THE_BRONZE_SERPENT, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

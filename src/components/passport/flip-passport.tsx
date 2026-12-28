@@ -132,6 +132,7 @@ export const TONES: Record<string, Tone> = {
   egypt: leather(INK.gold), // desert sand, and grain
   "the-tablets": leather(INK.silver), // cut stone
   moses: leather(INK.red), // the fire in the bush
+  "the-bronze-serpent": leather(INK.bronze), // the bronze itself
   // the gold of the award metals, darkened to leather: a royal ochre
   "line-of-david": [
     darker(METAL.gold.ink, 80),
@@ -359,6 +360,22 @@ const EMBLEM: Record<string, ReactNode> = {
       <path d="M8 9 C0 9 -2 1 3 -5 C4 -1 6 -2 7 -10 C12 -6 11 -2 13 -4 C18 2 16 9 8 9 Z" />
       <path d="M8 6 C5 4 6 1 8 -2 C10 1 11 4 8 6" opacity=".7" />
       <path d="M-17 21 H17" opacity=".7" />
+    </g>
+  ),
+  // the bronze snake wound around its pole
+  "the-bronze-serpent": (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path
+        d="M0 21 V15 M0 8 V3 M0 -4 V-8 M0 -14 V-21 M-9 21 H9"
+        opacity=".7"
+      />
+      <path d="M8 18 C2 19 -9 17 -9 12 C-9 6 9 9 9 3 C9 -3 -9 0 -9 -6 C-9 -12 3 -9 7 -12 C10 -14 10 -19 5 -19 C2 -19 1 -17 3 -15" />
     </g>
   ),
   // the two tablets, one of them cracked across

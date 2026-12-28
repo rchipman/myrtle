@@ -1,0 +1,92 @@
+{
+  "id": "nehushtan",
+  "book": "2-kings",
+  "arc": "hezekiah-to-josiah",
+  "order": 13,
+  "title": "Hezekiah breaks the bronze snake",
+  "body": [
+    "Hezekiah becomes king of Judah at twenty-five. His father Ahaz had sacrificed and burned incense on the high places, the hilltop shrines. Hezekiah turns the other way. He takes the high places down, shatters the sacred pillars and cuts down the Asherah poles, which stood for a goddess.",
+    "Then he breaks something that doesn't seem to belong on the list. It is **the bronze snake Moses had made** in the wilderness, when God told him to. Bitten people once looked at it and lived. Now Israel has been burning incense to it, and it has a name, Nehushtan.",
+    "Then Second Kings sums him up. Hezekiah trusted the LORD, and no king of Judah was like him. He kept the commandments the LORD had given Moses. The king who smashed the thing Moses made is praised for keeping what Moses taught."
+  ],
+  "heads": ["Something Moses made", "No king like him"],
+  "verses": ["2Kgs 18:1-4", "2Kgs 18:4", "2Kgs 18:5-7"],
+  "deeper": [
+    "Who named it? The Hebrew can mean “it was called Nehushtan” or “he called it Nehushtan.” The name sounds like the Hebrew words for snake and for bronze. If the people used it, it was the snake's own name. If Hezekiah said it, he may have been mocking it: just a piece of bronze.[^cambridge-2-kings-18]",
+    "The Talmud, a large collection of Jewish teaching, asks a sharp question. Good kings had ruled before Hezekiah. Why hadn't Asa or Jehoshaphat broken the snake? One answer is that they left Hezekiah something of his own to do (Chullin 6b-7a). It also says the sages agreed with him for grinding it up (Berakhot 10b).",
+    "Archaeologists have found bronze snakes from before Israel's time in Canaanite cities such as Gezer and Hazor. Some scholars think Nehushtan began as an object like those and was only later linked to Moses.[^wikipedia-nehushtan] Second Kings says that Moses made it."
+  ],
+  "quotes": [
+    {
+      "ref": "2Kgs 18:4",
+      "translation": "BSB",
+      "text": "He removed the high places, shattered the sacred pillars, and cut down the Asherah poles. He also demolished the bronze snake called Nehushtan that Moses had made, for up to that time the Israelites had burned incense to it."
+    },
+    {
+      "ref": "2Kgs 18:6",
+      "translation": "BSB",
+      "text": "He remained faithful to the LORD and did not turn from following Him; he kept the commandments that the LORD had given Moses."
+    }
+  ],
+  "whereToRead": ["2Kgs 18:1-7", "Num 21:4-9"],
+  "claims": [
+    {
+      "text": "Hezekiah became king of Judah at twenty-five; his father Ahaz had sacrificed and burned incense on the high places.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:1-2", "2Kgs 16:4"]
+    },
+    {
+      "text": "Hezekiah removed the high places, the pillars and the Asherah poles, and broke up the bronze snake Moses had made, called Nehushtan, because Israel had burned incense to it.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:4"]
+    },
+    {
+      "text": "God told Moses to make the snake, and the bitten who looked at it lived.",
+      "certainty": "scripture",
+      "refs": ["Num 21:8-9"]
+    },
+    {
+      "text": "Hezekiah trusted the LORD more than any other king of Judah and kept the commandments given to Moses.",
+      "certainty": "scripture",
+      "refs": ["2Kgs 18:5-6"]
+    },
+    {
+      "text": "Who gave the bronze snake the name Nehushtan?",
+      "certainty": "debated",
+      "sources": ["cambridge-2-kings-18", "rashi-2-kings-18-4"],
+      "positions": [
+        {
+          "label": "It was already its name",
+          "text": "The Cambridge Bible prefers “it was called,” and says it may have become everybody's name for the figure.",
+          "sources": ["cambridge-2-kings-18"]
+        },
+        {
+          "label": "Hezekiah named it in scorn",
+          "text": "Rashi reads the name as an insult, as though to say it is nothing but a copper serpent.",
+          "sources": ["rashi-2-kings-18-4"]
+        }
+      ]
+    },
+    {
+      "text": "The Talmud asks why Asa and Jehoshaphat had not destroyed the snake, and answers that they left Hezekiah room to distinguish himself; it also says the sages agreed with him for grinding it up.",
+      "certainty": "tradition",
+      "sources": ["talmud-chullin-6b-7a", "talmud-berakhot-10b"]
+    },
+    {
+      "text": "Bronze snakes have been found in Bronze Age layers of Canaanite cities, including Gezer and Hazor. Some scholars, such as H. H. Rowley, think Nehushtan began as a Canaanite object.",
+      "certainty": "speculative",
+      "sources": ["wikipedia-nehushtan"]
+    }
+  ],
+  "tags": {
+    "passages": ["2Kgs 18:1-7"],
+    "people": ["hezekiah", "moses", "ahaz"],
+    "places": ["jerusalem"],
+    "themes": ["faith", "law"]
+  },
+  "card": {
+    "summary": "The snake Moses made to heal people has become an idol. King Hezekiah breaks it to pieces.",
+    "quote": 0
+  },
+  "status": "draft"
+}

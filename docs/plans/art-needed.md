@@ -612,6 +612,9 @@ Wanted:
 | Moses | his-sister-and-brother | none fits; sketch Miriam and Aaron facing Moses at the tent door, the pillar of cloud behind (Num 12:4-5) |
 | Moses | twice-with-the-staff | none fits (in-the-wilderness shows the bronze snake too); sketch an old, angry Moses with his staff raised over the rock (Num 20:11) |
 | Moses | on-the-mountain-with-jesus | none fits; sketch Jesus shining on a mountaintop with Moses and Elijah, three disciples on the ground (Matt 17:2-6) |
+| The bronze serpent | hezekiah-breaks-it | none fits; sketch young King Hezekiah watching as a man brings a hammer down on the bronze snake, incense bowls overturned (2Kgs 18:4) |
+| The bronze serpent | a-talk-at-night | none fits; sketch Jesus and Nicodemus talking by one small lamp at night (John 3:2) |
+| The bronze serpent | lifted-up-from-the-earth | none fits; sketch Jesus speaking in the temple courts, Philip and Andrew bringing Greeks through the crowd (John 12:20-23) |
 
 ## Key ideas still short of two pictures
 

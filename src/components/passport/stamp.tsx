@@ -64,6 +64,52 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M6 57 Q12 54 18 57 T30 57 T42 57 T56 57" />
     </>
   ),
+  // the bronze snake on its pole, the tents below
+  serpentpole: () => (
+    <>
+      <path d="M32 58 V51 M32 44 V38 M32 31 V25 M32 18 V6 M22 10 H42" />
+      <path d="M41 53 C34 55 22 53 22 47 C22 40 42 43 42 36 C42 29 22 32 22 25 C22 18 36 22 41 18 C45 15 43 10 39 13" />
+      <path d="M4 58 H60 M6 58 L13 46 L20 58 M44 58 L51 46 L58 58" />
+    </>
+  ),
+  // the snake in pieces under Hezekiah's hammer
+  brokenserpent: () => (
+    <>
+      <path d="M4 55 H60" />
+      <path d="M8 49 C8 42 17 42 17 48 M23 50 C25 42 34 43 33 50 M40 47 C42 40 51 41 50 48 C50 52 55 52 57 48" />
+      <path d="M20 36 L23 40 M46 35 L43 39" />
+      <path d="M20 12 L28 6 L42 24 L34 30 Z M34 14 L56 3 M37 18 L58 7 M56 3 L58 7" />
+    </>
+  ),
+  // a desert snake raised to bite, as Paul remembers it
+  desertsnakes: () => (
+    <>
+      <path d="M4 57 H60 M40 30 Q50 24 60 29 M47 12 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0" />
+      <path d="M52 51 C46 55 14 56 11 50 C9 44 44 47 44 41 C44 35 17 40 17 33 C17 27 31 30 31 23 C31 19 28 18 27 15" />
+      <path d="M27 15 C22 17 15 15 14 11 C15 7 25 5 29 10 C30 12 29 14 27 15 Z M14 11 L8 11 M8 11 L5 8 M8 11 L5 14 M21 10 h.5" />
+    </>
+  ),
+  // two men talking by a lamp, the moon outside
+  lamptalk: () => (
+    <>
+      <path d="M33 5 a8 8 0 1 0 7 12 a7 7 0 0 1 -7 -12 Z" />
+      <circle cx="15" cy="27" r="4.5" />
+      <circle cx="47" cy="29" r="4.5" />
+      <path d="M6 57 C6 43 9 35 15 35 C21 35 23 42 23 49 M39 49 C39 42 42 37 47 37 C54 37 57 45 57 57" />
+      <path d="M22 49 H40 M31 49 V57 M4 57 H60 M26 44 H36 L34 48 H28 Z" />
+      <path d="M31 41 C28 38 30 35 31 32 C32 35 34 38 31 41 Z" />
+    </>
+  ),
+  // a kernel in the ground, a stalk of wheat, a cross on the hill
+  wheatcross: () => (
+    <>
+      <path d="M4 46 C14 42 22 44 30 45 C38 38 52 38 60 44" />
+      <path d="M47 39 V9 M37 18 H57" />
+      <path d="M17 54 a4 2.6 0 1 0 8 0 a4 2.6 0 1 0 -8 0 M21 51 V16" />
+      <path d="M21 22 C16 21 15 17 16 14 C20 15 21 18 21 22 C26 21 27 17 26 14 C22 15 21 18 21 22 M21 31 C16 30 15 26 16 23 C20 24 21 27 21 31 C26 30 27 26 26 23 C22 24 21 27 21 31" />
+      <path d="M21 16 V8" />
+    </>
+  ),
   // the well in Midian, its rope and jar
   well: () => (
     <>

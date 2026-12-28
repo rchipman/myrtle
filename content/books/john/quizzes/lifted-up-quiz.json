@@ -1,0 +1,64 @@
+{
+  "id": "lifted-up-quiz",
+  "idea": "lifted-up",
+  "book": "john",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Whom did the Greeks ask when they wanted to see Jesus?",
+      "choices": [
+        "Peter",
+        "Nicodemus",
+        "Philip",
+        "Lazarus"
+      ],
+      "answer": 2,
+      "explanation": "They came to Philip, who was from Bethsaida in Galilee, and requested of him, “Sir, we want to see Jesus.”",
+      "ref": "John 12:21",
+      "page": 1
+    },
+    {
+      "id": "q2",
+      "prompt": "What did Jesus say must fall to the ground and die to bear fruit?",
+      "choices": [
+        "A kernel of wheat",
+        "A fig leaf",
+        "A mustard tree",
+        "A bunch of grapes"
+      ],
+      "answer": 0,
+      "explanation": "unless a kernel of wheat falls to the ground and dies, it remains only a seed.",
+      "ref": "John 12:24",
+      "page": 1
+    },
+    {
+      "id": "q3",
+      "prompt": "What did some in the crowd think the voice from heaven was?",
+      "choices": [
+        "A trumpet",
+        "An earthquake",
+        "The temple singers",
+        "Thunder"
+      ],
+      "answer": 3,
+      "explanation": "The crowd standing there heard it and said that it had thundered.",
+      "ref": "John 12:29",
+      "page": 2
+    },
+    {
+      "id": "q4",
+      "prompt": "Why were the people puzzled that the Son of Man must be lifted up?",
+      "choices": [
+        "They thought he meant a ladder",
+        "They had heard the Christ would remain forever",
+        "They had never heard of the Christ",
+        "They thought he was a priest"
+      ],
+      "answer": 1,
+      "explanation": "We have heard from the Law that the Christ will remain forever.",
+      "ref": "John 12:34",
+      "page": 3
+    }
+  ],
+  "status": "draft"
+}
