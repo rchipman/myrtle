@@ -43,7 +43,8 @@ export function Disclosure({
   /**
    * One of a list of rows to open (a key idea's questions): the title in the
    * reading face with the chevron at the row's end, and one hairline under
-   * the whole row, none between the title and what opens.
+   * the whole row, none between the title and what opens, and none under the
+   * last: the section's end is the break.
    */
   row?: boolean;
 }) {
@@ -63,7 +64,7 @@ export function Disclosure({
       className={cn(
         "group font-sans",
         row
-          ? "border-b border-rule"
+          ? "border-b border-rule last:border-b-0"
           : flat
             ? "border-y border-rule"
             : PANEL_RAISED,
