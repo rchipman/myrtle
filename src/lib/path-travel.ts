@@ -65,3 +65,15 @@ export const takeListen = (session: string) => {
 export const reducedMotion = () =>
   typeof window !== "undefined" &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/**
+ * The page can't scroll while the deck slides: past the window's foot it would
+ * make a page to scroll to. An animation, so it lets go by itself when the
+ * deck is up; going down it holds (`forwards`) until cancelled, as the deck
+ * does.
+ */
+export const holdPage = (ms: number, fill: FillMode = "none") =>
+  document.documentElement.animate(
+    { overflow: ["hidden", "hidden"] },
+    { duration: ms, fill },
+  );

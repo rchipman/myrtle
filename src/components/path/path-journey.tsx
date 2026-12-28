@@ -23,6 +23,7 @@
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
  * between states, just without travel, float or parallax.
  */
+import { createPortal } from "react-dom";
 import { modalOpen } from "@/lib/modal-open";
 import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
@@ -37,6 +38,7 @@ import {
   type KeyboardEvent,
   type PointerEvent,
   type ReactNode,
+  type Ref,
 } from "react";
 import Link from "@/components/myrtle/link";
 import {
@@ -280,6 +282,11 @@ export function PathJourney({
   );
   const [travelMs, setTravelMs] = useState(TRAVEL_MS);
   const timer = useRef<number | undefined>(undefined);
+  // The two bars over the page while the move runs, and how far the top one
+  // comes down over the map: the cloud keeps clear of it.
+  const board = useRef<HTMLElement>(null);
+  const controls = useRef<HTMLDivElement>(null);
+  const [bars, setBars] = useState<Bars | null>(null);
   const zoom = useRef<HTMLDivElement>(null);
   const chartZoom = useRef<HTMLDivElement>(null);
 
@@ -380,6 +387,30 @@ export function PathJourney({
     // runs when the board is shown; the request is read once
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Where the bars sit: measured before the first paint, and again if the
+  // page resizes.
+  useLayoutEffect(() => {
+    const b = board.current;
+    const c = controls.current;
+    if (!move || !b || !c) return;
+    const place = () => {
+      const at = b.getBoundingClientRect();
+      if (!at.height) return;
+      const over = Math.round(at.height * BAR);
+      setBars({
+        top: Math.round(at.top) + over,
+        foot: Math.floor(c.getBoundingClientRect().top),
+        over,
+      });
+    };
+    place();
+    const ro = new ResizeObserver(place);
+    ro.observe(b);
+    // its padding too, which the content box leaves out
+    ro.observe(c, { box: "border-box" });
+    return () => ro.disconnect();
+  }, [move]);
 
   // Play on the stop's card: open the narrator's voice and the beds inside
   // this tap (an iPhone's rule), then open the stop as the move does, deck sliding up,
@@ -497,6 +528,7 @@ export function PathJourney({
 
   return (
     <section
+      ref={board}
       aria-label="The path, stop by stop"
       aria-roledescription="carousel"
       inert={move ? true : undefined}
@@ -646,7 +678,14 @@ export function PathJourney({
               center={[width / 2, cy]}
               medallion={M}
               bounds={[width, H]}
-              top={stop.side?.length ? SIDE_STRIP : 0}
+              top={
+                move
+                  ? // clear of the bar, and of its own float and lean
+                    (bars?.over ?? 0) + 16
+                  : stop.side?.length
+                    ? SIDE_STRIP
+                    : 0
+              }
               narrow={narrow}
               reduced={reduced}
               still={still}
@@ -738,9 +777,10 @@ export function PathJourney({
         {sideKept && (
           <div
             className="absolute inset-x-0 top-0 px-4 pt-3"
-            inert={!(isFanned && shown.side)}
+            // under the top bar on a move: kept off, never cut by its edge
+            inert={!(isFanned && shown.side) || !!move}
             style={{
-              translate: isFanned && shown.side ? "0 0" : "0 -110%",
+              translate: isFanned && shown.side && !move ? "0 0" : "0 -110%",
               transition: reduced
                 ? "none"
                 : isFanned
@@ -759,30 +799,57 @@ export function PathJourney({
       </div>
 
       <Controls
+        ref={controls}
         stops={stops}
         states={states}
         sel={sel}
         go={go}
         narrow={narrow}
+        // the sound button comes on as the camera leaves: its room is kept
+        // from the start, so nothing shifts mid-move
+        roomForSound={!!move}
       />
-      {move && <Letterbox line={journeyLine(j)} />}
+      {move && <Letterbox line={journeyLine(j)} bars={bars} />}
     </section>
   );
 }
 
+/** How much of the board the top bar covers. */
+const BAR = 0.11;
+
+/** Where the bars' inner edges sit in the window, in pixels, and how far the
+ * top one comes down over the board. */
+type Bars = { top: number; foot: number; over: number };
+
 /**
- * Bars over the top and foot of the board while the move runs; the journey
+ * Bars over the top and foot of the window while the move runs; the journey
  * line rides in the foot. They are in place from the board's first frame,
  * never closing in over a board already shown (path-step-transition-settle:
- * Rob saw it letterbox a second time).
+ * Rob saw it letterbox a second time). They cover the page's own bars whole
+ * (Rob, 2026-12-27: "i agree with covering both completely"): the top one the
+ * header and passport line, down to a little way into the map; the foot one
+ * everything from the row of stop numbers down, the sound button with it.
+ * Dark in both themes, as the Atlas's watch mode bars are (the ink theme's own
+ * ink is near-white). Drawn on the body, since the board clips what leaves it. They take the
+ * tap that skips the move, so it never lands on a control hidden beneath.
  */
-function Letterbox({ line }: { line: string | null }) {
-  const bar = "pointer-events-none absolute inset-x-0 z-30 h-[11%] bg-ink";
-  return (
+function Letterbox({ line, bars }: { line: string | null; bars: Bars | null }) {
+  if (!bars) return null;
+  const bar = "fixed inset-x-0 z-[80] bg-ink";
+  return createPortal(
     <>
-      <div aria-hidden className={cn(bar, "top-0")} />
       <div
+        data-letterbox="top"
+        data-theme="parchment"
+        aria-hidden
+        className={cn(bar, "top-0")}
+        style={{ height: bars.top }}
+      />
+      <div
+        data-letterbox="foot"
+        data-theme="parchment"
         className={cn(bar, "bottom-0 flex items-center justify-center px-4")}
+        style={{ top: bars.foot }}
       >
         {line && (
           <p className="type-ui-caption text-on-ink/80" role="status">
@@ -790,7 +857,8 @@ function Letterbox({ line }: { line: string | null }) {
           </p>
         )}
       </div>
-    </>
+    </>,
+    document.body,
   );
 }
 
@@ -1336,23 +1404,29 @@ function SideLinks({
 }
 
 function Controls({
+  ref,
   stops,
   states,
   sel,
   go,
   narrow,
+  roomForSound = false,
 }: {
+  ref?: Ref<HTMLDivElement>;
   stops: PathStop[];
   states: StopState[];
   sel: number;
   go: (i: number) => void;
   narrow: boolean;
+  /** Keep the sound widget's room at the foot before it is there. */
+  roomForSound?: boolean;
 }) {
   const stop = stops[sel];
   const state = states[sel];
   const prev = states[sel - 1];
   // the corner sound widget sits under the foot on a phone, never over Start
-  const widget = !!useSound().beds;
+  const beds = !!useSound().beds;
+  const widget = beds || roomForSound;
   // Only the stops near the chosen one, with the first and the last at the
   // ends and a gap mark for the stops between (Rob, 2026-12-13: "doesnt need
   // to show every single step"); the chosen stop always in the middle, the
@@ -1438,6 +1512,7 @@ function Controls({
     "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
   return (
     <div
+      ref={ref}
       className={cn(
         "relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6",
         widget && "pb-22 lg:pb-4",

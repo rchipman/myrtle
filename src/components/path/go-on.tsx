@@ -15,7 +15,12 @@ import {
   useProgress,
   type JourneyData,
 } from "@/lib/progress/hooks";
-import { reducedMotion, startTravel, takeTravel } from "@/lib/path-travel";
+import {
+  holdPage,
+  reducedMotion,
+  startTravel,
+  takeTravel,
+} from "@/lib/path-travel";
 
 export type GoOn = {
   /** This stop and the next, by id, and where the board is. */
@@ -43,6 +48,7 @@ export function GoOnButton({ go }: { go: GoOn }) {
   const router = useRouter();
   const nextRouter = useNextRouter();
   const sliding = useRef<Animation | null>(null);
+  const held = useRef<Animation | null>(null);
   // Leaving (or the router keeping this stop aside): the deck comes back up.
   const timer = useRef(0);
   // The board is fetched while the reader reflects, so it is there the
@@ -52,6 +58,7 @@ export function GoOnButton({ go }: { go: GoOn }) {
   useEffect(
     () => () => {
       sliding.current?.cancel();
+      held.current?.cancel();
       // a stop kept aside and brought back (browser Back) takes taps again
       sliding.current = null;
       // left mid-slide: the move never happened, so no board may act on it
@@ -71,6 +78,7 @@ export function GoOnButton({ go }: { go: GoOn }) {
       return router.push(`/path/${go.to.id}`);
     const deck = e.currentTarget.closest<HTMLElement>(".focus-card");
     if (reducedMotion() || !deck) return router.push(go.boardHref);
+    held.current = holdPage(DOWN_MS, "forwards");
     sliding.current = deck.animate(
       [{ translate: "0 0" }, { translate: "0 110%" }],
       {

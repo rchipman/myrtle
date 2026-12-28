@@ -43,7 +43,7 @@ import {
 import { showsCheckpoints, stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
 import { useReadMark } from "@/lib/progress/use-read-mark";
-import { reducedMotion, takeDeckUp } from "@/lib/path-travel";
+import { holdPage, reducedMotion, takeDeckUp } from "@/lib/path-travel";
 import { SlidesLeft, stampWaits, type SlidesLeftValue } from "./slides-left";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { NarrationOptionsPanel } from "./narration-options-panel";
@@ -189,12 +189,11 @@ export function SessionSteps({
   // Arriving from the board (the move to the next stop): the deck slides up.
   useLayoutEffect(() => {
     if (!session || !takeDeckUp(session) || reducedMotion()) return;
-    sections.current[0]
-      ?.closest<HTMLElement>(".focus-card")
-      ?.animate([{ translate: "0 110%" }, { translate: "0 0" }], {
-        duration: 520,
-        easing: "cubic-bezier(.2,.7,.2,1)",
-      });
+    const deck = sections.current[0]?.closest<HTMLElement>(".focus-card");
+    if (!deck) return;
+    const move = { duration: 520, easing: "cubic-bezier(.2,.7,.2,1)" };
+    deck.animate([{ translate: "0 110%" }, { translate: "0 0" }], move);
+    holdPage(move.duration);
   }, [session]);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);
   const scroller = useRef<HTMLDivElement>(null);
