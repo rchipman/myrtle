@@ -156,7 +156,8 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/deck-celebration.tsx`: `DeckCelebration`. The celebration when a deck is complete.
 - `progress/deck-shelf.tsx`: `Spread`, `DeckShelf`. A deck opened into a hand; a book's deck lying closed.
 - `progress/foil-sheen.tsx`: `FoilSheen`. A foil card's sheen on anything gilt.
-- `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up.
+- `myrtle/print-page.tsx`: `PrintButton`, `PrintInParchment`. Prints this page in the light palette (/groups, idea pages).
+- `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up, with Print beside it.
 - `progress/journal-parts.tsx`: `JournalReflections`, `JournalQuestions`. The journal's reflections and answered questions.
 - `progress/journey-book.tsx`: `JourneyBook`. A book as the reader's own: leather cover that lifts and opens on its chapters.
 - `progress/journey-row.tsx`: `Glance`, `CoverFrame`, `FitTitle`, `BookCover`, `ShelfBar`, `PassportCard`, `DeckCard`. My Journey's row: fans of decks, book covers and passports, each cover's framing and fitted title.
@@ -209,7 +210,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/date-cards.tsx`: `DateCards`. A date chip's hover card and sheet, drawn in the browser.
 - `myrtle/date-chip.tsx`: `DateChip`, `DatedText`. A date in the prose with its Then & Now underline.
 - `myrtle/deck.tsx`: `Deck`. A book's deck back, its painting or a monogram.
-- `myrtle/disclosure.tsx`: `Disclosure`. The one fold: native details and summary.
+- `myrtle/disclosure.tsx`: `Disclosure`. The one fold: native details and summary; `row` for a list of questions, chevron at the end.
 - `myrtle/divine-seal.tsx`: `DivineSeal`. The gold ring and flower on God's and Jesus's medallions.
 - `myrtle/draft-badge.tsx`: `DraftBadge`. The one draft mark.
 - `myrtle/drop-cap.tsx`: `DropCapParagraph`, `DropCapInitial`. Plain and illuminated drop caps.
@@ -254,7 +255,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/open-on-hash.tsx`: `OpenOnHash`. Opens the folds around a linked element. Nothing to see.
 - `myrtle/ornament.tsx`: `Sprig`, `SprigDivider`, `RuledHeading`. The small sprig, a sprig divider and a ruled heading.
 - `myrtle/outside-picture.tsx`: `OutsidePicture`, `PictureCredit`. An outside picture, rounded and credited.
-- `myrtle/read-it-in-scripture.tsx`: `ReadItInScripture`, `ReadItInScriptureButton`, `OtherPassages`. The button that opens the Bible reader at an idea's passage (the Ruth pilot): with its help line on an idea page, alone in a Path step footer's centre, and the passages after the first as reader links.
+- `myrtle/read-it-in-scripture.tsx`: `ReadItInScripture`, `ReadItInScriptureButton`, `OtherPassages`. The button that opens the Bible reader at an idea's passage (in a Path, the Ruth pilot): as "Read Genesis 22" on an idea page, which the reader leads back to (`ReturnFrame`), alone in a Path step footer's centre, and the passages after the first as reader links.
 - `myrtle/passage-reader.tsx`: `PassageReader`. Read the full passage, inline, as a `QuoteBlock` (Listen, translation, gold words, notes, numbers, headings).
 - `myrtle/picture-lightbox.tsx`: `PictureLightbox`. A picture expanded to the whole screen.
 - `myrtle/place-map.tsx`: `PlaceMap`. A small map of a place in its era.

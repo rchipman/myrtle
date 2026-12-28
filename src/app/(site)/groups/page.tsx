@@ -17,7 +17,8 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 import { KICKER, PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { LEGAL_LINK } from "../legal-page";
-import { CopyLink, PrintButton, PrintInParchment } from "./copy-link";
+import { PrintButton, PrintInParchment } from "@/components/myrtle/print-page";
+import { CopyLink } from "./copy-link";
 
 const YEAR = 2027;
 const HREF = "/groups";
@@ -225,7 +226,11 @@ export default function Page() {
           Easter Sunday, {dayMonth(easter)}. Each week is one part of the path;
           it slows down near the end so the cross falls in Holy Week.
         </p>
-        <PrintButton />
+        {/* a quiet action under the weeks' heading, so the share panel keeps
+            its one row */}
+        <PrintButton variant="quiet" className="-ml-3 print:hidden">
+          Print this plan as a one-page handout
+        </PrintButton>
         <ol className="border-b border-rule">
           {weeks.map((w) => {
             const minutes = w.stops.reduce((n, s) => n + s.session.minutes, 0);

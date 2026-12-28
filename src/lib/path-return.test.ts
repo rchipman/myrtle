@@ -12,11 +12,15 @@ vi.stubGlobal("window", new EventTarget());
 import {
   RETURN_KEY,
   RETURN_TTL,
+  arriveAtPage,
   claimReturnChapter,
   clearReturn,
   getReturn,
   parseReturn,
   returnCardDue,
+  returnHref,
+  returnSession,
+  setPageReturn,
   setReturn,
   subscribeReturn,
 } from "./path-return";
@@ -38,7 +42,7 @@ describe("the way back from a Path step", () => {
     // read silently or cut short, then listened on: Ruth 2 goes on as usual
     expect(returnCardDue(getReturn(), "/bible/ruth/2")).toBe(false);
     // the way back itself is still offered (the bar, the pill)
-    expect(getReturn()?.session).toBe("ruth-1");
+    expect(returnSession(getReturn())).toBe("ruth-1");
   });
 
   it("is gone once dismissed", () => {
@@ -78,5 +82,39 @@ describe("the way back from a Path step", () => {
     ).toBeNull();
     sessionStorage.setItem(RETURN_KEY, "{");
     expect(getReturn()).toBeNull();
+  });
+});
+
+describe("the way back to an idea's page", () => {
+  const page = "/read/ruth/boaz-notices";
+  beforeEach(() => sessionStorage.clear());
+
+  it("leads to the page, and is done with once back on it", () => {
+    setPageReturn(page, "Boaz notices");
+    claimReturnChapter("/bible/ruth/2");
+    expect(returnHref(getReturn()!)).toBe(page);
+    expect(returnCardDue(getReturn(), "/bible/ruth/2")).toBe(true);
+    arriveAtPage("/read/ruth/where-you-go");
+    expect(getReturn()).not.toBeNull();
+    arriveAtPage(page);
+    expect(getReturn()).toBeNull();
+  });
+
+  it("keeps the Path step the reader came from under it", () => {
+    setReturn(step);
+    // two trips to the Bible from the idea still hold one step
+    setPageReturn(page, "Boaz notices");
+    setPageReturn(page, "Boaz notices");
+    expect(returnHref(getReturn()!)).toBe(page);
+    expect(returnSession(getReturn())).toBe("ruth-1");
+    arriveAtPage(page);
+    expect(returnHref(getReturn()!)).toBe("/path/ruth-1#read");
+  });
+
+  it("refuses an address that isn't an idea's page", () => {
+    for (const bad of ["https://x.example/a/b", "//x/y", "/read/ruth"])
+      expect(
+        parseReturn(JSON.stringify({ page: bad, title: "x", at: 5 })),
+      ).toBeNull();
   });
 });

@@ -22,7 +22,12 @@ import { usePath, usePathProgress } from "./path-context";
 import { useProgress } from "@/lib/progress/hooks";
 import { lastViewedOnSite } from "@/lib/progress/store";
 import { cn } from "@/lib/cn";
-import { clearReturn, returnHref, useReturn } from "@/lib/path-return";
+import {
+  clearReturn,
+  returnHref,
+  returnLabel,
+  useReturn,
+} from "@/lib/path-return";
 
 const HIDDEN_KEY = "myrtle-pill-hidden";
 const HIDDEN_EVENT = "myrtle-pill-hidden-change";
@@ -80,16 +85,20 @@ export function ContinuePill() {
   );
   const resting = scrolled ? undefined : true;
 
-  if (back && pathname !== `/path/${back.session}`)
+  if (back && pathname !== returnHref(back).split("#")[0])
     return (
       <nav
-        aria-label="Back to your step on the path"
+        aria-label={returnLabel(back)}
         className={PILL}
         data-resting={resting}
       >
         <Link href={returnHref(back)} className={LINK}>
           <ArrowLeft aria-hidden className="size-4 shrink-0" />
-          <span className="truncate">Return to Step {back.n}</span>
+          <span className="truncate">
+            {"page" in back
+              ? `Return to ${back.title}`
+              : `Return to Step ${back.n}`}
+          </span>
         </Link>
         <button
           type="button"

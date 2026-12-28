@@ -17,6 +17,7 @@ export function Disclosure({
   depth,
   flat = false,
   ruled = false,
+  row = false,
 }: {
   title: ReactNode;
   /** Small muted text after the title, e.g. "3 claims". */
@@ -39,39 +40,57 @@ export function Disclosure({
    * (Rob, 2026-12-18).
    */
   ruled?: boolean;
+  /**
+   * One of a list of rows to open (a key idea's questions): the title in the
+   * reading face with the chevron at the row's end, and one hairline under
+   * the whole row, none between the title and what opens.
+   */
+  row?: boolean;
 }) {
+  const chevron = (
+    <ChevronDown
+      aria-hidden
+      className={cn(
+        "size-4 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none",
+        row && "ml-auto text-ink-muted",
+      )}
+    />
+  );
   return (
     <details
       open={defaultOpen}
       data-depth={depth}
       className={cn(
         "group font-sans",
-        flat ? "border-y border-rule" : PANEL_RAISED,
+        row
+          ? "border-b border-rule"
+          : flat
+            ? "border-y border-rule"
+            : PANEL_RAISED,
         className,
       )}
     >
       <summary
         className={cn(
-          "flex cursor-pointer list-none items-center gap-2.5 rounded-xl py-3 text-[0.9375rem] font-medium marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden",
+          "flex cursor-pointer list-none items-center gap-2.5 rounded-xl py-3 marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden",
+          row ? "min-h-11 type-body-reading" : "text-[0.9375rem] font-medium",
           // flat sits between hairlines: a rounded fill there looks out of place
-          flat ? "hover:text-ink-muted" : "px-4 hover:bg-surface-raised",
+          flat || row ? "hover:text-ink-muted" : "px-4 hover:bg-surface-raised",
         )}
       >
-        <ChevronDown
-          aria-hidden
-          className="size-4 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none"
-        />
+        {!row && chevron}
         <span>{title}</span>
         {hint && (
           <span className="ml-auto text-sm font-normal text-ink-muted">
             {hint}
           </span>
         )}
+        {row && chevron}
       </summary>
       <div
         className={cn(
-          ruled ? "pb-4" : "border-t border-rule py-4",
-          !flat && "px-4",
+          ruled || row ? "pb-4" : "border-t border-rule py-4",
+          !flat && !row && "px-4",
         )}
       >
         {children}

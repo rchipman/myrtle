@@ -8,6 +8,11 @@
  * It also runs out: an hour after the reader left the step, and, for the
  * read-along's Return card, past the first chapter opened after it
  * (r2-read-along-return-expiry), so later chapters autoplay on as usual.
+ *
+ * A key idea's own page sends readers into the Bible the same way
+ * (idea-one-page): its way back is the page's address. When a Path step sent
+ * the reader to that page, the step's way back is kept under it (`then`) and
+ * offered again once they are back on the idea.
  */
 import { useSyncExternalStore } from "react";
 
@@ -16,44 +21,74 @@ const CHANGE_EVENT = "myrtle-return-change";
 /** How long the way back is offered after the reader left the step. */
 export const RETURN_TTL = 60 * 60 * 1000;
 
-export type ReturnTarget = {
-  session: string;
-  n: number;
+type Leaving = {
   title: string;
-  /** The step's anchor ("read", "check"…). */
-  step: string;
   at: number;
-  /** The first chapter page the reader opened after leaving the step. */
+  /** The first chapter page the reader opened after leaving. */
   chapter?: string;
 };
 
+/** Back to a step of a Path session. */
+export type StepReturn = Leaving & {
+  session: string;
+  n: number;
+  /** The step's anchor ("read", "check"…). */
+  step: string;
+};
+
+/** Back to a key idea's page. */
+export type PageReturn = Leaving & {
+  /** The page's address ("/read/genesis/binding-of-isaac"). */
+  page: string;
+  /** The Path step the reader had come to that page from. */
+  then?: StepReturn;
+};
+
+export type ReturnTarget = StepReturn | PageReturn;
+
 const SLUG = /^[a-z0-9-]{1,80}$/;
+const IDEA_PAGE = /^\/read\/[a-z0-9-]{1,80}\/[a-z0-9-]{1,80}$/;
+
+/** A stored way back, checked; null when it isn't one. */
+function target(v: Partial<StepReturn & PageReturn>): ReturnTarget | null {
+  if (
+    typeof v?.title !== "string" ||
+    v.title.length > 120 ||
+    typeof v.at !== "number" ||
+    (v.chapter !== undefined &&
+      (typeof v.chapter !== "string" || v.chapter.length > 200))
+  )
+    return null;
+  const leaving: Leaving = {
+    title: v.title,
+    at: v.at,
+    ...(v.chapter ? { chapter: v.chapter } : {}),
+  };
+  if (typeof v.page === "string") {
+    if (!IDEA_PAGE.test(v.page)) return null;
+    const then = v.then && target(v.then);
+    return {
+      ...leaving,
+      page: v.page,
+      ...(then && "session" in then ? { then } : {}),
+    };
+  }
+  if (
+    typeof v.session === "string" &&
+    SLUG.test(v.session) &&
+    typeof v.step === "string" &&
+    SLUG.test(v.step) &&
+    Number.isInteger(v.n) &&
+    (v.n as number) > 0
+  )
+    return { ...leaving, session: v.session, n: v.n as number, step: v.step };
+  return null;
+}
 
 export function parseReturn(raw: string | null): ReturnTarget | null {
   if (!raw) return null;
   try {
-    const v = JSON.parse(raw) as Partial<ReturnTarget>;
-    if (
-      typeof v.session === "string" &&
-      SLUG.test(v.session) &&
-      typeof v.step === "string" &&
-      SLUG.test(v.step) &&
-      Number.isInteger(v.n) &&
-      (v.n as number) > 0 &&
-      typeof v.title === "string" &&
-      v.title.length <= 120 &&
-      typeof v.at === "number" &&
-      (v.chapter === undefined ||
-        (typeof v.chapter === "string" && v.chapter.length <= 200))
-    )
-      return {
-        session: v.session,
-        n: v.n as number,
-        title: v.title,
-        step: v.step,
-        at: v.at,
-        ...(v.chapter ? { chapter: v.chapter } : {}),
-      };
+    return target(JSON.parse(raw));
   } catch {
     // unreadable: as if there were none
   }
@@ -93,9 +128,30 @@ function write(target: ReturnTarget) {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
-export function setReturn(target: Omit<ReturnTarget, "at" | "chapter">) {
-  write({ ...target, at: Date.now() });
+export function setReturn(step: Omit<StepReturn, "at" | "chapter">) {
+  write({ ...step, at: Date.now() });
 }
+
+/** The reader follows a link from an idea's page into the Bible. A Path step's
+ * way back waits under it. */
+export function setPageReturn(page: string, title: string) {
+  const now = getReturn();
+  const then = now && ("session" in now ? now : now.then);
+  write({ page, title, at: Date.now(), ...(then ? { then } : {}) });
+}
+
+/** The reader is on `page` again: its way back is done with, and the Path
+ * step's under it, if any, is offered again. */
+export function arriveAtPage(page: string) {
+  const now = getReturn();
+  if (!now || !("page" in now) || now.page !== page) return;
+  if (now.then) write(now.then);
+  else clearReturn();
+}
+
+/** The Path session this way back leads to, at once or by way of an idea. */
+export const returnSession = (t: ReturnTarget | null) =>
+  t ? ("session" in t ? t.session : t.then?.session) : undefined;
 
 /** The reader opened the chapter on `page`: the first one opened after
  * leaving the step is the passage the way back is for. */
@@ -143,4 +199,9 @@ export function useReturn(): ReturnTarget | null {
   return useSyncExternalStore(subscribeReturn, getReturn, () => null);
 }
 
-export const returnHref = (t: ReturnTarget) => `/path/${t.session}#${t.step}`;
+export const returnHref = (t: ReturnTarget) =>
+  "page" in t ? t.page : `/path/${t.session}#${t.step}`;
+
+/** Names the way back's landmark. */
+export const returnLabel = (t: ReturnTarget) =>
+  "page" in t ? "Back to the idea" : "Back to your step on the path";

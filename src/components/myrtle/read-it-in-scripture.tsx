@@ -1,6 +1,7 @@
 import { BookOpen } from "lucide-react";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "./button";
+import { cn } from "@/lib/cn";
 import { passageLink } from "@/lib/bible/verse-link";
 
 /**
@@ -16,20 +17,34 @@ const linksOf = (refs: string[]) =>
     return to ? [{ ref: r, ...to }] : [];
   });
 
-/** An idea page's Read it in Scripture: the button, a help line, the other passages. */
-export function ReadItInScripture({ refs }: { refs: string[] }) {
+/**
+ * An idea page's Read the passage (idea-one-page): the button names the
+ * chapter it opens ("Read Genesis 22"), any other passages are links after
+ * it, and a line says the reader brings them back (ReturnFrame, ReturnBar).
+ */
+export function ReadItInScripture({
+  refs,
+  chapter,
+}: {
+  refs: string[];
+  /** The first passage's chapter, as the button names it. */
+  chapter: string;
+}) {
   const [first, ...more] = linksOf(refs);
   if (!first) return null;
   return (
-    <div className="flex flex-wrap items-center gap-x-(--space-5) gap-y-(--space-3)">
-      <ButtonLink href={first.href} variant="secondary">
-        <BookOpen aria-hidden className="size-4" />
-        Read it in Scripture
-      </ButtonLink>
-      <p className="font-ui text-sm text-ink-muted">
-        Open {first.book} in the reader, at this passage.
+    <div className="space-y-(--space-3)">
+      <div className="flex flex-wrap items-center gap-x-(--space-4) gap-y-(--space-3)">
+        <ButtonLink href={first.href} variant="secondary">
+          <BookOpen aria-hidden className="size-4" />
+          {/* one of them is a psalm */}
+          Read {chapter.replace(/^Psalms (?=\d+$)/, "Psalm ")}
+        </ButtonLink>
+        <PassageLinks links={more} className="w-auto" />
+      </div>
+      <p className="type-ui-caption text-ink-muted">
+        A bar in the reader brings you back to this page.
       </p>
-      <PassageLinks links={more} />
     </div>
   );
 }
@@ -61,10 +76,18 @@ export function OtherPassages({ refs }: { refs: string[] }) {
   return <PassageLinks links={linksOf(refs).slice(1)} />;
 }
 
-function PassageLinks({ links }: { links: ReturnType<typeof linksOf> }) {
+function PassageLinks({
+  links,
+  className,
+}: {
+  links: ReturnType<typeof linksOf>;
+  className?: string;
+}) {
   if (links.length === 0) return null;
   return (
-    <ul className="flex w-full flex-wrap gap-2 font-ui text-sm">
+    <ul
+      className={cn("flex w-full flex-wrap gap-2 font-ui text-sm", className)}
+    >
       {links.map((l) => (
         <li key={l.ref}>
           <Link

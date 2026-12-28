@@ -2,16 +2,16 @@
 
 import Link from "@/components/myrtle/link";
 import { ArrowRight, Check } from "lucide-react";
+import type { ReactNode } from "react";
 import { useProgress } from "@/lib/progress/hooks";
 import { collectedCards, type CatalogBook } from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
 import { buttonClass } from "@/components/myrtle/button";
 
 /**
- * The idea page's call to begin (Rob, 2026-12-08: the page shows highlights
- * and what to expect, "with a big CTA to start the idea in focus mode"):
- * where the reader stands with this idea (read, questions answered, card
- * collected) and one large button into the focus reading. Before progress
+ * The idea page's call to begin: where the reader stands with this idea
+ * (read, questions answered, card collected) and the page's one filled button
+ * into the deck, where the card is earned. Before progress
  * loads, or for a newcomer, it is simply the button. Reads and answers count
  * from anywhere, the book's pages or a path, as the card itself does.
  */
@@ -20,11 +20,11 @@ export function IdeaStart({
   href,
   catalog,
   quiz,
-  full,
+  children,
 }: {
   idea: string;
-  /** Full width at every size, as in the idea page's start card. */
-  full?: boolean;
+  /** What sits beside the button (Print). */
+  children?: ReactNode;
   href: string;
   catalog?: CatalogBook;
   quiz?: { id: string; questions: string[] };
@@ -73,20 +73,16 @@ export function IdeaStart({
           )}
         </ul>
       )}
-      <Link
-        href={href}
-        className={cn(
-          buttonClass("primary", "lg"),
-          "group w-full gap-3",
-          !full && "sm:w-auto",
-        )}
-      >
-        {label}
-        <ArrowRight
-          aria-hidden
-          className="size-5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
-        />
-      </Link>
+      <div className="flex flex-wrap gap-(--space-3)">
+        <Link href={href} className={cn(buttonClass("primary"), "group")}>
+          {label}
+          <ArrowRight
+            aria-hidden
+            className="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none"
+          />
+        </Link>
+        {children}
+      </div>
     </div>
   );
 }

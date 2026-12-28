@@ -1821,7 +1821,7 @@ export default function DesignPage() {
           <Section
             id="idea-page"
             title="Key idea page"
-            note="A key idea's own page, before it is opened: what it is about, the ideas either side, how to start it, and the bridge into a path that uses it (IdeaStart, IdeaNeighbour, PathBridge). Live; here Ruth's Boaz notices."
+            note="The whole idea on one page, to read, review and print: how to start it, its text, verses, passage, claims and questions, then the ideas either side (IdeaStart, PrintButton, QuoteStack plain, ReadItInScripture, Disclosure row, IdeaNeighbour, PathBridge). Live; here Ruth's Boaz notices."
             height={120}
           >
             <ScreenSpecimen

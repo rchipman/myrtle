@@ -58,6 +58,7 @@ export function PagePicture({
   tile,
   preload,
   wide,
+  sizes,
   className,
 }: {
   slot?: ArtSlot;
@@ -65,6 +66,8 @@ export function PagePicture({
   preload?: boolean;
   /** Under the title on a wider screen: the painting kept whole, as large as the card's height allows. */
   wide?: boolean;
+  /** How wide it is drawn, when not a card page's own width. */
+  sizes?: string;
   className?: string;
 }) {
   const frame = cn(
@@ -91,9 +94,10 @@ export function PagePicture({
                   alt={pic.alt}
                   fill
                   sizes={
-                    wide
+                    sizes ??
+                    (wide
                       ? "(min-width: 48rem) 50rem, 100vw"
-                      : "(min-width: 48rem) 20rem, 100vw"
+                      : "(min-width: 48rem) 20rem, 100vw")
                   }
                   preload={preload && !paired}
                   fetchPriority={preload && !paired ? "high" : undefined}

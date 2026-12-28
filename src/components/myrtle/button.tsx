@@ -20,7 +20,7 @@ const SIZES = {
   sm: "min-h-8 px-3 type-ui-label-s",
   /** 44px, the default. */
   md: "min-h-11 px-6 type-ui-label",
-  /** 56px, the one start on a page (Begin a path, Start this idea). */
+  /** 56px, the one start on a page (Begin a path). */
   lg: "min-h-14 px-8 font-ui text-lg",
 } as const;
 

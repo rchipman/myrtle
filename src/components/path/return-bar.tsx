@@ -1,17 +1,48 @@
 "use client";
 import { ArrowLeft, X } from "lucide-react";
-import { useEffect } from "react";
+import { useEffect, type MouseEvent, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "@/components/myrtle/button";
 import { PANEL_FLOATING } from "@/lib/ui";
 import {
+  arriveAtPage,
   claimReturnChapter,
   clearReturn,
   returnCardDue,
   returnHref,
+  returnLabel,
+  setPageReturn,
   useReturn,
 } from "@/lib/path-return";
+
+/**
+ * Wraps a key idea's page: a link followed from it into the Bible remembers
+ * the page, so the reader offers the way back to it (the bar, the end of the
+ * chapter). Back on the page, that is done with. A Path stop does the same
+ * for its steps (SessionFrame).
+ */
+export function ReturnFrame({
+  page,
+  title,
+  children,
+}: {
+  page: string;
+  title: string;
+  children: ReactNode;
+}) {
+  useEffect(() => arriveAtPage(page), [page]);
+
+  function onClickCapture(e: MouseEvent<HTMLDivElement>) {
+    const a = (e.target as Element).closest?.<HTMLAnchorElement>("a[href]");
+    if (!a) return;
+    const url = new URL(a.href, location.href);
+    if (url.origin === location.origin && url.pathname.startsWith("/bible/"))
+      setPageReturn(page, title);
+  }
+
+  return <div onClickCapture={onClickCapture}>{children}</div>;
+}
 
 /**
  * In the Bible reader, after a Path or idea sent the reader here: a slim bar
@@ -24,7 +55,7 @@ export function ReturnBar() {
   if (!back) return null;
   return (
     <nav
-      aria-label="Back to your step on the path"
+      aria-label={returnLabel(back)}
       className="sticky top-14 z-20 flex h-0 justify-center overflow-visible print:hidden"
     >
       <div className="mt-(--space-2) flex h-fit w-fit max-w-full items-center rounded-pill border border-rule-strong bg-surface-raised shadow-lift">
@@ -88,7 +119,7 @@ export function ReturnCard({ onClose }: { onClose: () => void }) {
     <div className="pointer-events-none fixed inset-x-0 bottom-20 z-40 flex justify-center px-3 print:hidden">
       <div
         role="region"
-        aria-label="Back to your step on the path"
+        aria-label={returnLabel(back)}
         className={`${PANEL_FLOATING} pointer-events-auto flex max-w-full items-center gap-3 p-3 pl-4 font-ui`}
       >
         <p className="type-ui-caption text-ink-muted max-sm:hidden">

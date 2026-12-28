@@ -184,6 +184,7 @@ export function QuoteBlock({
 export function QuoteStack({
   quotes,
   open = false,
+  plain = false,
   className,
   said,
 }: {
@@ -193,11 +194,22 @@ export function QuoteStack({
   said?: string[];
   /** No closing rule: whatever holds it draws that line (a Disclosure). */
   open?: boolean;
+  /**
+   * No rule above or below, no book mark and no indent: for a section whose
+   * own line already makes the break (Rob, 2026-12-28: "the verses dont need
+   * a top or bottom border"). The mark between two passages stays.
+   */
+  plain?: boolean;
   className?: string;
 }) {
   if (quotes.length === 1) {
     const one = (
-      <QuoteBlock quote={quotes[0]} open={open} className={className} />
+      <QuoteBlock
+        quote={quotes[0]}
+        open={open}
+        framed={plain}
+        className={className}
+      />
     );
     // marked for the follow-along like each passage of a stack
     return said?.[0] ? (
@@ -211,12 +223,12 @@ export function QuoteStack({
   return (
     <figure
       className={cn(
-        "relative pt-6 pl-6",
-        open ? "pb-0" : "border-b border-rule pb-4",
+        !plain && "relative pt-6 pl-6",
+        !plain && (open ? "pb-0" : "border-b border-rule pb-4"),
         className,
       )}
     >
-      <VerseRule />
+      {!plain && <VerseRule />}
       {quotes.map((q, i) => (
         <div key={q.ref + i}>
           {i > 0 && <QuoteDivider />}

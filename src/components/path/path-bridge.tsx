@@ -8,7 +8,7 @@
 import Link from "@/components/myrtle/link";
 import { useState, useSyncExternalStore } from "react";
 import { usePath, usePathProgress } from "./path-context";
-import { useReturn } from "@/lib/path-return";
+import { returnSession, useReturn } from "@/lib/path-return";
 import { sessionForIdea } from "@/lib/progress/path";
 import { PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -48,7 +48,7 @@ export function PathBridge({ idea }: { idea: string }) {
   if (!path || !found || !p || closed === null || gone) return null;
   const { n, session } = found;
   if (closed.split(" ").includes(session.id)) return null;
-  if (back?.session === session.id) return null;
+  if (returnSession(back) === session.id) return null;
   // a reader already walking the path, who is on this very step
   if (p.started && p.current?.id === session.id) return null;
   if (p.sessions[n - 1]?.complete) return null;

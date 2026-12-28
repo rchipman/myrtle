@@ -30,7 +30,12 @@ import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { CheckRunner, type CheckItem } from "./check-runner";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { useFlowTarget } from "@/lib/flow";
-import { clearReturn, getReturn, setReturn } from "@/lib/path-return";
+import {
+  clearReturn,
+  getReturn,
+  returnSession,
+  setReturn,
+} from "@/lib/path-return";
 import {
   useJourney,
   useJourneyData,
@@ -107,7 +112,7 @@ export function SessionFrame({
   children: ReactNode;
 }) {
   useEffect(() => {
-    if (getReturn()?.session === session) clearReturn();
+    if (returnSession(getReturn()) === session) clearReturn();
     recordView({
       kind: "page",
       id: `path/${session}`,
