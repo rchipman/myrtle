@@ -13,6 +13,7 @@ const PATHS = [
   "paul",
   "the-cross",
   "david",
+  "ruth",
   "christmas",
   "the-exodus",
   "the-ark",

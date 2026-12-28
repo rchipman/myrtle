@@ -511,6 +511,21 @@ const DAVID = [
   ]),
 ];
 
+const RUTH = [
+  part("I", "Empty", "Ruth 1", INK.blue, [
+    ["call-me-mara", "THE ROAD HOME", "The judges", "homeward"],
+  ]),
+  part("II", "Gleaning", "Ruth 2", INK.bronze, [
+    ["edges-of-the-field", "THE BARLEY", "Harvest begins", "bethlehem"],
+    ["under-his-wings", "THE FIELD", "Through harvest", "wing"],
+  ]),
+  part("III", "Filled", "Ruth 3-4", INK.gold, [
+    ["one-who-can-redeem", "MIDNIGHT", "One night", "grainheap"],
+    ["a-sandal-at-the-gate", "THE TOWN GATE", "The next day", "sandal"],
+    ["a-foreigner-in-the-family-tree", "OBED'S HOUSE", "Later", "shoot"],
+  ]),
+];
+
 const BABYLON = [
   part("I", "The Tower", "Genesis, 2 Kings", INK.bronze, [
     ["a-tower-on-the-plain", "SHINAR", "The distant past", "babel"],
@@ -540,6 +555,7 @@ const PARTS: Record<string, Arc[]> = {
   paul: reached(PAUL_THE_MAN, 0),
   "the-cross": reached(THE_CROSS, 0),
   david: reached(DAVID, 0),
+  ruth: reached(RUTH, 0),
   jerusalem: reached(JERUSALEM, 0),
   joseph: reached(JOSEPH, 0),
   "the-jordan": reached(JORDAN, 0),

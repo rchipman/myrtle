@@ -53,6 +53,7 @@ const PATH_PLAIN: Record<string, [string, BookArtSlotKey] | BookArtImage> = {
   jesus: ["matthew", "hero"], // Lorrain, The Sermon on the Mount
   paul: ["2-timothy", "hero"], // Rembrandt, Saint Paul in Prison
   david: ["psalms", "hero"], // Ter Brugghen, King David Playing the Harp
+  ruth: ["ruth", "setting"], // Schnorr von Carolsfeld, Ruth in Boaz's Field
   "the-cross": {
     src: "/art/paths/the-cross-path.webp",
     alt: "Christ in a red robe and blue cloak, wearing a crown of thorns, holds a heavy wooden cross and looks up.",

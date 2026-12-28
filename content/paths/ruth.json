@@ -1,0 +1,780 @@
+{
+  "id": "ruth",
+  "title": "Ruth: a stranger who stayed",
+  "summary": "Two widows walk home to Bethlehem with nothing, and a harvest, a night and a town gate change it.",
+  "kind": "entity",
+  "follows": "person",
+  "structure": {
+    "name": "Empty, gleaning, filled",
+    "why": "Naomi comes home and calls herself empty. Ruth goes out to gather what the harvesters leave. Then a promise at night is kept at the town gate, and there's a child on Naomi's lap. The path keeps the order of the book's own four chapters."
+  },
+  "lesson": "People speak of God all through this book, in blessings, complaints and promises. God never speaks in it. The story says the LORD gave food to Bethlehem and a child to Ruth. In between, we watch people being kinder than they had to be. Ruth stays. Naomi makes a plan for her. Boaz leaves extra grain and keeps his word. The book has a Hebrew word for kindness like that: hesed. And a widow from Moab becomes the great-grandmother of King David.",
+  "scene": "scene-door-paths",
+  "sessions": [
+    {
+      "id": "call-me-mara",
+      "title": "Call me Mara",
+      "era": "conquest-judges",
+      "when": "When the judges ruled",
+      "recap": "Famine sends Naomi, her husband and their two sons from Bethlehem to Moab. Her husband dies. Her sons marry Moabite women, Orpah and Ruth, and the sons die too. Naomi hears that the LORD has given his people food again. Starting for home, she tells the young women to go back. Orpah does. Ruth clings to her: “wherever you go, I will go.” In Bethlehem the women ask, “Can this be Naomi?” “Call me Mara,” she says. She went away full, and the LORD has brought her back empty.",
+      "world": "Naomi's name is usually explained as “pleasant,” and Mara as “bitter.” Moab lay east of the Dead Sea. Its people worshiped a god called Chemosh. A stone carved for Mesha, a king of Moab in the 800s BC, boasts of his victories over Israel. The two peoples were neighbors, and often enemies. Deuteronomy shuts Moabites out of Israel's assembly. The book doesn't let us forget where Ruth is from. Again and again it calls her “the Moabitess.”",
+      "ideas": ["call-me-mara"],
+      "seeIt": {
+        "place": "moab",
+        "ref": "Ruth 1:1",
+        "caption": "Moab, the land east of the Dead Sea. Naomi's family lived here for about ten years."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "ruth"
+      },
+      "quizzes": ["call-me-mara-quiz"],
+      "reflect": "Naomi says out loud how bitter her life has become. Who can you be that honest with?",
+      "bridge": {
+        "after": "Naomi says nothing of Ruth. The book does: Ruth came back with her, just as the barley harvest was beginning."
+      },
+      "stamp": {
+        "place": "THE ROAD HOME"
+      },
+      "claims": [
+        {
+          "text": "Famine sends Elimelech, Naomi and their two sons from Bethlehem to Moab, where Elimelech dies, the sons marry Orpah and Ruth, and both sons die.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:1-5"],
+          "section": "recap"
+        },
+        {
+          "text": "Naomi hears that the LORD has given his people food, sets out for home and tells her daughters-in-law to go back; Orpah kisses her goodbye, and Ruth clings to her and says she will go wherever Naomi goes.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:6-9", "Ruth 1:14-16"],
+          "section": "recap"
+        },
+        {
+          "text": "The women of Bethlehem ask whether this can be Naomi, and she asks to be called Mara: she went away full and the LORD brought her back empty.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:19-21"],
+          "section": "recap"
+        },
+        {
+          "text": "The name Naomi is usually explained as pleasant, and Mara as bitter.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-book-of-ruth"],
+          "section": "world"
+        },
+        {
+          "text": "Moab lay east of the Dead Sea, and its chief god was Chemosh.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-moab", "wikipedia-chemosh"],
+          "section": "world"
+        },
+        {
+          "text": "The Mesha Stele, carved for King Mesha of Moab in the 800s BC, tells of his victories over Israel.",
+          "certainty": "consensus",
+          "sources": ["wikipedia-mesha-stele"],
+          "section": "world"
+        },
+        {
+          "text": "Moab and Israel fight in Judges and in Kings.",
+          "certainty": "scripture",
+          "refs": ["Judg 3:12-14", "2Kgs 3:4-7"],
+          "section": "world"
+        },
+        {
+          "text": "Deuteronomy bars Moabites from the assembly of the LORD.",
+          "certainty": "scripture",
+          "refs": ["Deut 23:3"],
+          "section": "world"
+        },
+        {
+          "text": "The book calls Ruth the Moabitess several times.",
+          "certainty": "scripture",
+          "refs": [
+            "Ruth 1:22",
+            "Ruth 2:2",
+            "Ruth 2:21",
+            "Ruth 4:5",
+            "Ruth 4:10"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "The family lived in Moab about ten years.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Naomi does not mention Ruth when she speaks to the women; the narrator says she returned with Ruth at the beginning of the barley harvest.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:20-22"],
+          "section": "bridge"
+        },
+        {
+          "text": "The story is set in the days when the judges ruled.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:1"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/ruth-chooses.webp",
+        "focus": [0.5, 0.5],
+        "alt": "A sketch of Ruth holding on to Naomi on the road out of Moab, as Orpah walks away.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "edges-of-the-field",
+      "title": "The edges of the field",
+      "era": "conquest-judges",
+      "when": "As the barley harvest begins",
+      "recap": "Ruth asks Naomi if she may go and gather leftover grain behind someone who will be kind to her. “Go ahead, my daughter,” Naomi says. The field Ruth “happened to come to” belongs to Boaz, from the family of Naomi's husband. The book tells us that before anyone tells Ruth. Boaz arrives and greets his workers with a blessing. Then he asks about her. She's the Moabitess who came back with Naomi, the foreman says. She asked to glean, and has kept at it since morning, with one short rest.",
+      "world": "Israel's law told farmers not to cut right to the edge of a field, or to go back for what fell. That grain was for the poor and the foreigner. Ruth is both. Nobody hands it to her. She has to follow the harvesters and gather it. Later Jewish teaching calls the uncut edge pe'ah, and treats it as the poor's due, not as charity. Deuteronomy gives a reason for laws like this: remember that you were slaves in Egypt.",
+      "ideas": ["edges-of-the-field"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Ruth 2:4",
+        "caption": "Bethlehem. Boaz comes out from the town to his field."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "naomi"
+      },
+      "quizzes": ["edges-of-the-field-quiz"],
+      "reflect": "Ruth goes out not knowing who will be kind to her. When have you had to depend on a stranger's kindness?",
+      "bridge": {
+        "before": "The three men of the family are dead. Two widows have to find their own food.",
+        "after": "Now Boaz knows who she is. He could leave her to the edges, like anyone else."
+      },
+      "stamp": {
+        "place": "THE BARLEY"
+      },
+      "claims": [
+        {
+          "text": "Ruth asks to glean behind someone who will show her favor, and Naomi tells her to go.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:2"],
+          "section": "recap"
+        },
+        {
+          "text": "She happens to come to a field that belongs to Boaz, of the clan of Elimelech.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:1", "Ruth 2:3"],
+          "section": "recap"
+        },
+        {
+          "text": "Ruth hears from Naomi only later that Boaz is a relative.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:19-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Boaz arrives, greets the harvesters and asks about Ruth; the foreman says who she is and that she has worked since morning with a short rest.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:4-7"],
+          "section": "recap"
+        },
+        {
+          "text": "The law tells landowners to leave the edges of the field and the gleanings for the poor and the foreigner.",
+          "certainty": "scripture",
+          "refs": ["Lev 19:9-10", "Lev 23:22"],
+          "section": "world"
+        },
+        {
+          "text": "Ruth calls herself a foreigner, and she gleans by following behind the harvesters.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:3", "Ruth 2:10"],
+          "section": "world"
+        },
+        {
+          "text": "Jewish tradition calls the uncut edge pe'ah, and treats the portion left for the poor as their due, not as charity.",
+          "certainty": "tradition",
+          "sources": ["mjl-peah", "hartman-zion-hesed"],
+          "section": "world"
+        },
+        {
+          "text": "Deuteronomy tells harvesters to leave grain, olives and grapes for the foreigner, the fatherless and the widow, and to remember that they were slaves in Egypt.",
+          "certainty": "scripture",
+          "refs": ["Deut 24:19-22"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz comes from Bethlehem to the field.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:4"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Naomi's husband and both her sons have died, leaving Naomi and Ruth widows.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:3-5"],
+          "section": "bridge"
+        },
+        {
+          "text": "Naomi and Ruth arrive as the barley harvest begins.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:22"],
+          "section": "when"
+        },
+        {
+          "text": "The foreman tells Boaz who Ruth is, and the law asks only that the edges and gleanings be left.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:5-7", "Lev 19:9-10"],
+          "section": "bridge"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/ruth-in-bethlehem.webp",
+        "focus": [0.5, 0.6],
+        "alt": "A sketch of Ruth bending to gather stalks behind the harvesters, with Bethlehem on the hill.",
+        "status": "draft"
+      }
+    },
+    {
+      "id": "under-his-wings",
+      "title": "Under his wings",
+      "era": "conquest-judges",
+      "when": "The same day, through the harvest",
+      "recap": "Boaz tells Ruth to stay in his field, where he has ordered the young men not to touch her. She bows low and asks why he would notice a foreigner. He has heard all she did for Naomi. He asks God to reward her, the God “under whose wings you have taken refuge.” At mealtime he gives her roasted grain. He has his men leave stalks for her on purpose. That evening Naomi sees what she has brought home. She blesses Boaz and says he is one of their kinsman-redeemers.",
+      "world": "Ruth beat out about an ephah of barley. In Exodus, that's ten times one person's daily share of manna. The law didn't say to share lunch, or to drop extra grain on purpose. When Naomi blesses Boaz she speaks of a kindness that hasn't been withdrawn, hesed in Hebrew. Some writers stress that it's given freely, beyond any duty. Others stress loyal love inside a covenant, a binding promise. Ruth's care for Naomi is called hesed too, and so is God's own faithful love.",
+      "ideas": ["boaz-notices", "hesed"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Ruth 2:18",
+        "caption": "Bethlehem. Ruth carried the grain back into the town, to Naomi."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "boaz"
+      },
+      "quizzes": ["boaz-notices-quiz", "hesed-quiz"],
+      "reflect": "Boaz did more than he had to, and told his men not to shame her. Who could you help without making them feel small?",
+      "bridge": {
+        "before": "Ruth has asked only for what the harvesters leave behind.",
+        "after": "The harvest ends, and so does the daily gleaning. Naomi has a plan, and this time it's for Ruth's future."
+      },
+      "stamp": {
+        "place": "THE FIELD"
+      },
+      "claims": [
+        {
+          "text": "Boaz tells Ruth to stay in his field, has ordered the young men not to touch her, and offers her their water.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:8-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Ruth bows and asks why he notices a foreigner; he has heard what she did for Naomi, and asks the LORD, under whose wings she has taken refuge, to reward her.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:10-12"],
+          "section": "recap"
+        },
+        {
+          "text": "Boaz gives her roasted grain at mealtime, and tells his men to pull out stalks and leave them for her.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:14-16"],
+          "section": "recap"
+        },
+        {
+          "text": "Ruth brings the grain home that evening; Naomi sees it, blesses Boaz and says he is one of their kinsman-redeemers.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:17-20"],
+          "section": "recap"
+        },
+        {
+          "text": "Ruth beats out about an ephah; an omer, one person's share of manna, is a tenth of an ephah.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:17", "Exod 16:16", "Exod 16:36"],
+          "section": "world"
+        },
+        {
+          "text": "The law asks for the edges and gleanings to be left.",
+          "certainty": "scripture",
+          "refs": ["Lev 19:9-10"],
+          "section": "world"
+        },
+        {
+          "text": "The Hebrew word hesed stands behind the kindness Naomi says has not been withdrawn, and behind what Boaz says of Ruth.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:20", "Ruth 3:10"],
+          "sources": ["sefaria-ruth-hebrew"],
+          "section": "world"
+        },
+        {
+          "text": "Writers describe hesed in different ways.",
+          "certainty": "debated",
+          "sources": [
+            "hartman-zion-hesed",
+            "wikipedia-chesed",
+            "elazar-brit-hesed"
+          ],
+          "positions": [
+            {
+              "label": "Freely given",
+              "text": "Noam Zion describes hesed as loyal love given freely, without obligation or expectation of return. A person of hesed goes beyond what is normally required.",
+              "sources": ["hartman-zion-hesed", "wikipedia-chesed"]
+            },
+            {
+              "label": "Covenant loyalty",
+              "text": "Others stress its link to covenant. Daniel Elazar, a scholar of Jewish political thought, summed it up as “loving covenant obligation”.",
+              "sources": ["elazar-brit-hesed", "wikipedia-chesed"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Naomi says her daughters-in-law have shown hesed to her and to the dead.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:8"],
+          "sources": ["sefaria-ruth-hebrew"],
+          "section": "world"
+        },
+        {
+          "text": "Hesed is also used of God's own faithful love.",
+          "certainty": "scripture",
+          "refs": ["Exod 34:6"],
+          "section": "world"
+        },
+        {
+          "text": "Ruth carried the grain into the town to her mother-in-law.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:18"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Ruth asked to glean and gather after the harvesters.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:7"],
+          "section": "bridge"
+        },
+        {
+          "text": "Ruth gleaned until the barley and wheat harvests were finished, and then Naomi speaks of finding her a settled home.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:23", "Ruth 3:1"],
+          "section": "bridge"
+        },
+        {
+          "text": "Ruth stays with Boaz's servant girls until the harvests are finished.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:23"],
+          "section": "when"
+        }
+      ],
+      "minutes": 14
+    },
+    {
+      "id": "one-who-can-redeem",
+      "title": "One who can redeem",
+      "era": "conquest-judges",
+      "when": "A night at the threshing floor",
+      "recap": "Naomi wants a home for Ruth. She tells her to dress in her best and go to the threshing floor. When Boaz lies down, she's to uncover his feet and lie there. He will tell her what to do. At midnight he wakes, startled. “Who are you?” But it's Ruth who tells him. Spread the corner of your garment over me, she says, for you are a kinsman-redeemer. He praises her kindness. There's a nearer relative, though. If he won't act, “as surely as the LORD lives, I will.”",
+      "world": "A kinsman-redeemer was a close relative who could buy back land that a poor man had sold. The Bible also calls God Israel's redeemer. Boaz spoke of God's wings, and the Hebrew word for them is the one Ruth uses for the corner of his garment. In Ezekiel, God spreads his cloak over Jerusalem as he makes a covenant with her. Readers disagree about this night. Some hear sexual hints in the wording. Others hear a bold but proper proposal. Boaz himself calls Ruth “a woman of noble character.”",
+      "ideas": ["kinsman-redeemer"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Ruth 3:15",
+        "caption": "Bethlehem. Boaz went back into the town after he gave Ruth the barley."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "ruth"
+      },
+      "quizzes": ["kinsman-redeemer-quiz"],
+      "reflect": "Ruth asks plainly for what she needs. What have you been waiting for someone to guess?",
+      "bridge": {
+        "before": "Until now Ruth has met Boaz by day, with his workers around. Tonight she goes alone.",
+        "after": "Ruth leaves before it's light, with six measures of barley so she won't go back “empty-handed.” It's the same Hebrew word Naomi used when she called herself empty. Boaz won't rest, Naomi tells her, until this is settled."
+      },
+      "stamp": {
+        "place": "MIDNIGHT"
+      },
+      "claims": [
+        {
+          "text": "Naomi wants a resting place for Ruth, and tells her to wash, dress well, go to the threshing floor, wait until Boaz lies down, uncover his feet and lie there, and he will say what to do.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:1-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Boaz wakes at midnight and asks who she is; Ruth asks him to spread the corner of his garment over her, for he is a kinsman-redeemer.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:8-9"],
+          "section": "recap"
+        },
+        {
+          "text": "Boaz praises her kindness, says there is a nearer redeemer, and swears to redeem her if that man will not.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:10-13"],
+          "section": "recap"
+        },
+        {
+          "text": "A poor man's nearest relative could redeem property he had sold.",
+          "certainty": "scripture",
+          "refs": ["Lev 25:25"],
+          "section": "world"
+        },
+        {
+          "text": "Elsewhere the Bible calls God Israel's redeemer.",
+          "certainty": "scripture",
+          "refs": ["Exod 6:6", "Isa 41:14"],
+          "section": "world"
+        },
+        {
+          "text": "The Hebrew word for wings in Ruth 2:12 is the same word translated corner of your garment in Ruth 3:9.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:12", "Ruth 3:9"],
+          "sources": ["sefaria-ruth-hebrew"],
+          "section": "world"
+        },
+        {
+          "text": "In Ezekiel, God spreads his cloak over Jerusalem and enters into a covenant with her.",
+          "certainty": "scripture",
+          "refs": ["Ezek 16:3", "Ezek 16:8"],
+          "section": "world"
+        },
+        {
+          "text": "Interpreters disagree about how the threshing-floor scene should be read.",
+          "certainty": "debated",
+          "refs": ["Ruth 3:3-9"],
+          "sources": [
+            "wikipedia-book-of-ruth",
+            "asbury-ruth-3",
+            "crossway-ruth-3-hannah",
+            "fsb-ruth-3"
+          ],
+          "positions": [
+            {
+              "label": "Suggestive wording",
+              "text": "Some scholars find sexual allusions in the language, with “feet” read as a euphemism.",
+              "sources": ["wikipedia-book-of-ruth", "asbury-ruth-3"]
+            },
+            {
+              "label": "A proper marriage proposal",
+              "text": "Some commentators accept that the wording can sound suggestive, but argue that the scene shows Ruth and Boaz acting with propriety, as a risky and honourable proposal.",
+              "sources": ["crossway-ruth-3-hannah", "fsb-ruth-3"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Boaz calls Ruth a woman of noble character.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:11"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz went into the city after giving Ruth the barley.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:15"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Ruth met Boaz in the field among his harvesters; she goes to the threshing floor secretly, at night.",
+          "certainty": "scripture",
+          "refs": ["Ruth 2:4-14", "Ruth 3:2-7"],
+          "section": "bridge"
+        },
+        {
+          "text": "Ruth gets up before anyone could be recognized; Boaz sends six measures of barley so she won't go back empty-handed, and Naomi says he will not rest until the matter is settled.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:14-18"],
+          "section": "bridge"
+        },
+        {
+          "text": "The Hebrew word translated empty in Ruth 1:21 is the word translated empty-handed in Ruth 3:17.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:21", "Ruth 3:17"],
+          "sources": ["sefaria-ruth-hebrew"],
+          "section": "bridge"
+        },
+        {
+          "text": "Boaz lies down by the grain at the threshing floor, and Ruth comes to him there.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:6-8"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-sandal-at-the-gate",
+      "title": "A sandal at the gate",
+      "era": "conquest-judges",
+      "when": "The next day, before ten elders",
+      "recap": "Boaz sits down at the town gate. He calls over the nearer relative, and ten elders with him. Naomi is selling her husband's land, he says. Will you buy it back? “I will redeem it,” the man answers. Then Boaz tells him the rest. He must also marry Ruth, so that the dead man's name stays with his land. Now the man says no. It could harm his own inheritance. He hands over his sandal. Boaz will buy the land and marry Ruth, and the people say, “We are witnesses.”",
+      "world": "The book stops to explain the sandal, because the custom belonged to “former times.” It made a deal binding. Little more is known about what it meant. In Deuteronomy, a widow pulls off a man's sandal for another reason: he's her dead husband's brother, and refuses to marry her. Boaz isn't a brother, so that law doesn't quite fit him. Nobody at the gate blames the other man. The whole deal is about keeping a dead man's name alive. The book never tells us this man's name.",
+      "ideas": ["sandal-at-the-gate"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Ruth 4:11",
+        "caption": "Bethlehem. The people at its gate asked God to make Boaz famous here."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "elimelech"
+      },
+      "quizzes": ["sandal-at-the-gate-quiz"],
+      "reflect": "Boaz settles it in the open, with witnesses. What promise of yours would be stronger if other people knew about it?",
+      "bridge": {
+        "before": "A town's elders sit at its gate. What Boaz promised in the dark, he now has to settle in front of them.",
+        "after": "The people at the gate have asked God to give Boaz and Ruth children. Naomi has lost two sons of her own."
+      },
+      "stamp": {
+        "place": "THE TOWN GATE"
+      },
+      "claims": [
+        {
+          "text": "Boaz sits at the gate, calls over the nearer kinsman-redeemer, and has ten elders sit down.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:1-2"],
+          "section": "recap"
+        },
+        {
+          "text": "Boaz says Naomi is selling Elimelech's land, and the man says he will redeem it.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:3-4"],
+          "section": "recap"
+        },
+        {
+          "text": "Boaz says he must also acquire the dead man's widow to raise up his name; the man refuses, because it could jeopardize his own inheritance.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:5-6"],
+          "section": "recap"
+        },
+        {
+          "text": "The man removes his sandal; Boaz buys the land and takes Ruth as his wife, and the people say they are witnesses.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:8-11"],
+          "section": "recap"
+        },
+        {
+          "text": "The narrator explains the sandal as a custom of former times in Israel that made a matter legally binding.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:7"],
+          "section": "world"
+        },
+        {
+          "text": "Little is known about the meaning of the sandal custom; it confirmed the transaction.",
+          "certainty": "consensus",
+          "sources": ["reformation-study-bible-ruth-4-7"],
+          "section": "world"
+        },
+        {
+          "text": "In Deuteronomy a widow removes the sandal of her husband's brother who refuses to marry her.",
+          "certainty": "scripture",
+          "refs": ["Deut 25:7-10"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz was not Mahlon's brother, so the law in Deuteronomy 25 does not strictly fit his marriage to Ruth.",
+          "certainty": "consensus",
+          "sources": [
+            "je-goel",
+            "ej-levirate-halizah",
+            "wikipedia-book-of-ruth"
+          ],
+          "section": "world"
+        },
+        {
+          "text": "No one at the gate rebukes the nearer redeemer, and the book does not name him.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:1-12"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz marries Ruth so that the dead man's name will not disappear.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:10"],
+          "section": "world"
+        },
+        {
+          "text": "The people at the gate ask that Boaz be famous in Bethlehem.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:11"],
+          "section": "seeIt"
+        },
+        {
+          "text": "Elders sit at the town gate, and Boaz settles there what he promised Ruth at night.",
+          "certainty": "scripture",
+          "refs": ["Deut 25:7", "Ruth 3:13", "Ruth 4:1-2"],
+          "section": "bridge"
+        },
+        {
+          "text": "The people pray for children for Boaz by Ruth.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:11-12"],
+          "section": "bridge"
+        },
+        {
+          "text": "Naomi's two sons died in Moab.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:5"],
+          "section": "bridge"
+        },
+        {
+          "text": "Boaz settles the matter that day, with ten elders seated.",
+          "certainty": "scripture",
+          "refs": ["Ruth 3:18", "Ruth 4:2"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10
+    },
+    {
+      "id": "a-foreigner-in-the-family-tree",
+      "title": "A foreigner in the family tree",
+      "era": "conquest-judges",
+      "when": "When Obed is born",
+      "recap": "Boaz and Ruth marry, and the LORD gives them a son. The women of Bethlehem bless God and tell Naomi that this child will care for her when she's old. His mother is Ruth, “who loves you and is better to you than seven sons.” Naomi takes the baby on her lap. “A son has been born to Naomi,” the neighbors say, and name him Obed. Then the book jumps ahead. Obed is the father of Jesse, the father of David. Matthew names Ruth in the family line of Jesus.",
+      "world": "How could David come from a Moabite, when the law shut Moabites out? In the Talmud, the rabbis answer that it meant Moabite men, not women. When the book was written is debated. One old tradition credits Samuel. Some scholars say the time of the kings. Many say after the exile, near when Ezra and Nehemiah opposed marriages to foreign women. Jews still read Ruth aloud at Shavuot, a spring harvest feast that also marks the giving of the law. Jewish tradition honors her as a model convert.",
+      "ideas": ["line-to-david"],
+      "seeIt": {
+        "place": "bethlehem",
+        "ref": "Ruth 4:17",
+        "caption": "Bethlehem, where Obed was born. His grandson David grew up here."
+      },
+      "spotlight": {
+        "kind": "person",
+        "id": "obed"
+      },
+      "quizzes": ["line-to-david-quiz"],
+      "reflect": "The neighbors could see what Ruth was worth to Naomi. Whose worth to you have you never said out loud?",
+      "bridge": {
+        "before": "The women who asked, “Can this be Naomi?” saw her come home empty. Now they give the baby his name.",
+        "after": "Naomi told these women that the LORD had brought her back empty. Ruth was with her that day. The child on Naomi's lap is Ruth's."
+      },
+      "stamp": {
+        "place": "OBED'S HOUSE"
+      },
+      "claims": [
+        {
+          "text": "Boaz marries Ruth, and the LORD enables her to conceive and she has a son.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:13"],
+          "section": "recap"
+        },
+        {
+          "text": "The women bless the LORD and say the child will sustain Naomi in old age, for Ruth, who loves her and is better than seven sons, has given him birth.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:14-15"],
+          "section": "recap"
+        },
+        {
+          "text": "Naomi takes the child on her lap; the neighbor women say a son has been born to Naomi and name him Obed.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:16-17"],
+          "section": "recap"
+        },
+        {
+          "text": "Obed is the father of Jesse, the father of David.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:17", "Ruth 4:21-22"],
+          "section": "recap"
+        },
+        {
+          "text": "Matthew names Ruth in the genealogy of Jesus.",
+          "certainty": "scripture",
+          "refs": ["Matt 1:5"],
+          "section": "recap"
+        },
+        {
+          "text": "Deuteronomy bars Moabites from the assembly of the LORD.",
+          "certainty": "scripture",
+          "refs": ["Deut 23:3"],
+          "section": "world"
+        },
+        {
+          "text": "The Talmud reads the ban as applying to Moabite men, not to Moabite women.",
+          "certainty": "tradition",
+          "sources": ["talmud-yevamot-76b"],
+          "section": "world"
+        },
+        {
+          "text": "When the book of Ruth was written is debated.",
+          "certainty": "debated",
+          "sources": [
+            "wikipedia-book-of-ruth",
+            "talmud-bava-batra-14b",
+            "asbury-ruth-date"
+          ],
+          "positions": [
+            {
+              "label": "Traditional",
+              "text": "Written by Samuel, around the 11th century BC.",
+              "sources": ["talmud-bava-batra-14b", "wikipedia-book-of-ruth"]
+            },
+            {
+              "label": "Monarchy period",
+              "text": "Some scholars, such as Edward Campbell, argue from the book's language that it was written before the exile, in the time of Israel's kings.",
+              "sources": ["asbury-ruth-date"]
+            },
+            {
+              "label": "Persian period",
+              "text": "Many scholars date it to about 550–330 BC, after the exile, reading its welcome of a foreign woman alongside the debates over intermarriage in Ezra and Nehemiah.",
+              "sources": ["wikipedia-book-of-ruth"]
+            }
+          ],
+          "section": "world"
+        },
+        {
+          "text": "Ezra and Nehemiah opposed marriages to foreign women.",
+          "certainty": "scripture",
+          "refs": ["Ezra 10:10-11", "Neh 13:23-27"],
+          "section": "world"
+        },
+        {
+          "text": "Ruth is read aloud at Shavuot, the spring harvest feast that marks the giving of the Torah.",
+          "certainty": "tradition",
+          "sources": ["mjl-ruth-shavuot"],
+          "section": "world"
+        },
+        {
+          "text": "In Jewish tradition Ruth is honoured as the model convert to Judaism.",
+          "certainty": "tradition",
+          "sources": ["jvl-ruth", "wikipedia-book-of-ruth"],
+          "section": "world"
+        },
+        {
+          "text": "Boaz and Ruth's son is named by the women of Bethlehem, and David was a son of Jesse of Bethlehem.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:19", "Ruth 4:13-17", "1Sam 17:12"],
+          "section": "seeIt"
+        },
+        {
+          "text": "The women of the town had asked whether this could be Naomi, and heard her say she was empty; the neighbor women name the child.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:19-21", "Ruth 4:17"],
+          "section": "bridge"
+        },
+        {
+          "text": "Naomi said the LORD had brought her back empty, after she and Ruth came into Bethlehem together.",
+          "certainty": "scripture",
+          "refs": ["Ruth 1:19-21"],
+          "section": "bridge"
+        },
+        {
+          "text": "Naomi took Ruth's son and placed him on her lap.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:15-16"],
+          "section": "bridge"
+        },
+        {
+          "text": "The child is named Obed.",
+          "certainty": "scripture",
+          "refs": ["Ruth 4:17"],
+          "section": "when"
+        }
+      ],
+      "minutes": 10,
+      "sketch": {
+        "src": "/art/paths/sketch/obed-is-born.webp",
+        "focus": [0.5, 0.4],
+        "alt": "A sketch of Naomi holding the baby Obed beside Ruth, with the neighbor women around them.",
+        "status": "draft"
+      }
+    }
+  ],
+  "status": "draft"
+}

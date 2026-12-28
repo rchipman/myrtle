@@ -590,6 +590,9 @@ Wanted:
 | David | absalom-my-son | none fits; sketch David sitting alone in the room over the gate, face covered, an empty road below (2 Sam 18:33) |
 | David | araunahs-floor | none fits; sketch a threshing floor on a hilltop, oxen and a wooden sledge, David holding out silver to Araunah (2 Sam 24:18-24) |
 | David | the-well-at-bethlehem | none fits; sketch David pouring water from a jar on the ground, three tired men watching (2 Sam 23:16-17) |
+| Ruth | under-his-wings | none fits; sketch Boaz handing Ruth roasted grain as they sit with the harvesters, a water jar beside them (Ruth 2:14) |
+| Ruth | one-who-can-redeem | none fits; sketch a heap of grain on a threshing floor by moonlight, Ruth holding out her shawl as Boaz pours in barley (Ruth 3:15) |
+| Ruth | a-sandal-at-the-gate | none fits; sketch a man holding out his sandal to Boaz in a town gate, ten elders seated around (Ruth 4:8) |
 
 ## Key ideas still short of two pictures
 

@@ -165,6 +165,52 @@ export const DRAWINGS: Record<string, Drawing> = {
       <path d="M28 57 q4 -3 8 0 t8 0 t8 0 t6 0" />
     </>
   ),
+  // Ruth and Naomi's road up to Bethlehem
+  homeward: () => (
+    <>
+      <path d="M6 34 Q18 22 32 27 Q46 18 58 30" />
+      <path d="M24 25 V17 H31 V21 H37 V15 H44 V23 M27 17 v3 M40 15 v3" />
+      <path d="M34 27 C28 33 44 37 34 43 C26 48 20 52 18 58" />
+      <path d="M38 27 C36 32 52 37 44 44 C38 49 36 53 36 58" />
+      <path d="M8 46 h7 M50 52 h7" />
+    </>
+  ),
+  // the wings Boaz says she has come under
+  wing: () => (
+    <>
+      <path d="M32 24 C26 12 14 10 5 14 C5 20 7 24 11 26 C10 31 13 35 17 36 C17 41 21 44 26 44 C27 47 29 49 32 50" />
+      <path d="M32 24 C38 12 50 10 59 14 C59 20 57 24 53 26 C54 31 51 35 47 36 C47 41 43 44 38 44 C37 47 35 49 32 50" />
+      <path d="M11 26 C16 27 21 25 25 22 M17 36 C22 36 26 33 28 29 M26 44 C29 42 31 39 31 36" />
+      <path d="M53 26 C48 27 43 25 39 22 M47 36 C42 36 38 33 36 29 M38 44 C35 42 33 39 33 36" />
+    </>
+  ),
+  // the heap of winnowed grain, under the moon
+  grainheap: () => (
+    <>
+      <path d="M8 54 C18 50 22 32 32 32 C42 32 46 50 56 54 Z" />
+      <path d="M28 40 h1.5 M35 39 h1.5 M24 47 h1.5 M31 46 h1.5 M39 47 h1.5" />
+      <path d="M48 8 A9 9 0 1 0 56 21 A8 8 0 0 1 48 8 Z" />
+      <path d="M14 12 v5 M11.5 14.5 h5 M27 18 v4 M25 20 h4" />
+    </>
+  ),
+  // the sandal handed over at the gate
+  sandal: () => (
+    <>
+      <path d="M32 6 C43 6 46 17 44 27 C42 35 43 40 43 47 C43 54 38 58 32 58 C26 58 21 54 21 47 C21 40 22 35 20 27 C18 17 21 6 32 6 Z" />
+      <path d="M32 14 V20 M32 20 C28 25 24 29 20.5 31 M32 20 C36 25 40 29 43.5 31" />
+      <path d="M32 20 V38 M21.5 41 Q32 35 42.5 41 M21.5 45 Q32 39 42.5 45" />
+    </>
+  ),
+  // a new shoot with three buds: Obed, Jesse, David
+  shoot: () => (
+    <>
+      <path d="M32 56 C30 42 34 34 32 20" />
+      <path d="M32 44 C24 42 18 36 18 28 M32 38 C40 36 46 30 46 22" />
+      <path d="M32 20 q-5 -6 0 -12 q5 6 0 12 M18 28 q-6 -4 -3 -11 q6 4 3 11 M46 22 q-3 -7 3 -11 q3 7 -3 11" />
+      <path d="M32 50 q-8 2 -11 -3 q7 -3 11 3 M33 48 q7 1 10 -4 q-7 -2 -10 4" />
+      <path d="M16 57 H48" />
+    </>
+  ),
   jericho: () => (
     <>
       <path d="M6 56 H58" />

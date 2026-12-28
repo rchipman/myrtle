@@ -126,6 +126,7 @@ export const TONES: Record<string, Tone> = {
   paul: leather(INK.violet), // a prison letter's ink
   "the-cross": leather(INK.silver), // the iron of the nails
   david: leather(INK.green), // the pasture he was called in from
+  ruth: leather(INK.gold), // ripe barley
   // the gold of the award metals, darkened to leather: a royal ochre
   "line-of-david": [
     darker(METAL.gold.ink, 80),
@@ -286,6 +287,25 @@ const EMBLEM: Record<string, ReactNode> = {
       <path d="M-13 -14 H13" />
       <path d="M-9 13 Q0 21 9 13 Z" />
       <path d="M-5 -14 V13 M0 -14 V13 M5 -14 V13" opacity=".7" />
+    </g>
+  ),
+  // a tied sheaf of barley, from the field she gleaned
+  ruth: (
+    <g
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M-9 19 L0 3 L9 19 M-4 19 L0 3 L4 19" />
+      <path d="M-4 6 H4" />
+      <path d="M0 3 V-13 M0 3 L-8 -10 M0 3 L8 -10 M0 3 L-14 -4 M0 3 L14 -4" />
+      <path d="M0 -13 q-3 -4 0 -9 q3 5 0 9 M-8 -10 q-5 -3 -4 -8 q5 3 4 8 M8 -10 q5 -3 4 -8 q-5 3 -4 8" />
+      <path
+        d="M-14 -4 q-5 0 -7 -5 q6 0 7 5 M14 -4 q5 0 7 -5 q-6 0 -7 5"
+        opacity=".7"
+      />
     </g>
   ),
   // a flame, for the fire on Carmel and the chariot
