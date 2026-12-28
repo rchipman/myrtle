@@ -64,6 +64,12 @@ export const STYLE_RULES: StyleRule[] = [
     level: "error",
   },
   {
+    pattern: /\brap(?:e|ed|es|ing|ist)\b/i,
+    message:
+      "write 'forced himself on her' in a story, 'violated' in lists and oracles (STYLE_GUIDE, Hard passages)",
+    level: "error",
+  },
+  {
     pattern: /\b(?:BCE|CE)\b/,
     message: "use BC/AD (see DECISIONS.md)",
     level: "error",

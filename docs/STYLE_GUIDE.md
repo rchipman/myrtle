@@ -26,7 +26,7 @@ The Bible has harsh and horrible things in it. Myrtle doesn't dwell on them and 
 2. No sensory or physical detail: one clause, then why it matters in the story.
 3. Where the text itself judges the event (Judges 19's "no king" frame, Lamentations as grief), say so.
 4. Numbers only when they carry the story.
-5. Never "rape" or "raped". Write "forced himself on her" in a story about one person (Dinah, Tamar, Judges 19) and "violated" in lists and oracles (Lamentations 5, Zechariah 14). "Sexual assault" read clinically and was dropped.
+5. Never "rape" or "raped" **(lint: error)**. Write "forced himself on her" in a story about one person (Dinah, Tamar, Judges 19) and "violated" in lists and oracles (Lamentations 5, Zechariah 14). "Sexual assault" read clinically and was dropped.
 6. David and Bathsheba is abuse of power, not debated consent (Rob: "he was her king, it was abuse of power for sure").
 
 Blurring reads as hiding; graphic detail reads as dwelling.

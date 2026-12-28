@@ -1168,7 +1168,7 @@ export function validate(
       if (sentenceCount(q.summary) !== 2 || !endsSentence(q.summary))
         err(q.file, "summary", "a chapter's summary is two sentences");
       prose(q.file, "summary", [q.summary]);
-    }
+    } else err(q.file, "summary", "every chapter opens with a summary");
     q.questions.forEach((qq, i) => {
       // The Bible-text side is for study: four choices, all of them plausible.
       if (qq.choices.length !== 4)

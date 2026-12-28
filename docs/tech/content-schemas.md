@@ -21,8 +21,8 @@ The main shapes:
   Every entity has a one-line `summary` (10 to 220 characters), aliases,
   `claims`, `tags`, a `status` and an optional `sheet`.
 - `content/books/<book>/`: `book.json`, then `ideas/`, `quizzes/`, `chapters/`
-  (chapter quizzes, each with an optional two-sentence `summary` of its
-  chapter, shown above the Bible text), `map.json` (the book's events on the Atlas) and
+  (chapter quizzes, each with a two-sentence `summary` of its chapter,
+  shown above the Bible text; validate fails without one), `map.json` (the book's events on the Atlas) and
   `reception.json` (Through the ages). A book's `arcs` are its parts, each
   set in the book's `storyPlace` era or its own `era`. An era page's How it
   unfolds takes every part of the story books (law, history, the gospels and
