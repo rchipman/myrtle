@@ -28,7 +28,13 @@ import { ReturnFrame } from "@/components/path/return-bar";
 import { IdeaStart } from "@/components/progress/idea-start";
 import { ViewRecorder } from "@/components/progress/reading";
 import { ArrowLeft, ChevronDown } from "lucide-react";
-import { chapterLabel, formatRef, isValidRef } from "@/lib/bible/reference";
+import {
+  chapterLabel,
+  formatRef,
+  isValidRef,
+  parseRef,
+  verseKey,
+} from "@/lib/bible/reference";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { ideaCardArt } from "@/lib/card-art";
 import { neighbours } from "@/lib/content/read";
@@ -136,7 +142,8 @@ export default async function Page({
   const chapter = idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]);
   const opening = idea.opening ?? idea.card?.summary;
 
-  // a verse quoted alone and again inside a longer quote reads once
+  // a verse quoted alone and again inside a longer quote reads once; the
+  // same words in two places (a refrain) stay
   const quotes = idea.quotes
     .filter(
       (q, i) =>
@@ -144,6 +151,7 @@ export default async function Page({
           (o, k) =>
             k !== i &&
             o.translation === q.translation &&
+            within(q.ref, o.ref) &&
             o.text.includes(q.text) &&
             (o.text !== q.text || k < i),
         ),
@@ -235,7 +243,9 @@ export default async function Page({
                 <p className="type-kicker text-ink">
                   {passages[0] ?? book.title} · idea {at} of {ideas.length}
                 </p>
-                {idea.status === "draft" && <DraftBadge />}
+                {idea.status === "draft" && (
+                  <DraftBadge className="print:hidden" />
+                )}
               </div>
               <h1 className="mt-(--space-2) type-headline-l text-balance lg:type-headline-xl">
                 {idea.title}
@@ -461,6 +471,20 @@ function listed(words: string[]) {
   const all =
     words.length > 1 ? `${words.slice(0, -1).join(", ")} and ${last}` : last;
   return all.charAt(0).toUpperCase() + all.slice(1);
+}
+
+/** Whether every verse of one reference is in the other. */
+function within(ref: string, whole: string) {
+  const a = parseRef(ref);
+  const b = parseRef(whole);
+  if (!a || !b) return ref === whole;
+  return a.ranges.every((r) =>
+    b.ranges.some(
+      (w) =>
+        verseKey(w.start) <= verseKey(r.start) &&
+        verseKey(r.end) <= verseKey(w.end),
+    ),
+  );
 }
 
 /** An answer as a sentence before its why: a full stop unless it has its own. */
