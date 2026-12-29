@@ -10,7 +10,7 @@ name: Review copy
 # only, for one day.
 on:
   push:
-    branches: [dev, cloud-build-trial]
+    branches: [dev]
 
 concurrency:
   group: review-copy-${{ github.ref }}
