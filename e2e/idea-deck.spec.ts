@@ -52,6 +52,8 @@ for (const width of [390, 1280]) {
     await chooseMode(page, "explorer");
     // opened from the idea's own page, so its close goes there
     await page.goto("/read/genesis/binding-of-isaac");
+    // the title settles a line shorter in its own font, and the button moves
+    await page.evaluate(() => document.fonts.ready.then(() => undefined));
     await page.locator(`a[href="${DECK}"]`).first().click();
     await page.waitForURL(`**${DECK}`);
     await page.getByRole("button", { name: "Start reading" }).click();
