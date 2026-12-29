@@ -14,7 +14,7 @@ import { readFileSync } from "node:fs";
  * it certain: each timeout that fires is followed at once by a tick of
  * every interval running.
  *
- * In the Beginning from Check 1 to Check 2, with the page's own timing
+ * In the Beginning from Go further 1 to Go further 2, with the page's own timing
  * (the breaths and the step's gap at full length; only the voice runs at
  * four times speed), on Chromium and WebKit: Check 1's line, the move to
  * Idea 2, its idea clip, each lead-in after a reading and the recap. Each
@@ -64,7 +64,7 @@ const IDEA_1_READINGS: Array<[file: string, verse: number]> = [
 
 const SCENARIOS = [
   {
-    label: "Check 1 to Check 2",
+    label: "Go further 1 to Go further 2",
     readings: READINGS,
     leadIns: ["lead-in-gen-3-8-9"],
   },
@@ -151,18 +151,16 @@ for (const scenario of SCENARIOS)
         await page.goto(
           idea1
             ? "/path/in-the-beginning#read-1"
-            : "/path/in-the-beginning#check-1",
+            : "/path/in-the-beginning#further-1",
         );
         await page.waitForTimeout(1500);
         await page.locator('[data-listen] button[aria-label="Play"]').click();
         if (!idea1) {
-          // Go further after Check 1 waits for Play: press it to go on
-          await expect
-            .poll(() => page.evaluate(() => location.hash), {
-              timeout: 480_000,
-            })
-            .toBe("#further-1");
-          await page.waitForTimeout(1000);
+          // Go further gives its invitation and waits for Play: once it is
+          // quiet, press it to go on
+          await expect(
+            page.locator('[data-listen] button[aria-label="Pause"]'),
+          ).toBeVisible();
           await page.locator('[data-listen] button[aria-label="Play"]').click();
         }
         // on through the idea and its check to the Go further that waits
@@ -182,13 +180,18 @@ for (const scenario of SCENARIOS)
         const readings = [...scenario.readings];
         const starts: Array<{ src: string; at: number; want: number }> = [];
         let last = "";
+        // Go further's own passage is read before Idea 2 (go-further-narrated);
+        // the verses timed are the idea's
+        let inIdea = idea1;
         for (const e of log) {
           if (e.ev !== "playing" || e.src === last) continue;
           last = e.src;
+          if (e.src === "_idea--garden-and-the-choice.mp3") inIdea = true;
           if (!e.src.startsWith("BSB_")) {
             starts.push({ src: e.src, at: e.at, want: 0 });
             continue;
           }
+          if (!inIdea) continue;
           const [file, verse] = readings.shift() ?? ["(none)", 0];
           expect(e.src).toBe(file);
           starts.push({ src: e.src, at: e.at, want: verseStart(file, verse) });
@@ -198,7 +201,7 @@ for (const scenario of SCENARIOS)
         for (const l of scenario.leadIns)
           expect(names).toContain(`in-the-beginning--${l}.mp3`);
         if (!idea1) {
-          expect(names).toContain("_further--good-world.mp3");
+          expect(names).toContain("handoff.mp3");
           expect(names).toContain("_idea--garden-and-the-choice.mp3");
           expect(names).toContain("in-the-beginning--explorerrecap.mp3");
         }

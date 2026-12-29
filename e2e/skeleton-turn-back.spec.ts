@@ -31,7 +31,7 @@ for (const width of [1280, 390]) {
     await start.click();
     const wait = page
       .getByRole("status")
-      .filter({ hasText: "Loading the stop" });
+      .filter({ hasText: "Loading the step" });
     await expect(wait).toBeVisible();
     // the page left stays drawn under the skeleton (not display:none), so a
     // fast load never shows an empty screen, but out of reach

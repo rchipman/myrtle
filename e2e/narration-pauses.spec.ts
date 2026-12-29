@@ -18,6 +18,12 @@ test("a breath between the narrator's clips, 390", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 900 });
   await chooseMode(page, "scholar");
   await page.addInitScript(() => {
+    // the first path stops once to offer what the narration includes
+    // (narration-options); this reader has seen it
+    localStorage.setItem(
+      "myrtle-prefs",
+      JSON.stringify({ narrationOptionsSeen: 1 }),
+    );
     const log: Log = [];
     (window as unknown as { __log: Log }).__log = log;
     const play = HTMLMediaElement.prototype.play;
@@ -58,7 +64,7 @@ test("a breath between the narrator's clips, 390", async ({ page }) => {
   expect(gap).toBeLessThan(1200);
 });
 
-test("an Explorer is read on, the stop leaving its checkpoint out", async ({
+test("an Explorer is read on past the checkpoint, the stop leaving it out", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1280, height: 900 });
@@ -80,7 +86,16 @@ test("an Explorer is read on, the stop leaving its checkpoint out", async ({
   await page.goto("/path/in-the-beginning#read-1");
   await page.waitForTimeout(1500);
   await page.locator('[data-listen] button[aria-label="Play"]').click();
-  // the second idea's clip: an Explorer has no Check 1 to wait at
+  // straight on to Go further, an Explorer having no Check 1 to wait at;
+  // there the narrator waits for Play (path-narration-go-further-pause)
+  await expect
+    .poll(() => new URL(page.url()).hash, { timeout: 60_000 })
+    .toBe("#further-1");
+  await expect(
+    page.locator('[data-listen] button[aria-label="Pause"]'),
+  ).toBeVisible();
+  await page.locator('[data-listen] button[aria-label="Play"]').click();
+  // and on to the second idea's clip
   await expect
     .poll(
       () =>
