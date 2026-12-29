@@ -25,7 +25,7 @@ for (const width of [390, 1280]) {
       // the road card is the footer's button, so it slides to the board
       await list.locator("[data-road-on]").dispatchEvent("click");
       // off this stop before the way back, or the next goto is only a hash
-      await expect(page).not.toHaveURL(/meant-for-good/, { timeout: 15_000 });
+      await expect(page).toHaveURL(/\/path\/?([?#].*)?$/, { timeout: 15_000 });
       await page.goto("/path/meant-for-good#where-next");
       await list.locator("[data-side-stop]").click();
       await expect(page).toHaveURL(/\/path\/job-and-the-whirlwind/);

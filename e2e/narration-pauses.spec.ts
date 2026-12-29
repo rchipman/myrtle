@@ -91,9 +91,15 @@ test("an Explorer is read on past the checkpoint, the stop leaving it out", asyn
   await expect
     .poll(() => new URL(page.url()).hash, { timeout: 60_000 })
     .toBe("#further-1");
-  await expect(
-    page.locator('[data-listen] button[aria-label="Pause"]'),
-  ).toBeVisible();
+  await expect
+    .poll(() =>
+      page.evaluate(() =>
+        (window as unknown as { __heard: string[] }).__heard.some((f) =>
+          f.startsWith("invite.mp3"),
+        ),
+      ),
+    )
+    .toBe(true);
   await page.locator('[data-listen] button[aria-label="Play"]').click();
   // and on to the second idea's clip
   await expect
