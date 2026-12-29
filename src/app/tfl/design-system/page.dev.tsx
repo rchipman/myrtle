@@ -46,7 +46,7 @@ import { DosAndDonts } from "./dos";
 import { Patterns } from "./patterns";
 import { allScenes } from "@/lib/scenes";
 import { fallbackPortrait } from "@/lib/card-art";
-import { canonGenre, claimSourceIds } from "@/lib/content/read";
+import { canonGenre, claimSourceIds, GENRE_LABEL } from "@/lib/content/read";
 import { quoteSegments } from "@/lib/bible/text-core";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { displayFace } from "@/lib/card-faces";
@@ -614,7 +614,7 @@ export default function DesignPage() {
           genre: canonGenre(b.osis),
           era: b.id ? cardBack(b.id).era : undefined,
         },
-        kind: g.label,
+        kind: GENRE_LABEL[canonGenre(b.osis)],
       })),
   );
   // The navs and the trail, from the pages that use them.

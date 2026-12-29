@@ -65,8 +65,13 @@ describe("lists of books", () => {
       .filter((f) => /\.tsx?$/.test(f) && !/\.test\.tsx?$/.test(f))
       .filter((f) => /\bGENRE_LABEL\b/.test(readFileSync(join(src, f), "utf8")))
       .sort();
-    // the genre's words are for what a book's own page says of it (openBook)
-    expect(uses).toEqual(["lib/content/read.ts", "lib/content/shelf.ts"]);
+    // the genre's words are for what a book's own page says of it (openBook),
+    // and for naming each cover's framing on the design page
+    expect(uses).toEqual([
+      "app/tfl/design-system/page.dev.tsx",
+      "lib/content/read.ts",
+      "lib/content/shelf.ts",
+    ]);
     for (const f of [
       "app/(site)/journey/journey-view.tsx",
       "components/progress/deck-shelf.tsx",
