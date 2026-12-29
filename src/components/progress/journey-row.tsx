@@ -925,9 +925,9 @@ export function DeckCard({
   has: number;
   all: number;
   /**
-   * Once every card is collected (Rob, 2026-12-12): gold when every card's
-   * questions were answered, the open diamond ("stamp") with even one
-   * Explorer card in it.
+   * Once every card is collected, how far it has climbed
+   * (lib/progress/deck-awards.ts): the open diamond ("stamp"), then bronze,
+   * silver and gold as its questions are answered right.
    */
   won?: BookWon;
   /** Draw its bar in, for a celebration. */
@@ -958,9 +958,10 @@ export function DeckCard({
             share={has / all}
             won={done ? won : undefined}
             pop={pop}
-            /* dark under the foil, to read over the painting */
+            /* dark under the foil, to read over the painting; darker once
+               won, as the finer line is lost on Ink's pale scrim */
             track="#1d1510b3"
-            ring="#1d151066"
+            ring={done ? "#1d1510b3" : "#1d151066"}
           />
         </span>
       )}

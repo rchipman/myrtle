@@ -77,7 +77,8 @@ export type Recipe = {
    * book. Keep them off the books `cards` collects, or those answers move them on.
    */
   misses?: Record<string, Amount>;
-  /** Cards taken as an Explorer without their questions, by book. */
+  /** Cards taken as an Explorer without their questions, by book.
+   * "old-testament" or "new-testament" is each of its books. */
   takes?: Record<string, Amount>;
   /** Chapter quizzes taken, from chapter 1, by book: every question
    * answered, the first missed on every second chapter, so passed and
@@ -236,8 +237,9 @@ export function buildRecipe(
       for (const q of c.questions)
         answer({ quiz: c.quiz, q, book: id, idea: c.idea, correct: true });
   for (const [id, n] of Object.entries(recipe.takes ?? {}))
-    for (const c of firstN(book(id).cards ?? [], n))
-      events.push((t) => s.takes.push({ idea: c.idea, ...t }));
+    for (const b of booksIn(id))
+      for (const c of firstN(book(b).cards ?? [], n))
+        events.push((t) => s.takes.push({ idea: c.idea, ...t }));
   for (const [id, n] of Object.entries(recipe.chapterQuizzes ?? {}))
     for (const [i, c] of firstN(book(id).chapters ?? [], n).entries())
       for (const [k, q] of c.questions.entries())

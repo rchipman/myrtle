@@ -32,6 +32,7 @@ import {
   journeyBibleAwards,
 } from "@/lib/progress/bible-awards";
 import { arcAwards, biblePanel } from "@/components/progress/bible-panel";
+import { deckAwards } from "@/lib/progress/deck-awards";
 import { deckSets } from "@/lib/progress/deck-sets";
 import { ARCS } from "@/components/passport/arcs";
 import { startOf } from "@/components/passport/flip-passport";
@@ -179,6 +180,76 @@ describe("review presets", () => {
     ]);
     // every deck is out, so every set can be completed
     expect(sets.flatMap((s) => s.decks).every((d) => d.cards)).toBe(true);
+  });
+
+  it("raise a deck, and a testament's decks, as they say", () => {
+    const decks = (name: string) => {
+      const sum = journeySummary(
+        build(name),
+        content.catalog,
+        content.stations!,
+        content.awards!,
+        localDay(NOW),
+      );
+      const sets = deckSets(content.catalog, sum.cards);
+      return {
+        genesis: sum.deckLevels.get("genesis"),
+        awards: deckAwards(sets, sum.deckLevels).map((a) => a.level),
+        sets: sets.filter((s) => s.earned).length,
+      };
+    };
+    const none = [null, null, null];
+    expect(decks("new-testament-read")).toEqual({ awards: none, sets: 0 });
+    expect(decks("genesis-deck-bronze")).toEqual({
+      genesis: "bronze",
+      awards: none,
+      sets: 0,
+    });
+    expect(decks("genesis-deck").genesis).toBe("gold");
+    expect(decks("explorer-deck").genesis).toBe("stamp");
+    expect(decks("new-testament-decks")).toEqual({
+      awards: ["stamp", null, null],
+      sets: 3,
+    });
+  });
+
+  it("celebrate a finished deck at its own level, and again only at gold", () => {
+    const lift = (
+      name: string,
+      forget: (key: string) => boolean,
+      also: Record<string, number> = {},
+    ) => {
+      const s = build(name);
+      const sum = journeySummary(
+        s,
+        content.catalog,
+        content.stations!,
+        content.awards!,
+        localDay(NOW),
+      );
+      const seen = Object.fromEntries(
+        Object.entries(reachedSeen(s, content, NOW)).filter(
+          ([k]) => !forget(k),
+        ),
+      );
+      const j = { progress: s, today: localDay(NOW), ...sum } as Journey;
+      return nextLift(j, content, { ...seen, ...also });
+    };
+    const deck = (k: string) => k.startsWith("deck:genesis");
+    expect(lift("genesis-deck-bronze", deck)).toMatchObject({
+      kind: "deck",
+      won: "bronze",
+      keys: ["deck:genesis:open"],
+    });
+    expect(lift("genesis-deck-bronze", () => false)).toBeNull();
+    // seen when it was complete, and now gold
+    expect(
+      lift("genesis-deck", deck, { "deck:genesis:open": NOW }),
+    ).toMatchObject({
+      kind: "deck",
+      won: "gold",
+      keys: ["deck:genesis", "deck:genesis:open"],
+    });
   });
 
   it("land with nothing left to celebrate, unless they ask for it", () => {

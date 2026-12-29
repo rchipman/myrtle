@@ -43,6 +43,7 @@ import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, type Day } from "@/lib/progress/dates";
+import { deckAwards, deckAwardsEarned } from "@/lib/progress/deck-awards";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import type { CardBackView } from "@/lib/content/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -371,12 +372,13 @@ function Hub({
               : `${due} questions are ready`,
         }
       : undefined;
-  // as many as the awards page shows: the Bible's, the deck sets and the habits'
+  // as many as the awards page shows: the Bible's, the decks' and the habits'
   const bible = biblePanel(j, paths);
   const sets = deckSets(data.catalog, j.cards);
   const awardsEarned =
     bible.earned +
     deckSetsEarned(sets) +
+    deckAwardsEarned(deckAwards(sets, j.deckLevels)) +
     usageEarned(usageCounts(j.progress, j.facts.longestStreak));
   const ideasDone = j.books.filter((b) => b.complete).length;
   const levelUpDue = useLevelUpDue(j.xp.total);
@@ -758,7 +760,12 @@ function Cards({
         </span>
       </p>
       <div className="mt-8">
-        <DeckShelf faces={faces} backs={backs} standing={standing} />
+        <DeckShelf
+          faces={faces}
+          backs={backs}
+          standing={standing}
+          levels={j.deckLevels}
+        />
       </div>
     </section>
   );
@@ -874,8 +881,8 @@ const isBookmark = (a: Award) =>
   a.rule.type === "bible-book" || a.rule.type === "bible-arc";
 
 /**
- * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the deck
- * sets (deck-sets-by-section), then the habits (UsageAwards). A single book's, path's or deck's award shows on it instead.
+ * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the
+ * decks' (deck-sets-by-section, deck-awards), then the habits (UsageAwards). A single book's, path's or deck's award shows on it instead.
  */
 function Awards({
   j,
@@ -888,6 +895,7 @@ function Awards({
   paths: PathInfo[];
   backs: Record<string, CardBackView>;
 }) {
+  const sets = deckSets(data.catalog, j.cards);
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-(--space-7)">
       <section aria-labelledby="bible-awards">
@@ -902,7 +910,11 @@ function Awards({
       <section aria-labelledby="deck-awards">
         <RuledHeading id="deck-awards">Decks</RuledHeading>
         <div className="mt-6">
-          <DeckSets sets={deckSets(data.catalog, j.cards)} backs={backs} />
+          <DeckSets
+            sets={sets}
+            awards={deckAwards(sets, j.deckLevels)}
+            backs={backs}
+          />
         </div>
       </section>
       <section aria-labelledby="habits">

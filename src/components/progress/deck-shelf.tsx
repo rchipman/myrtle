@@ -11,7 +11,7 @@ import { ERAS } from "@/lib/story";
 import { FixedFace } from "./card-face";
 import { DeckCard } from "./deck-card";
 import { DeckCard as DeckCover } from "./journey-row";
-import { deckWon } from "./won";
+import type { DeckLevel, DeckLevels } from "@/lib/progress/deck-awards";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 
 export type Standing = {
@@ -35,18 +35,17 @@ const STACK = 150;
 function Stack({
   deck,
   got,
-  explorer = 0,
+  won,
   onOpen,
 }: {
   deck: Deck;
   got: number;
-  /** How many of those are Explorer cards. */
-  explorer?: number;
+  /** How far it has climbed, once every card is in. */
+  won?: DeckLevel;
   onOpen: () => void;
 }) {
   const none = got === 0;
   const total = deck.faces.length;
-  const won = deckWon(got, total, explorer);
   return (
     <li>
       <button
@@ -74,8 +73,8 @@ function Stack({
           {/* solid behind, so a faded deck isn't see-through */}
           <span className="relative block rounded-md bg-surface-raised">
             {deck.back && won ? (
-              /* a full deck wears its award, as on the hub's row: the gold
-                 bar with its diamonds, and the sheen (Rob, 2026-12-12) */
+              /* a full deck wears its award, as on the hub's row: its bar
+                 and diamonds, and in gold the sheen (Rob, 2026-12-12) */
               <DeckCover
                 back={deck.back}
                 has={got}
@@ -338,10 +337,12 @@ export function DeckShelf({
   faces,
   backs,
   standing,
+  levels,
 }: {
   faces: CardFaceDisplay[];
   backs: Record<string, CardBackView>;
   standing: Map<string, Standing>;
+  levels: DeckLevels;
 }) {
   const [open, setOpen] = useState<string | null>(null);
   const decks: Deck[] = [];
@@ -363,8 +364,6 @@ export function DeckShelf({
   ] as const;
   const shown = decks.find((d) => d.id === open);
   const gotIn = (d: Deck) => d.faces.filter((f) => standing.has(f.idea)).length;
-  const explorerIn = (d: Deck) =>
-    d.faces.filter((f) => standing.get(f.idea)?.explorer).length;
   const started = decks.filter((d) => gotIn(d) > 0).length;
   // Only the decks begun, unless asked or none are (Rob, 2026-12-11).
   const [all, setAll] = useState(false);
@@ -414,7 +413,7 @@ export function DeckShelf({
                     key={d.id}
                     deck={d}
                     got={gotIn(d)}
-                    explorer={explorerIn(d)}
+                    won={levels.get(d.id)}
                     onOpen={() => setOpen(d.id)}
                   />
                 ))}

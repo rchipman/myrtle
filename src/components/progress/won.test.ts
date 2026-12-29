@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { EMPTY_PROGRESS, type ProgressState } from "@/lib/progress/model";
-import { bookWon, deckWon, passportWon } from "./won";
+import { bookWon, passportWon } from "./won";
 
 const AT = Date.UTC(2026, 11, 13);
 const explorer: ProgressState = EMPTY_PROGRESS;
@@ -32,21 +32,6 @@ describe("a book's mark", () => {
       expect(bookWon(scholar, stamped, "ruth", { tier })).toBe(tier);
     },
   );
-});
-
-describe("a deck's mark", () => {
-  it("is gold when every card is answered", () => {
-    expect(deckWon(10, 10)).toBe("gold");
-  });
-  it("is the open diamond while any card is an Explorer card", () => {
-    expect(deckWon(10, 10, 1)).toBe("stamp");
-    expect(deckWon(10, 10, 10)).toBe("stamp");
-  });
-  it("is nothing until every card is in", () => {
-    expect(deckWon(9, 10)).toBeUndefined();
-    expect(deckWon(9, 10, 3)).toBeUndefined();
-    expect(deckWon(0, 0)).toBeUndefined();
-  });
 });
 
 describe("a passport's mark", () => {

@@ -26,7 +26,7 @@ export type Lift =
       from: BookWon | null;
       to: BookWon;
     }
-  | { kind: "deck"; keys: string[]; book: string }
+  | { kind: "deck"; keys: string[]; book: string; won: BookWon }
   | { kind: "passport"; keys: string[]; path: string };
 
 /** The next big celebration due, if any; its keys are marked seen once it closes. */
@@ -83,21 +83,20 @@ export function nextLift(
       };
     }
 
-  // a deck whose last card was just collected: gold when every card is
-  // answered, the open diamond while any is an Explorer card ("deck:x:open"),
-  // and gold again later once those are answered
+  // a deck whose last card was just collected, at the level it stands at
+  // ("deck:x:open"), and again later once it reaches gold ("deck:x")
   for (const b of data.catalog.books) {
-    const all = b.cards?.length ?? 0;
-    if (!all || `deck:${b.id}` in seen) continue;
+    const won = j.deckLevels.get(b.id);
+    if (!won || `deck:${b.id}` in seen) continue;
     const mine = j.cards.filter((c) => c.book === b.id);
-    if (mine.length < all) continue;
     const fresh = mine.filter((c) => !(`card:${c.idea}` in seen));
     const open = `deck:${b.id}:open`;
-    const gold = !mine.some((c) => c.explorer);
+    const gold = won === "gold";
     if (gold ? fresh.length > 0 || open in seen : !(open in seen))
       return {
         kind: "deck",
         book: b.id,
+        won,
         keys: [
           ...(gold ? [`deck:${b.id}`] : []),
           open,

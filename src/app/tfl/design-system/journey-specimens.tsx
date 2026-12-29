@@ -29,7 +29,8 @@ import { SECTIONS } from "@/lib/bible/sections";
 import { deckSets } from "@/lib/progress/deck-sets";
 import { panelOf } from "@/components/progress/bible-panel";
 import { bibleAwards, sectionAwards } from "@/lib/progress/bible-awards";
-import type { Tier } from "@/lib/tiers";
+import { TIERS, type Tier } from "@/lib/tiers";
+import { deckAwards, type DeckLevel } from "@/lib/progress/deck-awards";
 import { USAGE_AWARDS } from "@/components/progress/usage-awards";
 import {
   BookCover,
@@ -216,11 +217,12 @@ export function DeckSpecimen({
             : { strength: i % 4, practice: i === 1 },
         ]),
     );
-  const shelf = (n: number, explorer?: boolean) => (
+  const shelf = (n: number, won?: DeckLevel) => (
     <DeckShelf
       faces={faces}
       backs={{ [back.book]: back }}
-      standing={standing(n, explorer)}
+      standing={standing(n, won === "stamp")}
+      levels={new Map(won && [[back.book, won]])}
     />
   );
   return (
@@ -237,9 +239,13 @@ export function DeckSpecimen({
         {
           id: "explorer",
           label: "All, Explorer",
-          node: shelf(faces.length, true),
+          node: shelf(faces.length, "stamp"),
         },
-        { id: "all", label: "All, tested", node: shelf(faces.length) },
+        ...TIERS.map((t) => ({
+          id: t,
+          label: `All, ${t}`,
+          node: shelf(faces.length, t),
+        })),
       ]}
     />
   );
@@ -285,6 +291,14 @@ const setsWith = (complete: readonly string[]) =>
       [1, 2, 3, 4, 5].map((n) => ({ idea: `${b}-${n}` })),
     ),
   );
+/** The Decks panel with these books' decks complete, at this level. */
+const decksWith = (complete: readonly string[], level: DeckLevel = "stamp") => {
+  const sets = setsWith(complete);
+  return {
+    sets,
+    awards: deckAwards(sets, new Map(complete.map((b) => [b, level]))),
+  };
+};
 const WISDOM = SECTIONS.find((s) => s.name === "Wisdom")!.books.map(bookSlug);
 
 /** The marks a reader earns: book stamps and seals, path stamps and seals, and the usage badges. */
@@ -355,23 +369,39 @@ export function AwardSpecimen({
           {
             id: "none",
             label: "Not yet",
-            node: <DeckSets sets={setsWith([])} backs={backs} />,
+            node: <DeckSets {...decksWith([])} backs={backs} />,
           },
           {
             id: "some",
             label: "One complete",
             node: (
               <DeckSets
-                sets={setsWith(["genesis", "exodus", "leviticus", ...WISDOM])}
+                {...decksWith(["genesis", "exodus", "leviticus", ...WISDOM])}
                 backs={backs}
               />
             ),
           },
           {
             id: "all",
-            label: "Every set",
+            label: "Every deck gold",
             node: (
-              <DeckSets sets={setsWith(BOOKS.map(bookSlug))} backs={backs} />
+              <DeckSets
+                {...decksWith(BOOKS.map(bookSlug), "gold")}
+                backs={backs}
+              />
+            ),
+          },
+          {
+            id: "nt",
+            label: "New Testament bronze",
+            node: (
+              <DeckSets
+                {...decksWith(
+                  BOOKS.filter((b) => b.testament === "NT").map(bookSlug),
+                  "bronze",
+                )}
+                backs={backs}
+              />
             ),
           },
         ]}
@@ -659,6 +689,7 @@ function DeckPlay({
         <DeckCelebration
           back={back}
           cards={faces.map((face) => ({ face, explorer }))}
+          won={explorer ? "stamp" : "gold"}
           caption={{
             title: `The ${back.name} deck, complete`,
             line: "Every card collected.",

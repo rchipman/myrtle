@@ -1,6 +1,7 @@
 /**
  * What each collection has won, the one rule for every place that shows it
- * (Rob, 2026-12-12): the hub's row, the shelves and the celebrations.
+ * (Rob, 2026-12-12): the hub's row, the shelves and the celebrations. A
+ * deck's is its level (lib/progress/deck-awards.ts).
  */
 import type { Award } from "@/lib/content/schema";
 import type { BookmarkTier, BookTestStanding } from "@/lib/progress/chapters";
@@ -25,18 +26,6 @@ export function bookWon(
   if (!stamped) return undefined;
   return readerMode(state) === "scholar" && test?.tier ? test.tier : "stamp";
 }
-
-/**
- * A deck: every card collected (Rob, 2026-12-12). Every card answered makes
- * it gold; even one Explorer card in it, taken without its questions, leaves
- * the open diamond until those are answered.
- */
-export const deckWon = (
-  has: number,
-  all: number,
-  explorer = 0,
-): BookWon | undefined =>
-  all > 0 && has >= all ? (explorer > 0 ? "stamp" : "gold") : undefined;
 
 /**
  * A passport: the stamp once every step is stamped; a Scholar who has passed

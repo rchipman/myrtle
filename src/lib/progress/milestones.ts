@@ -15,6 +15,7 @@
  *    Reading is never gated. A station once reached is never lost.
  *  - Passing a later card milestone ("cards:30") also covers earlier ones.
  */
+import { deckLevels } from "./deck-awards";
 import type { Station } from "@/lib/content/schema";
 import { daysBetween, type Day } from "./dates";
 import type { ProgressState } from "./model";
@@ -261,6 +262,8 @@ export function journeySummary<
     cards: cardStandings(state, catalog, today),
     cardsTotal: allCards(catalog).filter((c) => c.questions.length > 0).length,
     collectedCount: collected.length,
+    /** How far each finished deck has climbed, by book. */
+    deckLevels: deckLevels(state, catalog, collected),
     pending: pendingMilestones(state, catalog, stations),
     /** Milestone review ids passed at least once, in the order first passed. */
     passed: [

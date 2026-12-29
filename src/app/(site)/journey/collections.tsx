@@ -28,7 +28,7 @@ import { canonGenre } from "@/lib/content/read";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { useJourney } from "@/lib/progress/hooks";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
-import { bookWon, deckWon, passportWon } from "@/components/progress/won";
+import { bookWon, passportWon } from "@/components/progress/won";
 import { pathTestStanding } from "@/lib/progress/path-test";
 
 type Journey = NonNullable<ReturnType<typeof useJourney>>;
@@ -71,11 +71,9 @@ export function Collections({
     if (backs[f.book]) deckOf.set(f.book, [...(deckOf.get(f.book) ?? []), f]);
   const got = new Set(j.cards.map((c) => c.idea));
   const have = new Map<string, number>();
-  const explorerIn = new Map<string, number>();
   const lastCard = new Map<string, number>();
   for (const c of j.cards) {
     have.set(c.book, (have.get(c.book) ?? 0) + 1);
-    if (c.explorer) explorerIn.set(c.book, (explorerIn.get(c.book) ?? 0) + 1);
     lastCard.set(c.book, Math.max(lastCard.get(c.book) ?? 0, c.collectedAt));
   }
   const chaptersOf = (id: string) =>
@@ -127,11 +125,7 @@ export function Collections({
               back={backs[id]}
               has={have.get(id) ?? 0}
               all={deckOf.get(id)?.length ?? 0}
-              won={deckWon(
-                have.get(id) ?? 0,
-                deckOf.get(id)?.length ?? 0,
-                explorerIn.get(id) ?? 0,
-              )}
+              won={j.deckLevels.get(id)}
             />
           );
           const info = deckPop(id);

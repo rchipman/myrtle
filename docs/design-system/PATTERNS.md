@@ -154,7 +154,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/deck-button.tsx`: `DonutBadge`, `DeckButton`. The progress object's gilt donut; the little deck that opens its spread.
 - `progress/deck-card.tsx`: `DeckCard`. A key-idea card, the one card everywhere.
 - `progress/deck-celebration.tsx`: `DeckCelebration`. The celebration when a deck is complete.
-- `progress/deck-sets.tsx`: `DeckSets`. The Awards page's Decks panel: a set of decks for each section of the Bible, drawn as its cards fanned face down, never a stamp. Its rows share the Bible panel's classes (award-row.ts); its rule is `deckSets` (src/lib/progress/deck-sets.ts).
+- `progress/deck-sets.tsx`: `DeckSets`. The Awards page's Decks panel: each testament's decks by level (`deckAwards`, src/lib/progress/deck-awards.ts), a set of decks for each section of the Bible, and all 66 decks, drawn as cards fanned face down, never a stamp. Its rows share the Bible panel's classes (award-row.ts); its rule is `deckSets` (src/lib/progress/deck-sets.ts).
 - `progress/deck-shelf.tsx`: `Spread`, `DeckShelf`. A deck opened into a hand; a book's deck lying closed.
 - `progress/foil-sheen.tsx`: `FoilSheen`. A foil card's sheen on anything gilt.
 - `myrtle/print-page.tsx`: `PrintButton`, `PrintInParchment`. Prints this page in the light palette, its folds open (/groups, idea pages).

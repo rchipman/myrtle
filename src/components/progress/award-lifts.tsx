@@ -39,6 +39,15 @@ function award(name: string) {
   };
 }
 
+/** What a finished deck's level says (lib/progress/deck-awards.ts). */
+const DECK_LINE: Record<BookWon, string> = {
+  stamp:
+    "Every card in the deck. Answer 80% of its questions right to make it bronze.",
+  bronze: "At least 80% of its questions answered right. The deck is bronze.",
+  silver: "At least 90% of its questions answered right. The deck is silver.",
+  gold: "Every question answered right. The deck is gold.",
+};
+
 const SEAL_LINE: Record<BookmarkTier, string> = {
   bronze: "You passed the book test.",
   silver: "A better score on the book test.",
@@ -124,11 +133,10 @@ export function AwardLift({
         key={lift.keys.join()}
         back={back}
         cards={deck.map((face) => ({ face, explorer: taken.has(face.idea) }))}
+        won={lift.won}
         caption={{
           title: `Every ${back.name} card`,
-          line: taken.size
-            ? "Every card in the deck. Answer the Explorer cards' questions to make it gold."
-            : "Every card answered. The deck is gold.",
+          line: DECK_LINE[lift.won],
         }}
         onClose={done}
       />

@@ -35,6 +35,7 @@ export function pageName(path = "/") {
   if (p === "/journey") return "My Journey";
   if (p === "/journey/review") return "the review";
   if (p === "/journey/awards") return "Awards";
+  if (p === "/journey/cards") return "Cards";
   if (p === "/path") return "the path you're on";
   if (p === "/read") return "Read";
   if (p === "/atlas") return "the Atlas";

@@ -10,56 +10,178 @@ import {
   ROW,
   sectionNameLines,
 } from "@/components/progress/award-row";
-import type { Testament } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 import type { CardBackView } from "@/lib/content/card-back";
+import {
+  DECK_LEVELS,
+  deckAwardsEarned,
+  reached,
+  type DeckAward,
+  type DeckLevel,
+} from "@/lib/progress/deck-awards";
 import {
   deckSetsEarned,
   fanDecks,
   type DeckSet,
+  type SetDeck,
 } from "@/lib/progress/deck-sets";
-import { TESTAMENT_NAME } from "@/lib/progress/testament-test";
 import { PANEL_RAISED } from "@/lib/ui";
+import { TierLine } from "./tier-mark";
 
-const TESTAMENTS: readonly Testament[] = ["NT", "OT"];
+type LevelWords = {
+  name: string;
+  /** What it takes, for a testament's decks and for all 66. */
+  testament: string;
+  /** The same before it is earned, where the words would read as done. */
+  ahead?: string;
+  whole: string;
+  /** The same as the next thing to do, in the row's standing line. */
+  next: string;
+};
+
+const LEVEL: Record<DeckLevel, LevelWords> = {
+  stamp: {
+    name: "Every card",
+    testament: "All collected",
+    ahead: "Collect them all",
+    whole: "Both testaments",
+    next: "every card",
+  },
+  bronze: {
+    name: "Bronze",
+    testament: "80% answered right",
+    whole: "Bronze in both",
+    next: "80% answered right",
+  },
+  silver: {
+    name: "Silver",
+    testament: "90% answered right",
+    whole: "Silver in both",
+    next: "90% answered right",
+  },
+  gold: {
+    name: "Gold",
+    testament: "Every answer right",
+    whole: "Gold in both",
+    next: "every answer right",
+  },
+};
+
+/** "Bronze. Next: 90% answered right in every deck, 12 of 27 so far". */
+function standing({ level, next, decks }: DeckAward) {
+  return [
+    level ? `${LEVEL[level].name}.` : "Not earned yet.",
+    next
+      ? `Next: ${LEVEL[next.level].next} in every deck${next.there ? `, ${next.there} of ${decks} so far` : ""}`
+      : "Every level earned",
+  ].join(" ");
+}
 
 /**
- * The Awards page's Decks panel (deck-sets-by-section, mock A; Rob,
- * 2026-12-28): a set of decks for each section of the Bible, apart from the
- * reading awards. A set is drawn as its cards, fanned face down, never as a
- * stamp; the decks still to complete are faint. The New Testament comes first,
- * as in the Bible panel.
+ * The Awards page's Decks panel (deck-sets-by-section, mock A, and
+ * deck-awards; Rob, 2026-12-28), apart from the reading awards and laid out as
+ * the Bible panel is: each testament's decks by how far they have climbed,
+ * then a set of decks for each of its sections, and all 66 decks last.
+ * Everything is drawn as cards, fanned face down, never as a stamp; what is to
+ * come is faint. Only the levels wear diamonds: a set has no tiers.
  */
 export function DeckSets({
   sets,
+  awards,
   backs,
 }: {
   sets: readonly DeckSet[];
+  awards: readonly DeckAward[];
   backs: Record<string, CardBackView>;
 }) {
   return (
     <div className={cn(PANEL_RAISED, AWARD_PANEL)}>
       <p className="text-right font-ui text-sm text-ink-muted tabular-nums">
-        {deckSetsEarned(sets)} of {sets.length} sets complete
+        {deckSetsEarned(sets) + deckAwardsEarned(awards)} of{" "}
+        {sets.length + awards.length * DECK_LEVELS.length} earned
       </p>
-      <p className="mt-1 font-ui text-sm text-ink-muted">
-        A set is complete when you hold every card in every one of its decks.
+      <p className="mt-1 max-w-2xl font-ui text-sm text-ink-muted">
+        Collect every card in a deck, then answer its questions right to raise
+        it to bronze, silver and gold. A testament stands where its lowest deck
+        does.
       </p>
       <ul className="mt-2 divide-y divide-rule">
-        {TESTAMENTS.map((t) => (
-          <SetRow
-            key={t}
-            name={TESTAMENT_NAME[t]}
-            sets={sets.filter((s) => s.testament === t)}
-            backs={backs}
-          />
+        {awards.map((a) => (
+          <li key={a.id} className={ROW}>
+            <div>
+              <h3
+                className={
+                  a.id === "whole" ? "type-headline-m" : "type-headline-s"
+                }
+              >
+                {a.name}
+              </h3>
+              <p className="font-ui text-xs text-ink-muted tabular-nums">
+                {a.decks} decks, {a.cards} cards
+              </p>
+              <p className="mt-1 font-ui text-xs text-ink-muted tabular-nums">
+                {standing(a)}
+              </p>
+            </div>
+            <ul
+              // so the keyboard can reach a row that swipes, in Safari too
+              tabIndex={0}
+              aria-label={`${a.name}, four deck awards`}
+              className={cn(AWARDS, "grid-cols-4")}
+            >
+              {DECK_LEVELS.map((l) => (
+                <LevelItem key={l} award={a} level={l} backs={backs} />
+              ))}
+            </ul>
+            {a.id !== "whole" && (
+              <Sets
+                name={a.name}
+                sets={sets.filter((s) => s.testament === a.id)}
+                backs={backs}
+              />
+            )}
+          </li>
         ))}
       </ul>
     </div>
   );
 }
 
-function SetRow({
+function LevelItem({
+  award,
+  level,
+  backs,
+}: {
+  award: DeckAward;
+  level: DeckLevel;
+  backs: Record<string, CardBackView>;
+}) {
+  const has = reached(award, level);
+  const words = LEVEL[level];
+  const whole = award.id === "whole";
+  return (
+    <li className={AWARD}>
+      <Fan
+        label={`${award.name} decks, ${words.name.toLowerCase()}${has ? "" : ", not yet"}`}
+        decks={award.fan.map((book) => ({ book, complete: has }))}
+        backs={backs}
+        width={whole ? 92 : CARD}
+        // a narrow panel's fans are all one size, or the larger ones touch
+        className={whole ? "@max-5xl:scale-[0.825]" : undefined}
+      />
+      <TierLine won={level} earned={has} />
+      <span className={cn(AWARD_NAME, !has && "text-ink-muted")}>
+        {words.name}
+      </span>
+      <span className="font-ui text-xs text-ink-muted">
+        {whole ? words.whole : (!has && words.ahead) || words.testament}
+      </span>
+    </li>
+  );
+}
+
+/** A testament's sets, under its levels: the same two columns. */
+function Sets({
   name,
   sets,
   backs,
@@ -68,33 +190,34 @@ function SetRow({
   sets: readonly DeckSet[];
   backs: Record<string, CardBackView>;
 }) {
-  const done = sets.filter((s) => s.earned);
-  const decks = sets.reduce((n, s) => n + s.decks.length, 0);
-  const cards = sets.reduce((n, s) => n + s.cards, 0);
   return (
-    <li className={ROW}>
-      <div>
-        <h3 className="type-headline-s">{name}</h3>
-        <p className="font-ui text-xs text-ink-muted tabular-nums">
-          {sets.length} sets, {decks} decks, {cards} cards
+    <>
+      <div className="mt-(--space-3)">
+        <h4 className="font-ui text-sm font-medium">Its sets</h4>
+        <p className="font-ui text-xs text-ink-muted">
+          Complete when you hold every card in every one of a set&apos;s decks
         </p>
-        {done.length > 0 && (
-          <p className="mt-1 font-ui text-xs text-ink-muted tabular-nums">
-            {done.length === 1
-              ? `${done[0].name} is complete`
-              : `${done.length} sets are complete`}
-          </p>
-        )}
       </div>
       <ul
-        // so the keyboard can reach a row that swipes, in Safari too
         tabIndex={0}
         aria-label={`${name}, deck sets`}
-        className={cn(AWARDS, sets.length > 3 ? "grid-cols-6" : "grid-cols-3")}
+        className={cn(
+          AWARDS,
+          "@5xl:mt-(--space-3)",
+          sets.length > 3 ? "grid-cols-6" : "grid-cols-3",
+        )}
       >
         {sets.map((s) => (
           <li key={s.id} className={AWARD}>
-            <Fan set={s} backs={backs} />
+            <Fan
+              label={
+                s.earned
+                  ? `${s.name}, set complete`
+                  : `${s.name}, ${s.complete || "no"} ${s.complete === 1 ? "deck" : "decks"} complete`
+              }
+              decks={fanDecks(s)}
+              backs={backs}
+            />
             <span
               className={cn(
                 AWARD_NAME,
@@ -121,26 +244,33 @@ function SetRow({
           </li>
         ))}
       </ul>
-    </li>
+    </>
   );
 }
 
 const CARD = 76;
 /** The paintings are landscape, cropped to a standing card: fetched wide
  * enough for the card's height, or they blur. */
-const SIZES = `${Math.round(CARD * 2.2)}px`;
+const sizesFor = (width: number) => `${Math.round(width * 2.2)}px`;
 /** Each card's lean, the front one first. */
 const LEAN = [0, -6, 6, -12, 12];
 
-/** A set's cards, fanned: one book's back in front, four more behind. */
+/** Cards fanned: one book's back in front, up to four more behind. */
 function Fan({
-  set,
+  label,
+  decks,
   backs,
+  width = CARD,
+  className,
 }: {
-  set: DeckSet;
+  label: string;
+  /** The front one first; one not complete is faint. */
+  decks: readonly Pick<SetDeck, "book" | "complete">[];
   backs: Record<string, CardBackView>;
+  width?: number;
+  className?: string;
 }) {
-  const cards = fanDecks(set).map((deck, i): ReactNode => {
+  const cards = decks.map((deck, i): ReactNode => {
     const back = backs[deck.book];
     return (
       <span
@@ -153,8 +283,8 @@ function Fan({
           {back && i === 0 ? (
             <CardBack
               back={back}
-              width={CARD}
-              sizes={SIZES}
+              width={width}
+              sizes={sizesFor(width)}
               scrim={false}
               className="rounded-none border-0 shadow-none"
             />
@@ -165,7 +295,7 @@ function Fan({
                 src={back.painting.src}
                 alt=""
                 fill
-                sizes={SIZES}
+                sizes={sizesFor(width)}
                 className="object-cover"
               />
             )
@@ -178,13 +308,12 @@ function Fan({
   return (
     <span
       role="img"
-      aria-label={
-        set.earned
-          ? `${set.name}, set complete`
-          : `${set.name}, ${set.complete || "no"} ${set.complete === 1 ? "deck" : "decks"} complete`
-      }
-      className="relative mx-auto mt-3.5 mb-3 block aspect-[5/7]"
-      style={{ width: CARD }}
+      aria-label={label}
+      className={cn(
+        "relative mx-auto mt-3.5 mb-3 block aspect-[5/7]",
+        className,
+      )}
+      style={{ width }}
     >
       {cards.reverse()}
     </span>

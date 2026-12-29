@@ -8,6 +8,7 @@ import { FixedFace } from "./card-face";
 import { CardMark, DeckCard, DIAMOND_KEYFRAMES } from "./journey-row";
 import { cardFlick, cardRiffle, cardTap } from "./card-sound";
 import { LiftShell } from "./lift-shell";
+import type { BookWon } from "./tier-mark";
 
 /** A card at the middle of the hand, at its own size in the stage, as the deck modal's. */
 const CW = 300;
@@ -31,12 +32,12 @@ function stepsFor(n: number) {
  * The celebration when a deck is complete (Rob, 2026-12-12): it lifts off
  * the page and opens into a hand, each card turns face up in turn, the hand
  * turns back over and gathers into the deck, and the mark is drawn on its
- * bar: gold when every card's questions were answered, the open diamond
- * when even one is an Explorer card.
+ * bar at the level the deck stands at (lib/progress/deck-awards.ts).
  */
 export function DeckCelebration({
   back,
   cards,
+  won,
   caption,
   onClose,
   origin,
@@ -45,13 +46,13 @@ export function DeckCelebration({
   back: CardBackView;
   /** Every card in the deck, in order; `explorer` when taken without its questions. */
   cards: { face: CardFaceDisplay; explorer?: boolean }[];
+  won: BookWon;
   caption: { title: string; line: string };
   onClose: () => void;
   origin?: HTMLElement | null;
   tilt?: number;
 }) {
   const n = cards.length;
-  const won = cards.some((c) => c.explorer) ? "stamp" : "gold";
   const [reduce] = useState(
     () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
