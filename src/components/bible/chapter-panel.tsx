@@ -1,3 +1,4 @@
+import { ideaHref } from "@/lib/idea-href";
 import { MapPin } from "lucide-react";
 import { GodMark } from "@/components/myrtle/god-mark";
 import Link from "@/components/myrtle/link";
@@ -428,13 +429,13 @@ export function ChapterPanel({
   cards?: { ideas: PassageCard[]; catalog?: CatalogBook };
 }) {
   const own = new Set(
-    cards?.ideas.map((i) => `/read/${links.bookId}/${i.idea}`) ?? [],
+    cards?.ideas.map((i) => ideaHref(links.bookId!, i.idea)) ?? [],
   );
   const here: KeyIdeaHere[] =
     cards?.ideas.map((i) => ({
       ...i,
       verses: links.ideas.find(
-        (l) => l.href === `/read/${links.bookId}/${i.idea}`,
+        (l) => l.href === ideaHref(links.bookId!, i.idea),
       )?.verses,
     })) ?? [];
   const myrtle = [

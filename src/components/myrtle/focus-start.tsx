@@ -1,4 +1,5 @@
 "use client";
+import { ideaHref } from "@/lib/idea-href";
 import Link from "@/components/myrtle/link";
 import { ArrowRight } from "lucide-react";
 import { useProgress } from "@/lib/progress/hooks";
@@ -34,7 +35,7 @@ export function FocusStart({
 
   return (
     <Link
-      href={`/read/${book}/open/${target.id}`}
+      href={ideaHref(book, target.id)}
       // min-w-0: a flex item will not shrink below its text without it, so a
       // long first idea pushed the button past a phone's edge.
       className={`${buttonClass()} max-w-full min-w-0`}

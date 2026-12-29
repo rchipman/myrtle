@@ -13,6 +13,7 @@
  * first and then its questions (docs/plans/card-collection.md). "Offer a
  * card…" in the panel turns this off.
  */
+import { ideaHref } from "@/lib/idea-href";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { useRouter } from "@/components/myrtle/nav-skeleton";
 import { BookOpenCheck, Headphones } from "lucide-react";
@@ -249,7 +250,7 @@ export function ChapterFinish({
                   {finish.offer.map((c) => (
                     <ButtonLink
                       key={c.idea}
-                      href={`/read/${book}/open/${c.idea}`}
+                      href={ideaHref(book, c.idea)}
                       onClick={() => setFinish(null)}
                     >
                       {finish.offer.length === 1

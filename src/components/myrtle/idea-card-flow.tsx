@@ -1,4 +1,5 @@
 "use client";
+import { ideaHref } from "@/lib/idea-href";
 import Link from "@/components/myrtle/link";
 import { useRouter } from "./nav-skeleton";
 import { useCameFrom } from "@/components/shell/came-from";
@@ -508,7 +509,7 @@ export function IdeaCardFlow({
         <CardPagesContext value={{ go, sources: sourcesPage }}>
           <ReturnFrame
             page={
-              `/read/${book}/open/${idea}` +
+              ideaHref(book, idea) +
               (isPage && step > 0 ? `#${pages[step - 1].id}` : "")
             }
             title={title}

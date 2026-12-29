@@ -5,6 +5,7 @@
  * by type of thing ... like a index"). Read from the content files when the
  * page renders, like the matrix.
  */
+import { ideaHref } from "@/lib/idea-href";
 import { bibleHref } from "@/lib/bible/bible-href";
 import "server-only";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -101,7 +102,7 @@ export function statusIndex(): IndexItem[] {
         type: "idea",
         title: i.title ?? i.id,
         sub: b.name,
-        href: `/read/${slug}/${i.id}`,
+        href: ideaHref(slug, i.id),
         books: [b.osis],
         has: [
           quizzes.has(i.id) && "quiz",

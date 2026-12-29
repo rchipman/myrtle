@@ -4,6 +4,7 @@
  * content loader; `cardFaces()` in lib/content/site-content builds them for
  * every visible idea.
  */
+import { ideaHref } from "@/lib/idea-href";
 import { formatRef, isValidRef } from "@/lib/bible/reference";
 import type { QuizView } from "@/components/progress/quiz";
 import type { KeyIdea, Quote, Translation } from "@/lib/content/schema";
@@ -68,7 +69,7 @@ export function buildCardFace({
       ...(segments && { segments }),
     },
     translation: quote.translation,
-    href: `/read/${book.id}/${idea.id}`,
+    href: ideaHref(book.id, idea.id),
     questions: quiz.questions.map((q) => ({ ...q, quiz: quiz.id })),
     ...(image ? { image } : {}),
   };

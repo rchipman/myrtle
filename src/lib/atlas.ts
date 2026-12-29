@@ -4,6 +4,7 @@
  * with its era on the story ribbon (the Atlas's timeline). Server
  * only; the page hands it to the map.
  */
+import { ideaHref } from "@/lib/idea-href";
 import "server-only";
 import { glossaryKey } from "./glossary";
 import { hasSheet, hoverFacts } from "./content/one-sheet-view";
@@ -111,7 +112,7 @@ export function atlasPlaces(): AtlasPlace[] {
       appears: ideas
         .filter(({ idea }) => idea.tags.places.includes(p.id))
         .map(({ book, idea }) => ({
-          href: `/read/${book.id}/${idea.id}`,
+          href: ideaHref(book.id, idea.id),
           title: idea.title,
           book: book.title,
           // the arc's era where it has one (Genesis), else the book's

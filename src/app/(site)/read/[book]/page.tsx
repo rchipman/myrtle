@@ -1,3 +1,4 @@
+import { ideaHref, ideaPageHref } from "@/lib/idea-href";
 import type { Metadata } from "next";
 import { bookDescription, bookTitle, breadcrumbs, canonical } from "@/lib/seo";
 import { shareCard } from "@/lib/share";
@@ -36,7 +37,14 @@ import { Flower } from "@/components/myrtle/brand";
 import { FocusStart } from "@/components/myrtle/focus-start";
 import { Portrait } from "@/components/myrtle/portrait";
 import { RoundPic } from "@/components/myrtle/round-pic";
-import { BookProgressLine, IdeaStatus } from "@/components/progress/reading";
+import { BookProgressLine } from "@/components/progress/reading";
+import {
+  FinishedIdeas,
+  FinishedTick,
+  FinishedWord,
+  IdeaStatus,
+  OnePageLink,
+} from "@/components/progress/finished-ideas";
 import { BOOK_BY_OSIS } from "@/lib/bible/books";
 import { getPortrait } from "@/lib/art";
 import { bookArt } from "@/lib/book-art";
@@ -136,7 +144,7 @@ export default async function BookOverviewPage({
   };
   const catalog = journeyCatalog().books.find((b) => b.id === book.id);
   const chapters = BOOK_BY_OSIS.get(book.osis)?.chapters ?? 0;
-  const ideaHref = (id: string) => `/read/${book.id}/${id}`;
+  const deck = (id: string) => ideaHref(book.id, id);
   const img = book.hero?.image;
   let n = 0;
   const divesIn = diveFinder();
@@ -248,7 +256,7 @@ export default async function BookOverviewPage({
                 ideas: p.stories.map((s) => ({
                   id: s.id,
                   title: s.title,
-                  href: `/read/${book.id}/${s.id}`,
+                  href: deck(s.id),
                 })),
               }))}
             />
@@ -385,68 +393,81 @@ export default async function BookOverviewPage({
           >
             <SectionHeading id="stories-title" title="How it unfolds" />
             <p className="mt-(--space-2) max-w-prose font-read text-read--1 leading-read text-ink-muted">
-              Each story is one key idea. Open one to see what it holds, then
-              read it in focus.
+              Each story is one key idea. Open one to read it in focus. When you
+              finish it, you can read it again on one page.
             </p>
-            <div className="mt-(--space-5) space-y-(--space-6)">
-              {book.parts.map((part, p) => (
-                <div
-                  key={part.id}
-                  id={`arc-${part.id}`}
-                  className="scroll-mt-28"
-                >
-                  <p className={KICKER}>
-                    Part {p + 1} · {part.range}
-                  </p>
-                  <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium">
-                    {part.title}
-                  </h3>
-                  <ol className="mt-(--space-4) space-y-(--space-4)">
-                    {part.stories.map((s) => {
-                      const pic = pictureOf(s.id);
-                      return (
-                        <li
-                          key={s.id}
-                          id={`idea-${s.id}`}
-                          className="relative flex scroll-mt-28 gap-(--space-4) not-last:before:absolute not-last:before:top-12 not-last:before:-bottom-(--space-4) not-last:before:left-[23px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
-                        >
-                          <RoundPic
-                            src={pic?.src}
-                            focus={pic?.focus}
-                            n={++n}
-                            size={48}
-                          />
-                          <div className="min-w-0 pt-0.5">
-                            <p className="type-ui-caption text-ink-muted tabular-nums">
-                              {s.passage}
-                            </p>
-                            <h4 className="font-read text-read-0 leading-read-tight font-medium text-balance">
-                              <Link
-                                href={ideaHref(s.id)}
-                                className="hover:underline hover:decoration-rule-strong hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
-                              >
-                                {s.title}
-                              </Link>
-                            </h4>
-                            {summary.get(s.id) && (
-                              <p className="mt-1 font-read text-read--1 leading-snug text-ink-muted">
-                                {summary.get(s.id)}
-                              </p>
-                            )}
-                            <IdeaStatus idea={s.id} quiz={quizFor(s.id)} />
-                          </div>
-                        </li>
-                      );
-                    })}
-                  </ol>
-                  {divesIn(part.stories.map((s) => `${book.id}/${s.id}`)).map(
-                    (d) => (
-                      <GoDeeper key={d.dive.id} {...d} />
-                    ),
-                  )}
-                </div>
-              ))}
-            </div>
+            <FinishedIdeas book={catalog}>
+              <div className="mt-(--space-5) space-y-(--space-6)">
+                {book.parts.map((part, p) => (
+                  <div
+                    key={part.id}
+                    id={`arc-${part.id}`}
+                    className="scroll-mt-28"
+                  >
+                    <p className={KICKER}>
+                      Part {p + 1} · {part.range}
+                    </p>
+                    <h3 className="mt-0.5 font-read text-read-1 leading-read-tight font-medium">
+                      {part.title}
+                    </h3>
+                    <ol className="mt-(--space-4) space-y-(--space-4)">
+                      {part.stories.map((s) => {
+                        const pic = pictureOf(s.id);
+                        return (
+                          <li
+                            key={s.id}
+                            id={`idea-${s.id}`}
+                            className="relative flex scroll-mt-28 gap-(--space-4) not-last:before:absolute not-last:before:top-12 not-last:before:-bottom-(--space-4) not-last:before:left-[23px] not-last:before:w-0.5 not-last:before:bg-gilt/40"
+                          >
+                            <span className="relative shrink-0 self-start">
+                              <RoundPic
+                                src={pic?.src}
+                                focus={pic?.focus}
+                                n={++n}
+                                size={48}
+                              />
+                              <FinishedTick idea={s.id} />
+                            </span>
+                            <div className="flex min-w-0 flex-1 flex-col lg:flex-row lg:gap-(--space-5)">
+                              <div className="relative min-w-0 flex-1 pt-0.5">
+                                <p className="type-ui-caption text-ink-muted tabular-nums">
+                                  {s.passage}
+                                  <FinishedWord idea={s.id} />
+                                </p>
+                                <h4 className="font-read text-read-0 leading-read-tight font-medium text-balance">
+                                  <Link
+                                    href={deck(s.id)}
+                                    className="after:absolute after:inset-0 hover:underline hover:decoration-rule-strong hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+                                  >
+                                    {s.title}
+                                  </Link>
+                                </h4>
+                                {summary.get(s.id) && (
+                                  <p className="mt-1 font-read text-read--1 leading-snug text-ink-muted">
+                                    {summary.get(s.id)}
+                                  </p>
+                                )}
+                                <IdeaStatus idea={s.id} quiz={quizFor(s.id)} />
+                              </div>
+                              <OnePageLink
+                                idea={s.id}
+                                href={ideaPageHref(book.id, s.id)}
+                                title={s.title}
+                              />
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                    {divesIn(part.stories.map((s) => `${book.id}/${s.id}`)).map(
+                      (d) => (
+                        <GoDeeper key={d.dive.id} {...d} />
+                      ),
+                    )}
+                  </div>
+                ))}
+              </div>
+            </FinishedIdeas>
           </section>
         )}
 
@@ -456,7 +477,7 @@ export default async function BookOverviewPage({
               <Cast
                 title="Key players"
                 cast={book.people.slice(0, 8)}
-                href={ideaHref}
+                href={deck}
               />
             )}
             {book.places.length > 0 && (
@@ -464,7 +485,7 @@ export default async function BookOverviewPage({
                 <Cast
                   title="Places"
                   cast={book.places.slice(0, 6)}
-                  href={ideaHref}
+                  href={deck}
                 />
               </div>
             )}

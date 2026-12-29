@@ -1,3 +1,4 @@
+import { ideaHref } from "@/lib/idea-href";
 import type { Metadata } from "next";
 import Link from "@/components/myrtle/link";
 import { notFound } from "next/navigation";
@@ -1656,7 +1657,7 @@ export default function DesignPage() {
                           ideas: p.stories.map((st) => ({
                             id: st.id,
                             title: st.title,
-                            href: `/read/${ruth.id}/${st.id}`,
+                            href: ideaHref(ruth.id, st.id),
                           })),
                         }))}
                         scope={`-${t}`}

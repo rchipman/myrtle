@@ -1,3 +1,4 @@
+import { ideaHref, ideaPageHref } from "@/lib/idea-href";
 import type { Metadata } from "next";
 import {
   article,
@@ -94,7 +95,7 @@ export async function generateMetadata({
         description: describe(
           stripEmphasis(found.idea.opening ?? found.idea.body[0]),
         ),
-        ...canonical(`/read/${found.book.id}/${found.idea.id}`),
+        ...canonical(ideaPageHref(found.book.id, found.idea.id)),
       }
     : {};
 }
@@ -124,6 +125,7 @@ export default async function Page({
 
   const { prev, next } = neighbours(ideas, idea.id);
   const base = `/read/${book.id}`;
+  const here = ideaPageHref(book.id, idea.id);
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
   const { notes, sources } = ideaSources(idea);
@@ -177,7 +179,7 @@ export default async function Page({
             idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]),
           ),
           description: describe(stripEmphasis(idea.opening ?? idea.body[0])),
-          path: `${base}/${idea.id}`,
+          path: here,
           image: neighbourArt(book.id, idea.id),
           dates: contentDates([
             `content/books/${book.id}/ideas/${idea.id}.json`,
@@ -188,7 +190,7 @@ export default async function Page({
         {...breadcrumbs([
           ["Books", "/read"],
           [book.title, base],
-          [idea.title, `${base}/${idea.id}`],
+          [idea.title, here],
         ])}
       />
       {/* No breadcrumb, as on the book's page: one way back, to this idea's
@@ -208,10 +210,10 @@ export default async function Page({
         kind="idea"
         id={`${book.id}/${idea.id}`}
         title={idea.title}
-        href={`${base}/${idea.id}`}
+        href={here}
       />
       <PrintInParchment />
-      <ReturnFrame page={`${base}/${idea.id}`} title={idea.title}>
+      <ReturnFrame page={here} title={idea.title}>
         <article>
           <div
             className={cn(
@@ -240,7 +242,7 @@ export default async function Page({
               <div className="mt-(--space-5) print:hidden">
                 <IdeaStart
                   idea={idea.id}
-                  href={`${base}/open/${idea.id}`}
+                  href={ideaHref(book.id, idea.id)}
                   catalog={catalog}
                   quiz={
                     quiz && {
@@ -416,7 +418,7 @@ export default async function Page({
         {prev ? (
           <IdeaNeighbour
             dir="prev"
-            href={`${base}/${prev.id}`}
+            href={ideaHref(book.id, prev.id)}
             overline={`Previous · idea ${at - 1} of ${ideas.length}`}
             title={prev.title}
             summary={prev.card?.summary}
@@ -428,7 +430,7 @@ export default async function Page({
         {next ? (
           <IdeaNeighbour
             dir="next"
-            href={`${base}/${next.id}`}
+            href={ideaHref(book.id, next.id)}
             overline={`Next · idea ${at + 1} of ${ideas.length}`}
             title={next.title}
             summary={next.card?.summary}

@@ -224,16 +224,16 @@ function Following({
     : undefined;
   const readingId = reading?.href.split("/").at(-1);
   const card = Boolean(readingId && data.cards?.includes(readingId));
-  const ideaHref = card
-    ? `/read/${data.book}/open/${readingId}`
-    : reading?.href;
+  const readingHref = reading?.href;
   const ideaTitle = reading?.title;
   const setIdea = panel?.setIdea;
   useEffect(() => {
     setIdea?.(
-      ideaHref && ideaTitle ? { href: ideaHref, title: ideaTitle, card } : null,
+      readingHref && ideaTitle
+        ? { href: readingHref, title: ideaTitle, card }
+        : null,
     );
-  }, [ideaHref, ideaTitle, card, setIdea]);
+  }, [readingHref, ideaTitle, card, setIdea]);
   useEffect(() => () => setIdea?.(null), [setIdea]);
 
   const cast = data.people.filter(

@@ -1,3 +1,4 @@
+import { ideaHref } from "@/lib/idea-href";
 import { bookArt, eraSketchSrc } from "@/lib/book-art";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { displayFace } from "@/lib/card-faces";
@@ -27,7 +28,7 @@ export function reviewQuestions(): Record<string, ReviewQuestion> {
       const where = quiz.idea
         ? {
             title: ideas.get(quiz.idea) ?? book.title,
-            href: `/read/${book.id}/${quiz.idea}`,
+            href: ideaHref(book.id, quiz.idea),
           }
         : { title: `${book.title} review`, href: `/read/${book.id}` };
       for (const question of view.questions)

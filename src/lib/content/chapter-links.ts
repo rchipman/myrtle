@@ -5,6 +5,7 @@
  * and places, and deep dives that cover the chapter, so reading the Bible and
  * exploring Myrtle are one place, not two.
  */
+import { ideaHref } from "@/lib/idea-href";
 import "server-only";
 import { cache } from "react";
 import { BOOK_BY_OSIS, bookIndex, bookSlug } from "@/lib/bible/books";
@@ -299,7 +300,7 @@ function buildChapterLinks(osis: string, chapter: number): ChapterLinks {
     for (const k of bookIdeas)
       if ([...k.whereToRead, ...k.tags.passages].some(touches))
         ideas.push({
-          href: `/read/${b.id}/${k.id}`,
+          href: ideaHref(b.id, k.id),
           title: k.title,
           verses: versesOf([...k.whereToRead, ...k.tags.passages]),
         });
@@ -310,7 +311,7 @@ function buildChapterLinks(osis: string, chapter: number): ChapterLinks {
     for (const k of bookIdeas)
       if (k.tags.passages.some(touches))
         ideas.push({
-          href: `/read/${b.id}/${k.id}`,
+          href: ideaHref(b.id, k.id),
           title: k.title,
           note: b.title,
         });

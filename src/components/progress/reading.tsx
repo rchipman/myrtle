@@ -3,11 +3,7 @@ import { cn } from "@/lib/cn";
 import { Check } from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
 import { useProgress, useReadCredit } from "@/lib/progress/hooks";
-import {
-  bookProgress,
-  quizScore,
-  type CatalogBook,
-} from "@/lib/progress/rules";
+import { bookProgress, type CatalogBook } from "@/lib/progress/rules";
 import { recordView } from "@/lib/progress/store";
 import type { ViewRecord } from "@/lib/progress/model";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
@@ -58,32 +54,6 @@ export function ReadMark({
     <span className="inline-flex items-center gap-1 rounded-full border border-rule-strong px-2 py-0.5 type-ui-label-s text-ink">
       <Check aria-hidden className="size-3" strokeWidth={3} />
       Read
-    </span>
-  );
-}
-
-/** Under an idea card on the book page: read, and the idea quiz score if taken. */
-export function IdeaStatus({
-  idea,
-  quiz,
-}: {
-  idea: string;
-  quiz?: { id: string; questions: string[] };
-}) {
-  const progress = useProgress();
-  if (!progress) return null;
-  const read = progress.reads.some((r) => r.idea === idea && !r.session);
-  const score = quiz ? quizScore(progress, quiz.id, quiz.questions) : null;
-  const scored = score && score.answered > 0;
-  if (!read && !scored) return null;
-  return (
-    <span className="mt-3 flex flex-wrap items-center gap-2 font-ui text-xs text-ink-muted">
-      {read && <ReadMark idea={idea} />}
-      {scored && (
-        <span>
-          Quiz {score.correct} of {score.total}
-        </span>
-      )}
     </span>
   );
 }

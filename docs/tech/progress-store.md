@@ -55,6 +55,8 @@ The lists are:
   and shares the parts over the days by the minutes in
   `src/lib/content/plan-catalog.ts`.
 - `lastViewed`: the one thing last opened, for the Continue pill.
+  A key idea is stored by its one page's address; `lastViewedOnSite` opens its
+  deck.
 - `mode`: Explorer or Scholar. It changes how progress is read, never what is
   kept.
 - `seen`: celebrations already shown (`station:ur`, `award:seven-days`).

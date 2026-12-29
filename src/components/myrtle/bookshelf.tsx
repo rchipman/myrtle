@@ -11,6 +11,7 @@
  * chapters, the people and themes its ideas turn on, and how far the reader
  * has got (Rob, 2026-12-07).
  */
+import { ideaHref } from "@/lib/idea-href";
 import Link from "@/components/myrtle/link";
 import { useRouter } from "./nav-skeleton";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -406,7 +407,7 @@ function SpineFacts({
       {(nextChapter || nextIdea) && (
         <div className="mt-2.5 space-y-1 border-t border-rule pt-2">
           {nextIdea && b.id && (
-            <Jump href={`/read/${b.id}/open/${nextIdea.id}`}>
+            <Jump href={ideaHref(b.id, nextIdea.id)}>
               {cards ? "Next card" : "First card"}: {nextIdea.title}
             </Jump>
           )}

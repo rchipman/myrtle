@@ -1,3 +1,4 @@
+import { ideaHref, ideaPageHref } from "@/lib/idea-href";
 import type { Metadata } from "next";
 import { canonical, describe } from "@/lib/seo";
 import { notFound } from "next/navigation";
@@ -64,7 +65,7 @@ export async function generateMetadata({
         title: `${found.idea.title} · ${found.book.title}`,
         description: describe(stripEmphasis(found.idea.body[0])),
         // the open-book test shows the same idea: the idea page is the one
-        ...canonical(`/read/${found.book.id}/${found.idea.id}`),
+        ...canonical(ideaPageHref(found.book.id, found.idea.id)),
       }
     : {};
 }
@@ -88,10 +89,9 @@ export default async function Page({
   if (!found) notFound();
   const { book, ideas, idea } = found;
   const { next } = neighbours(ideas, idea.id);
-  const open = `/read/${book.id}/open`;
   // Back where the card was opened from (came-from.tsx); opened straight
   // from a link elsewhere, the idea's own page.
-  const leave = `/read/${book.id}/${idea.id}`;
+  const leave = ideaPageHref(book.id, idea.id);
   const at = ideas.findIndex((i) => i.id === idea.id) + 1;
 
   const { notes, sources } = ideaSources(idea);
@@ -200,7 +200,7 @@ export default async function Page({
         kind="idea"
         id={`${book.id}/${idea.id}`}
         title={idea.title}
-        href={`/read/${book.id}/${idea.id}`}
+        href={leave}
       />
       <IdeaCardFlow
         idea={idea.id}
@@ -219,12 +219,12 @@ export default async function Page({
         }
         face={face && displayFace(face)}
         leave={leave}
-        next={next && { href: `${open}/${next.id}`, title: next.title }}
+        next={next && { href: ideaHref(book.id, next.id), title: next.title }}
         finish={{
           href: `/read/${book.id}#idea-${idea.id}`,
           title: `Back to ${book.title}`,
         }}
-        readMore={`/read/${book.id}/${idea.id}`}
+        readMore={leave}
         sourcesPage={sourcesPage || undefined}
         backdrops={Array.from({ length: pages.length + 1 }, (_, n) =>
           // the pages after the reading keep its last picture

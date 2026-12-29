@@ -1,3 +1,4 @@
+import { ideaPageHref } from "@/lib/idea-href";
 import "server-only";
 import { modifiedOn } from "@/lib/content-dates";
 import { bibleHref } from "@/lib/bible/bible-href";
@@ -125,7 +126,7 @@ function entries(kind: SitemapKind): Entry[] {
     case "ideas":
       return visibleBooks().flatMap((b) =>
         visibleIdeas(b.id).map((i) => ({
-          path: `/read/${b.id}/${i.id}`,
+          path: ideaPageHref(b.id, i.id),
           files: [`content/books/${b.id}/ideas/${i.id}.json`],
         })),
       );

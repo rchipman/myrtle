@@ -5,6 +5,7 @@
  * passports), each item wearing the same progress bar, the latest on top,
  * and the popover each opens.
  */
+import { ideaHref } from "@/lib/idea-href";
 import { FoilSheen } from "./foil-sheen";
 import {
   useLayoutEffect,
@@ -723,9 +724,9 @@ export function bookPop(
   if (kind === "Deck") meters.reverse();
   const nextIdea = b.id && cards < b.ideas.length ? b.ideas[cards] : undefined;
   const jumps: PopInfo["jumps"] = [];
-  if (nextIdea)
+  if (b.id && nextIdea)
     jumps.push({
-      href: `/read/${b.id}/${nextIdea.id}`,
+      href: ideaHref(b.id, nextIdea.id),
       label: `${cards ? "Next card" : "First card"}: ${nextIdea.title}`,
     });
   jumps.push(

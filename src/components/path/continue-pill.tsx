@@ -14,6 +14,7 @@
  * is in that book (they carry their own way on), when there is
  * nothing to continue, and for the rest of the tab once closed.
  */
+import { toDeck } from "@/lib/idea-href";
 import Link from "@/components/myrtle/link";
 import { usePathname } from "next/navigation";
 import { useSyncExternalStore } from "react";
@@ -126,7 +127,8 @@ export function ContinuePill() {
     href = `/path/${session.id}`;
   } else if (
     last &&
-    last.href !== pathname &&
+    // an idea on one page is the idea they last opened, so no pill there either
+    last.href !== toDeck(pathname) &&
     // a book's page offers its own way on into that book (its cover's
     // Continue), so the pill doesn't name a second place in the same book
     !(pathname.startsWith("/read/") && last.href.startsWith(`${pathname}/`))

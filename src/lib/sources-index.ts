@@ -5,6 +5,7 @@
  * so a new kind of claim needs no change here. Server only; the page passes
  * the entries to the browser.
  */
+import { ideaPageHref } from "@/lib/idea-href";
 import "server-only";
 import { basename } from "node:path";
 import { glossaryListHref } from "@/lib/glossary-letters";
@@ -92,7 +93,7 @@ export function sourceEntries(): {
     });
     for (const idea of ideas)
       cite(idea, {
-        href: `/read/${book.id}/${idea.id}`,
+        href: ideaPageHref(book.id, idea.id),
         title: idea.title,
         where: book.title,
       });

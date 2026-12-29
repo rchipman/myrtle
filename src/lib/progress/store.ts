@@ -18,6 +18,7 @@
  * it, so it can still be recovered by hand. A value from a newer build is
  * never written over.
  */
+import { toDeck } from "@/lib/idea-href";
 import { count, currentText } from "@/lib/analytics";
 import { localDay, type Day } from "./dates";
 import {
@@ -211,14 +212,17 @@ export function deviceId(): string {
 
 /**
  * The last thing opened, for a Continue link: only when its link stays on
- * this site, whatever an imported file claimed.
+ * this site, whatever an imported file claimed. A key idea is kept by its
+ * page's address and opens its deck.
  */
 export function lastViewedOnSite(
   p: ProgressState | null | undefined,
 ): ViewRecord | null {
   const last = p?.lastViewed;
   if (!last || !hasWindow()) return null;
-  return isSiteHref(last.href, window.location.origin) ? last : null;
+  return isSiteHref(last.href, window.location.origin)
+    ? { ...last, href: toDeck(last.href) }
+    : null;
 }
 
 /** False once the browser has refused to store progress (private mode, blocked or full storage, or a newer build's copy). */

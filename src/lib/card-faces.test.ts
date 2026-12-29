@@ -56,7 +56,7 @@ describe("buildCardFace", () => {
     expect(f.translation).toBe("BSB");
     expect(f.arcTitle).toBe("Redeemed");
     expect(f.bookTitle).toBe("Ruth");
-    expect(f.href).toBe("/read/ruth/kinsman-redeemer");
+    expect(f.href).toBe("/read/ruth/open/kinsman-redeemer");
     expect(f.questions).toEqual([
       { ...quiz.questions[0], quiz: "kinsman-redeemer-quiz" },
     ]);

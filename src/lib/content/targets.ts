@@ -4,6 +4,7 @@
  * you know card's "where this comes from" link, and by the validator, which
  * rejects a path that leads nowhere. Pure: it reads only the content passed in.
  */
+import { ideaHref } from "@/lib/idea-href";
 import { BOOK_BY_OSIS } from "../bible/books";
 import { bookFromSlug } from "../bible/bible-href";
 import { glossaryListHref } from "../glossary-letters";
@@ -39,8 +40,12 @@ export function siteTarget(href: string, c: Lookup): SiteTarget | undefined {
       if (!book || hash) return;
       if (parts.length === 2) return at(`About ${book.title}`);
       const idea = c.ideas.find((i) => i.book === book.id && i.id === parts[2]);
+      // content names the idea's page; the link opens its deck
       return idea && parts.length === 3
-        ? at(`${book.title}: ${idea.title}`)
+        ? {
+            href: ideaHref(book.id, idea.id),
+            label: `${book.title}: ${idea.title}`,
+          }
         : undefined;
     }
     case "path": {

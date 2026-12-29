@@ -1,5 +1,6 @@
 "use client";
 
+import { ideaHref } from "@/lib/idea-href";
 import Image from "@/components/myrtle/media-image";
 import type { ReactNode } from "react";
 import Link from "@/components/myrtle/link";
@@ -174,7 +175,7 @@ export function ContinueCard({
           ? `Every key idea of ${book.name} read.`
           : `Read each key idea and answer its questions to collect its card.`
       }
-      href={next ? `${base}/${next.id}` : base}
+      href={next ? ideaHref(book.id ?? book.slug, next.id) : base}
       more={{ href: base, label: `All ${ideas.length} ideas` }}
     />
   );

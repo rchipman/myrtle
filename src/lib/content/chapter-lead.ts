@@ -3,6 +3,7 @@
  * people and places the chapter names that have a glossary entry of ours, in
  * order of appearance, and the book's key ideas that read the chapter.
  */
+import { ideaHref } from "@/lib/idea-href";
 import "server-only";
 import { curl } from "@/lib/curly";
 import { glossaryListHref } from "@/lib/glossary-letters";
@@ -73,7 +74,7 @@ export function chapterLead(
       if (theme) used.add(theme);
       return {
         title: curl(i.title),
-        href: `/read/${bookId}/${i.id}`,
+        href: ideaHref(bookId, i.id),
         text: i.card && curl(i.card.summary),
         theme,
       };

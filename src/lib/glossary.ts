@@ -4,6 +4,7 @@
  * A–Z list. Each entry knows the ideas that tag it, so a reader can go from a
  * word to where it is read. Server only; the page passes it to the browser.
  */
+import { ideaHref } from "@/lib/idea-href";
 import "server-only";
 import { getPortrait, standIn, termStandInKind } from "@/lib/art";
 import { isVisible } from "@/lib/content/load";
@@ -105,7 +106,7 @@ export function glossaryEntries(): GlossaryEntry[] {
         appears: ideas
           .filter(({ idea }) => idea.tags[k.tag].includes(e.id))
           .map(({ book, idea }) => ({
-            href: `/read/${book.id}/${idea.id}`,
+            href: ideaHref(book.id, idea.id),
             title: idea.title,
             book: book.title,
           })),

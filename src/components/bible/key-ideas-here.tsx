@@ -9,6 +9,7 @@
  * or which chapters it covers. Below, the setting for the offer at a
  * chapter's end.
  */
+import { ideaHref } from "@/lib/idea-href";
 import Link from "@/components/myrtle/link";
 import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
@@ -76,7 +77,7 @@ export function KeyIdeasHere({
             })}
           >
             <Link
-              href={`/read/${book}/open/${i.idea}`}
+              href={ideaHref(book, i.idea)}
               className="-mx-2 flex items-start gap-3 rounded-md px-2 py-1.5 hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
             >
               <span className="min-w-0 flex-1">

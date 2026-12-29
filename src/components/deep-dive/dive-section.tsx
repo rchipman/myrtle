@@ -1,3 +1,4 @@
+import { ideaHref } from "@/lib/idea-href";
 import {
   ArrowRight,
   BookOpen,
@@ -84,7 +85,7 @@ export function DiveSection({
     const book = visibleBook(bookId);
     const idea = book && visibleIdeas(book.id).find((x) => x.id === ideaId);
     return book && idea
-      ? [{ href: `/read/${book.id}/${idea.id}`, title: idea.title, book }]
+      ? [{ href: ideaHref(book.id, idea.id), title: idea.title, book }]
       : [];
   });
   const sources = sourcesById(claimSourceIds(s.claims));

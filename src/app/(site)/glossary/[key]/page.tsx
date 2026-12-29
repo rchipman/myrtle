@@ -1,3 +1,4 @@
+import { ideaHref } from "@/lib/idea-href";
 import type { Metadata } from "next";
 import {
   breadcrumbs,
@@ -317,7 +318,7 @@ function readIn(e: Entity) {
     visibleIdeas(b.id)
       .filter((i) => i.tags[tag].includes(e.id))
       .map((i) => ({
-        href: `/read/${b.id}/${i.id}`,
+        href: ideaHref(b.id, i.id),
         title: i.title,
         book: b.title,
         picture: ideaPageArt(b.id, i.id)[0]?.image,

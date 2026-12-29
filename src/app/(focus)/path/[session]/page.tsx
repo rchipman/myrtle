@@ -1,3 +1,4 @@
+import { ideaHref, ideaPageHref } from "@/lib/idea-href";
 import { glossed } from "@/components/myrtle/glossed";
 import type { Metadata } from "next";
 import {
@@ -133,9 +134,8 @@ export async function generateMetadata({
 /** As for idea pages: the page is all URL-dependent, so `notFound()` gives a real 404. */
 export const instant = false;
 
-/** An idea's own page: a book's ideas have one; Beyond's don't yet. */
-const ideaHref = (k: { home: "book" | "beyond"; book: string; id: string }) =>
-  k.home === "book" ? `/read/${k.book}/${k.id}` : undefined;
+/** A book's ideas have a deck and a page of their own; Beyond's don't yet. */
+const inBook = (k: { home: "book" | "beyond" }) => k.home === "book";
 
 const eraLabel = (id: string) => ERAS.find((e) => e.id === id)?.label ?? id;
 const refLabel = (r: string) => (isValidRef(r) ? formatRef(r) : r);
@@ -158,14 +158,14 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
       k.home === "book" ? deckBooks.find((b) => b.id === k.book) : undefined;
     const at = book ? book.ideas.indexOf(k.id) + 1 : 0;
     const card = book?.cards?.find((c) => c.idea === k.id);
-    if (!book || !at || !card || !ideaHref(k)) return null;
+    if (!book || !at || !card || !inBook(k)) return null;
     return (
       <FromDeck
         idea={k.id}
         bookTitle={k.bookTitle}
         at={at}
         of={book.ideas.length}
-        href={ideaHref(k)!}
+        href={ideaHref(k.book, k.id)}
         catalog={{
           id: book.id,
           title: book.title,
@@ -263,8 +263,8 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
           quiz: { id: view.id, book: view.book, idea: view.idea },
           question,
           from: k.title,
-          where: ideaHref(k)
-            ? { title: k.title, href: ideaHref(k)! }
+          where: inBook(k)
+            ? { title: k.title, href: ideaHref(k.book, k.id) }
             : undefined,
           verse: verses[question.id] ?? verseOf(k.id),
         };
@@ -620,9 +620,10 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         pin: fromDeck(k),
         foot: (
           <span className="inline-flex items-center gap-x-2 whitespace-nowrap sm:gap-x-4">
-            {ideaHref(k) && (
+            {inBook(k) && (
               <Link
-                href={ideaHref(k)!}
+                // the whole idea on one page: it has just been read here
+                href={ideaPageHref(k.book, k.id)}
                 className="text-ink-muted link-underline hover:text-ink"
               >
                 <span className="sm:hidden">Full idea</span>

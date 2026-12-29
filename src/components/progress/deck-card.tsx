@@ -1,5 +1,6 @@
 "use client";
 
+import { ideaHref } from "@/lib/idea-href";
 import { TIP_TONES } from "@/components/myrtle/tip";
 import Link from "@/components/myrtle/link";
 import { useEffect, useState, type CSSProperties } from "react";
@@ -146,7 +147,7 @@ export function DeckCard({
     return (
       <article className={cn("relative", className)} style={{ width }}>
         <Link
-          href={`/read/${face.book}/open/${face.idea}`}
+          href={ideaHref(face.book, face.idea)}
           className="group relative block rounded-md bg-surface-raised focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
         >
           <div inert aria-hidden>

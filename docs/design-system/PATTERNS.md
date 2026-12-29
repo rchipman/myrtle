@@ -14,7 +14,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **How far along, as a bar**: `ProgressBar` (myrtle/progress-bar.tsx), xs to lg, ink for how far through, gilt for the way to an award; `MetaBar` (myrtle/meta-bar.tsx) is the hairline under a count caption; `Meter` (myrtle/book-progress.tsx) on a book's spine. Pages: everywhere. Specimen: #progress.
 - **How far along, on a thing the reader presses**: `Poppable` and `Popover` (progress/progress-pop.tsx), a card, spine or passport that opens a small card of how far and where to pick up. Pages: /journey. Specimen: #journey-page.
 - **A book's chapters, read or not**: `JourneyBook` (progress/journey-book.tsx), the leather book that lifts and opens on `OpenBook` pages, each chapter marked read, quizzed and reflected. Pages: /journey, /bible/[book]/[chapter]. Specimen: #books.
-- **Where the reader stands on a page**: `BookProgressLine` and `IdeaStatus` (progress/reading.tsx), one caption line; `ReadMark` for a read tick. Pages: /read/[book], /read/[book]/[idea]. Specimen: #book-page.
+- **Where the reader stands on a page**: `BookProgressLine` (progress/reading.tsx) and `IdeaStatus` (progress/finished-ideas.tsx), one caption line; a finished idea's row takes `FinishedTick`, `FinishedWord` and `OnePageLink` instead; `ReadMark` for a read tick. Pages: /read/[book], /read/[book]/[idea]. Specimen: #book-page.
 
 ### Modals and sheets
 
@@ -169,7 +169,8 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/progress-pop.tsx`: `Poppable`, `Popover`. A thing that opens its progress when pressed.
 - `progress/quiz.tsx`: `QuestionCard`, `Quiz`, `Nudge`. Questions one at a time, answered by tap or number key; with `retry` (Paths, dives) a miss is a `Nudge` and another try, never the answer.
 - `progress/question-voices.tsx`: `QuestionVoicesProvider`. Hands a page's question clips to its cards; the reading is lib/question-reader.ts.
-- `progress/reading.tsx`: `ViewRecorder`, `ReadTracker`, `ReadMark`, `IdeaStatus`, `BookProgressLine`. Records reading; the read tick and the progress captions.
+- `progress/finished-ideas.tsx`: `FinishedIdeas`, `FinishedTick`, `FinishedWord`, `OnePageLink`, `IdeaStatus`. Where the reader stands on each idea in a book's list: finished (its card held), read, or neither.
+- `progress/reading.tsx`: `ViewRecorder`, `ReadTracker`, `ReadMark`, `BookProgressLine`. Records reading; the read tick and the progress captions.
 - `progress/saved-echoes.tsx`: `SavedEchoes`. The journal's saved echoes with the reader's notes.
 - `progress/step-stamp-celebration.tsx`: `StepStampCelebration`. One step's stamp pressed into the passport.
 - `progress/test-sitting.tsx`: `TestIntro`, `TestSitting`, `TestResult`. A test's three screens, the same for a book's, a path's and a testament's: its name and what opens it, the questions one at a time, how it went.

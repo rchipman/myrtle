@@ -1,3 +1,4 @@
+import { ideaHref } from "@/lib/idea-href";
 import { parseRef } from "@/lib/bible/reference";
 import { coverOf } from "./shelf";
 import { ideaPageArt } from "@/lib/idea-art";
@@ -27,7 +28,7 @@ export function chapterIdeas(osis: string): Map<number, ChapterIdea> {
       const view: ChapterIdea = {
         id: idea.id,
         title: idea.title,
-        href: `/read/${book.id}/${idea.id}`,
+        href: ideaHref(book.id, idea.id),
         pic: img
           ? { src: img.src, focus: img.focus }
           : cover && { src: cover.src, focus: cover.focus },

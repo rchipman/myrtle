@@ -5,6 +5,7 @@
  * new reader gets two places to start instead. Drawn only once progress has
  * loaded (it lives in the browser), so the server sends nothing here.
  */
+import { ideaHref } from "@/lib/idea-href";
 import Link from "@/components/myrtle/link";
 import { useMemo } from "react";
 import type { ShelfBook } from "@/lib/content/shelf";
@@ -171,7 +172,7 @@ function Current({ b, progress }: { b: ShelfBook; progress: ProgressState }) {
         {(nextIdea || nextChapter) && (
           <div className="mt-(--space-3) space-y-1 border-t border-rule pt-(--space-2)">
             {nextIdea && b.id && (
-              <Jump href={`/read/${b.id}/open/${nextIdea.id}`}>
+              <Jump href={ideaHref(b.id, nextIdea.id)}>
                 {cards ? "Next card" : "First card"}: {nextIdea.title}
               </Jump>
             )}

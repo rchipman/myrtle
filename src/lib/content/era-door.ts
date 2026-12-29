@@ -6,6 +6,7 @@
  * (content/era-doors.json); the rest comes from the books, their ideas and
  * pictures, the Atlas and the world events. Server only.
  */
+import { ideaHref } from "@/lib/idea-href";
 import "server-only";
 import { elsewhere } from "@/lib/content/elsewhere";
 import { z } from "zod";
@@ -154,7 +155,7 @@ export function eraDoor(era: EraId) {
         ideas: mine.map((i) => ({
           id: i.id,
           title: i.title,
-          href: `/read/${b.id}/${i.id}`,
+          href: ideaHref(b.id, i.id),
         })),
         art: pic && { src: pic.src, focus: (pic.focus?.[0] ?? 0.5) * 100 },
       },
@@ -169,7 +170,7 @@ export function eraDoor(era: EraId) {
         title: idea.title,
         summary: idea.card?.summary,
         book: book.title,
-        href: `/read/${book.id}/${idea.id}`,
+        href: ideaHref(book.id, idea.id),
         image: ideaPageArt(book.id, idea.id).find((s) => s.image)?.image,
       })),
     )

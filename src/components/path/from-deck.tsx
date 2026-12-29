@@ -26,7 +26,7 @@ export function FromDeck({
   /** The idea's place in its book's deck, from 1. */
   at: number;
   of: number;
-  /** The idea's own page. */
+  /** The idea's own deck. */
   href: string;
   /** This book alone, with this idea's card. */
   catalog: CatalogBook;
