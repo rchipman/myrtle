@@ -1672,3 +1672,11 @@ Held back, 44 chapters: Matt 4, 5, 12, 13, 14, 16, 18, 20, 25, 27, 28; Mark 1, 8
 | Chapter | Brief |
 | --- | --- |
 | Rom 5 | Two trees on a hillside at daybreak, one bare among thorns and one in full leaf, a man on the path between them looking toward the green one (5:12-21) |
+
+## Comic pictures held (sweet-media-search-gospels, 2026-12-29)
+
+A comic picture stays here because swapping it would change the pictures on a recorded Path.
+
+| Idea | Why it is held | Candidate |
+| --- | --- | --- |
+| 2-timothy/i-have-finished-the-race (picture 1) | On the recorded stops whole-story/to-rome and pauls-journeys/rome-at-last | A gold wreath from the Mogilanska tumulus, Vratsa history museum, photo by Vassia Atanassova, CC BY-SA 3.0 (`Vratsa-history-museum-Mogilanska-tumulus-golden-wreath.jpg` on Commons) |
