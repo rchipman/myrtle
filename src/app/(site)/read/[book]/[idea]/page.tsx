@@ -215,7 +215,7 @@ export default async function Page({
         <article>
           <div
             className={cn(
-              "grid grid-cols-1 gap-(--space-5) pt-(--space-3) pb-(--space-6) lg:items-center lg:gap-(--space-7) lg:pt-(--space-5) lg:pb-(--space-7)",
+              "grid grid-cols-1 gap-(--space-5) pt-(--space-3) pb-(--space-6) lg:items-center lg:gap-x-(--space-7) lg:pt-(--space-5) lg:pb-(--space-7)",
               (slot?.image || tile) &&
                 "lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]",
             )}
@@ -252,15 +252,17 @@ export default async function Page({
                   <PrintButton />
                 </IdeaStart>
               </div>
-              <PathBridge idea={idea.id} />
             </div>
+            {/* a row of its own: it arrives after the page, and in the centred
+                column it moved Start this idea from under the pointer */}
+            <PathBridge idea={idea.id} />
             {(slot?.image || tile) && (
               <PagePicture
                 slot={slot}
                 tile={tile}
                 preload
                 sizes="(min-width: 64rem) 30rem, 100vw"
-                className="[&>div]:aspect-[3/2]"
+                className="lg:col-start-2 lg:row-start-1 [&>div]:aspect-[3/2]"
               />
             )}
           </div>

@@ -58,7 +58,7 @@ export function PathBridge({ idea }: { idea: string }) {
       aria-label="The Path"
       className={cn(
         PANEL_INSET,
-        "mt-(--space-5) flex max-w-3xl items-start gap-(--space-3) py-(--space-3) pr-(--space-2) pl-(--space-4)",
+        "flex max-w-3xl items-start gap-(--space-3) py-(--space-3) pr-(--space-2) pl-(--space-4)",
       )}
     >
       <p className="flex-1 py-1 type-ui-label leading-relaxed text-ink">
