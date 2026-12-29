@@ -117,7 +117,8 @@ jobs:
           nohup npx next start -H 127.0.0.1 -p 3000 > next-start.log 2>&1 &
           curl -sS --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:3000/
       - name: Browser tests
-        run: npx playwright test
+        shell: bash # with pipefail, so a failed test fails the step
+        run: npx playwright test 2>&1 | tee browser-tests.txt
       - name: The server's log
         if: always()
         run: tail -50 next-start.log
@@ -126,6 +127,7 @@ jobs:
         with:
           name: browser-tests-${{ github.sha }}
           path: |
+            browser-tests.txt
             playwright-report
             test-results
           retention-days: 1
