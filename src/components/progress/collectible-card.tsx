@@ -15,6 +15,7 @@ export function CollectibleCard({
   explorer,
   heading = "h3",
   width = 240,
+  link,
   className,
 }: {
   face: CardFaceDisplay;
@@ -26,6 +27,8 @@ export function CollectibleCard({
   heading?: "h2" | "h3" | "h4";
   /** 180 small, 240 in a grid, 300 alone. */
   width?: number;
+  /** Off where the card is shown inside its own deck. */
+  link?: boolean;
   className?: string;
 }) {
   return (
@@ -37,6 +40,7 @@ export function CollectibleCard({
       explorer={explorer}
       heading={heading}
       width={width}
+      link={link}
       className={className}
     />
   );

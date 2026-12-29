@@ -392,7 +392,7 @@ export default async function BookOverviewPage({
             className="scroll-mt-28"
           >
             <SectionHeading id="stories-title" title="How it unfolds" />
-            <p className="mt-(--space-2) max-w-prose font-read text-read--1 leading-read text-ink-muted">
+            <p className="mt-(--space-2) font-read text-read--1 leading-read text-pretty text-ink-muted">
               Each story is one key idea. Open one to read it in focus. When you
               finish it, you can read it again on one page.
             </p>

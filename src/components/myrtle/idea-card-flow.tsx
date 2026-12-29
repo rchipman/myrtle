@@ -721,6 +721,7 @@ function DonePage({
           explorer={taken}
           heading="h3"
           width={300}
+          link={false}
           className="mt-5 text-left"
         />
       )}

@@ -120,6 +120,7 @@ export function DeckCard({
   practice = false,
   explorer = false,
   heading = "h3",
+  link = true,
   className,
 }: {
   face: CardFaceDisplay;
@@ -130,6 +131,8 @@ export function DeckCard({
   /** Taken without its questions: the open diamond, not the gold one. */
   explorer?: boolean;
   heading?: "h2" | "h3" | "h4";
+  /** The title opens the idea's deck; off inside that deck. */
+  link?: boolean;
   className?: string;
 }) {
   const deck = useDeck(face.book);
@@ -221,7 +224,7 @@ export function DeckCard({
               face={face}
               width={width}
               extras={deck?.extras[face.idea]}
-              link
+              link={link}
               heading={heading}
               edge={edge(s)}
             />
