@@ -219,6 +219,21 @@ describe("stations", () => {
         .milestones,
     ).toEqual([]);
   });
+  it("marks an import's finished decks as reached, and leaves gold to come", () => {
+    const keys = reachedKeys(
+      {
+        station: null,
+        earned: [],
+        deckLevels: new Map([
+          ["ruth", "gold"],
+          ["jonah", "bronze"],
+        ]),
+      },
+      stations,
+    );
+    expect(keys).toEqual(["deck:ruth:open", "deck:ruth", "deck:jonah:open"]);
+  });
+
   it("marks cards and passed reviews as reached, so an import is quiet", () => {
     const summary = {
       station: stationFor(50, stations),

@@ -977,6 +977,8 @@ export type CelebrationSource = {
   cards?: Array<{ idea: string }>;
   /** Milestone review ids passed at least once (journeySummary's `passed`). */
   passed?: string[];
+  /** Finished decks by how far they have climbed (journeySummary's `deckLevels`). */
+  deckLevels?: ReadonlyMap<string, string>;
   /** journeySummary's facts: Path sessions done, for the note on saving. */
   facts?: {
     paths?: Map<string, { done: number }>;
@@ -1056,5 +1058,11 @@ export function reachedKeys(
     ...(summary.passed ?? []).map((id) => `milestone:${id}`),
     ...(hasSomethingSaved(summary) ? [SAVING_NOTE_KEY] : []),
     ...(summary.earned.length > 0 ? [CHOICE_NOTE_KEY] : []),
+    // a finished deck's own keys (components/progress/lifts.ts): one short of
+    // gold leaves gold still to celebrate
+    ...[...(summary.deckLevels ?? [])].flatMap(([id, level]) => [
+      `deck:${id}:open`,
+      ...(level === "gold" ? [`deck:${id}`] : []),
+    ]),
   ];
 }
