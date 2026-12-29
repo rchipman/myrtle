@@ -1,0 +1,80 @@
+name: Review copy
+
+# One finished build of dev per push (cloud-build-once): the studio hub
+# downloads it and serves it on the Mac, where a build costs 4 GB of memory.
+# It is a build, not a check: the local hooks still gate dev, and main is still
+# built on the Mac by npm run build:main.
+#
+# The repo is public, so anyone signed in to GitHub can download the copy: no
+# secrets here. It must stay free: standard runners only, the newest copy
+# only, for one day.
+on:
+  push:
+    branches: [dev, cloud-build-trial]
+
+concurrency:
+  group: review-copy-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # The settings the hub's own review build uses (reviewBuild.env in the
+    # studio's hub/products.json). The hub compares them with the copy's
+    # .next/cloud-env and builds on the Mac when they differ.
+    env:
+      TFL_REVIEW_BUILD: "1"
+      NEXT_PUBLIC_MEDIA_BASE: ""
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/cache@v6
+        with:
+          path: .next/cache
+          key: review-next-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
+          restore-keys: review-next-${{ hashFiles('package-lock.json') }}-
+      - name: Build
+        run: /usr/bin/time -v npm run build
+      - name: Pack
+        run: |
+          jq -ncS '{TFL_REVIEW_BUILD: env.TFL_REVIEW_BUILD, NEXT_PUBLIC_MEDIA_BASE: env.NEXT_PUBLIC_MEDIA_BASE}' > .next/cloud-env
+          git rev-parse HEAD > .next/cloud-commit
+          tar -cf - --exclude=.next/cache --exclude=.next/trace --exclude=.next/trace-build .next .snapshot | pigz -6 > review-copy.tgz
+          ls -l review-copy.tgz
+      - uses: actions/upload-artifact@v7
+        with:
+          name: review-copy-${{ github.sha }}
+          path: review-copy.tgz
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+
+  # Its own job, so nothing the build runs can write to the repo's Actions.
+  newest-only:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      KEEP: review-copy-${{ github.sha }}
+    steps:
+      - name: Delete the older copies and build caches
+        run: |
+          gh api --paginate "repos/$GH_REPO/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | select((.name | startswith("review-copy-")) and .name != env.KEEP) | .id' |
+            while read -r id; do gh api -X DELETE "repos/$GH_REPO/actions/artifacts/$id"; done
+          gh cache list --key review-next- --sort created_at --order desc --limit 100 --json id --jq '.[2:][].id' |
+            while read -r id; do gh cache delete "$id"; done
