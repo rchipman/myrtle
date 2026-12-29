@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { BOOKS } from "./books";
-import { SECTIONS } from "./sections";
+import { bySection, SECTIONS, sectionOf } from "./sections";
 
 describe("the nine sections", () => {
   it("hold each of the 66 books exactly once, in Bible order", () => {
@@ -32,5 +32,24 @@ describe("the nine sections", () => {
     ]);
     for (const s of SECTIONS)
       expect(new Set(s.books.map((b) => b.testament)).size).toBe(1);
+  });
+
+  it("place each of the 66 books, and nothing else", () => {
+    for (const s of SECTIONS)
+      for (const b of s.books) expect(sectionOf(b.osis)).toBe(s.id);
+    expect(sectionOf("Rev")).toBe("other-letters");
+    expect(sectionOf("1En")).toBeUndefined();
+  });
+
+  it("group a list in Bible order, leaving out empty sections and strangers", () => {
+    const list = ["Rev", "Ruth", "Gen", "1En", "Josh", "Rom"];
+    expect(
+      bySection(list, (osis) => osis).map((g) => [g.label, g.books]),
+    ).toEqual([
+      ["Law", ["Gen"]],
+      ["Into the Land and the Kings", ["Ruth", "Josh"]],
+      ["Paul’s Letters", ["Rom"]],
+      ["Other Letters and Revelation", ["Rev"]],
+    ]);
   });
 });

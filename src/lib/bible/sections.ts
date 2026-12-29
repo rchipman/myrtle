@@ -54,3 +54,31 @@ export const SECTIONS: readonly BibleSection[] = STARTS.map(
     };
   },
 );
+
+const SECTION_OF = new Map(
+  SECTIONS.flatMap((s) => s.books.map((b) => [b.osis, s.id] as const)),
+);
+
+/** The section one of the 66 books belongs to; none for anything else. */
+export const sectionOf = (osis: string): SectionId | undefined =>
+  SECTION_OF.get(osis);
+
+/**
+ * Any list of books under the nine sections, in Bible order, a section with
+ * none of them left out (nine-sections-everywhere): the one way a list of
+ * books is grouped. Within a section the list keeps its own order.
+ */
+export function bySection<T>(
+  list: readonly T[],
+  osisOf: (item: T) => string | undefined,
+): { id: SectionId; label: string; books: T[] }[] {
+  const groups = SECTIONS.map(({ id, name }) => ({
+    id,
+    label: name,
+    books: list.filter((item) => {
+      const osis = osisOf(item);
+      return osis !== undefined && sectionOf(osis) === id;
+    }),
+  }));
+  return groups.filter((g) => g.books.length > 0);
+}

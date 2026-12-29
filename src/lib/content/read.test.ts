@@ -4,25 +4,11 @@ import {
   spineSize,
   arcsWithIdeas,
   claimSourceIds,
-  groupByGenre,
   ideasInReadingOrder,
   neighbours,
   teaser,
 } from "./read";
 import type { Claim } from "./schema";
-
-describe("groupByGenre", () => {
-  it("orders genres as the spec does and books canonically, dropping empty genres", () => {
-    const groups = groupByGenre([
-      { osis: "Rom", genre: "letters" as const },
-      { osis: "Ruth", genre: "history" as const },
-      { osis: "Gen", genre: "law" as const },
-      { osis: "Josh", genre: "history" as const },
-    ]);
-    expect(groups.map((g) => g.label)).toEqual(["Law", "History", "Letters"]);
-    expect(groups[1].books.map((b) => b.osis)).toEqual(["Josh", "Ruth"]);
-  });
-});
 
 describe("reading order", () => {
   const book = { arcs: [{ id: "a" }, { id: "b" }] } as never;

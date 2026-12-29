@@ -1,8 +1,8 @@
 import "server-only";
 import { bookArt } from "@/lib/book-art";
 import { BOOKS } from "@/lib/bible/books";
+import { bySection } from "@/lib/bible/sections";
 import { eraDoorIds, eraSpan } from "@/lib/content/era-door";
-import { GENRE_LABEL } from "@/lib/content/read";
 import { visibleBooks } from "@/lib/content/site-content";
 import { ERAS, type EraId } from "@/lib/story";
 import type { RoloItem } from "@/components/myrtle/rolodex";
@@ -32,17 +32,19 @@ export const ERA_BOOK: Record<
 
 /** Every book on the shelf, in order, for the book page's line. */
 export function rolodexBooks(): RoloItem[] {
-  return visibleBooks().map((b) => {
-    const img = bookArt(b.id, "hero")?.image;
-    return {
-      id: b.id,
-      label: b.title,
-      href: `/read/${b.id}`,
-      group: GENRE_LABEL[b.genre],
-      src: img?.src,
-      focus: img?.focus as [number, number] | undefined,
-    };
-  });
+  return bySection(visibleBooks(), (b) => b.osis).flatMap((section) =>
+    section.books.map((b) => {
+      const img = bookArt(b.id, "hero")?.image;
+      return {
+        id: b.id,
+        label: b.title,
+        href: `/read/${b.id}`,
+        group: section.label,
+        src: img?.src,
+        focus: img?.focus as [number, number] | undefined,
+      };
+    }),
+  );
 }
 
 /** Every era, in order, for the era door's line. */

@@ -5,11 +5,12 @@
 import { swapPart, type SwapFields } from "@/components/myrtle/art-swap";
 import { BOOKS } from "@/lib/bible/books";
 import { bookArt, type ArtSlot } from "@/lib/book-art";
-import { canonGenre, GENRE_LABEL, spineSize, type Genre } from "./read";
-import { GENRES, type Book, type Certainty, type KeyIdea } from "./schema";
+import { GENRE_LABEL, spineSize } from "./read";
+import { type Book, type Certainty, type KeyIdea } from "./schema";
 import { formatRef } from "@/lib/bible/reference";
 import { getPortrait } from "@/lib/art";
 import { BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
+import { bySection, type SectionId } from "@/lib/bible/sections";
 import { getChapter } from "@/lib/bible/text-core";
 import { getContent, visibleBooks, visibleIdeas } from "./site-content";
 
@@ -87,7 +88,11 @@ export type ShelfBook = {
   };
 };
 
-export type ShelfGroup = { genre: Genre; label: string; books: ShelfBook[] };
+export type ShelfGroup = {
+  id: SectionId;
+  label: string;
+  books: ShelfBook[];
+};
 
 const CONTEXT: Array<[label: string, key: keyof Book["context"]]> = [
   ["Author", "author"],
@@ -119,11 +124,7 @@ export function shelfGroups(): ShelfGroup[] {
       cover: coverOf(bookSlug(info)),
     };
   });
-  return GENRES.map((genre) => ({
-    genre,
-    label: GENRE_LABEL[genre],
-    books: shelf.filter((s) => canonGenre(s.osis) === genre),
-  }));
+  return bySection(shelf, (s) => s.osis);
 }
 
 export function openBook(b: Book): OpenBook {

@@ -46,7 +46,7 @@ import { DosAndDonts } from "./dos";
 import { Patterns } from "./patterns";
 import { allScenes } from "@/lib/scenes";
 import { fallbackPortrait } from "@/lib/card-art";
-import { claimSourceIds } from "@/lib/content/read";
+import { canonGenre, claimSourceIds } from "@/lib/content/read";
 import { quoteSegments } from "@/lib/bible/text-core";
 import { CollectibleCard } from "@/components/progress/collectible-card";
 import { displayFace } from "@/lib/card-faces";
@@ -611,7 +611,7 @@ export default function DesignPage() {
         book: {
           osis: b.osis,
           name: b.name,
-          genre: g.genre,
+          genre: canonGenre(b.osis),
           era: b.id ? cardBack(b.id).era : undefined,
         },
         kind: g.label,
@@ -2140,7 +2140,7 @@ export default function DesignPage() {
           <Section
             id="decks"
             title="Decks"
-            note="DeckShelf: each book's cards bundled behind its card back (the book's painting), set on its era's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
+            note="DeckShelf: each book's cards bundled behind its card back (the book's painting), set on its section's shelf. Uncollected cards lie face down, collected ones face up; tap a deck to fan it. A sample: Ruth's deck."
             height={520}
           >
             <DeckSpecimen faces={ruthFaces} back={ruthBack} />

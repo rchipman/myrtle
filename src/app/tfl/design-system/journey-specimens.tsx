@@ -198,7 +198,7 @@ export function PassportSpecimen() {
   );
 }
 
-/** One book's deck on its era's shelf: none collected, some, all. */
+/** One book's deck on its section's shelf: none collected, some, all. */
 export function DeckSpecimen({
   faces,
   back,

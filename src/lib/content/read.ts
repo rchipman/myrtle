@@ -9,6 +9,7 @@ import type { Book, Claim, KeyIdea } from "./schema";
 
 export type Genre = (typeof GENRES)[number];
 
+/** What kind of book it is, said on its own page. Lists of books go by section (lib/bible/sections.ts). */
 export const GENRE_LABEL: Record<Genre, string> = {
   law: "Law",
   history: "History",
@@ -30,7 +31,7 @@ const GENRE_STARTS: ReadonlyArray<[osis: string, genre: Genre]> = [
   ["Rev", "apocalypse"],
 ];
 
-/** The shelf genre of any of the 66 books, written in Myrtle or not. */
+/** The genre of any of the 66 books, written in Myrtle or not. */
 export function canonGenre(osis: string): Genre {
   const i = bookIndex(osis);
   let genre: Genre = "law";
@@ -51,18 +52,6 @@ export function spineSize(chapters: number): { height: number; width: number } {
 /** Books in canonical (Bible) order. */
 export function canonicalOrder<T extends Pick<Book, "osis">>(books: T[]): T[] {
   return [...books].sort((a, b) => bookIndex(a.osis) - bookIndex(b.osis));
-}
-
-/** Genres in spec order, each with its books in canonical order; empty genres are dropped. */
-export function groupByGenre<T extends Pick<Book, "osis" | "genre">>(
-  books: T[],
-): Array<{ genre: Genre; label: string; books: T[] }> {
-  const ordered = canonicalOrder(books);
-  return GENRES.map((genre) => ({
-    genre,
-    label: GENRE_LABEL[genre],
-    books: ordered.filter((b) => b.genre === genre),
-  })).filter((g) => g.books.length > 0);
 }
 
 /**

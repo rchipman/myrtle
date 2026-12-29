@@ -1,7 +1,7 @@
 "use client";
 /**
- * The Read shelf: all 66 books as spines in Bible order, grouped by genre,
- * on one shelf that scrolls sideways. Every book is a link: taking it slides
+ * The Read shelf: all 66 books as spines in Bible order, under the nine
+ * sections, on one shelf that scrolls sideways. Every book is a link: taking it slides
  * the spine up off the shelf, then the book opens full screen in focus mode
  * (/read/[book]/open), where the reader picks the key ideas or the Bible text.
  * All 66 books have both (Rob, 2026-12-18, shelf-caveat-line).
@@ -200,8 +200,8 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
           <div className="flex w-max items-end gap-(--space-5)">
             {groups.map((g) => (
               <section
-                key={g.genre}
-                aria-labelledby={`shelf-${g.genre}`}
+                key={g.id}
+                aria-labelledby={`shelf-${g.id}`}
                 className="flex flex-col"
               >
                 <ul className="flex items-end gap-0.5 border-b-[6px] border-rule-strong px-1">
@@ -245,7 +245,7 @@ export function Bookshelf({ groups }: { groups: ShelfGroup[] }) {
                   })}
                 </ul>
                 <h2
-                  id={`shelf-${g.genre}`}
+                  id={`shelf-${g.id}`}
                   className="mt-2 px-1 type-ui-heading text-ink"
                 >
                   {g.label}

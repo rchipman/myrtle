@@ -40,7 +40,7 @@ import type { PathInfo } from "@/lib/progress/path";
 import { RuledHeading } from "@/components/myrtle/ornament";
 import type { QuestionView, QuizView } from "@/components/progress/quiz";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
-import { canonGenre, GENRE_LABEL } from "@/lib/content/read";
+import { bySection } from "@/lib/bible/sections";
 import type { Award } from "@/lib/content/schema";
 import { addDays, localDay, type Day } from "@/lib/progress/dates";
 import { deckAwards, deckAwardsEarned } from "@/lib/progress/deck-awards";
@@ -990,13 +990,7 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
   }).filter((s) => s.award || s.arcs.length > 0);
   const got = (s: BookShelf) => !!s.award && earned.has(s.award.id);
   const done = shelf.filter(got).length;
-  const sections = Object.entries(GENRE_LABEL)
-    .map(([genre, label]) => ({
-      genre,
-      label,
-      books: shelf.filter((s) => canonGenre(s.info.osis) === genre),
-    }))
-    .filter((g) => g.books.length > 0);
+  const sections = bySection(shelf, (s) => s.info.osis);
   return (
     <section aria-labelledby="bookmarks">
       <RuledHeading id="bookmarks">Books of the Bible</RuledHeading>
@@ -1009,7 +1003,7 @@ function Bookmarks({ j, data }: { j: Journey; data: JourneyData }) {
       </p>
       <div className="mt-6 space-y-8">
         {sections.map((g) => (
-          <div key={g.genre} role="group" aria-label={g.label}>
+          <div key={g.id} role="group" aria-label={g.label}>
             <h3 className="flex items-baseline gap-3 font-ui">
               <span className="text-sm font-semibold">{g.label}</span>
               <span className="text-xs text-ink-muted tabular-nums">

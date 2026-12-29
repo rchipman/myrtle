@@ -7,7 +7,8 @@ import { CardBack } from "@/components/myrtle/card-back";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { cn } from "@/lib/cn";
 import type { CardBackView } from "@/lib/content/card-back";
-import { ERAS } from "@/lib/story";
+import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { bySection } from "@/lib/bible/sections";
 import { FixedFace } from "./card-face";
 import { DeckCard } from "./deck-card";
 import { DeckCard as DeckCover } from "./journey-row";
@@ -30,6 +31,7 @@ export type Deck = {
 };
 
 const STACK = 150;
+const BOOK_BY_SLUG = new Map(BOOKS.map((b) => [bookSlug(b), b]));
 
 /** A book's deck lying closed: its back on top, two cards peeking out behind. */
 function Stack({
@@ -329,9 +331,10 @@ export function Spread({
 }
 
 /**
- * Every book's deck, stacked and grouped by era (Rob, 2026-12-11: "stack the
- * card decks by era and only expand them if they click the deck ... like a
- * fan in a modal, click or swipe to go through them").
+ * Every book's deck, stacked under the nine sections of the Bible (Rob,
+ * 2026-12-28, in place of the eras), Beyond the Bible's last. A deck expands
+ * only when tapped (Rob, 2026-12-11: "like a fan in a modal, click or swipe
+ * to go through them").
  */
 export function DeckShelf({
   faces,
@@ -357,17 +360,21 @@ export function DeckShelf({
         faces: [f],
       });
   }
-  const eraOf = (d: Deck) => d.back?.era ?? "beyond";
-  const shelves = [
-    ...ERAS,
-    { id: "beyond", label: "Beyond the Bible" },
-  ] as const;
   const shown = decks.find((d) => d.id === open);
   const gotIn = (d: Deck) => d.faces.filter((f) => standing.has(f.idea)).length;
   const started = decks.filter((d) => gotIn(d) > 0).length;
   // Only the decks begun, unless asked or none are (Rob, 2026-12-11).
   const [all, setAll] = useState(false);
   const showAll = all || started === 0;
+  const listed = decks.filter((d) => showAll || gotIn(d) > 0);
+  // a deck that isn't one of the 66 books' is a Beyond era's
+  const beyond = listed.filter((d) => !BOOK_BY_SLUG.has(d.id));
+  const shelves = [
+    ...bySection(listed, (d) => BOOK_BY_SLUG.get(d.id)?.osis),
+    ...(beyond.length > 0
+      ? [{ id: "beyond", label: "Beyond the Bible", books: beyond }]
+      : []),
+  ];
   return (
     <div>
       {started > 0 && started < decks.length && (
@@ -397,18 +404,14 @@ export function DeckShelf({
         </div>
       )}
       <div className="flex flex-wrap gap-x-12 gap-y-10">
-        {shelves.map((era) => {
-          const mine = decks.filter(
-            (d) => eraOf(d) === era.id && (showAll || gotIn(d) > 0),
-          );
-          if (mine.length === 0) return null;
+        {shelves.map((shelf) => {
           return (
-            <section key={era.id} aria-labelledby={`deck-era-${era.id}`}>
-              <h3 id={`deck-era-${era.id}`} className="type-kicker text-ink">
-                {era.label}
+            <section key={shelf.id} aria-labelledby={`decks-${shelf.id}`}>
+              <h3 id={`decks-${shelf.id}`} className="type-kicker text-ink">
+                {shelf.label}
               </h3>
               <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-6 [&>li>button]:p-0">
-                {mine.map((d) => (
+                {shelf.books.map((d) => (
                   <Stack
                     key={d.id}
                     deck={d}
