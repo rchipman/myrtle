@@ -1594,15 +1594,20 @@ html[data-hard-notes="off"] .hard-note {
  * (groups-print-handout): the page's own print: classes keep the weeks; here
  * the site's header, footer and floating controls leave. A key idea's page
  * (data-handout="idea", idea-one-page-print) runs to two sheets or three, all
- * in black; its sizes are the handout: classes on its own parts. */
+ * in black; its sizes are the handout: classes on its own parts.
+ * Only a handout that is showing counts: Next keeps the page a reader just
+ * left in the document under an inline display: none, and the page they went
+ * to prints with its own header. */
 @media print {
-  body:has([data-handout]) header:has(> a[href="#main"]),
-  body:has([data-handout]) footer,
-  body:has([data-handout]) nextjs-portal {
-    display: none !important;
-  }
-  body:has([data-handout]) main {
-    padding-top: 0;
+  body:has([data-handout]:not([style*="display: none"] *)) {
+    & header:has(> a[href="#main"]),
+    & footer,
+    & nextjs-portal {
+      display: none !important;
+    }
+    & main {
+      padding-top: 0;
+    }
   }
   /* links mean nothing on paper: the stops read as plain words */
   [data-handout] a {
