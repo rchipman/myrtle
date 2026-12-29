@@ -9,7 +9,9 @@ import {
   pendingCelebrations,
   SAVING_NOTE_KEY,
   type CelebrationSource,
+  type CatalogDive,
 } from "@/lib/progress/rules";
+import { weavingKey } from "@/lib/progress/weaving";
 import type { BookmarkTier } from "@/lib/progress/chapters";
 import type { Award } from "@/lib/content/schema";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
@@ -60,7 +62,10 @@ export type MomentData = {
     series?: string;
     meaning?: string[];
   }>;
-  catalog: { books: Array<{ id: string; title: string }> };
+  catalog: {
+    books: Array<{ id: string; title: string }>;
+    dives?: Array<Pick<CatalogDive, "id" | "sittings">>;
+  };
   cardTitles?: Record<string, string>;
 };
 
@@ -243,8 +248,13 @@ export function nextMoment(
 
   if (pending.saving) return savingMoment(saved);
 
-  if (pending.awards.length > 0) {
-    const a = data.awards.find((x) => x.id === pending.awards[0])!;
+  // a weaving's own celebration tells of its award, so the toast waits until
+  // that has played (dive-weaving-moment)
+  const awards = pending.awards
+    .map((id) => data.awards.find((x) => x.id === id)!)
+    .filter((a) => !weavingDue(a, data, seen));
+  if (awards.length > 0) {
+    const a = awards[0];
     const greeting = name ? `Well done, ${name}.` : undefined;
     // a progressive badge's tier: its level, and what it means
     const tiers = a.series
@@ -279,6 +289,17 @@ export function nextMoment(
 
   if (pending.choice) return choiceMoment();
   return null;
+}
+
+/** An award for a dive whose weaving has still to come off its loom before the reader. */
+function weavingDue(
+  { rule }: MomentData["awards"][number],
+  { catalog }: MomentData,
+  seen: Record<string, number>,
+): boolean {
+  if (rule?.type !== "deep-dive-complete") return false;
+  const dive = catalog.dives?.find((d) => d.id === rule.dive);
+  return !!dive?.sittings && !(weavingKey(dive.id) in seen);
 }
 
 /** What a book's (or an arc's) award looks like in the celebration. */

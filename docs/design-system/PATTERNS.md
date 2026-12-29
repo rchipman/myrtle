@@ -168,6 +168,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/look-it-up.tsx`: `LookItUp`. A pane of notes, highlights and the Bible during a review.
 - `progress/marks.tsx`: `CardMark`, `BookEmblem`. A collected card's corner mark; a book's round emblem.
 - `progress/modal-chrome.tsx`: `ModalDim`, `ModalClose`. The one chrome of every My Journey modal.
+- `progress/weaving-celebration.tsx`: `WeavingCelebration`. The celebration when a deep dive's last sitting is finished: the last band weaves in and the cloth comes off its loom. `deep-dive/use-weaving-moment.ts` says when it, or a band on the loom, plays.
 - `progress/passport-celebration.tsx`: `PassportCelebration`. The celebration when a path is walked.
 - `progress/progress-pop.tsx`: `Poppable`, `Popover`. A thing that opens its progress when pressed.
 - `progress/quiz.tsx`: `QuestionCard`, `Quiz`, `Nudge`. Questions one at a time, answered by tap or number key; with `retry` (Paths, dives) a miss is a `Nudge` and another try, never the answer.

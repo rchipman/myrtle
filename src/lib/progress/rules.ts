@@ -120,7 +120,13 @@ export type CatalogBook = {
   chapters?: ChapterQuizRef[];
 };
 /** A deep dive: its quiz id (one per dive) and every question id in it. */
-export type CatalogDive = { id: string; quiz: string; questions: string[] };
+export type CatalogDive = {
+  id: string;
+  quiz: string;
+  questions: string[];
+  /** Each sitting's questions, for a dive that earns a weaving (weaving.ts). */
+  sittings?: Array<{ id: string; questions: string[] }>;
+};
 /** A path, for its award: each session's ideas, and the ids of those with a card. */
 export type CatalogPath = {
   id: string;

@@ -59,7 +59,8 @@ The lists are:
   deck.
 - `mode`: Explorer or Scholar. It changes how progress is read, never what is
   kept.
-- `seen`: celebrations already shown (`station:ur`, `award:seven-days`).
+- `seen`: celebrations already shown (`station:ur`, `award:seven-days`,
+  `weaving:abraham` for a finished weaving, `weaving:abraham:the-story` for a band).
 
 A book's own progress, the Bible's chapters and a Path session's progress are
 kept apart (`bookSide`, `sessionSide`), but the card shelf, reviews, streaks

@@ -252,6 +252,15 @@ describe("review presets", () => {
     });
   });
 
+  it("count a finished weaving as already watched", () => {
+    const seen = (name: string) =>
+      Object.keys(reachedSeen(build(name), content, NOW)).filter((k) =>
+        k.startsWith("weaving:"),
+      );
+    expect(seen("abraham-folio-half")).toHaveLength(2);
+    expect(seen("abraham-folio-drawn")).toContain("weaving:abraham");
+  });
+
   it("land with nothing left to celebrate, unless they ask for it", () => {
     const today = localDay(NOW);
     const due = (name: string) => {

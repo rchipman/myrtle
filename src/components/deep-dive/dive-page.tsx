@@ -418,10 +418,11 @@ export function DivePage({
             </nav>
           )}
 
-          {weaving && lastSitting && (
+          {weaving && sitting && (
             <DiveWeavingPanel
               view={weaving}
               sections={sectionRefs}
+              onceFinished={!lastSitting}
               className="mt-16"
             />
           )}

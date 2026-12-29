@@ -31,6 +31,7 @@ export function LiftShell({
   captionShown,
   closeLabel,
   onClose,
+  onLeave,
   closeAt,
   children,
 }: {
@@ -53,6 +54,8 @@ export function LiftShell({
   note?: ReactNode;
   captionShown: boolean;
   onClose: () => void;
+  /** As it starts back down, so a part cut short can end as it should land. */
+  onLeave?: () => void;
   /** Sets itself back down on its own this many ms after it lifts. */
   closeAt?: number;
   /** Names the X for screen readers, e.g. "Back to my decks". */
@@ -106,6 +109,7 @@ export function LiftShell({
   const close = () => {
     if (down.current) return;
     down.current = true;
+    onLeave?.();
     setLeaving(true);
     setPos({ t: home(), ease: true });
     setTimeout(

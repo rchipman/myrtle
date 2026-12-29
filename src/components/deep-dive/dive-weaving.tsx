@@ -10,7 +10,8 @@
  *
  * Where the reader stands comes from weavingStanding (lib/progress/weaving.ts).
  */
-import { useId } from "react";
+import dynamic from "next/dynamic";
+import { useId, useRef } from "react";
 import type { WeavingView } from "@/lib/content/dive-weaving";
 import { useProgress } from "@/lib/progress/hooks";
 import { weavingStanding, type WeavingStanding } from "@/lib/progress/weaving";
@@ -25,6 +26,14 @@ import {
   type WeavingSign,
 } from "@/lib/weaving";
 import { woodGrain, type Plank } from "@/lib/wood-grain";
+import { useWeavingMoment } from "./use-weaving-moment";
+
+/** Loaded only when a weaving is finished, so its code stays off the page. */
+const WeavingCelebration = dynamic(() =>
+  import("@/components/progress/weaving-celebration").then(
+    (m) => m.WeavingCelebration,
+  ),
+);
 
 /** Where the reader stands on a dive's weaving; null until progress loads. */
 export function useWeavingStanding(view: WeavingView): WeavingStanding | null {
@@ -122,29 +131,56 @@ function Grain({ plank }: { plank: Plank }) {
   );
 }
 
+/** A weaving partway through its making, while it is woven before the reader. */
+export type WeavingPlay = {
+  /** Bands woven so far, a part of one counting (3.5). */
+  bands: number;
+  /** The loom gone from around it, the cloth hanging from its rod. */
+  off: boolean;
+  /** Its thread turned gold, with the fringe and the rod's caps. */
+  gold: boolean;
+  diamond: boolean;
+};
+
+/** Rows of stitches a band is woven in, one at a time. */
+export const BAND_ROWS = 9;
+
 /** One weaving, drawn at the width its container gives it. */
 export function DiveWeaving({
   view,
   standing,
+  play,
   className,
 }: {
   view: WeavingView;
   standing: WeavingStanding | null;
+  /** Draws it at this moment of its making instead, easing from one to the next. */
+  play?: WeavingPlay;
   className?: string;
 }) {
   const id = `weaving-${useId().replace(/[^a-zA-Z0-9-]/g, "")}`;
   const dye = WEAVING_DYES[view.dye];
   const total = view.sittings.length;
-  const offLoom = !!standing?.offLoom;
+  const offLoom = play ? play.off : !!standing?.offLoom;
+  const gold = play ? play.gold : offLoom;
+  const diamond = play ? play.diamond : !!standing?.diamond;
+  const ease = (what: string) =>
+    play ? { transition: `${what} .7s ease-in-out` } : undefined;
+  /** Drawn from the start while it plays, and shown when its time comes. */
+  const fade = (shown: boolean) =>
+    play ? { opacity: shown ? 1 : 0, ...ease("opacity") } : undefined;
   // a band for each sitting finished, in the dive's order; a sitting done
   // out of turn closes up, as a loom leaves no gap
   const woven = view.sittings.filter((_, i) => standing?.finished[i]);
   const { x, y, w, h } = CLOTH;
   const band = h / total;
-  const edge = y + woven.length * band;
+  const foot = y + woven.length * band;
+  /** How far down the cloth has been woven: its foot, unless it is playing. */
+  const edge = play ? Math.min(foot, y + play.bands * band) : foot;
+  const toCome = Math.floor((edge - y) / band + 0.001);
   const label = !standing
     ? `${view.name}'s weaving`
-    : offLoom
+    : standing.offLoom
       ? `${view.name}'s weaving: finished, off the loom${standing.diamond ? ", every question right" : ""}`
       : `${view.name}'s weaving: ${standing.done} of ${standing.total} bands woven`;
   return (
@@ -155,6 +191,7 @@ export function DiveWeaving({
       className={cn(
         "relative w-full",
         // hung from its rod, a little askew
+        play && "origin-top transition-transform duration-700",
         offLoom && "origin-top -rotate-2",
         className,
       )}
@@ -187,10 +224,21 @@ export function DiveWeaving({
               <stop key={c} offset={i / 2} stopColor={c} />
             ))}
           </linearGradient>
+          {edge < foot && (
+            <clipPath id={`${id}-woven`}>
+              {/* room at the sides for the cloth's shadow */}
+              <rect
+                x={x - 20}
+                y={y - 20}
+                width={w + 40}
+                height={edge - y + 20}
+              />
+            </clipPath>
+          )}
         </defs>
 
-        {!offLoom && (
-          <>
+        {(play || !offLoom) && (
+          <g style={fade(!offLoom)}>
             {POSTS.map((p) => (
               <g key={p.x}>
                 <rect
@@ -235,8 +283,8 @@ export function DiveWeaving({
                 key={theme}
                 className={theme}
                 d={view.sittings
-                  .slice(woven.length)
-                  .map((_, i) => `M${x} ${edge + (i + 1) * band}h${w}`)
+                  .slice(toCome)
+                  .map((_, i) => `M${x} ${y + (toCome + i + 1) * band}h${w}`)
                   .join("")}
                 stroke={stroke}
                 strokeOpacity={opacity}
@@ -256,16 +304,16 @@ export function DiveWeaving({
                 <circle cx={cx} cy="325" r="2" fill={LOOM.clayHole} />
               </g>
             ))}
-          </>
+          </g>
         )}
 
         {woven.length > 0 && (
-          <>
+          <g clipPath={edge < foot ? `url(#${id}-woven)` : undefined}>
             <rect
               x={x}
               y={y}
               width={w}
-              height={edge - y}
+              height={foot - y}
               fill={dye.wool}
               style={{ filter: LOOM.clothShadow }}
             />
@@ -283,11 +331,13 @@ export function DiveWeaving({
                   />
                   <path
                     d={signPath(s.sign, top, band)}
-                    fill={dyed ? (offLoom ? LOOM.gold : dye.plain) : dye.wool}
+                    fill={dyed ? (gold ? LOOM.gold : dye.plain) : dye.wool}
+                    style={ease("fill")}
                   />
                   <path
                     d={`M${x} ${top + 4}h${w}M${x} ${top + band - 4}h${w}`}
-                    stroke={offLoom ? LOOM.gold : dye.edge}
+                    stroke={gold ? LOOM.gold : dye.edge}
+                    style={ease("stroke")}
                     strokeWidth="3"
                     strokeDasharray={dyed ? undefined : "8 4"}
                   />
@@ -298,28 +348,29 @@ export function DiveWeaving({
               x={x}
               y={y}
               width={w}
-              height={edge - y}
+              height={foot - y}
               fill={`url(#${id}-stitch)`}
             />
-          </>
+          </g>
         )}
 
-        {offLoom && (
+        {(play || offLoom) && (
           <path
+            style={fade(offLoom)}
             d={Array.from(
               { length: 17 },
               (_, i) => `M${x + i * 12} ${y + h}l${i % 2 ? -3 : 3} 26`,
             ).join("")}
-            stroke={LOOM.gold}
+            stroke={gold ? LOOM.gold : dye.plain}
             strokeWidth="3.4"
             strokeLinecap="round"
           />
         )}
-        {standing?.diamond && (
-          <>
+        {(diamond || (play && standing?.diamond)) && (
+          <g style={fade(diamond)}>
             <Diamond r={17} fill={dye.wool} stroke={LOOM.gold} />
             <Diamond r={10} fill={LOOM.gold} stroke={LOOM.goldEdge} />
-          </>
+          </g>
         )}
 
         {/* the beam, which becomes the rod the finished cloth hangs from */}
@@ -334,7 +385,7 @@ export function DiveWeaving({
           />
           <Grain plank={BEAM} />
           {/* the beam's sawn ends, which the rod's gold caps cover */}
-          {!offLoom &&
+          {!gold &&
             [17, 283].map((cx) => (
               <g key={cx} fill="none" stroke={LOOM.grainDark}>
                 <ellipse cx={cx} cy="41" rx="4.5" ry="14" fill={LOOM.end} />
@@ -356,11 +407,11 @@ export function DiveWeaving({
                 />
               </g>
             ))}
-          {offLoom && (
-            <>
+          {(play || gold) && (
+            <g style={fade(gold)}>
               <circle cx="14" cy="41" r="10" fill={LOOM.gold} />
               <circle cx="286" cy="41" r="10" fill={LOOM.gold} />
-            </>
+            </g>
           )}
         </g>
         <text
@@ -370,12 +421,13 @@ export function DiveWeaving({
           className="font-display"
           fontSize="20"
           letterSpacing="1.5"
-          fill={offLoom ? LOOM.gold : LOOM.name}
+          fill={gold ? LOOM.gold : LOOM.name}
+          style={ease("fill")}
         >
           {view.name}
         </text>
       </svg>
-      {offLoom && (
+      {offLoom && (!play || play.gold) && (
         // over the cloth alone, at its place in the drawing
         <span
           className="absolute overflow-hidden"
@@ -397,15 +449,25 @@ export function DiveWeaving({
 export function DiveWeavingPanel({
   view,
   sections,
+  onceFinished = false,
   className,
 }: {
   view: WeavingView;
+  /** Shown only once every sitting is finished: the foot of a sitting before
+   * the last, for a reader who finishes on it. */
+  onceFinished?: boolean;
   /** The dive's sections, to link the ones with a miss once every sitting is woven. */
   sections?: DiveSectionRef[];
   className?: string;
 }) {
   const progress = useProgress();
   const standing = useWeavingStanding(view);
+  const spot = useRef<HTMLDivElement>(null);
+  const { play, lifted, away, origin, set } = useWeavingMoment(
+    view,
+    standing,
+    spot,
+  );
   const missed =
     progress && standing?.offLoom && !standing.diamond
       ? (sections ?? [])
@@ -416,6 +478,7 @@ export function DiveWeavingPanel({
           .filter((s) => s.right < s.questions.length)
       : [];
   const questions = view.sittings.reduce((n, s) => n + s.questions.length, 0);
+  if (onceFinished && !standing?.offLoom) return null;
   return (
     <aside
       aria-labelledby="dive-finish"
@@ -424,7 +487,19 @@ export function DiveWeavingPanel({
       <p id="dive-finish" className="type-kicker text-ink">
         {standing?.diamond ? "Award earned" : "The award for going deeper"}
       </p>
-      <DiveWeaving view={view} standing={standing} className="mt-3" />
+      <div ref={spot} className="mt-3" style={away}>
+        <DiveWeaving view={view} standing={standing} play={play} />
+      </div>
+      {lifted && standing && (
+        <WeavingCelebration
+          view={view}
+          standing={standing}
+          origin={origin}
+          onUp={() => set("up")}
+          onLeave={() => set("landing")}
+          onClose={() => set("down")}
+        />
+      )}
       <p className="mt-3 min-h-10 font-ui text-sm text-ink-muted">
         {!standing
           ? null

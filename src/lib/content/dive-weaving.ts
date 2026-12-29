@@ -4,6 +4,7 @@ import {
   diveQuizId,
   getContent,
   journeyAwards,
+  sittingQuestions,
   visibleDives,
 } from "@/lib/content/site-content";
 
@@ -17,6 +18,7 @@ export type WeavingView = {
   name: string;
   /** The dive's award, earned with every question right ("Friend of God"). */
   award: string;
+  awardId: string;
   dye: WeavingDye;
   quiz: string;
   sittings: Array<{
@@ -43,15 +45,13 @@ export function diveWeaving(dive: DeepDive): WeavingView | undefined {
     id: dive.id,
     name: subject?.name ?? dive.id,
     award: award.title,
+    awardId: award.id,
     dye: dive.dye,
     quiz: diveQuizId(dive.id),
-    sittings: dive.sittings.map((s) => ({
-      id: s.id,
-      title: s.title,
-      sign: s.sign,
-      questions: dive.sections
-        .filter((x) => s.sections.includes(x.id))
-        .flatMap((x) => x.questions.map((q) => q.id)),
+    sittings: sittingQuestions(dive).map((s, i) => ({
+      ...s,
+      title: dive.sittings![i].title,
+      sign: dive.sittings![i].sign,
     })),
   };
 }

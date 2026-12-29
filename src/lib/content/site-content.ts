@@ -606,11 +606,23 @@ export function journeyCatalog(): Catalog {
   return once("journeyCatalog", makeJourneyCatalog);
 }
 
+/** Each sitting of a dive with the ids of its questions, in order. */
+export function sittingQuestions(dive: DeepDive) {
+  return (dive.sittings ?? []).map((s) => ({
+    id: s.id,
+    questions: dive.sections
+      .filter((x) => s.sections.includes(x.id))
+      .flatMap((x) => x.questions.map((q) => q.id)),
+  }));
+}
+
 function makeJourneyCatalog(): Catalog {
   const dives = visibleDives().map((d) => ({
     id: d.id,
     quiz: diveQuizId(d.id),
     questions: d.sections.flatMap((s) => s.questions.map((q) => q.id)),
+    // only a dive that earns a weaving (dive-weaving.ts)
+    ...(d.sittings?.length && d.dye ? { sittings: sittingQuestions(d) } : {}),
   }));
   const books = visibleBooks().map((b) => ({
     id: b.id,

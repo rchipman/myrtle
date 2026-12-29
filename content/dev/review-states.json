@@ -573,6 +573,39 @@
     }
   },
   {
+    "name": "abraham-weaving-due",
+    "title": "Abraham weaving, about to finish",
+    "group": "Deep dives",
+    "shows": "The last sitting of Abraham's dive just finished with two answers wrong: once the loom is on screen it lifts, weaves its last band and comes off the loom",
+    "path": "/deep-dives/abraham/the-legacy#dive-finish",
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "dives": {
+        "abraham": "all"
+      },
+      "diveMisses": {
+        "abraham": 2
+      },
+      "celebrate": "weaving"
+    }
+  },
+  {
+    "name": "moses-weaving-due",
+    "title": "Moses weaving, about to finish",
+    "group": "Deep dives",
+    "shows": "The last sitting of Moses' dive just finished with every answer right: the blue weaving lifts, comes off the loom and takes its gold diamond",
+    "path": "/deep-dives/moses/the-legacy#dive-finish",
+    "recipe": {
+      "mode": "explorer",
+      "days": 3,
+      "dives": {
+        "moses": "all"
+      },
+      "celebrate": "weaving"
+    }
+  },
+  {
     "name": "scholar-start",
     "group": "Reader stages",
     "shows": "A Scholar with nothing answered yet: a stop's questions are there, unanswered, and nothing asks for a mode first",

@@ -92,6 +92,7 @@ import {
   reachedKeys,
   type BibleBookProgress,
 } from "@/lib/progress/rules";
+import { allWovenKeys } from "@/lib/progress/weaving";
 import {
   combineProgress,
   exportProgress,
@@ -1254,7 +1255,10 @@ function YourData({
       data.awards,
       today,
     );
-    markSeen(reachedKeys(sum, data.stations));
+    markSeen([
+      ...reachedKeys(sum, data.stations),
+      ...allWovenKeys(s, data.catalog),
+    ]);
     setPending(null);
     setMessage(
       outcome === "not-saved"

@@ -7,7 +7,7 @@
  * deep-dive-complete).
  */
 import type { ProgressState } from "./model";
-import { quizScore } from "./rules";
+import { quizScore, type Catalog } from "./rules";
 
 /** What the weaving needs of a dive: its quiz and each sitting's questions. */
 export type WeavingSittings = {
@@ -54,4 +54,35 @@ export function weavingStanding(
     begun: all.answered > 0,
     next: dive.sittings[finished.indexOf(false)]?.id,
   };
+}
+
+/**
+ * What of a weaving the reader has watched, in `seen`: a band once it has
+ * been woven in on a loom they were looking at, and the whole, once it has
+ * come off the loom before them (dive-weaving-moment).
+ */
+export const weavingKey = (dive: string, sitting?: string) =>
+  sitting ? `weaving:${dive}:${sitting}` : `weaving:${dive}`;
+
+/** The keys of all that is woven so far on one dive. */
+export function wovenKeys(
+  dive: { id: string; sittings: Array<{ id: string }> },
+  standing: WeavingStanding,
+): string[] {
+  return [
+    ...dive.sittings
+      .filter((_, i) => standing.finished[i])
+      .map((s) => weavingKey(dive.id, s.id)),
+    ...(standing.offLoom ? [weavingKey(dive.id)] : []),
+  ];
+}
+
+/** The keys of all that is woven so far on every dive, for progress that
+ * arrives already celebrated (an import, a review state). */
+export function allWovenKeys(state: ProgressState, catalog: Catalog): string[] {
+  return (catalog.dives ?? []).flatMap(({ id, quiz, sittings }) =>
+    sittings
+      ? wovenKeys({ id, sittings }, weavingStanding(state, { quiz, sittings }))
+      : [],
+  );
 }

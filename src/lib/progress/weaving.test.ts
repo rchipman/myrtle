@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { weavingStanding, type WeavingSittings } from "./weaving";
+import {
+  allWovenKeys,
+  weavingStanding,
+  wovenKeys,
+  type WeavingSittings,
+} from "./weaving";
 import { EMPTY_PROGRESS, type ProgressState } from "./model";
 
 const dive: WeavingSittings = {
@@ -68,5 +73,40 @@ describe("a deep dive's weaving", () => {
       dive,
     );
     expect(earned).toMatchObject({ offLoom: true, diamond: true });
+  });
+});
+
+describe("what of a weaving has been watched", () => {
+  const abraham = { id: "abraham", ...dive };
+
+  it("keeps a key for each band woven, and one for the whole off the loom", () => {
+    const two = answered([
+      ["a", true],
+      ["b", false],
+      ["c", true],
+    ]);
+    expect(wovenKeys(abraham, weavingStanding(two, dive))).toEqual([
+      "weaving:abraham:the-story",
+      "weaving:abraham:the-world",
+    ]);
+    const all = answered(
+      ["a", "b", "c", "d", "e", "f"].map((q) => [q, true] as [string, boolean]),
+    );
+    expect(wovenKeys(abraham, weavingStanding(all, dive)).at(-1)).toBe(
+      "weaving:abraham",
+    );
+  });
+
+  it("finds them for every dive in the catalog, passing over one without sittings", () => {
+    const catalog = {
+      books: [],
+      dives: [
+        { ...abraham, questions: ["a", "b", "c", "d", "e", "f"] },
+        { id: "ruth", quiz: "deep-dive-ruth", questions: ["x"] },
+      ],
+    };
+    expect(allWovenKeys(answered([["c", true]]), catalog)).toEqual([
+      "weaving:abraham:the-world",
+    ]);
   });
 });

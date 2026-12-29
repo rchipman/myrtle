@@ -189,6 +189,41 @@ describe("nextMoment", () => {
     expect(card.greeting).toBeUndefined();
   });
 
+  it("holds a deep dive's award until its weaving has come off the loom", () => {
+    const summary = { ...none, earned: [{ id: "friend-of-god" }] };
+    const dive = (sittings?: Array<{ id: string; questions: string[] }>) => ({
+      ...data,
+      awards: [
+        ...data.awards,
+        {
+          id: "friend-of-god",
+          title: "Friend of God",
+          summary: "Every question right.",
+          rule: { type: "deep-dive-complete", dive: "abraham" } as const,
+        },
+      ],
+      catalog: { ...data.catalog, dives: [{ id: "abraham", sittings }] },
+    });
+    const woven = dive([{ id: "the-story", questions: ["a"] }]);
+    expect(nextMoment(summary, {}, woven)).toBeNull();
+    // another award isn't held up behind it
+    expect(
+      nextMoment(
+        { ...none, earned: [{ id: "friend-of-god" }, { id: "seven-days" }] },
+        {},
+        woven,
+      )!.keys,
+    ).toEqual(["award:seven-days"]);
+    // its last answer put right on a later day still gets its toast
+    expect(nextMoment(summary, { "weaving:abraham": 1 }, woven)!.keys).toEqual([
+      "award:friend-of-god",
+    ]);
+    // a dive without sittings has no weaving to wait for
+    expect(nextMoment(summary, {}, dive())!.keys).toEqual([
+      "award:friend-of-god",
+    ]);
+  });
+
   it("never says fail or wrong", () => {
     const m = nextMoment({ ...none, passed: ["book:ruth"] }, {}, data)!;
     expect(`${m.overline} ${m.title} ${m.text}`).not.toMatch(/fail|wrong/i);

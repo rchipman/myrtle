@@ -43,6 +43,7 @@ import {
   reachedKeys,
   type Catalog,
 } from "@/lib/progress/rules";
+import { allWovenKeys, weavingKey } from "@/lib/progress/weaving";
 import type { Award, Station } from "@/lib/content/schema";
 import type { Tier } from "@/lib/tiers";
 import { PREFS_KEY } from "@/lib/ai-art";
@@ -102,8 +103,9 @@ export type Recipe = {
   dives?: Record<string, Amount>;
   /** Of those, how many of the first are answered wrong (a finished weaving without its diamond). */
   diveMisses?: Record<string, number>;
-  /** Leave what was reached uncelebrated, so the celebrations play. Default: all seen. */
-  celebrate?: boolean;
+  /** Leave what was reached uncelebrated, so the celebrations play. Default: all seen.
+   * "weaving" leaves only each finished dive's weaving still to come off its loom. */
+  celebrate?: boolean | "weaving";
 };
 
 export type ReviewPreset = {
@@ -357,7 +359,10 @@ export function reachedSeen(
     today,
   );
   const seen: Record<string, number> = Object.fromEntries(
-    reachedKeys(sum, content.stations).map((k) => [k, now]),
+    [
+      ...reachedKeys(sum, content.stations),
+      ...allWovenKeys(state, content.catalog),
+    ].map((k) => [k, now]),
   );
   // The big lifts (a book's stamp and seals, a deck, a passport) keep keys
   // of their own: take each one due as played until none is left.
@@ -402,6 +407,7 @@ export function applyPresets(
   let progress: ProgressState | null = null;
   let prefs: Partial<Prefs> = {};
   let celebrate = false;
+  let weave = false;
   let welcome = false;
   const keys: Record<string, string | null> = {};
   for (const p of presets) {
@@ -410,10 +416,14 @@ export function applyPresets(
     prefs = { ...prefs, ...p.prefs };
     Object.assign(keys, p.storage);
     celebrate ||= p.recipe?.celebrate === true;
+    weave ||= p.recipe?.celebrate === "weaving";
     welcome ||= p.welcome === true;
   }
   if (progress) {
     const seen = celebrate ? {} : reachedSeen(progress, content, now);
+    if (weave)
+      for (const { id } of content.catalog.dives ?? [])
+        delete seen[weavingKey(id)];
     progress = { ...progress, seen: { ...seen, ...progress.seen } };
     storage.setItem(PROGRESS_KEY, JSON.stringify(progress));
   }
