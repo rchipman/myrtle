@@ -4,10 +4,9 @@ import { BookAward } from "@/components/myrtle/book-stamp";
 import { Wreath } from "@/components/myrtle/wreath";
 import { TierLine, type BookWon } from "@/components/progress/tier-mark";
 import { cn } from "@/lib/cn";
+import type { ArcAward, BiblePanel } from "@/components/progress/bible-panel";
 import {
-  BIBLE_AWARDS_TOTAL,
   BIBLE_TIERS,
-  bibleAwardsEarned,
   type BibleAward,
   type BibleTier,
 } from "@/lib/progress/bible-awards";
@@ -94,18 +93,29 @@ function standing({ id, highest, next }: BibleAward, testWaits: boolean) {
   ].join(" ");
 }
 
+/** A row: its name and standing, then its awards beside them at full width. */
+const ROW =
+  "grid grid-cols-[minmax(0,1fr)] gap-(--space-3) py-(--space-5) @5xl:grid-cols-[13rem_minmax(0,1fr)] @5xl:items-center";
+/** A row's awards: side by side, or swiped sideways where they don't fit. */
+const AWARDS =
+  "grid gap-(--space-2) [scrollbar-width:none] @max-5xl:-mx-(--pad) @max-5xl:flex @max-5xl:snap-x @max-5xl:snap-mandatory @max-5xl:scroll-px-(--pad) @max-5xl:overflow-x-auto @max-5xl:px-(--pad)";
+const AWARD =
+  "flex flex-col items-center gap-(--space-1) text-center @max-5xl:w-32 @max-5xl:shrink-0 @max-5xl:snap-start";
+const AWARD_NAME = "font-reading text-xs leading-tight @5xl:text-sm";
+
 /**
- * The Bible's awards (awards-look; Rob, 2026-12-28): the whole Bible and each
- * testament, five tiers side by side, the ones to come drawn faint. The whole
- * Bible alone wears the wreath. Where the
- * five don't fit beside the name (a phone, a tablet), a row's tiers swipe sideways.
+ * The Bible's awards (awards-look, awards-arc-row; Rob, 2026-12-28), nearest
+ * goal first: The Whole Story's seven arcs, one stamp each, then each
+ * testament and the whole Bible, five tiers side by side. What is to come is
+ * drawn faint. The whole Bible alone wears the wreath. Where a row doesn't fit
+ * beside its name (a phone, a tablet), its awards swipe sideways.
  * A testament's row is also the way to its test (`tests`, testament-tests).
  */
 export function BibleAwards({
-  awards,
+  panel: { arcs, awards, earned, total },
   tests,
 }: {
-  awards: readonly BibleAward[];
+  panel: BiblePanel;
   tests?: Record<Testament, TestamentTestStanding>;
 }) {
   return (
@@ -116,14 +126,12 @@ export function BibleAwards({
       )}
     >
       <p className="text-right font-ui text-sm text-ink-muted tabular-nums">
-        {bibleAwardsEarned(awards)} of {BIBLE_AWARDS_TOTAL} earned
+        {earned} of {total} earned
       </p>
       <ul className="mt-2 divide-y divide-rule">
+        <ArcRow arcs={arcs} />
         {awards.map((a) => (
-          <li
-            key={a.id}
-            className="grid grid-cols-[minmax(0,1fr)] gap-(--space-3) py-(--space-5) @5xl:grid-cols-[13rem_minmax(0,1fr)] @5xl:items-center"
-          >
+          <li key={a.id} className={ROW}>
             <div>
               <h3
                 className={
@@ -146,7 +154,7 @@ export function BibleAwards({
               // so the keyboard can reach a row that swipes, in Safari too
               tabIndex={0}
               aria-label={`${a.name}, five awards`}
-              className="grid grid-cols-5 gap-(--space-2) [scrollbar-width:none] @max-5xl:-mx-(--pad) @max-5xl:flex @max-5xl:snap-x @max-5xl:snap-mandatory @max-5xl:scroll-px-(--pad) @max-5xl:overflow-x-auto @max-5xl:px-(--pad)"
+              className={cn(AWARDS, "grid-cols-5")}
             >
               {BIBLE_TIERS.map((t) => (
                 <TierItem key={t} award={a} tier={t} />
@@ -156,6 +164,49 @@ export function BibleAwards({
         ))}
       </ul>
     </div>
+  );
+}
+
+/** The Whole Story's arcs, each finished when its visa is in the passport. */
+function ArcRow({ arcs }: { arcs: readonly ArcAward[] }) {
+  const done = arcs.filter((a) => a.earned).length;
+  return (
+    <li className={ROW}>
+      <div>
+        <h3 className="type-headline-s">The Whole Story</h3>
+        <p className="font-ui text-xs text-ink-muted tabular-nums">
+          {arcs.length} arcs, {arcs.reduce((n, a) => n + a.steps, 0)} steps
+        </p>
+        <p className="mt-1 font-ui text-xs text-ink-muted tabular-nums">
+          {done || "No"} {done === 1 ? "arc" : "arcs"} finished
+          {done ? "" : " yet"}
+        </p>
+      </div>
+      <ul
+        tabIndex={0}
+        aria-label="The Whole Story, seven stamps"
+        className={cn(AWARDS, "grid-cols-7")}
+      >
+        {arcs.map((a) => (
+          <li key={a.title} className={AWARD}>
+            <span
+              role="img"
+              aria-label={`${a.title} stamp${a.earned ? "" : ", not yet"}`}
+              className={cn("grid", !a.earned && FAINT)}
+            >
+              <BookAward book={a.title} earned size={104} />
+            </span>
+            <span className={cn(AWARD_NAME, !a.earned && "text-ink-muted")}>
+              {a.title}
+            </span>
+            <span className="font-ui text-xs text-ink-muted tabular-nums">
+              {a.stamped ? `${a.stamped} of ` : ""}
+              {a.steps} steps
+            </span>
+          </li>
+        ))}
+      </ul>
+    </li>
   );
 }
 
@@ -225,7 +276,7 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
   const has = award.earned.has(tier);
   const words = TIER[tier];
   return (
-    <li className="flex flex-col items-center gap-(--space-1) text-center @max-5xl:w-32 @max-5xl:shrink-0 @max-5xl:snap-start">
+    <li className={AWARD}>
       <span
         role="img"
         aria-label={`${award.name}, ${words.award}${has ? "" : ", not yet"}`}
@@ -237,12 +288,7 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
         <BibleTierArt award={award} tier={tier} earned={has} />
       </span>
       {!whole && <TierLine {...mark(tier)} earned={has} />}
-      <span
-        className={cn(
-          "font-reading text-xs leading-tight @5xl:text-sm",
-          !has && "text-ink-muted",
-        )}
-      >
+      <span className={cn(AWARD_NAME, !has && "text-ink-muted")}>
         {words.name}
       </span>
       <span className="font-ui text-xs text-ink-muted">
@@ -251,6 +297,10 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
     </li>
   );
 }
+
+/** To come: its own drawing, only fainter. On ink the cream disc would still
+ * glow at 35%; the dark wax doesn't. */
+const FAINT = "opacity-35 grayscale ink:opacity-20";
 
 /** One tier's stamp or seal, in its own metal; faint until it is earned. */
 function BibleTierArt({
@@ -264,14 +314,11 @@ function BibleTierArt({
 }) {
   const whole = award.id === "whole";
   const { won, reflected } = mark(tier);
-  // drawn as if earned: what is to come shows its own tier, only fainter
   const stamp = (size: number): ReactNode => (
     <span
       className={cn(
         "grid",
-        !earned && "opacity-35 grayscale",
-        // on ink the cream disc would still glow; the dark wax doesn't
-        !earned && won !== "gold" && "ink:opacity-20",
+        !earned && (won === "gold" ? "opacity-35 grayscale" : FAINT),
       )}
     >
       <BookAward

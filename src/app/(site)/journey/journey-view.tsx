@@ -55,11 +55,7 @@ import {
   usageEarned,
 } from "@/components/progress/usage-awards";
 import { BibleAwards } from "@/components/progress/bible-awards";
-import {
-  BIBLE_AWARDS_TOTAL,
-  bibleAwardsEarned,
-  journeyBibleAwards,
-} from "@/lib/progress/bible-awards";
+import { biblePanel } from "@/components/progress/bible-panel";
 import {
   JournalQuestions,
   JournalReflections,
@@ -310,7 +306,7 @@ export function JourneyView({
         </>
       ) : section === "awards" ? (
         <div className="mt-8">
-          <Awards j={j} />
+          <Awards j={j} paths={paths} />
         </div>
       ) : (
         <Hub
@@ -371,9 +367,9 @@ function Hub({
         }
       : undefined;
   // as many as the awards page shows: the Bible's and the habits'
+  const bible = biblePanel(j, paths);
   const awardsEarned =
-    bibleAwardsEarned(journeyBibleAwards(j)) +
-    usageEarned(usageCounts(j.progress, j.facts.longestStreak));
+    bible.earned + usageEarned(usageCounts(j.progress, j.facts.longestStreak));
   const ideasDone = j.books.filter((b) => b.complete).length;
   const levelUpDue = useLevelUpDue(j.xp.total);
 
@@ -493,7 +489,7 @@ function Hub({
             sketch="awards"
             icon={AwardIcon}
             title="Awards"
-            detail={`${awardsEarned} of ${BIBLE_AWARDS_TOTAL + USAGE_AWARDS.length * 4} earned`}
+            detail={`${awardsEarned} of ${bible.total + USAGE_AWARDS.length * 4} earned`}
           />
         </ul>
       </nav>
@@ -873,14 +869,14 @@ const isBookmark = (a: Award) =>
  * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the habits
  * (UsageAwards). A single book's, path's or deck's award shows on it instead.
  */
-function Awards({ j }: { j: Journey }) {
+function Awards({ j, paths }: { j: Journey; paths: PathInfo[] }) {
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-(--space-7)">
       <section aria-labelledby="bible-awards">
         <RuledHeading id="bible-awards">The Bible</RuledHeading>
         <div className="mt-6">
           <BibleAwards
-            awards={journeyBibleAwards(j)}
+            panel={biblePanel(j, paths)}
             tests={j.facts.testamentTests}
           />
         </div>

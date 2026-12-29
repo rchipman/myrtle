@@ -141,7 +141,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/all-marks.tsx`: `AllMarks`. My Journey's notes and highlights, book by book.
 - `progress/award-badge.tsx`: `AwardBadge`. The award stamp for habits, in four tiers.
 - `progress/award-lifts.tsx`: `AwardLift`. Plays an award's celebration where it is earned, then marks it seen.
-- `progress/bible-awards.tsx`: `BibleAwards`. The Awards page's rows for the whole Bible and each testament, five tiers each.
+- `progress/bible-awards.tsx`: `BibleAwards`. The Awards page's Bible panel: The Whole Story's seven arcs, one stamp each, then a row of five tiers for each testament and the whole Bible. Its rows and count come from `biblePanel` (bible-panel.ts).
 - `progress/book-button.tsx`: `BookButton`. The book being read as a progress object in the reader's top bar; opens the book.
 - `progress/book-celebration.tsx`: `BookCelebration`. The celebration when a book is won: stamp or seal pressed in.
 - `progress/book-open.tsx`: `OpenBook`, `OpeningBook`. A book opened on its chapters; OpeningBook lifts it open with LiftBook.

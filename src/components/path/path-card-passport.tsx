@@ -7,7 +7,7 @@
  * the card's stretched link, so a tap on it opens the passport, not the path.
  */
 import { MiniPassport } from "@/components/passport/passport-modal";
-import { openingSpread, passportArcs } from "@/components/passport/path-arcs";
+import { openingSpread, readerArcs } from "@/components/passport/path-arcs";
 import { passportWon } from "@/components/progress/won";
 import { cn } from "@/lib/cn";
 import { useProgress } from "@/lib/progress/hooks";
@@ -26,16 +26,7 @@ export function PathCardPassport({
   const state = useProgress();
   const p = state ? pathProgress(state, path) : null;
   const tier = state ? pathTestStanding(state, path).tier : null;
-  const arcs = passportArcs(
-    path.id,
-    p?.sessions ?? [],
-    (path.sideStops ?? []).map((x) => ({
-      id: x.id,
-      after: x.after,
-      complete: !!p?.sideStops.find((y) => y.id === x.id)?.complete,
-      gilt: !!p?.sideStops.find((y) => y.id === x.id)?.gilt,
-    })),
-  );
+  const arcs = readerArcs(path, p);
   return (
     <span
       className={cn(

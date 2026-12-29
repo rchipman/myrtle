@@ -11,7 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import { MiniPassport } from "@/components/passport/passport-modal";
 import {
   openingSpread,
-  passportArcs,
+  readerArcs,
   stepStop,
 } from "@/components/passport/path-arcs";
 import { DonutBadge } from "@/components/progress/deck-button";
@@ -70,16 +70,7 @@ export function PathPassportButton() {
   }, [due, session]);
   if (!path) return null;
   const tier = state ? pathTestStanding(state, path).tier : null;
-  const arcs = passportArcs(
-    path.id,
-    p?.sessions ?? [],
-    (path.sideStops ?? []).map((x) => ({
-      id: x.id,
-      after: x.after,
-      complete: !!p?.sideStops.find((y) => y.id === x.id)?.complete,
-      gilt: !!p?.sideStops.find((y) => y.id === x.id)?.gilt,
-    })),
-  );
+  const arcs = readerArcs(path, p);
   const got = p?.completed ?? 0;
   const stop = stepStop(arcs, p?.sessions ?? path.sessions, session)?.stop.id;
   const of = p?.total ?? path.sessions.length;

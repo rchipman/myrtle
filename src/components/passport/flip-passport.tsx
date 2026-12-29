@@ -17,7 +17,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Flower } from "@/components/myrtle/brand";
 import { INK, PAPER, Stamp } from "./stamp";
 import { PathStamp, RibbonSeal, Visa, type SealTier } from "./awards";
-import { ARCS, FRAME_OF, arcsPad, type Arc, type Stop } from "./arcs";
+import { ARCS, FRAME_OF, arcDone, arcsPad, type Arc, type Stop } from "./arcs";
 import { leafOf } from "@/lib/phone-lift";
 import { METAL } from "@/lib/tiers";
 
@@ -42,7 +42,7 @@ function count(arc: Arc) {
     got,
     sides: sides.length,
     sidesGot: sides.filter((x) => x.got).length,
-    all: got === main,
+    all: arcDone(arc),
   };
 }
 
@@ -1787,16 +1787,14 @@ const ORDER = ARCS.flatMap((a, i) =>
 /** Every road stamp on an arc's page: the visa waits for those. Side stops are never needed, so the visa never waits on them (2026-12-13). */
 const pageIds = (a: Arc) => a.stops.map((x) => x.id);
 /** What the reader holds at the start: their stamps, the visa of every finished arc, and the path's own stamp once all are in. */
-function startOf(arcs: Arc[]) {
+export function startOf(arcs: Arc[]) {
   const ids = new Set(
     arcs
       .flatMap((a) => a.stops.flatMap((x) => [x, ...(x.side ?? [])]))
       .filter((x) => x.got)
       .map((x) => x.id),
   );
-  const visas = arcs
-    .filter((a) => pageIds(a).every((id) => ids.has(id)))
-    .map((a) => `visa-${a.n}`);
+  const visas = arcs.filter(arcDone).map((a) => `visa-${a.n}`);
   const all = visas.length === arcs.length && arcs !== ARCS;
   return new Set([...ids, ...visas, ...(all ? ["done"] : [])]);
 }

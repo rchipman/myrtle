@@ -31,6 +31,10 @@ import {
   bibleAwardsEarned,
   journeyBibleAwards,
 } from "@/lib/progress/bible-awards";
+import { arcAwards, biblePanel } from "@/components/progress/bible-panel";
+import { ARCS } from "@/components/passport/arcs";
+import { startOf } from "@/components/passport/flip-passport";
+import { readerArcs } from "@/components/passport/path-arcs";
 import { bibleBookProgress } from "@/lib/progress/rules";
 
 const NOW = new Date(2026, 11, 15, 9, 30).getTime();
@@ -113,6 +117,40 @@ describe("review presets", () => {
     expect(NT.books).toEqual({ sealed: 27, total: 27, next: null });
     expect(OT.open).toBe(false);
     expect(OT.books).toEqual({ sealed: 0, total: 39, next: "genesis" });
+  });
+
+  it("show an arc earned exactly when the passport has its visa", () => {
+    const whole = content.paths.find((p) => p.id === "whole-story")!;
+    const earned = (name: string) => {
+      const state = build(name);
+      const arcs = arcAwards(state, content.paths);
+      const held = startOf(readerArcs(whole, pathProgress(state, whole))!);
+      expect(arcs.map((a) => a.earned)).toEqual(
+        ARCS.map((a) => held.has(`visa-${a.n}`)),
+      );
+      return arcs.filter((a) => a.earned).length;
+    };
+    expect(earned("bible-sections-partway")).toBe(2);
+    expect(earned("passport-half")).toBe(3);
+    expect(earned("passport-full")).toBe(7);
+    expect(earned("mid-genesis")).toBe(0);
+    // the row's steps are the path's own
+    const all = arcAwards(build("passport-full"), content.paths);
+    expect(all.reduce((n, a) => n + a.steps, 0)).toBe(whole.sessions.length);
+  });
+
+  it("count the arcs in the Bible panel's total", () => {
+    const state = build("bible-sections-partway");
+    const sum = journeySummary(
+      state,
+      content.catalog,
+      content.stations!,
+      content.awards!,
+      localDay(NOW),
+    );
+    expect(
+      biblePanel({ ...sum, progress: state }, content.paths),
+    ).toMatchObject({ earned: 2, total: 22 });
   });
 
   it("land with nothing left to celebrate, unless they ask for it", () => {

@@ -21,6 +21,9 @@ export type Arc = {
   stops: Stop[];
 };
 
+/** An arc is finished, and its visa stamped, once every stop on its road is; its side stops are never needed. */
+export const arcDone = (arc: Arc) => arc.stops.every((x) => x.got);
+
 export const FRAMES: Frame[] = [
   "seal",
   "square",

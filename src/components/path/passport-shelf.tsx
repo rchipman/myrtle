@@ -14,7 +14,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "@/components/myrtle/link";
 import { MiniPassport } from "@/components/passport/passport-modal";
-import { openingSpread, passportArcs } from "@/components/passport/path-arcs";
+import { openingSpread, readerArcs } from "@/components/passport/path-arcs";
 import { cn } from "@/lib/cn";
 import { pathHref, pathTestHref } from "@/lib/path-href";
 import { readerMode } from "@/lib/progress/rules";
@@ -45,16 +45,7 @@ export function PassportShelf({ paths }: { paths: PathInfo[] }) {
       completed: p?.completed ?? 0,
       total: p?.total ?? path.sessions.length,
       // side stops stamp only when walked; never needed for the rest
-      arcs: passportArcs(
-        path.id,
-        p?.sessions ?? [],
-        (path.sideStops ?? []).map((x) => ({
-          id: x.id,
-          after: x.after,
-          complete: !!p?.sideStops.find((y) => y.id === x.id)?.complete,
-          gilt: !!p?.sideStops.find((y) => y.id === x.id)?.gilt,
-        })),
-      ),
+      arcs: readerArcs(path, p),
     };
   });
   const scholar = !!state && readerMode(state) === "scholar";

@@ -80,7 +80,7 @@ function testamentAward(
   );
 }
 
-/** The three awards, in the order the page shows them. */
+/** The three awards, in the order the page shows them: the nearest goal first. */
 export function bibleAwards(
   books: readonly BookRead[],
   tests: TestamentTests = {},
@@ -89,9 +89,9 @@ export function bibleAwards(
   const ot = testamentAward("OT", read, tests.OT ?? null);
   const nt = testamentAward("NT", read, tests.NT ?? null);
   return [
-    award("whole", BOOKS, (t) => ot.earned.has(t) && nt.earned.has(t)),
-    ot,
     nt,
+    ot,
+    award("whole", BOOKS, (t) => ot.earned.has(t) && nt.earned.has(t)),
   ];
 }
 
@@ -105,7 +105,8 @@ export const journeyBibleAwards = (j: {
     NT: j.facts.testamentTests?.NT.tier,
   });
 
-/** How many tiers there are to earn, and how many of them are. */
+/** How many tiers there are to earn, and how many of them are. The panel's
+ * own count, with the Whole Story's arcs, is `biblePanel`. */
 export const BIBLE_AWARDS_TOTAL = 3 * BIBLE_TIERS.length;
 export const bibleAwardsEarned = (awards: readonly BibleAward[]) =>
   awards.reduce((n, a) => n + a.earned.size, 0);

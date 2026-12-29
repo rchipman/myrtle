@@ -1,3 +1,4 @@
+import type { PathInfo, PathProgress } from "@/lib/progress/path";
 import { INK } from "./ink";
 import { ARCS, FRAMES, arcsPad, type Arc, type Stop } from "./arcs";
 
@@ -751,6 +752,22 @@ export function passportArcs(
     })),
   }));
 }
+
+/** A path's passport as this reader has it, side stops and all. */
+export const readerArcs = (path: PathInfo, p: PathProgress | null) =>
+  passportArcs(
+    path.id,
+    p?.sessions ?? [],
+    (path.sideStops ?? []).map((x) => {
+      const side = p?.sideStops.find((y) => y.id === x.id);
+      return {
+        id: x.id,
+        after: x.after,
+        complete: !!side?.complete,
+        gilt: !!side?.gilt,
+      };
+    }),
+  );
 
 /** A finished path's parts, every stop stamped (its celebration). */
 export function fullArcs(id: string): Arc[] | null {
