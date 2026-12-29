@@ -9,6 +9,7 @@ import {
   BIBLE_TIERS,
   type BibleAward,
   type BibleTier,
+  type SectionAward,
 } from "@/lib/progress/bible-awards";
 import {
   testamentTestHref,
@@ -106,13 +107,14 @@ const AWARD_NAME = "font-reading text-xs leading-tight @5xl:text-sm";
 /**
  * The Bible's awards (awards-look, awards-arc-row; Rob, 2026-12-28), nearest
  * goal first: The Whole Story's seven arcs, one stamp each, then each
- * testament and the whole Bible, five tiers side by side. What is to come is
+ * testament and the whole Bible, five tiers side by side. Under a testament's
+ * tiers, one stamp for each of its sections (awards-section-stamps). What is to come is
  * drawn faint. The whole Bible alone wears the wreath. Where a row doesn't fit
  * beside its name (a phone, a tablet), its awards swipe sideways.
  * A testament's row is also the way to its test (`tests`, testament-tests).
  */
 export function BibleAwards({
-  panel: { arcs, awards, earned, total },
+  panel: { arcs, awards, sections, earned, total },
   tests,
 }: {
   panel: BiblePanel;
@@ -160,10 +162,100 @@ export function BibleAwards({
                 <TierItem key={t} award={a} tier={t} />
               ))}
             </ul>
+            {a.id !== "whole" && (
+              <SectionStamps
+                name={a.name}
+                sections={sections.filter((s) => s.testament === a.id)}
+              />
+            )}
           </li>
         ))}
       </ul>
     </div>
+  );
+}
+
+/** A testament's sections, under its tiers: the same two columns. */
+function SectionStamps({
+  name,
+  sections,
+}: {
+  name: string;
+  sections: readonly SectionAward[];
+}) {
+  const six = sections.length > 3;
+  return (
+    <>
+      <div className="mt-(--space-3)">
+        <h4 className="font-ui text-sm font-medium">Its sections</h4>
+        <p className="font-ui text-xs text-ink-muted">
+          A stamp for each one you read through
+        </p>
+      </div>
+      <ul
+        tabIndex={0}
+        aria-label={`${name}, section stamps`}
+        className={cn(
+          AWARDS,
+          "@5xl:mt-(--space-3)",
+          six ? "grid-cols-6" : "grid-cols-3",
+        )}
+      >
+        {sections.map((s) => (
+          <StampItem
+            key={s.id}
+            name={s.name}
+            earned={s.earned}
+            size={72}
+            bare
+            // three to a row, every name fits on one line
+            nameLines={six ? "min-h-[2lh]" : "@max-5xl:min-h-[2lh]"}
+            progress={`${s.read} of ${s.chapters} chapters`}
+          />
+        ))}
+      </ul>
+    </>
+  );
+}
+
+/** An award of one stamp, no tiers: an arc or a section. */
+function StampItem({
+  name,
+  earned,
+  size,
+  bare,
+  nameLines,
+  progress,
+}: {
+  name: string;
+  earned: boolean;
+  size: number;
+  /** No name round the rim, where it would be too small to read. */
+  bare?: boolean;
+  /** Room for the row's longest name, so the counts line up. */
+  nameLines: string;
+  progress: string;
+}) {
+  return (
+    <li className={AWARD}>
+      <span
+        role="img"
+        aria-label={`${name} stamp${earned ? "" : ", not yet"}`}
+        className={cn(
+          // under a testament's stamp in size, as the lesser award
+          "mb-(--space-2) grid @max-5xl:scale-[0.825]",
+          !earned && FAINT,
+        )}
+      >
+        <BookAward book={name} earned size={size} bare={bare} />
+      </span>
+      <span className={cn(AWARD_NAME, nameLines, !earned && "text-ink-muted")}>
+        {name}
+      </span>
+      <span className="font-ui text-xs text-ink-muted tabular-nums">
+        {progress}
+      </span>
+    </li>
   );
 }
 
@@ -188,33 +280,14 @@ function ArcRow({ arcs }: { arcs: readonly ArcAward[] }) {
         className={cn(AWARDS, "grid-cols-7")}
       >
         {arcs.map((a) => (
-          <li key={a.title} className={AWARD}>
-            <span
-              role="img"
-              aria-label={`${a.title} stamp${a.earned ? "" : ", not yet"}`}
-              className={cn(
-                // under a testament's stamp in size, as the lesser award
-                "mb-(--space-2) grid @max-5xl:scale-[0.825]",
-                !a.earned && FAINT,
-              )}
-            >
-              <BookAward book={a.title} earned size={80} />
-            </span>
-            <span
-              className={cn(
-                AWARD_NAME,
-                // two lines for every name, so the step counts line up
-                "@5xl:min-h-[2lh]",
-                !a.earned && "text-ink-muted",
-              )}
-            >
-              {a.title}
-            </span>
-            <span className="font-ui text-xs text-ink-muted tabular-nums">
-              {a.stamped ? `${a.stamped} of ` : ""}
-              {a.steps} steps
-            </span>
-          </li>
+          <StampItem
+            key={a.title}
+            name={a.title}
+            earned={a.earned}
+            size={80}
+            nameLines="@5xl:min-h-[2lh]"
+            progress={`${a.stamped ? `${a.stamped} of ` : ""}${a.steps} steps`}
+          />
         ))}
       </ul>
     </li>

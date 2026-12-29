@@ -9,6 +9,7 @@
  * The whole Bible has a tier once both testaments do.
  */
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
+import { SECTIONS, type BibleSection } from "@/lib/bible/sections";
 import { TIERS, type Tier } from "@/lib/tiers";
 import type { AwardFacts, BibleBookProgress } from "./rules";
 import { TESTAMENT_NAME } from "./testament-test";
@@ -105,8 +106,35 @@ export const journeyBibleAwards = (j: {
     NT: j.facts.testamentTests?.NT.tier,
   });
 
+/** A section of the Bible as an award: one stamp for its last chapter read,
+ * no tiers and no test (awards-section-stamps; Rob, 2026-12-28). */
+export type SectionAward = Pick<BibleSection, "id" | "name" | "testament"> & {
+  chapters: number;
+  read: number;
+  earned: boolean;
+};
+
+/** The nine section stamps, in Bible order. */
+export function sectionAwards(books: readonly BookRead[]): SectionAward[] {
+  const read = new Map(books.map((b) => [b.id, b.chaptersRead]));
+  return SECTIONS.map(({ id, name, testament, books: infos, chapters }) => {
+    const done = infos.reduce(
+      (n, b) => n + Math.min(read.get(bookSlug(b)) ?? 0, b.chapters),
+      0,
+    );
+    return {
+      id,
+      name,
+      testament,
+      chapters,
+      read: done,
+      earned: done === chapters,
+    };
+  });
+}
+
 /** How many tiers there are to earn, and how many of them are. The panel's
- * own count, with the Whole Story's arcs, is `biblePanel`. */
+ * own count, with the arcs and the sections, is `biblePanel`. */
 export const BIBLE_AWARDS_TOTAL = 3 * BIBLE_TIERS.length;
 export const bibleAwardsEarned = (awards: readonly BibleAward[]) =>
   awards.reduce((n, a) => n + a.earned.size, 0);

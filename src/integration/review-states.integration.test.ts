@@ -139,7 +139,7 @@ describe("review presets", () => {
     expect(all.reduce((n, a) => n + a.steps, 0)).toBe(whole.sessions.length);
   });
 
-  it("count the arcs in the Bible panel's total", () => {
+  it("count the arcs and the sections in the Bible panel's total", () => {
     const state = build("bible-sections-partway");
     const sum = journeySummary(
       state,
@@ -148,9 +148,14 @@ describe("review presets", () => {
       content.awards!,
       localDay(NOW),
     );
+    const panel = biblePanel({ ...sum, progress: state }, content.paths);
+    expect(panel).toMatchObject({ earned: 3, total: 31 });
     expect(
-      biblePanel({ ...sum, progress: state }, content.paths),
-    ).toMatchObject({ earned: 2, total: 22 });
+      panel.sections.filter((s) => s.read).map((s) => [s.name, s.read]),
+    ).toEqual([
+      ["Law", 94],
+      ["Gospels and Acts", 117],
+    ]);
   });
 
   it("land with nothing left to celebrate, unless they ask for it", () => {

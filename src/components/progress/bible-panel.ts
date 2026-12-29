@@ -1,7 +1,8 @@
 /**
  * What the Awards page's Bible panel holds, and its one count, which My
  * Journey shows too (awards-arc-row; Rob, 2026-12-28): The Whole Story's
- * seven arcs, then the testaments and the whole Bible.
+ * seven arcs, then the testaments, each with its sections' stamps
+ * (awards-section-stamps), and the whole Bible.
  */
 import { arcDone } from "@/components/passport/arcs";
 import { readerArcs, passportArcs } from "@/components/passport/path-arcs";
@@ -9,7 +10,9 @@ import {
   BIBLE_AWARDS_TOTAL,
   bibleAwardsEarned,
   journeyBibleAwards,
+  sectionAwards,
   type BibleAward,
+  type SectionAward,
 } from "@/lib/progress/bible-awards";
 import { pathProgress, type PathInfo } from "@/lib/progress/path";
 import type { ProgressState } from "@/lib/progress/model";
@@ -46,22 +49,33 @@ export function arcAwards(
 export type BiblePanel = {
   arcs: ArcAward[];
   awards: BibleAward[];
+  sections: SectionAward[];
   earned: number;
   total: number;
 };
 
 /** The panel's rows with their count. */
-export const panelOf = (
+export function panelOf(
   arcs: ArcAward[],
   awards: BibleAward[],
-): BiblePanel => ({
-  arcs,
-  awards,
-  earned: arcs.filter((a) => a.earned).length + bibleAwardsEarned(awards),
-  total: arcs.length + BIBLE_AWARDS_TOTAL,
-});
+  sections: SectionAward[],
+): BiblePanel {
+  const stamps = [...arcs, ...sections];
+  return {
+    arcs,
+    awards,
+    sections,
+    earned: stamps.filter((a) => a.earned).length + bibleAwardsEarned(awards),
+    total: stamps.length + BIBLE_AWARDS_TOTAL,
+  };
+}
 
 export const biblePanel = (
   j: Parameters<typeof journeyBibleAwards>[0] & { progress: ProgressState },
   paths: readonly PathInfo[],
-) => panelOf(arcAwards(j.progress, paths), journeyBibleAwards(j));
+) =>
+  panelOf(
+    arcAwards(j.progress, paths),
+    journeyBibleAwards(j),
+    sectionAwards(j.bible),
+  );

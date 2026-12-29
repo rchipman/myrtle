@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
+import { SECTIONS } from "@/lib/bible/sections";
 import {
   BIBLE_AWARDS_TOTAL,
   bibleAwards,
   bibleAwardsEarned,
+  sectionAwards,
   type TestamentTests,
 } from "./bible-awards";
 
@@ -93,5 +95,42 @@ describe("the Bible's awards", () => {
   it("name the lowest tier missing when a test came before the reflections", () => {
     const nt = bibleAwards(books(["NT"]), { NT: "bronze" })[0];
     expect(nt).toMatchObject({ highest: "bronze", next: "plus" });
+  });
+});
+
+describe("the section stamps", () => {
+  const stamped = (...args: Parameters<typeof books>) =>
+    sectionAwards(books(...args))
+      .filter((s) => s.earned)
+      .map((s) => s.name);
+
+  it("start with nothing read", () => {
+    const all = sectionAwards([]);
+    expect(all).toHaveLength(9);
+    expect(all.every((s) => s.read === 0 && !s.earned)).toBe(true);
+  });
+
+  it("are each earned only on the section's last chapter", () => {
+    expect(stamped(BOTH)).toHaveLength(9);
+    for (const { id, testament, books: held } of SECTIONS)
+      for (const b of held) {
+        // one chapter short, in any of its books
+        const all = sectionAwards(
+          books([testament], [], { unread: bookSlug(b) }),
+        );
+        const s = all.find((x) => x.id === id)!;
+        expect(s).toMatchObject({ earned: false, read: s.chapters - 1 });
+        expect(all.filter((x) => x.earned)).toHaveLength(
+          SECTIONS.filter((x) => x.testament === testament).length - 1,
+        );
+      }
+  });
+
+  it("need no reflection", () => {
+    expect(stamped(["NT"])).toEqual([
+      "Gospels and Acts",
+      "Paul’s Letters",
+      "Other Letters and Revelation",
+    ]);
   });
 });

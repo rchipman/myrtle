@@ -443,6 +443,8 @@ export function BookAward({
       label={label}
       disc
       size={size}
+      tilt={tilt}
+      bare={bare}
       className={cn(!earned && "opacity-35 grayscale", className)}
     />
   );

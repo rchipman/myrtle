@@ -25,7 +25,7 @@ import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { BibleAwards } from "@/components/progress/bible-awards";
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
 import { panelOf } from "@/components/progress/bible-panel";
-import { bibleAwards } from "@/lib/progress/bible-awards";
+import { bibleAwards, sectionAwards } from "@/lib/progress/bible-awards";
 import type { Tier } from "@/lib/tiers";
 import { USAGE_AWARDS } from "@/components/progress/usage-awards";
 import {
@@ -243,24 +243,24 @@ export function DeckSpecimen({
 }
 
 /** The Bible's awards with these testaments read, and perhaps reflected on and tested. */
-const bible = (read: Testament[] = [], reflected = false, test?: Tier) =>
-  panelOf(
+const bible = (read: Testament[] = [], reflected = false, test?: Tier) => {
+  const books = BOOKS.filter((b) => read.includes(b.testament)).map((b) => ({
+    id: bookSlug(b),
+    chaptersRead: b.chapters,
+    chaptersTotal: b.chapters,
+    reflected,
+  }));
+  return panelOf(
     ARCS.map((a, i) => ({
       title: a.title,
       steps: a.stops.length,
       stamped: i < read.length * 3.5 ? a.stops.length : 0,
       earned: i < read.length * 3.5,
     })),
-    bibleAwards(
-      BOOKS.filter((b) => read.includes(b.testament)).map((b) => ({
-        id: bookSlug(b),
-        chaptersRead: b.chapters,
-        chaptersTotal: b.chapters,
-        reflected,
-      })),
-      { OT: test, NT: test },
-    ),
+    bibleAwards(books, { OT: test, NT: test }),
+    sectionAwards(books),
   );
+};
 
 /** The marks a reader earns: book stamps and seals, path stamps and seals, and the usage badges. */
 export function AwardSpecimen() {
