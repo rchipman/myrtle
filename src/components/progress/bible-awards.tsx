@@ -192,11 +192,22 @@ function ArcRow({ arcs }: { arcs: readonly ArcAward[] }) {
             <span
               role="img"
               aria-label={`${a.title} stamp${a.earned ? "" : ", not yet"}`}
-              className={cn("grid", !a.earned && FAINT)}
+              className={cn(
+                // under a testament's stamp in size, as the lesser award
+                "mb-(--space-2) grid @max-5xl:scale-[0.825]",
+                !a.earned && FAINT,
+              )}
             >
-              <BookAward book={a.title} earned size={104} />
+              <BookAward book={a.title} earned size={80} />
             </span>
-            <span className={cn(AWARD_NAME, !a.earned && "text-ink-muted")}>
+            <span
+              className={cn(
+                AWARD_NAME,
+                // two lines for every name, so the step counts line up
+                "@5xl:min-h-[2lh]",
+                !a.earned && "text-ink-muted",
+              )}
+            >
               {a.title}
             </span>
             <span className="font-ui text-xs text-ink-muted tabular-nums">
