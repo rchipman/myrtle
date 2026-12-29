@@ -104,10 +104,20 @@ function SetRow({
             >
               {s.name}
             </span>
-            <span className="font-ui text-xs text-balance text-ink-muted tabular-nums">
-              {s.complete} of {s.decks.length} decks, {s.cards} cards
+            {/* two lines, so a row's counts don't run together */}
+            <span
+              className={cn(
+                "font-ui text-xs tabular-nums",
+                !s.earned && "text-ink-muted",
+              )}
+            >
+              {s.earned
+                ? `All ${s.decks.length} decks complete`
+                : `${s.complete} of ${s.decks.length} decks`}
             </span>
-            {s.earned && <span className="font-ui text-xs">Set complete</span>}
+            <span className="-mt-(--space-1) font-ui text-xs text-ink-muted tabular-nums">
+              {s.cards} cards
+            </span>
           </li>
         ))}
       </ul>
