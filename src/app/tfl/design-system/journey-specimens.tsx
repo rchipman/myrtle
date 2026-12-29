@@ -23,7 +23,10 @@ import { BookButton } from "@/components/progress/book-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { BibleAwards } from "@/components/progress/bible-awards";
+import { DeckSets } from "@/components/progress/deck-sets";
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
+import { SECTIONS } from "@/lib/bible/sections";
+import { deckSets } from "@/lib/progress/deck-sets";
 import { panelOf } from "@/components/progress/bible-panel";
 import { bibleAwards, sectionAwards } from "@/lib/progress/bible-awards";
 import type { Tier } from "@/lib/tiers";
@@ -262,8 +265,34 @@ const bible = (read: Testament[] = [], reflected = false, test?: Tier) => {
   );
 };
 
+/** The deck sets with these books' decks complete, five cards to a deck. */
+const setsWith = (complete: readonly string[]) =>
+  deckSets(
+    {
+      books: BOOKS.map((b) => ({
+        id: bookSlug(b),
+        title: b.name,
+        ideas: [],
+        questions: [],
+        cards: [1, 2, 3, 4, 5].map((n) => ({
+          idea: `${bookSlug(b)}-${n}`,
+          quiz: "",
+          questions: ["q"],
+        })),
+      })),
+    },
+    complete.flatMap((b) =>
+      [1, 2, 3, 4, 5].map((n) => ({ idea: `${b}-${n}` })),
+    ),
+  );
+const WISDOM = SECTIONS.find((s) => s.name === "Wisdom")!.books.map(bookSlug);
+
 /** The marks a reader earns: book stamps and seals, path stamps and seals, and the usage badges. */
-export function AwardSpecimen() {
+export function AwardSpecimen({
+  backs,
+}: {
+  backs: Record<string, CardBackView>;
+}) {
   const [kind, setKind] = useState("book");
   const group = USAGE_AWARDS[0];
   const rows: Record<string, ReactNode> = {
@@ -314,6 +343,36 @@ export function AwardSpecimen() {
             id: "gold",
             label: "Every tier",
             node: <BibleAwards panel={bible(["OT", "NT"], true, "gold")} />,
+          },
+        ]}
+      />
+    ),
+    decks: (
+      <States
+        label="Deck sets"
+        initial="some"
+        states={[
+          {
+            id: "none",
+            label: "Not yet",
+            node: <DeckSets sets={setsWith([])} backs={backs} />,
+          },
+          {
+            id: "some",
+            label: "One complete",
+            node: (
+              <DeckSets
+                sets={setsWith(["genesis", "exodus", "leviticus", ...WISDOM])}
+                backs={backs}
+              />
+            ),
+          },
+          {
+            id: "all",
+            label: "Every set",
+            node: (
+              <DeckSets sets={setsWith(BOOKS.map(bookSlug))} backs={backs} />
+            ),
           },
         ]}
       />
@@ -375,6 +434,7 @@ export function AwardSpecimen() {
         options={[
           { value: "book", label: "Books" },
           { value: "bible", label: "The Bible" },
+          { value: "decks", label: "Decks" },
           { value: "path", label: "Passports" },
           { value: "usage", label: "Habits" },
         ]}

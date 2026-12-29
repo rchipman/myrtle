@@ -2,6 +2,15 @@ import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { BookAward } from "@/components/myrtle/book-stamp";
 import { Wreath } from "@/components/myrtle/wreath";
+import {
+  AWARD,
+  AWARD_NAME,
+  AWARD_PANEL,
+  AWARDS,
+  FAINT,
+  ROW,
+  sectionNameLines,
+} from "@/components/progress/award-row";
 import { TierLine, type BookWon } from "@/components/progress/tier-mark";
 import { cn } from "@/lib/cn";
 import type { ArcAward, BiblePanel } from "@/components/progress/bible-panel";
@@ -94,16 +103,6 @@ function standing({ id, highest, next }: BibleAward, testWaits: boolean) {
   ].join(" ");
 }
 
-/** A row: its name and standing, then its awards beside them at full width. */
-const ROW =
-  "grid grid-cols-[minmax(0,1fr)] gap-(--space-3) py-(--space-5) @5xl:grid-cols-[13rem_minmax(0,1fr)] @5xl:items-center";
-/** A row's awards: side by side, or swiped sideways where they don't fit. */
-const AWARDS =
-  "grid gap-(--space-2) [scrollbar-width:none] @max-5xl:-mx-(--pad) @max-5xl:flex @max-5xl:snap-x @max-5xl:snap-mandatory @max-5xl:scroll-px-(--pad) @max-5xl:overflow-x-auto @max-5xl:px-(--pad)";
-const AWARD =
-  "flex flex-col items-center gap-(--space-1) text-center @max-5xl:w-32 @max-5xl:shrink-0 @max-5xl:snap-start";
-const AWARD_NAME = "font-reading text-xs leading-tight @5xl:text-sm";
-
 /**
  * The Bible's awards (awards-look, awards-arc-row; Rob, 2026-12-28), nearest
  * goal first: The Whole Story's seven arcs, one stamp each, then each
@@ -121,12 +120,7 @@ export function BibleAwards({
   tests?: Record<Testament, TestamentTestStanding>;
 }) {
   return (
-    <div
-      className={cn(
-        PANEL_RAISED,
-        "@container px-(--pad) py-5 [--pad:1.25rem] sm:[--pad:1.5rem]",
-      )}
-    >
+    <div className={cn(PANEL_RAISED, AWARD_PANEL)}>
       <p className="text-right font-ui text-sm text-ink-muted tabular-nums">
         {earned} of {total} earned
       </p>
@@ -183,7 +177,6 @@ function SectionStamps({
   name: string;
   sections: readonly SectionAward[];
 }) {
-  const six = sections.length > 3;
   return (
     <>
       <div className="mt-(--space-3)">
@@ -198,7 +191,7 @@ function SectionStamps({
         className={cn(
           AWARDS,
           "@5xl:mt-(--space-3)",
-          six ? "grid-cols-6" : "grid-cols-3",
+          sections.length > 3 ? "grid-cols-6" : "grid-cols-3",
         )}
       >
         {sections.map((s) => (
@@ -208,8 +201,7 @@ function SectionStamps({
             earned={s.earned}
             size={72}
             bare
-            // three to a row, every name fits on one line
-            nameLines={six ? "min-h-[2lh]" : "@max-5xl:min-h-[2lh]"}
+            nameLines={sectionNameLines(sections.length)}
             progress={`${s.read} of ${s.chapters} chapters`}
           />
         ))}
@@ -381,10 +373,6 @@ function TierItem({ award, tier }: { award: BibleAward; tier: BibleTier }) {
     </li>
   );
 }
-
-/** To come: its own drawing, only fainter. On ink the cream disc would still
- * glow at 35%; the dark wax doesn't. */
-const FAINT = "opacity-35 grayscale ink:opacity-20";
 
 /** One tier's stamp or seal, in its own metal; faint until it is earned. */
 function BibleTierArt({

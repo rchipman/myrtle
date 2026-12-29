@@ -32,6 +32,7 @@ import {
   journeyBibleAwards,
 } from "@/lib/progress/bible-awards";
 import { arcAwards, biblePanel } from "@/components/progress/bible-panel";
+import { deckSets } from "@/lib/progress/deck-sets";
 import { ARCS } from "@/components/passport/arcs";
 import { startOf } from "@/components/passport/flip-passport";
 import { readerArcs } from "@/components/passport/path-arcs";
@@ -156,6 +157,28 @@ describe("review presets", () => {
       ["Law", 94],
       ["Gospels and Acts", 117],
     ]);
+  });
+
+  it("reach a set of decks, and part of another", () => {
+    const sum = journeySummary(
+      build("bible-sections-partway"),
+      content.catalog,
+      content.stations!,
+      content.awards!,
+      localDay(NOW),
+    );
+    const sets = deckSets(content.catalog, sum.cards);
+    expect(sets).toHaveLength(9);
+    expect(
+      sets
+        .filter((s) => s.complete)
+        .map((s) => [s.name, s.complete, s.decks.length, s.earned]),
+    ).toEqual([
+      ["Law", 3, 5, false],
+      ["Wisdom", 5, 5, true],
+    ]);
+    // every deck is out, so every set can be completed
+    expect(sets.flatMap((s) => s.decks).every((d) => d.cards)).toBe(true);
   });
 
   it("land with nothing left to celebrate, unless they ask for it", () => {

@@ -56,6 +56,8 @@ import {
 } from "@/components/progress/usage-awards";
 import { BibleAwards } from "@/components/progress/bible-awards";
 import { biblePanel } from "@/components/progress/bible-panel";
+import { DeckSets } from "@/components/progress/deck-sets";
+import { deckSets, deckSetsEarned } from "@/lib/progress/deck-sets";
 import {
   JournalQuestions,
   JournalReflections,
@@ -306,11 +308,12 @@ export function JourneyView({
         </>
       ) : section === "awards" ? (
         <div className="mt-8">
-          <Awards j={j} paths={paths} />
+          <Awards j={j} data={data!} paths={paths} backs={cardBacks} />
         </div>
       ) : (
         <Hub
           j={j}
+          data={data!}
           faces={faces!}
           cardBacks={cardBacks}
           review={review!}
@@ -327,6 +330,7 @@ export function JourneyView({
 
 function Hub({
   j,
+  data,
   faces,
   cardBacks,
   review,
@@ -335,6 +339,7 @@ function Hub({
   weavings,
 }: {
   j: Journey;
+  data: JourneyData;
   faces: CardFaceDisplay[];
   cardBacks: Record<string, CardBackView>;
   review: Record<string, ReviewQuestion>;
@@ -366,10 +371,13 @@ function Hub({
               : `${due} questions are ready`,
         }
       : undefined;
-  // as many as the awards page shows: the Bible's and the habits'
+  // as many as the awards page shows: the Bible's, the deck sets and the habits'
   const bible = biblePanel(j, paths);
+  const sets = deckSets(data.catalog, j.cards);
   const awardsEarned =
-    bible.earned + usageEarned(usageCounts(j.progress, j.facts.longestStreak));
+    bible.earned +
+    deckSetsEarned(sets) +
+    usageEarned(usageCounts(j.progress, j.facts.longestStreak));
   const ideasDone = j.books.filter((b) => b.complete).length;
   const levelUpDue = useLevelUpDue(j.xp.total);
 
@@ -489,7 +497,7 @@ function Hub({
             sketch="awards"
             icon={AwardIcon}
             title="Awards"
-            detail={`${awardsEarned} of ${bible.total + USAGE_AWARDS.length * 4} earned`}
+            detail={`${awardsEarned} of ${bible.total + sets.length + USAGE_AWARDS.length * 4} earned`}
           />
         </ul>
       </nav>
@@ -866,10 +874,20 @@ const isBookmark = (a: Award) =>
   a.rule.type === "bible-book" || a.rule.type === "bible-arc";
 
 /**
- * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the habits
- * (UsageAwards). A single book's, path's or deck's award shows on it instead.
+ * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the deck
+ * sets (deck-sets-by-section), then the habits (UsageAwards). A single book's, path's or deck's award shows on it instead.
  */
-function Awards({ j, paths }: { j: Journey; paths: PathInfo[] }) {
+function Awards({
+  j,
+  data,
+  paths,
+  backs,
+}: {
+  j: Journey;
+  data: JourneyData;
+  paths: PathInfo[];
+  backs: Record<string, CardBackView>;
+}) {
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-(--space-7)">
       <section aria-labelledby="bible-awards">
@@ -879,6 +897,12 @@ function Awards({ j, paths }: { j: Journey; paths: PathInfo[] }) {
             panel={biblePanel(j, paths)}
             tests={j.facts.testamentTests}
           />
+        </div>
+      </section>
+      <section aria-labelledby="deck-awards">
+        <RuledHeading id="deck-awards">Decks</RuledHeading>
+        <div className="mt-6">
+          <DeckSets sets={deckSets(data.catalog, j.cards)} backs={backs} />
         </div>
       </section>
       <section aria-labelledby="habits">

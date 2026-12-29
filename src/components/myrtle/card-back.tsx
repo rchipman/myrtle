@@ -87,6 +87,8 @@ export function CardBack({
   faded = false,
   mark = "era",
   glass: glassProp,
+  sizes = `${width}px`,
+  scrim = true,
   className,
 }: {
   back: CardBackView;
@@ -96,6 +98,11 @@ export function CardBack({
   mark?: "era" | "flower";
   /** Overrides the book's picked glass (dark smoke with gilt lines, or frost with brown). */
   glass?: "smoke" | "frost";
+  /** The painting's width for the browser to fetch, wider than the card when
+   * a landscape painting must stay sharp once cropped. */
+  sizes?: string;
+  /** The shading over the painting; off on the smallest cards. */
+  scrim?: boolean;
   className?: string;
 }) {
   const frame = eraFrame(mark === "era" ? back.era : undefined);
@@ -116,14 +123,16 @@ export function CardBack({
           src={back.painting.src}
           alt=""
           fill
-          sizes={`${width}px`}
+          sizes={sizes}
           className="absolute inset-0 size-full object-cover"
           style={{
             objectPosition: `${back.painting.focus[0]}% ${back.painting.focus[1]}%`,
           }}
         />
       )}
-      <span className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent" />
+      {scrim && (
+        <span className="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent" />
+      )}
       <Frame style={frame} />
       <span
         className="absolute left-1/2 -translate-x-1/2 -translate-y-1/2"

@@ -89,7 +89,7 @@ import { trailStill } from "@/lib/trail-stills";
 import { bookTally } from "@/lib/content/book-tally";
 import { bibleHref } from "@/lib/bible/bible-href";
 import { BORDER_YEARS } from "@/lib/borders";
-import { BOOK_BY_OSIS } from "@/lib/bible/books";
+import { BOOKS, BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { openBook, shelfGroups } from "@/lib/content/shelf";
 import { glossed } from "@/components/myrtle/glossed";
 import { DatedText } from "@/components/myrtle/date-chip";
@@ -600,6 +600,9 @@ export default function DesignPage() {
     .map(displayFace)
     .filter((f) => f.book === "ruth");
   const ruthBack = cardBack("ruth");
+  const bookBacks = Object.fromEntries(
+    BOOKS.map(bookSlug).map((id) => [id, cardBack(id)]),
+  );
   // One book cover of each kind: their framings and small words differ.
   const coverKinds = shelfGroups().flatMap((g) =>
     g.books
@@ -2154,11 +2157,11 @@ export default function DesignPage() {
           <Section
             id="awards"
             title="Awards"
-            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). The Bible: BibleAwards, The Whole Story's seven arcs, then five tiers for each testament, over a stamp for each of its sections, and the whole Bible, the whole Bible alone in its Wreath. Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
+            note="BookAward: a book's Explorer stamp, then its Scholar seal by the book test (80% bronze, 90% silver, all right gold). The Bible: BibleAwards, The Whole Story's seven arcs, then five tiers for each testament, over a stamp for each of its sections, and the whole Bible, the whole Bible alone in its Wreath. Decks: DeckSets, a set of decks for each section, drawn as its cards. Paths: PathStamp for each step, PassportSeal for the path test. Habits (days in a row, listening and the rest): AwardBadge in four tiers, on /journey/awards."
             height={420}
           >
             <Both>
-              <AwardSpecimen />
+              <AwardSpecimen backs={bookBacks} />
             </Both>
           </Section>
 
