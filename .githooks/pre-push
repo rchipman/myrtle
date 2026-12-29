@@ -16,6 +16,14 @@ exec < "$tfl_kit_push"; rm -f "$tfl_kit_push"
 # scripts/push.sh runs the check before git opens the connection (a long check
 # after the connection opens gets it dropped, exit 141) and stamps the commit
 # it checked. Here the check runs only for a commit that stamp doesn't cover.
+# A push of only cloud/ branches skips the check: they are throwaway copies for
+# GitHub to build (cloud-build-branches), and the commit is checked when it
+# goes to dev.
+pushed=$(mktemp); cat > "$pushed"
+others=$(awk '$3 !~ /^refs\/heads\/cloud\//' "$pushed" | wc -l)
+if [ -s "$pushed" ] && [ "$others" -eq 0 ]; then rm -f "$pushed"; exit 0; fi
+exec < "$pushed"; rm -f "$pushed"
+
 gd=$(git rev-parse --git-dir)
 checked=$(cat "$gd/myrtle-checked" 2>/dev/null)
 head_sha=$(git rev-parse HEAD)

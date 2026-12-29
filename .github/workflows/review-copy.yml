@@ -8,13 +8,18 @@ name: Review copy
 # The repo is public, so anyone signed in to GitHub can download the copy: no
 # secrets here. It must stay free: standard runners only, the newest copy
 # only, for one day.
+#
+# A builder's own commit gets the same build (cloud-build-branches), on a
+# throwaway branch the studio's kit/cloud-copy.mjs pushes: cloud/copy/** is
+# built, cloud/test/** is built and then run through the browser tests in e2e/.
+# The branch is deleted when its run ends.
 on:
   push:
-    branches: [dev]
+    branches: [dev, "cloud/**"]
 
 concurrency:
   group: review-copy-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.ref_name == 'dev' }}
 
 permissions:
   contents: read
@@ -39,7 +44,10 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci --no-audit --no-fund
+      # dev's own build cache; a cloud/ branch can't read it (GitHub keeps a
+      # branch's cache to itself) and saves none, so dev's two are all there is.
       - uses: actions/cache@v6
+        if: github.ref_name == 'dev'
         with:
           path: .next/cache
           key: review-next-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
@@ -63,6 +71,7 @@ jobs:
   # Its own job, so nothing the build runs can write to the repo's Actions.
   newest-only:
     needs: build
+    if: github.ref_name == 'dev'
     runs-on: ubuntu-latest
     permissions:
       actions: write
@@ -74,7 +83,63 @@ jobs:
       - name: Delete the older copies and build caches
         run: |
           gh api --paginate "repos/$GH_REPO/actions/artifacts?per_page=100" \
-            --jq '.artifacts[] | select((.name | startswith("review-copy-")) and .name != env.KEEP) | .id' |
+            --jq '.artifacts[] | select((.name | startswith("review-copy-")) and .name != env.KEEP and .workflow_run.head_branch == "dev") | .id' |
             while read -r id; do gh api -X DELETE "repos/$GH_REPO/actions/artifacts/$id"; done
           gh cache list --key review-next- --sort created_at --order desc --limit 100 --json id --jq '.[2:][].id' |
             while read -r id; do gh cache delete "$id"; done
+
+  # The browser tests (e2e/) against the finished copy, one after another as on
+  # the Mac. The report holds each failure's trace and picture, for one day.
+  browser-tests:
+    needs: build
+    if: startsWith(github.ref_name, 'cloud/test/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      BASE_URL: http://127.0.0.1:3000
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v8
+        with:
+          name: review-copy-${{ github.sha }}
+      - name: Serve the copy
+        run: |
+          tar -xzf review-copy.tgz && rm review-copy.tgz
+          nohup npx next start -H 127.0.0.1 -p 3000 > next-start.log 2>&1 &
+          curl -sS --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:3000/
+      - name: Browser tests
+        run: npx playwright test
+      - name: The server's log
+        if: always()
+        run: tail -50 next-start.log
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: browser-tests-${{ github.sha }}
+          path: |
+            playwright-report
+            test-results
+          retention-days: 1
+          if-no-files-found: ignore
+
+  # Its own job for the same reason as newest-only.
+  drop-branch:
+    needs: [build, browser-tests]
+    if: always() && startsWith(github.ref_name, 'cloud/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Delete the throwaway branch
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
