@@ -6,6 +6,15 @@
 @import "../styles/tokens.css";
 
 @custom-variant ink (&:where([data-theme="ink"], [data-theme="ink"] *));
+/* Inside a page made to be printed (`data-handout`), on paper: for a shared
+ * part that prints its own way there and as it is anywhere else. */
+@custom-variant handout {
+  @media print {
+    [data-handout] & {
+      @slot;
+    }
+  }
+}
 
 @theme inline {
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
@@ -1583,7 +1592,9 @@ html[data-hard-notes="off"] .hard-note {
 /* ---------- The group handout ----------
  * Printing /groups gives one page for groups that meet in a room
  * (groups-print-handout): the page's own print: classes keep the weeks; here
- * the site's header, footer and floating controls leave. */
+ * the site's header, footer and floating controls leave. A key idea's page
+ * (data-handout="idea", idea-one-page-print) runs to two sheets or three, all
+ * in black; its sizes are the handout: classes on its own parts. */
 @media print {
   body:has([data-handout]) header:has(> a[href="#main"]),
   body:has([data-handout]) footer,
@@ -1596,6 +1607,41 @@ html[data-hard-notes="off"] .hard-note {
   /* links mean nothing on paper: the stops read as plain words */
   [data-handout] a {
     text-decoration: none;
+  }
+  /* A key idea's sheets (idea-one-page-print): black on white, the words God
+   * and Jesus say in bold alone, and marked words as plain words. */
+  [data-handout="idea"] {
+    --ink: black;
+    --ink-muted: black;
+    --rule: black;
+    --rule-strong: black;
+    --gilt: black;
+    --speech: black;
+    --speech-god: black;
+    --speech-jesus: black;
+    color: black;
+  }
+  [data-handout="idea"] :is(.then-now-chip, .mention-chip) {
+    text-decoration: none;
+  }
+  [data-handout="idea"] :is(.then-now-glyph, .mention-glyph, .sr-only) {
+    display: none;
+  }
+  [data-handout="idea"] .dropcap {
+    float: none;
+    font: inherit;
+    margin: 0;
+    padding: 0;
+  }
+  [data-handout="idea"] .prose-myrtle {
+    max-width: none;
+    font-size: 11pt;
+    line-height: 1.38;
+    orphans: 3;
+    widows: 3;
+  }
+  [data-handout="idea"] .prose-myrtle p + p {
+    margin-top: 5pt;
   }
 }
 

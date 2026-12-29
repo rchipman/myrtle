@@ -24,20 +24,31 @@ export function PrintButton({
 /**
  * Paper is white whatever the theme: while the page prints (the button or
  * the browser's own Print), it wears Parchment, so the Ink theme's pale
- * text never reaches the page; the reader's theme comes back after.
+ * text never reaches the page; the reader's theme comes back after. What a
+ * handout folds away on screen ("Show 3 more claims") opens for the paper,
+ * which has nothing to tap, and folds again.
  */
 export function PrintInParchment() {
   useEffect(() => {
     const root = document.documentElement;
     let was: string | undefined;
+    let opened: HTMLDetailsElement[] = [];
     // beforeprint can fire more than once for one print: keep the first
     const before = () => {
       was ??= root.dataset.theme;
       root.dataset.theme = "parchment";
+      for (const fold of document.querySelectorAll<HTMLDetailsElement>(
+        "[data-handout] details:not([open])",
+      )) {
+        fold.open = true;
+        opened.push(fold);
+      }
     };
     const after = () => {
       if (was) root.dataset.theme = was;
       was = undefined;
+      for (const fold of opened) fold.open = false;
+      opened = [];
     };
     window.addEventListener("beforeprint", before);
     window.addEventListener("afterprint", after);

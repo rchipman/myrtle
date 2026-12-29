@@ -230,7 +230,7 @@ export function QuoteStack({
     >
       {!plain && <VerseRule />}
       {quotes.map((q, i) => (
-        <div key={q.ref + i}>
+        <div key={q.ref + i} className="handout:break-inside-avoid">
           {i > 0 && <QuoteDivider />}
           <div className={said ? "now-verse" : undefined} data-said={said?.[i]}>
             <Passage quote={q} />
@@ -247,7 +247,7 @@ export function QuoteDivider({ className }: { className?: string }) {
     <span
       aria-hidden
       className={cn(
-        "my-(--space-4) flex items-center gap-2 text-gilt",
+        "my-(--space-4) flex items-center gap-2 text-gilt handout:my-[6pt] handout:[print-color-adjust:exact]",
         className,
       )}
     >
@@ -285,12 +285,18 @@ function Passage({
           key={v.translation}
           lang="en"
           data-tr={alt ? v.translation : undefined}
-          className="read-scripture text-read-0 leading-read text-ink italic"
+          className="read-scripture text-read-0 leading-read text-ink italic handout:text-[11pt] handout:leading-[1.38]"
         >
           <Words v={v} />
         </blockquote>
       ))}
-      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted">
+      {/* on paper the reference and the translation it is in, no controls */}
+      {!bare && (
+        <p className="hidden font-ui text-[7.5pt] font-semibold handout:mt-[2pt] handout:block">
+          {quote.ref}, {shown}
+        </p>
+      )}
+      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted handout:hidden">
         {!bare && (
           <cite className="font-semibold tracking-wide text-ink not-italic">
             {quote.ref}

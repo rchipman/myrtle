@@ -4,7 +4,6 @@ import { BookOpen, Footprints, Users } from "lucide-react";
 import Image from "@/components/myrtle/media-image";
 import { notFound } from "next/navigation";
 import { canonical } from "@/lib/seo";
-import { QR_SIZE, qrPath } from "@/lib/qr";
 import { SITE_URL } from "@/lib/site";
 import { MAIN_PATH } from "@/lib/path-href";
 import { visiblePath } from "@/lib/content/paths";
@@ -17,6 +16,7 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 import { KICKER, PANEL_HEADING, PANEL_INSET } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { LEGAL_LINK } from "../legal-page";
+import { PageCode } from "@/components/myrtle/page-code";
 import { PrintButton, PrintInParchment } from "@/components/myrtle/print-page";
 import { CopyLink } from "./copy-link";
 
@@ -320,17 +320,7 @@ export default function Page() {
       {/* the handout's foot: who made it and where the path is; the gap keeps
           the clear space a QR code needs beside it */}
       <div className="hidden break-inside-avoid items-center gap-(--space-5) print:flex">
-        <svg
-          data-qr
-          viewBox={`0 0 ${QR_SIZE} ${QR_SIZE}`}
-          shapeRendering="crispEdges"
-          role="img"
-          aria-label="QR code that opens this page"
-          className="size-[0.9in] shrink-0"
-        >
-          <rect width={QR_SIZE} height={QR_SIZE} fill="white" />
-          <path d={qrPath(`${SITE_URL}${HREF}`)} fill="black" />
-        </svg>
+        <PageCode href={HREF} />
         <p className="font-ui text-xs text-ink-muted">
           Myrtle, free with no sign-up:{" "}
           <span className="font-semibold text-ink">

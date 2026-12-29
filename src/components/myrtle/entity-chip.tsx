@@ -196,24 +196,26 @@ export function EntityRow({ entity }: { entity: EntityView }) {
       <button
         type="button"
         popoverTarget={sheetId}
-        className="-mx-2 flex w-full items-start gap-(--space-3) rounded-sm p-2 pr-9 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className="-mx-2 flex w-full items-start gap-(--space-3) rounded-sm p-2 pr-9 text-left hover:bg-surface-sunken/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus handout:m-0 handout:block handout:p-0"
       >
-        <Portrait
-          id={entity.portrait ?? ""}
-          alt={entity.portrait ? "" : entity.name}
-          size={48}
-          kind={entity.kind}
-        />
+        <span className="shrink-0 handout:hidden">
+          <Portrait
+            id={entity.portrait ?? ""}
+            alt={entity.portrait ? "" : entity.name}
+            size={48}
+            kind={entity.kind}
+          />
+        </span>
         <span className="min-w-0">
-          <span className="block font-reading text-[1.1875rem] leading-snug text-ink">
+          <span className="block font-reading text-[1.1875rem] leading-snug text-ink handout:text-[9.5pt] handout:leading-[1.3] handout:font-semibold">
             {entity.name}
             {entity.say && (
-              <span className="ml-2 font-ui text-xs text-ink-muted">
+              <span className="ml-2 font-ui text-xs text-ink-muted handout:ml-1 handout:font-reading handout:text-[9.5pt] handout:font-normal handout:before:content-['('] handout:after:content-[')']">
                 {entity.say.respell}
               </span>
             )}
           </span>
-          <span className="mt-0.5 line-clamp-2 block font-reading text-[0.9375rem] leading-snug text-ink-muted">
+          <span className="mt-0.5 line-clamp-2 block font-reading text-[0.9375rem] leading-snug text-ink-muted handout:mt-0 handout:line-clamp-none handout:text-[9.5pt] handout:leading-[1.3]">
             {entity.summary}
           </span>
         </span>
@@ -223,7 +225,7 @@ export function EntityRow({ entity }: { entity: EntityView }) {
         <SpeakButton
           name={entity.name}
           say={entity.say}
-          className="absolute top-2.5 right-0"
+          className="absolute top-2.5 right-0 handout:hidden"
         />
       )}
       <span

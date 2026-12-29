@@ -21,6 +21,12 @@ import { SourcesList } from "@/components/myrtle/sources-list";
 import { ideaSources } from "@/lib/content/idea-sources";
 import { evidenceOrder } from "@/lib/content/footnotes";
 import { ideaProse } from "@/components/myrtle/idea-prose";
+import {
+  PrintedFoot,
+  PrintedQuestions,
+  PrintedSources,
+  sentence,
+} from "@/components/myrtle/idea-print";
 import { PrintButton, PrintInParchment } from "@/components/myrtle/print-page";
 import { QuoteStack } from "@/components/myrtle/quote-block";
 import { ReadItInScripture } from "@/components/myrtle/read-it-in-scripture";
@@ -62,6 +68,9 @@ const KINDS = [
 /** Claims shown before "Show N more claims", and sources before theirs. */
 const CLAIMS_SHOWN = 3;
 const SOURCES_SHOWN = 5;
+/** A claim's row. On paper none splits, and none stands alone at the end of
+ * one sheet or the top of the next (first: and last: below). */
+const CLAIM = "py-4 handout:break-inside-avoid handout:pt-0 handout:pb-[4pt]";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -153,7 +162,7 @@ export default async function Page({
   // beside the idea's text on wide screens; its own section on a phone
   const peopleName = listed(kinds.map(([, word]) => word));
   const people = names.length > 0 && (
-    <ul className="space-y-(--space-1)">
+    <ul className="space-y-(--space-1) handout:space-y-[7pt]">
       {names.map((e) => (
         <li key={e.id}>
           <EntityRow entity={e} />
@@ -171,7 +180,7 @@ export default async function Page({
   const slot = own ?? (tile ? undefined : bookArt(book.id, "hero"));
 
   return (
-    <div className="pb-16">
+    <div className="pb-16 print:pb-0">
       <script
         {...article({
           headline: ideaTitle(
@@ -214,28 +223,32 @@ export default async function Page({
       />
       <PrintInParchment />
       <ReturnFrame page={here} title={idea.title}>
-        <article>
+        <article data-handout="idea">
           <div
             className={cn(
-              "grid grid-cols-1 gap-(--space-5) pt-(--space-3) pb-(--space-6) lg:items-center lg:gap-x-(--space-7) lg:pt-(--space-5) lg:pb-(--space-7)",
+              "grid grid-cols-1 gap-(--space-5) pt-(--space-3) pb-(--space-6) lg:items-center lg:gap-x-(--space-7) lg:pt-(--space-5) lg:pb-(--space-7) handout:items-center handout:gap-[20pt] handout:pt-0 handout:pb-[14pt]",
               (slot?.image || tile) &&
-                "lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)]",
+                "lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] handout:grid-cols-[minmax(0,1fr)_165pt]",
             )}
           >
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2">
                 <p className="type-kicker text-ink">
-                  {passages[0] ?? book.title} · idea {at} of {ideas.length}
+                  {passages[0] ?? book.title}
+                  <span className="print:hidden">
+                    {" "}
+                    · idea {at} of {ideas.length}
+                  </span>
                 </p>
                 {idea.status === "draft" && (
                   <DraftBadge className="print:hidden" />
                 )}
               </div>
-              <h1 className="mt-(--space-2) type-headline-l text-balance lg:type-headline-xl">
+              <h1 className="mt-(--space-2) type-headline-l text-balance lg:type-headline-xl handout:mt-[4pt] handout:text-[28pt] handout:leading-[1.08]">
                 {idea.title}
               </h1>
               {opening && (
-                <p className="mt-(--space-3) max-w-[34rem] type-lead text-pretty text-ink-muted">
+                <p className="mt-(--space-3) max-w-[34rem] type-lead text-pretty text-ink-muted handout:mt-[6pt] handout:text-[12.5pt] handout:leading-[1.35]">
                   {curl(stripEmphasis(opening))}
                 </p>
               )}
@@ -257,14 +270,16 @@ export default async function Page({
             </div>
             {/* a row of its own: it arrives after the page, and in the centred
                 column it moved Start this idea from under the pointer */}
-            <PathBridge idea={idea.id} />
+            <div className="contents print:hidden">
+              <PathBridge idea={idea.id} />
+            </div>
             {(slot?.image || tile) && (
               <PagePicture
                 slot={slot}
                 tile={tile}
                 preload
                 sizes="(min-width: 64rem) 30rem, 100vw"
-                className="lg:col-start-2 lg:row-start-1 [&>div]:aspect-[3/2]"
+                className="lg:col-start-2 lg:row-start-1 handout:col-start-2 handout:row-start-1 handout:[&_button]:hidden handout:[&_figcaption]:text-[6.5pt] handout:[&_figcaption]:leading-[1.35] [&>div]:aspect-[3/2]"
               />
             )}
           </div>
@@ -272,10 +287,11 @@ export default async function Page({
           <Part
             id="idea"
             name="The idea"
+            long
             side={
               people && (
                 <>
-                  <h3 className="mb-(--space-2) type-ui-heading text-ink">
+                  <h3 className="mb-(--space-2) type-ui-heading text-ink print:hidden">
                     {peopleName}
                   </h3>
                   {people}
@@ -320,29 +336,49 @@ export default async function Page({
 
           {chapter && (
             <Part id="passage" name="Read the passage">
-              <ReadItInScripture refs={passages} chapter={chapter} />
+              <div className="print:hidden">
+                <ReadItInScripture refs={passages} chapter={chapter} />
+              </div>
+              <p className="hidden font-reading text-[11pt] print:block">
+                {listed(passages)}
+              </p>
             </Part>
           )}
 
           {people && (
-            <Part id="people" name={peopleName} className="lg:hidden">
+            <Part
+              id="people"
+              name={peopleName}
+              className="lg:hidden print:hidden"
+            >
               {people}
             </Part>
           )}
 
           {(claims.length > 0 || sources.length > 0) && (
-            <Part id="evidence" name="How sure we are">
+            <Part
+              id="evidence"
+              name="How sure we are"
+              long
+              className={claims.length === 0 ? "print:hidden" : undefined}
+            >
               {claims.length > 0 && (
                 <>
-                  <ul className="divide-y divide-rule">
+                  <ul className="divide-y divide-rule handout:divide-y-0">
                     {claims.slice(0, CLAIMS_SHOWN).map((c) => (
-                      <li key={c.text} className="py-4 first:pt-0">
+                      <li
+                        key={c.text}
+                        className={cn(
+                          CLAIM,
+                          "first:pt-0 handout:first:break-after-avoid",
+                        )}
+                      >
                         <ClaimLine claim={c} notes={notes} />
                       </li>
                     ))}
                   </ul>
                   {claims.length > CLAIMS_SHOWN && (
-                    <details className="group border-t border-rule">
+                    <details className="group border-t border-rule handout:border-t-0">
                       <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 type-ui-label text-ink-muted group-open:hidden hover:text-ink [&::-webkit-details-marker]:hidden">
                         Show {claims.length - CLAIMS_SHOWN} more{" "}
                         {claims.length - CLAIMS_SHOWN === 1
@@ -350,9 +386,15 @@ export default async function Page({
                           : "claims"}
                         <ChevronDown aria-hidden className="size-4" />
                       </summary>
-                      <ul className="divide-y divide-rule">
+                      <ul className="divide-y divide-rule handout:divide-y-0">
                         {claims.slice(CLAIMS_SHOWN).map((c) => (
-                          <li key={c.text} className="py-4">
+                          <li
+                            key={c.text}
+                            className={cn(
+                              CLAIM,
+                              "handout:last:break-before-avoid",
+                            )}
+                          >
                             <ClaimLine claim={c} notes={notes} />
                           </li>
                         ))}
@@ -365,7 +407,7 @@ export default async function Page({
                 <section
                   id="sources"
                   aria-labelledby="sources-heading"
-                  className="mt-(--space-4) scroll-mt-24"
+                  className="mt-(--space-4) scroll-mt-24 print:hidden"
                 >
                   <div className="mb-2 flex items-baseline justify-between gap-4">
                     <h3
@@ -392,9 +434,22 @@ export default async function Page({
             </Part>
           )}
 
+          {sources.length > 0 && (
+            <Part
+              id="printed-sources"
+              name="Sources"
+              className="hidden print:grid"
+            >
+              <PrintedSources sources={sources} notes={notes} />
+            </Part>
+          )}
+
           {questions.length > 0 && (
             <Part id="questions" name="Questions">
-              <div className="-mt-(--space-3)">
+              <div className="hidden print:block">
+                <PrintedQuestions questions={questions} />
+              </div>
+              <div className="-mt-(--space-3) print:hidden">
                 {questions.map((q) => (
                   <Disclosure key={q.id} row title={q.prompt}>
                     <p className="max-w-measure-reading type-body-reading">
@@ -408,12 +463,13 @@ export default async function Page({
               </div>
             </Part>
           )}
+          <PrintedFoot questions={questions} href={here} />
         </article>
       </ReturnFrame>
 
       <nav
         aria-label="Ideas in this book"
-        className="mt-(--space-5) grid grid-cols-1 gap-(--space-3) border-t border-rule pt-(--space-5) sm:grid-cols-2"
+        className="mt-(--space-5) grid grid-cols-1 gap-(--space-3) border-t border-rule pt-(--space-5) sm:grid-cols-2 print:hidden"
       >
         {prev ? (
           <IdeaNeighbour
@@ -459,12 +515,9 @@ function listed(words: string[]) {
   return all.charAt(0).toUpperCase() + all.slice(1);
 }
 
-/** An answer as a sentence before its why: a full stop unless it has its own. */
-const sentence = (s: string) => (/[.!?][”’"')]*$/.test(s) ? s : `${s}.`);
-
 /** A heading inside the idea's text. */
 const Head = ({ children }: { children: ReactNode }) => (
-  <h3 className="mt-(--space-5) mb-(--space-1) type-headline-s text-balance">
+  <h3 className="mt-(--space-5) mb-(--space-1) type-headline-s text-balance handout:mt-[9pt] handout:mb-0 handout:break-after-avoid handout:text-[12.5pt] handout:leading-[1.3] handout:font-semibold">
     {children}
   </h3>
 );
@@ -477,12 +530,16 @@ function Part({
   id,
   name,
   side,
+  long = false,
   className,
   children,
 }: {
   id: string;
   name: string;
   side?: ReactNode;
+  /** On paper it may run over to the next sheet, between paragraphs or
+   * claims; any other section moves there whole. */
+  long?: boolean;
   className?: string;
   children: ReactNode;
 }) {
@@ -491,16 +548,27 @@ function Part({
       aria-labelledby={id}
       className={cn(
         "grid scroll-mt-24 grid-cols-1 gap-(--space-4) border-t border-rule py-(--space-5) lg:grid-cols-[18rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-(--space-8) lg:py-(--space-6)",
+        // on paper the label column is the mock's, and all of it is one row:
+        // over two, Chrome prints the next section on top of a run-over
+        "handout:grid-cols-[118pt_minmax(0,1fr)] handout:grid-rows-[auto] handout:gap-x-[16pt] handout:gap-y-0 handout:border-t-[0.5pt] handout:py-[9pt]",
+        !long && "handout:break-inside-avoid",
         className,
       )}
     >
-      <h2 id={id} className="scroll-mt-24 type-headline-m lg:type-headline-s">
+      <h2
+        id={id}
+        className="scroll-mt-24 type-headline-m lg:type-headline-s handout:col-start-1 handout:row-start-1 handout:text-[14pt] handout:leading-[1.2]"
+      >
         {name}
       </h2>
-      <div className="max-w-[44rem] min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+      <div className="max-w-[44rem] min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 handout:col-start-2 handout:row-span-1 handout:row-start-1 handout:max-w-none">
         {children}
       </div>
-      {side && <div className="max-lg:hidden">{side}</div>}
+      {side && (
+        <div className="max-lg:hidden handout:col-start-1 handout:row-start-1 handout:mt-[30pt] handout:block">
+          {side}
+        </div>
+      )}
     </section>
   );
 }

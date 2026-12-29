@@ -1,6 +1,10 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
 import { readQr } from "../../e2e/read-qr";
-import { QR_SIZE, qrModules, qrPath } from "./qr";
+import { qrModules, qrPath } from "./qr";
+import { visibleBooks, visibleIdeas } from "./content/site-content";
+import { ideaPageHref } from "./idea-href";
 import { SITE_URL } from "./site";
 
 describe("qrModules", () => {
@@ -10,10 +14,29 @@ describe("qrModules", () => {
     );
   });
 
-  it("holds anything from one byte to 42, and refuses more", () => {
-    for (const text of ["a", "é", "x".repeat(42)])
-      expect(readQr(qrModules(text))).toBe(text);
-    expect(() => qrModules("x".repeat(43))).toThrow("over 42 bytes");
+  it("takes the smallest size that holds the text, and refuses more", () => {
+    for (const [text, size] of [
+      ["a", 29],
+      ["é", 29],
+      ["x".repeat(42), 29],
+      ["x".repeat(43), 33],
+      ["x".repeat(62), 33],
+      ["x".repeat(63), 37],
+      ["x".repeat(84), 37],
+    ] as const) {
+      const modules = qrModules(text);
+      expect(modules).toHaveLength(size);
+      expect(readQr(modules)).toBe(text);
+    }
+    expect(() => qrModules("x".repeat(85))).toThrow("over 84 bytes");
+  });
+
+  it("holds every key idea's address", () => {
+    const urls = visibleBooks().flatMap((b) =>
+      visibleIdeas(b.id).map((i) => `${SITE_URL}${ideaPageHref(b.id, i.id)}`),
+    );
+    expect(urls.length).toBeGreaterThan(700);
+    for (const url of urls) expect(readQr(qrModules(url))).toBe(url);
   });
 
   it("has a test that notices one wrong square", () => {
@@ -25,10 +48,11 @@ describe("qrModules", () => {
 
 describe("qrPath", () => {
   it("draws every black square and no other", () => {
-    const drawn = Array.from({ length: QR_SIZE }, () =>
-      new Array<boolean>(QR_SIZE).fill(false),
+    const { size, path } = qrPath("a");
+    const drawn = Array.from({ length: size }, () =>
+      new Array<boolean>(size).fill(false),
     );
-    for (const [, x, y, run] of qrPath("a").matchAll(/M(\d+) (\d+)h(\d+)/g))
+    for (const [, x, y, run] of path.matchAll(/M(\d+) (\d+)h(\d+)/g))
       for (let i = 0; i < Number(run); i++)
         drawn[Number(y)][Number(x) + i] = true;
     expect(drawn).toEqual(qrModules("a"));

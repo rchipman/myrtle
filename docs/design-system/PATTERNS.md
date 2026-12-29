@@ -156,7 +156,9 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/deck-celebration.tsx`: `DeckCelebration`. The celebration when a deck is complete.
 - `progress/deck-shelf.tsx`: `Spread`, `DeckShelf`. A deck opened into a hand; a book's deck lying closed.
 - `progress/foil-sheen.tsx`: `FoilSheen`. A foil card's sheen on anything gilt.
-- `myrtle/print-page.tsx`: `PrintButton`, `PrintInParchment`. Prints this page in the light palette (/groups, idea pages).
+- `myrtle/print-page.tsx`: `PrintButton`, `PrintInParchment`. Prints this page in the light palette, its folds open (/groups, idea pages).
+- `myrtle/page-code.tsx`: `PageCode`. The QR code to a page, on paper only (/groups, idea pages).
+- `myrtle/idea-print.tsx`: `PrintedSources`, `PrintedQuestions`, `PrintedFoot`. What an idea page says only on paper: sources in full, questions with their choices, the answers beside the code.
 - `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up, with Print beside it.
 - `progress/journal-parts.tsx`: `JournalReflections`, `JournalQuestions`. The journal's reflections and answered questions.
 - `progress/journey-book.tsx`: `JourneyBook`. A book as the reader's own: leather cover that lifts and opens on its chapters.
