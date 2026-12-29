@@ -41,21 +41,21 @@ for (const theme of ["parchment", "ink"])
       expect(readQr(code.modules)).toBe(SITE + path);
     });
 
-test("a page opened from an idea prints with its own header", async ({
-  page,
-}) => {
-  await page.goto("/read/genesis/binding-of-isaac");
-  await page.waitForLoadState("networkidle");
-  await page.getByRole("link", { name: "Genesis", exact: true }).click();
-  await expect(page).toHaveURL(/\/read\/genesis#/);
-  // Next keeps the page that was left in the document, hidden
-  await expect(page.locator('[data-handout="idea"]')).toBeHidden();
-  await expect(page.locator('[data-handout="idea"]')).toBeAttached();
-  const header = page.locator('header:has(> a[href="#main"])');
-  await expect(header).toBeVisible();
-  await page.emulateMedia({ media: "print" });
-  await expect(header).toBeVisible();
-});
+for (const from of ["/read/genesis/binding-of-isaac", "/groups"])
+  test(`a page opened from ${from} prints with its own header`, async ({
+    page,
+  }) => {
+    await page.goto(from);
+    await page.waitForLoadState("networkidle");
+    const header = page.locator('header:has(> a[href="#main"])');
+    await header.locator('a[href="/"]').first().click();
+    await expect(page).toHaveURL(/\/$/);
+    // Next keeps the page that was left in the document, hidden
+    await expect(page.locator("[data-handout]")).toBeAttached();
+    await expect(page.locator("[data-handout]")).toBeHidden();
+    await page.emulateMedia({ media: "print" });
+    await expect(header).toBeVisible();
+  });
 
 test("an idea with a long text and a long address prints every section, in order", async ({
   page,

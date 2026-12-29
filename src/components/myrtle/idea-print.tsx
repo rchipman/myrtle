@@ -26,7 +26,7 @@ export function PrintedSources({
   notes: Notes;
 }) {
   return (
-    <ol className="font-reading text-[9pt] leading-[1.35]">
+    <ol className="font-reading text-[9.5pt] leading-[1.35]">
       {sources.map((s) => (
         <li key={s.id} className="break-inside-avoid">
           {notes[s.id]?.n}. {sentence(s.title)}{" "}
@@ -50,7 +50,7 @@ export function PrintedQuestions({
       {questions.map((q, i) => (
         <li key={q.id} className="break-inside-avoid">
           {i + 1}. {q.prompt}
-          <span className="block pl-[12pt] text-[9.5pt]">
+          <span className="block pl-[12pt] text-[10.5pt]">
             {q.choices.map((c, j) => (
               // a choice keeps its letter; the space between two may break
               <Fragment key={c}>
@@ -77,8 +77,9 @@ export function PrintedFoot({
 }) {
   const address = `${SITE_URL}${href}`.replace(/^https:\/\//, "").split("/");
   return (
-    <div className="hidden break-inside-avoid items-center gap-[14pt] border-t-[0.5pt] border-rule pt-[8pt] print:flex">
-      <div className="flex-1 font-reading text-[8.5pt] leading-[1.35]">
+    // clear of the last question, and never on a sheet without the questions
+    <div className="mt-[14pt] hidden break-before-avoid break-inside-avoid items-center gap-[14pt] border-t-[0.5pt] border-rule pt-[10pt] print:flex">
+      <div className="flex-1 font-reading text-[10pt] leading-[1.35]">
         {questions.length > 0 && (
           <>
             <p className="font-semibold">Answers</p>
@@ -93,7 +94,7 @@ export function PrintedFoot({
         )}
       </div>
       <PageCode href={href} />
-      <p className="w-[120pt] font-ui text-[7.5pt] leading-[1.35]">
+      <p className="w-[130pt] font-ui text-[8.5pt] leading-[1.35]">
         Myrtle, free with no sign-up:{" "}
         <strong className="font-semibold">
           {address.map((part, i) => (

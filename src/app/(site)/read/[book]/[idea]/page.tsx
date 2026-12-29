@@ -70,7 +70,7 @@ const CLAIMS_SHOWN = 3;
 const SOURCES_SHOWN = 5;
 /** A claim's row. On paper none splits, and none stands alone at the end of
  * one sheet or the top of the next (first: and last: below). */
-const CLAIM = "py-4 handout:break-inside-avoid handout:pt-0 handout:pb-[4pt]";
+const CLAIM = "py-4 handout:break-inside-avoid handout:pt-0 handout:pb-[5pt]";
 
 /** With Cache Components a dynamic route needs at least one param; a placeholder 404s. */
 export function generateStaticParams() {
@@ -279,7 +279,7 @@ export default async function Page({
                 tile={tile}
                 preload
                 sizes="(min-width: 64rem) 30rem, 100vw"
-                className="lg:col-start-2 lg:row-start-1 handout:col-start-2 handout:row-start-1 handout:[&_button]:hidden handout:[&_figcaption]:text-[6.5pt] handout:[&_figcaption]:leading-[1.35] [&>div]:aspect-[3/2]"
+                className="lg:col-start-2 lg:row-start-1 handout:col-start-2 handout:row-start-1 handout:[&_button]:hidden handout:[&_figcaption]:text-[7.5pt] handout:[&_figcaption]:leading-[1.35] [&>div]:aspect-[3/2]"
               />
             )}
           </div>
@@ -349,7 +349,7 @@ export default async function Page({
             <Part
               id="people"
               name={peopleName}
-              className="lg:hidden print:hidden"
+              className="lg:hidden print:hidden!"
             >
               {people}
             </Part>
@@ -360,7 +360,7 @@ export default async function Page({
               id="evidence"
               name="How sure we are"
               long
-              className={claims.length === 0 ? "print:hidden" : undefined}
+              className={claims.length === 0 ? "print:hidden!" : undefined}
             >
               {claims.length > 0 && (
                 <>
@@ -438,7 +438,7 @@ export default async function Page({
             <Part
               id="printed-sources"
               name="Sources"
-              className="hidden print:grid"
+              className="hidden print:block"
             >
               <PrintedSources sources={sources} notes={notes} />
             </Part>
@@ -551,13 +551,19 @@ function Part({
         // on paper the label column is the mock's, and all of it is one row:
         // over two, Chrome prints the next section on top of a run-over
         "handout:grid-cols-[118pt_minmax(0,1fr)] handout:grid-rows-[auto] handout:gap-x-[16pt] handout:gap-y-0 handout:border-t-[0.5pt] handout:py-[9pt]",
+        // with a label alone it is no grid: a grid pushed to the next sheet
+        // leaves its line behind on this one
+        !side && "handout:relative handout:block handout:pl-[134pt]",
         !long && "handout:break-inside-avoid",
         className,
       )}
     >
       <h2
         id={id}
-        className="scroll-mt-24 type-headline-m lg:type-headline-s handout:col-start-1 handout:row-start-1 handout:text-[14pt] handout:leading-[1.2]"
+        className={cn(
+          "scroll-mt-24 type-headline-m lg:type-headline-s handout:col-start-1 handout:row-start-1 handout:text-[14pt] handout:leading-[1.2]",
+          !side && "handout:absolute handout:left-0 handout:w-[118pt]",
+        )}
       >
         {name}
       </h2>

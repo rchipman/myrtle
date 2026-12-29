@@ -1599,7 +1599,9 @@ html[data-hard-notes="off"] .hard-note {
  * left in the document under an inline display: none, and the page they went
  * to prints with its own header. */
 @media print {
-  body:has([data-handout]:not([style*="display: none"] *)) {
+  body:has(
+    [data-handout]:not([style*="display: none"], [style*="display: none"] *)
+  ) {
     & header:has(> a[href="#main"]),
     & footer,
     & nextjs-portal {
