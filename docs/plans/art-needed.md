@@ -1680,3 +1680,32 @@ A comic picture stays here because swapping it would change the pictures on a re
 | Idea | Why it is held | Candidate |
 | --- | --- | --- |
 | 2-timothy/i-have-finished-the-race (picture 1) | On the recorded stops whole-story/to-rome and pauls-journeys/rome-at-last | A gold wreath from the Mogilanska tumulus, Vratsa history museum, photo by Vassia Atanassova, CC BY-SA 3.0 (`Vratsa-history-museum-Mogilanska-tumulus-golden-wreath.jpg` on Commons) |
+
+## Comic pictures held (sweet-media-search-history, 2026-12-29)
+
+Samuel to Esther: 18 comic pictures stay because swapping them would change the pictures on a recorded Path. Each ships when its Path is next recorded.
+
+| Idea or page | Recorded stops it is on | Candidate |
+| --- | --- | --- |
+| 2-kings/chariot-of-fire (picture 5) | elijah/elijah-taken-up and the-jordan/the-cloak-strikes-the-water | David Colijns, The Ascension of Elijah, 1627, painting, Rijksmuseum, CC0 (<https://id.rijksmuseum.nl/20027715>) |
+| 2-kings/naaman-is-healed (picture 5) | the-jordan/naaman-dips-seven-times | Augustin Hirschvogel, Gehazi and Naaman, 1547, etching, National Gallery of Art, CC0: the same scene (<https://commons.wikimedia.org/wiki/File:Augustin_Hirschvogel,_Elisha_Punishes_Gehazi_with_Naaman%27s_Leprosy,_1547,_NGA_39366.jpg>) |
+| 2-kings/the-book-of-the-law (picture 6) | bethel/josiah-at-bethel | The print of Josiah and the law, Rijksmuseum RP-P-OB-5936, CC0 (<https://id.rijksmuseum.nl/200194481>) |
+| nehemiah/let-us-start-rebuilding (picture 1) and the Nehemiah 2 chapter page | jerusalem/the-wall-rebuilt | Gustave Doré, Nehemiah Views the Ruins of Jerusalem's Walls, 1866, public domain (<https://commons.wikimedia.org/wiki/File:108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg>) |
+| nehemiah/let-us-start-rebuilding (picture 3) | jerusalem/the-wall-rebuilt | None good yet for Nehemiah speaking to the leaders; look again when the Path is recorded |
+| esther/for-such-a-time-as-this (picture 2) | whole-story/esther-in-susa and women-of-the-bible/esther-goes-in | Christoffel van Sichem II, Mordecai in mourning clothes, about 1645, Rijksmuseum, CC0: the same scene (<https://id.rijksmuseum.nl/200179814>) |
+| 1-chronicles/uzzah-and-the-ark (picture 5) | the-ark/uzzah-and-the-cart | Adriaen Collaert's print of the ark, Rijksmuseum KOG-ZG-1-17A-5, CC0 (<https://id.rijksmuseum.nl/200717586>) |
+| 1-chronicles/a-house-for-david (picture 2) | line-of-david/a-house-forever | Weak: Johann Sadeler, Nathan and David, Rijksmuseum RP-P-1904-3535, CC0, shows Nathan's later rebuke. Keep looking (<https://id.rijksmuseum.nl/200402086>) |
+| 2-chronicles/a-house-on-moriah (picture 3) | jerusalem/a-house-on-moriah | Reinier Vinkeles, Hiram's envoys come to Solomon, 1767, Rijksmuseum RP-P-OB-64.632, CC0 (<https://id.rijksmuseum.nl/200269582>) |
+| 2-chronicles/the-cloud-fills-the-temple (picture 2) and the 2 Chronicles 5 chapter page | jerusalem/solomons-temple and the-ark/into-the-holy-of-holies | Adriaen Collaert, The Ark Brought to Solomon's Temple, about 1590, Rijksmuseum RP-P-1963-152, CC0 (already in the 1 Kings deck; the deck and the chapter page would share it) (<https://id.rijksmuseum.nl/200174976>) |
+| 2-chronicles/the-hidden-king (picture 3) and the 2 Chronicles 22 chapter page | line-of-david/joash-hidden-in-the-temple | François-Édouard Picot, Joash Saved from the Massacre, 1825, painting, public domain: the same scene (<https://commons.wikimedia.org/wiki/File:10_-_Francois-Edouard_Picot_-_Joas_sauv%C3%A9_du_massacre_des_petits-fils_d%27Athalie.jpg>) |
+| 2 Kings 12 chapter page | line-of-david/joash-hidden-in-the-temple | Anton Möller, Rebuilding of the Temple, 1602, painting, public domain (<https://commons.wikimedia.org/wiki/File:Anton_M%C3%B6ller_Odbudowa_Swi%C4%85tyni.jpg>) |
+| 2 Chronicles 1 chapter page | jerusalem/a-house-on-moriah | Hans Holbein the Younger, Solomon prays for wisdom, 1538, woodcut, Rijksmuseum RP-P-OB-4511AA(R), CC0: the same scene (<https://id.rijksmuseum.nl/200120925>) |
+| 2 Chronicles 2 chapter page | jerusalem/a-house-on-moriah | Hans Holbein the Younger, Solomon and Hiram, 1538, woodcut, Rijksmuseum RP-P-OB-4511V(R), CC0 (<https://id.rijksmuseum.nl/200120915>) |
+| 2 Chronicles 35 chapter page | line-of-david/the-lamp-burns-low | Philips Galle, Josiah's Passover, about 1569, engraving, Rijksmuseum RP-P-OB-5944, CC0: the same scene (<https://id.rijksmuseum.nl/200194492>) |
+
+## Comic pictures with nothing better found (sweet-media-search-history, 2026-12-29)
+
+| Idea | What it needs | Where the search looked |
+| --- | --- | --- |
+| 1-samuel/jonathan-at-michmash (picture 2) | Jonathan and his armor-bearer climb the cliff to the Philistine post | Rijksmuseum, the Met, Art Institute of Chicago, Cleveland, Commons. Laby's 1882 painting shows fallen bodies; the one photo of the valley is 640 by 480 |
+| ezra/ezras-prayer (picture 3) | Ezra tears his clothes and prays at the temple | Rijksmuseum, the Met, Wellcome, Commons. Schnorr's woodcuts show other scenes of Ezra |
