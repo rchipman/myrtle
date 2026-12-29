@@ -88,15 +88,23 @@ jobs:
           gh cache list --key review-next- --sort created_at --order desc --limit 100 --json id --jq '.[2:][].id' |
             while read -r id; do gh cache delete "$id"; done
 
-  # The browser tests (e2e/) against the finished copy, one after another as on
-  # the Mac. The report holds each failure's trace and picture, for one day.
+  # The browser tests (e2e/) against the finished copy, shared out over four
+  # runners: one takes over 30 minutes, the limit in playwright.config.ts. Each
+  # runs its share one after another, as on the Mac. The reports hold each
+  # failure's trace and picture, for one day.
   browser-tests:
     needs: build
     if: startsWith(github.ref_name, 'cloud/test/')
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
     env:
       BASE_URL: http://127.0.0.1:3000
+      TFL_REVIEW_BUILD: "1" # the tests set a reader's progress on /tfl/state
+      NEXT_PUBLIC_MEDIA_BASE: ""
       NEXT_TELEMETRY_DISABLED: "1"
     steps:
       - uses: actions/checkout@v7
@@ -107,7 +115,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - uses: actions/download-artifact@v8
         with:
           name: review-copy-${{ github.sha }}
@@ -118,14 +126,14 @@ jobs:
           curl -sS --retry 30 --retry-delay 1 --retry-connrefused -o /dev/null http://127.0.0.1:3000/
       - name: Browser tests
         shell: bash # with pipefail, so a failed test fails the step
-        run: npx playwright test 2>&1 | tee browser-tests.txt
+        run: npx playwright test --shard=${{ matrix.part }}/4 2>&1 | tee browser-tests.txt
       - name: The server's log
         if: always()
         run: tail -50 next-start.log
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: browser-tests-${{ github.sha }}
+          name: browser-tests-${{ github.sha }}-${{ matrix.part }}
           path: |
             browser-tests.txt
             playwright-report
