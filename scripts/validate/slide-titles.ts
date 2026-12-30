@@ -41,10 +41,12 @@ export function deckTitleProblems(
     );
   const own = k.deeperHeads?.find((t) => words(t) === words("More to know"));
   if (own) problems.push(`"${own}" is what a page with no title says`);
+  // one paragraph needs no heads, but its deeper titles are still checked
+  const heads = k.heads ?? (k.body.length > 1 ? undefined : []);
   return [
     ...problems,
     ...slideTitleProblems([
-      { ...k, heads: k.heads && [...k.heads, ...(k.deeperHeads ?? [])] },
+      { ...k, heads: heads && [...heads, ...(k.deeperHeads ?? [])] },
     ]),
   ];
 }

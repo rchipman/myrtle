@@ -68,4 +68,14 @@ describe("deckTitleProblems", () => {
       'two cards are headed "The promise renewed"',
     ]);
   });
+
+  it("checks the deeper titles of an idea of one paragraph, which has no heads", () => {
+    expect(
+      deckTitleProblems({
+        ...idea("vow", "The vow", 1),
+        deeper: ["One.", "Two."],
+        deeperHeads: ["The vow", "Its cost"],
+      }),
+    ).toEqual(['two cards are headed "The vow"']);
+  });
 });
