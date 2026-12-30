@@ -15,6 +15,9 @@ export const AWARD_PANEL =
 /** To come: its own drawing, only fainter. On ink the cream disc would still
  * glow at 35%; the dark wax doesn't. */
 export const FAINT = "opacity-35 grayscale ink:opacity-20";
+/** A card to come. Its painting is dark where a stamp's disc is light, so on
+ * ink it needs more, and a firmer edge, to stand as clear as a faint stamp. */
+export const FAINT_CARD = "opacity-35 grayscale ink:opacity-40";
 /** Room for a section's name over two lines, so the row's counts line up:
  * three to a row, every name fits on one. */
 export const sectionNameLines = (perRow: number) =>

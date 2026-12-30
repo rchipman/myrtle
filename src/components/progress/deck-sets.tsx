@@ -6,7 +6,7 @@ import {
   AWARD_NAME,
   AWARD_PANEL,
   AWARDS,
-  FAINT,
+  FAINT_CARD,
   ROW,
   sectionNameLines,
 } from "@/components/progress/award-row";
@@ -279,7 +279,9 @@ function Fan({
         className="absolute inset-0 origin-[50%_110%] overflow-hidden rounded-sm bg-surface-raised"
         style={{ transform: `rotate(${LEAN[i]}deg)` }}
       >
-        <span className={cn("absolute inset-0 block", !deck.complete && FAINT)}>
+        <span
+          className={cn("absolute inset-0 block", !deck.complete && FAINT_CARD)}
+        >
           {back && i === 0 ? (
             <CardBack
               back={back}
@@ -301,7 +303,12 @@ function Fan({
             )
           )}
         </span>
-        <span className="absolute inset-0 rounded-sm border border-rule" />
+        <span
+          className={cn(
+            "absolute inset-0 rounded-sm border border-rule",
+            !deck.complete && "ink:border-rule-strong",
+          )}
+        />
       </span>
     );
   });
