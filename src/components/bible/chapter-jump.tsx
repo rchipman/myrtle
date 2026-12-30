@@ -125,29 +125,37 @@ export function ChapterSheet({
         className={cn(
           PANEL_FLOATING,
           JUMP_SHEET,
-          "w-[min(22rem,calc(100vw-2rem))] scroll-pb-10 p-4",
+          "w-[min(22rem,calc(100vw-2rem))] scroll-pt-14 scroll-pb-10 p-4",
         )}
       >
-        <button
-          ref={bookName}
-          type="button"
-          onClick={() => setBooks((b) => !b)}
-          aria-expanded={books}
-          className="-mx-2 mb-3 inline-flex items-center gap-1 rounded-md px-2 py-1 type-headline-s text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
-        >
-          {books ? (
-            <>
-              <ArrowLeft aria-hidden className="size-4" />
-              {book.name}
-            </>
-          ) : (
-            <>
-              {book.name}
-              <ChevronDown aria-hidden className="size-4 text-ink-muted" />
-              <span className="sr-only">: choose another book</span>
-            </>
+        {/* stays put over the list, so the way back is always in sight */}
+        <div
+          className={cn(
+            "-mx-4 -mt-4 px-4 pt-4 pb-3",
+            books && "sticky -top-4 z-10 bg-surface-raised",
           )}
-        </button>
+        >
+          <button
+            ref={bookName}
+            type="button"
+            onClick={() => setBooks((b) => !b)}
+            aria-expanded={books}
+            className="-mx-2 inline-flex items-center gap-1 rounded-md px-2 py-1 type-headline-s text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus"
+          >
+            {books ? (
+              <>
+                <ArrowLeft aria-hidden className="size-4" />
+                {book.name}
+              </>
+            ) : (
+              <>
+                {book.name}
+                <ChevronDown aria-hidden className="size-4 text-ink-muted" />
+                <span className="sr-only">: choose another book</span>
+              </>
+            )}
+          </button>
+        </div>
         {books ? (
           <BookList
             here={osis}
