@@ -229,7 +229,13 @@ export function UsageAwards({
                       : "All four earned"}
                 </p>
               </div>
-              <ul className="grid grid-cols-4 gap-2">
+              <ul
+                className={
+                  hideUnearned && reached < 4
+                    ? "flex justify-center gap-2 [&>li]:max-w-32 [&>li]:flex-1"
+                    : "grid grid-cols-4 gap-2"
+                }
+              >
                 {g.steps.map(([n, title], i) => {
                   const has = i < reached;
                   if (hideUnearned && !has) return null;

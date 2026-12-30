@@ -5,7 +5,7 @@ import { bibleAwards, sectionAwards } from "@/lib/progress/bible-awards";
 import { deckAwards } from "@/lib/progress/deck-awards";
 import { deckSets } from "@/lib/progress/deck-sets";
 import type { Catalog } from "@/lib/progress/rules";
-import { NOTHING_EARNED } from "./award-row";
+import { NOTHING_EARNED, awardsClass } from "./award-row";
 import { BibleAwards } from "./bible-awards";
 import { arcAwards, panelOf } from "./bible-panel";
 import { DeckSets } from "./deck-sets";
@@ -57,22 +57,51 @@ describe("Hide awards not earned yet (awards-hide-unearned)", () => {
     expect(rows(html)).toEqual(["New Testament"]);
     expect(lists(html)).toEqual(["New Testament, section stamps"]);
     expect(html).toContain("117 chapters");
+    expect(html).toContain("1 section read");
+    expect(html).not.toContain("Not earned yet");
+    expect(html).not.toContain("Its sections");
     expect(html).not.toContain("Letters");
     expect(html).not.toContain(NOTHING_EARNED);
   });
 
   it("keeps the way to an open test with no tier earned", () => {
-    const shut = { open: false, tier: null, sealed: 0, books: 39 };
+    const shut: TestamentTestStanding = {
+      scholar: true,
+      books: { sealed: 0, total: 39, next: "genesis" },
+      questions: { answered: 0, right: 0, total: 900 },
+      open: false,
+      best: null,
+      tier: null,
+    };
     const tests = {
       OT: shut,
-      NT: { ...shut, open: true, sealed: 27, books: 27 },
-    } as unknown as Record<"OT" | "NT", TestamentTestStanding>;
+      NT: {
+        ...shut,
+        books: { sealed: 27, total: 27, next: null },
+        open: true,
+      },
+    };
     const html = renderToStaticMarkup(
       <BibleAwards panel={none} tests={tests} hideUnearned />,
     );
     expect(rows(html)).toEqual(["New Testament"]);
-    expect(html).toContain("/journey/awards/new-testament/test");
+    expect(html).toMatch(
+      /<a(?=[^>]*aria-label="Take the test: New Testament")(?=[^>]*href="\/journey\/awards\/new-testament\/test")/,
+    );
+    expect(html).toContain("Not earned yet.");
     expect(lists(html)).toEqual([]);
+  });
+
+  it("lays a part-earned row out as a centred line, a whole one as its grid", () => {
+    const has = (shown: number, c: string) =>
+      awardsClass(shown, 5, "grid-cols-5").split(" ").includes(c);
+    for (const n of [1, 2, 4]) {
+      expect(has(n, "flex")).toBe(true);
+      // `grid` beside it would win, and stack the awards in a column
+      expect(has(n, "grid")).toBe(false);
+    }
+    expect(has(5, "grid")).toBe(true);
+    expect(has(5, "flex")).toBe(false);
   });
 
   it("shows only the habit steps reached", () => {

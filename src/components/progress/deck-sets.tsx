@@ -5,9 +5,11 @@ import {
   AWARD,
   AWARD_NAME,
   AWARD_PANEL,
-  AWARDS,
   FAINT_CARD,
-  NAME_BESIDE_SECTIONS,
+  EARNED_WIDE,
+  ONE_LEFT,
+  awardsClass,
+  earnedNameLines,
   NOTHING_EARNED,
   NOTHING_EARNED_LINE,
   ROW,
@@ -106,6 +108,7 @@ export function DeckSets({
       mine: sets.filter(
         (s) => s.testament === a.id && (!hideUnearned || s.earned),
       ),
+      all: sets.filter((s) => s.testament === a.id).length,
     }))
     .filter(({ levels, mine }) => levels.length > 0 || mine.length > 0);
   return (
@@ -123,15 +126,12 @@ export function DeckSets({
         <p className={NOTHING_EARNED_LINE}>{NOTHING_EARNED}</p>
       )}
       <ul className="mt-2 divide-y divide-rule">
-        {rows.map(({ a, levels, mine }) => (
-          <li key={a.id} className={ROW}>
-            <div
-              className={
-                levels.length === 0 && mine.length > 0
-                  ? NAME_BESIDE_SECTIONS
-                  : undefined
-              }
-            >
+        {rows.map(({ a, levels, mine, all }) => (
+          <li
+            key={a.id}
+            className={cn(ROW, levels.length + mine.length === 1 && ONE_LEFT)}
+          >
+            <div>
               <h3
                 className={
                   a.id === "whole" ? "type-headline-m" : "type-headline-s"
@@ -143,7 +143,9 @@ export function DeckSets({
                 {a.decks} decks, {a.cards} cards
               </p>
               <p className="mt-1 font-ui text-xs text-ink-muted tabular-nums">
-                {standing(a)}
+                {levels.length
+                  ? standing(a)
+                  : `${mine.length} ${mine.length === 1 ? "set" : "sets"} complete`}
               </p>
             </div>
             {levels.length > 0 && (
@@ -151,7 +153,12 @@ export function DeckSets({
                 // so the keyboard can reach a row that swipes, in Safari too
                 tabIndex={0}
                 aria-label={`${a.name}, ${hideUnearned ? "deck awards earned" : "four deck awards"}`}
-                className={cn(AWARDS, "grid-cols-4")}
+                className={cn(
+                  awardsClass(levels.length, DECK_LEVELS.length, "grid-cols-4"),
+                  a.id === "whole" &&
+                    levels.length < DECK_LEVELS.length &&
+                    EARNED_WIDE,
+                )}
               >
                 {levels.map((l) => (
                   <LevelItem key={l} award={a} level={l} backs={backs} />
@@ -163,7 +170,8 @@ export function DeckSets({
                 name={a.name}
                 sets={mine}
                 backs={backs}
-                perRow={hideUnearned || mine.length > 3 ? 6 : 3}
+                total={all}
+                headed={levels.length > 0}
               />
             )}
           </li>
@@ -211,28 +219,37 @@ function Sets({
   name,
   sets,
   backs,
-  perRow,
+  total,
+  headed,
 }: {
   name: string;
   sets: readonly DeckSet[];
   backs: Record<string, CardBackView>;
-  perRow: 3 | 6;
+  /** How many the testament has, shown or not. */
+  total: number;
+  /** Under the levels they need a heading; alone they stand beside the name. */
+  headed: boolean;
 }) {
   return (
     <>
-      <div className="mt-(--space-3)">
-        <h4 className="font-ui text-sm font-medium">Its sets</h4>
-        <p className="font-ui text-xs text-ink-muted">
-          Complete when you hold every card in every one of a set&apos;s decks
-        </p>
-      </div>
+      {headed && (
+        <div className="mt-(--space-3)">
+          <h4 className="font-ui text-sm font-medium">Its sets</h4>
+          <p className="font-ui text-xs text-ink-muted">
+            Complete when you hold every card in every one of a set&apos;s decks
+          </p>
+        </div>
+      )}
       <ul
         tabIndex={0}
         aria-label={`${name}, deck sets`}
         className={cn(
-          AWARDS,
-          "@5xl:mt-(--space-3)",
-          perRow === 6 ? "grid-cols-6" : "grid-cols-3",
+          awardsClass(
+            sets.length,
+            total,
+            total > 3 ? "grid-cols-6" : "grid-cols-3",
+          ),
+          headed && "@5xl:mt-(--space-3)",
         )}
       >
         {sets.map((s) => (
@@ -249,7 +266,9 @@ function Sets({
             <span
               className={cn(
                 AWARD_NAME,
-                sectionNameLines(perRow),
+                sets.length === total
+                  ? sectionNameLines(total)
+                  : earnedNameLines(sets.map((x) => x.name)),
                 !s.complete && "text-ink-muted",
               )}
             >

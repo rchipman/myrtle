@@ -310,7 +310,8 @@ export function JourneyView({
           </div>
         </>
       ) : section === "awards" ? (
-        <div className="mt-8">
+        <div>
+          <HideUnearnedSwitch />
           <Awards j={j} data={data!} paths={paths} backs={cardBacks} />
         </div>
       ) : (
@@ -882,6 +883,21 @@ function StreakBadge({ j }: { j: Journey }) {
 const isBookmark = (a: Award) =>
   a.rule.type === "bible-book" || a.rule.type === "bible-arc";
 
+/** On the title's line where there is room, under it on a phone. Its words are
+ * part of the target, 44px tall (awards-hide-unearned). */
+function HideUnearnedSwitch() {
+  return (
+    <label className="mt-2 mb-(--space-5) flex min-h-11 cursor-pointer items-center justify-between gap-3 font-ui text-sm sm:-mt-11 sm:ml-auto sm:w-fit">
+      Hide awards not earned yet
+      <SwitchButton
+        size="sm"
+        checked={useHideUnearned()}
+        onChange={setHideUnearned}
+      />
+    </label>
+  );
+}
+
 /**
  * The awards: the Bible's own (awards-look; Rob, 2026-12-28), then the
  * decks' (deck-sets-by-section, deck-awards), then the habits (UsageAwards). A single book's, path's or deck's award shows on it instead.
@@ -901,15 +917,6 @@ function Awards({
   const hideUnearned = useHideUnearned();
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-(--space-7)">
-      {/* its words are part of the target, 44px tall (awards-hide-unearned) */}
-      <label className="-mb-(--space-5) flex min-h-11 cursor-pointer items-center gap-3 justify-self-end font-ui text-sm">
-        Hide awards not earned yet
-        <SwitchButton
-          size="sm"
-          checked={hideUnearned}
-          onChange={setHideUnearned}
-        />
-      </label>
       <section aria-labelledby="bible-awards">
         <RuledHeading id="bible-awards">The Bible</RuledHeading>
         <div className="mt-6">
