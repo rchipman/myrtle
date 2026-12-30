@@ -425,10 +425,13 @@ export function PathJourney({
   // The medallion a little above the middle, leaving room for the caption
   // and below the side stop strip at the top, on a path that has any.
   const hasSide = stops.some((s) => s.side?.length);
+  // On a move it also keeps its card whole above the foot bar (a phone's
+  // title may take two lines), in a short window too.
+  const room = move ? H * BAR + (narrow ? 200 : 170) + 18 : 128;
   const cy = Math.round(
     Math.max(
-      Math.min(H * 0.44, H - M / 2 - 128),
-      hasSide ? SIDE_STRIP + M / 2 + 12 : 0,
+      Math.min(H * 0.44, H - M / 2 - room),
+      hasSide && !move ? SIDE_STRIP + M / 2 + 12 : 0,
     ),
   );
   const capTop = cy + M / 2 + 18;

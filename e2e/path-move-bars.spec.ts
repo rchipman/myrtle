@@ -22,8 +22,11 @@ for (const [w, h] of [
   [1905, 965],
   [1280, 800],
   [390, 844],
+  // the shortest window that still shows the move, wide and narrow
+  [768, 512],
+  [320, 568],
 ] as const) {
-  test(`the move's bars grow in with the deck, the page's rows away, at ${w}`, async ({
+  test(`the move's bars grow in with the deck, the page's rows away, at ${w}x${h}`, async ({
     page,
   }) => {
     await page.setViewportSize({ width: w, height: h });
@@ -40,7 +43,21 @@ for (const [w, h] of [
           document.querySelector(s)?.getBoundingClientRect();
         const top = box('[data-letterbox="top"]');
         const foot = box('[data-letterbox="foot"]');
-        if (!top || !foot) return;
+        if (!top || !foot) {
+          // gone for a frame between the deck and the board: a flash. Once
+          // the next stop is up they are gone for good.
+          if (frames.length && !location.pathname.endsWith("flood-and-tower"))
+            frames.push({
+              top: 0,
+              foot: 0,
+              deck: null,
+              board: false,
+              bare: ["the bars missing"],
+              cut: [],
+              scrolled: scrollY,
+            });
+          return;
+        }
         const board = document.querySelector<HTMLElement>("[data-moving]");
         const deck = box(".focus-card");
         const bare: string[] = [];
@@ -64,6 +81,12 @@ for (const [w, h] of [
           for (const b of rows)
             if (b.checkVisibility({ visibilityProperty: true }))
               bare.push(b.getAttribute("aria-label") ?? b.textContent ?? "row");
+          // the stop's card, settled before the travel
+          const card = board.querySelector('[aria-live="polite"]:not([inert])');
+          const c = card?.firstElementChild?.getBoundingClientRect();
+          if (c && frames.filter((f) => f.board).length < 10)
+            if (c.bottom > foot.top || c.top < top.bottom)
+              cut.push("the stop's card");
           for (const li of board.querySelectorAll("ul li")) {
             const l = li.getBoundingClientRect();
             if (
