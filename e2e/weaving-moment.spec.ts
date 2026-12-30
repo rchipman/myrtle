@@ -16,10 +16,10 @@ const sittings = dive.sittings.map((s) =>
   ),
 );
 
-/** Start with this many sittings finished, one answer in them wrong. */
-const finished = (page: Page, n: number) =>
+/** Start with these sittings finished, one answer wrong, and these keys seen. */
+const finished = (page: Page, done: number[], seen: string[] = []) =>
   page.addInitScript(
-    ([key, qs]) => {
+    ([key, qs, watched]) => {
       if (localStorage.getItem(key as string)) return;
       const at = Date.now() - 60_000;
       const d = new Date(at);
@@ -30,6 +30,7 @@ const finished = (page: Page, n: number) =>
         JSON.stringify({
           v: 2,
           mode: { mode: "explorer", at: 1, seq: 1 },
+          seen: Object.fromEntries((watched as string[]).map((k) => [k, at])),
           answers: (qs as string[]).map((q, i) => ({
             quiz: "deep-dive-abraham",
             q,
@@ -42,7 +43,7 @@ const finished = (page: Page, n: number) =>
         }),
       );
     },
-    [KEY, sittings.slice(0, n).flat()] as const,
+    [KEY, done.flatMap((i) => sittings[i]), seen] as const,
   );
 
 const lift = (page: Page) => page.getByRole("dialog", { name: /woven$/ });
@@ -97,7 +98,10 @@ for (const [width, height] of [
     page,
   }) => {
     await page.setViewportSize({ width, height });
-    await finished(page, sittings.length);
+    await finished(
+      page,
+      sittings.map((_, i) => i),
+    );
     await page.goto(PAGE);
     await panel(page).waitFor();
     // not while the loom is off the screen
@@ -137,7 +141,7 @@ for (const [width, height] of [
 test("a sitting before the last weaves its band where the loom stands", async ({
   page,
 }) => {
-  await finished(page, 2);
+  await finished(page, [0, 1]);
   await page.goto("/deep-dives/abraham");
   await panel(page).waitFor();
   await toLoom(page);
@@ -154,9 +158,73 @@ test("a sitting before the last weaves its band where the loom stands", async ({
   await expect(panel(page).locator("[data-band]")).toHaveCount(2);
 });
 
+/** How much of each band shows, top to bottom, as its clip has it. */
+const parts = (page: Page, where: string) =>
+  page
+    .locator(`${where} [data-weaving] clipPath rect`)
+    .evaluateAll((r) =>
+      r.slice(1).map((e) => Number(e.getAttribute("height")) > 0),
+    );
+
+test("a sitting finished out of turn weaves its own band, not one already watched", async ({
+  page,
+}) => {
+  await finished(page, [0, 1], [`weaving:abraham:${dive.sittings[1].id}`]);
+  await page.goto("/deep-dives/abraham");
+  await panel(page).waitFor();
+  const at = 'aside[aria-labelledby="dive-finish"]';
+  // before the loom is on the screen: the first is still to weave
+  await expect.poll(() => parts(page, at)).toEqual([false, true]);
+  await toLoom(page);
+  await expect.poll(() => parts(page, at)).toEqual([]);
+});
+
+test("the dive finished on an earlier sitting lifts with that sitting's band to weave", async ({
+  page,
+}) => {
+  const ids = dive.sittings.map((s) => s.id);
+  await finished(
+    page,
+    ids.map((_, i) => i),
+    ids.filter((_, i) => i !== 1).map((id) => `weaving:abraham:${id}`),
+  );
+  await page.goto(PAGE);
+  await panel(page).waitFor();
+  await toLoom(page);
+  await expect(lift(page)).toBeVisible();
+  expect(await parts(page, '[role="dialog"]')).toEqual(
+    ids.map((_, i) => i !== 1),
+  );
+});
+
+test("it waits for an open dialog to close", async ({ page }) => {
+  await finished(
+    page,
+    sittings.map((_, i) => i),
+  );
+  await page.goto(PAGE);
+  await panel(page).waitFor();
+  await page.evaluate(() => {
+    const d = document.createElement("dialog");
+    d.id = "in-the-way";
+    document.body.append(d);
+    d.showModal();
+  });
+  await toLoom(page);
+  await page.waitForTimeout(1500);
+  await expect(lift(page)).toHaveCount(0);
+  await page.evaluate(() =>
+    document.querySelector<HTMLDialogElement>("#in-the-way")!.close(),
+  );
+  await expect(lift(page)).toBeVisible();
+});
+
 test("with reduced motion the weaving is simply finished", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await finished(page, sittings.length);
+  await finished(
+    page,
+    sittings.map((_, i) => i),
+  );
   await page.goto(PAGE);
   await toLoom(page);
   await expect(panel(page).locator("[data-weaving]")).toHaveAttribute(

@@ -133,8 +133,10 @@ function Grain({ plank }: { plank: Plank }) {
 
 /** A weaving partway through its making, while it is woven before the reader. */
 export type WeavingPlay = {
-  /** Bands woven so far, a part of one counting (3.5). */
-  bands: number;
+  /** The sittings whose bands are being woven, in turn; the rest are done. */
+  weaving: string[];
+  /** How many of those are woven so far, a part of one counting (0.5). */
+  grown: number;
   /** The loom gone from around it, the cloth hanging from its rod. */
   off: boolean;
   /** Its thread turned gold, with the fringe and the rod's caps. */
@@ -175,9 +177,15 @@ export function DiveWeaving({
   const { x, y, w, h } = CLOTH;
   const band = h / total;
   const foot = y + woven.length * band;
-  /** How far down the cloth has been woven: its foot, unless it is playing. */
-  const edge = play ? Math.min(foot, y + play.bands * band) : foot;
-  const toCome = Math.floor((edge - y) / band + 0.001);
+  /** How much of each band is woven: all of it, unless it is playing. */
+  const parts = woven.map((s) => {
+    const turn = play ? play.weaving.indexOf(s.id) : -1;
+    return play && turn >= 0 ? Math.max(0, Math.min(1, play.grown - turn)) : 1;
+  });
+  const open = parts.findIndex((p) => p < 1);
+  /** Where bare thread first shows: the cloth's foot, or a band being woven. */
+  const edge = open < 0 ? foot : y + (open + parts[open]) * band;
+  const toCome = open < 0 ? woven.length : open;
   const label = !standing
     ? `${view.name}'s weaving`
     : standing.offLoom
@@ -224,15 +232,19 @@ export function DiveWeaving({
               <stop key={c} offset={i / 2} stopColor={c} />
             ))}
           </linearGradient>
-          {edge < foot && (
+          {open >= 0 && (
             <clipPath id={`${id}-woven`}>
-              {/* room at the sides for the cloth's shadow */}
-              <rect
-                x={x - 20}
-                y={y - 20}
-                width={w + 40}
-                height={edge - y + 20}
-              />
+              {/* room at the top and sides for the cloth's shadow */}
+              <rect x={x - 20} y={y - 20} width={w + 40} height="20" />
+              {parts.map((p, i) => (
+                <rect
+                  key={woven[i].id}
+                  x={x - 20}
+                  y={y + i * band}
+                  width={w + 40}
+                  height={p * band}
+                />
+              ))}
             </clipPath>
           )}
         </defs>
@@ -308,7 +320,7 @@ export function DiveWeaving({
         )}
 
         {woven.length > 0 && (
-          <g clipPath={edge < foot ? `url(#${id}-woven)` : undefined}>
+          <g clipPath={open >= 0 ? `url(#${id}-woven)` : undefined}>
             <rect
               x={x}
               y={y}
@@ -463,7 +475,7 @@ export function DiveWeavingPanel({
   const progress = useProgress();
   const standing = useWeavingStanding(view);
   const spot = useRef<HTMLDivElement>(null);
-  const { play, lifted, away, origin, set } = useWeavingMoment(
+  const { play, lifted, last, away, origin, set } = useWeavingMoment(
     view,
     standing,
     spot,
@@ -494,6 +506,7 @@ export function DiveWeavingPanel({
         <WeavingCelebration
           view={view}
           standing={standing}
+          last={last}
           origin={origin}
           onUp={() => set("up")}
           onLeave={() => set("landing")}

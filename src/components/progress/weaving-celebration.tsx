@@ -34,6 +34,7 @@ const DIAMOND = GOLD + 700;
 export function WeavingCelebration({
   view,
   standing,
+  last,
   origin,
   onUp,
   onLeave,
@@ -42,6 +43,8 @@ export function WeavingCelebration({
   view: WeavingView;
   standing: WeavingStanding;
   /** The small one on the page; else it rises in the middle. */
+  /** The sitting whose band weaves in before it comes off the loom. */
+  last: string;
   origin?: HTMLElement | null;
   /** Once it has left the page, so its place there can empty. */
   onUp?: () => void;
@@ -49,9 +52,9 @@ export function WeavingCelebration({
   onLeave?: () => void;
   onClose: () => void;
 }) {
-  const total = view.sittings.length;
   const [play, setPlay] = useState<WeavingPlay>({
-    bands: total - 1,
+    weaving: [last],
+    grown: 0,
     off: false,
     gold: false,
     diamond: false,
@@ -69,13 +72,19 @@ export function WeavingCelebration({
     ),
   );
   const { diamond } = standing;
-  const end: WeavingPlay = { bands: total, off: true, gold: true, diamond };
+  const end: WeavingPlay = {
+    weaving: [],
+    grown: 0,
+    off: true,
+    gold: true,
+    diamond,
+  };
   useEffect(() => {
     const step = (ms: number, to: Partial<WeavingPlay>) =>
       setTimeout(() => setPlay((p) => ({ ...p, ...to })), ms);
     const all = [
       ...Array.from({ length: BAND_ROWS }, (_, i) =>
-        step(WEAVE + i * ROW_MS, { bands: total - 1 + (i + 1) / BAND_ROWS }),
+        step(WEAVE + i * ROW_MS, { grown: (i + 1) / BAND_ROWS }),
       ),
       step(OFF, { off: true }),
       step(GOLD, { gold: true }),
@@ -84,7 +93,7 @@ export function WeavingCelebration({
     ];
     timers.current = all;
     return () => all.forEach(clearTimeout);
-  }, [total, diamond]);
+  }, [diamond]);
   useEffect(() => {
     const t = setTimeout(() => !leaving.current && onUp?.(), UP);
     return () => clearTimeout(t);
@@ -104,7 +113,7 @@ export function WeavingCelebration({
       caption={{
         title: `${view.name}, woven`,
         line: diamond
-          ? `Every question right. ${view.award} is yours.`
+          ? `Every question right: you earned the ${view.award} award.`
           : "Every sitting finished, and off the loom.",
       }}
       captionShown={done}

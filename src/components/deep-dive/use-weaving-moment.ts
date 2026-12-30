@@ -28,8 +28,9 @@ const ANSWER_MS = 1800;
 /** One row of stitches on the loom. */
 export const ROW_MS = 100;
 
-const onLoom = (bands: number): WeavingPlay => ({
-  bands,
+const onLoom = (weaving: string[], grown: number): WeavingPlay => ({
+  weaving,
+  grown,
   off: false,
   gold: false,
   diamond: false,
@@ -41,13 +42,15 @@ export function useWeavingMoment(
   spot: RefObject<HTMLElement | null>,
 ) {
   const seen = useProgress()?.seen;
-  /** The bands drawn while new ones weave in; null when none are. */
-  const [bands, setBands] = useState<number | null>(null);
+  /** How many of the new bands have woven in so far. */
+  const [grown, setGrown] = useState(0);
   const [lift, setLift] = useState<"no" | "rising" | "up" | "landing">("no");
   const [origin, setOrigin] = useState<HTMLElement | null>(null);
-  const opened = useRef(0);
+  /** The page has been open a moment, so what is new was just answered. */
+  const opened = useRef(false);
   useEffect(() => {
-    opened.current = Date.now();
+    const t = window.setTimeout(() => (opened.current = true), 1000);
+    return () => window.clearTimeout(t);
   }, []);
 
   // progress is null on the server and at hydration, so this is the browser
@@ -56,9 +59,15 @@ export function useWeavingMoment(
   const fresh = (key: string) => !!seen && !(key in seen);
   const finish = !!standing?.offLoom && fresh(weavingKey(view.id));
   const woven = view.sittings.filter((_, i) => standing?.finished[i]);
-  const firstNew = woven.findIndex((s) => fresh(weavingKey(view.id, s.id)));
-  const newBands = !standing?.offLoom && firstNew >= 0;
+  /** The sittings whose bands haven't been watched, which may be out of turn. */
+  const unseen = woven
+    .filter((s) => fresh(weavingKey(view.id, s.id)))
+    .map((s) => s.id);
+  const count = unseen.length;
+  const newBands = !standing?.offLoom && count > 0;
   const due = !standing ? null : finish ? "finish" : newBands ? "bands" : null;
+  /** One band alone weaves in the lift: the newest, or the cloth's last. */
+  const last = unseen.at(-1) ?? view.sittings.at(-1)?.id ?? "";
   const keys = standing ? wovenKeys(view, standing).join() : "";
 
   useEffect(() => {
@@ -70,14 +79,14 @@ export function useWeavingMoment(
     let wait = 0;
     let row = 0;
     const weave = () => {
-      let n = firstNew * BAND_ROWS;
+      let n = 0;
       row = window.setInterval(() => {
         n++;
-        setBands(n / BAND_ROWS);
-        if (n < woven.length * BAND_ROWS) return;
+        setGrown(n / BAND_ROWS);
+        if (n < count * BAND_ROWS) return;
         window.clearInterval(row);
         markSeen(keys.split(","));
-        setBands(null);
+        setGrown(0);
       }, ROW_MS);
     };
     const look = () => {
@@ -89,8 +98,10 @@ export function useWeavingMoment(
       // a screen too short to hold it: it rises in the middle by itself
       const tooTall = r.height > window.innerHeight - 2 * EDGE;
       if (due === "bands" ? !centred : !(whole || (tooTall && centred))) return;
-      // one thing at a time: a sheet or another celebration goes first
-      if (document.querySelector('[aria-modal="true"]')) return settle(1000);
+      // one thing at a time: a sheet, an open picture or another celebration
+      // goes first
+      if (document.querySelector('[aria-modal="true"], dialog[open]'))
+        return settle(1000);
       stop();
       if (due === "bands") return weave();
       setOrigin(whole ? spot.current : null);
@@ -108,22 +119,24 @@ export function useWeavingMoment(
     };
     window.addEventListener("scroll", moved, { capture: true, passive: true });
     window.addEventListener("resize", moved);
-    settle(Date.now() - opened.current < 1000 ? STILL_MS : ANSWER_MS);
+    settle(opened.current ? ANSWER_MS : STILL_MS);
     return () => {
       stop();
       window.clearInterval(row);
     };
-  }, [due, lift, reduce, keys, firstNew, woven.length, spot]);
+  }, [due, lift, reduce, keys, count, spot]);
 
   const play =
     reduce || !due || lift === "up" || lift === "landing"
       ? undefined
       : due === "finish"
-        ? onLoom(view.sittings.length - 1)
-        : onLoom(bands ?? firstNew);
+        ? onLoom([last], 0)
+        : onLoom(unseen, grown);
   return {
     play,
     lifted: lift !== "no",
+    /** The sitting whose band weaves in while it is lifted. */
+    last,
     /** Its place on the page is empty while it is up, and filled again under
      * it as it lands. */
     away:
