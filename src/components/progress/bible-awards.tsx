@@ -8,6 +8,9 @@ import {
   AWARD_PANEL,
   AWARDS,
   FAINT,
+  NAME_BESIDE_SECTIONS,
+  NOTHING_EARNED,
+  NOTHING_EARNED_LINE,
   ROW,
   sectionNameLines,
 } from "@/components/progress/award-row";
@@ -111,23 +114,50 @@ function standing({ id, highest, next }: BibleAward, testWaits: boolean) {
  * (awards-section-stamps). What is to come is drawn faint. The whole Bible alone wears the wreath. Where a row doesn't fit
  * beside its name (a phone, a tablet), its awards swipe sideways.
  * A testament's row is also the way to its test (`tests`, testament-tests).
+ * With `hideUnearned` (awards-hide-unearned) only what is earned shows, and a
+ * testament whose test is open or passed keeps its row for the way to it.
  */
 export function BibleAwards({
   panel: { arcs, awards, sections, earned, total },
   tests,
+  hideUnearned = false,
 }: {
   panel: BiblePanel;
   tests?: Record<Testament, TestamentTestStanding>;
+  hideUnearned?: boolean;
 }) {
+  const shown = <T extends { earned: boolean }>(list: readonly T[]) =>
+    hideUnearned ? list.filter((x) => x.earned) : list;
+  const rows = awards
+    .map((a) => ({
+      a,
+      tiers: BIBLE_TIERS.filter((t) => !hideUnearned || a.earned.has(t)),
+      stamps: shown(sections.filter((s) => s.testament === a.id)),
+      test: a.id === "whole" ? undefined : tests?.[a.id],
+    }))
+    .filter(
+      ({ tiers, stamps, test }) =>
+        tiers.length > 0 || stamps.length > 0 || test?.open || test?.tier,
+    );
+  const arcsShown = shown(arcs);
   return (
     <div className={cn(PANEL_RAISED, AWARD_PANEL)}>
       <p className="text-right font-ui text-sm text-ink-muted tabular-nums">
         {earned} of {total} earned
       </p>
+      {rows.length + arcsShown.length === 0 && (
+        <p className={NOTHING_EARNED_LINE}>{NOTHING_EARNED}</p>
+      )}
       <ul className="mt-2 divide-y divide-rule">
-        {awards.map((a) => (
+        {rows.map(({ a, tiers, stamps, test }) => (
           <li key={a.id} className={ROW}>
-            <div>
+            <div
+              className={
+                tiers.length === 0 && stamps.length > 0
+                  ? NAME_BESIDE_SECTIONS
+                  : undefined
+              }
+            >
               <h3
                 className={
                   a.id === "whole" ? "type-headline-m" : "type-headline-s"
@@ -139,31 +169,34 @@ export function BibleAwards({
                 {a.books} books, {a.chapters.toLocaleString("en-US")} chapters
               </p>
               <p className="mt-1 font-ui text-xs text-ink-muted">
-                {standing(a, a.id !== "whole" && waits(tests?.[a.id]))}
+                {standing(a, waits(test))}
               </p>
-              {tests && a.id !== "whole" && (
-                <TestLink testament={a.id} award={a} test={tests[a.id]} />
+              {test && a.id !== "whole" && (
+                <TestLink testament={a.id} award={a} test={test} />
               )}
             </div>
-            <ul
-              // so the keyboard can reach a row that swipes, in Safari too
-              tabIndex={0}
-              aria-label={`${a.name}, five awards`}
-              className={cn(AWARDS, "grid-cols-5")}
-            >
-              {BIBLE_TIERS.map((t) => (
-                <TierItem key={t} award={a} tier={t} />
-              ))}
-            </ul>
-            {a.id !== "whole" && (
+            {tiers.length > 0 && (
+              <ul
+                // so the keyboard can reach a row that swipes, in Safari too
+                tabIndex={0}
+                aria-label={`${a.name}, ${hideUnearned ? "awards earned" : "five awards"}`}
+                className={cn(AWARDS, "grid-cols-5")}
+              >
+                {tiers.map((t) => (
+                  <TierItem key={t} award={a} tier={t} />
+                ))}
+              </ul>
+            )}
+            {stamps.length > 0 && (
               <SectionStamps
                 name={a.name}
-                sections={sections.filter((s) => s.testament === a.id)}
+                sections={stamps}
+                perRow={hideUnearned || stamps.length > 3 ? 6 : 3}
               />
             )}
           </li>
         ))}
-        <ArcRow arcs={arcs} />
+        {arcsShown.length > 0 && <ArcRow arcs={arcs} shown={arcsShown} />}
       </ul>
     </div>
   );
@@ -173,9 +206,11 @@ export function BibleAwards({
 function SectionStamps({
   name,
   sections,
+  perRow,
 }: {
   name: string;
   sections: readonly SectionAward[];
+  perRow: 3 | 6;
 }) {
   return (
     <>
@@ -191,7 +226,7 @@ function SectionStamps({
         className={cn(
           AWARDS,
           "@5xl:mt-(--space-3)",
-          sections.length > 3 ? "grid-cols-6" : "grid-cols-3",
+          perRow === 6 ? "grid-cols-6" : "grid-cols-3",
         )}
       >
         {sections.map((s) => (
@@ -201,7 +236,7 @@ function SectionStamps({
             earned={s.earned}
             size={72}
             bare
-            nameLines={sectionNameLines(sections.length)}
+            nameLines={sectionNameLines(perRow)}
             progress={`${s.read} of ${s.chapters} chapters`}
           />
         ))}
@@ -252,7 +287,13 @@ function StampItem({
 }
 
 /** The Whole Story's arcs, each finished when its visa is in the passport. */
-function ArcRow({ arcs }: { arcs: readonly ArcAward[] }) {
+function ArcRow({
+  arcs,
+  shown,
+}: {
+  arcs: readonly ArcAward[];
+  shown: readonly ArcAward[];
+}) {
   const done = arcs.filter((a) => a.earned).length;
   return (
     <li className={ROW}>
@@ -268,10 +309,10 @@ function ArcRow({ arcs }: { arcs: readonly ArcAward[] }) {
       </div>
       <ul
         tabIndex={0}
-        aria-label="The Whole Story, seven stamps"
+        aria-label={`The Whole Story, ${shown.length === arcs.length ? "seven stamps" : "stamps earned"}`}
         className={cn(AWARDS, "grid-cols-7")}
       >
-        {arcs.map((a) => (
+        {shown.map((a) => (
           <StampItem
             key={a.title}
             name={a.title}

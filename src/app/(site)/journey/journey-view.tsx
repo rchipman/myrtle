@@ -29,6 +29,7 @@ import { Button, ButtonLink } from "@/components/myrtle/button";
 import {
   Preview,
   ReadingSettingsControls,
+  SwitchButton,
 } from "@/components/myrtle/reading-settings";
 import { ModeSetting } from "@/components/myrtle/mode-setting";
 import { SettingsNav } from "@/components/myrtle/settings-nav";
@@ -103,7 +104,7 @@ import {
   undoImport,
   type ImportOutcome,
 } from "@/lib/progress/store";
-import { useReaderName } from "@/lib/prefs";
+import { setHideUnearned, useHideUnearned, useReaderName } from "@/lib/prefs";
 import { CARD, PANEL_INSET, PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
@@ -897,14 +898,25 @@ function Awards({
   backs: Record<string, CardBackView>;
 }) {
   const sets = deckSets(data.catalog, j.cards);
+  const hideUnearned = useHideUnearned();
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-(--space-7)">
+      {/* its words are part of the target, 44px tall (awards-hide-unearned) */}
+      <label className="-mb-(--space-5) flex min-h-11 cursor-pointer items-center gap-3 justify-self-end font-ui text-sm">
+        Hide awards not earned yet
+        <SwitchButton
+          size="sm"
+          checked={hideUnearned}
+          onChange={setHideUnearned}
+        />
+      </label>
       <section aria-labelledby="bible-awards">
         <RuledHeading id="bible-awards">The Bible</RuledHeading>
         <div className="mt-6">
           <BibleAwards
             panel={biblePanel(j, paths)}
             tests={j.facts.testamentTests}
+            hideUnearned={hideUnearned}
           />
         </div>
       </section>
@@ -915,6 +927,7 @@ function Awards({
             sets={sets}
             awards={deckAwards(sets, j.deckLevels)}
             backs={backs}
+            hideUnearned={hideUnearned}
           />
         </div>
       </section>
@@ -923,6 +936,7 @@ function Awards({
         <div className="mt-6">
           <UsageAwards
             counts={usageCounts(j.progress, j.facts.longestStreak)}
+            hideUnearned={hideUnearned}
           />
         </div>
       </section>

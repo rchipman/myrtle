@@ -95,6 +95,9 @@ export type Prefs = {
   captions: boolean;
   /** The screen stays on while something is read aloud or the Atlas watches. */
   keepScreenOn: boolean;
+  /** The Awards page shows only what is earned (awards-hide-unearned; Rob,
+   * 2026-12-29). Off by default. */
+  hideUnearned: boolean;
   /** The reader has been shown these choices at a narrated path (the time). */
   narrationOptionsSeen: number;
 };
@@ -120,6 +123,7 @@ export const DEFAULT_PREFS: Prefs = Object.freeze({
   readQuestions: true,
   captions: true,
   keepScreenOn: true,
+  hideUnearned: false,
   narrationOptionsSeen: 0,
 }) as Prefs;
 
@@ -194,6 +198,7 @@ export function parsePrefs(raw: string | null | undefined): Prefs {
     readQuestions: o.readQuestions !== false,
     captions: o.captions !== false,
     keepScreenOn: o.keepScreenOn !== false,
+    hideUnearned: o.hideUnearned === true,
     narrationOptionsSeen:
       typeof o.narrationOptionsSeen === "number" && o.narrationOptionsSeen > 0
         ? o.narrationOptionsSeen
@@ -359,6 +364,11 @@ export function setKeepScreenOn(v: boolean) {
   write({ ...getPrefs(), keepScreenOn: v });
 }
 
+/** Hides or shows the awards not earned yet on the Awards page. */
+export function setHideUnearned(v: boolean) {
+  write({ ...getPrefs(), hideUnearned: v });
+}
+
 /** The reader has seen the narration's choices; it asks no more. */
 export function markNarrationOptionsSeen() {
   if (getPrefs().narrationOptionsSeen > 0) return;
@@ -449,6 +459,11 @@ export function useCaptions(): boolean {
 /** Whether the screen is kept on while listening or watching (true on the server and before hydration). */
 export function useKeepScreenOn(): boolean {
   return usePrefs()?.keepScreenOn ?? true;
+}
+
+/** Whether awards not earned yet are hidden (false on the server and before hydration). */
+export function useHideUnearned(): boolean {
+  return usePrefs()?.hideUnearned ?? false;
 }
 
 /** When the reader was shown the narration's choices, 0 if never (and on the server). */

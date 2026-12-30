@@ -33,7 +33,8 @@ value falls back to its default rather than failing:
   and bidi characters stripped; kept only on the device and never in the
   progress file), the AI sketches switch (`on` or `off`), hide nudity, the
   hard-chapter notes, how marked words show (`none`, `underline`, `icons`),
-  the chosen portrait and the highest level celebrated.
+  whether the Awards page hides awards not earned yet (`hideUnearned`, off by
+  default), the chosen portrait and the highest level celebrated.
 - `myrtle-translation`: `KJV` only. BSB is the default and is stored as the
   key being absent.
 - `myrtle-theme`: `parchment` or `ink`; absent means follow the system.

@@ -349,6 +349,16 @@ export function AwardSpecimen({
             node: <BibleAwards panel={bible(["NT"])} />,
           },
           {
+            id: "hidden",
+            label: "Unearned hidden",
+            node: <BibleAwards panel={bible(["NT"])} hideUnearned />,
+          },
+          {
+            id: "hidden-none",
+            label: "Unearned hidden, nothing earned",
+            node: <BibleAwards panel={bible()} hideUnearned />,
+          },
+          {
             id: "reflected",
             label: "Read and reflected on",
             node: <BibleAwards panel={bible(["OT", "NT"], true)} />,
@@ -378,6 +388,17 @@ export function AwardSpecimen({
               <DeckSets
                 {...decksWith(["genesis", "exodus", "leviticus", ...WISDOM])}
                 backs={backs}
+              />
+            ),
+          },
+          {
+            id: "hidden",
+            label: "Unearned hidden",
+            node: (
+              <DeckSets
+                {...decksWith(["genesis", "exodus", "leviticus", ...WISDOM])}
+                backs={backs}
+                hideUnearned
               />
             ),
           },

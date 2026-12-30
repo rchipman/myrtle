@@ -141,7 +141,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/all-marks.tsx`: `AllMarks`. My Journey's notes and highlights, book by book.
 - `progress/award-badge.tsx`: `AwardBadge`. The award stamp for habits, in four tiers.
 - `progress/award-lifts.tsx`: `AwardLift`. Plays an award's celebration where it is earned, then marks it seen.
-- `progress/bible-awards.tsx`: `BibleAwards`. The Awards page's Bible panel: hardest first, a row of five tiers for the whole Bible, then for each testament, with a stamp for each of its sections under it, then The Whole Story's seven arcs, one stamp each. Its rows and count come from `biblePanel` (bible-panel.ts).
+- `progress/bible-awards.tsx`: `BibleAwards`. The Awards page's Bible panel: hardest first, a row of five tiers for the whole Bible, then for each testament, with a stamp for each of its sections under it, then The Whole Story's seven arcs, one stamp each. Its rows and count come from `biblePanel` (bible-panel.ts). `hideUnearned` leaves only what is earned.
 - `progress/book-button.tsx`: `BookButton`. The book being read as a progress object in the reader's top bar; opens the book.
 - `progress/book-celebration.tsx`: `BookCelebration`. The celebration when a book is won: stamp or seal pressed in.
 - `progress/book-open.tsx`: `OpenBook`, `OpeningBook`. A book opened on its chapters; OpeningBook lifts it open with LiftBook.
@@ -154,7 +154,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/deck-button.tsx`: `DonutBadge`, `DeckButton`. The progress object's gilt donut; the little deck that opens its spread.
 - `progress/deck-card.tsx`: `DeckCard`. A key-idea card, the one card everywhere.
 - `progress/deck-celebration.tsx`: `DeckCelebration`. The celebration when a deck is complete.
-- `progress/deck-sets.tsx`: `DeckSets`. The Awards page's Decks panel: all 66 decks by level, then each testament's (`deckAwards`, src/lib/progress/deck-awards.ts), with a set of decks for each of its sections, drawn as cards fanned face down, never a stamp. Its rows share the Bible panel's classes (award-row.ts); its rule is `deckSets` (src/lib/progress/deck-sets.ts).
+- `progress/deck-sets.tsx`: `DeckSets`. The Awards page's Decks panel: all 66 decks by level, then each testament's (`deckAwards`, src/lib/progress/deck-awards.ts), with a set of decks for each of its sections, drawn as cards fanned face down, never a stamp. Its rows share the Bible panel's classes (award-row.ts); its rule is `deckSets` (src/lib/progress/deck-sets.ts). `hideUnearned` leaves only what is earned.
 - `progress/deck-shelf.tsx`: `Spread`, `DeckShelf`. A deck opened into a hand; a book's deck lying closed.
 - `progress/foil-sheen.tsx`: `FoilSheen`. A foil card's sheen on anything gilt.
 - `myrtle/print-page.tsx`: `PrintButton`, `PrintInParchment`. Prints this page in the light palette, its folds open (/groups, idea pages).
@@ -182,7 +182,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/testament-test-page.tsx`: `TestamentTestPage`. A testament's test page, over the sketch of the book the testament opens with.
 - `progress/test-parts.tsx`: `TestBackdrop`, `TestTally`, `TierStanding`. A test's faint backdrop, its tally and the tier it stands at.
 - `progress/tier-mark.tsx`: `WonDiamonds`, `TierMark`, `TierLine`. A tier's diamonds on their short line, off a cover: the Awards page, the wreath's gap and a test's standing.
-- `progress/usage-awards.tsx`: `UsageAwards`. The awards for using Myrtle: streaks, listening, notes.
+- `progress/usage-awards.tsx`: `UsageAwards`. The awards for using Myrtle: streaks, listening, notes. `hideUnearned` leaves only what is earned.
 
 ### myrtle
 

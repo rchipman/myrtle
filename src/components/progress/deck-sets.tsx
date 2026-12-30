@@ -7,6 +7,9 @@ import {
   AWARD_PANEL,
   AWARDS,
   FAINT_CARD,
+  NAME_BESIDE_SECTIONS,
+  NOTHING_EARNED,
+  NOTHING_EARNED_LINE,
   ROW,
   sectionNameLines,
 } from "@/components/progress/award-row";
@@ -83,17 +86,28 @@ function standing({ level, next, decks }: DeckAward) {
  * the Bible panel is, hardest first: all 66 decks, then each testament's by how
  * far they have climbed, with a set of decks for each of its sections.
  * Everything is drawn as cards, fanned face down, never as a stamp; what is to
- * come is faint. Only the levels wear diamonds: a set has no tiers.
+ * come is faint, or left out with `hideUnearned` (awards-hide-unearned). Only the levels wear diamonds: a set has no tiers.
  */
 export function DeckSets({
   sets,
   awards,
   backs,
+  hideUnearned = false,
 }: {
   sets: readonly DeckSet[];
   awards: readonly DeckAward[];
   backs: Record<string, CardBackView>;
+  hideUnearned?: boolean;
 }) {
+  const rows = awards
+    .map((a) => ({
+      a,
+      levels: DECK_LEVELS.filter((l) => !hideUnearned || reached(a, l)),
+      mine: sets.filter(
+        (s) => s.testament === a.id && (!hideUnearned || s.earned),
+      ),
+    }))
+    .filter(({ levels, mine }) => levels.length > 0 || mine.length > 0);
   return (
     <div className={cn(PANEL_RAISED, AWARD_PANEL)}>
       <p className="text-right font-ui text-sm text-ink-muted tabular-nums">
@@ -105,10 +119,19 @@ export function DeckSets({
         it to bronze, silver and gold. A testament stands where its lowest deck
         does.
       </p>
+      {rows.length === 0 && (
+        <p className={NOTHING_EARNED_LINE}>{NOTHING_EARNED}</p>
+      )}
       <ul className="mt-2 divide-y divide-rule">
-        {awards.map((a) => (
+        {rows.map(({ a, levels, mine }) => (
           <li key={a.id} className={ROW}>
-            <div>
+            <div
+              className={
+                levels.length === 0 && mine.length > 0
+                  ? NAME_BESIDE_SECTIONS
+                  : undefined
+              }
+            >
               <h3
                 className={
                   a.id === "whole" ? "type-headline-m" : "type-headline-s"
@@ -123,21 +146,24 @@ export function DeckSets({
                 {standing(a)}
               </p>
             </div>
-            <ul
-              // so the keyboard can reach a row that swipes, in Safari too
-              tabIndex={0}
-              aria-label={`${a.name}, four deck awards`}
-              className={cn(AWARDS, "grid-cols-4")}
-            >
-              {DECK_LEVELS.map((l) => (
-                <LevelItem key={l} award={a} level={l} backs={backs} />
-              ))}
-            </ul>
-            {a.id !== "whole" && (
+            {levels.length > 0 && (
+              <ul
+                // so the keyboard can reach a row that swipes, in Safari too
+                tabIndex={0}
+                aria-label={`${a.name}, ${hideUnearned ? "deck awards earned" : "four deck awards"}`}
+                className={cn(AWARDS, "grid-cols-4")}
+              >
+                {levels.map((l) => (
+                  <LevelItem key={l} award={a} level={l} backs={backs} />
+                ))}
+              </ul>
+            )}
+            {mine.length > 0 && (
               <Sets
                 name={a.name}
-                sets={sets.filter((s) => s.testament === a.id)}
+                sets={mine}
                 backs={backs}
+                perRow={hideUnearned || mine.length > 3 ? 6 : 3}
               />
             )}
           </li>
@@ -185,10 +211,12 @@ function Sets({
   name,
   sets,
   backs,
+  perRow,
 }: {
   name: string;
   sets: readonly DeckSet[];
   backs: Record<string, CardBackView>;
+  perRow: 3 | 6;
 }) {
   return (
     <>
@@ -204,7 +232,7 @@ function Sets({
         className={cn(
           AWARDS,
           "@5xl:mt-(--space-3)",
-          sets.length > 3 ? "grid-cols-6" : "grid-cols-3",
+          perRow === 6 ? "grid-cols-6" : "grid-cols-3",
         )}
       >
         {sets.map((s) => (
@@ -221,7 +249,7 @@ function Sets({
             <span
               className={cn(
                 AWARD_NAME,
-                sectionNameLines(sets.length),
+                sectionNameLines(perRow),
                 !s.complete && "text-ink-muted",
               )}
             >

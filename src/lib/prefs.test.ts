@@ -62,6 +62,7 @@ describe("parsePrefs", () => {
       captions: true,
       readQuestions: true,
       keepScreenOn: true,
+      hideUnearned: false,
       narrationOptionsSeen: 0,
     });
     expect(parsePrefs(JSON.stringify({ chosenAt: -1 })).chosenAt).toBeNull();
@@ -121,6 +122,18 @@ describe("parsePrefs", () => {
     for (const v of [false, "true", 1, null, {}])
       expect(parsePrefs(JSON.stringify({ hideNudity: v })).hideNudity).toBe(
         false,
+      );
+  });
+  it("hides unearned awards only when hideUnearned is exactly true", () => {
+    expect(DEFAULT_PREFS.hideUnearned).toBe(false);
+    for (const [v, on] of [
+      [true, true],
+      ["true", false],
+      [1, false],
+      [null, false],
+    ])
+      expect(parsePrefs(JSON.stringify({ hideUnearned: v })).hideUnearned).toBe(
+        on,
       );
   });
 });

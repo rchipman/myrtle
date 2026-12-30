@@ -20,6 +20,7 @@ import {
   MapPin,
   NotebookPen,
 } from "lucide-react";
+import { NOTHING_EARNED, NOTHING_EARNED_LINE } from "./award-row";
 import { AwardBadge, type BadgeTier } from "@/components/progress/award-badge";
 import { cn } from "@/lib/cn";
 import { DAY_SECS, type ProgressState } from "@/lib/progress/model";
@@ -189,9 +190,12 @@ export const stepsReached = (g: UsageGroup, count: number) =>
 /** The awards list: each kind, its four stamps, and how far to the next. */
 export function UsageAwards({
   counts,
+  hideUnearned = false,
 }: {
   /** Each kind's count; a kind left out is not counted yet. */
   counts: Partial<Record<UsageKind, number>>;
+  /** Only the steps reached (awards-hide-unearned). */
+  hideUnearned?: boolean;
 }) {
   const total = USAGE_AWARDS.length * 4;
   const got = usageEarned(counts);
@@ -200,10 +204,14 @@ export function UsageAwards({
       <p className="text-right font-ui text-sm text-ink-muted">
         {got} of {total} earned
       </p>
+      {hideUnearned && !got && (
+        <p className={NOTHING_EARNED_LINE}>{NOTHING_EARNED}</p>
+      )}
       <ul className="mt-2 divide-y divide-rule">
         {USAGE_AWARDS.map((g) => {
           const count = counts[g.kind];
           const reached = stepsReached(g, count ?? 0);
+          if (hideUnearned && !reached) return null;
           const next = g.steps[reached];
           return (
             <li
@@ -224,6 +232,7 @@ export function UsageAwards({
               <ul className="grid grid-cols-4 gap-2">
                 {g.steps.map(([n, title], i) => {
                   const has = i < reached;
+                  if (hideUnearned && !has) return null;
                   return (
                     <li
                       key={n}
