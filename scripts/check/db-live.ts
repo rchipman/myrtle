@@ -7,7 +7,7 @@
  *   1. The migrations recorded there are the files in supabase/migrations.
  *   2. Its schema is the one those files make (run here in PGlite): columns,
  *      constraints, indexes, policies, triggers, functions, and what a
- *      visitor and a signed-in reader may touch.
+ *      visitor, a signed-in reader and the server's own key may touch.
  *   3. Its sign-in settings are those supabase/hosted declares.
  *   4. Supabase's own advisors find nothing that db.json's `accepted` doesn't
  *      give a reason for.
@@ -38,7 +38,7 @@ const { accepted } = JSON.parse(
 /** One row per thing the migrations make, `what` naming it. */
 const SCHEMA = `
 with ours as (select oid, nspname from pg_namespace where nspname in ('public', 'myrtle_private')),
-roles as (select unnest(array['anon', 'authenticated']) as role)
+roles as (select unnest(array['anon', 'authenticated', 'service_role']) as role)
 select 'column ' || n.nspname || '.' || c.relname || '.' || a.attname as what,
   format_type(a.atttypid, a.atttypmod) || case when a.attnotnull then ' not null' else '' end
     || coalesce(' default ' || pg_get_expr(d.adbin, d.adrelid), '') as def
@@ -59,7 +59,7 @@ select 'policy ' || schemaname || '.' || tablename || '.' || policyname,
   concat_ws(' | ', permissive, roles::text, cmd, qual, with_check)
 from pg_policies where schemaname in (select nspname from ours)
 union all
-select 'trigger ' || t.tgrelid::regclass || '.' || t.tgname, pg_get_triggerdef(t.oid)
+select 'trigger ' || t.tgrelid::regclass || '.' || t.tgname, pg_get_triggerdef(t.oid) || ' enabled ' || t.tgenabled::text
 from pg_trigger t join pg_proc p on p.oid = t.tgfoid join ours n on n.oid = p.pronamespace
 where not t.tgisinternal
 union all
