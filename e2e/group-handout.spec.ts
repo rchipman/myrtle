@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { hasPoppler, printed, qrOnSheet } from "./print";
+import { hasPoppler, printed, qrOnSheet, whiteShare } from "./print";
 import { readQr } from "./read-qr";
 
 /**
@@ -24,6 +24,7 @@ for (const theme of ["parchment", "ink"])
 
       const { pdf, sheets, text } = await printed(page, theme, format);
       expect(sheets).toBe(1);
+      expect(await whiteShare(pdf, 1)).toBeGreaterThan(0.6);
       expect(text).not.toMatch(/draft/i);
       expect(text).toContain("myrtlebible.org/groups");
 

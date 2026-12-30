@@ -22,8 +22,10 @@ import { ideaSources } from "@/lib/content/idea-sources";
 import { evidenceOrder } from "@/lib/content/footnotes";
 import { ideaProse } from "@/components/myrtle/idea-prose";
 import {
+  OVER_RUNNING_LINE,
   PrintedFoot,
   PrintedQuestions,
+  PrintedRunningLine,
   PrintedSources,
   sentence,
 } from "@/components/myrtle/idea-print";
@@ -224,252 +226,262 @@ export default async function Page({
       />
       <PrintInParchment />
       <ReturnFrame page={here} title={idea.title}>
-        <article data-handout="idea">
-          <div
-            className={cn(
-              "grid grid-cols-1 gap-(--space-5) pt-(--space-3) pb-(--space-6) lg:items-center lg:gap-x-(--space-7) lg:pt-(--space-5) lg:pb-(--space-7) handout:items-center handout:gap-[20pt] handout:pt-0 handout:pb-[14pt]",
-              (slot?.image || tile) &&
-                "lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] handout:grid-cols-[minmax(0,1fr)_165pt]",
-            )}
-          >
-            <div className="min-w-0">
-              <div className="flex flex-wrap items-center gap-2">
-                <p className="type-kicker text-ink">
-                  {passages[0] ?? book.title}
-                  <span className="print:hidden">
-                    {" "}
-                    · idea {at} of {ideas.length}
-                  </span>
-                </p>
-                {idea.status === "draft" && (
-                  <DraftBadge className="print:hidden" />
+        <article
+          data-handout="idea"
+          className="print:table print:w-full print:table-fixed"
+        >
+          <PrintedRunningLine
+            title={idea.title}
+            passage={passages[0] ?? book.title}
+          />
+          <div className="print:table-row-group">
+            <div
+              className={cn(
+                OVER_RUNNING_LINE,
+                "grid grid-cols-1 gap-(--space-5) pt-(--space-3) pb-(--space-6) lg:items-center lg:gap-x-(--space-7) lg:pt-(--space-5) lg:pb-(--space-7) handout:items-center handout:gap-[20pt] handout:pt-0 handout:pb-[14pt]",
+                (slot?.image || tile) &&
+                  "lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] handout:grid-cols-[minmax(0,1fr)_165pt]",
+              )}
+            >
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="type-kicker text-ink">
+                    {passages[0] ?? book.title}
+                    <span className="print:hidden">
+                      {" "}
+                      · idea {at} of {ideas.length}
+                    </span>
+                  </p>
+                  {idea.status === "draft" && (
+                    <DraftBadge className="print:hidden" />
+                  )}
+                </div>
+                <h1 className="mt-(--space-2) type-headline-l text-balance lg:type-headline-xl handout:mt-[4pt] handout:text-[28pt] handout:leading-[1.08]">
+                  {idea.title}
+                </h1>
+                {opening && (
+                  <p className="mt-(--space-3) max-w-[34rem] type-lead text-pretty text-ink-muted handout:mt-[6pt] handout:text-[12.5pt] handout:leading-[1.35]">
+                    {curl(stripEmphasis(opening))}
+                  </p>
+                )}
+                <div className="mt-(--space-5) print:hidden">
+                  <IdeaStart
+                    idea={idea.id}
+                    href={ideaHref(book.id, idea.id)}
+                    catalog={catalog}
+                    quiz={
+                      quiz && {
+                        id: quiz.id,
+                        questions: quiz.questions.map((q) => q.id),
+                      }
+                    }
+                  >
+                    <PrintButton />
+                  </IdeaStart>
+                </div>
+              </div>
+              {/* a row of its own: it arrives after the page, and in the centred
+                column it moved Start this idea from under the pointer */}
+              <div className="contents print:hidden">
+                <PathBridge idea={idea.id} />
+              </div>
+              {(slot?.image || tile) && (
+                <PagePicture
+                  slot={slot}
+                  tile={tile}
+                  preload
+                  sizes="(min-width: 64rem) 30rem, 100vw"
+                  className="lg:col-start-2 lg:row-start-1 handout:col-start-2 handout:row-start-1 handout:[&_button]:hidden handout:[&_figcaption]:text-[7.5pt] handout:[&_figcaption]:leading-[1.35] [&>div]:aspect-[3/2]"
+                />
+              )}
+            </div>
+
+            <Part
+              id="idea"
+              name="The idea"
+              long
+              side={
+                people && (
+                  <>
+                    <h3 className="mb-(--space-2) type-ui-heading text-ink print:hidden">
+                      {peopleName}
+                    </h3>
+                    {people}
+                  </>
+                )
+              }
+            >
+              <div className="prose-myrtle">
+                {prose.body.map((text, i) => (
+                  <Fragment key={i}>
+                    {i > 0 && idea.heads?.[i - 1] && (
+                      <Head>{idea.heads[i - 1]}</Head>
+                    )}
+                    {i === 0 ? (
+                      <DropCapParagraph rest={text}>
+                        {idea.body[0]}
+                      </DropCapParagraph>
+                    ) : (
+                      <p>{text}</p>
+                    )}
+                  </Fragment>
+                ))}
+                {prose.deeper.length > 0 && (
+                  <>
+                    {!idea.deeperHeads && <Head>{MORE_TO_KNOW}</Head>}
+                    {prose.deeper.map((text, i) => (
+                      <Fragment key={i}>
+                        {idea.deeperHeads?.[i] && (
+                          <Head>{curl(idea.deeperHeads[i])}</Head>
+                        )}
+                        <p>{text}</p>
+                      </Fragment>
+                    ))}
+                  </>
                 )}
               </div>
-              <h1 className="mt-(--space-2) type-headline-l text-balance lg:type-headline-xl handout:mt-[4pt] handout:text-[28pt] handout:leading-[1.08]">
-                {idea.title}
-              </h1>
-              {opening && (
-                <p className="mt-(--space-3) max-w-[34rem] type-lead text-pretty text-ink-muted handout:mt-[6pt] handout:text-[12.5pt] handout:leading-[1.35]">
-                  {curl(stripEmphasis(opening))}
-                </p>
-              )}
-              <div className="mt-(--space-5) print:hidden">
-                <IdeaStart
-                  idea={idea.id}
-                  href={ideaHref(book.id, idea.id)}
-                  catalog={catalog}
-                  quiz={
-                    quiz && {
-                      id: quiz.id,
-                      questions: quiz.questions.map((q) => q.id),
-                    }
-                  }
-                >
-                  <PrintButton />
-                </IdeaStart>
-              </div>
-            </div>
-            {/* a row of its own: it arrives after the page, and in the centred
-                column it moved Start this idea from under the pointer */}
-            <div className="contents print:hidden">
-              <PathBridge idea={idea.id} />
-            </div>
-            {(slot?.image || tile) && (
-              <PagePicture
-                slot={slot}
-                tile={tile}
-                preload
-                sizes="(min-width: 64rem) 30rem, 100vw"
-                className="lg:col-start-2 lg:row-start-1 handout:col-start-2 handout:row-start-1 handout:[&_button]:hidden handout:[&_figcaption]:text-[7.5pt] handout:[&_figcaption]:leading-[1.35] [&>div]:aspect-[3/2]"
-              />
+            </Part>
+
+            {quotes.length > 0 && (
+              <Part
+                id="verses"
+                name={quotes.length === 1 ? "The verse" : "The verses"}
+              >
+                <QuoteStack plain quotes={quotes} />
+              </Part>
             )}
-          </div>
 
-          <Part
-            id="idea"
-            name="The idea"
-            long
-            side={
-              people && (
-                <>
-                  <h3 className="mb-(--space-2) type-ui-heading text-ink print:hidden">
-                    {peopleName}
-                  </h3>
-                  {people}
-                </>
-              )
-            }
-          >
-            <div className="prose-myrtle">
-              {prose.body.map((text, i) => (
-                <Fragment key={i}>
-                  {i > 0 && idea.heads?.[i - 1] && (
-                    <Head>{idea.heads[i - 1]}</Head>
-                  )}
-                  {i === 0 ? (
-                    <DropCapParagraph rest={text}>
-                      {idea.body[0]}
-                    </DropCapParagraph>
-                  ) : (
-                    <p>{text}</p>
-                  )}
-                </Fragment>
-              ))}
-              {prose.deeper.length > 0 && (
-                <>
-                  {!idea.deeperHeads && <Head>{MORE_TO_KNOW}</Head>}
-                  {prose.deeper.map((text, i) => (
-                    <Fragment key={i}>
-                      {idea.deeperHeads?.[i] && (
-                        <Head>{curl(idea.deeperHeads[i])}</Head>
-                      )}
-                      <p>{text}</p>
-                    </Fragment>
-                  ))}
-                </>
-              )}
-            </div>
-          </Part>
+            {chapter && (
+              <Part id="passage" name="Read the passage">
+                <div className="print:hidden">
+                  <ReadItInScripture refs={passages} chapter={chapter} />
+                </div>
+                <p className="hidden font-reading text-[11pt] print:block">
+                  {listed(passages)}
+                </p>
+              </Part>
+            )}
 
-          {quotes.length > 0 && (
-            <Part
-              id="verses"
-              name={quotes.length === 1 ? "The verse" : "The verses"}
-            >
-              <QuoteStack plain quotes={quotes} />
-            </Part>
-          )}
+            {people && (
+              <Part
+                id="people"
+                name={peopleName}
+                className="lg:hidden print:hidden!"
+              >
+                {people}
+              </Part>
+            )}
 
-          {chapter && (
-            <Part id="passage" name="Read the passage">
-              <div className="print:hidden">
-                <ReadItInScripture refs={passages} chapter={chapter} />
-              </div>
-              <p className="hidden font-reading text-[11pt] print:block">
-                {listed(passages)}
-              </p>
-            </Part>
-          )}
-
-          {people && (
-            <Part
-              id="people"
-              name={peopleName}
-              className="lg:hidden print:hidden!"
-            >
-              {people}
-            </Part>
-          )}
-
-          {(claims.length > 0 || sources.length > 0) && (
-            <Part
-              id="evidence"
-              name="How sure we are"
-              long
-              className={claims.length === 0 ? "print:hidden!" : undefined}
-            >
-              {claims.length > 0 && (
-                <>
-                  <ul className="divide-y divide-rule handout:divide-y-0">
-                    {claims.slice(0, CLAIMS_SHOWN).map((c) => (
-                      <li
-                        key={c.text}
-                        className={cn(
-                          CLAIM,
-                          "first:pt-0 handout:first:break-after-avoid",
-                        )}
+            {(claims.length > 0 || sources.length > 0) && (
+              <Part
+                id="evidence"
+                name="How sure we are"
+                long
+                className={claims.length === 0 ? "print:hidden!" : undefined}
+              >
+                {claims.length > 0 && (
+                  <>
+                    <ul className="divide-y divide-rule handout:divide-y-0">
+                      {claims.slice(0, CLAIMS_SHOWN).map((c) => (
+                        <li
+                          key={c.text}
+                          className={cn(
+                            CLAIM,
+                            "first:pt-0 handout:first:break-after-avoid",
+                          )}
+                        >
+                          <ClaimLine claim={c} notes={notes} />
+                        </li>
+                      ))}
+                    </ul>
+                    {claims.length > CLAIMS_SHOWN && (
+                      <details className="group border-t border-rule handout:border-t-0">
+                        <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 type-ui-label text-ink-muted group-open:hidden hover:text-ink [&::-webkit-details-marker]:hidden">
+                          Show {claims.length - CLAIMS_SHOWN} more{" "}
+                          {claims.length - CLAIMS_SHOWN === 1
+                            ? "claim"
+                            : "claims"}
+                          <ChevronDown aria-hidden className="size-4" />
+                        </summary>
+                        <ul className="divide-y divide-rule handout:divide-y-0">
+                          {claims.slice(CLAIMS_SHOWN).map((c) => (
+                            <li
+                              key={c.text}
+                              className={cn(
+                                CLAIM,
+                                "handout:last:break-before-avoid",
+                              )}
+                            >
+                              <ClaimLine claim={c} notes={notes} />
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
+                  </>
+                )}
+                {sources.length > 0 && (
+                  <section
+                    id="sources"
+                    aria-labelledby="sources-heading"
+                    className="mt-(--space-4) scroll-mt-24 print:hidden"
+                  >
+                    <div className="mb-2 flex items-baseline justify-between gap-4">
+                      <h3
+                        id="sources-heading"
+                        className="type-ui-heading text-ink"
                       >
-                        <ClaimLine claim={c} notes={notes} />
-                      </li>
-                    ))}
-                  </ul>
-                  {claims.length > CLAIMS_SHOWN && (
-                    <details className="group border-t border-rule handout:border-t-0">
-                      <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 type-ui-label text-ink-muted group-open:hidden hover:text-ink [&::-webkit-details-marker]:hidden">
-                        Show {claims.length - CLAIMS_SHOWN} more{" "}
-                        {claims.length - CLAIMS_SHOWN === 1
-                          ? "claim"
-                          : "claims"}
-                        <ChevronDown aria-hidden className="size-4" />
-                      </summary>
-                      <ul className="divide-y divide-rule handout:divide-y-0">
-                        {claims.slice(CLAIMS_SHOWN).map((c) => (
-                          <li
-                            key={c.text}
-                            className={cn(
-                              CLAIM,
-                              "handout:last:break-before-avoid",
-                            )}
-                          >
-                            <ClaimLine claim={c} notes={notes} />
-                          </li>
-                        ))}
-                      </ul>
-                    </details>
-                  )}
-                </>
-              )}
-              {sources.length > 0 && (
-                <section
-                  id="sources"
-                  aria-labelledby="sources-heading"
-                  className="mt-(--space-4) scroll-mt-24 print:hidden"
-                >
-                  <div className="mb-2 flex items-baseline justify-between gap-4">
-                    <h3
-                      id="sources-heading"
-                      className="type-ui-heading text-ink"
-                    >
-                      Sources
-                    </h3>
-                    <Link
-                      href="/sources"
-                      className="type-ui-caption text-ink-muted link-underline hover:text-ink"
-                    >
-                      How we choose them
-                    </Link>
-                  </div>
-                  <SourcesList
-                    sources={sources}
-                    notes={notes}
-                    heading={null}
-                    limit={SOURCES_SHOWN}
-                  />
-                </section>
-              )}
-            </Part>
-          )}
+                        Sources
+                      </h3>
+                      <Link
+                        href="/sources"
+                        className="type-ui-caption text-ink-muted link-underline hover:text-ink"
+                      >
+                        How we choose them
+                      </Link>
+                    </div>
+                    <SourcesList
+                      sources={sources}
+                      notes={notes}
+                      heading={null}
+                      limit={SOURCES_SHOWN}
+                    />
+                  </section>
+                )}
+              </Part>
+            )}
 
-          {sources.length > 0 && (
-            <Part
-              id="printed-sources"
-              name="Sources"
-              className="hidden print:block"
-            >
-              <PrintedSources sources={sources} notes={notes} />
-            </Part>
-          )}
+            {sources.length > 0 && (
+              <Part
+                id="printed-sources"
+                name="Sources"
+                className="hidden print:block"
+              >
+                <PrintedSources sources={sources} notes={notes} />
+              </Part>
+            )}
 
-          {questions.length > 0 && (
-            <Part id="questions" name="Questions">
-              <div className="hidden print:block">
-                <PrintedQuestions questions={questions} />
-              </div>
-              <div className="-mt-(--space-3) print:hidden">
-                {questions.map((q) => (
-                  <Disclosure key={q.id} row title={q.prompt}>
-                    <p className="max-w-measure-reading type-body-reading">
-                      <strong className="font-semibold">
-                        {sentence(q.choices[q.answer])}
-                      </strong>{" "}
-                      {q.explanation}
-                    </p>
-                  </Disclosure>
-                ))}
-              </div>
-            </Part>
-          )}
-          <PrintedFoot questions={questions} href={here} />
+            {questions.length > 0 && (
+              <Part id="questions" name="Questions">
+                <div className="hidden print:block">
+                  <PrintedQuestions questions={questions} />
+                </div>
+                <div className="-mt-(--space-3) print:hidden">
+                  {questions.map((q) => (
+                    <Disclosure key={q.id} row title={q.prompt}>
+                      <p className="max-w-measure-reading type-body-reading">
+                        <strong className="font-semibold">
+                          {sentence(q.choices[q.answer])}
+                        </strong>{" "}
+                        {q.explanation}
+                      </p>
+                    </Disclosure>
+                  ))}
+                </div>
+              </Part>
+            )}
+            <PrintedFoot questions={questions} href={here} />
+          </div>
         </article>
       </ReturnFrame>
 

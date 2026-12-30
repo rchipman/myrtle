@@ -1599,6 +1599,14 @@ html[data-hard-notes="off"] .hard-note {
  * left in the document under an inline display: none, and the page they went
  * to prints with its own header. */
 @media print {
+  /* the paper is the page: iPhone Safari prints a page's ground and grain, as a
+   * tinted box inside the paper's own white margin (Rob, 2026-12-29) */
+  html:has(
+    [data-handout]:not([style*="display: none"], [style*="display: none"] *)
+  ) {
+    --page: white;
+    --grain: none;
+  }
   body:has(
     [data-handout]:not([style*="display: none"], [style*="display: none"] *)
   ) {

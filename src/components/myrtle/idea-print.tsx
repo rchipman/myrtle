@@ -2,6 +2,7 @@ import { Fragment } from "react";
 import type { Notes } from "@/lib/content/footnotes";
 import type { Source } from "@/lib/content/schema";
 import type { QuizView } from "@/components/progress/quiz";
+import { cn } from "@/lib/cn";
 import { SITE_URL } from "@/lib/site";
 import { PageCode } from "./page-code";
 import { accessedOn } from "./sources-list";
@@ -40,31 +41,73 @@ export function PrintedSources({
   );
 }
 
+/** Choices this short, in characters, stand two to a line. */
+const SHORT_CHOICE = 32;
+
+/** Each choice on its own line with a circle to mark, in two even columns when
+ * all are short (Rob, 2026-12-29). A question never splits across sheets. */
 export function PrintedQuestions({
   questions,
 }: {
   questions: QuizView["questions"];
 }) {
   return (
-    <ol className="space-y-[5pt] font-reading text-[11pt] leading-[1.3]">
+    <ol className="font-reading text-[11pt] leading-[1.3]">
       {questions.map((q, i) => (
-        <li key={q.id} className="break-inside-avoid">
+        <li key={q.id} className="break-inside-avoid pb-[9pt] last:pb-0">
           {i + 1}. {q.prompt}
-          <span className="block pl-[12pt] text-[10.5pt]">
+          <ul
+            className={cn(
+              "mt-[2pt] grid gap-x-[12pt] gap-y-[2pt] pl-[12pt] text-[10.5pt]",
+              q.choices.every((c) => c.length <= SHORT_CHOICE) && "grid-cols-2",
+            )}
+          >
             {q.choices.map((c, j) => (
-              // a choice keeps its letter; the space between two may break
-              <Fragment key={c}>
-                <span className="mr-[10pt] inline-block">
+              <li key={c} className="flex gap-[5pt]">
+                <span
+                  aria-hidden
+                  className="mt-[2.5pt] size-[8pt] shrink-0 rounded-full border-[0.75pt] border-ink"
+                />
+                <span>
                   {LETTERS[j]}. {c}
-                </span>{" "}
-              </Fragment>
+                </span>
+              </li>
             ))}
-          </span>
+          </ul>
         </li>
       ))}
     </ol>
   );
 }
+
+/**
+ * The idea's title and passage in one small line at the top of every sheet
+ * after the first, so a loose sheet can be placed. It is the header group of
+ * the printed table (print:table on the article), which Chrome repeats on
+ * every sheet; on the first, the title block is drawn up over it
+ * (OVER_RUNNING_LINE). iPhone Safari (iOS 26.5) repeats no table header, so
+ * its later sheets go without.
+ */
+export function PrintedRunningLine({
+  title,
+  passage,
+}: {
+  title: string;
+  passage: string;
+}) {
+  return (
+    <div className="hidden break-inside-avoid print:table-header-group">
+      <p className="h-[24pt] truncate font-reading text-[9.5pt] leading-[14pt]">
+        {title} · {passage}
+      </p>
+    </div>
+  );
+}
+
+/** For the first block after PrintedRunningLine: as high as the line and a
+ * hair wider, in the paper's white. */
+export const OVER_RUNNING_LINE =
+  "handout:relative handout:-mx-[3pt] handout:-mt-[24pt] handout:bg-page handout:px-[3pt] handout:[print-color-adjust:exact]";
 
 /** The foot of the last sheet: the answers, the code and the address. */
 export function PrintedFoot({
@@ -79,20 +122,10 @@ export function PrintedFoot({
   return (
     // clear of the last question, and never on a sheet without the questions
     <div className="mt-[14pt] hidden break-before-avoid break-inside-avoid items-center gap-[14pt] border-t-[0.5pt] border-rule pt-[10pt] print:flex">
-      <div className="flex-1 font-reading text-[10pt] leading-[1.35]">
-        {questions.length > 0 && (
-          <>
-            <p className="font-semibold">Answers</p>
-            <ol>
-              {questions.map((q, i) => (
-                <li key={q.id}>
-                  {i + 1}. {LETTERS[q.answer]}, {sentence(q.choices[q.answer])}
-                </li>
-              ))}
-            </ol>
-          </>
-        )}
-      </div>
+      <p className="flex-1 font-reading text-[10pt] leading-[1.35]">
+        {questions.length > 0 &&
+          `Answers: ${questions.map((q, i) => `${i + 1} ${LETTERS[q.answer]}`).join(", ")}`}
+      </p>
       <PageCode href={href} />
       <p className="w-[130pt] font-ui text-[8.5pt] leading-[1.35]">
         Myrtle, free with no sign-up:{" "}

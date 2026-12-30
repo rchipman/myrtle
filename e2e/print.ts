@@ -29,6 +29,8 @@ export async function printed(page: Page, theme: string, format: string) {
   }, theme);
   const pdf = await page.pdf({
     format,
+    // iPhone Safari always prints the grounds, so a tint must show here
+    printBackground: true,
     margin: { top: "0.4in", right: "0.4in", bottom: "0.4in", left: "0.4in" },
   });
   return {
@@ -40,6 +42,17 @@ export async function printed(page: Page, theme: string, format: string) {
     ),
     text: poppler("pdftotext", ["-layout", "-", "-"], pdf).toString(),
   };
+}
+
+/** How much of a sheet is bare white paper, from 0 to 1. */
+export async function whiteShare(pdf: Buffer, sheet: number) {
+  const png = poppler(
+    "pdftoppm",
+    ["-r", "50", "-f", `${sheet}`, "-l", `${sheet}`, "-png", "-"],
+    pdf,
+  );
+  const data = await sharp(png).greyscale().raw().toBuffer();
+  return data.reduce((n, v) => n + (v === 255 ? 1 : 0), 0) / data.length;
 }
 
 /**
