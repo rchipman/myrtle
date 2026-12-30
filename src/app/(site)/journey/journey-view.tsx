@@ -654,11 +654,15 @@ function SaveOffer({
         <Button variant="quiet" onClick={answer}>
           Not now
         </Button>
-        {/* Filled, as mock A: beside Continue reading it makes two filled
-            actions, which is Rob's call (account-save-offer's ask). */}
-        <ButtonLink href="/journey/settings#account" onClick={answer}>
+        {/* A link, not a button: the offer stays quieter than Continue
+            reading (Rob, 2026-12-28, number 2 of the two he was shown). */}
+        <Link
+          href="/journey/settings#account"
+          onClick={answer}
+          className={QUIET_LINK}
+        >
           Sign in
-        </ButtonLink>
+        </Link>
       </div>
     </aside>
   );
@@ -867,7 +871,7 @@ function StreakBadge({ j }: { j: Journey }) {
       <div className="flex divide-x divide-rule border-t border-rule">
         <button type="button" onClick={downloadProgress} className={FOOT}>
           <Download aria-hidden className="size-3.5" />
-          Save progress
+          Download
         </button>
         <Link href="/journey/settings#your-data" className={FOOT}>
           <Upload aria-hidden className="size-3.5" />
@@ -1176,8 +1180,8 @@ function ProgressFileCard({ data }: { data: JourneyData }) {
   return <YourData data={data} held={useHeldFile()} />;
 }
 
-/** The band's quiet links for the progress file. */
-const FILE_LINK =
+/** A quiet link, 44px to tap: the band's progress file, the offer's Sign in. */
+const QUIET_LINK =
   "link-underline inline-flex min-h-11 cursor-pointer items-center gap-(--space-2) type-ui-label text-ink focus-visible:outline-2 focus-visible:outline-focus";
 
 /** The Account band, with the reader's portrait and the file at its foot. */
@@ -1425,14 +1429,14 @@ function YourData({
               : "No account? Keep your progress in a file instead."}
           </p>
           <div className="-mb-(--space-3) flex flex-wrap gap-x-(--space-5) sm:-my-(--space-3)">
-            <button type="button" onClick={download} className={FILE_LINK}>
+            <button type="button" onClick={download} className={QUIET_LINK}>
               <Download aria-hidden className="size-4 text-ink-muted" />
               Download my progress
             </button>
             <button
               type="button"
               onClick={() => input.current?.click()}
-              className={FILE_LINK}
+              className={QUIET_LINK}
             >
               <Upload aria-hidden className="size-4 text-ink-muted" />
               Import a progress file
