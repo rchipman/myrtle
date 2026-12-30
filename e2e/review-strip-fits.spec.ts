@@ -6,9 +6,15 @@ import { expect, test } from "@playwright/test";
  * Back, Play and Next down by its own height, under the buttons an in-app
  * browser floats at the foot of an iPhone (play-dead-on-iphone).
  */
+test.skip(
+  /myrtlebible\.org/.test(process.env.BASE_URL ?? ""),
+  "the live site has no review states",
+);
+
 for (const [width, height] of [
   [390, 676],
   [320, 568],
+  [844, 390],
   [1280, 900],
 ] as const) {
   for (const path of [

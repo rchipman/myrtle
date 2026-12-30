@@ -19,14 +19,14 @@ import { presetTitle } from "@/lib/dev/review-names";
  * A page that fills the screen (a Path stop, an idea card, the Path board)
  * gives up the strip's height, or its bottom bar would sit that far below the
  * screen's foot, under an in-app browser's buttons on iPhone
- * (play-dead-on-iphone). From 768px a card is 88% of the screen and centred,
- * so only the room around it shrinks.
+ * (play-dead-on-iphone). From 768px a card keeps its own height (focus-card.tsx)
+ * unless the strip and the 3rem around the card leave less than that.
  */
 const makeRoom = (strip: number) => `
 main.min-h-dvh, main .min-h-dvh { min-height: calc(100dvh - ${strip}px); }
-main .h-dvh:not(dialog, [class*="md:h-"]) { height: calc(100dvh - ${strip}px); }
-@media (width < 48rem) {
-  main .h-dvh:not(dialog) { height: calc(100dvh - ${strip}px); }
+main .h-dvh:not(dialog) { height: calc(100dvh - ${strip}px); }
+@media (width >= 48rem) {
+  main .focus-card.h-dvh { height: min(88dvh, 50rem, 100dvh - ${strip}px - 3rem); }
 }`;
 
 function subscribe(on: () => void) {
