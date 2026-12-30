@@ -118,7 +118,9 @@ async function signIn(
   await page.goto("/journey/settings#account");
   await page.getByLabel("Email me a sign-in link").fill(email);
   asked.add(email);
-  const sent = page.waitForRequest((q) => q.url().includes("/auth/v1/otp"));
+  const sent = page.waitForResponse(
+    (r) => r.url().includes("/auth/v1/otp") && r.request().method() === "POST",
+  );
   await page.getByRole("button", { name: "Send the link" }).click();
   // Where the app asked the link to come back to, which the hosted link reuses.
   const returnTo = new URL((await sent).url()).searchParams.get("redirect_to");
