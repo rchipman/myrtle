@@ -146,7 +146,7 @@ function keepMotion(
  * the page began, taken before the change: by now both pages are in, and
  * nothing is where it was. */
 export function holdView(parts: Element[], next: string, top = 0) {
-  const seen = parts.filter((p) => p.checkVisibility());
+  const seen = parts.filter((p) => p.getClientRects().length);
   // one is up already (a window with no room for the board): it stays
   if (held || !seen.length || reducedMotion()) return;
   const el = document.createElement("div");
