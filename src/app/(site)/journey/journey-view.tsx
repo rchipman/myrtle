@@ -887,13 +887,9 @@ const isBookmark = (a: Award) =>
  * part of the target, 44px tall (awards-hide-unearned). */
 function HideUnearnedSwitch() {
   return (
-    <label className="mt-2 mb-(--space-5) flex min-h-11 cursor-pointer items-center justify-between gap-3 font-ui text-sm sm:-mt-11 sm:ml-auto sm:w-fit">
+    <label className="mt-2 mb-(--space-5) flex min-h-11 cursor-pointer items-center justify-between gap-4 font-ui text-base sm:-mt-11 sm:mb-(--space-6) sm:ml-auto sm:w-fit">
       Hide awards not earned yet
-      <SwitchButton
-        size="sm"
-        checked={useHideUnearned()}
-        onChange={setHideUnearned}
-      />
+      <SwitchButton checked={useHideUnearned()} onChange={setHideUnearned} />
     </label>
   );
 }
