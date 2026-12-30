@@ -1,4 +1,23 @@
+import type { KeyIdea } from "./content/schema";
+import { curl } from "./curly";
 import { slideReadKey } from "./progress/slide-reads";
+
+/** What a paragraph past the idea itself is headed until it has its own title. */
+export const MORE_TO_KNOW = "More to know";
+
+/**
+ * The title of each page of the idea's words, in order, so none is bare
+ * (idea-slide-titles; Rob, 2026-12-29: "this slide has no title"): the first
+ * by the idea's own title, as a Path's cards are, then its `heads`, then its
+ * `deeperHeads`.
+ */
+export const readingTitles = (
+  idea: Pick<KeyIdea, "title" | "body" | "heads" | "deeper" | "deeperHeads">,
+): string[] =>
+  [
+    ...idea.body.map((_, i) => (i > 0 && idea.heads?.[i - 1]) || idea.title),
+    ...idea.deeper.map((_, i) => idea.deeperHeads?.[i] ?? MORE_TO_KNOW),
+  ].map(curl);
 
 /**
  * A key idea's deck, page by page (idea-deck-order; Rob, 2026-12-28: "the

@@ -425,6 +425,10 @@ export const KeyIdea = z.object({
   heads: z.array(z.string().min(2).max(60)).max(4).optional(),
   /** "Go deeper" layer. */
   deeper: z.array(z.string().min(20)).default([]),
+  /** A short title for each `deeper` paragraph, in order: its page in the
+   * idea's deck and its place on the idea's page. All of them or none; until
+   * an idea's are written they read "More to know" (idea-slide-titles). */
+  deeperHeads: z.array(z.string().min(2).max(60)).optional(),
   quotes: z.array(Quote).min(1).max(3),
   whereToRead: z.array(Ref).min(1),
   claims: z.array(Claim).default([]),

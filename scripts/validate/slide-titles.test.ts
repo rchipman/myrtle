@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { slideTitleProblems } from "./slide-titles";
+import { deckTitleProblems, slideTitleProblems } from "./slide-titles";
 
 const idea = (id: string, title: string, n: number, heads?: string[]) => ({
   id,
@@ -37,5 +37,35 @@ describe("slideTitleProblems", () => {
     expect(
       slideTitleProblems([idea("a", "Ruth's choice", 2, ["Choice, Ruth's"])]),
     ).toEqual(['"Choice, Ruth\'s" repeats "Ruth\'s choice" in another order']);
+  });
+});
+
+describe("deckTitleProblems", () => {
+  const deep = (deeperHeads?: string[]) => ({
+    ...idea("isaac", "The test on Mount Moriah", 2, ["The promise renewed"]),
+    deeper: ["How Jews read it.", "How Christians and Muslims read it."],
+    deeperHeads,
+  });
+
+  it("passes a deck with a title for each page, or none written yet", () => {
+    expect(
+      deckTitleProblems(deep(["The Akedah", "Hebrews and the Qur'an"])),
+    ).toEqual([]);
+    expect(deckTitleProblems(deep())).toEqual([]);
+  });
+
+  it("flags a count that doesn't match the deeper paragraphs", () => {
+    expect(deckTitleProblems(deep(["The Akedah"]))).toEqual([
+      "1 deeperHeads for 2 deeper paragraphs: write one for each",
+    ]);
+  });
+
+  it("flags a title used twice in the idea, or the stand-in as a title", () => {
+    expect(
+      deckTitleProblems(deep(["The promise renewed", "More to know"])),
+    ).toEqual([
+      '"More to know" is what a page with no title says',
+      'two cards are headed "The promise renewed"',
+    ]);
   });
 });

@@ -49,6 +49,7 @@ import {
   visibleIdeas,
 } from "@/lib/content/site-content";
 import { curl } from "@/lib/curly";
+import { MORE_TO_KNOW } from "@/lib/idea-deck";
 import { stripEmphasis } from "@/lib/emphasis";
 import { quotesTogether } from "@/lib/idea-quotes";
 import { ideaPageArt } from "@/lib/idea-art";
@@ -316,9 +317,14 @@ export default async function Page({
               ))}
               {prose.deeper.length > 0 && (
                 <>
-                  <Head>More to know</Head>
+                  {!idea.deeperHeads && <Head>{MORE_TO_KNOW}</Head>}
                   {prose.deeper.map((text, i) => (
-                    <p key={i}>{text}</p>
+                    <Fragment key={i}>
+                      {idea.deeperHeads?.[i] && (
+                        <Head>{curl(idea.deeperHeads[i])}</Head>
+                      )}
+                      <p>{text}</p>
+                    </Fragment>
                   ))}
                 </>
               )}

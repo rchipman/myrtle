@@ -22,6 +22,33 @@ const words = (t: string) =>
     .sort()
     .join(" ");
 
+/**
+ * The problems with the titles in a key idea's own deck, one line each: every
+ * paragraph after the first has a heading, its `deeperHeads` are one for each
+ * deeper paragraph or none yet, and no two pages share a title
+ * (idea-slide-titles).
+ */
+export function deckTitleProblems(
+  k: StopIdea & {
+    deeper: readonly string[];
+    deeperHeads?: readonly string[];
+  },
+): string[] {
+  const problems: string[] = [];
+  if (k.deeperHeads && k.deeperHeads.length !== k.deeper.length)
+    problems.push(
+      `${k.deeperHeads.length} deeperHeads for ${k.deeper.length} deeper paragraphs: write one for each`,
+    );
+  const own = k.deeperHeads?.find((t) => words(t) === words("More to know"));
+  if (own) problems.push(`"${own}" is what a page with no title says`);
+  return [
+    ...problems,
+    ...slideTitleProblems([
+      { ...k, heads: k.heads && [...k.heads, ...(k.deeperHeads ?? [])] },
+    ]),
+  ];
+}
+
 /** The problems with a stop's card headings, one line each; empty when each card has its own. */
 export function slideTitleProblems(ideas: readonly StopIdea[]): string[] {
   const problems: string[] = [];

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { deckPlaces, unreadPages } from "./idea-deck";
+import { deckPlaces, readingTitles, unreadPages } from "./idea-deck";
 import { slideReadKey } from "./progress/slide-reads";
 
 const all = { reading: 3, verses: true, chapter: true, sources: true };
@@ -45,5 +45,27 @@ describe("a key idea's deck", () => {
     // its three pages and its sources, which were the fourth
     const seen = read(old(0), old(1), old(2), old(3));
     expect(unreadPages(pages, seen)).toEqual([4, 5]);
+  });
+});
+
+describe("the titles of its pages", () => {
+  const idea = {
+    title: "Jacob's dream",
+    body: ["a", "b"],
+    heads: ["I am with you"],
+    deeper: ["c", "d"],
+  };
+
+  it("heads the first page with the idea's title, then each with its own", () => {
+    expect(
+      readingTitles({ ...idea, deeperHeads: ["Once Luz", "A vow"] }),
+    ).toEqual(["Jacob’s dream", "I am with you", "Once Luz", "A vow"]);
+  });
+
+  it("says More to know on every page whose title isn't written", () => {
+    expect(readingTitles(idea).slice(2)).toEqual([
+      "More to know",
+      "More to know",
+    ]);
   });
 });

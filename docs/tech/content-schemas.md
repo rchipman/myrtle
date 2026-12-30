@@ -112,6 +112,11 @@ failures):
   git's index (`scripts/validate/media-tracked.ts`, from
   `scripts/check/media-tracked.mjs`, which pre-commit also runs): the shared
   exclude of slim worktrees skips them in `git add -A`; `git add -f` fixes it.
+- A book's key idea has a title for each page of its deck
+  (`scripts/validate/slide-titles.ts`): its own title on the first, one of
+  `heads` for each `body` paragraph after it, and one of `deeperHeads` for
+  each `deeper` paragraph, all of them or none (none shows "More to know").
+  No two in an idea match.
 - Every name in a path, a dive, their narration, or a key idea or quiz they link
   to (books and Beyond) has a glossary entry or a verdict in `docs/glossary-terms/verdicts.json` (`scripts/check/glossary-terms.ts`,
   `npm run check:glossary-terms`; `-- owed` lists the entries still to write).

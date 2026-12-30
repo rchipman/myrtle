@@ -33,7 +33,7 @@ import { stripEmphasis } from "@/lib/emphasis";
 import { ideaPictures } from "@/lib/idea-art";
 import { backdropOf } from "@/components/myrtle/art-swap";
 import { curl } from "@/lib/curly";
-import { deckPlaces } from "@/lib/idea-deck";
+import { deckPlaces, readingTitles } from "@/lib/idea-deck";
 import { quotesTogether } from "@/lib/idea-quotes";
 import { prerenderFew } from "@/lib/prerender";
 
@@ -75,8 +75,8 @@ export const instant = false;
 
 /**
  * One key idea read as a card, a page at a time (IdeaCardFlow): the opening
- * page, a page for each paragraph of the body and of "More to know", each with
- * its picture (content/art/ideas.json, else the idea's illustrated tiles, else
+ * page, a page for each paragraph of the body and of `deeper`, each with its
+ * title (readingTitles) and its picture (content/art/ideas.json, else the idea's illustrated tiles, else
  * none), all its verses together, the invitation to read the chapter, a page
  * of its sources (the order in lib/idea-deck.ts), then the idea's card and
  * the questions that level it up. X or Escape goes back to the book.
@@ -121,10 +121,11 @@ export default async function Page({
   const chapter = idea.whereToRead[0] && chapterLabel(idea.whereToRead[0]);
   const line = idea.opening ?? idea.card?.summary;
 
+  const titles = readingTitles(idea);
   const reading = [
     ...prose.body.map((text, i) => (
       <Reading key={`b${i}`} picture={picture(i + 1, i === 0)}>
-        {i > 0 && idea.heads?.[i - 1] && <Head>{idea.heads[i - 1]}</Head>}
+        <Head>{titles[i]}</Head>
         <div className="prose-myrtle">
           {i === 0 ? (
             <DropCapParagraph rest={text}>{idea.body[0]}</DropCapParagraph>
@@ -136,7 +137,7 @@ export default async function Page({
     )),
     ...prose.deeper.map((text, i) => (
       <Reading key={`d${i}`} picture={picture(idea.body.length + i + 1)}>
-        {i === 0 && <Head>More to know</Head>}
+        <Head>{titles[idea.body.length + i]}</Head>
         <div className="prose-myrtle">
           <p>{text}</p>
         </div>
@@ -183,7 +184,7 @@ export default async function Page({
   const opening = (
     <IdeaPage picture={picture(0, true, true)} stacked>
       <p className="type-kicker text-ink">{passages[0] ?? book.title}</p>
-      <h1 className="mt-1 type-headline-l text-balance">{idea.title}</h1>
+      <h1 className="mt-1 type-headline-l text-balance">{curl(idea.title)}</h1>
       {line && (
         <p className="mx-auto mt-(--space-3) max-w-[30rem] type-lead text-pretty text-ink-muted">
           {curl(stripEmphasis(line))}

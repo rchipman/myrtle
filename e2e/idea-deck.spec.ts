@@ -21,9 +21,12 @@ for (const width of [390, 1280]) {
     await page.goto(DECK);
     const next = page.getByRole("button", { name: /^(Start reading|Next)$/ });
     const verses = page.getByRole("heading", { name: "The verses" });
-    // no page of the idea has a quote on it
+    // no page of the idea has a quote on it, and none goes without a title
     for (let i = 0; i < 12 && !(await verses.count()); i++) {
       await expect(page.locator(".focus-card blockquote")).toHaveCount(0);
+      await expect(
+        page.locator(".focus-card").getByRole("heading").first(),
+      ).toHaveText(/\S/);
       const was = hash(page);
       await next.click();
       await expect.poll(() => hash(page)).not.toBe(was);

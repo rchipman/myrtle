@@ -82,7 +82,7 @@ import {
   SESSION_TEXT_FIELDS,
   sessionText,
 } from "./outside-bible";
-import { slideTitleProblems } from "./slide-titles";
+import { deckTitleProblems, slideTitleProblems } from "./slide-titles";
 
 export function validate(
   content: Content,
@@ -710,6 +710,7 @@ export function validate(
         );
     });
     k.verses?.forEach((r, i) => ref(k.file, `verses.${i}`, r));
+    for (const problem of deckTitleProblems(k)) err(k.file, "heads", problem);
     if (k.verses && k.verses.length > k.body.length)
       err(k.file, "verses", "one verse per body paragraph, at most");
     if (k.heads && k.heads.length !== k.body.length - 1)
