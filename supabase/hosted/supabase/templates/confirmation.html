@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <title>Finish signing in to Myrtle</title>
+    <style>
+      @media (prefers-color-scheme: dark) {
+        .page {
+          background: #161616 !important;
+        }
+        .card {
+          background: #1e1e1e !important;
+          border-color: #2e2e2e !important;
+        }
+        .ink {
+          color: #eceae6 !important;
+        }
+        .muted {
+          color: #a3a09a !important;
+        }
+        .rule {
+          border-color: #2e2e2e !important;
+        }
+        .button {
+          background: #eceae6 !important;
+          color: #161616 !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="page" style="margin: 0; padding: 0; background: #f3ecdd">
+    <div style="display: none; max-height: 0; overflow: hidden">
+      One tap and your account is ready.
+    </div>
+    <table
+      role="presentation"
+      class="page"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      style="background: #f3ecdd"
+    >
+      <tr>
+        <td align="center" style="padding: 32px 16px">
+          <table
+            role="presentation"
+            width="100%"
+            cellpadding="0"
+            cellspacing="0"
+            style="max-width: 520px"
+          >
+            <tr>
+              <td align="center" style="padding: 0 0 24px">
+                <p
+                  class="ink"
+                  style="
+                    margin: 0;
+                    font:
+                      400 26px/1.2 &quot;EB Garamond&quot;,
+                      Garamond,
+                      Georgia,
+                      serif;
+                    letter-spacing: 0.18em;
+                    color: #2e2219;
+                  "
+                >
+                  MYRTLE
+                </p>
+                <p
+                  class="muted"
+                  style="
+                    margin: 6px 0 0;
+                    font:
+                      italic 400 15px/1.4 &quot;EB Garamond&quot;,
+                      Garamond,
+                      Georgia,
+                      serif;
+                    color: #6b5a48;
+                  "
+                >
+                  Explore God&rsquo;s Word in context
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td
+                class="card"
+                style="
+                  padding: 32px 28px;
+                  background: #f9f4ea;
+                  border: 1px solid #d9cdb6;
+                  border-radius: 12px;
+                "
+              >
+                <h1
+                  class="ink"
+                  style="
+                    text-wrap: balance;
+                    margin: 0 0 16px;
+                    font:
+                      400 28px/1.25 &quot;EB Garamond&quot;,
+                      Garamond,
+                      Georgia,
+                      serif;
+                    color: #2e2219;
+                  "
+                >
+                  Finish signing in to Myrtle
+                </h1>
+                <p
+                  class="ink"
+                  style="
+                    text-wrap: pretty;
+                    margin: 0 0 24px;
+                    font:
+                      400 16px/1.55 -apple-system,
+                      &quot;Segoe UI&quot;,
+                      Helvetica,
+                      Arial,
+                      sans-serif;
+                    color: #2e2219;
+                  "
+                >
+                  You asked for a Myrtle account with this email address. It
+                  keeps your progress, so you can pick up your reading on any
+                  device. This button finishes signing you in.
+                </p>
+                <a
+                  class="button"
+                  href="{{ .ConfirmationURL }}"
+                  style="
+                    display: inline-block;
+                    padding: 13px 28px;
+                    border-radius: 999px;
+                    background: #2e2219;
+                    color: #f3ecdd;
+                    font:
+                      600 16px/18px -apple-system,
+                      &quot;Segoe UI&quot;,
+                      Helvetica,
+                      Arial,
+                      sans-serif;
+                    text-decoration: none;
+                  "
+                  >Sign in to Myrtle</a
+                >
+                <p
+                  class="muted"
+                  style="
+                    margin: 24px 0 0;
+                    font:
+                      400 14px/1.55 -apple-system,
+                      &quot;Segoe UI&quot;,
+                      Helvetica,
+                      Arial,
+                      sans-serif;
+                    color: #6b5a48;
+                  "
+                >
+                  Open it in the browser where you asked for it. The link works
+                  once, for one hour.
+                </p>
+                <p
+                  class="muted rule"
+                  style="
+                    margin: 20px 0 0;
+                    padding: 20px 0 0;
+                    border-top: 1px solid #d9cdb6;
+                    font:
+                      400 14px/1.55 -apple-system,
+                      &quot;Segoe UI&quot;,
+                      Helvetica,
+                      Arial,
+                      sans-serif;
+                    color: #6b5a48;
+                  "
+                >
+                  Didn&rsquo;t ask for this? Ignore this email, and no one can
+                  sign in with your address.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
