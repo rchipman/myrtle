@@ -43,12 +43,18 @@ function copy(node: Node, pairs: Map<Element, Element>): Node | null {
   pairs.set(node, dup);
   for (const h of HOOKS) dup.removeAttribute(h);
   if (dup instanceof HTMLImageElement && node instanceof HTMLImageElement) {
-    // the very file on screen, painted with the copy's first frame
+    // the very file on screen, painted with the copy's first frame; one not
+    // loaded (a stop far off the window) is not fetched for the copy
     dup.removeAttribute("srcset");
     dup.removeAttribute("sizes");
-    dup.loading = "eager";
-    dup.decoding = "sync";
-    if (node.currentSrc) dup.src = node.currentSrc;
+    if (node.naturalWidth) {
+      dup.loading = "eager";
+      dup.decoding = "sync";
+      dup.src = node.currentSrc;
+    } else {
+      dup.removeAttribute("src");
+      dup.alt = "";
+    }
   }
   // the steps not showing: nothing of them is seen
   if (node instanceof HTMLElement && node.hidden) return dup;
