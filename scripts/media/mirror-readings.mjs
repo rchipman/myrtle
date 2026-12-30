@@ -18,6 +18,8 @@
 //   npm run media:mirror-readings -- --dry-run  count what it would copy
 //   npm run media:mirror-readings -- --only souer  URLs containing "souer"
 //   npm run media:mirror-readings -- --redo  copy again what's there too
+//   npm run media:mirror-readings -- --encoders 2  encode two at a time, for a
+//     long copy while others build (half the cores otherwise)
 //   npm run media:mirror-readings -- --if-on  only while the mirror is on
 //   npm run media:mirror-readings -- --drop-mp3  delete the first copies, made
 //     as MP3, that have an .m4a beside them (with --dry-run, count them)
@@ -284,8 +286,14 @@ async function main() {
   let done = 0;
   let failed = 0;
   // Two downloads at a time from each site: these are other people's servers.
-  // The encoding is this Mac's own work, on half its cores.
-  const encode = turns(Math.max(2, Math.floor(availableParallelism() / 2)));
+  // The encoding is this Mac's own work, on half its cores, or on as many as
+  // --encoders says: a long copy at half holds up the studio's queued builds.
+  const asked = Number(argv[argv.indexOf("--encoders") + 1]);
+  const encode = turns(
+    argv.includes("--encoders") && asked >= 1
+      ? Math.floor(asked)
+      : Math.max(2, Math.floor(availableParallelism() / 2)),
+  );
   const site = (u) => new URL(u).hostname.replace(/^www\./, "");
   const queues = Map.groupBy(todo, ([u]) => site(u));
   await Promise.all(

@@ -100,7 +100,9 @@ host too (readings-mirror-r2), so a busy month never leans on those sites.
   and licence note as object metadata, two downloads at a time from each
   site; a file the bucket has is skipped (`--redo` copies it again), so a
   stopped run just starts again. Needs ffmpeg with Apple's AAC encoder
-  (`aac_at`), so it runs on a Mac.
+  (`aac_at`), so it runs on a Mac. A long
+  copy takes `--encoders 2`: at half the cores, its default, it held up
+  every queued build on the Mac.
 - Each copy is re-encoded on the way: 48 kbps mono AAC at 44.1 kHz, at the
   narrator's -17.5 LUFS (`ebur128` measures, `loudnorm` makes it; true peak
   -1.5 dBTP). A copy more than 1 LU off, held down by a loud peak, is made
