@@ -378,14 +378,27 @@ export function PathJourney({
     const el = board.current;
     let gone = false;
     let timers: number[] = [];
-    const skip = () => {
+    // nothing more of the move happens, and nothing skips it
+    const still = () => {
       timers.forEach((t) => window.clearTimeout(t));
       window.removeEventListener("pointerdown", skip);
       window.removeEventListener("keydown", skip);
+    };
+    const skip = () => {
+      gone = true;
+      still();
       finish();
     };
+    // (a moment on, so a second tap on the deck's button skips nothing)
+    const skippable = () =>
+      window.setTimeout(() => {
+        window.addEventListener("pointerdown", skip);
+        window.addEventListener("keydown", skip);
+      }, DOWN.duration);
     const begin = () => {
       if (gone) return;
+      // the deck's way down is the one stretch that always plays
+      still();
       setUncovered(true);
       // settle: a slight ease in on the stop, already drawn
       zoom.current?.animate([{ scale: 0.94 }, { scale: 1 }], {
@@ -394,12 +407,7 @@ export function PathJourney({
       });
       const at = DOWN.duration + 900;
       timers = [
-        // (from the deck's own way down, a second tap on its button skips
-        // nothing)
-        window.setTimeout(() => {
-          window.addEventListener("pointerdown", skip);
-          window.addEventListener("keydown", skip);
-        }, DOWN.duration),
+        skippable(),
         window.setTimeout(() => {
           go(to, from, true);
           setDrawing(drawingFor(stops, m, true));
@@ -407,13 +415,13 @@ export function PathJourney({
         window.setTimeout(finish, at + trip(Math.abs(to - from)).ms + 900),
       ];
     };
-    if (viewHeld() && el) void picturesIn(el, PICTURES_MS).then(begin);
-    else begin();
+    if (viewHeld() && el) {
+      timers = [skippable()];
+      void picturesIn(el, PICTURES_MS).then(begin);
+    } else begin();
     return () => {
       gone = true;
-      timers.forEach((t) => window.clearTimeout(t));
-      window.removeEventListener("pointerdown", skip);
-      window.removeEventListener("keydown", skip);
+      still();
       // the next deck slides up over the board and its bars; left any other
       // way, nothing of the move stays
       if (done && el)
