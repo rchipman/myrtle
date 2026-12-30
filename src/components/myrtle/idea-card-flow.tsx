@@ -342,8 +342,8 @@ export function IdeaCardFlow({
       <span className="truncate">
         {next ? (
           <>
-            <span className="max-sm:sr-only">Next: </span>
-            {next.title}
+            Next idea
+            <span className="max-sm:sr-only">: {next.title}</span>
           </>
         ) : (
           finish.title
@@ -393,7 +393,11 @@ export function IdeaCardFlow({
       <button
         type="button"
         onClick={onClick}
-        className={cn(buttonClass("quiet"), className)}
+        className={cn(
+          buttonClass("quiet"),
+          "shrink-0 whitespace-nowrap",
+          className,
+        )}
       >
         <ArrowLeft aria-hidden className="size-4" />
         <span className="max-sm:sr-only">{label}</span>
