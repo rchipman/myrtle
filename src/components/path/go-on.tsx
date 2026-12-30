@@ -6,6 +6,7 @@ import { useRouter as useNextRouter } from "next/navigation";
 import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import type { SessionProgress } from "@/lib/progress/path";
 import { usePathProgress } from "./path-context";
+import { dropBars, growBars } from "./letterbox";
 import { stampWaits, useSlidesLeft } from "./slides-left";
 import { readerMode } from "@/lib/progress/rules";
 import { buttonClass } from "@/components/myrtle/button";
@@ -17,6 +18,7 @@ import {
 } from "@/lib/progress/hooks";
 import {
   holdPage,
+  moveShows,
   reducedMotion,
   startTravel,
   takeTravel,
@@ -35,6 +37,7 @@ const useWayOnVariant = () =>
 
 /** How long the deck takes to slide down. */
 const DOWN_MS = 420;
+const DOWN = { duration: DOWN_MS, easing: "cubic-bezier(.5,0,.75,0)" };
 
 /**
  * The stop's last button. It starts the move to the next stop: the deck slides
@@ -61,6 +64,8 @@ export function GoOnButton({ go }: { go: GoOn }) {
       held.current?.cancel();
       // a stop kept aside and brought back (browser Back) takes taps again
       sliding.current = null;
+      // the board has its own up by now, or the move was left
+      dropBars();
       // left mid-slide: the move never happened, so no board may act on it
       if (timer.current) {
         window.clearTimeout(timer.current);
@@ -81,12 +86,9 @@ export function GoOnButton({ go }: { go: GoOn }) {
     held.current = holdPage(DOWN_MS, "forwards");
     sliding.current = deck.animate(
       [{ translate: "0 0" }, { translate: "0 110%" }],
-      {
-        duration: DOWN_MS,
-        easing: "cubic-bezier(.5,0,.75,0)",
-        fill: "forwards",
-      },
+      { ...DOWN, fill: "forwards" },
     );
+    if (moveShows()) growBars(DOWN);
     timer.current = window.setTimeout(() => {
       timer.current = 0;
       // Next's own push: with the deck down the stop's backdrop holds

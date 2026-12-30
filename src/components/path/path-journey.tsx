@@ -23,7 +23,6 @@
  * (lib/content/path-stops.ts). Under reduced motion everything still moves
  * between states, just without travel, float or parallax.
  */
-import { createPortal } from "react-dom";
 import { modalOpen } from "@/lib/modal-open";
 import Image from "@/components/myrtle/media-image";
 import { ArtSwap } from "@/components/myrtle/art-swap";
@@ -38,7 +37,6 @@ import {
   type KeyboardEvent,
   type PointerEvent,
   type ReactNode,
-  type Ref,
 } from "react";
 import Link from "@/components/myrtle/link";
 import {
@@ -71,8 +69,8 @@ import {
 import {
   markDeckUp,
   markListen,
+  moveShows,
   peekTravel,
-  reducedMotion,
   takeTravel,
   type Travel,
 } from "@/lib/path-travel";
@@ -80,6 +78,7 @@ import { latestAnswers, readerMode, sessionSide } from "@/lib/progress/rules";
 import { stopStates, walkedTo, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
 import { Tip } from "@/components/myrtle/tip";
+import { BAR, Letterbox } from "./letterbox";
 import { StepStamp } from "./step-stamp";
 import { usePathProgress } from "./path-context";
 import { useBoardSound } from "./board-sound";
@@ -223,7 +222,7 @@ export function PathJourney({
   // (Not under reduced motion: that is a plain cut, with no letterbox shown
   // while the next stop loads.)
   const [move, setMove] = useState<Travel | null>(() =>
-    typeof window === "undefined" || reducedMotion() ? null : peekTravel(),
+    typeof window === "undefined" || !moveShows() ? null : peekTravel(),
   );
   const [stageRef, { w: width, h: height }] = useSize();
   const narrow = width < 640;
@@ -282,11 +281,6 @@ export function PathJourney({
   );
   const [travelMs, setTravelMs] = useState(TRAVEL_MS);
   const timer = useRef<number | undefined>(undefined);
-  // The two bars over the page while the move runs, and how far the top one
-  // comes down over the map: the cloud keeps clear of it.
-  const board = useRef<HTMLElement>(null);
-  const controls = useRef<HTMLDivElement>(null);
-  const [bars, setBars] = useState<Bars | null>(null);
   const zoom = useRef<HTMLDivElement>(null);
   const chartZoom = useRef<HTMLDivElement>(null);
 
@@ -350,8 +344,7 @@ export function PathJourney({
     // No board between: reduced motion (a plain cut, the decks still too), a
     // stop this board doesn't know, or a window too short for the stop to
     // show whole between the bars (a phone on its side).
-    const short = (stageRef.current?.clientHeight ?? 0) < MOVE_MIN;
-    if (reducedMotion() || short || from < 0 || to < 0) {
+    if (!moveShows() || from < 0 || to < 0) {
       setMove(null);
       setDrawing(null);
       return finish();
@@ -394,30 +387,6 @@ export function PathJourney({
     // runs when the board is shown; the request is read once
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
-  // Where the bars sit: measured before the first paint, and again if the
-  // page resizes.
-  useLayoutEffect(() => {
-    const b = board.current;
-    const c = controls.current;
-    if (!move || !b || !c) return;
-    const place = () => {
-      const at = b.getBoundingClientRect();
-      if (!at.height) return;
-      const over = Math.round(at.height * BAR);
-      setBars({
-        top: Math.round(at.top) + over,
-        foot: Math.floor(c.getBoundingClientRect().top),
-        over,
-      });
-    };
-    place();
-    const ro = new ResizeObserver(place);
-    ro.observe(b);
-    // its padding too, which the content box leaves out
-    ro.observe(c, { box: "border-box" });
-    return () => ro.disconnect();
-  }, [move]);
 
   // Play on the stop's card: open the narrator's voice and the beds inside
   // this tap (an iPhone's rule), then open the stop as the move does, deck sliding up,
@@ -531,18 +500,25 @@ export function PathJourney({
     e.preventDefault();
   };
 
+  // On a move the board fills the window and the slim bars lie over its head
+  // and foot: the cloud keeps clear of both, and of its own float and lean.
+  const over = move ? Math.ceil(H * BAR) + 8 : 0;
   const cloud = narrow ? stop.cloud.slice(0, 7) : stop.cloud;
 
   return (
     <section
-      ref={board}
       aria-label="The path, step by step"
       aria-roledescription="carousel"
       inert={move ? true : undefined}
+      // the header and passport line are off while it is set (globals.css)
+      data-moving={move ? "" : undefined}
       onKeyDown={onKey}
       onPointerMove={onPointerMove}
       onPointerLeave={onPointerLeave}
-      className="relative -mx-6 flex min-h-0 flex-1 flex-col overflow-clip bg-surface-sunken md:-mx-12"
+      className={cn(
+        "flex flex-col overflow-clip bg-surface-sunken",
+        move ? "fixed inset-0 z-40" : "relative -mx-6 min-h-0 flex-1 md:-mx-12",
+      )}
     >
       <div
         aria-hidden
@@ -684,15 +660,8 @@ export function PathJourney({
               shown={isFanned}
               center={[width / 2, cy]}
               medallion={M}
-              bounds={[width, H]}
-              top={
-                move
-                  ? // clear of the bar, and of its own float and lean
-                    (bars?.over ?? 0) + 8
-                  : stop.side?.length
-                    ? SIDE_STRIP
-                    : 0
-              }
+              bounds={[width, H - over]}
+              top={move ? over : stop.side?.length ? SIDE_STRIP : 0}
               narrow={narrow}
               reduced={reduced}
               still={still}
@@ -806,66 +775,15 @@ export function PathJourney({
       </div>
 
       <Controls
-        ref={controls}
         stops={stops}
         states={states}
         sel={sel}
         go={go}
         narrow={narrow}
-        // the sound button comes on as the camera leaves: its room is kept
-        // from the start, so nothing shifts mid-move
-        roomForSound={!!move}
+        away={!!move}
       />
-      {move && <Letterbox line={journeyLine(j)} bars={bars} />}
+      {move && <Letterbox line={journeyLine(j)} />}
     </section>
-  );
-}
-
-/** How much of the board the top bar covers. */
-const BAR = 0.11;
-
-/** Where the bars' inner edges sit in the window, in pixels, and how far the
- * top one comes down over the board. */
-type Bars = { top: number; foot: number; over: number };
-
-/**
- * Bars over the top and foot of the window while the move runs; the journey
- * line rides in the foot. They are in place from the board's first frame,
- * never closing in over a board already shown (path-step-transition-settle:
- * Rob saw it letterbox a second time). They cover the page's own bars whole
- * (Rob, 2026-12-27: "i agree with covering both completely"): the top one the
- * header and passport line, down to a little way into the map; the foot one
- * everything from the row of stop numbers down, the sound button with it.
- * Dark in both themes, as the Atlas's watch mode bars are (the ink theme's own
- * ink is near-white). Drawn on the body, since the board clips what leaves it. They take the
- * tap that skips the move, so it never lands on a control hidden beneath.
- */
-function Letterbox({ line, bars }: { line: string | null; bars: Bars | null }) {
-  if (!bars) return null;
-  const bar = "fixed inset-x-0 z-[80] bg-ink";
-  return createPortal(
-    <>
-      <div
-        data-letterbox="top"
-        data-theme="parchment"
-        aria-hidden
-        className={cn(bar, "top-0")}
-        style={{ height: bars.top }}
-      />
-      <div
-        data-letterbox="foot"
-        data-theme="parchment"
-        className={cn(bar, "bottom-0 flex items-center justify-center px-4")}
-        style={{ top: bars.foot }}
-      >
-        {line && (
-          <p className="type-ui-caption text-on-ink/80" role="status">
-            {line}
-          </p>
-        )}
-      </div>
-    </>,
-    document.body,
   );
 }
 
@@ -1001,10 +919,6 @@ function StopToken({
 
 /** The side stop strip's height at the top of the map, kept clear. */
 const SIDE_STRIP = 76;
-
-/** The least map height a move is shown in: past the foot of the medallion
- * (256) and of the cloud's lowest (274) on the shortest map drawn, H 400. */
-const MOVE_MIN = 280;
 
 /** Where cloud item k of n sits: around the medallion, clear of the caption below. */
 function placement(
@@ -1415,29 +1329,26 @@ function SideLinks({
 }
 
 function Controls({
-  ref,
   stops,
   states,
   sel,
   go,
   narrow,
-  roomForSound = false,
+  away,
 }: {
-  ref?: Ref<HTMLDivElement>;
   stops: PathStop[];
   states: StopState[];
   sel: number;
   go: (i: number) => void;
   narrow: boolean;
-  /** Keep the sound widget's room at the foot before it is there. */
-  roomForSound?: boolean;
+  /** Off while a move runs, and out of the way: the scene has its place. */
+  away: boolean;
 }) {
   const stop = stops[sel];
   const state = states[sel];
   const prev = states[sel - 1];
   // the corner sound widget sits under the foot on a phone, never over Start
-  const beds = !!useSound().beds;
-  const widget = beds || roomForSound;
+  const widget = !!useSound().beds;
   // Only the stops near the chosen one, with the first and the last at the
   // ends and a gap mark for the stops between (Rob, 2026-12-13: "doesnt need
   // to show every single step"); the chosen stop always in the middle, the
@@ -1523,9 +1434,9 @@ function Controls({
     "grid size-10 shrink-0 place-items-center rounded-full border border-rule-strong bg-surface-raised text-ink transition-colors hover:border-ink disabled:opacity-40 disabled:hover:border-rule-strong";
   return (
     <div
-      ref={ref}
       className={cn(
-        "relative border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6",
+        away ? "invisible absolute inset-x-0 bottom-0" : "relative",
+        "border-t border-rule bg-surface-raised/90 px-4 py-4 backdrop-blur-sm sm:px-6",
         widget && "pb-22 lg:pb-4",
       )}
     >

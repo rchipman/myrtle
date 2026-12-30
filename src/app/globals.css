@@ -1982,11 +1982,33 @@ html[data-atlas-cinema] .cinema-show {
   background: color-mix(in oklab, var(--cinema-bar) 92%, transparent);
   animation: atlas-cinema-in 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
-/* The Path's bars on the move between stops (path-journey.tsx's Letterbox):
+/* The Path's bars on the move between stops (path/letterbox.tsx):
  * the parchment ink on the day map, the Atlas's near-black on the ink one,
  * where that brown clashes. */
 [data-theme="ink"] [data-letterbox] {
   background: var(--cinema-bar);
+}
+/* The journey line comes up in the foot bar once the board is there. */
+.letterbox-line {
+  animation: letterbox-line 400ms ease both;
+}
+@keyframes letterbox-line {
+  from {
+    opacity: 0;
+  }
+}
+/* While that move runs the board has the whole window: the header, the
+ * passport line and the sound button are off, their places kept, and take no
+ * tap or focus. */
+:has(> [data-moving]) > :not([data-moving]) {
+  visibility: hidden;
+}
+body:has([data-letterbox]) :is([data-sound-pill], #sound-widget-panel) {
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 300ms ease,
+    visibility 0s 300ms;
 }
 .atlas-cinema-line {
   /* parchment, so the card reads as lifted off the black bar */

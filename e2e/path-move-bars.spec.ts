@@ -1,19 +1,29 @@
 import { expect, test } from "@playwright/test";
 
 /**
- * While the board carries the reader to the next stop, its two bars cover the
- * page's own bars whole: the header and passport line above, the stop numbers
- * and everything under them below. No medallion is cut by an edge, and all of
- * it is back once the move ends (path-step-transition-settle; Rob,
- * 2026-12-27: "covering both completely").
+ * On the move to the next stop two slim bars grow in from the window's edges
+ * as the deck slides down, one motion with it, and stay full while the board
+ * travels. The board fills the window, so none of the page's own rows show
+ * beside them, and no medallion is cut by an edge (path-step-transition-settle;
+ * Rob, 2026-12-28: "the lightbox should grow to cover").
  */
-type Frame = { bare: string[]; cut: string[]; feet: number; scrolled: number };
+type Frame = {
+  /** Bar heights as shares of the window, and how far down the deck is. */
+  top: number;
+  foot: number;
+  deck: number | null;
+  board: boolean;
+  bare: string[];
+  cut: string[];
+  scrolled: number;
+};
 
 for (const [w, h] of [
   [1905, 965],
+  [1280, 800],
   [390, 844],
 ] as const) {
-  test(`the move's bars cover the header and the stop numbers at ${w}`, async ({
+  test(`the move's bars grow in with the deck, the page's rows away, at ${w}`, async ({
     page,
   }) => {
     await page.setViewportSize({ width: w, height: h });
@@ -24,43 +34,54 @@ for (const [w, h] of [
     await page.evaluate(() => {
       const frames: Frame[] = [];
       (window as unknown as { frames: Frame[] }).frames = frames;
-      type Frame = {
-        bare: string[];
-        cut: string[];
-        feet: number;
-        scrolled: number;
-      };
       const tick = () => {
         requestAnimationFrame(tick);
         const box = (s: string) =>
           document.querySelector(s)?.getBoundingClientRect();
         const top = box('[data-letterbox="top"]');
         const foot = box('[data-letterbox="foot"]');
-        const board = document.querySelector<HTMLElement>(
-          'section[aria-roledescription="carousel"]',
-        );
-        if (!top?.height || !foot?.height || !board) return;
-        const covered = (r: DOMRect) =>
-          r.bottom <= top.bottom + 1 || r.top >= foot.top - 1;
+        if (!top || !foot) return;
+        const board = document.querySelector<HTMLElement>("[data-moving]");
+        const deck = box(".focus-card");
         const bare: string[] = [];
-        if (top.top > 0 || top.bottom < board.getBoundingClientRect().top)
-          bare.push("header");
-        if (foot.bottom < innerHeight) bare.push("foot of the window");
-        for (const b of board.querySelectorAll(
-          'ol button, [aria-label="Previous step"], [aria-label="Next step"]',
-        ))
-          if (!covered(b.getBoundingClientRect()))
-            bare.push(b.getAttribute("aria-label") ?? "a control");
-        const cut = [...board.querySelectorAll("ul li")]
-          .filter((li) => {
-            const r = li.getBoundingClientRect();
-            return (
+        const cut: string[] = [];
+        if (top.top !== 0 || foot.bottom !== innerHeight)
+          bare.push("an edge of the window");
+        if (board?.checkVisibility()) {
+          const r = board.getBoundingClientRect();
+          if (r.top > 0 || r.left > 0 || r.right < innerWidth)
+            bare.push("beside the board");
+          if (r.bottom < innerHeight) bare.push("under the board");
+          const rows = [
+            ...board.parentElement!.querySelectorAll(
+              ":scope > :not([data-moving]) :is(a, button, h1)",
+            ),
+            ...board.querySelectorAll(
+              'ol button, [aria-label="Previous step"], [aria-label="Next step"]',
+            ),
+            ...document.querySelectorAll("[data-sound-pill]"),
+          ];
+          for (const b of rows)
+            if (b.checkVisibility({ visibilityProperty: true }))
+              bare.push(b.getAttribute("aria-label") ?? b.textContent ?? "row");
+          for (const li of board.querySelectorAll("ul li")) {
+            const l = li.getBoundingClientRect();
+            if (
               Number(getComputedStyle(li).opacity) > 0.05 &&
-              [top.bottom, foot.top].some((y) => r.top < y && r.bottom > y)
-            );
-          })
-          .map((li) => li.textContent ?? "");
-        frames.push({ bare, cut, feet: foot.top, scrolled: scrollY });
+              [top.bottom, foot.top].some((y) => l.top < y && l.bottom > y)
+            )
+              cut.push(li.textContent ?? "");
+          }
+        }
+        frames.push({
+          top: top.height / innerHeight,
+          foot: foot.height / innerHeight,
+          deck: board || !deck ? null : deck.top / innerHeight,
+          board: !!board,
+          bare,
+          cut,
+          scrolled: scrollY,
+        });
       };
       tick();
     });
@@ -79,13 +100,27 @@ for (const [w, h] of [
     expect([...new Set(frames.flatMap((f) => f.bare))]).toEqual([]);
     expect([...new Set(frames.flatMap((f) => f.cut))]).toEqual([]);
     expect(frames.every((f) => f.scrolled === 0)).toBe(true);
-    // the foot bar never jumps, though the sound button comes on mid-move
-    expect(new Set(frames.map((f) => f.feet)).size).toBe(1);
+    // from nothing to full with the deck, never a step back, and full (about
+    // a tenth of the window) from the board's first frame on
+    expect(frames[0].top).toBeLessThan(0.03);
+    for (const side of ["top", "foot"] as const) {
+      const sizes = frames.map((f) => f[side]);
+      expect(sizes.every((x, i) => !i || x >= sizes[i - 1] - 0.001)).toBe(true);
+      expect(Math.max(...sizes)).toBeLessThanOrEqual(0.1);
+      const full = frames.filter((f) => f.board).map((f) => f[side]);
+      expect(full.length).toBeGreaterThan(10);
+      expect(Math.min(...full)).toBeGreaterThan(0.085);
+    }
+    // the bar's edge stays above the deck's as both move
+    for (const f of frames)
+      if (f.deck !== null) expect(f.deck).toBeGreaterThanOrEqual(f.top - 0.005);
 
     // Back lands on the board itself, its header and numbers showing.
     await page.goBack();
     await expect(page.getByRole("button", { name: "Next step" })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(page.locator("[data-letterbox]")).toHaveCount(0);
+    await expect(page.locator("[data-moving]")).toHaveCount(0);
   });
 }
 

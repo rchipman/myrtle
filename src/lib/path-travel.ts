@@ -66,6 +66,14 @@ export const reducedMotion = () =>
   typeof window !== "undefined" &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+/** The window's least height for a stop to show whole between the bars; a
+ * phone on its side goes from deck to deck. */
+const MOVE_MIN = 512;
+/** The board plays the move. The deck asks too, so its bars never grow in for
+ * a board that won't show. */
+export const moveShows = () =>
+  !reducedMotion() && window.innerHeight >= MOVE_MIN;
+
 /**
  * The page can't scroll while the deck slides: past the window's foot it would
  * make a page to scroll to. An animation, so it lets go by itself when the
