@@ -36,17 +36,56 @@ async function query<T>(ref: string, sql: string): Promise<T[]> {
   }
 }
 
-/** Test readers under `label` still on the project. */
-export async function testReadersLeft(
-  ref: string,
-  label: string,
-): Promise<number> {
-  if (!/^[a-z0-9-]+$/.test(label)) throw new Error("not a test label");
-  const rows = await query<{ n: number }>(
+function mustBeTest(email: string) {
+  if (!TEST_ADDRESS.test(email))
+    throw new Error(`${email} isn't a Resend test address`);
+}
+
+type Waiting = { email: string; signup: string; link: string };
+
+/** The test readers among `emails` who exist, with any link still unused. */
+function waiting(ref: string, emails: string[]): Promise<Waiting[]> {
+  emails.forEach(mustBeTest);
+  return query<Waiting>(
     ref,
-    `select count(*)::int as n from auth.users where email like 'delivered+%${label}@resend.dev'`,
+    `select email, coalesce(confirmation_token, '') as signup, coalesce(recovery_token, '') as link from auth.users where email in (${emails.map((e) => `'${e}'`).join(", ")})`,
   );
-  return rows[0].n;
+}
+
+/**
+ * Deletes the test readers a run made and left (a sign-in that failed after
+ * its email went out), each as itself: its unused link signs it in and it
+ * calls delete_my_account(). The database is only ever read here. Returns the
+ * addresses still there.
+ */
+export async function removeTestReaders(
+  ref: string,
+  key: string,
+  emails: string[],
+): Promise<string[]> {
+  if (!emails.length) return [];
+  const left = await waiting(ref, emails);
+  if (!left.length) return [];
+  const post = (path: string, body: object, token = key) =>
+    fetch(`https://${ref}.supabase.co${path}`, {
+      method: "POST",
+      headers: {
+        apikey: key,
+        authorization: `Bearer ${token}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify(body),
+    });
+  for (const { signup, link } of left) {
+    const r = await post("/auth/v1/verify", {
+      type: "email",
+      token_hash: signup || link,
+    });
+    const { access_token } = (await r.json()) as { access_token?: string };
+    if (access_token)
+      await post("/rest/v1/rpc/delete_my_account", {}, access_token);
+  }
+  return (await waiting(ref, emails)).map((r) => r.email);
 }
 
 export async function hostedLinkFor(
@@ -54,12 +93,7 @@ export async function hostedLinkFor(
   email: string,
   returnTo: string,
 ): Promise<string> {
-  if (!TEST_ADDRESS.test(email))
-    throw new Error(`${email} isn't a Resend test address`);
-  const [row] = await query<{ signup: string; link: string }>(
-    ref,
-    `select coalesce(confirmation_token, '') as signup, coalesce(recovery_token, '') as link from auth.users where email = '${email}'`,
-  );
+  const [row] = await waiting(ref, [email]);
   const token = row?.signup || row?.link;
   if (!token) throw new Error(`no sign-in link waiting for ${email}`);
   return `https://${ref}.supabase.co/auth/v1/verify?${new URLSearchParams({

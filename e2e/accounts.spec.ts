@@ -2,7 +2,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test";
 import {
   hostedLinkFor,
   hostedRef,
-  testReadersLeft,
+  removeTestReaders,
 } from "./hosted-sign-in-link";
 
 /**
@@ -34,6 +34,10 @@ const HOSTED = hostedRef(SUPABASE);
 const RUN = `${Date.now()}`;
 /** Every account made here, by a token of its own, so none is left behind. */
 const made = new Set<string>();
+/** Every address asked for a link: Supabase makes the account at that point. */
+const asked = new Set<string>();
+/** Emails already opened, so a second link waits for its own. */
+const opened = new Set<string>();
 
 const reader = (name: string) =>
   HOSTED ? `delivered+${name}-${RUN}@resend.dev` : `${name}-${RUN}@example.org`;
@@ -56,7 +60,8 @@ test.afterAll(async () => {
       },
       body: "{}",
     });
-  if (HOSTED) expect(await testReadersLeft(HOSTED, RUN)).toBe(0);
+  if (HOSTED)
+    expect(await removeTestReaders(HOSTED, KEY, [...asked])).toEqual([]);
 });
 
 async function linkFor(email: string, returnTo: string): Promise<string> {
@@ -68,13 +73,16 @@ async function linkFor(email: string, returnTo: string): Promise<string> {
     );
     const list = (await r.json()) as { messages?: Array<{ ID: string }> };
     const id = list.messages?.[0]?.ID;
-    if (id) {
+    if (id && !opened.has(id)) {
       const m = (await (
         await fetch(`${MAILPIT}/api/v1/message/${id}`)
       ).json()) as { HTML?: string; Text?: string };
       const body = (m.HTML ?? "") + (m.Text ?? "");
       const href = body.match(/https?:\/\/[^\s"'<>]+verify[^\s"'<>]+/)?.[0];
-      if (href) return href.replace(/&amp;/g, "&");
+      if (href) {
+        opened.add(id);
+        return href.replace(/&amp;/g, "&");
+      }
     }
     await new Promise((res) => setTimeout(res, 1000));
   }
@@ -109,13 +117,16 @@ async function signIn(
   const page = await ctx.newPage();
   await page.goto("/journey/settings#account");
   await page.getByLabel("Email me a sign-in link").fill(email);
+  asked.add(email);
+  const sent = page.waitForRequest((q) => q.url().includes("/auth/v1/otp"));
   await page.getByRole("button", { name: "Send the link" }).click();
+  // Where the app asked the link to come back to, which the hosted link reuses.
+  const returnTo = new URL((await sent).url()).searchParams.get("redirect_to");
+  expect(returnTo).toBe(new URL("/journey/settings", page.url()).href);
   await expect(
     page.getByText(`We sent a sign-in link to ${email}`),
   ).toBeVisible();
-  await page.goto(
-    await linkFor(email, new URL("/journey/settings", page.url()).href),
-  );
+  await page.goto(await linkFor(email, returnTo!));
   await expect(page.locator("#account")).toContainText("You’re signed in");
   await expect(page.locator("#account")).toContainText(email);
   made.add(await tokenOf(page));
@@ -167,7 +178,7 @@ test("one reader, two browsers: the same account and the same progress", async (
   browser,
 }) => {
   const email = reader("boaz");
-  const asked = Date.now();
+  const start = Date.now();
   const a = await signIn(browser, email, "running-from-god");
   await expect(a.locator("#account")).toContainText(
     "are saved to this account",
@@ -176,7 +187,7 @@ test("one reader, two browsers: the same account and the same progress", async (
     },
   );
   // Supabase sends one address a link at most once a minute.
-  await a.waitForTimeout(Math.max(0, asked + 75_000 - Date.now()));
+  await a.waitForTimeout(Math.max(0, start + 75_000 - Date.now()));
   const b = await signIn(browser, email);
   expect(await rowsSeenBy(b)).toEqual(await rowsSeenBy(a));
   await expect
