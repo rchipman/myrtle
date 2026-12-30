@@ -191,8 +191,11 @@ for (const [stop, path] of [
         const said = await step.locator(":scope > span").first().innerText();
         expect(seen.text.split(said).length - 1, seen.text).toBe(1);
         if (i === 0) expect(seen.text).toContain(path);
+        // under 375 the total goes, so the step stays whole
         if (phone)
-          expect(seen.text).toMatch(width < 375 ? /· \d+/ : /· \d+ of \d+/);
+          expect((await count.innerText()).trim()).toMatch(
+            width < 375 ? /^· \d+$/ : /^· \d+ of \d+$/,
+          );
       }
     });
   }
