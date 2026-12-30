@@ -288,7 +288,8 @@ function Fan({
               width={width}
               sizes={sizesFor(width)}
               scrim={false}
-              className="rounded-none border-0 shadow-none"
+              // ink turns pale in the dark theme: stay dark while it loads
+              className="rounded-none border-0 shadow-none ink:bg-surface-sunken"
             />
           ) : (
             back?.painting && (
