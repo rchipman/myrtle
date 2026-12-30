@@ -26,3 +26,15 @@ enable_anonymous_sign_ins = false
 [auth.email]
 double_confirm_changes = true
 enable_confirmations = true
+# The emails say the link works for one hour: change both together.
+otp_expiry = 3600
+
+# What a reader is sent (account-email-wording): confirmation the first time
+# an address signs in, magic_link every time after.
+[auth.email.template.confirmation]
+subject = "Finish signing in to Myrtle"
+content_path = "./supabase/templates/confirmation.html"
+
+[auth.email.template.magic_link]
+subject = "Your link to sign in to Myrtle"
+content_path = "./supabase/templates/magic_link.html"
