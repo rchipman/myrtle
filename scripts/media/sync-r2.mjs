@@ -27,8 +27,10 @@
 //   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET
 //   CF_ZONE_ID, CF_API_TOKEN for the cache purge (a purge is skipped, with a
 //                            warning, when they are missing)
+// Replaced pictures are also cleared from Vercel's resizer, with the Vercel
+// CLI's own sign-in.
 
-import { execFileSync } from "node:child_process";
+import { execFile, execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
   existsSync,
@@ -41,6 +43,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { extname, join, relative } from "node:path";
+import { promisify } from "node:util";
 import { r2 } from "./r2.mjs";
 import { mediaOrigins } from "./origins.mjs";
 import { artRoot } from "../art/art-root.mjs";
@@ -220,6 +223,36 @@ async function purge(base, keys) {
   return true;
 }
 
+/** The replaced pictures whose resized copies Vercel holds: art only, by the
+ * address the resizer was given. */
+export const resized = (base, keys) =>
+  keys
+    .filter((k) => k.startsWith("art/") && !k.endsWith(".svg"))
+    .map((k) => `${base}/${k}`);
+
+/**
+ * Drop Vercel's resized copies of pictures replaced under the same name: it
+ * keeps them 31 days (minimumCacheTTL in next.config.ts). True when done;
+ * false when the Vercel CLI couldn't, so the keys stay owed.
+ */
+async function dropResized(base, keys) {
+  const run = promisify(execFile);
+  for (const src of resized(base, keys)) {
+    try {
+      await run("vercel", [
+        ...["cache", "dangerously-delete", "--srcimg", src],
+        ...["--project", "myrtle", "--yes"],
+      ]);
+    } catch (e) {
+      console.warn(
+        `media:sync: Vercel kept its resized copies of ${src}: ${(e.stderr || e.message).trim().slice(-300)}. Kept for the next run.`,
+      );
+      return false;
+    }
+  }
+  return true;
+}
+
 async function main() {
   // The environment wins, then the files in Next.js's order.
   for (const f of ENV_FILES) {
@@ -317,7 +350,12 @@ async function main() {
     });
     if (++done % 250 === 0) console.log(`  ${done} of ${todo.length}`);
   });
-  const purged = owed.length > 0 && !!base && (await purge(base, owed));
+  // Cloudflare first: Vercel's next resize reads the picture from there.
+  const purged =
+    owed.length > 0 &&
+    !!base &&
+    (await purge(base, owed)) &&
+    (await dropResized(base, owed));
   if (purged) writePending([]);
   console.log(
     `media:sync: uploaded ${todo.length}${purged ? `, purged ${owed.length}` : ""}${owed.length && !purged ? `, ${owed.length} purges still owed` : ""}`,

@@ -44,7 +44,12 @@ served from Vercel as before.
    read them as before. The host goes on only where a file is fetched.
 2. Pictures still go through Vercel's resizer (`/_next/image`): it fetches
    the original from R2 once, then serves the same AVIF and WebP sizes as
-   before, so page speed is unchanged. The originals never leave Vercel's
+   before, so page speed is unchanged. A resized copy is kept 31 days, at
+   Vercel and in the browser (`minimumCacheTTL` in `next.config.ts`), since
+   each one asked for after that is billed again; so a redrawn picture takes
+   a new file name (`scripts/check/art-redraw.mjs`), and for one replaced in
+   place `media:sync` deletes Vercel's copies (`vercel cache
+   dangerously-delete --srcimg`). The originals never leave Vercel's
    edge again; only the small resized copies do.
 3. Audio players (`sound-bed.ts`, `read-along.tsx`, `stop-narrator.tsx`,
    `mini-reader.tsx`, `quote-block.tsx`, `say-name.tsx`, `sound-library.tsx`,

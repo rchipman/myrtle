@@ -165,6 +165,12 @@ const config = (phase: string): NextConfig => ({
     // AVIF first, WebP fallback (the hero scenes keep their transparent edges in both).
     formats: ["image/avif", "image/webp"],
     qualities: [75],
+    // A resized picture is kept 31 days, at Vercel and in the browser, not the
+    // day the media host's own max-age gives it: each one asked for again
+    // after that is resized, and billed, afresh (resizer-bots-and-cache). A
+    // redrawn picture takes a new file name (scripts/check/art-redraw.mjs), so
+    // it shows at once; one replaced in place is cleared by media:sync.
+    minimumCacheTTL: 31 * 24 * 60 * 60,
     // With a media host (media-to-r2), MediaImage hands the resizer its art
     // there: the resizer fetches each original from R2 once and serves the
     // same sizes and formats as before, so page speed is unchanged.

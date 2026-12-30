@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // A redrawn picture takes a new file name (redrawn-art-new-name): a picture
-// changed in place keeps its URL, so browsers (_next/image, max-age 4 h) and
+// changed in place keeps its URL, so browsers (_next/image, kept 31 days) and
 // the media host's cache go on serving the old one. A commit that changes (not
 // adds) an image under public/art is refused unless its message has a line
 // `art-in-place: <why>`; the fix is to save the new picture as -v2, -v3, and
@@ -31,7 +31,7 @@ export function refusal(nameStatus, message) {
   const files = changedInPlace(nameStatus);
   if (!files.length || WHY.test(message)) return null;
   return [
-    "commit-msg: these pictures change in place, so browsers and the media host keep serving the old one:",
+    "commit-msg: these pictures change in place, so a browser that has the old one keeps it for up to a month:",
     ...files.map((f) => `  ${f}`),
     "Save the redraw under a new name (the-name-v2.webp), point its art keys at it, and drop the old file.",
     "If it really must keep its name, add a line to the message: art-in-place: <why>",

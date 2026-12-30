@@ -10,7 +10,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { gitEnv } from "../check/media-tracked.mjs";
-import { ENV_FILES, corsXml, plan, uncommitted } from "./sync-r2.mjs";
+import { ENV_FILES, corsXml, plan, resized, uncommitted } from "./sync-r2.mjs";
 
 describe("media:sync plan", () => {
   it("uploads new and changed files and never deletes", () => {
@@ -29,6 +29,16 @@ describe("media:sync plan", () => {
       changed: ["art/b.webp"],
       onlyRemote: ["art/gone.webp"],
     });
+  });
+
+  it("clears the resizer's copies of replaced pictures, not of sound", () => {
+    expect(
+      resized("https://media.myrtlebible.org", [
+        "art/books/ruth/hero.webp",
+        "art/marks/seal.svg",
+        "audio/beds/x.mp3",
+      ]),
+    ).toEqual(["https://media.myrtlebible.org/art/books/ruth/hero.webp"]);
   });
 
   it("reads settings in the order next build does", () => {
