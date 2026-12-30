@@ -6,6 +6,8 @@ import {
   keyFor,
   loudnormFilter,
   loudnormReport,
+  mp3KeyFor,
+  mp3sToDrop,
   readingUrls,
   turns,
 } from "./mirror-readings.mjs";
@@ -42,14 +44,32 @@ describe("readings mirror", () => {
     const src =
       "https://archive.org/download/bible_kjv_complete_2001_librivox/bible_026_kjv_128kb.mp3";
     expect(keyFor(src)).toBe(
-      "readings/archive.org/download/bible_kjv_complete_2001_librivox/bible_026_kjv_128kb.mp3",
+      "readings/archive.org/download/bible_kjv_complete_2001_librivox/bible_026_kjv_128kb.m4a",
     );
     const mirrored = mirroredUrl(`${src}#t=19`, base);
     expect(mirrored).toBe(`${base}/${keyFor(src)}#t=19`);
     // a name with a space: the key is decoded, the URL encoded
     expect(keyFor("https://openbible.com/audio/a%20b.mp3")).toBe(
-      "readings/openbible.com/audio/a b.mp3",
+      "readings/openbible.com/audio/a b.m4a",
     );
+  });
+
+  it("drops an old MP3 copy only once its .m4a is there", () => {
+    const at = (n: string) => `https://openbible.com/audio/${n}.mp3`;
+    const have = new Map(
+      [
+        keyFor(at("both")),
+        mp3KeyFor(at("both")),
+        mp3KeyFor(at("not-yet")),
+        keyFor(at("done")),
+        // not a reading's own: never on the list
+        "readings/openbible.com/audio/other.mp3",
+        "audio/paths/p/a--recap.mp3",
+      ].map((k) => [k, "etag"]),
+    );
+    expect(mp3sToDrop(["both", "not-yet", "done"].map(at), have)).toEqual([
+      "readings/openbible.com/audio/both.mp3",
+    ]);
   });
 
   it("levels a copy to the narrator from what the first pass measured", () => {

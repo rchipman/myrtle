@@ -45,7 +45,7 @@ describe("media host", () => {
     const src = "https://openbible.com/audio/souer/BSB_08_Rut_001.mp3";
     expect(mediaUrl(src, b, false)).toBe(src);
     expect(mediaUrl(src, b, true)).toBe(
-      `${b}/readings/openbible.com/audio/souer/BSB_08_Rut_001.mp3`,
+      `${b}/readings/openbible.com/audio/souer/BSB_08_Rut_001.m4a`,
     );
     expect(mediaUrl(src, "", true)).toBe(src);
     expect(mediaUrl("https://example.org/a.mp3", b, true)).toBe(

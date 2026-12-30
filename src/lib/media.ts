@@ -72,7 +72,8 @@ export function mediaUrl(
  * The Bible readings' own hosts (readings-mirror-r2): Bob Souer's BSB and
  * openbible.com's other voices, and LibriVox's KJV on archive.org, all
  * public domain. scripts/media/mirror-readings.mjs copies the files Myrtle
- * uses to the media host under /readings/<host><path>.
+ * uses to the media host under /readings/<host><path>, made smaller as AAC,
+ * so each .mp3 there is an .m4a here.
  */
 export const READING_HOSTS = [
   "openbible.com",
@@ -101,7 +102,8 @@ export function mirroredUrl(url: string, base: string): string | null {
   if (u.protocol !== "https:" && u.protocol !== "http:") return null;
   if (!(READING_HOSTS as readonly string[]).includes(u.hostname)) return null;
   if (!/\.mp3$/i.test(u.pathname)) return null;
-  return `${base}${READINGS}${u.hostname}${u.pathname}${u.search}${u.hash}`;
+  const path = u.pathname.replace(/\.mp3$/i, ".m4a");
+  return `${base}${READINGS}${u.hostname}${path}${u.search}${u.hash}`;
 }
 
 /** True when a path or URL is fetched from the media host. */

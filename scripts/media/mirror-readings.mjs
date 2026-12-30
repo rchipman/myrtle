@@ -6,18 +6,21 @@
 // on the object; a key the bucket already has is skipped, so a stopped run
 // just starts again.
 //
-// Each file is made smaller and level on the way (Rob, 2026-12-26): 64 kbps
-// mono MP3 at 44.1 kHz, at the narrator's -17.5 LUFS (EBU R128, measured,
+// Each file is made smaller and level on the way (Rob, 2026-12-26 and
+// 2026-12-28): 48 kbps mono AAC in .m4a at 44.1 kHz, its index first so it
+// starts and seeks at once, at the narrator's -17.5 LUFS (EBU R128, measured,
 // then ffmpeg's loudnorm, true peak -1.5 dBTP), so a reading and the narrator
 // play at one volume with no gain in the player. The settings and the measured
 // loudness are kept on the object. The words stay where the timings have them.
-// Needs ffmpeg.
+// Needs ffmpeg with Apple's AAC encoder (aac_at), so a Mac.
 //
 //   npm run media:mirror-readings               copy what's missing
 //   npm run media:mirror-readings -- --dry-run  count what it would copy
 //   npm run media:mirror-readings -- --only souer  URLs containing "souer"
 //   npm run media:mirror-readings -- --redo  copy again what's there too
 //   npm run media:mirror-readings -- --if-on  only while the mirror is on
+//   npm run media:mirror-readings -- --drop-mp3  delete the first copies, made
+//     as MP3, that have an .m4a beside them (with --dry-run, count them)
 //
 // Settings as media:sync reads them (R2_* in .env). Turn the mirror on with
 // NEXT_PUBLIC_READINGS_MIRROR=1 in .env.production once a run reports
@@ -50,11 +53,11 @@ const PREFIX = "readings/";
 const run = promisify(execFile);
 
 /** What every copy is made to: the narrator's level (narrators.ts). */
-export const TARGET = { lufs: -17.5, peak: -1.5, kbps: 64, hz: 44100 };
+export const TARGET = { lufs: -17.5, peak: -1.5, kbps: 48, hz: 44100 };
 /** How far off the target a finished copy may be, in LU. */
 const TOLERANCE = 1;
 /** Rob, 2026-12-26: the whole bucket stays under R2's free 10 GB. */
-const BUCKET_MAX_GB = 7;
+const BUCKET_MAX_GB = 8;
 
 /** Every reading file named in a JSON text: url to the note beside it. */
 export function readingUrls(json) {
@@ -79,10 +82,23 @@ export function readingUrls(json) {
   return found;
 }
 
-/** The bucket key for a reading URL: readings/<host><path>. */
+/** The bucket key for a reading URL: readings/<host><path>, as .m4a. */
 export function keyFor(url) {
+  return mp3KeyFor(url).replace(/\.mp3$/i, ".m4a");
+}
+
+/** Where the first copies went, made as MP3 (until 2026-12-30). */
+export function mp3KeyFor(url) {
   const u = new URL(url);
   return `${PREFIX}${u.hostname}${decodeURIComponent(u.pathname)}`;
+}
+
+/** The MP3 copies to delete: only a reading's own, and only once its .m4a is
+ * in the bucket too. */
+export function mp3sToDrop(urls, have) {
+  return [...urls]
+    .filter((u) => have.has(keyFor(u)) && have.has(mp3KeyFor(u)))
+    .map(mp3KeyFor);
 }
 
 /** S3 metadata takes plain ASCII: anything else is dropped. */
@@ -159,7 +175,7 @@ async function fetchReading(url) {
 async function level(bytes) {
   const dir = mkdtempSync(join(tmpdir(), "myrtle-reading-"));
   const from = join(dir, "in.mp3");
-  const to = join(dir, "out.mp3");
+  const to = join(dir, "out.m4a");
   const ffmpeg = async (args) =>
     (
       await run("ffmpeg", ["-hide_banner", "-nostats", "-y", ...args], {
@@ -179,8 +195,8 @@ async function level(bytes) {
         await ffmpeg([
           ...["-i", from, "-map", "0:a:0", "-ac", "1"],
           ...["-af", loudnormFilter(measured, lufs), "-ar", String(TARGET.hz)],
-          ...["-c:a", "libmp3lame", "-b:a", `${TARGET.kbps}k`],
-          ...["-map_metadata", "-1", to],
+          ...["-c:a", "aac_at", "-b:a", `${TARGET.kbps}k`],
+          ...["-map_metadata", "-1", "-movflags", "+faststart", to],
         ]),
       );
     const off = (m) => m.output_i - TARGET.lufs;
@@ -247,6 +263,16 @@ async function main() {
     secretKey: env.R2_SECRET_ACCESS_KEY,
     bucket: env.R2_BUCKET,
   });
+  if (argv.includes("--drop-mp3")) {
+    const drop = mp3sToDrop(urls.keys(), await bucket.list(PREFIX));
+    console.log(
+      `media:mirror-readings: ${drop.length} MP3 copies with an .m4a beside them${dry ? "" : ", deleting"}`,
+    );
+    if (dry) return;
+    for (const key of drop) await bucket.remove(key);
+    await reportSize(bucket);
+    return;
+  }
   const have = argv.includes("--redo") ? new Map() : await bucket.list(PREFIX);
   // Distinct keys: www.archive.org and archive.org stay apart, as the
   // players ask for each by the URL in the data.
@@ -272,11 +298,11 @@ async function main() {
             const bytes = await download(() => fetchReading(url));
             const { body, measured, made } = await encode(() => level(bytes));
             await bucket.put(keyFor(url), body, {
-              "content-type": "audio/mpeg",
+              "content-type": "audio/mp4",
               "cache-control": "public, max-age=2592000",
               "x-amz-meta-source": ascii(url),
               "x-amz-meta-licence": ascii(note || "public domain"),
-              "x-amz-meta-encoded": `mp3 ${TARGET.kbps} kbps mono ${TARGET.hz} Hz, ffmpeg libmp3lame`,
+              "x-amz-meta-encoded": `aac ${TARGET.kbps} kbps mono ${TARGET.hz} Hz, ffmpeg aac_at`,
               "x-amz-meta-loudness": `measured ${measured.input_i} LUFS ${measured.input_tp} dBTP, target ${TARGET.lufs} LUFS ${TARGET.peak} dBTP, made ${made.output_i} LUFS (ebur128, then loudnorm, ${made.normalization_type})`,
             });
             done++;
@@ -295,13 +321,19 @@ async function main() {
   console.log(
     `media:mirror-readings: copied ${done}${failed ? `, ${failed} failed (run again to retry)` : ", nothing left to copy"}`,
   );
+  const fits = await reportSize(bucket);
+  if (failed || !fits) process.exit(1);
+}
+
+/** Says what the whole bucket holds; false when that is over the limit. */
+async function reportSize(bucket) {
   const sizes = new Map();
   await bucket.list("", sizes);
   const gb = [...sizes.values()].reduce((a, b) => a + b, 0) / 1e9;
   console.log(
     `media:mirror-readings: the bucket holds ${sizes.size} files, ${gb.toFixed(2)} GB (kept under ${BUCKET_MAX_GB})`,
   );
-  if (failed || gb > BUCKET_MAX_GB) process.exit(1);
+  return gb <= BUCKET_MAX_GB;
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

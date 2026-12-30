@@ -128,6 +128,9 @@ export function r2({ accountId, accessKey, secretKey, bucket }) {
     put(key, body, headers) {
       return call("PUT", key, { body, headers });
     },
+    remove(key) {
+      return call("DELETE", key);
+    },
     /** The bucket's CORS rules, from S3's XML shape. */
     putCors(xml) {
       return call("PUT", "", {
