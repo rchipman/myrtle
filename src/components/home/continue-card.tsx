@@ -173,7 +173,7 @@ export function ContinueCard({
       note={
         allRead
           ? `Every key idea of ${book.name} read.`
-          : `Read each key idea and answer its questions to collect its card.`
+          : `Read every page of a key idea to collect its card.`
       }
       href={next ? ideaHref(book.id ?? book.slug, next.id) : base}
       more={{ href: base, label: `All ${ideas.length} ideas` }}

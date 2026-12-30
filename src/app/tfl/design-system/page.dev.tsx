@@ -1098,7 +1098,7 @@ export default function DesignPage() {
                 focusable
                 tone="ink"
                 text="The Letters"
-                note="Not collected yet. Read this key idea and answer its questions to collect the card."
+                note="Not collected yet. Read every page of this key idea to collect the card."
                 className="mb-3 ml-4 font-ui text-sm text-ink"
               >
                 Ink
@@ -1843,7 +1843,7 @@ export default function DesignPage() {
           <Section
             id="key-ideas"
             title="Key ideas"
-            note="A key idea, open: its short pages one at a time under a progress bar, then its questions and the card to collect. Live, so it is always current; here Ruth's Call me Mara."
+            note="A key idea, open: its short pages one at a time under a progress bar, then its card, and the questions that level it up. Live, so it is always current; here Ruth's Call me Mara."
             height={120}
           >
             <ScreenSpecimen

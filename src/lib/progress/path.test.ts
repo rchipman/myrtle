@@ -167,7 +167,7 @@ describe("path progress", () => {
   });
 });
 
-describe("Explorer cards on a path", () => {
+describe("cards earned by reading, on a path", () => {
   const taken = (idea: string) => ({ idea, at: clock++, day: "2026-12-01" });
   const s = state({
     reads: [read("d"), read("c")],

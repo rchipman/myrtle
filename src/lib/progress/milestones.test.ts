@@ -162,17 +162,17 @@ describe("collecting cards", () => {
   });
 });
 
-describe("Explorer cards", () => {
+describe("cards earned by reading", () => {
   const take = (idea: string, at: number) => ({ idea, at, day: localDay(at) });
 
-  it("a taken card is collected, marked as an Explorer card", () => {
+  it("a card earned by reading is collected, marked as not yet answered", () => {
     const s = state({ takes: [take("idea-2", T0)] });
     expect(collectedCards(s, catalog)).toEqual([
       { idea: "idea-2", book: "genesis", at: T0, explorer: true },
     ]);
   });
 
-  it("answering every question later makes it an answered card, kept from the take", () => {
+  it("answering every question later makes it an answered card, kept from the day it was read", () => {
     const s = state({
       takes: [take("idea-1", T0)],
       answers: [
@@ -185,7 +185,7 @@ describe("Explorer cards", () => {
     ]);
   });
 
-  it("a half-answered taken card stays an Explorer card", () => {
+  it("a half-answered one stays earned by reading", () => {
     const s = state({
       takes: [take("idea-1", T0)],
       answers: [answer("idea-1", "q1", true, T0 + MIN)],
@@ -198,7 +198,7 @@ describe("Explorer cards", () => {
     expect(collectedCards(s, catalog)).toEqual([]);
   });
 
-  it("cards come out in the order they were won, taken or answered", () => {
+  it("cards come out in the order they were won, by reading or answering", () => {
     const s = state({
       takes: [take("idea-3", T0 + 5 * MIN)],
       answers: [answer("idea-2", "q1", true, T0)],
@@ -209,7 +209,7 @@ describe("Explorer cards", () => {
     ]);
   });
 
-  it("the card standings carry the Explorer mark", () => {
+  it("the card standings carry the mark", () => {
     const s = state({ takes: [take("idea-4", T0)] });
     expect(cardStandings(s, catalog, localDay(T0))[0].explorer).toBe(true);
   });
@@ -270,7 +270,7 @@ describe("milestone gates", () => {
     );
   });
 
-  it("cards taken in Explorer open milestones without looping forever", () => {
+  it("cards earned by reading open milestones without looping forever", () => {
     const takes = ideas.map((idea, i) => ({
       idea,
       at: T0 + i * MIN,

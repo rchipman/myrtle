@@ -240,8 +240,8 @@ export const echoId = (e: Pick<EchoRecord, "book" | "other" | "link">) =>
   `${e.book}|${e.other}|${e.link}`;
 
 /**
- * An Explorer card (Rob, 2026-12-12): a card an Explorer took without its
- * questions, once the idea was read. Only the first take of an idea counts;
+ * A card earned by reading every page of its idea, its questions still to
+ * answer (Rob, 2026-12-29; at first an Explorer's choice, 2026-12-12). Only the first take of an idea counts;
  * answering every question later turns it into an answered card.
  */
 export const TakeRecord = z.object({ ...meta, idea: Slug, at: At, day: Day });

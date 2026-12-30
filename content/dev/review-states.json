@@ -246,9 +246,21 @@
     }
   },
   {
+    "name": "card-just-earned",
+    "group": "Decks",
+    "shows": "The first Ruth card just earned by reading, not yet seen: tap Next on the deck's last page and it turns over",
+    "path": "/read/ruth/open/where-you-go#sources",
+    "recipe": {
+      "takes": {
+        "ruth": 1
+      },
+      "celebrate": true
+    }
+  },
+  {
     "name": "explorer-deck",
     "group": "Decks",
-    "shows": "Every Genesis card taken as an Explorer: the deck's open diamond",
+    "shows": "Every Genesis card earned by reading: the deck's open diamond",
     "path": "/journey",
     "recipe": {
       "mode": "explorer",
@@ -281,7 +293,7 @@
   {
     "name": "new-testament-decks",
     "group": "Decks",
-    "shows": "Every card in all 27 New Testament decks taken as an Explorer: the testament's first deck award and its three sets",
+    "shows": "Every card in all 27 New Testament decks earned by reading: the testament's first deck award and its three sets",
     "path": "/journey/awards",
     "recipe": {
       "mode": "explorer",

@@ -179,7 +179,7 @@ describe("merge", () => {
   });
 });
 
-describe("Explorer card takes", () => {
+describe("cards earned by reading", () => {
   const TAKE = { idea: "glean", at: 3000, day: "1970-01-01" };
   it("reads older values that have none", () => {
     const old: Record<string, unknown> = { ...GOOD };

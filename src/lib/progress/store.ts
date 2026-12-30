@@ -351,8 +351,8 @@ export function markChapter(
 }
 
 /**
- * Takes an idea's card without its questions: an Explorer card (Rob,
- * 2026-12-12). Answering them later turns it gold; a second take is ignored.
+ * Gives the reader an idea's card for reading every page (Rob, 2026-12-29).
+ * Answering its questions later turns it gold; a second take is ignored.
  */
 export function takeCard(idea: string, at: number = Date.now()) {
   const record: TakeRecord = { idea, at, day: localDay(at) };

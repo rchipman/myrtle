@@ -78,8 +78,8 @@ export const instant = false;
  * page, a page for each paragraph of the body and of "More to know", each with
  * its picture (content/art/ideas.json, else the idea's illustrated tiles, else
  * none), all its verses together, the invitation to read the chapter, a page
- * of its sources (the order in lib/idea-deck.ts), then the idea's questions and
- * the card to collect. X or Escape goes back to the book.
+ * of its sources (the order in lib/idea-deck.ts), then the idea's card and
+ * the questions that level it up. X or Escape goes back to the book.
  */
 export default async function Page({
   params,

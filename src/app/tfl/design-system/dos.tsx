@@ -64,10 +64,10 @@ function pairs(): Pair[] {
     },
     {
       rule: "Gold has three jobs and no others",
-      do: <Button>Take the card</Button>,
+      do: <Button>Level up your card</Button>,
       dont: (
         <Button className="border-gilt bg-gilt text-ink hover:bg-gilt">
-          Take the card
+          Level up your card
         </Button>
       ),
     },

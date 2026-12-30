@@ -90,7 +90,7 @@ describe("buildRecipe", () => {
     ).toBe(true);
   });
 
-  it("reads ideas, collects cards by answering and takes Explorer cards", () => {
+  it("reads ideas, collects cards by answering and by reading alone", () => {
     const s = buildRecipe(
       {
         ideas: { genesis: 2 },

@@ -413,7 +413,7 @@ function Hub({
         <Collections j={j} faces={faces} backs={cardBacks} paths={paths} />
         {j.cards.length === 0 && (
           <p className="mt-4 px-4 text-center font-ui text-sm text-ink-muted">
-            Answer the questions at the end of a key idea to collect its card.
+            Read every page of a key idea to collect its card.
           </p>
         )}
       </section>
@@ -751,7 +751,7 @@ function Cards({
       <RuledHeading id="cards">Cards</RuledHeading>
       <p className="mt-6 max-w-2xl font-ui">
         {n === 0
-          ? "Answer the questions at the end of a key idea to collect its card."
+          ? "Read every page of a key idea to collect its card."
           : n === 1
             ? "You've collected your first card."
             : `You've collected ${n} cards.`}{" "}

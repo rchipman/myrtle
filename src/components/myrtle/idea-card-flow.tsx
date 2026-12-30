@@ -12,12 +12,18 @@ import {
   type ReactNode,
 } from "react";
 import { CollectibleCard } from "@/components/progress/collectible-card";
+import { CARD_TURN_MS } from "@/components/progress/deck-card";
+import { cardMomentKey } from "@/components/progress/moments";
 import { Nudge, type QuizView } from "@/components/progress/quiz";
 import { QuestionVoicesProvider } from "@/components/progress/question-voices";
 import { ReadTracker } from "@/components/progress/reading";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import { useProgress } from "@/lib/progress/hooks";
-import { readerMode } from "@/lib/progress/rules";
+import {
+  collectedCards,
+  latestAnswers,
+  questionKey,
+} from "@/lib/progress/rules";
 import { cn } from "@/lib/cn";
 import { markSeen, recordQuizAnswer, takeCard } from "@/lib/progress/store";
 import { unreadPages, type DeckPlace } from "@/lib/idea-deck";
@@ -54,6 +60,7 @@ type Answer = {
 };
 
 const LETTERS = "ABCDE";
+const BLANK: Answer = { picked: null, tried: [], solved: false, line: 0 };
 
 /**
  * A key idea read as one card, a page at a time, in the manner of Deepstash.
@@ -67,10 +74,11 @@ const LETTERS = "ABCDE";
  * a miss gives a nudge, and offers to go back to the page that explains it,
  * then to try again, and never shows the answer; read aloud from the foot bar
  * where they are voiced (questions-read-aloud). Each right answer unfurls leaves on a myrtle
- * sprig; when all are right the card is collected and the sprig flowers.
- * An Explorer may take the card instead, after the last page or at any
- * question (Rob, 2026-12-12): an Explorer card, its diamond open until the
- * questions are answered.
+ * sprig, which flowers when all are right.
+ * The card comes before the questions: once every page is read it is the
+ * reader's, whatever their mode, with nothing to tap (Rob, 2026-12-29:
+ * "don't ask just give it them"). It turns over on a page of its own, its
+ * diamond open until the questions, offered there, are answered right.
  */
 export function IdeaCardFlow({
   idea,
@@ -127,19 +135,26 @@ export function IdeaCardFlow({
   const questions = quiz?.questions ?? [];
   const P = pages.length;
   const Q = questions.length;
-  const DONE = P + 1 + Q;
+  // After the pages: the card (when there is one to earn), the questions, the
+  // end.
+  const hasCard = !!face && Q > 0;
+  const CARD = hasCard ? P + 1 : null;
+  const ASK = hasCard ? P + 2 : P + 1;
+  const DONE = ASK + Q;
   const [step, setStep] = useState(0);
   const [dir, setDir] = useState<"up" | "down">("up");
   // A footnote turned to the Sources page: the rows to show there (a run
   // of cites, 7-12, shows all of them).
   const [row, setRow] = useState<string[] | null>(null);
   const [answers, setAnswers] = useState<Answer[]>(() =>
-    questions.map(() => ({ picked: null, tried: [], solved: false, line: 0 })),
+    questions.map(() => BLANK),
   );
   // Sent back to a page from a question: the question to come back to.
   const [returnTo, setReturnTo] = useState<number | null>(null);
-  // Taken here as an Explorer card, without the questions.
-  const [taken, setTaken] = useState(false);
+  // The card page was reached with the card just earned: it turns over there.
+  const [turning, setTurning] = useState(false);
+  // Its last question was answered right in this sitting.
+  const [leveled, setLeveled] = useState(false);
   const progress = useProgress();
   const scroller = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -147,7 +162,8 @@ export function IdeaCardFlow({
 
   const solved = answers.filter((a) => a.solved).length;
   const isPage = step <= P;
-  const qi = step - P - 1;
+  const onCard = step === CARD;
+  const qi = step - ASK;
   const done = step === DONE;
 
   // Each page of reading gets its read mark, as a Path stop's slides do
@@ -205,10 +221,12 @@ export function IdeaCardFlow({
   const answer = (q: number, choice: number, line: number) => {
     const question = questions[q];
     const ok = choice === question.answer;
-    // The last right answer collects the card: this page celebrates it, so
+    // The last right answer levels the card up: the end celebrates it, so
     // the moments toast need not (it would also cover the controls).
-    if (ok && face && answers.every((a, i) => i === q || a.solved))
-      markSeen([`card:${idea}`]);
+    if (ok && hasCard && answers.every((a, i) => i === q || a.solved)) {
+      markSeen([cardMomentKey(idea)]);
+      if (card?.explorer) setLeveled(true);
+    }
     recordQuizAnswer({
       quiz: quiz!.id,
       q: question.id,
@@ -236,71 +254,106 @@ export function IdeaCardFlow({
       all.map((a, i) => (i === q ? { ...a, picked: null } : a)),
     );
 
-  // An Explorer can take the card without the questions, unless it is
-  // already theirs (taken before, or every question answered right).
-  const had = (() => {
-    if (!progress || !face || !quiz) return true;
-    if (progress.takes.some((t) => t.idea === idea)) return true;
-    const right = new Map<string, boolean>();
-    for (const a of progress.answers)
-      if (a.quiz === quiz.id) right.set(a.q, a.correct);
-    return questions.every((q) => right.get(q.id));
-  })();
-  const canTake =
-    !taken &&
-    !had &&
-    Q > 0 &&
-    !!progress &&
-    readerMode(progress) === "explorer";
-  // The card waits for every page before the one shown to be read: the way
-  // into the questions and Take the card show only then (Rob, 2026-12-25:
-  // "same for the card on an idea deck"). Moving on from the last page reads
-  // it. A card already had asks nothing.
+  // The card as the reader holds it: earned by reading (`explorer`), or with
+  // every question answered.
+  const card =
+    progress && quiz && hasCard
+      ? collectedCards(progress, {
+          books: [
+            {
+              id: book,
+              title: bookTitle,
+              ideas: [idea],
+              questions: [],
+              cards: [
+                {
+                  idea,
+                  quiz: quiz.id,
+                  questions: quiz.questions.map((q) => q.id),
+                },
+              ],
+            },
+          ],
+        })[0]
+      : undefined;
+  const latest = progress && latestAnswers(progress.answers);
+  /** Which questions stand answered right, from any sitting. */
+  const right = questions.map(
+    (q) => !!latest?.get(questionKey(quiz!.id, q.id))?.correct,
+  );
+  // The card waits for every page before the one shown to be read, and the
+  // questions wait with it (Rob, 2026-12-25: "same for the card on an idea
+  // deck"). Moving on from the last page reads it. A card already had asks
+  // nothing.
   const unread = seen ? unreadPages(pages, seen) : [];
-  // `had` is also true with no card or before progress loads, so this is the
-  // one that says a card is there and still to be earned.
-  const toEarn = !!face && Q > 0 && !!progress && !had;
+  const toEarn = hasCard && !!progress && !card;
   const pagesLeft = toEarn ? unread.filter((n) => !(isPage && n === step)) : [];
   const readFirst = pagesLeft[0];
-  const mayTake = canTake && !readFirst;
+  // Every page read, now or before cards came this way: it is theirs. Until
+  // its own page shows it, its toast waits (heldDeck, moments.ts).
+  const earned = toEarn && !!seen && unread.length === 0;
+  useEffect(() => {
+    if (earned) takeCard(idea);
+  }, [earned, idea]);
+  const unshown = !!card && !!seen && !(cardMomentKey(idea) in seen);
   // The bar at the top fills a page once it is read, not for being passed, so
-  // one skipped shows as a gap, as on a Path stop. Only while the card is
-  // still to be earned; otherwise it fills up to the page shown.
+  // one skipped shows as a gap, as on a Path stop. Only until the card is
+  // earned and shown; after that it fills up to the page on screen.
   const filled = (i: number) =>
     i === 0
       ? step > 0
       : i <= P
         ? !!seen?.[pageKey(i)]
-        : !!answers[i - P - 1]?.solved;
+        : !!answers[i - ASK]?.solved;
   /** Leaving the last page forward: it counts as read. */
   const leaveLast = () => {
     if (isPage && step === P && P > 0) markSeen([pageKey(P)]);
   };
-  const take = () => {
+  /** On from the last page: to the card, or straight to the questions. */
+  const toCard = () => {
     leaveLast();
-    takeCard(idea);
-    // this page celebrates it, as with the last right answer
-    markSeen([`card:${idea}`]);
-    setTaken(true);
-    go(DONE);
+    setTurning(toEarn || unshown);
+    go(P + 1);
   };
-  // Beside the way forward on wider screens; on a phone it sits on its own
-  // line under it, so neither wraps (inline-sources-phone-fixes, Rob's pick).
-  const withTake = (forward: ReactNode) => (
-    <div className="ml-auto flex min-w-0 flex-col-reverse items-end gap-1 sm:flex-row sm:items-center">
-      <button
-        type="button"
-        onClick={take}
-        className={`${buttonClass("quiet")} whitespace-nowrap`}
-      >
-        Take the card
-      </button>
-      {forward}
-    </div>
+  /** Into the questions, at the first not yet answered right. */
+  const levelUp = () => {
+    const known = answers.map((a, i) => a.solved || right[i]);
+    setAnswers((all) =>
+      all.map((a, i) =>
+        known[i] && !a.solved
+          ? { ...BLANK, picked: questions[i].answer, solved: true }
+          : a,
+      ),
+    );
+    go(ASK + Math.max(0, known.indexOf(false)));
+  };
+  const askAgain = () => {
+    setAnswers(questions.map(() => BLANK));
+    go(ASK);
+  };
+  /** Where the idea leads: the next one, or back to the book. */
+  const to = next ?? finish;
+  const onward = (variant: ButtonVariant, className?: string) => (
+    <Link
+      href={to.href}
+      rel={next ? "next" : undefined}
+      className={cn(buttonClass(variant), "min-w-0 max-w-full", className)}
+    >
+      <span className="truncate">
+        {next ? (
+          <>
+            <span className="max-sm:sr-only">Next: </span>
+            {next.title}
+          </>
+        ) : (
+          finish.title
+        )}
+      </span>
+      <ArrowRight aria-hidden className="size-4 shrink-0" />
+    </Link>
   );
-
   const review = (q: number, page: number) => {
-    setReturnTo(P + 1 + q);
+    setReturnTo(ASK + q);
     retry(q);
     go(page);
   };
@@ -313,13 +366,21 @@ export function IdeaCardFlow({
   let onBack: (() => void) | null = null;
   const look: ButtonVariant =
     isPage && pages[step - 1]?.invites ? "secondary" : "primary";
-  const primary = (label: ReactNode, onClick: () => void) => {
+  const primary = (
+    label: ReactNode,
+    onClick: () => void,
+    className?: string,
+  ) => {
     onForward = onClick;
     return (
       <button
         type="button"
         onClick={onClick}
-        className={`${buttonClass(look)} ml-auto whitespace-nowrap`}
+        className={cn(
+          buttonClass(look),
+          "ml-auto whitespace-nowrap",
+          className,
+        )}
       >
         {label}
         <ArrowRight aria-hidden className="size-4" />
@@ -386,48 +447,65 @@ export function IdeaCardFlow({
             </button>
           </div>
         ) : (
-          primary("Check your understanding", () => {
-            leaveLast();
-            go(P + 1);
-          })
+          primary("Next", toCard)
         )
       ) : (
         primary("Finish", () => go(DONE))
       );
-    if (step === P && mayTake && face) forward = withTake(forward);
+  } else if (onCard) {
+    back = quiet("Previous page", () => go(P));
+    // On a phone the filled one has a line to itself, over Back and the quiet
+    // one (inline-sources-phone-fixes).
+    const row = "max-sm:order-first max-sm:w-full";
+    const left = right.filter((ok) => !ok).length;
+    if (card && !card.explorer) {
+      onForward = () => router.push(to.href);
+      forward = (
+        <>
+          <button
+            type="button"
+            onClick={askAgain}
+            className={`${buttonClass("quiet")} ml-auto whitespace-nowrap`}
+          >
+            Answer its questions again
+          </button>
+          {onward("primary", row)}
+        </>
+      );
+    } else
+      forward = (
+        <>
+          {onward("quiet", "ml-auto max-sm:flex-1 max-sm:justify-end")}
+          {primary(
+            `Level up your card: ${
+              left < Q
+                ? `${left} ${left === 1 ? "question" : "questions"} left`
+                : Q === 1
+                  ? "answer its question"
+                  : `answer its ${Q} questions`
+            }`,
+            levelUp,
+            cn(row, "sm:ml-0"),
+          )}
+        </>
+      );
   } else if (!done) {
-    back = quiet(qi === 0 ? "Back to the pages" : "Previous question", () =>
-      go(step - 1),
+    back = quiet(
+      qi > 0
+        ? "Previous question"
+        : hasCard
+          ? "Back to the card"
+          : "Back to the pages",
+      () => go(step - 1),
     );
     if (answers[qi]?.solved)
       forward = primary(
-        qi < Q - 1 ? "Next question" : face ? "Collect your card" : "Finish",
+        qi < Q - 1 ? "Next question" : hasCard ? "See your card" : "Finish",
         () => go(step + 1),
       );
-    // the card is still to be won here: an Explorer may simply take it
-    if (mayTake && face && solved < Q) forward = withTake(forward);
   } else {
-    const to = next ?? finish;
     onForward = () => router.push(to.href);
-    forward = (
-      <Link
-        href={to.href}
-        rel={next ? "next" : undefined}
-        className={`${buttonClass()} ml-auto min-w-0`}
-      >
-        <span className="truncate">
-          {next ? (
-            <>
-              <span className="max-sm:hidden">Next: </span>
-              {next.title}
-            </>
-          ) : (
-            finish.title
-          )}
-        </span>
-        <ArrowRight aria-hidden className="size-4 shrink-0" />
-      </Link>
-    );
+    forward = <div className="ml-auto flex min-w-0">{onward("primary")}</div>;
     back = (
       <Link href={`/read/${book}#stories`} className={buttonClass("quiet")}>
         <ArrowLeft aria-hidden className="size-4" />
@@ -440,6 +518,17 @@ export function IdeaCardFlow({
   let content: ReactNode;
   if (step === 0) content = opening;
   else if (isPage) content = pages[step - 1].content;
+  else if (onCard)
+    content = (
+      <CardPage
+        idea={idea}
+        face={face!}
+        answered={!!card && !card.explorer}
+        total={Q}
+        turning={turning}
+        readMore={readMore}
+      />
+    );
   else if (!done)
     content = (
       <QuestionPage
@@ -460,7 +549,7 @@ export function IdeaCardFlow({
         face={face}
         solved={solved}
         total={Q}
-        taken={taken && solved < Q}
+        leveled={leveled}
         readMore={readMore}
       />
     );
@@ -470,9 +559,11 @@ export function IdeaCardFlow({
     ? step === 0
       ? "Opening"
       : `Page ${step} of ${P}`
-    : done
-      ? "Done"
-      : `Question ${qi + 1} of ${Q}`;
+    : onCard
+      ? "Your card"
+      : done
+        ? "Done"
+        : `Question ${qi + 1} of ${Q}`;
   // A phone's top bar keeps its room for the title: the progress dashes
   // already show where the reader is, so the words are for screen readers.
   const label = <span className="max-sm:sr-only">{where}</span>;
@@ -489,28 +580,28 @@ export function IdeaCardFlow({
         at: step,
         label: "Through the idea",
         shortFrom: P + 1,
-        read: toEarn ? filled : undefined,
+        read: toEarn || unshown ? filled : undefined,
       }}
       backdrop={bg}
       onForward={onForward}
       onBack={onBack}
       scroller={scroller}
       footer={
-        <>
+        <div className="flex w-full min-w-0 items-center gap-2 max-sm:flex-wrap">
           {back}
           {quiz && voices && readQuestions && (
             <QuestionPlayer
               root={page}
               label={overline}
               ask={
-                !isPage && !done
+                qi >= 0 && !done
                   ? voices.asked[`${quiz.id}/${questions[qi].id}`]?.ask
                   : undefined
               }
             />
           )}
           {forward}
-        </>
+        </div>
       }
     >
       <ReadTracker idea={idea} book={book}>
@@ -683,18 +774,70 @@ function QuestionPage({
   );
 }
 
+/** The card, theirs for reading every page: its back, then turned over. */
+function CardPage({
+  idea,
+  face,
+  answered,
+  total,
+  turning,
+  readMore,
+}: {
+  idea: string;
+  face: CardFaceDisplay;
+  /** Every question answered right already, so there is no level to climb. */
+  answered: boolean;
+  total: number;
+  /** Just earned: it turns over here, the once. */
+  turning: boolean;
+  readMore: string;
+}) {
+  // This page is the card's celebration, so no toast follows; a deck's new
+  // level waits until it has turned.
+  useEffect(() => {
+    const shown = () => markSeen([cardMomentKey(idea)]);
+    const t = window.setTimeout(shown, turning ? CARD_TURN_MS : 0);
+    return () => {
+      window.clearTimeout(t);
+      shown();
+    };
+  }, [idea, turning]);
+  return (
+    <EndPage
+      kicker="Card collected"
+      line={answered ? allRight(total) : "You earned it by reading every page."}
+      readMore={readMore}
+    >
+      <CollectibleCard
+        face={face}
+        collected
+        explorer={!answered}
+        captioned={false}
+        turnsUp={turning}
+        heading="h3"
+        width={300}
+        link={false}
+        className="mt-5 text-left"
+      />
+    </EndPage>
+  );
+}
+
+const allRight = (total: number) =>
+  total === 1 ? "You got the question right." : `All ${total} questions right.`;
+
 function DonePage({
   face,
   solved,
   total,
-  taken,
+  leveled,
   readMore,
 }: {
   face?: CardFaceDisplay;
   solved: number;
   total: number;
-  /** Taken as an Explorer card, without every question. */
-  taken?: boolean;
+  /** The last question just raised the card. */
+  leveled: boolean;
   readMore: string;
 }) {
   // The flower opens a moment after the page arrives.
@@ -704,35 +847,56 @@ function DonePage({
     return () => window.clearTimeout(t);
   }, []);
   return (
-    <div className="mx-auto flex max-w-[36rem] flex-col items-center pt-4 text-center">
-      <GrowingSprig
-        grown={total ? solved / total : 1}
-        bloom={bloom}
-        size={112}
-      />
-      <p className="mt-3 type-kicker text-ink">
-        {taken ? "Explorer card" : face ? "Card collected" : "Idea finished"}
-      </p>
-      <p className="mt-1 font-reading text-[1.375rem] leading-snug text-ink">
-        {taken
-          ? "The card is yours. Answer its questions anytime to turn its diamond gold."
-          : face
-            ? total === 1
-              ? "You got the question right."
-              : `All ${total} questions right.`
-            : "You've read every page."}
-      </p>
+    <EndPage
+      above={
+        <GrowingSprig
+          grown={total ? solved / total : 1}
+          bloom={bloom}
+          size={112}
+        />
+      }
+      kicker={
+        leveled ? "Card leveled up" : face ? "Card collected" : "Idea finished"
+      }
+      line={total ? allRight(total) : "You've read every page."}
+      readMore={readMore}
+    >
       {face && (
         <CollectibleCard
           face={face}
           collected
-          explorer={taken}
           heading="h3"
           width={300}
           link={false}
           className="mt-5 text-left"
         />
       )}
+    </EndPage>
+  );
+}
+
+/** What the card's page and the last page share. */
+function EndPage({
+  above,
+  kicker,
+  line,
+  readMore,
+  children,
+}: {
+  above?: ReactNode;
+  kicker: string;
+  line: string;
+  readMore: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="mx-auto flex max-w-[36rem] flex-col items-center pt-4 text-center">
+      {above}
+      <p className={cn("type-kicker text-ink", above && "mt-3")}>{kicker}</p>
+      <p className="mt-1 font-reading text-[1.375rem] leading-snug text-ink text-balance">
+        {line}
+      </p>
+      {children}
       <Link
         href={readMore}
         className="mt-3 inline-flex min-h-11 items-center gap-1.5 type-ui-label text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"

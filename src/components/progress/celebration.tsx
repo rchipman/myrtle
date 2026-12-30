@@ -33,7 +33,7 @@ import { NAME_MAX, setName, useReaderName } from "@/lib/prefs";
 import { CARD } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { Segmented } from "@/components/myrtle/segmented";
-import { nextMoment, type Moment } from "./moments";
+import { cardMomentKey, heldDeck, nextMoment, type Moment } from "./moments";
 import { nextLift } from "./lifts";
 import { CloseButton } from "@/components/myrtle/close-button";
 
@@ -61,8 +61,12 @@ export function Celebrations({ data: given }: { data?: JourneyData }) {
   const data = useJourneyData(given);
   const j = useJourney(data);
   const name = useReaderName();
+  const pathname = usePathname() ?? "";
+  const deck = j ? heldDeck(pathname, j.cards) : undefined;
+  // a deck's new level waits only for the card's page to show the card
+  const unshown = !!deck && !(cardMomentKey(deck) in j!.progress.seen);
   const moment =
-    j && data
+    j && data && !deck
       ? nextMoment(j, j.progress.seen, data, {
           saved: progressIsSaved(),
           name,
@@ -70,7 +74,8 @@ export function Celebrations({ data: given }: { data?: JourneyData }) {
       : null;
   const era = useHereEra(data?.bookEras);
   // the big celebrations come first, one at a time, where they are earned
-  const lift = j && data ? nextLift(j, data, j.progress.seen) : null;
+  const lift =
+    j && data && !unshown ? nextLift(j, data, j.progress.seen) : null;
   if (lift && j && data)
     return <AwardLift key={lift.keys.join()} lift={lift} j={j} data={data} />;
   return (

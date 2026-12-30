@@ -44,7 +44,7 @@ export function DeckCelebration({
   tilt = -2,
 }: {
   back: CardBackView;
-  /** Every card in the deck, in order; `explorer` when taken without its questions. */
+  /** Every card in the deck, in order; `explorer` when earned by reading alone. */
   cards: { face: CardFaceDisplay; explorer?: boolean }[];
   won: BookWon;
   caption: { title: string; line: string };

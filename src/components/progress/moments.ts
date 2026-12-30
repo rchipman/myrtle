@@ -94,6 +94,21 @@ export function countWord(n: number): string {
  */
 export const cardMomentKey = (idea: string) => `card:${idea}`;
 
+/**
+ * The idea whose deck this page is, when the reader holds its card. The deck
+ * ends on a page that shows the card and offers its questions, so no toast
+ * comes up there (it would cover those buttons on a phone); it waits for the
+ * next page. The card's own toast is marked seen once that page shows it, so
+ * only a reader who leaves before then gets it.
+ */
+export function heldDeck(
+  pathname: string,
+  cards: { idea: string }[],
+): string | undefined {
+  const idea = /^\/read\/[^/]+\/open\/([^/]+)/.exec(pathname)?.[1];
+  return cards.find((c) => c.idea === idea)?.idea;
+}
+
 /** Why a milestone review opened: "You've reached Ur", "Ten cards collected", "Every card in Ruth". */
 export function milestoneReason(
   m: { kind: string; of: string },

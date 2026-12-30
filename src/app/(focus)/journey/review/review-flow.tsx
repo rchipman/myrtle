@@ -466,7 +466,7 @@ export function MilestoneReview({
         A review draws on the cards you&apos;ve collected, so it opens once you
         have {MIN_CARDS_FOR_REVIEW}.{" "}
         {j.collectedCount === 0
-          ? "You collect a card by answering the questions at the end of its key idea."
+          ? "You collect a card by reading every page of its key idea."
           : j.collectedCount === 1
             ? "You have your first already."
             : `You have ${j.collectedCount} already.`}

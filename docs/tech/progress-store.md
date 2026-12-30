@@ -43,7 +43,7 @@ The lists are:
 - `marks`: highlighted or noted verse runs, keyed by book and verse, so they
   show in both translations.
 - `echoes`: a saved link between two passages, with an optional note.
-- `takes`: an Explorer card taken without its questions.
+- `takes`: a card earned by reading every page of its idea, its questions still to answer.
 - `uses`: seconds a day spent listening or watching on each device (`dev`,
   from `myrtle-device`), summed when counted and capped at a day; and the
   first opening of each glossary entry and Atlas place.

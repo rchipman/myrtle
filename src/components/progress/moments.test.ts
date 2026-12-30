@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   cardMomentKey,
   countWord,
+  heldDeck,
   milestoneReason,
   nextMoment,
   openedBy,
@@ -26,6 +27,18 @@ const data: MomentData = {
   cardTitles: { a: "The first card", b: "The kinsman-redeemer" },
 };
 const at = (index: number) => ({ index });
+
+describe("heldDeck", () => {
+  const held = [{ idea: "a" }];
+  it("is the deck's idea when its card is held, so toasts wait", () => {
+    expect(heldDeck("/read/ruth/open/a", held)).toBe("a");
+  });
+  it("is nothing elsewhere, or for a card not held", () => {
+    expect(heldDeck("/read/ruth/a", held)).toBeUndefined();
+    expect(heldDeck("/journey", held)).toBeUndefined();
+    expect(heldDeck("/read/ruth/open/b", held)).toBeUndefined();
+  });
+});
 
 describe("milestoneReason", () => {
   it("says why the review opened", () => {

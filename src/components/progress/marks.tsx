@@ -22,13 +22,13 @@ export type CoverBook = {
 
 /**
  * A collected card's corner mark (Rob, 2026-12-12): a gold diamond once its
- * questions are all answered right, an open one for an Explorer card taken
- * without them. Answering later fills it in.
+ * questions are all answered right, an open one while it is only earned by
+ * reading (Rob, 2026-12-29). Answering later fills it in.
  */
 export function CardMark({ scholar }: { scholar: boolean }) {
   return (
     <svg
-      aria-label={scholar ? "Answered" : "Explorer card"}
+      aria-label={scholar ? "Answered" : "Earned by reading"}
       className="absolute top-1.5 right-1.5 drop-shadow-[0_0_1px_rgba(40,30,10,.5)]"
       width={12}
       height={12}

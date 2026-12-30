@@ -692,7 +692,7 @@ export type CollectedCard = {
   idea: string;
   book: string;
   at: number;
-  /** Taken by an Explorer without its questions, and not all answered since. */
+  /** Earned by reading, its questions not all answered right since. */
   explorer?: true;
 };
 
@@ -703,8 +703,8 @@ export const allCards = (catalog: Catalog) =>
 
 /**
  * Collected cards in the order they were collected: a card whose every
- * question has a right latest answer, never taken away once held, or one an
- * Explorer took without its questions (an Explorer card, until they are all
+ * question has a right latest answer, never taken away once held, or one
+ * earned by reading every page (the open diamond, until its questions are all
  * answered right).
  */
 export function collectedCards(
@@ -743,7 +743,7 @@ export function collectedCards(
   return [...got.values()].sort((a, b) => a.at - b.at);
 }
 
-/** Only the cards collected by answering every question (Scholar's cards). */
+/** Only the cards collected by answering every question (the gold diamond). */
 export const answeredCards = (state: ProgressState, catalog: Catalog) =>
   collectedCards(state, catalog).filter((c) => !c.explorer);
 

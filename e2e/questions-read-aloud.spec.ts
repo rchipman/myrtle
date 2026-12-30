@@ -120,7 +120,7 @@ for (const width of [1280, 390]) {
     test.setTimeout(120_000);
     await page.setViewportSize({ width, height: 844 });
     await listen(page);
-    // the card taken before, so the deck asks for no page to be read first
+    // the card held already, so the deck asks for no page to be read first
     await page.addInitScript(() =>
       localStorage.setItem(
         "myrtle-progress-2",
@@ -138,7 +138,9 @@ for (const width of [1280, 390]) {
     for (let i = 0; i < 20; i++) {
       if (await page.locator("[data-prompt]:visible").count()) break;
       await page
-        .getByRole("button", { name: /^(Start reading|Next|Check your)/ })
+        .getByRole("button", {
+          name: /^(Start reading|Next$|Level up your card)/,
+        })
         .first()
         .click();
       await page.waitForTimeout(400);

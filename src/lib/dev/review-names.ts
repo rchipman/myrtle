@@ -43,6 +43,8 @@ export function pageName(path = "/") {
   if (m) return `${bookName(m[1])} ${m[2]}`;
   m = p.match(/^\/(?:read|bible)\/([a-z0-9-]+)$/);
   if (m) return bookName(m[1]);
+  m = p.match(/^\/read\/([a-z0-9-]+)\/open\/[a-z0-9-]+$/);
+  if (m) return `a ${bookName(m[1])} key idea`;
   // a Path stop by its id: /path/ruth-chooses → the Ruth chooses stop
   m = p.match(/^\/path\/([a-z0-9-]+)$/);
   if (m) {

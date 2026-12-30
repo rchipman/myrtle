@@ -78,7 +78,7 @@ export type Recipe = {
    * book. Keep them off the books `cards` collects, or those answers move them on.
    */
   misses?: Record<string, Amount>;
-  /** Cards taken as an Explorer without their questions, by book.
+  /** Cards earned by reading, their questions unanswered, by book.
    * "old-testament" or "new-testament" is each of its books. */
   takes?: Record<string, Amount>;
   /** Chapter quizzes taken, from chapter 1, by book: every question

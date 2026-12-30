@@ -788,12 +788,12 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
     },
     {
       id: "explorer-cards",
-      title: "Explorer cards: take a key idea's card without the questions",
-      done: "In Explorer mode a reader may skip a key idea's questions and still take its card, an Explorer card with an open diamond in its corner; answering the questions later turns the diamond gold. A full deck with even one Explorer card wears the open diamond on its bar; every card answered makes it gold. Scholar mode still asks every question. Asked by Rob 2026-12-12; mocked at /tfl/ideas/journey-rethink.",
+      title: "A key idea's card is earned by reading it",
+      done: "Reading every page of a key idea gives its card, in every mode, with an open diamond in its corner; answering its questions turns the diamond gold. A full deck with even one card earned by reading alone wears the open diamond on its bar until its questions raise it. Asked by Rob 2026-12-12 as an Explorer's choice; given to every reader 2026-12-29 (idea-deck-end-buttons).",
       n: 1,
       of: 1,
       detail:
-        "Built 2026-12-12: \"Take the card\" at the end of a key idea's pages and beside its questions, in Explorer mode only; the card shows its open diamond until every question is answered. A Scholar's path still counts only answered cards. Draft",
+        "Built 2026-12-12 for Explorers; since 2026-12-30 the card turns over by itself after the last page, with Level up your card into its questions. A Scholar's path still counts only answered cards. Draft",
     },
     {
       id: "worlds",

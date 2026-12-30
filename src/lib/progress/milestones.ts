@@ -47,7 +47,7 @@ export function asOf(state: ProgressState, t: number): ProgressState {
     reads: state.reads.filter((r) => r.at <= t),
     answers: state.answers.filter((a) => a.at <= t),
     milestones: state.milestones.filter((m) => m.at <= t),
-    // Explorer cards count as collected; leaving them in let a deck taken
+    // Cards earned by reading count as collected; leaving them in let a deck taken
     // whole stay open at every earlier moment (endless recursion below).
     takes: state.takes.filter((x) => x.at <= t),
   };
@@ -180,7 +180,7 @@ export type CardStanding = {
   idea: string;
   book: string;
   collectedAt: number;
-  /** An Explorer card: taken without its questions, not all answered since. */
+  /** Earned by reading, its questions not all answered right since. */
   explorer?: true;
   /** 0–MAX_STRENGTH: milestone reviews that showed this card without a miss. */
   strength: number;

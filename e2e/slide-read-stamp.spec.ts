@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { chooseMode } from "./choose-mode";
 
@@ -222,22 +223,31 @@ test("questions left unanswered earn no stamp, scholar, 1280", async ({
 /**
  * A key idea's card waits for its pages the same way
  * (idea-card-needs-every-card-read, Rob: "same for the card on an idea
- * deck"): paged through at speed, the last page offers no Take the card and
- * no questions, only the count and a way back to the first page not read;
- * read, both are there.
+ * deck"): paged through at speed, the last page leads to no card, only
+ * the count and a way back to the first page not read. Read, Next turns the
+ * card over with nothing to tap (idea-deck-end-buttons, Rob: "don't ask just
+ * give it them"), whatever the mode, and its questions are offered there.
  */
 const IDEA = "/read/ruth/open/boaz-notices";
 const forward = (page: Page) =>
   page.getByRole("button", {
-    name: /^(Start reading|Next|Check your understanding)/,
+    name: /^(Start reading|Next)$/,
   });
+
+const levelUp = (page: Page) =>
+  page.getByRole("button", { name: /^Level up your card: / });
+const takes = (page: Page): Promise<string[]> =>
+  page.evaluate(() =>
+    (
+      JSON.parse(localStorage.getItem("myrtle-progress-2") ?? "{}").takes ?? []
+    ).map((t: { idea: string }) => t.idea),
+  );
 
 async function pageThrough(page: Page, dwell: number) {
   for (let guard = 0; guard < 20; guard++) {
     if (await page.locator("[data-pages-left]").count()) return;
     const go = forward(page).first();
     if (!(await go.count())) return;
-    if (/Check your understanding/.test((await go.textContent()) ?? "")) return;
     if (dwell) {
       await page.clock.runFor(500);
       await page.waitForTimeout(100);
@@ -281,44 +291,112 @@ for (const mode of ["explorer", "scholar"] as const) {
     // the one filled button is back to the first page not read
     await back.click({ force: true });
     await expect(page.getByText(/^Page 1 of \d+$/).first()).toBeAttached();
-    await expect(
-      page.getByRole("button", { name: "Take the card" }),
-    ).toHaveCount(0);
-    await expect(
-      page.getByRole("button", { name: /Check your understanding/ }),
-    ).toHaveCount(0);
+    await expect(levelUp(page)).toHaveCount(0);
+    expect(await takes(page)).toEqual([]);
   });
+}
 
-  test(`an idea read page by page offers its card, ${mode}, 1280`, async ({
+for (const mode of ["explorer", "scholar", null] as const) {
+  test(`an idea read page by page gives its card, once, ${mode ?? "no mode"}`, async ({
     page,
   }) => {
     await page.clock.install();
-    await page.setViewportSize({ width: 1280, height: 900 });
-    await chooseMode(page, mode);
+    await page.setViewportSize(
+      mode === "scholar"
+        ? { width: 390, height: 844 }
+        : { width: 1280, height: 900 },
+    );
+    if (mode) await chooseMode(page, mode);
     await page.goto(IDEA);
     await forward(page).first().waitFor();
     await pageThrough(page, 13_000);
-    await expect(page.locator("[data-pages-left]")).toHaveCount(0);
     await expect(
-      page.getByRole("button", { name: /Check your understanding/ }),
+      page.getByText("You earned it by reading every page."),
     ).toBeVisible();
-    if (mode === "explorer") {
-      await page
-        .getByRole("button", { name: "Take the card" })
-        .click({ force: true });
-      await expect
-        .poll(() =>
-          page.evaluate(() =>
-            JSON.stringify(
-              JSON.parse(localStorage.getItem("myrtle-progress-2") ?? "{}")
-                .takes ?? [],
-            ),
-          ),
-        )
-        .toContain("boaz-notices");
-    }
+    await expect(levelUp(page)).toBeVisible();
+    expect(await takes(page)).toEqual(["boaz-notices"]);
+    await expect(page.getByText(/take the card/i)).toHaveCount(0);
+    // it turns over by itself, and that page is its only celebration
+    await page.clock.runFor(2000);
+    await expect(
+      page.locator(".focus-card").getByLabel("Earned by reading"),
+    ).toHaveCount(1);
+    await expect(page.getByText("Card collected")).toHaveCount(1);
+    // and no toast covers its buttons (a first card brings the saving note)
+    await page.clock.runFor(3000);
+    await expect(page.getByText("Saved in this browser")).toHaveCount(0);
+    // back a page and on again: still the one card
+    await page.keyboard.press("ArrowLeft");
+    await page.clock.runFor(300);
+    await page.keyboard.press("ArrowRight");
+    await page.clock.runFor(300);
+    await expect(levelUp(page)).toBeVisible();
+    expect(await takes(page)).toEqual(["boaz-notices"]);
   });
 }
+
+const quiz = JSON.parse(
+  readFileSync("content/books/ruth/quizzes/boaz-notices-quiz.json", "utf8"),
+) as { questions: { choices: string[]; answer: number }[] };
+
+test("a card left before its page is kept, and its questions raise it later", async ({
+  page,
+}) => {
+  test.setTimeout(90_000);
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await chooseMode(page, "scholar");
+  await page.goto(IDEA);
+  await forward(page).first().waitFor();
+  await pageThrough(page, 13_000);
+  await expect(levelUp(page)).toBeVisible();
+
+  // as saved before cards came for reading: every page read, no card
+  await page.evaluate(() => {
+    const key = "myrtle-progress-2";
+    const saved = JSON.parse(localStorage.getItem(key)!);
+    saved.takes = [];
+    delete saved.seen["card:boaz-notices"];
+    localStorage.setItem(key, JSON.stringify(saved));
+  });
+  await page.reload();
+  await forward(page).first().waitFor();
+  await expect.poll(() => takes(page)).toEqual(["boaz-notices"]);
+  // no toast over the deck; it waits for the next page
+  await page.clock.runFor(3000);
+  const toast = page.getByText("Card collected", { exact: true });
+  await expect(toast).toHaveCount(0);
+  await page.getByRole("link", { name: "Close the idea" }).click();
+  await page.waitForURL((url) => !url.pathname.includes("/open/"));
+  await page.clock.runFor(3000);
+  await expect(toast.first()).toBeVisible();
+
+  // later, from the card: every question right turns its diamond gold
+  await page.goto(IDEA);
+  await forward(page).first().waitFor();
+  await pageThrough(page, 0);
+  const mark = (name: string) =>
+    page.locator(".focus-card").getByLabel(name, { exact: true });
+  await expect(mark("Earned by reading")).toHaveCount(1);
+  await expect(levelUp(page)).toHaveText(/answer its 3 questions$/);
+  await page.clock.runFor(1000);
+  await levelUp(page).click({ force: true });
+  for (const q of quiz.questions) {
+    await page.clock.runFor(500);
+    await page
+      .getByRole("button", { name: q.choices[q.answer] })
+      .first()
+      .click({ force: true });
+    await page.clock.runFor(500);
+    await page
+      .getByRole("button", { name: /^(Next question|See your card)$/ })
+      .click({ force: true });
+  }
+  await page.clock.runFor(1000);
+  await expect(page.getByText("Card leveled up")).toBeVisible();
+  await expect(mark("Answered")).toHaveCount(1);
+  expect(await takes(page)).toEqual(["boaz-notices"]);
+});
 
 /**
  * The bar at the top of a key idea's deck fills a page once it is read, not
