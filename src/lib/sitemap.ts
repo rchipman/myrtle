@@ -69,6 +69,7 @@ const SECTIONS = [
   "/beyond",
   "/roadmap",
   "/support",
+  "/about",
   "/how-we-built-this",
   "/privacy",
   "/terms",

@@ -40,6 +40,33 @@ export const WEBSITE = {
 /** Myrtle as the author and publisher of its own pages. */
 const MYRTLE = { "@type": "Organization", name: "Myrtle", url: SITE_URL };
 
+/**
+ * The About page (seo-about-page): what the page is about is Myrtle itself,
+ * and who made it. Rob is named as the page names him, and nothing more.
+ */
+export function aboutPage(a: {
+  name: string;
+  description: string;
+  path: string;
+  /** the "Last updated" day the page shows, as YYYY-MM-DD */
+  modified: string;
+}) {
+  return jsonLd({
+    "@type": "AboutPage",
+    name: a.name,
+    description: a.description,
+    url: `${SITE_URL}${a.path}`,
+    dateModified: a.modified,
+    inLanguage: "en",
+    isPartOf: WEBSITE,
+    mainEntity: {
+      ...MYRTLE,
+      founder: { "@type": "Person", name: "Rob Chipman" },
+    },
+    publisher: MYRTLE,
+  });
+}
+
 /** A written page (a key idea, a deep dive) as a schema.org Article. */
 export function article(a: {
   headline: string;

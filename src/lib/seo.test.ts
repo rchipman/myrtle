@@ -1,5 +1,6 @@
 import { describe as group, expect, it } from "vitest";
 import {
+  aboutPage,
   article,
   bookDescription,
   bookTitle,
@@ -25,6 +26,28 @@ group("jsonLd", () => {
     expect(p.type).toBe("application/ld+json");
     expect(p.dangerouslySetInnerHTML.__html).not.toContain("<");
     expect(parse(p).name).toBe("</script><b>");
+  });
+});
+
+group("aboutPage", () => {
+  it("is about Myrtle and names Rob, and only his name", () => {
+    const a = parse(
+      aboutPage({
+        name: "About Myrtle",
+        description: "D",
+        path: "/about",
+        modified: "2026-12-30",
+      }),
+    );
+    expect(a["@type"]).toBe("AboutPage");
+    expect(new URL(a.url).pathname).toBe("/about");
+    expect(a.dateModified).toBe("2026-12-30");
+    expect(a.mainEntity["@type"]).toBe("Organization");
+    expect(a.mainEntity.name).toBe("Myrtle");
+    expect(a.mainEntity.founder).toEqual({
+      "@type": "Person",
+      name: "Rob Chipman",
+    });
   });
 });
 

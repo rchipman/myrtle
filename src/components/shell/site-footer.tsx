@@ -11,14 +11,15 @@ import { SignInOnly } from "@/components/account/sign-in-only";
  * Two rows, in order of use to a reader (Rob, 2026-12-14: "some are more
  * important than others, two rows?", then "rethink the footer order based on
  * importance to the reader"). First what helps while reading or checking:
- * the Glossary, where facts come from, how to report a mistake, how Myrtle is
- * made, and keeping it free. Below, quieter: what is coming, the credits
+ * the Glossary, where facts come from, how to report a mistake, who makes
+ * Myrtle (About), how it is made, and keeping it free. Below, quieter: what is coming, the credits
  * pages for sounds and pictures, and the legal pages.
  */
 const MAIN = [
   { href: "/glossary", label: "Glossary" },
   { href: "/sources", label: "Our sources" },
   { href: "/report", label: "Report a problem" },
+  { href: "/about", label: "About" },
   { href: "/how-we-built-this", label: "How we built this" },
   { href: "/support", label: "Keep Myrtle free" },
 ];

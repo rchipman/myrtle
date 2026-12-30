@@ -9,6 +9,8 @@ import {
   sourceEntries,
 } from "@/lib/sources-index";
 import { SectionHeading } from "@/components/myrtle/section-heading";
+import { SignInOnly } from "@/components/account/sign-in-only";
+import { accountsOn } from "@/lib/account/flag";
 
 export const metadata: Metadata = {
   title: "How we built this",
@@ -18,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 /** Updated by hand when the numbers move; the date says how fresh they are. */
-const AS_OF = "9 December 2026";
+const AS_OF = "30 December 2026";
 
 const MODELS: Array<{
   name: string;
@@ -27,18 +29,25 @@ const MODELS: Array<{
   effort: string;
 }> = [
   {
-    name: "Claude Opus 5.5",
+    name: "Claude Opus 5.5 and 5.6",
     maker: "Anthropic",
-    did: "Planning, the content schema and the checks that guard it, most of the code, and first drafts of the writing (key ideas, quizzes, deep dives, Path steps). It also reviews the other models' work before anything is kept.",
+    did: "Planning, the content schema and the checks that guard it, most of the code, and first drafts of the writing (key ideas, quizzes, deep dives, Path steps). It also reviews the other models' work before anything is kept. Opus 5.6 took over from 5.5 on 26 December 2026.",
     effort:
       "High effort: the model is asked to think at length before it answers, which costs more and is slower, and is worth it for work where a small mistake in a verse or a date matters.",
   },
   {
-    name: "Claude Sonnet 5.5",
+    name: "Claude Sonnet 5.5 and 5.6",
     maker: "Anthropic",
-    did: "Helpers for well-defined pieces of work handed out by Opus: page components, import scripts, tests and drafting batches, each with the schema, style guide and checks it must pass.",
+    did: "Helpers for well-defined pieces of work handed out by Opus: page components, import scripts, tests, drafting batches and checking facts against their sources, each with the schema, style guide and checks it must pass.",
     effort:
       "Set for each task. Its work is reviewed by Opus and passes the same checks as everything else.",
+  },
+  {
+    name: "Claude Fable",
+    maker: "Anthropic",
+    did: "A few larger pieces: a rewrite of The Whole Story, the first draft of the Moses deep dive, and a review of the code and the content before a release.",
+    effort:
+      "Used rarely. What it finds is checked against a source before a word is changed.",
   },
   {
     name: "Claude Opus 5.5 (quiz checker)",
@@ -50,23 +59,23 @@ const MODELS: Array<{
   {
     name: "Gemini 3 Pro Image (Nano Banana Pro)",
     maker: "Google",
-    did: "The finished portraits and scenes, generated from written briefs in one engraved, monochrome style.",
+    did: "The small set of finished portraits and scenes, generated from written briefs in one engraved, monochrome style.",
     effort:
       "Several candidates per picture; each is looked at and checked against the illustration guide (style, clothing, objects and settings true to the period) before one is kept. Most are discarded.",
   },
   {
     name: "Gemini 3.1 Flash Image",
     maker: "Google",
-    did: "Quicker, cheaper sketches: first drafts, and stand-ins that hold a place until a finished picture is made. Every generated picture, and which model made it, is listed on Generated art.",
+    did: "Most of the generated pictures: quicker, cheaper sketches of people, places and scenes, many of them holding a place until a finished picture is made. Every generated picture, and which model made it, is listed on Generated art.",
     effort:
       "Drafts are judged the same way as finished pictures; a stand-in is replaced, not polished.",
   },
   {
     name: "Gemini 3.8 Flash TTS",
     maker: "Google",
-    did: "The narrator's voice for the guided paths, starting with The Whole Story: introducing each Bible reading and picture, the quizzes and the awards. The Bible readings themselves stay the recorded human narrations.",
+    did: "The narrator's voice for the guided paths, the Abraham and Moses deep dives and the quiz questions: introducing each Bible reading and picture, the quizzes and the awards. The Bible readings themselves stay the recorded human narrations.",
     effort:
-      "One narrator voice and style, chosen by ear from trial readings. Lines are generated in batches, listened to, and redone where a name or a pause is wrong.",
+      "One narrator voice and style, chosen by ear from trial readings. Lines are generated in batches, checked by ear or by a program that writes down what it hears, and redone where a name or a pause is wrong.",
   },
   {
     name: "MMS forced alignment",
@@ -111,7 +120,7 @@ const DATA: Array<{ what: string; who: string; licence: string; use: string }> =
     },
     {
       what: "King James Version audio",
-      who: "Michael Armenta, LibriVox",
+      who: "Michael Armenta, with four chapters by other readers, LibriVox",
       licence: "Public domain",
       use: "The reading for the King James text.",
     },
@@ -193,7 +202,11 @@ export default function Page() {
             Myrtle is made by Rob Chipman, working with AI models. It is an
             experiment: here is who does what, how hard the machines were asked
             to think, how every page is checked, and where everything comes
-            from.
+            from. The short version is{" "}
+            <Link href="/about" className="text-ink link-underline">
+              About Myrtle
+            </Link>
+            .
           </p>
           <p className="mt-4 font-ui text-sm leading-relaxed text-ink-muted">
             <span className="font-medium text-ink">Why Myrtle?</span> The myrtle
@@ -254,12 +267,13 @@ export default function Page() {
           </dl>
           <p className={`${P} text-sm`}>
             Every change to Myrtle&rsquo;s code and writing is recorded with the
-            model that helped make it. As of {AS_OF}, of 591 recorded changes,
-            582 were made with Claude Opus 5.5 and 7 with Claude Sonnet 5.5.
+            model that helped make it. As of {AS_OF}, of 2,764 recorded changes,
+            2,327 were made with Claude Opus and 361 with Claude Sonnet.
             Generated pictures are labelled &ldquo;illustration&rdquo; wherever
-            they appear, and are never presented as likenesses: no one knows
-            what Abraham looked like. Each one, with the model that made it, is
-            on{" "}
+            they appear. The sketches leave faces blank, since no one knows what
+            Abraham looked like, except for the few people whose likeness
+            survives from their own lifetime or in a close copy. Each one, with
+            the model that made it, is on{" "}
             <Link
               href="/generated-art"
               className="underline underline-offset-4"
@@ -281,7 +295,7 @@ export default function Page() {
             <li>
               <span className="text-ink">Every claim, labelled.</span> A
               statement of fact carries one of five labels (Scripture,
-              consensus, debated, tradition, reconstruction) and the sources it
+              consensus, debated, tradition, speculative) and the sources it
               needs; see{" "}
               <Link href="/sources" className="text-ink link-underline">
                 Our sources
@@ -313,9 +327,9 @@ export default function Page() {
             </li>
             <li>
               <span className="text-ink">And the code is tested.</span> Type
-              checks, hundreds of automated tests, a licence check on every
-              package and dataset, and a scan that keeps passwords and keys out
-              of the code.
+              checks, more than a thousand automated tests, a licence check on
+              every package and dataset, and a scan that keeps passwords and
+              keys out of the code.
             </li>
           </ul>
         </Section>
@@ -403,9 +417,13 @@ export default function Page() {
             .
           </p>
           <p className={P}>
-            No cookies, so no cookie banner. Myrtle has no accounts and no ads;
-            your progress, notes and awards stay in your own browser, and the
-            visit counts we see come from cookie-free analytics.{" "}
+            No cookies, so no cookie banner. You never need an account, and
+            there are no ads. Your progress, notes and awards stay in your own
+            browser
+            {accountsOn && (
+              <SignInOnly> unless you choose to sign in</SignInOnly>
+            )}
+            , and the visit counts we see come from cookie-free analytics.{" "}
             <Link href="/privacy" className="text-ink link-underline">
               Privacy
             </Link>{" "}

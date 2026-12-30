@@ -22,6 +22,11 @@ describe("the Proxy's 404 check (soft-404-keys)", () => {
     expect(paths.filter((path) => pageMissing(path, keys))).toEqual([]);
   });
 
+  it("lists the About page once (seo-about-page)", () => {
+    const pages = sitemapPages("pages").map((p) => new URL(p.url).pathname);
+    expect(pages.filter((path) => path === "/about")).toHaveLength(1);
+  });
+
   it("lets through pages beside the dynamic ones and the first of each kind", () => {
     const book = Object.keys(keys.ideas)[0];
     const dive = Object.keys(keys.dives)[0];
