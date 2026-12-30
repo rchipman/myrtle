@@ -300,7 +300,8 @@ export function FocusCard({
         className="focus-card relative flex h-dvh w-full flex-col overflow-hidden bg-page md:h-[min(88dvh,50rem)] md:max-w-[54rem] md:rounded-xl md:border md:border-rule md:bg-surface-raised md:shadow-raised"
       >
         <header className="focus-card-head shrink-0 px-4 pt-2 pb-2">
-          <div className="flex items-center gap-2">
+          {/* tighter on a very narrow phone, so the caption keeps its words */}
+          <div className="flex items-center gap-2 max-[374px]:gap-1">
             <Link
               href={leave.href}
               aria-label={leave.label}

@@ -154,7 +154,7 @@ for (const [stop, path] of [
   ["a-basket-and-a-well", "Moses: the man who said, send someone else"],
   ["flood-and-tower", "The Whole Story"],
 ]) {
-  for (const width of [390, 1280]) {
+  for (const width of [320, 390, 1280]) {
     test(`the top bar names the step once, ${stop}, ${width}`, async ({
       page,
     }) => {
@@ -170,7 +170,7 @@ for (const [stop, path] of [
       const buttons = parts.getByRole("button");
       // the bar grows to a button a slide once the deck is up
       await expect.poll(() => buttons.count()).toBeGreaterThan(6);
-      const phone = width === 390;
+      const phone = width < 640;
       await expect(count).toBeVisible({ visible: phone });
       await expect(head.locator("[data-bar-path]")).toBeVisible({
         visible: phone,
@@ -191,7 +191,8 @@ for (const [stop, path] of [
         const said = await step.locator(":scope > span").first().innerText();
         expect(seen.text.split(said).length - 1, seen.text).toBe(1);
         if (i === 0) expect(seen.text).toContain(path);
-        if (phone) expect(seen.text).toMatch(/· \d+ of \d+/);
+        if (phone)
+          expect(seen.text).toMatch(width < 375 ? /· \d+/ : /· \d+ of \d+/);
       }
     });
   }
