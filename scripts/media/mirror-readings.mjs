@@ -270,7 +270,7 @@ async function main() {
     );
     if (dry) return;
     for (const key of drop) await bucket.remove(key);
-    await reportSize(bucket);
+    if (!(await reportSize(bucket))) process.exit(1);
     return;
   }
   const have = argv.includes("--redo") ? new Map() : await bucket.list(PREFIX);

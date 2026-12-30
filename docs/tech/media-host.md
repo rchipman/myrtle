@@ -49,7 +49,7 @@ served from Vercel as before.
    each one asked for after that is billed again; so a redrawn picture takes
    a new file name (`scripts/check/art-redraw.mjs`), and for one replaced in
    place `media:sync` deletes Vercel's copies (`vercel cache
-   dangerously-delete --srcimg`). The originals never leave Vercel's
+   dangerously-delete --srcimg`), and one it can't clear stays owed. The originals never leave Vercel's
    edge again; only the small resized copies do.
 3. Audio players (`sound-bed.ts`, `read-along.tsx`, `stop-narrator.tsx`,
    `mini-reader.tsx`, `quote-block.tsx`, `say-name.tsx`, `sound-library.tsx`,

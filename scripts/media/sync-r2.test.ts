@@ -10,7 +10,13 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { gitEnv } from "../check/media-tracked.mjs";
-import { ENV_FILES, corsXml, plan, resized, uncommitted } from "./sync-r2.mjs";
+import {
+  ENV_FILES,
+  corsXml,
+  dropResized,
+  plan,
+  uncommitted,
+} from "./sync-r2.mjs";
 
 describe("media:sync plan", () => {
   it("uploads new and changed files and never deletes", () => {
@@ -31,14 +37,22 @@ describe("media:sync plan", () => {
     });
   });
 
-  it("clears the resizer's copies of replaced pictures, not of sound", () => {
-    expect(
-      resized("https://media.myrtlebible.org", [
-        "art/books/ruth/hero.webp",
-        "art/marks/seal.svg",
-        "audio/beds/x.mp3",
-      ]),
-    ).toEqual(["https://media.myrtlebible.org/art/books/ruth/hero.webp"]);
+  it("clears the resizer's copies of replaced pictures, and owes only those that failed", async () => {
+    const asked: string[] = [];
+    const owed = await dropResized(
+      "https://media.myrtlebible.org",
+      ["art/a.webp", "art/b.webp", "art/c.webp", "art/seal.svg", "audio/x.mp3"],
+      async (src: string) => {
+        asked.push(src);
+        if (src.endsWith("b.webp")) throw new Error("no answer");
+      },
+    );
+    expect(asked).toEqual([
+      "https://media.myrtlebible.org/art/a.webp",
+      "https://media.myrtlebible.org/art/b.webp",
+      "https://media.myrtlebible.org/art/c.webp",
+    ]);
+    expect(owed).toEqual(["art/b.webp"]);
   });
 
   it("reads settings in the order next build does", () => {
