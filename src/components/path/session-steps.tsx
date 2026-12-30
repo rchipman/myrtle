@@ -317,6 +317,7 @@ export function SessionSteps({
   const slidesBefore = parts
     .slice(0, index)
     .reduce((n, p) => n + slideCount(p), 0);
+  const slideNow = slidesBefore + slideAt + 1;
   const slideTotal = parts.reduce((n, p) => n + slideCount(p), 0);
   // a part picked from the list: the narrator goes there too
   const [seek, setSeek] = useState<{
@@ -493,8 +494,15 @@ export function SessionSteps({
             deck={here.book ?? steps.find((st) => st.book)?.book}
             label={title}
             caption={
-              <span className="flex min-w-0 items-center gap-1.5">
-                {/* On a phone the step alone: the session's name is a step away. */}
+              <span className="flex min-w-0 items-center gap-x-1.5 max-sm:flex-col max-sm:items-start">
+                {/* On a phone two lines: the Path's name over the step and its
+                  slide (path-phone-topbar-name, mock B). */}
+                <span
+                  data-bar-path
+                  className="max-w-full truncate type-ui-caption sm:hidden"
+                >
+                  {backLabel}
+                </span>
                 <span className="min-w-0 shrink-[3] truncate max-sm:hidden">
                   {index === 0 ? backLabel : title}
                 </span>
@@ -502,10 +510,35 @@ export function SessionSteps({
                   aria-hidden
                   className="size-3 shrink-0 max-sm:hidden"
                 />
-                <span className="min-w-0 truncate text-ink">
-                  {here.crumb ?? here.label}
+                <span
+                  data-bar-step
+                  className="flex max-w-full min-w-0 items-center gap-1 text-ink sm:gap-1.5"
+                >
+                  <span className="min-w-0 truncate">
+                    {/* on a phone the parts list's short name ("Read 1"),
+                      so it is never cut */}
+                    <span className="sm:hidden">{here.label}</span>
+                    <span className="max-sm:hidden">
+                      {here.crumb ?? here.label}
+                    </span>
+                  </span>
+                  {/* on a phone the progress bar's filled slides say it, and
+                    "Read 1 Read" would say the word twice */}
+                  {here.mark && (
+                    <span className="contents max-sm:hidden">{here.mark}</span>
+                  )}
+                  {/* never cut, however long the step's name; the head's own
+                    count says it to a screen reader */}
+                  <span
+                    aria-hidden
+                    data-bar-count
+                    className="shrink-0 text-ink-muted tabular-nums sm:hidden"
+                  >
+                    · {slideNow}
+                    {/* a very narrow phone keeps the step whole instead */}
+                    <span className="max-[374px]:hidden"> of {slideTotal}</span>
+                  </span>
                 </span>
-                {here.mark}
               </span>
             }
             tools={<StopPartsSheet {...list} />}
@@ -513,7 +546,7 @@ export function SessionSteps({
             // on a phone the bar says it; the count stays for screen readers
             status={
               <span className="max-sm:sr-only">
-                Slide {slidesBefore + slideAt + 1} of {slideTotal}
+                Slide {slideNow} of {slideTotal}
               </span>
             }
             leave={{

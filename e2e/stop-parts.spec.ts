@@ -146,3 +146,53 @@ test("with Follow along off, a part picked mid-narration still shows that slide,
   await expect(pause).toBeVisible();
   expect((await slide(page))[0]).toBeGreaterThanOrEqual(6);
 });
+
+// A stop's top bar names each step once (path-phone-topbar-name, mock B): on
+// a phone the Path's name over the step and its slide, neither cut; wider,
+// the breadcrumb and the count on the right.
+for (const [stop, path] of [
+  ["a-basket-and-a-well", "Moses: the man who said, send someone else"],
+  ["flood-and-tower", "The Whole Story"],
+]) {
+  for (const width of [390, 1280]) {
+    test(`the top bar names the step once, ${stop}, ${width}`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height: 844 });
+      await page.goto(`/path/${stop}`);
+      const head = page.locator(".focus-card-head");
+      const step = head.locator("[data-bar-step]");
+      const count = head.locator("[data-bar-count]");
+      await expect(step).toContainText("Where we are");
+      const parts = head.getByRole("navigation", {
+        name: "Parts of this step",
+      });
+      const buttons = parts.getByRole("button");
+      // the bar grows to a button a slide once the deck is up
+      await expect.poll(() => buttons.count()).toBeGreaterThan(6);
+      const phone = width === 390;
+      await expect(count).toBeVisible({ visible: phone });
+      await expect(head.locator("[data-bar-path]")).toBeVisible({
+        visible: phone,
+      });
+      for (let i = 0; i < (await buttons.count()); i++) {
+        await buttons.nth(i).click({ force: true });
+        await page.waitForTimeout(100);
+        const seen = await head.evaluate((el) => {
+          const row = el.firstElementChild as HTMLElement;
+          const cut = [
+            ...el.querySelectorAll<HTMLElement>(
+              "[data-bar-step], [data-bar-step] *",
+            ),
+          ].some((x) => x.clientWidth > 0 && x.scrollWidth > x.clientWidth + 1);
+          return { text: row.innerText.replace(/\s+/g, " "), cut };
+        });
+        expect(seen.cut, seen.text).toBe(false);
+        const said = await step.locator(":scope > span").first().innerText();
+        expect(seen.text.split(said).length - 1, seen.text).toBe(1);
+        if (i === 0) expect(seen.text).toContain(path);
+        if (phone) expect(seen.text).toMatch(/· \d+ of \d+/);
+      }
+    });
+  }
+}
