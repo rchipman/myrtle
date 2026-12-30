@@ -1,4 +1,5 @@
 import { chooseMode } from "./choose-mode";
+import { silent } from "./silent";
 import { expect, test, type Browser } from "@playwright/test";
 import { readFileSync } from "node:fs";
 
@@ -91,6 +92,7 @@ for (const scenario of SCENARIOS)
         const page = await browser.newPage({ baseURL });
         await page.setViewportSize({ width: 1280, height: 900 });
         await chooseMode(page, "explorer");
+        await silent(page);
         // the dev server optimises each picture on first sight, which can
         // outlast a run; a picture that fails to load lets its description
         // go on (slide-art-fullscreen), so the clips' starts are what's timed
@@ -98,8 +100,8 @@ for (const scenario of SCENARIOS)
         await page.addInitScript((rate) => {
           const log: Event[] = [];
           (window as unknown as { __log: Event[] }).__log = log;
-          const quiet = (el: HTMLMediaElement) =>
-            el.src.includes("/audio/beds/");
+          // the beds stay out of the log and at their own speed
+          const bed = (el: HTMLMediaElement) => el.src.includes("/audio/beds/");
           const short = (s: string) =>
             s.startsWith("data:")
               ? "silence"
@@ -131,7 +133,7 @@ for (const scenario of SCENARIOS)
           const seen = new WeakSet<HTMLMediaElement>();
           const play = HTMLMediaElement.prototype.play;
           HTMLMediaElement.prototype.play = function () {
-            if (!seen.has(this) && !quiet(this)) {
+            if (!seen.has(this) && !bed(this)) {
               seen.add(this);
               this.addEventListener("playing", () => {
                 log.push({
@@ -143,7 +145,6 @@ for (const scenario of SCENARIOS)
                 this.playbackRate = rate;
               });
             }
-            if (!quiet(this)) this.muted = true;
             return play.call(this);
           };
         }, RATE);

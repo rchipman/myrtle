@@ -1,3 +1,4 @@
+import { silent } from "./silent";
 import { expect, test, type Browser, type Page } from "@playwright/test";
 
 /**
@@ -203,6 +204,7 @@ for (const run of RUNS) {
             ? { isMobile: true, hasTouch: true }
             : {}),
         });
+        await silent(ctx);
         const page = await ctx.newPage();
         await page.goto(path, { waitUntil: "networkidle" });
         const ids = await popovers(page);
