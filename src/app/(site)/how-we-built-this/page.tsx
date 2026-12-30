@@ -9,7 +9,6 @@ import {
   sourceEntries,
 } from "@/lib/sources-index";
 import { SectionHeading } from "@/components/myrtle/section-heading";
-import { SignInOnly } from "@/components/account/sign-in-only";
 import { accountsOn } from "@/lib/account/flag";
 
 export const metadata: Metadata = {
@@ -420,10 +419,8 @@ export default function Page() {
             No cookies, so no cookie banner. You never need an account, and
             there are no ads. Your progress, notes and awards stay in your own
             browser
-            {accountsOn && (
-              <SignInOnly> unless you choose to sign in</SignInOnly>
-            )}
-            , and the visit counts we see come from cookie-free analytics.{" "}
+            {accountsOn && " unless you choose to sign in"}, and the visit
+            counts we see come from cookie-free analytics.{" "}
             <Link href="/privacy" className="text-ink link-underline">
               Privacy
             </Link>{" "}

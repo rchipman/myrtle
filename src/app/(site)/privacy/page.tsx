@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
-import { accountsOn } from "@/lib/account/flag";
-import { SignInOnly } from "@/components/account/sign-in-only";
+import { accountsOn, accountsOpen } from "@/lib/account/flag";
 import { AUTH_STORES, CAPS_TEXT, STORED } from "@/lib/account/privacy-fields";
 import { orList, SERVICE_NAME, shownServices } from "@/lib/account/service";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
@@ -24,7 +23,14 @@ const MAIL = (
 /** The sign-in services on show; each brings its own sentence. */
 const SHOWS = shownServices();
 
-/** The page's sections, with sign-in showing (on) or not. */
+/** Where the download is: Account takes its place where sign-in is open. */
+const DOWNLOAD_PLACE = !accountsOn
+  ? "Your progress file"
+  : accountsOpen
+    ? "Account"
+    : "Your progress file (or Account, if sign-in is open to you)";
+
+/** The page's sections, with accounts set up (on) or not. */
 function sections(ON: boolean): LegalSection[] {
   return [
     {
@@ -33,7 +39,7 @@ function sections(ON: boolean): LegalSection[] {
         ON
           ? "You never need an account. Unless you choose to sign in, your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them."
           : "Myrtle has no accounts. Your progress, highlights, notes, reflections, saved echoes, awards and settings are kept in your browser's own storage on your device. They are never sent to us, and we cannot see them.",
-        `${ON ? "Without an account, because" : "Because"} they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. From Settings, under ${ON ? "Account" : "Your progress file"}, you can download them to a file and import it on another device. The file is plain text that anyone who opens it can read, notes and reflections included, so keep it as you would a private journal. Your settings are not in the file.`,
+        `${ON ? "Without an account, because" : "Because"} they live only in your browser, clearing your browser data removes them, and they do not move between devices on their own. From Settings, under ${DOWNLOAD_PLACE}, you can download them to a file and import it on another device. The file is plain text that anyone who opens it can read, notes and reflections included, so keep it as you would a private journal. Your settings are not in the file.`,
       ],
     },
     {
@@ -63,7 +69,7 @@ function sections(ON: boolean): LegalSection[] {
         </>,
       ],
     },
-    // Only while sign-in is open (account-signin, account-privacy-text). Each
+    // Only while accounts are set up (account-signin, account-privacy-text). Each
     // field comes from STORED, which privacy-fields.test.ts holds to the
     // migrations, so a new column can't ship without its line here.
     ...(ON
@@ -71,8 +77,8 @@ function sections(ON: boolean): LegalSection[] {
           {
             heading: "If you choose to sign in",
             body: [
-              "Signing in is never needed, and accounts are for readers 13 and over. If you sign in, your progress, notes, reflections and settings are kept with your account, so they follow you to every device you sign in on.",
-              `Supabase holds accounts for us, on servers it runs with Amazon Web Services. With yours it keeps ${AUTH_STORES}. In Myrtle's own tables it keeps ${Object.values(STORED).join("; ")}. Supabase also encrypts everything it stores, on disk and in its backups. ${CAPS_TEXT}`,
+              `Signing in is never needed, and accounts are for readers 13 and over.${accountsOpen ? "" : " For now, accounts are by invitation."} If you sign in, your progress, notes, reflections and settings are kept with your account, so they follow you to every device you sign in on.`,
+              `Supabase holds accounts for us, on servers in the United States (Amazon Web Services' us-east-1 region, in Northern Virginia). With yours it keeps ${AUTH_STORES}. In Myrtle's own tables it keeps ${Object.values(STORED).join("; ")}. Supabase also encrypts everything it stores, on disk and in its backups. ${CAPS_TEXT}`,
               [
                 SHOWS.includes("google") &&
                   "Signing in with Google tells Google that you use Myrtle and gives us your name and email address from it.",
@@ -149,23 +155,19 @@ function Privacy({ on }: { on: boolean }) {
           ? "Myrtle is built to know as little about you as possible. Unless you sign in, your reading stays on your device; we only see how many people visit."
           : "Myrtle is built to know as little about you as possible. Your reading stays on your device; we only see how many people visit."
       }
-      updated={on ? "28 December 2026" : "14 December 2026"}
+      updated={on ? "30 December 2026" : "14 December 2026"}
       sections={sections(on)}
     />
   );
 }
 
 /**
- * With sign-in off the page reads as it always has (account-privacy-text).
- * While accounts are set up, the browser picks: a reader with sign-in open
- * here (to all, or by an invite code, account-invite-codes) reads what an
- * account keeps.
+ * With accounts off the page reads as it always has (account-privacy-text).
+ * Once they are set up, by invitation included, every visitor reads what an
+ * account keeps, in the page's own HTML (privacy-page-names-sign-in): Google
+ * reads this page before it approves the sign-in screen, and a reader can
+ * know what an account keeps before they are invited to one.
  */
 export default function Page() {
-  if (!accountsOn) return <Privacy on={false} />;
-  return (
-    <SignInOnly otherwise={<Privacy on={false} />}>
-      <Privacy on />
-    </SignInOnly>
-  );
+  return <Privacy on={accountsOn} />;
 }

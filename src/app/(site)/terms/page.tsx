@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { canonical } from "@/lib/seo";
 import Link from "@/components/myrtle/link";
 import { FEEDBACK_EMAIL } from "@/lib/feedback";
-import { accountsOn } from "@/lib/account/flag";
-import { SignInOnly } from "@/components/account/sign-in-only";
+import { accountsOn, accountsOpen } from "@/lib/account/flag";
 import { LEGAL_LINK, LegalPage, type LegalSection } from "../legal-page";
 
 export const metadata: Metadata = {
@@ -25,7 +24,7 @@ const MAIL = (
   </a>
 );
 
-/** The page's sections, with sign-in showing (on) or not. */
+/** The page's sections, with accounts set up (on) or not. */
 function sections(ON: boolean): LegalSection[] {
   return [
     {
@@ -39,7 +38,7 @@ function sections(ON: boolean): LegalSection[] {
           {
             heading: "Accounts",
             body: [
-              "An account is optional and free, and it is for readers 13 and over. It carries your progress, notes, reflections and settings between your devices; the Privacy page says exactly what it keeps and who handles it.",
+              `An account is optional and free, and it is for readers 13 and over.${accountsOpen ? "" : " For now, accounts are by invitation."} It carries your progress, notes, reflections and settings between your devices; the Privacy page says exactly what it keeps and who handles it.`,
               "Keep the email address or the account you sign in with safe: whoever can use it can open your Myrtle account. One account per person, please, and don't use it to store anything other than your reading.",
               "You can delete your account at any time from Settings, under Account, and everything it keeps goes with it. An account unused for 3 years is deleted after a warning email. We don't knowingly keep an account for anyone under 13: a parent who finds one can ask us to delete it at the address below. We may close an account that is used to break or overload Myrtle.",
               <>
@@ -116,22 +115,17 @@ function Terms({ on }: { on: boolean }) {
     <LegalPage
       title="Terms"
       intro="Myrtle is free to use and built in good faith. These are the plain terms that come with it."
-      updated={on ? "20 December 2026" : "14 December 2026"}
+      updated={on ? "30 December 2026" : "14 December 2026"}
       sections={sections(on)}
     />
   );
 }
 
 /**
- * With sign-in off the page reads as it always has (account-privacy-text).
- * While accounts are set up, the browser picks: a reader with sign-in open
- * here (to all, or by an invite code) reads the Accounts section.
+ * With accounts off the page reads as it always has (account-privacy-text).
+ * Once they are set up, by invitation included, every visitor reads the
+ * Accounts section, as on Privacy (privacy-page-names-sign-in).
  */
 export default function Page() {
-  if (!accountsOn) return <Terms on={false} />;
-  return (
-    <SignInOnly otherwise={<Terms on={false} />}>
-      <Terms on />
-    </SignInOnly>
-  );
+  return <Terms on={accountsOn} />;
 }
