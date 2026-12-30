@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useCallback, useState, useSyncExternalStore } from "react";
 import {
   REVIEW_ACTIVE_KEY,
   REVIEW_CHANGE_EVENT,
@@ -15,7 +15,20 @@ import { presetTitle } from "@/lib/dev/review-names";
  * renders it under the same test as the /tfl pages). A strip at the top of
  * the page, in the flow, so it covers nothing; its action is an underlined text
  * link, so the page's own filled button stays the one primary.
+ *
+ * A page that fills the screen (a Path stop, an idea card, the Path board)
+ * gives up the strip's height, or its bottom bar would sit that far below the
+ * screen's foot, under an in-app browser's buttons on iPhone
+ * (play-dead-on-iphone). From 768px a card is 88% of the screen and centred,
+ * so only the room around it shrinks.
  */
+const makeRoom = (strip: number) => `
+main.min-h-dvh, main .min-h-dvh { min-height: calc(100dvh - ${strip}px); }
+main .h-dvh:not(dialog, [class*="md:h-"]) { height: calc(100dvh - ${strip}px); }
+@media (width < 48rem) {
+  main .h-dvh:not(dialog) { height: calc(100dvh - ${strip}px); }
+}`;
+
 function subscribe(on: () => void) {
   window.addEventListener("storage", on);
   window.addEventListener(REVIEW_CHANGE_EVENT, on);
@@ -28,6 +41,13 @@ const read = () => localStorage.getItem(REVIEW_ACTIVE_KEY);
 
 export function ReviewStateBar() {
   const raw = useSyncExternalStore(subscribe, read, () => null);
+  // measured: the strip wraps to two lines on a narrow phone
+  const [strip, setStrip] = useState(0);
+  const measure = useCallback((el: HTMLDivElement) => {
+    const seen = new ResizeObserver(() => setStrip(el.offsetHeight));
+    seen.observe(el);
+    return () => seen.disconnect();
+  }, []);
   let names: string[] = [];
   try {
     const active = raw ? JSON.parse(raw) : {};
@@ -37,14 +57,17 @@ export function ReviewStateBar() {
   } catch {}
   if (!raw) return null;
   return (
-    <ReviewStateBarView
-      names={names}
-      onBack={() => {
-        restoreOwnReading(localStorage);
-        window.dispatchEvent(new Event(REVIEW_CHANGE_EVENT));
-        location.reload();
-      }}
-    />
+    <div ref={measure} className="print:hidden">
+      {strip > 0 && <style>{makeRoom(strip)}</style>}
+      <ReviewStateBarView
+        names={names}
+        onBack={() => {
+          restoreOwnReading(localStorage);
+          window.dispatchEvent(new Event(REVIEW_CHANGE_EVENT));
+          location.reload();
+        }}
+      />
+    </div>
   );
 }
 
