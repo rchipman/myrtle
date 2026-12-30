@@ -12,9 +12,10 @@
  */
 import { useTranslation } from "@/components/myrtle/translation-switch";
 import { applyTranslation } from "@/lib/translation";
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { ArrowLeft, ChevronDown } from "lucide-react";
 import { BOOKS, BOOK_BY_OSIS } from "@/lib/bible/books";
+import { bySection } from "@/lib/bible/sections";
 import { cn } from "@/lib/cn";
 import { ChapterGrid } from "./chapter-grid";
 import { Segmented } from "@/components/myrtle/segmented";
@@ -24,11 +25,6 @@ import {
   JUMP_SHEET,
   useEdgeAware,
 } from "@/components/myrtle/edge-aware";
-
-const TESTAMENTS = [
-  { id: "OT", title: "Old Testament" },
-  { id: "NT", title: "New Testament" },
-] as const;
 
 export function ChapterJump({
   osis,
@@ -92,6 +88,16 @@ export function ChapterSheet({
   const [books, setBooks] = useState(false);
   const book = BOOK_BY_OSIS.get(shown)!;
   useEdgeAware([id]);
+  // the list opens with the marked book in the middle, the chapters at their top
+  useLayoutEffect(() => {
+    const el = pop.current;
+    if (!el) return;
+    el.scrollTop = 0;
+    const row = books && el.querySelector("[data-shown]");
+    if (!row) return;
+    const [r, box] = [row.getBoundingClientRect(), el.getBoundingClientRect()];
+    el.scrollTop = (r.top + r.bottom) / 2 - (box.top + box.bottom) / 2;
+  }, [books]);
   return (
     <>
       <button
@@ -139,33 +145,14 @@ export function ChapterSheet({
           )}
         </button>
         {books ? (
-          TESTAMENTS.map((t) => (
-            <section key={t.id} className="mb-3">
-              <h3 className="mb-1 type-ui-heading text-ink">{t.title}</h3>
-              <ul className="flex flex-wrap gap-1">
-                {BOOKS.filter((b) => b.testament === t.id).map((b) => (
-                  <li key={b.osis}>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setShown(b.osis);
-                        setBooks(false);
-                      }}
-                      aria-current={b.osis === osis ? "true" : undefined}
-                      className={cn(
-                        "rounded-sm px-1.5 py-0.5 font-ui text-sm hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus",
-                        b.osis === shown
-                          ? "bg-ink text-on-ink hover:bg-ink/85"
-                          : "text-ink",
-                      )}
-                    >
-                      {b.name}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))
+          <BookList
+            here={osis}
+            shown={shown}
+            onPick={(b) => {
+              setShown(b);
+              setBooks(false);
+            }}
+          />
         ) : (
           <ChapterGrid
             key={shown}
@@ -179,4 +166,43 @@ export function ChapterSheet({
       </div>
     </>
   );
+}
+
+/** Every book, under the nine sections (book-picker-nine-sections). */
+export function BookList({
+  here,
+  shown,
+  onPick,
+}: {
+  /** The book of the page it is on. */
+  here: string;
+  /** The book whose chapters the sheet shows, marked. */
+  shown: string;
+  onPick: (osis: string) => void;
+}) {
+  return bySection(BOOKS, (b) => b.osis).map((s) => (
+    <section key={s.id} className="mb-3">
+      <h3 className="mb-1 type-ui-heading text-ink">{s.label}</h3>
+      <ul className="flex flex-wrap gap-1">
+        {s.books.map((b) => (
+          <li key={b.osis}>
+            <button
+              type="button"
+              onClick={() => onPick(b.osis)}
+              aria-current={b.osis === here ? "true" : undefined}
+              data-shown={b.osis === shown || undefined}
+              className={cn(
+                "rounded-sm px-1.5 py-0.5 font-ui text-sm hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus",
+                b.osis === shown
+                  ? "bg-ink text-on-ink hover:bg-ink/85"
+                  : "text-ink",
+              )}
+            >
+              {b.name}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ));
 }

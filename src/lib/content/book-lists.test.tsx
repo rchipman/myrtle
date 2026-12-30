@@ -6,6 +6,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
+import { BookList } from "@/components/bible/chapter-jump";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { SECTIONS } from "@/lib/bible/sections";
@@ -29,6 +30,28 @@ describe("lists of books", () => {
     expect(
       [...groups].map(([name, list]) => [name, list.map((b) => b.label)]),
     ).toEqual(NINE);
+  });
+
+  it("the Chapters sheet's list of books, opened, stands under the nine", () => {
+    const html = renderToStaticMarkup(
+      <BookList here="Ruth" shown="Ruth" onPick={() => {}} />,
+    );
+    const text = (s?: string) => s?.replace(/<[^>]+>/g, "");
+    expect(
+      html
+        .split("<section")
+        .slice(1)
+        .map((s) => [
+          text(s.match(/<h3.*?<\/h3>/)?.[0]),
+          [...s.matchAll(/<button.*?<\/button>/g)].map((m) => text(m[0])),
+        ]),
+    ).toEqual(NINE);
+    // this book, and no other, is marked
+    expect(
+      [...html.matchAll(/<button[^>]*aria-current="true"[^>]*>([^<]+)/g)].map(
+        (m) => m[1],
+      ),
+    ).toEqual(["Ruth"]);
   });
 
   it("the decks shelve under the nine, Beyond the Bible last", () => {
@@ -74,10 +97,22 @@ describe("lists of books", () => {
     ]);
     for (const f of [
       "app/(site)/journey/journey-view.tsx",
+      "components/bible/chapter-jump.tsx",
+      "components/bible/swap-book.tsx",
       "components/progress/deck-shelf.tsx",
       "lib/content/rolodex.ts",
       "lib/content/shelf.ts",
     ])
       expect(readFileSync(join(src, f), "utf8"), f).toContain("bySection(");
+    // and no list of books splits them by testament (but the /bible page, for now)
+    const split = readdirSync(src, { recursive: true, encoding: "utf8" })
+      .filter((f) => /\.tsx$/.test(f) && !/\.test\.tsx$/.test(f))
+      .filter((f) => !f.startsWith("app/tfl/"))
+      .filter((f) =>
+        /BOOKS\.filter\(\(b\) => b\.testament ===/.test(
+          readFileSync(join(src, f), "utf8"),
+        ),
+      );
+    expect(split).toEqual(["app/(site)/bible/page.tsx"]);
   });
 });

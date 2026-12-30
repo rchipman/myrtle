@@ -168,6 +168,8 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       // where the opener and the room above it were at the last fit
       let spot = "";
       const fit = () => {
+        // uncapping it to measure can move its own scroll: put back below
+        const scrolledTo = pop.scrollTop;
         pop.style.maxHeight = "";
         // never wider than the screen (a w-72 menu on a narrow phone)
         fitWidth(pop);
@@ -186,6 +188,7 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
         // capped by the room, not by today's content: a sheet whose content
         // changes while open (ChapterSheet's book list) keeps growing
         pop.style.maxHeight = `${Math.min(cap, at.room)}px`;
+        if (pop.scrollTop !== scrolledTo) pop.scrollTop = scrolledTo;
       };
       // refit as the content changes, for a sheet opened upward
       const ro = new ResizeObserver(() => fit());

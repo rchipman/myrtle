@@ -383,7 +383,6 @@ export default async function EchoesPage({
     .map((b) => ({
       osis: b.osis,
       name: b.title,
-      testament: info(b.osis)?.testament ?? "OT",
       href: `/read/${b.id}/echoes/${bookSlug(other)}`,
       count: echoCounts(b.osis)[other.osis] ?? 0,
     }));
@@ -391,7 +390,6 @@ export default async function EchoesPage({
     (b) => ({
       osis: b.osis,
       name: b.name,
-      testament: b.testament,
       href: `/read/${book.id}/echoes/${bookSlug(b)}`,
       count: mineOut[b.osis] ?? 0,
     }),
