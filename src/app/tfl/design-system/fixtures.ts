@@ -120,6 +120,14 @@ export const SPEECH_QUOTES = [
   },
 ];
 
+/** A short quote, a long one, one with the longest book name, and a set. */
+export const QUOTE_SETS = [
+  ["Ruth 1:16"],
+  ["Psalm 23:1–6"],
+  ["1 Thessalonians 5:16–18"],
+  ["Genesis 22:1–2", "Genesis 22:11–12"],
+];
+
 export const IDEA: IdeaCardView = {
   id: "ruth-chooses-naomi",
   eyebrow: "Ruth · Loyalty in a foreign land",

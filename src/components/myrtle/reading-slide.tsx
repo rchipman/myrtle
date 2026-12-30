@@ -31,7 +31,7 @@ export function ReadingSlide({
         </LeadIn>
       )}
       <div className="now-verse mt-5 flow-root" data-said={`verse:${verseRef}`}>
-        <QuoteBlock className="flow-root" quote={quote} />
+        <QuoteBlock className="flow-root" quote={quote} named />
       </div>
     </div>
   );

@@ -25,6 +25,7 @@ import {
   type Quote,
 } from "@/lib/content/schema";
 import { sourcesById } from "@/lib/content/site-content";
+import { quoteCaption } from "@/lib/quote-caption";
 import { emphasise } from "@/lib/emphasis";
 import { PANEL_RAISED } from "@/lib/ui";
 import { cn } from "@/lib/cn";
@@ -75,6 +76,8 @@ export function Accounts({
 }: {
   accounts: GospelDifference["accounts"];
 }) {
+  // one set of passages, though each has a column of its own
+  const caption = quoteCaption(GOSPELS.flatMap((g) => accounts[g].quote ?? []));
   return (
     <div className="relative mt-(--space-6) border-b border-rule pt-(--space-6) pb-(--space-5)">
       <VerseRule />
@@ -97,7 +100,11 @@ export function Accounts({
                 <p className="mt-1 type-ui-body text-ink-muted">{a.note}</p>
               </div>
               {a.quote ? (
-                <QuoteBlock framed quote={gospelQuote(a.quote)} />
+                <QuoteBlock
+                  framed
+                  caption={caption}
+                  quote={gospelQuote(a.quote)}
+                />
               ) : (
                 <p className="type-ui-body text-ink-muted italic">
                   Not told in {GOSPEL_NAME[g]}.

@@ -96,6 +96,7 @@ export function PassageReader({
               <QuoteBlock
                 quote={p.quote}
                 open
+                named
                 className="max-w-(--read-measure)"
               />
             </Disclosure>

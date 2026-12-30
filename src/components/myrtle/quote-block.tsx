@@ -10,6 +10,7 @@ import {
 import * as soundCtl from "@/lib/sound/controller";
 import type { Translation } from "@/lib/content/schema";
 import { cn } from "@/lib/cn";
+import { quoteCaption, type QuoteCaption } from "@/lib/quote-caption";
 import { hasDivine, type SpeechSegment } from "@/lib/speech";
 import { speechLegend, SpeechText, type VerseNumber } from "./speech-text";
 import { VerseLink, VerseRule } from "./verse-rule";
@@ -132,6 +133,8 @@ export function QuoteBlock({
   bare = false,
   framed = false,
   open = false,
+  caption,
+  named = false,
   className,
 }: {
   quote: QuoteView;
@@ -152,15 +155,30 @@ export function QuoteBlock({
    * set whose holder draws the one frame (the four Gospel accounts).
    */
   framed?: boolean;
+  /**
+   * Where the reference, Listen and the translation go. Left out, the quote
+   * decides (quoteCaption); set by hand only for one of a set whose holder
+   * lays the passages out itself (the four Gospel accounts).
+   */
+  caption?: QuoteCaption;
+  /**
+   * The holder names the passage right over this block (a reading's slide,
+   * an open "Read the full passage"), so a row above the words doesn't say
+   * the reference again.
+   */
+  named?: boolean;
   className?: string;
 }) {
   const alt = quote.alt ?? alternate;
-  if (bare || framed)
-    return (
-      <figure className={className}>
-        <Passage quote={alt ? { ...quote, alt } : quote} bare={bare} />
-      </figure>
-    );
+  const passage = (
+    <Passage
+      quote={alt ? { ...quote, alt } : quote}
+      bare={bare}
+      caption={caption ?? quoteCaption([quote])}
+      named={named}
+    />
+  );
+  if (bare || framed) return <figure className={className}>{passage}</figure>;
   return (
     <figure
       className={cn(
@@ -170,7 +188,7 @@ export function QuoteBlock({
       )}
     >
       <VerseRule />
-      <Passage quote={alt ? { ...quote, alt } : quote} />
+      {passage}
     </figure>
   );
 }
@@ -233,7 +251,7 @@ export function QuoteStack({
         <div key={q.ref + i} className="handout:break-inside-avoid">
           {i > 0 && <QuoteDivider />}
           <div className={said ? "now-verse" : undefined} data-said={said?.[i]}>
-            <Passage quote={q} />
+            <Passage quote={q} caption={quoteCaption(quotes)} />
           </div>
         </div>
       ))}
@@ -258,13 +276,23 @@ export function QuoteDivider({ className }: { className?: string }) {
   );
 }
 
-/** One passage: its words, in the chosen translation, and its caption. */
+/**
+ * One passage: its words, in the chosen translation, and its caption. Placed
+ * above, the row over the words has what a reader wants before reading (the
+ * reference, Listen, the translation) and the one under them what comes
+ * after (Go to Genesis, the note, the key to the gold); below, one row under
+ * the words has it all.
+ */
 function Passage({
   quote,
   bare = false,
+  caption,
+  named = false,
 }: {
   quote: QuoteView;
   bare?: boolean;
+  caption: QuoteCaption;
+  named?: boolean;
 }) {
   const alt = quote.alt;
   const versions = alt ? [quote, alt] : [quote];
@@ -275,11 +303,75 @@ function Passage({
   const current = versions.find((v) => v.translation === shown);
   const listen = current?.listen;
   const noteId = `note-${useId().replace(/:/g, "")}`;
+  const above = caption === "above" && !bare;
+
+  const cite = !bare && !(above && named) && (
+    <cite
+      className={cn(
+        "font-semibold tracking-wide text-ink not-italic",
+        above && "mr-1.5",
+      )}
+    >
+      {quote.ref}
+    </cite>
+  );
+  // With a switch, the switch names the translation.
+  const version = !alt && (
+    <span data-tip={CREDIT[quote.translation]}>{quote.translation}</span>
+  );
+  const note = current?.note && (
+    <TextNoteMark
+      key={shown}
+      id={noteId}
+      text={current.note}
+      className="leading-none"
+    />
+  );
+  const link = !bare && <VerseLink reference={quote.ref} />;
+  const hear = listen && (
+    <ListenButton
+      key={shown}
+      listen={listen}
+      label={quote.ref}
+      // its icon, not its padding, lines up with the words' left edge
+      className={above ? "-ml-1.5" : undefined}
+    />
+  );
+  const flip = alt && !bare && (
+    <TranslationSwitch
+      small
+      label={`Translation for ${quote.ref}`}
+      value={pick ?? global}
+      onChange={setPick}
+      className="ml-auto"
+    />
+  );
+  const legend =
+    !bare &&
+    hasDivine(current?.segments) &&
+    speechLegend((current?.segments ?? []).map((s) => s.who));
+
   return (
     <div
       className={cn(alt && "tr-pair")}
       data-pick={alt ? (pick ?? undefined) : undefined}
+      data-caption={bare ? undefined : caption}
     >
+      {above && (
+        // where the column is narrow Listen is its headphones alone, so the
+        // row holds one line; the longest names still wrap, the two controls
+        // together, Listen left and the switch right
+        <div className="@container mb-2">
+          <div className={CAPTION}>
+            {cite}
+            <span className="flex flex-auto items-center gap-x-3">
+              {version}
+              {hear}
+              {flip}
+            </span>
+          </div>
+        </div>
+      )}
       {versions.map((v) => (
         <blockquote
           key={v.translation}
@@ -296,46 +388,30 @@ function Passage({
           {quote.ref}, {shown}
         </p>
       )}
-      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted handout:hidden">
-        {!bare && (
-          <cite className="font-semibold tracking-wide text-ink not-italic">
-            {quote.ref}
-          </cite>
-        )}
-        {/* With a switch, the switch names the translation. */}
-        {!alt && (
-          <span data-tip={CREDIT[quote.translation]}>{quote.translation}</span>
-        )}
-        {current?.note && (
-          <TextNoteMark
-            key={shown}
-            id={noteId}
-            text={current.note}
-            className="leading-none"
-          />
-        )}
-        {!bare && <VerseLink reference={quote.ref} />}
-        {listen && (
-          <ListenButton key={shown} listen={listen} label={quote.ref} />
-        )}
-        {alt && !bare && (
-          <TranslationSwitch
-            small
-            label={`Translation for ${quote.ref}`}
-            value={pick ?? global}
-            onChange={setPick}
-            className="ml-auto"
-          />
-        )}
-        {!bare && hasDivine(current?.segments) && (
-          <span className="basis-full">
-            {speechLegend((current?.segments ?? []).map((s) => s.who))}
-          </span>
-        )}
-      </div>
+      {above ? (
+        <div className={cn(CAPTION, "mt-2 empty:hidden")}>
+          {link}
+          {note}
+          {legend && <span>{legend}</span>}
+        </div>
+      ) : (
+        <div className={cn(CAPTION, "mt-2")}>
+          {cite}
+          {version}
+          {note}
+          {link}
+          {hear}
+          {flip}
+          {legend && <span className="basis-full">{legend}</span>}
+        </div>
+      )}
     </div>
   );
 }
+
+/** A caption row: small, quiet, and off the printed handout. */
+const CAPTION =
+  "flex flex-wrap items-center gap-x-3 gap-y-1 font-ui text-xs text-ink-muted handout:hidden";
 
 /** The one quote being heard, so starting another stops it. */
 let stopCurrent: (() => void) | null = null;
@@ -461,7 +537,11 @@ export function ListenButton({
           className={compact ? "size-[1.25em]" : "size-3.5"}
         />
       )}
-      {!compact && (playing ? "Stop" : "Listen")}
+      {!compact && (
+        <span className="@max-[17.5rem]:hidden">
+          {playing ? "Stop" : "Listen"}
+        </span>
+      )}
     </button>
   );
 }

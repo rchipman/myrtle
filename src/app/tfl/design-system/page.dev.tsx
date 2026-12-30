@@ -17,7 +17,8 @@ import { Portrait, PortraitPlaceholder } from "@/components/myrtle/portrait";
 import { SceneVignette } from "@/components/myrtle/scene";
 import { QuizChoice } from "@/components/myrtle/quiz-choice";
 import { ProseText } from "@/components/myrtle/prose-text";
-import { QuoteBlock } from "@/components/myrtle/quote-block";
+import { QuoteBlock, QuoteStack } from "@/components/myrtle/quote-block";
+import { passageQuote } from "@/lib/content/quote-listen";
 import { ReadingSettingsControls } from "@/components/myrtle/reading-settings";
 import { Button } from "@/components/myrtle/button";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
@@ -63,7 +64,14 @@ import { EventMark } from "@/components/myrtle/event-type-icon";
 import { EVENT_TYPES, EVENT_TYPE_LABEL } from "@/lib/event-types";
 import { elsewhere } from "@/lib/content/elsewhere";
 import { CERTAINTY_LEVELS } from "@/lib/content/schema";
-import { CARD_TILES, ENTITIES, IDEA, SOURCES, SPEECH_QUOTES } from "./fixtures";
+import {
+  CARD_TILES,
+  ENTITIES,
+  IDEA,
+  QUOTE_SETS,
+  SOURCES,
+  SPEECH_QUOTES,
+} from "./fixtures";
 import { ReadingPreview } from "./reading-preview";
 import { Swatches } from "./swatches";
 import { FilterSample, Lazy, States, SwitchSample } from "./kit";
@@ -1336,6 +1344,23 @@ export default function DesignPage() {
                     <ProseText segments="God speaks, and the world comes to be. The first chapter of the Bible is built on **a voice that makes things**, one day at a time." />
                   </p>
                 </div>
+              </div>
+            </Both>
+          </Section>
+
+          <Section
+            id="quotes"
+            title="Where a quote names itself"
+            note="A short quote keeps its reference, Listen and the BSB or KJV switch under the words. One of three or more verses, or over 60 words, and every passage of a set have them in a row above; Go to the book, the note and the key to the gold stay below. The quote decides (lib/quote-caption.ts)."
+          >
+            <Both>
+              <div className="max-w-(--read-measure) space-y-(--space-6)">
+                {QUOTE_SETS.map((refs) => (
+                  <QuoteStack
+                    key={refs[0]}
+                    quotes={refs.flatMap((r) => passageQuote(r) ?? [])}
+                  />
+                ))}
               </div>
             </Both>
           </Section>
