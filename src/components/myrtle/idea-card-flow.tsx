@@ -591,7 +591,12 @@ export function IdeaCardFlow({
       onBack={onBack}
       scroller={scroller}
       footer={
-        <div className="flex w-full min-w-0 items-center gap-2 max-sm:flex-wrap">
+        <div
+          className={cn(
+            "flex w-full min-w-0 items-center gap-2",
+            onCard && "max-sm:flex-wrap",
+          )}
+        >
           {back}
           {quiz && voices && readQuestions && (
             <QuestionPlayer
