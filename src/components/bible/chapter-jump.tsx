@@ -83,20 +83,23 @@ export function ChapterSheet({
   className?: string;
 }) {
   const pop = useRef<HTMLDivElement>(null);
+  const bookName = useRef<HTMLButtonElement>(null);
   // the book shown, and whether the list of books is open in its place
   const [shown, setShown] = useState(osis);
   const [books, setBooks] = useState(false);
   const book = BOOK_BY_OSIS.get(shown)!;
   useEdgeAware([id]);
-  // the list opens with the marked book in the middle, the chapters at their top
+  // the list opens with the marked book in the middle, focused so the keyboard
+  // carries on from there; the chapters open at their top
   useLayoutEffect(() => {
     const el = pop.current;
     if (!el) return;
     el.scrollTop = 0;
-    const row = books && el.querySelector("[data-shown]");
+    const row = books && el.querySelector<HTMLElement>("[data-shown]");
     if (!row) return;
     const [r, box] = [row.getBoundingClientRect(), el.getBoundingClientRect()];
     el.scrollTop = (r.top + r.bottom) / 2 - (box.top + box.bottom) / 2;
+    row.focus({ preventScroll: true });
   }, [books]);
   return (
     <>
@@ -122,10 +125,11 @@ export function ChapterSheet({
         className={cn(
           PANEL_FLOATING,
           JUMP_SHEET,
-          "w-[min(22rem,calc(100vw-2rem))] p-4",
+          "w-[min(22rem,calc(100vw-2rem))] scroll-pb-10 p-4",
         )}
       >
         <button
+          ref={bookName}
           type="button"
           onClick={() => setBooks((b) => !b)}
           aria-expanded={books}
@@ -151,6 +155,8 @@ export function ChapterSheet({
             onPick={(b) => {
               setShown(b);
               setBooks(false);
+              // the button picked is going: focus stays in the sheet
+              bookName.current?.focus({ preventScroll: true });
             }}
           />
         ) : (
@@ -180,7 +186,7 @@ export function BookList({
   shown: string;
   onPick: (osis: string) => void;
 }) {
-  return bySection(BOOKS, (b) => b.osis).map((s) => (
+  const sections = bySection(BOOKS, (b) => b.osis).map((s) => (
     <section key={s.id} className="mb-3">
       <h3 className="mb-1 type-ui-heading text-ink">{s.label}</h3>
       <ul className="flex flex-wrap gap-1">
@@ -205,4 +211,15 @@ export function BookList({
       </ul>
     </section>
   ));
+  return (
+    <>
+      {sections}
+      {/* the list goes on below: it fades into the sheet's foot, and at its
+          end the fade lies on the space under the last book */}
+      <div
+        aria-hidden
+        className="pointer-events-none sticky -bottom-4 -mx-4 -mt-3 -mb-4 h-10 bg-linear-to-t from-surface-raised to-transparent"
+      />
+    </>
+  );
 }
