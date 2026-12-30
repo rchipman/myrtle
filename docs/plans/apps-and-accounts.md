@@ -52,13 +52,14 @@ groundwork the Tauri app needs.
         progress, and readers who share a browser each get theirs back
         (accounts-review-fixes; held by
         `src/lib/account/shared-browser.test.ts`).
-  - [ ] The hosted Supabase project has **Confirm email** on (Authentication,
+  - [x] The hosted Supabase project has **Confirm email** on (Authentication,
         Sign In / Providers, Email), as `enable_confirmations = true` in
         `supabase/config.toml` says. Off, someone could sign up with a
-        reader's address and a password first and keep a way in. No hosted
-        project existed on 2026-12-26, so this is not checked yet.
-  - [ ] Supabase's advisors and the live schema compare pass on the hosted
-        project (docs/plans/supabase-check.md).
+        reader's address and a password first and keep a way in. Held by
+        `npm run check:db:live` (2026-12-30).
+  - [x] Supabase's advisors and the live schema compare pass on the hosted
+        project (docs/plans/supabase-check.md): `npm run check:db:live`,
+        2026-12-30. Run it again after any migration is pushed.
 - Cost: the free tier pauses a project after a week idle and has no backups,
   so Pro ($25 a month) when accounts open to the public. The free plan allows
   two active projects and Attic and Woodshed may already hold both: Rob

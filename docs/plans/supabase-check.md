@@ -13,8 +13,10 @@ CLI, so it runs the real migrations in PGlite with supabase/standin standing
 in for Supabase's auth, Vault and roles: parts 1 and 3 below in full, part 2
 as its own advisor (row-level security on every table, definer functions
 with a search_path, nothing a visitor may run, every foreign key indexed).
-Supabase's own advisors (2) and the live schema compare (4) wait for the
-live project (account-signin's steps); part 5 too. Not yet on /tfl/kit, and
+Supabase's own advisors (2) and the live schema compare (4) run against the
+hosted project with `npm run check:db:live` (scripts/check/db-live.ts,
+account-db-live, 2026-12-30): read-only, by the signed-in Supabase CLI, with
+accepted advisor findings and their reasons in db.json. Part 5 is not built. Not yet on /tfl/kit, and
 not yet in the studio kit for Attic and Woodshed.
 
 ## What it guards, most important first

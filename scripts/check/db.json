@@ -61,5 +61,16 @@
     "load my progress": "select public.pull_progress()",
     "save my progress": "select public.push_progress((public.pull_progress()->>'rev')::bigint, public.pull_progress()->'doc', '{\"reflections/0\":\"a note\"}'::jsonb, '{}'::jsonb)",
     "delete my account": "select public.delete_my_account()"
+  },
+  "accepted": {
+    "rls_enabled_no_policy_myrtle_private_invites": "closed on purpose: only the invite functions read it, and the schema isn't exposed",
+    "rls_enabled_no_policy_public_progress": "closed on purpose: only pull_progress and push_progress touch it",
+    "anon_security_definer_function_executable_public_check_invite_code text": "a visitor's one question, whether a code is open; it returns one word",
+    "authenticated_security_definer_function_executable_public_check_invite_code text": "the same question, asked by a signed-in reader",
+    "authenticated_security_definer_function_executable_public_claim_invite_code text": "only ever touches auth.uid()'s own row, and refuses a caller who isn't signed in",
+    "authenticated_security_definer_function_executable_public_delete_my_account_": "deletes only auth.uid(), so the browser needs no secret key",
+    "authenticated_security_definer_function_executable_public_pull_progress_": "only ever touches auth.uid()'s own row, and refuses a caller who isn't signed in",
+    "authenticated_security_definer_function_executable_public_push_progress_base_rev bigint, doc jsonb, journal jsonb, settings jsonb": "only ever touches auth.uid()'s own row, and refuses a caller who isn't signed in; it checks the caps and encrypts the journal",
+    "unused_index_public_accounts_accounts_invite_idx": "used by invite_status once codes are claimed; the project is new"
   }
 }

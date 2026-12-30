@@ -50,11 +50,13 @@ request counts and then by R2's per-million-request price. Watch R2's request
 count in the Cloudflare dashboard after Lent's first week.
 Billing emails go to the TFL Cloudflare account's email.
 
-**Supabase (accounts, when account-signin is turned on).** Not created yet. When
-the project is made: the spend cap stays on (Supabase's default on paid plans),
-so going past a quota slows or stops the service instead of billing more. The
-free plan has no bill at all but pauses after a week idle; Pro ($25 a month) when
-accounts open to the public. Billing emails to Rob.
+**Supabase (accounts, when account-signin is turned on).** The project is Myrtle
+(yzgllgdolbeewuubreds) on the free plan, which has no bill at all but pauses
+after about a week idle: Restore project in its dashboard wakes it. Once accounts
+are on, the daily idle-account sweep queries it, which should keep it awake. Pro
+($25 a month) when accounts open to the public, with the spend cap left on (the
+default), so going past a quota slows or stops the service instead of billing
+more. Billing emails to Rob.
 
 **Resend (sign-in emails, through Supabase).** Free plan until volume says
 otherwise: sending stops at the plan's limit, nothing is billed. Moving to a

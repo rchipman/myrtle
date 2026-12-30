@@ -1,8 +1,9 @@
 # Myrtle's Supabase (account-signin, 2026-12-20). Used by `supabase start`
-# for a local copy (needs Docker) and `supabase db push` to the hosted
-# project on TFL's org. Keys never live here: the hosted project's keys are
-# in Vercel's env (NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY),
-# the Google client secret and Resend's SMTP key in the Supabase dashboard.
+# for a local copy (needs Docker). Never push it to the hosted project:
+# supabase/hosted has that one's settings. Keys never live here: the hosted
+# project's keys are in Vercel's env (NEXT_PUBLIC_SUPABASE_URL,
+# NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY), the Google client secret and Resend's
+# SMTP key in the Supabase dashboard.
 project_id = "myrtle"
 
 [api]
@@ -22,7 +23,7 @@ port = 54323
 
 # Sign-in emails land in the local mail catcher (Mailpit) instead of a
 # mailbox; the e2e reads the link from its API.
-[inbucket]
+[local_smtp]
 enabled = true
 port = 54324
 

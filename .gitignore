@@ -27,3 +27,6 @@ __pycache__/
 
 # Checked content for the production server (npm run content:snapshot)
 /.snapshot/
+
+# The Supabase CLI's link to a hosted project
+supabase/**/.temp/

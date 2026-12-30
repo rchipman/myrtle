@@ -1,0 +1,28 @@
+# The hosted project's own sign-in settings (account-db-live, 2026-12-30).
+#
+# Never push ../../config.toml to the hosted project: it is for a local copy,
+# and would swap Google's real client for an unset env() name and turn Apple
+# on. The CLI changes only what a file declares, so this one names just what
+# the repo decides; Google's client and Resend's SMTP stay in the dashboard.
+#
+#   npx supabase --workdir supabase/hosted link --project-ref yzgllgdolbeewuubreds
+#   npx supabase --workdir supabase/hosted config diff --remote
+#   npx supabase --workdir supabase/hosted config push --remote
+project_id = "myrtle"
+
+[api]
+schemas = ["public"]
+
+[auth]
+site_url = "https://myrtlebible.org"
+additional_redirect_urls = [
+  "http://127.0.0.1:3000/journey/settings",
+  "http://localhost:3000/journey/settings",
+  "https://myrtlebible.org/journey/settings",
+]
+enable_signup = true
+enable_anonymous_sign_ins = false
+
+[auth.email]
+double_confirm_changes = true
+enable_confirmations = true

@@ -10,6 +10,12 @@ create role anon nologin;
 create role authenticated nologin;
 create role service_role nologin;
 grant usage on schema public to anon, authenticated, service_role;
+-- A hosted project hands the API's roles everything made in public, so a
+-- migration must take back what it doesn't mean to give.
+alter default privileges in schema public
+  grant all on tables to anon, authenticated, service_role;
+alter default privileges in schema public
+  grant execute on functions to anon, authenticated, service_role;
 create schema auth;
 grant usage on schema auth to anon, authenticated;
 -- The columns of Supabase's auth.users and auth.sessions that the idle
