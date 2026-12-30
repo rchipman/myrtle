@@ -21,8 +21,15 @@ describe("onlyService", () => {
 });
 
 describe("shownServices", () => {
-  it("shows Google, then Apple", () => {
-    expect(shownServices()).toEqual(["google", "apple"]);
+  it("shows Google alone while Apple's provider is off", () => {
+    expect(shownServices()).toEqual(["google"]);
+  });
+
+  it("puts Google before Apple", () => {
+    expect(shownServices({ google: true, apple: true })).toEqual([
+      "google",
+      "apple",
+    ]);
   });
 
   it("hides each by itself", () => {

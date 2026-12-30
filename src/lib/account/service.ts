@@ -2,11 +2,12 @@
  * The sign-in services beside the email link (account-band-top). Each shows or
  * hides by itself: false here takes its button, its line in the small print
  * and its words on the privacy page away together. Rob, 2026-12-27: Google,
- * Apple and email.
+ * Apple and email. Apple waits, false, until its provider is on in the hosted
+ * project: a button for a provider that is off only fails (account-signin-apple).
  */
 export type Provider = "google" | "apple";
 
-const SHOWN: Record<Provider, boolean> = { google: true, apple: true };
+const SHOWN: Record<Provider, boolean> = { google: true, apple: false };
 
 export const SERVICE_NAME: Record<Provider, string> = {
   google: "Google",

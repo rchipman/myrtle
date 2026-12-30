@@ -156,7 +156,6 @@ test("two readers sign in, one signs out, one deletes", async ({ browser }) => {
 
   await a.getByRole("button", { name: "Sign out" }).click();
   await expect(a.locator("#account")).toContainText("Continue with Google");
-  await expect(a.locator("#account")).toContainText("Continue with Apple");
   await expect(b.locator("#account")).toContainText("You’re signed in");
 
   const token = await tokenOf(b);

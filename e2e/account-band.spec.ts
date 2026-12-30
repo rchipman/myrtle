@@ -33,7 +33,7 @@ test("accounts off: no band, the progress file keeps its card", async ({
 test.describe("accounts on", () => {
   test.skip(!ON, "ACCOUNTS_STANDIN is not set");
 
-  test("signed out: Google, Apple, an email link, the file at the foot", async ({
+  test("signed out: Google, an email link, the file at the foot", async ({
     page,
   }) => {
     await page.goto(SETTINGS);
@@ -41,9 +41,8 @@ test.describe("accounts on", () => {
     await expect(
       band.getByRole("button", { name: "Continue with Google" }),
     ).toBeVisible();
-    await expect(
-      band.getByRole("button", { name: "Continue with Apple" }),
-    ).toBeVisible();
+    // Apple is off until its provider is (src/lib/account/service.ts)
+    await expect(band).not.toContainText("Apple");
     await expect(band).not.toContainText("Facebook");
     const send = band.getByRole("button", { name: "Send the link" });
     // an address that isn't one is answered, not sent

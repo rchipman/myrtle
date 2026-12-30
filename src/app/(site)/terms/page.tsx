@@ -38,7 +38,7 @@ function sections(ON: boolean): LegalSection[] {
           {
             heading: "Accounts",
             body: [
-              `An account is optional and free, and it is for readers 13 and over.${accountsOpen ? "" : " For now, accounts are by invitation."} It carries your progress, notes, reflections and settings between your devices; the Privacy page says exactly what it keeps and who handles it.`,
+              `An account is optional and free, and it is for readers 13 and over.${accountsOpen ? "" : " For now, accounts are by invitation."} An account carries your progress, notes, reflections and settings between your devices; the Privacy page says exactly what it keeps and who handles it.`,
               "Keep the email address or the account you sign in with safe: whoever can use it can open your Myrtle account. One account per person, please, and don't use it to store anything other than your reading.",
               "You can delete your account at any time from Settings, under Account, and everything it keeps goes with it. An account unused for 3 years is deleted after a warning email. We don't knowingly keep an account for anyone under 13: a parent who finds one can ask us to delete it at the address below. We may close an account that is used to break or overload Myrtle.",
               <>
