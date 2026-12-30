@@ -9,7 +9,7 @@ it("every browser test that opens WebKit is silent", () => {
   const webkit = readdirSync(dir)
     .filter((f) => f.endsWith(".spec.ts"))
     .map((f) => ({ f, text: readFileSync(join(dir, f), "utf8") }))
-    .filter(({ text }) => /["'.]webkit\b/.test(text));
+    .filter(({ text }) => /\bwebkit\b/.test(text));
   expect(webkit.length).toBeGreaterThan(0);
   expect(
     webkit.filter(({ text }) => !/await silent\(/.test(text)).map(({ f }) => f),
