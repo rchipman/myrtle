@@ -109,6 +109,9 @@ for (const width of [390, 1280]) {
     );
     const back = own.getByRole("button", { name: /^Pick up at/ });
     await expect(back).toBeInViewport();
+    await expect(back.locator("svg.lucide-arrow-left:first-child")).toHaveCount(
+      1,
+    );
     expect(await stamped(page)).toBe(false);
     // the ring and the bar at the top leave the same slides open
     const open = await own.locator('[data-mark="unread"]').count();
@@ -247,12 +250,29 @@ for (const mode of ["explorer", "scholar"] as const) {
     await forward(page).first().waitFor();
     await pageThrough(page, 0);
     await expect(page.locator("[data-pages-left]")).toContainText(
-      /^\d+ of \d+ pages read\. The card waits for them all\.$/,
+      /^To earn the card, read the pages you skipped: \d+ of \d+ read\.$/,
     );
-    // the way on is a filled button to the first page not read
-    await page
-      .getByRole("button", { name: /^Read page \d+/ })
-      .click({ force: true });
+    // it goes back, so its arrow points left and comes before the words
+    const back = page.getByRole("button", { name: /^Back to page \d+$/ });
+    await expect(back.locator("svg.lucide-arrow-left:first-child")).toHaveCount(
+      1,
+    );
+    await expect(back.locator("svg")).toHaveCount(1);
+    // the forward key never jumps back; the back key is still a page back
+    const at = page.getByText(/^Page \d+ of \d+$/).first();
+    const last = (await at.textContent())!;
+    await page.keyboard.press("ArrowRight");
+    await page.clock.runFor(300);
+    await expect(at).toHaveText(last);
+    await page.keyboard.press("ArrowLeft");
+    await page.clock.runFor(300);
+    await expect(at).not.toHaveText(last);
+    await expect(at).not.toHaveText(/^Page 1 of/);
+    await page.keyboard.press("ArrowRight");
+    await page.clock.runFor(300);
+    await expect(at).toHaveText(last);
+    // the one filled button is back to the first page not read
+    await back.click({ force: true });
     await expect(page.getByText(/^Page 1 of \d+$/).first()).toBeAttached();
     await expect(
       page.getByRole("button", { name: "Take the card" }),
@@ -332,13 +352,13 @@ for (const width of [390, 1280]) {
       const box = (await page.getByRole("button", { name }).boundingBox())!;
       return box.y + box.height / 2;
     };
-    const wayOn = /^Read page 1$/;
+    const wayBack = /^Back to page 1$/;
     expect(
-      Math.abs((await middle(/^Previous page$/)) - (await middle(wayOn))),
+      Math.abs((await middle(/^Previous page$/)) - (await middle(wayBack))),
     ).toBeLessThanOrEqual(1);
 
     // read page 1, then on: its bar stays filled, page 2 is on screen
-    await page.getByRole("button", { name: wayOn }).click({ force: true });
+    await page.getByRole("button", { name: wayBack }).click({ force: true });
     await page.clock.runFor(500);
     await page.waitForTimeout(100);
     await page.clock.runFor(13_000);

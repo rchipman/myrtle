@@ -9,7 +9,13 @@
  * session-steps gives the stop its mark here and the passport's own moment
  * plays (PathPassportButton).
  */
-import { ArrowRight, ChevronDown, Circle, Diamond } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  ChevronDown,
+  Circle,
+  Diamond,
+} from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { Button } from "@/components/myrtle/button";
 import { FRAME_OF } from "@/components/passport/arcs";
@@ -199,8 +205,9 @@ export function StampSlide({
                 className="mt-(--space-4) max-sm:w-full"
                 onClick={() => left.go(first.step, first.slide)}
               >
+                {/* it goes back through the deck, never on */}
+                <ArrowLeft aria-hidden className="size-4" />
                 Pick up at {first.label}
-                <ArrowRight aria-hidden className="size-4" />
               </Button>
               <section className="mt-(--space-6) w-full text-left">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 pb-(--space-2)">

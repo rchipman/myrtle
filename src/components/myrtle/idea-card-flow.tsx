@@ -364,18 +364,26 @@ export function IdeaCardFlow({
         primary("Next", () => go(step + 1))
       ) : Q > 0 ? (
         readFirst ? (
-          // the card waits for the pages: the way on is to the first page
-          // not read, the count quiet above it (design review: one filled
-          // action, never a link in a sentence)
+          // the card waits for the pages: the one filled action goes back to
+          // the first page not read, and says so, the reason quiet above it.
+          // It isn't the way on, so the forward key does nothing here
+          // (idea-deck-unread-button)
           <div className="ml-auto flex min-w-0 flex-col items-end gap-1 sm:flex-row sm:items-center sm:gap-4">
             <p
               data-pages-left
               className="text-right type-ui-caption text-pretty text-ink-muted sm:max-w-56"
             >
-              {P - unread.length} of {P} pages read. The card waits for them
-              all.
+              To earn the card, read the pages you skipped: {P - unread.length}{" "}
+              of {P} read.
             </p>
-            {primary(`Read page ${readFirst}`, () => go(readFirst))}
+            <button
+              type="button"
+              onClick={() => go(readFirst)}
+              className={`${buttonClass()} ml-auto whitespace-nowrap`}
+            >
+              <ArrowLeft aria-hidden className="size-4" />
+              Back to page {readFirst}
+            </button>
           </div>
         ) : (
           primary("Check your understanding", () => {
