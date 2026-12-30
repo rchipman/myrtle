@@ -20,6 +20,19 @@ for (const width of [390, 1280]) {
       page.getByRole("link", { name: /^Read on one page/ }),
     ).toHaveCount(3);
 
+    // an idea only read has no mark of its own (Rob, 2026-12-29: "drop 'read'")
+    const list = page.locator('[id^="idea-"]');
+    await expect(list.getByText("Read", { exact: true })).toHaveCount(0);
+
+    // a finished idea's words end where the others' do
+    const edges = await list.evaluateAll((rows) =>
+      rows.map((li) => {
+        const words = li.querySelector("h4")!.parentElement!;
+        return Math.round(words.getBoundingClientRect().right);
+      }),
+    );
+    expect(new Set(edges).size).toBe(1);
+
     // anywhere on the row's words opens the deck
     const words = row.getByText("Genesis opens with one God");
     await words.scrollIntoViewIfNeeded();

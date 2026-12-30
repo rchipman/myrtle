@@ -428,8 +428,8 @@ export default async function BookOverviewPage({
                               />
                               <FinishedTick idea={s.id} />
                             </span>
-                            <div className="flex min-w-0 flex-1 flex-col lg:flex-row lg:gap-(--space-5)">
-                              <div className="relative min-w-0 flex-1 pt-0.5">
+                            <div className="relative flex min-w-0 flex-1 flex-col">
+                              <div className="relative min-w-0 pt-0.5">
                                 <p className="type-ui-caption text-ink-muted tabular-nums">
                                   {s.passage}
                                   <FinishedWord idea={s.id} />

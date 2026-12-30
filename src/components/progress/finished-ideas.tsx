@@ -3,7 +3,6 @@
 import { Check, FileText } from "lucide-react";
 import { createContext, useContext, useMemo, type ReactNode } from "react";
 import Link from "@/components/myrtle/link";
-import { ReadMark } from "@/components/progress/reading";
 import { useProgress } from "@/lib/progress/hooks";
 import {
   collectedCards,
@@ -59,7 +58,9 @@ export function FinishedWord({ idea }: { idea: string }) {
   return useFinished(idea) ? " · Finished" : null;
 }
 
-/** A finished idea's way back to the whole of it on one page. */
+/** A finished idea's way back to the whole of it on one page: under its words
+ * on a phone, at the right of its passage line on a wide screen, so the words
+ * below run as wide as every other idea's. */
 export function OnePageLink({
   idea,
   href,
@@ -73,7 +74,7 @@ export function OnePageLink({
   return (
     <Link
       href={href}
-      className="inline-flex min-h-11 shrink-0 items-center gap-1.5 self-start type-ui-label whitespace-nowrap text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus"
+      className="inline-flex min-h-11 shrink-0 items-center gap-1.5 self-start type-ui-label whitespace-nowrap text-ink-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-focus lg:absolute lg:-top-1 lg:right-0 lg:min-h-8"
     >
       <FileText aria-hidden className="size-4" />
       <span className="link-underline">Read on one page</span>
@@ -82,8 +83,9 @@ export function OnePageLink({
   );
 }
 
-/** Under an idea the reader has started: read, and the quiz score if taken.
- * A finished one says so in its caption instead. */
+/** Under an idea whose questions the reader has tried but not finished: the
+ * score. An idea only opened says nothing (Rob, 2026-12-29: "drop 'read'"), so
+ * the list marks one thing, what is finished. */
 export function IdeaStatus({
   idea,
   quiz,
@@ -93,19 +95,12 @@ export function IdeaStatus({
 }) {
   const progress = useProgress();
   const finished = useFinished(idea);
-  if (!progress || finished) return null;
-  const read = progress.reads.some((r) => r.idea === idea && !r.session);
-  const score = quiz ? quizScore(progress, quiz.id, quiz.questions) : null;
-  const scored = score && score.answered > 0;
-  if (!read && !scored) return null;
+  if (!progress || !quiz || finished) return null;
+  const score = quizScore(progress, quiz.id, quiz.questions);
+  if (!score.answered) return null;
   return (
-    <span className="mt-3 flex flex-wrap items-center gap-2 font-ui text-xs text-ink-muted">
-      {read && <ReadMark idea={idea} />}
-      {scored && (
-        <span>
-          Quiz {score.correct} of {score.total}
-        </span>
-      )}
+    <span className="mt-3 block font-ui text-xs text-ink-muted">
+      Quiz {score.correct} of {score.total}
     </span>
   );
 }
