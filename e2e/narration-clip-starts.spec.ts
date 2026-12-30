@@ -194,7 +194,8 @@ for (const scenario of SCENARIOS)
           }
           if (!inIdea) continue;
           const [file, verse] = readings.shift() ?? ["(none)", 0];
-          expect(e.src).toBe(file);
+          // Myrtle's own copies of the readings are .m4a (readings-mirror-r2)
+          expect(e.src.replace(/\.m4a$/, ".mp3")).toBe(file);
           starts.push({ src: e.src, at: e.at, want: verseStart(file, verse) });
         }
         expect(readings).toEqual([]);
