@@ -1,8 +1,8 @@
 /**
  * What the Awards page's Bible panel holds, and its one count, which My
- * Journey shows too (awards-arc-row; Rob, 2026-12-28): The Whole Story's
- * seven arcs, then the testaments, each with its sections' stamps
- * (awards-section-stamps), and the whole Bible.
+ * Journey shows too (awards-arc-row; Rob, 2026-12-28): the whole Bible, the
+ * testaments, each with its sections' stamps (awards-section-stamps), then
+ * The Whole Story's seven arcs.
  */
 import { arcDone } from "@/components/passport/arcs";
 import { readerArcs, passportArcs } from "@/components/passport/path-arcs";

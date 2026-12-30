@@ -32,9 +32,9 @@ const earned = (...args: Parameters<typeof bibleAwards>) =>
 describe("the Bible's awards", () => {
   it("count the canon", () => {
     expect(bibleAwards([]).map((a) => [a.name, a.books, a.chapters])).toEqual([
-      ["New Testament", 27, 260],
-      ["Old Testament", 39, 929],
       ["The whole Bible", 66, 1189],
+      ["Old Testament", 39, 929],
+      ["New Testament", 27, 260],
     ]);
     expect(BIBLE_AWARDS_TOTAL).toBe(15);
   });
@@ -69,7 +69,7 @@ describe("the Bible's awards", () => {
     expect(earned(books(BOTH, ["NT"])).whole).toEqual(["explorer"]);
     const both = bibleAwards(books(BOTH, BOTH));
     expect(bibleAwardsEarned(both)).toBe(6);
-    expect(both[2]).toMatchObject({ highest: "plus", next: "bronze" });
+    expect(both[0]).toMatchObject({ highest: "plus", next: "bronze" });
     const tested = (tests: TestamentTests) =>
       earned(books(BOTH, BOTH), tests).whole;
     expect(tested({ OT: "gold" })).toEqual(["explorer", "plus"]);
@@ -89,11 +89,11 @@ describe("the Bible's awards", () => {
     expect(earned(books([]), { NT: "gold" }).NT).toEqual([]);
     const all = bibleAwards(books(BOTH, BOTH), { OT: "gold", NT: "gold" });
     expect(bibleAwardsEarned(all)).toBe(BIBLE_AWARDS_TOTAL);
-    expect(all[2]).toMatchObject({ highest: "gold", next: null });
+    expect(all[0]).toMatchObject({ highest: "gold", next: null });
   });
 
   it("name the lowest tier missing when a test came before the reflections", () => {
-    const nt = bibleAwards(books(["NT"]), { NT: "bronze" })[0];
+    const nt = bibleAwards(books(["NT"]), { NT: "bronze" })[2];
     expect(nt).toMatchObject({ highest: "bronze", next: "plus" });
   });
 });

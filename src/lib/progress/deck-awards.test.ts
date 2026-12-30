@@ -105,11 +105,11 @@ describe("a testament's decks and all 66", () => {
   const levelsOf = (levels: Record<string, DeckLevel>) =>
     awards(levels).map((a) => a.level);
 
-  it("come New Testament, Old Testament, then the whole Bible", () => {
+  it("come whole Bible, Old Testament, then New Testament", () => {
     expect(awards({}).map((a) => [a.name, a.decks, a.cards])).toEqual([
-      ["New Testament", 27, 54],
-      ["Old Testament", 39, 78],
       ["The whole Bible", 66, 132],
+      ["Old Testament", 39, 78],
+      ["New Testament", 27, 54],
     ]);
   });
 
@@ -123,16 +123,16 @@ describe("a testament's decks and all 66", () => {
       slugs("NT").filter((b) => b !== "jude"),
       "gold",
     );
-    const [nt] = awards(allButJude);
+    const nt = awards(allButJude)[2];
     expect(nt.level).toBeNull();
     expect(nt.next).toEqual({ level: "stamp", there: 26 });
   });
 
   it("stand at the lowest level among their decks", () => {
     const nt = all(slugs("NT"), "gold");
-    expect(levelsOf(nt)).toEqual(["gold", null, null]);
-    expect(levelsOf({ ...nt, jude: "bronze" })[0]).toBe("bronze");
-    expect(awards({ ...nt, jude: "stamp" })[0]).toMatchObject({
+    expect(levelsOf(nt)).toEqual([null, null, "gold"]);
+    expect(levelsOf({ ...nt, jude: "bronze" })[2]).toBe("bronze");
+    expect(awards({ ...nt, jude: "stamp" })[2]).toMatchObject({
       level: "stamp",
       next: { level: "bronze", there: 26 },
     });
@@ -141,7 +141,7 @@ describe("a testament's decks and all 66", () => {
   it("puts all 66 at the lower of the two testaments", () => {
     expect(
       levelsOf({ ...all(slugs("NT"), "gold"), ...all(slugs("OT"), "silver") }),
-    ).toEqual(["gold", "silver", "silver"]);
+    ).toEqual(["silver", "silver", "gold"]);
   });
 
   it("counts every level reached", () => {

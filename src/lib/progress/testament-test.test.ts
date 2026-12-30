@@ -171,9 +171,9 @@ describe("the testament test's standing", () => {
       chaptersTotal: b.chapters,
       reflected: false,
     }));
-    const whole = bibleAwards(read, { OT: "bronze", NT: "gold" })[2];
+    const whole = bibleAwards(read, { OT: "bronze", NT: "gold" })[0];
     expect([whole.id, whole.highest]).toEqual(["whole", "bronze"]);
-    expect(bibleAwards(read, { NT: "gold" })[2].highest).toBe("explorer");
+    expect(bibleAwards(read, { NT: "gold" })[0].highest).toBe("explorer");
   });
 });
 

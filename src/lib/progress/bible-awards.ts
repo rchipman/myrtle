@@ -81,7 +81,8 @@ function testamentAward(
   );
 }
 
-/** The three awards, in the order the page shows them: the nearest goal first. */
+/** The three awards, in the order the page shows them: the hardest first
+ * (awards-hardest-first; Rob, 2026-12-29). */
 export function bibleAwards(
   books: readonly BookRead[],
   tests: TestamentTests = {},
@@ -90,9 +91,9 @@ export function bibleAwards(
   const ot = testamentAward("OT", read, tests.OT ?? null);
   const nt = testamentAward("NT", read, tests.NT ?? null);
   return [
-    nt,
-    ot,
     award("whole", BOOKS, (t) => ot.earned.has(t) && nt.earned.has(t)),
+    ot,
+    nt,
   ];
 }
 

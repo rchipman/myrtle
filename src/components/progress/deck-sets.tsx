@@ -80,8 +80,8 @@ function standing({ level, next, decks }: DeckAward) {
 /**
  * The Awards page's Decks panel (deck-sets-by-section, mock A, and
  * deck-awards; Rob, 2026-12-28), apart from the reading awards and laid out as
- * the Bible panel is: each testament's decks by how far they have climbed,
- * then a set of decks for each of its sections, and all 66 decks last.
+ * the Bible panel is, hardest first: all 66 decks, then each testament's by how
+ * far they have climbed, with a set of decks for each of its sections.
  * Everything is drawn as cards, fanned face down, never as a stamp; what is to
  * come is faint. Only the levels wear diamonds: a set has no tiers.
  */

@@ -102,7 +102,8 @@ const fronts = (sets: readonly DeckSet[]) =>
     .slice(0, 5)
     .map((d): SetDeck["book"] => d.book);
 
-/** The New Testament's decks, the Old Testament's, then all 66. */
+/** All 66 decks, the Old Testament's, then the New Testament's: the hardest
+ * first, as the Bible's awards run (awards-hardest-first). */
 export function deckAwards(
   sets: readonly DeckSet[],
   levels: DeckLevels,
@@ -115,8 +116,6 @@ export function deckAwards(
   const nt = one("NT");
   const ot = one("OT");
   return [
-    nt,
-    ot,
     award("whole", BOOKS.map(bookSlug), sets, levels, [
       ot.fan[0],
       nt.fan[0],
@@ -124,6 +123,8 @@ export function deckAwards(
       nt.fan[1],
       ot.fan[2],
     ]),
+    ot,
+    nt,
   ];
 }
 

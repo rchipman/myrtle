@@ -208,7 +208,7 @@ describe("review presets", () => {
     expect(decks("genesis-deck").genesis).toBe("gold");
     expect(decks("explorer-deck").genesis).toBe("stamp");
     expect(decks("new-testament-decks")).toEqual({
-      awards: ["stamp", null, null],
+      awards: [null, null, "stamp"],
       sets: 3,
     });
   });

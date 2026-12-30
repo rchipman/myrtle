@@ -104,11 +104,11 @@ function standing({ id, highest, next }: BibleAward, testWaits: boolean) {
 }
 
 /**
- * The Bible's awards (awards-look, awards-arc-row; Rob, 2026-12-28), nearest
- * goal first: The Whole Story's seven arcs, one stamp each, then each
- * testament and the whole Bible, five tiers side by side. Under a testament's
- * tiers, one stamp for each of its sections (awards-section-stamps). What is to come is
- * drawn faint. The whole Bible alone wears the wreath. Where a row doesn't fit
+ * The Bible's awards (awards-look, awards-arc-row), hardest first
+ * (awards-hardest-first; Rob, 2026-12-29): the whole Bible, then each
+ * testament, five tiers side by side, then The Whole Story's seven arcs, one
+ * stamp each. Under a testament's tiers, one stamp for each of its sections
+ * (awards-section-stamps). What is to come is drawn faint. The whole Bible alone wears the wreath. Where a row doesn't fit
  * beside its name (a phone, a tablet), its awards swipe sideways.
  * A testament's row is also the way to its test (`tests`, testament-tests).
  */
@@ -125,7 +125,6 @@ export function BibleAwards({
         {earned} of {total} earned
       </p>
       <ul className="mt-2 divide-y divide-rule">
-        <ArcRow arcs={arcs} />
         {awards.map((a) => (
           <li key={a.id} className={ROW}>
             <div>
@@ -164,6 +163,7 @@ export function BibleAwards({
             )}
           </li>
         ))}
+        <ArcRow arcs={arcs} />
       </ul>
     </div>
   );
