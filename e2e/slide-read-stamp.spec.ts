@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 import { chooseMode } from "./choose-mode";
 
 /**
@@ -21,6 +21,17 @@ const seen = (page: Page) =>
       (raw && (JSON.parse(raw) as { seen?: object }).seen) || {},
     );
   });
+/** A button that goes back has a left arrow, before its words (the first node
+ * itself: a :first-child selector would pass over the words). */
+const arrowLeads = (button: Locator) =>
+  expect
+    .poll(() =>
+      button.evaluate((b) => {
+        const at = b.firstChild;
+        return at instanceof SVGElement && at.matches(".lucide-arrow-left");
+      }),
+    )
+    .toBe(true);
 const stamped = async (page: Page) =>
   (await seen(page)).some(
     (k) => k.startsWith("stop:") && k.endsWith(`:${SESSION}`),
@@ -109,9 +120,7 @@ for (const width of [390, 1280]) {
     );
     const back = own.getByRole("button", { name: /^Pick up at/ });
     await expect(back).toBeInViewport();
-    await expect(back.locator("svg.lucide-arrow-left:first-child")).toHaveCount(
-      1,
-    );
+    await arrowLeads(back);
     expect(await stamped(page)).toBe(false);
     // the ring and the bar at the top leave the same slides open
     const open = await own.locator('[data-mark="unread"]').count();
@@ -254,9 +263,7 @@ for (const mode of ["explorer", "scholar"] as const) {
     );
     // it goes back, so its arrow points left and comes before the words
     const back = page.getByRole("button", { name: /^Back to page \d+$/ });
-    await expect(back.locator("svg.lucide-arrow-left:first-child")).toHaveCount(
-      1,
-    );
+    await arrowLeads(back);
     await expect(back.locator("svg")).toHaveCount(1);
     // the forward key never jumps back; the back key is still a page back
     const at = page.getByText(/^Page \d+ of \d+$/).first();
