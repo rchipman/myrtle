@@ -221,14 +221,15 @@ export default function Page() {
           </p>
         </header>
 
-        <Section id="people" title="People decide; models help">
+        <Section id="people" title="A person decides; models help">
           <p className={P}>
-            People set the direction: what Myrtle is for, what it covers, how it
+            Rob sets the direction: what Myrtle is for, what it covers, how it
             sounds, and every judgement call. Models do much of the drafting and
-            building, quickly and at a scale a small team could not. We are not
-            Bible scholars, so rather than wait for a sign-off we can&rsquo;t
-            give, we publish the drafts with their sources and ask readers like
-            you to tell us what is wrong. Corrections are made as they come in.
+            building, quickly and at a scale one person could not. No one here
+            is a Bible scholar, so rather than wait for a sign-off we
+            can&rsquo;t give, we publish the drafts with their sources and ask
+            readers like you to tell us what is wrong. Corrections are made as
+            they come in.
           </p>
           <p className={P}>
             We use AI the way a careful editor uses a fast research assistant:
@@ -268,12 +269,11 @@ export default function Page() {
           <p className={`${P} text-sm`}>
             Every change to Myrtle&rsquo;s code and writing is recorded with the
             model that helped make it. As of {AS_OF}, of 2,764 recorded changes,
-            2,327 were made with Claude Opus and 361 with Claude Sonnet.
-            Generated pictures are labelled &ldquo;illustration&rdquo; wherever
-            they appear. The sketches leave faces blank, since no one knows what
-            Abraham looked like, except for the few people whose likeness
-            survives from their own lifetime or in a close copy. Each one, with
-            the model that made it, is on{" "}
+            2,327 were made with Claude Opus and 361 with Claude Sonnet. The
+            sketches leave faces blank, since no one knows what Abraham looked
+            like, except for the few people whose likeness survives from their
+            own lifetime or in a close copy. Each generated picture, with the
+            model that made it, is on{" "}
             <Link
               href="/generated-art"
               className="underline underline-offset-4"

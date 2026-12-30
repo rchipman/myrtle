@@ -24,8 +24,9 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
 };
 
-const P = "max-w-prose font-ui text-ink-muted";
-const LINK = "text-ink link-underline";
+const P = "max-w-prose text-pretty font-ui text-ink-muted";
+/** The link that ends a part stays on one line. */
+const LINK = "text-ink link-underline whitespace-nowrap";
 
 function Section({
   id,
@@ -84,7 +85,8 @@ export default function Page() {
             one tradition&rsquo;s view.
           </p>
           <p className={P}>
-            Churches, small groups and homeschool groups are welcome to use it.
+            Churches, small groups and homeschool groups are welcome to
+            use&nbsp;it.
             {/* the group page walks The Whole Story, so it shows with it */}
             {visiblePath(MAIN_PATH) && (
               <>
@@ -103,7 +105,7 @@ export default function Page() {
             Myrtle yet.
           </p>
           <p className={P}>
-            People decide the direction and make the judgement calls. A program
+            Rob decides the direction and makes the judgement calls. A program
             compares every Bible quotation with the translation, word for word,
             and a misquote stops the site from being built. It also checks that
             every link and source exists.
@@ -146,7 +148,8 @@ export default function Page() {
             GitHub, which needs a free account, or send an email instead.
           </p>
           <p className={P}>
-            Corrections are made as they come in.{" "}
+            Reports on GitHub are public, so others can see what has been
+            raised. Corrections are made as they come in.{" "}
             <Link href="/report" className={LINK}>
               Report a problem
             </Link>
