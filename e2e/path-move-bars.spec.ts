@@ -40,7 +40,7 @@ for (const [w, h, [from, to]] of [
     // Watch every frame of the move, from before it starts.
     await page.evaluate((to) => {
       const frames: Frame[] = [];
-      (window as unknown as { frames: Frame[] }).frames = frames;
+      Object.assign(window, { frames, blank: [], pops: 0 });
       const tick = () => {
         requestAnimationFrame(tick);
         // a page the router keeps aside is still in the document, hidden
@@ -48,6 +48,21 @@ for (const [w, h, [from, to]] of [
           [...document.querySelectorAll(s)]
             .find((e) => getComputedStyle(e).display !== "none")
             ?.getBoundingClientRect();
+        const seen = (s: string) =>
+          [...document.querySelectorAll<HTMLElement>(s)].filter((e) =>
+            e.checkVisibility({ opacityProperty: true }),
+          );
+        const whole = (e: Element) => {
+          const r = e.getBoundingClientRect();
+          return r.top <= 0 && r.bottom >= innerHeight && r.width >= innerWidth;
+        };
+        const deckAt = seen("main .focus-card")[0]?.getBoundingClientRect();
+        const w = window as unknown as { blank: string[]; pops: number };
+        if (
+          !seen("[data-held], [data-moving]").some(whole) &&
+          !(deckAt && deckAt.bottom <= innerHeight + 1 && deckAt.top < 100)
+        )
+          w.blank.push(`${Math.round(performance.now())} ${location.pathname}`);
         const top = box('[data-letterbox="top"]');
         const foot = box('[data-letterbox="foot"]');
         if (!top || !foot) {
@@ -66,7 +81,18 @@ for (const [w, h, [from, to]] of [
           return;
         }
         const board = document.querySelector<HTMLElement>("[data-moving]");
-        const deck = box(".focus-card");
+        const deck = box("[data-held] .focus-card");
+        // the deck is still sliding off: all it uncovers is already drawn
+        if (board && deck)
+          w.pops += [...board.querySelectorAll("img")].filter((img) => {
+            const r = img.getBoundingClientRect();
+            const on =
+              r.bottom > 0 &&
+              r.right > 0 &&
+              r.top < innerHeight &&
+              r.left < innerWidth;
+            return on && !(img.complete && img.naturalWidth);
+          }).length;
         const bare: string[] = [];
         const cut: string[] = [];
         if (top.top !== 0 || Math.abs(foot.bottom - innerHeight) > 0.5)
@@ -122,7 +148,7 @@ for (const [w, h, [from, to]] of [
         frames.push({
           top: top.height / innerHeight,
           foot: foot.height / innerHeight,
-          deck: board || !deck ? null : deck.top / innerHeight,
+          deck: deck ? deck.top / innerHeight : null,
           board: !!board,
           bare,
           cut,
@@ -146,14 +172,28 @@ for (const [w, h, [from, to]] of [
     expect([...new Set(frames.flatMap((f) => f.bare))]).toEqual([]);
     expect([...new Set(frames.flatMap((f) => f.cut))]).toEqual([]);
     expect(frames.every((f) => f.scrolled === 0)).toBe(true);
+    // never a frame without a deck or the board filling the window, and the
+    // board's pictures in before the deck uncovers them
+    // (path-transition-pop-ins; Rob: "nothing is on the step view, then it
+    // all pops in")
+    const { blank, pops } = await page.evaluate(() => {
+      const w = window as unknown as { blank: string[]; pops: number };
+      return { blank: w.blank, pops: w.pops };
+    });
+    expect(blank).toEqual([]);
+    expect(pops).toBe(0);
+    await expect(page.locator("[data-held]")).toHaveCount(0);
+    expect(frames.some((f) => f.deck !== null)).toBe(true);
     // from nothing to full with the deck, never a step back, and full (about
-    // a tenth of the window) from the board's first frame on
+    // a tenth of the window) once the deck is off the board
     expect(frames[0].top).toBeLessThan(0.03);
     for (const side of ["top", "foot"] as const) {
       const sizes = frames.map((f) => f[side]);
       expect(sizes.every((x, i) => !i || x >= sizes[i - 1] - 0.001)).toBe(true);
       expect(Math.max(...sizes)).toBeLessThanOrEqual(0.1);
-      const full = frames.filter((f) => f.board).map((f) => f[side]);
+      const full = frames
+        .filter((f) => f.board && f.deck === null)
+        .map((f) => f[side]);
       expect(full.length).toBeGreaterThan(10);
       expect(Math.min(...full)).toBeGreaterThan(0.085);
     }

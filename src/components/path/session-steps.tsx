@@ -44,6 +44,7 @@ import { showsCheckpoints, stepsForMode } from "@/lib/progress/checkpoints";
 import { markSeen } from "@/lib/progress/store";
 import { useReadMark } from "@/lib/progress/use-read-mark";
 import { holdPage, reducedMotion, takeDeckUp } from "@/lib/path-travel";
+import { layUnder } from "@/lib/held-page";
 import { SlidesLeft, stampWaits, type SlidesLeftValue } from "./slides-left";
 import { StopNarrator, type RoadStop } from "./stop-narrator";
 import { NarrationOptionsPanel } from "./narration-options-panel";
@@ -192,7 +193,10 @@ export function SessionSteps({
     const deck = sections.current[0]?.closest<HTMLElement>(".focus-card");
     if (!deck) return;
     const move = { duration: 520, easing: "cubic-bezier(.2,.7,.2,1)" };
-    deck.animate([{ translate: "0 110%" }, { translate: "0 0" }], move);
+    // over the board it came from, which stays until it is covered
+    layUnder(
+      deck.animate([{ translate: "0 110%" }, { translate: "0 0" }], move),
+    );
     holdPage(move.duration);
   }, [session]);
   const headings = useRef<Array<HTMLHeadingElement | null>>([]);

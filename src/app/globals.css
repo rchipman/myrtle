@@ -2008,7 +2008,8 @@ html[data-atlas-cinema] .cinema-show {
   visibility: hidden !important;
   transition: none !important;
 }
-body:has([data-letterbox]) :is([data-sound-pill], #sound-widget-panel) {
+body:has([data-letterbox], [data-held])
+  :is([data-sound-pill], #sound-widget-panel) {
   visibility: hidden;
   opacity: 0;
   transition:
@@ -3189,6 +3190,10 @@ html[data-ai-art="off"] .read-scene {
 }
 .read-scene.path-scene img[data-still][data-on] {
   opacity: 1;
+}
+/* With the deck still over the board, it is simply there. */
+body:has(> [data-held]) .read-scene.path-scene img[data-still] {
+  transition: none;
 }
 /* A scene that never loaded at that stop stays unseen as it leaves. */
 .read-scene.path-scene img[data-unseen]:not([data-on]) {

@@ -74,6 +74,7 @@ import {
   takeTravel,
   type Travel,
 } from "@/lib/path-travel";
+import { holdView, picturesIn, slideViewAway, viewHeld } from "@/lib/held-page";
 import { latestAnswers, readerMode, sessionSide } from "@/lib/progress/rules";
 import { stopStates, walkedTo, type StopState } from "@/lib/progress/stops";
 import { cn } from "@/lib/cn";
@@ -108,6 +109,11 @@ const TRAVEL_MS = 1100;
 /** A trip of `steps` stops: how long it takes and how far the view pulls back. */
 /** The ease in on the stop just finished, as the board shows on a move. */
 const SETTLE_MS = 800;
+
+/** The deck sliding down off the board, the bars growing in step with it. */
+const DOWN = { duration: 420, easing: "cubic-bezier(.5,0,.75,0)" };
+/** The longest the deck waits for the board's pictures on a slow line. */
+const PICTURES_MS = 2500;
 
 /** The stretch of dotted line a move draws in: from one stop to the next. */
 type Drawing = { from: number; to: number; on: boolean };
@@ -279,6 +285,11 @@ export function PathJourney({
   const [drawing, setDrawing] = useState<Drawing | null>(() =>
     move ? drawingFor(stops, move, false) : null,
   );
+  // The deck has begun to slide off the board: the bars come with it.
+  const [uncovered, setUncovered] = useState(false);
+  // The stop just left, its cloud drawing in behind the medallion.
+  const [leaving, setLeaving] = useState<number | null>(null);
+  const board = useRef<HTMLElement>(null);
   const [travelMs, setTravelMs] = useState(TRAVEL_MS);
   const timer = useRef<number | undefined>(undefined);
   const zoom = useRef<HTMLDivElement>(null);
@@ -298,13 +309,15 @@ export function PathJourney({
   const hasSound = stops.some((s) => s.sound?.music || s.sound?.scene);
   useLook(hasSound ? { weather: true, scenes: true } : undefined);
 
-  const go = (i: number, at = sel) => {
+  const go = (i: number, at = sel, wasOut = fanned === -1 || fanned === at) => {
     const next = Math.max(0, Math.min(stops.length - 1, i));
     if (next === at) return;
     sound.start(true);
     const { ms, out } = trip(Math.abs(next - at));
     setChosen(next);
     setFanned(null);
+    // (stepping on again before a cloud came out: the last one keeps easing)
+    if (wasOut) setLeaving(at);
     setTravelMs(ms);
     if (!reduced) {
       // Pull back, travel, close in again: the pan runs underneath.
@@ -320,12 +333,16 @@ export function PathJourney({
     }
     window.clearTimeout(timer.current);
     timer.current = window.setTimeout(
-      () => setFanned(next),
+      () => {
+        setFanned(next);
+        setLeaving(null);
+      },
       reduced ? 0 : ms - 120,
     );
   };
-  // The move (path-step-transition-settle): the board shows letterboxed and
-  // settled on the stop just finished, the camera eases in on it, then
+  // The move (path-step-transition-settle): the board opens under the deck,
+  // settled on the stop just finished, and once its pictures are in the deck
+  // slides off it (path-transition-pop-ins); the camera eases in on it, then
   // travels to the next stop while the dotted line draws in between, and
   // the next stop's deck slides up. A tap or key skips ahead. Before the
   // first paint, so the board never shows a frame of anything else.
@@ -336,7 +353,9 @@ export function PathJourney({
     pending.current = m;
     const from = stops.findIndex((s) => s.id === m.from);
     const to = stops.findIndex((s) => s.id === m.to);
+    let done = false;
     const finish = () => {
+      done = true;
       pending.current = null;
       markDeckUp(m.to);
       router.push(`/path/${m.to}`);
@@ -356,37 +375,65 @@ export function PathJourney({
     setDrawing(drawingFor(stops, m, false));
     // the next stop's page is fetched while the board travels
     router.prefetch(`/path/${m.to}`);
-    // settle: a slight ease in on the stop, already drawn
-    zoom.current?.animate([{ scale: 0.94 }, { scale: 1 }], {
-      duration: SETTLE_MS,
-      easing: "cubic-bezier(.2,.8,.3,1)",
-    });
-    const t1 = window.setTimeout(() => {
-      go(to, from);
-      setDrawing(drawingFor(stops, m, true));
-    }, 900);
-    const t2 = window.setTimeout(
-      finish,
-      900 + trip(Math.abs(to - from)).ms + 900,
-    );
+    const el = board.current;
+    let gone = false;
+    let timers: number[] = [];
     const skip = () => {
-      window.clearTimeout(t1);
-      window.clearTimeout(t2);
-      finish();
-    };
-    window.addEventListener("pointerdown", skip, { once: true });
-    window.addEventListener("keydown", skip, { once: true });
-    return () => {
-      window.clearTimeout(t1);
-      window.clearTimeout(t2);
+      timers.forEach((t) => window.clearTimeout(t));
       window.removeEventListener("pointerdown", skip);
       window.removeEventListener("keydown", skip);
+      finish();
+    };
+    const begin = () => {
+      if (gone) return;
+      setUncovered(true);
+      // settle: a slight ease in on the stop, already drawn
+      zoom.current?.animate([{ scale: 0.94 }, { scale: 1 }], {
+        duration: DOWN.duration + SETTLE_MS,
+        easing: "cubic-bezier(.2,.8,.3,1)",
+      });
+      const at = DOWN.duration + 900;
+      timers = [
+        // (from the deck's own way down, a second tap on its button skips
+        // nothing)
+        window.setTimeout(() => {
+          window.addEventListener("pointerdown", skip);
+          window.addEventListener("keydown", skip);
+        }, DOWN.duration),
+        window.setTimeout(() => {
+          go(to, from, true);
+          setDrawing(drawingFor(stops, m, true));
+        }, at),
+        window.setTimeout(finish, at + trip(Math.abs(to - from)).ms + 900),
+      ];
+    };
+    if (viewHeld() && el) void picturesIn(el, PICTURES_MS).then(begin);
+    else begin();
+    return () => {
+      gone = true;
+      timers.forEach((t) => window.clearTimeout(t));
+      window.removeEventListener("pointerdown", skip);
+      window.removeEventListener("keydown", skip);
+      // the next deck slides up over the board and its bars; left any other
+      // way, nothing of the move stays
+      if (done && el)
+        holdView(
+          [el, ...document.querySelectorAll("[data-letterbox]")],
+          `/path/${m.to}`,
+        );
       setMove(null);
       setDrawing(null);
+      setUncovered(false);
+      setLeaving(null);
     };
     // runs when the board is shown; the request is read once
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // The deck slides off in the very frame the bars start to grow.
+  useLayoutEffect(() => {
+    if (uncovered) slideViewAway(DOWN);
+  }, [uncovered]);
 
   // Play on the stop's card: open the narrator's voice and the beds inside
   // this tap (an iPhone's rule), then open the stop as the move does, deck sliding up,
@@ -515,10 +562,14 @@ export function PathJourney({
   // On a move the board fills the window and the slim bars lie over its head
   // and foot: the cloud keeps clear of both, and of its own float and lean.
   const over = move ? Math.ceil(H * BAR) + 8 : 0;
-  const cloud = narrow ? stop.cloud.slice(0, 7) : stop.cloud;
+  const cloudOf = (s: PathStop) => (narrow ? s.cloud.slice(0, 7) : s.cloud);
+  const clouds = [leaving, sel].flatMap((i, k, both) =>
+    i === null || both.indexOf(i) !== k || !stops[i] ? [] : [stops[i]],
+  );
 
   return (
     <section
+      ref={board}
       aria-label="The path, step by step"
       aria-roledescription="carousel"
       inert={move ? true : undefined}
@@ -663,22 +714,24 @@ export function PathJourney({
           aria-label={`Who and what “${stop.title}” is about`}
           className="pointer-events-none absolute inset-0"
         >
-          {cloud.map((item, k) => (
-            <CloudToken
-              key={`${stop.id}-${item.key}`}
-              item={item}
-              index={k}
-              count={cloud.length}
-              shown={isFanned}
-              center={[width / 2, cy]}
-              medallion={M}
-              bounds={[width, H - over]}
-              top={move ? over : stop.side?.length ? SIDE_STRIP : 0}
-              narrow={narrow}
-              reduced={reduced}
-              still={still}
-            />
-          ))}
+          {clouds.flatMap((s) =>
+            cloudOf(s).map((item, k, all) => (
+              <CloudToken
+                key={`${s.id}-${item.key}`}
+                item={item}
+                index={k}
+                count={all.length}
+                shown={isFanned && s === stop}
+                center={[width / 2, cy]}
+                medallion={M}
+                bounds={[width, H - over]}
+                top={move ? over : s.side?.length ? SIDE_STRIP : 0}
+                narrow={narrow}
+                reduced={reduced}
+                still={still}
+              />
+            )),
+          )}
         </ul>
 
         {/* What sits under the medallion: where, what, and its stamp. */}
@@ -794,7 +847,7 @@ export function PathJourney({
         narrow={narrow}
         away={!!move}
       />
-      {move && <Letterbox line={journeyLine(j)} />}
+      {move && uncovered && <Letterbox line={journeyLine(j)} move={DOWN} />}
     </section>
   );
 }
@@ -1012,6 +1065,8 @@ function CloudToken({
   const depth = [0, 6, 10, 16][item.weight];
   return (
     <li
+      // a cloud drawing in, or not out yet, is not this stop's to read
+      aria-hidden={!shown || undefined}
       className="absolute flex flex-col items-center"
       style={{
         left: center[0],
