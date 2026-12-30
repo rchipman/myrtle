@@ -167,7 +167,7 @@ describe("path progress", () => {
   });
 });
 
-describe("cards earned by reading, on a path", () => {
+describe("cards taken without their questions, on a path", () => {
   const taken = (idea: string) => ({ idea, at: clock++, day: "2026-12-01" });
   const s = state({
     reads: [read("d"), read("c")],
@@ -181,6 +181,27 @@ describe("cards earned by reading, on a path", () => {
     const two = pathProgress(scholar, PATH).sessions[1];
     expect(two.complete).toBe(true);
     expect(two.gilt).toBe(false);
+  });
+  it("stamp no stop when a book's deck gave them for reading it", () => {
+    const given = { ...s, takes: [{ ...taken("c"), given: true as const }] };
+    const catalog = {
+      books: [],
+      paths: [
+        {
+          id: "whole-story",
+          sessions: PATH.sessions.map((x) => ({
+            id: x.id,
+            ideas: x.ideas,
+            cards: x.cards.map((c) => c.idea),
+          })),
+        },
+      ],
+    };
+    for (const mode of ["explorer", "scholar"] as const) {
+      const reader = { ...given, mode: { mode, at: clock++ } };
+      expect(pathProgress(reader, PATH).sessions[1].complete).toBe(false);
+      expect(pathsDone(reader, catalog).get("whole-story")?.done).toBe(0);
+    }
   });
 });
 

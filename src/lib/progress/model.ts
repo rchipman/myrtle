@@ -241,10 +241,19 @@ export const echoId = (e: Pick<EchoRecord, "book" | "other" | "link">) =>
 
 /**
  * A card earned by reading every page of its idea, its questions still to
- * answer (Rob, 2026-12-29; at first an Explorer's choice, 2026-12-12). Only the first take of an idea counts;
- * answering every question later turns it into an answered card.
+ * answer (Rob, 2026-12-29; at first an Explorer's choice, 2026-12-12). Only
+ * the first take of an idea counts; answering every question later turns it
+ * into an answered card. `given`: the book's deck gave it for the reading, so
+ * it says nothing of a Path stop. One without it was taken by choice, and
+ * keeps the stop's stamp it earned (sessionSide).
  */
-export const TakeRecord = z.object({ ...meta, idea: Slug, at: At, day: Day });
+export const TakeRecord = z.object({
+  ...meta,
+  idea: Slug,
+  at: At,
+  day: Day,
+  given: z.optional(z.literal(true)),
+});
 export type TakeRecord = z.infer<typeof TakeRecord>;
 
 /**
@@ -460,6 +469,8 @@ export const sessionSide = (
   answers: s.answers.filter((a) =>
     session ? a.session === session : !!a.session,
   ),
+  // a card the book's deck gave was not earned on a stop
+  takes: s.takes.filter((t) => !t.given),
 });
 
 export const EMPTY_PROGRESS: ProgressState = Object.freeze({

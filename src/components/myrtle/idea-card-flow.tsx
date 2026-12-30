@@ -801,9 +801,14 @@ function CardPage({
   useEffect(() => {
     const shown = () => markSeen([cardMomentKey(idea)]);
     const t = window.setTimeout(shown, turning ? CARD_TURN_MS : 0);
+    // Leaving early counts as seen; React's development replay of this effect,
+    // in the same breath as the first, doesn't.
+    let here = false;
+    const settled = window.setTimeout(() => (here = true), 0);
     return () => {
       window.clearTimeout(t);
-      shown();
+      window.clearTimeout(settled);
+      if (here) shown();
     };
   }, [idea, turning]);
   return (

@@ -355,7 +355,7 @@ export function markChapter(
  * Answering its questions later turns it gold; a second take is ignored.
  */
 export function takeCard(idea: string, at: number = Date.now()) {
-  const record: TakeRecord = { idea, at, day: localDay(at) };
+  const record: TakeRecord = { idea, at, day: localDay(at), given: true };
   update((p, stamp) => ({ ...p, takes: [...p.takes, stamp(record)] }));
 }
 

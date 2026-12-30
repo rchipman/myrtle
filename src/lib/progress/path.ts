@@ -146,8 +146,8 @@ export function pathProgress(
   // Only what was done inside the sessions: the books keep their own.
   state = sessionSide(state);
   const read = new Set(state.reads.map((r) => r.idea));
-  // A card earned by reading counts on the way only while the reader
-  // explores: a Scholar's path asks for the questions.
+  // A card taken without its questions counts on the way only while the
+  // reader explores: a Scholar's path asks for the questions.
   const scholar = readerMode(state) === "scholar";
   const finishedMarks = (id: string) =>
     Object.hasOwn(state.seen, stopFinishedKey(path.id, id));
@@ -161,7 +161,8 @@ export function pathProgress(
   );
   // Answered: won by its questions, never one earned by reading.
   const answered = new Set(cards.filter((c) => !c.explorer).map((c) => c.idea));
-  // Taken counts toward the ink stamp in either mode (old takes keep theirs).
+  // Taken by choice counts toward the ink stamp in either mode: those old
+  // takes keep theirs. A card a book's deck gave never does (sessionSide).
   const taken = new Set(cards.map((c) => c.idea));
   // A card won by answering its questions on a stop says the idea was read
   // there, though the read's 20 seconds never counted (passport-wrong-stamp:
