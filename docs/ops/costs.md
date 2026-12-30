@@ -83,8 +83,8 @@ Google Cloud billing has the real bill; its budgets only alert.
 included. Zoho Mail is on its free plan. myrtlebible.org and .com renew through
 Vercel once a year (next 2027-12-10), billed to the team's card.
 
-**No account, no bill.** openbible.com and archive.org (the readings, until the
-mirror is on), OpenFreeMap (maps), Wikimedia Commons (paintings).
+**No account, no bill.** openbible.com and archive.org (only the copying: the
+readings play from the mirror), OpenFreeMap (maps), Wikimedia Commons (paintings).
 
 ## What it does not cover
 

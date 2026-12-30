@@ -90,8 +90,9 @@ with its object's ETag.
 ## The readings mirror
 
 The Bible readings (Bob Souer's BSB and openbible.com's other voices,
-LibriVox's KJV on archive.org, all public domain) can play from the media
-host too (readings-mirror-r2), so a busy month never leans on those sites.
+LibriVox's KJV on archive.org, all public domain) play from the media host
+too (readings-mirror-r2, on since 2026-12-30), so a busy month never leans on
+those sites.
 
 - `scripts/media/mirror-readings.mjs` (`npm run media:mirror-readings`)
   finds every reading URL in `data/audio` (about 2,000 files) and copies
@@ -126,7 +127,7 @@ host too (readings-mirror-r2), so a busy month never leans on those sites.
 - The credits keep naming the sources (they read the data's `source`, not
   the URL). While the mirror is on, `next.config.ts` leaves openbible.com and
   archive.org out of the CSP's media-src; `scripts/check/pages.json`'s hosts
-  drop them in the commit that turns it on.
+  leave them out too. Turning it off means putting them back there.
 
 ## The guard
 
