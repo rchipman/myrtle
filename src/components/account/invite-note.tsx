@@ -71,6 +71,11 @@ export function InviteClosedNote({ status }: { status: Closed }) {
   const { title, text } = INVITE_CLOSED[status];
   async function submit(e: FormEvent) {
     e.preventDefault();
+    // Too short to be a code: said here, not sent, as the email field does.
+    if (code.trim().length < 4) {
+      setMessage("Type the code from your invite first.");
+      return;
+    }
     setBusy(true);
     setMessage("");
     const got = await tryInviteCode(code);
@@ -106,11 +111,10 @@ export function InviteClosedNote({ status }: { status: Closed }) {
             onChange={(e) => setCode(e.target.value)}
             className="min-h-11 min-w-0 flex-1 basis-56 rounded-pill border border-rule-strong bg-page px-(--space-4) font-ui tracking-[0.08em] text-ink uppercase focus-visible:outline-2 focus-visible:outline-focus"
           />
-          <Button
-            type="submit"
-            className="w-full"
-            disabled={busy || code.trim().length < 4}
-          >
+          {/* Filled from the start, never faded while the field is empty: it
+              is the panel's one action (Rob, 2026-12-28: "yes filled
+              button"). */}
+          <Button type="submit" className="w-full" disabled={busy}>
             Use this code
           </Button>
         </div>
