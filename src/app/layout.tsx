@@ -88,7 +88,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ListenTour />
         {/* Cookieless page counts, free tier (Rob, 2026-12-10). */}
         <Analytics />
-        <SpeedInsights />
+        {/* One page load in 20 reports its speed, so launch traffic stays inside
+            the free tier's 10,000 events per 30 days: past that, Vercel stops
+            collecting for at least 14 days (speed-insights-plus). */}
+        <SpeedInsights sampleRate={0.05} />
       </body>
     </html>
   );

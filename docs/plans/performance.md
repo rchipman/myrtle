@@ -58,6 +58,9 @@ off here as they ship.
         10,000 data points on Pro). Rob and Claude agreed to stay free until
         launch and measure with Lighthouse and timed visits; reconsider Plus
         for launch month.
+      - 2026-12-29: staying free for launch, with one page load in 20 reporting
+        (`sampleRate` 0.05 in `src/app/layout.tsx`). Room for about 40,000
+        page views a month; if Web Analytics shows more, lower it.
       - 2026-12-13, myrtlebible.org at a32ad038 (curl, one request at a
         time, pages nobody had opened since the release; raw numbers in the
         session notes). First visit, time to first byte: chapter 6.7 to 7.5 s
