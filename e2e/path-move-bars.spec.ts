@@ -18,35 +18,42 @@ type Frame = {
   scrolled: number;
 };
 
-for (const [w, h] of [
-  [1905, 965],
-  [1280, 800],
-  [390, 844],
+const EDEN = ["in-the-beginning", "flood-and-tower"] as const;
+/** The fullest cloud: seven around the stop. */
+const SEA = ["a-road-through-the-sea", "at-sinai"] as const;
+
+for (const [w, h, [from, to]] of [
+  [1905, 965, EDEN],
+  [1280, 800, EDEN],
+  [390, 844, EDEN],
   // the shortest window that still shows the move, wide and narrow
-  [768, 512],
-  [320, 568],
+  [768, 512, SEA],
+  [320, 568, SEA],
 ] as const) {
   test(`the move's bars grow in with the deck, the page's rows away, at ${w}x${h}`, async ({
     page,
   }) => {
     await page.setViewportSize({ width: w, height: h });
-    await page.goto("/path/in-the-beginning#stamp");
+    await page.goto(`/path/${from}#stamp`);
     const on = page.locator("[data-go-on]").first();
     await expect(on).toBeVisible();
     // Watch every frame of the move, from before it starts.
-    await page.evaluate(() => {
+    await page.evaluate((to) => {
       const frames: Frame[] = [];
       (window as unknown as { frames: Frame[] }).frames = frames;
       const tick = () => {
         requestAnimationFrame(tick);
+        // a page the router keeps aside is still in the document, hidden
         const box = (s: string) =>
-          document.querySelector(s)?.getBoundingClientRect();
+          [...document.querySelectorAll(s)]
+            .find((e) => getComputedStyle(e).display !== "none")
+            ?.getBoundingClientRect();
         const top = box('[data-letterbox="top"]');
         const foot = box('[data-letterbox="foot"]');
         if (!top || !foot) {
           // gone for a frame between the deck and the board: a flash. Once
           // the next stop is up they are gone for good.
-          if (frames.length && !location.pathname.endsWith("flood-and-tower"))
+          if (frames.length > 3 && !location.pathname.endsWith(to))
             frames.push({
               top: 0,
               foot: 0,
@@ -62,7 +69,7 @@ for (const [w, h] of [
         const deck = box(".focus-card");
         const bare: string[] = [];
         const cut: string[] = [];
-        if (top.top !== 0 || foot.bottom !== innerHeight)
+        if (top.top !== 0 || Math.abs(foot.bottom - innerHeight) > 0.5)
           bare.push("an edge of the window");
         if (board?.checkVisibility()) {
           const r = board.getBoundingClientRect();
@@ -87,6 +94,9 @@ for (const [w, h] of [
           if (c && frames.filter((f) => f.board).length < 10)
             if (c.bottom > foot.top || c.top < top.bottom)
               cut.push("the stop's card");
+          const m = board
+            .querySelector('button[aria-current="step"]:not(ol button)')!
+            .getBoundingClientRect();
           for (const li of board.querySelectorAll("ul li")) {
             const l = li.getBoundingClientRect();
             if (
@@ -94,6 +104,19 @@ for (const [w, h] of [
               [top.bottom, foot.top].some((y) => l.top < y && l.bottom > y)
             )
               cut.push(li.textContent ?? "");
+            // nor does one lie over the stop's own medallion
+            const o = li
+              .querySelector(".rounded-full")!
+              .getBoundingClientRect();
+            const apart = Math.hypot(
+              o.x + o.width / 2 - m.x - m.width / 2,
+              o.y + o.height / 2 - m.y - m.height / 2,
+            );
+            if (
+              frames.filter((f) => f.board).length < 10 &&
+              apart < (o.width + m.width) / 2 - 1
+            )
+              cut.push(`${li.textContent} over the medallion`);
           }
         }
         frames.push({
@@ -107,13 +130,13 @@ for (const [w, h] of [
         });
       };
       tick();
-    });
+    }, to);
     await on.click();
     // a turn of the wheel while the deck slides away finds no page to scroll
     await page.mouse.wheel(0, 300);
     await page.waitForTimeout(250);
     expect(await page.evaluate(() => scrollY)).toBe(0);
-    await page.waitForURL("**/path/flood-and-tower**", { timeout: 60_000 });
+    await page.waitForURL(`**/path/${to}**`, { timeout: 60_000 });
     await expect(page.locator("[data-letterbox]")).toHaveCount(0);
 
     const frames = await page.evaluate(

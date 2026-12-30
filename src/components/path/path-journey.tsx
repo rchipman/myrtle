@@ -421,7 +421,16 @@ export function PathJourney({
 
   // Geometry, in stage pixels.
   const H = Math.max(400, height);
-  const M = narrow ? 132 : Math.round(Math.min(220, Math.max(160, H * 0.32)));
+  // (smaller on a move in a short window: cloud, medallion and card all fit
+  // between the bars)
+  const tight = !!move && H < 600;
+  const M = tight
+    ? narrow
+      ? 108
+      : 120
+    : narrow
+      ? 132
+      : Math.round(Math.min(220, Math.max(160, H * 0.32)));
   // The medallion a little above the middle, leaving room for the caption
   // and below the side stop strip at the top, on a path that has any.
   const hasSide = stops.some((s) => s.side?.length);

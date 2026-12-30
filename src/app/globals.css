@@ -2003,6 +2003,11 @@ html[data-atlas-cinema] .cinema-show {
 :has(> [data-moving]) > :not([data-moving]) {
   visibility: hidden;
 }
+/* what sets its own visibility too (the passport), and with no easing out */
+:has(> [data-moving]) > :not([data-moving]) * {
+  visibility: hidden !important;
+  transition: none !important;
+}
 body:has([data-letterbox]) :is([data-sound-pill], #sound-widget-panel) {
   visibility: hidden;
   opacity: 0;
