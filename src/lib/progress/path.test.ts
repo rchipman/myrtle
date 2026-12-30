@@ -185,7 +185,15 @@ describe("cards taken without their questions, on a path", () => {
   it("stamp no stop when a book's deck gave them for reading it", () => {
     const given = { ...s, takes: [{ ...taken("c"), given: true as const }] };
     const catalog = {
-      books: [],
+      books: [
+        {
+          id: "genesis",
+          title: "Genesis",
+          ideas: ["c"],
+          questions: [],
+          cards: [card("c")],
+        },
+      ],
       paths: [
         {
           id: "whole-story",
@@ -197,6 +205,8 @@ describe("cards taken without their questions, on a path", () => {
         },
       ],
     };
+    // the same card taken by choice, before, still does
+    expect(pathsDone(s, catalog).get("whole-story")?.done).toBe(1);
     for (const mode of ["explorer", "scholar"] as const) {
       const reader = { ...given, mode: { mode, at: clock++ } };
       expect(pathProgress(reader, PATH).sessions[1].complete).toBe(false);

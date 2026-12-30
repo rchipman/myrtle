@@ -87,7 +87,7 @@ wrong clock can't decide which edit wins. The keys and tie-breaks:
 - marks (by id) and echoes (by book, other and link): the last edit; a tie
   goes to the removed one. A removed record stays as `gone: true`, so a merge
   cannot bring it back.
-- takes: the first take of each idea.
+- takes: the first take of each idea, one taken by choice before one the deck gave.
 - uses: a device's day of time keeps the larger count; an opening keeps the
   first.
 - plans: the last edit per id. The one running is the one begun last

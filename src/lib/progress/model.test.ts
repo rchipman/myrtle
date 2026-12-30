@@ -201,6 +201,15 @@ describe("cards earned by reading", () => {
       { ...TAKE, idea: "redeemer" },
     ]);
   });
+  it("keeps one taken by choice over an earlier one the deck gave", () => {
+    const a = { ...GOOD, takes: [TAKE] };
+    const b = {
+      ...EMPTY_PROGRESS,
+      takes: [{ ...TAKE, at: 2000, given: true as const }],
+    };
+    expect(bare(mergeProgress(a, b).takes)).toEqual([TAKE]);
+    expect(mergeProgress(a, b)).toEqual(mergeProgress(b, a));
+  });
 });
 
 describe("reflections", () => {

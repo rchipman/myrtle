@@ -927,8 +927,13 @@ export function normalize(s: ProgressState): ProgressState {
     (p) => p.id,
     (r, p) => (compareOrder(r, p) || byJson(r, p)) > 0,
   );
-  // The first take of each idea.
-  const takes = keepOne(ready("takes"), (t) => t.idea, earlier);
+  // The first take of each idea; one taken by choice outranks one the deck
+  // gave, or a merge could lose the Path stamp it earned.
+  const takes = keepOne(
+    ready("takes"),
+    (t) => t.idea,
+    (t, p) => (!t.given === !p.given ? earlier(t, p) : !t.given),
+  );
   // A day's time on a device: the larger count. An opening: the first.
   const uses = keepOne(
     ready("uses"),
