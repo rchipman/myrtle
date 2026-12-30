@@ -32,7 +32,17 @@ for (const [w, h, [from, to]] of [
 ] as const) {
   test(`the move's bars grow in with the deck, the page's rows away, at ${w}x${h}`, async ({
     page,
+    browser,
   }) => {
+    // Another reader makes the move first, so the server has its pictures
+    // resized: a cold one can take longer than the deck waits for them
+    // (PICTURES_MS in path-journey.tsx), and this reader still fetches every one.
+    const other = await browser.newPage({ viewport: { width: w, height: h } });
+    await other.goto(`/path/${from}#stamp`);
+    await other.locator("[data-go-on]").first().click();
+    await other.waitForURL(`**/path/${to}**`, { timeout: 60_000 });
+    await other.waitForLoadState("networkidle");
+    await other.close();
     await page.setViewportSize({ width: w, height: h });
     await page.goto(`/path/${from}#stamp`);
     const on = page.locator("[data-go-on]").first();
