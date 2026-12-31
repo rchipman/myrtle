@@ -1,6 +1,7 @@
 /**
  * The two sign-in emails (account-email-wording) and the settings that send
- * them: each has its link, says how long it works, and fetches nothing.
+ * them: each has its link, says how long it works, and
+ * fetches only Myrtle's own pictures.
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -33,8 +34,27 @@ describe.each(["confirmation", "magic_link"])("the %s email", (kind) => {
     ]);
   });
 
-  it("fetches nothing: no pictures, fonts or scripts", () => {
-    expect(html).not.toMatch(/https?:|<img|<script|<link|url\(|@import/i);
+  it("fetches only Myrtle's own pictures, the same for every reader", () => {
+    const pictures = [...html.matchAll(/<img\b[^>]*?\ssrc="([^"]*)"/g)].map(
+      (m) => m[1],
+    );
+    // the mark and the scene, each for a light and a dark inbox
+    expect(pictures).toHaveLength(4);
+    expect(html.match(/<img\b/g)).toHaveLength(4);
+    for (const src of pictures) {
+      // no query and no template value, so a load says nothing about who
+      expect(src).toMatch(
+        /^https:\/\/media\.myrtlebible\.org\/art\/email\/[a-z0-9-]+\.(png|jpg)$/,
+      );
+      const file = src.replace("https://media.myrtlebible.org", "public");
+      expect(existsSync(join(process.cwd(), file)), file).toBe(true);
+    }
+    const rest = pictures.reduce((h, src) => h.replace(src, ""), html);
+    expect(rest).not.toMatch(/https?:|srcset|<script|<link|url\(|@import/i);
+  });
+
+  it("still says Myrtle with pictures off", () => {
+    expect(html.replace(/<[^>]*>/g, " ")).toMatch(/\bMYRTLE\b/);
   });
 
   it("says one hour, as the link's life is set", () => {

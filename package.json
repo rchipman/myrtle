@@ -42,6 +42,7 @@
     "check:clip-tails": "tsx scripts/validate/clip-tails.ts",
     "verse": "tsx scripts/bible/verse.ts",
     "brand": "tsx scripts/assets/brand-icons.ts",
+    "art:email": "tsx scripts/assets/email-art.ts",
     "art:world": "tsx scripts/assets/chart-world.ts",
     "art:borders": "tsx scripts/assets/borders.ts",
     "art:trail-stills": "tsx scripts/assets/trail-stills.ts",
