@@ -21,7 +21,13 @@
  *   node ~/Dev/studio/kit/heavy.mjs run myrtle simulator -- npm run audio:iphone
  */
 import { execFileSync, spawn, type ChildProcess } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import {
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { createServer } from "node:net";
 import { homedir } from "node:os";
 import { join } from "node:path";
@@ -439,6 +445,9 @@ async function main() {
       ...["-v", "error", "-y", "-ss", at.toFixed(2), "-i", video, "-frames:v", "1"],
       ...["-vf", vf, join(OUT, name)],
     ]);
+  // an earlier run's pictures would read as this one's
+  for (const old of readdirSync(OUT))
+    if (/^fault-\d+-\w+\.png$/.test(old)) rmSync(join(OUT, old));
   for (const [i, f] of found.slice(0, 12).entries())
     still((f.from + f.to) / 2, `fault-${i + 1}-${f.kind}.png`);
   const every = Math.max(1, Math.round(seconds / 24));

@@ -10,6 +10,7 @@ import {
 
 const PAPER = [250, 246, 238];
 const TINT = [214, 201, 176];
+const INK = [120, 90, 20];
 
 /** Paper with lines of "letters", and a wash behind the words given. */
 function page(washed: Word[]): Frame {
@@ -42,6 +43,14 @@ describe("the word light in a recording", () => {
     expect(isLit(page([a]), a.boxes[0])).toBe(true);
     expect(isLit(page([a]), b.boxes[0])).toBe(false);
     expect(isLit(page([a]), { x: 10, y: 400, w: 40, h: 18 })).toBe(undefined);
+  });
+
+  it("doesn't take a thin bold letter's ink for the light", () => {
+    const f = page([]);
+    // a bold "I": a stem and serifs over most of a narrow box
+    for (let y = 38; y < 52; y++)
+      for (let x = 12; x < 17; x++) f.data.set(INK, (y * f.width + x) * 3);
+    expect(isLit(f, { x: 10, y: 36, w: 8, h: 18 })).toBe(false);
   });
 
   it("finds nothing wrong when only the word being said is lit", () => {

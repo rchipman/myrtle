@@ -28,7 +28,8 @@ const LIT = 14;
 const MIN = 5;
 
 /** The ground a box is painted on: paper is lighter than the letters on it,
- * so each channel's 75th percentile is ground, not ink. */
+ * so each channel's 90th percentile is ground, not ink (a bold "I" is more ink
+ * than paper at the 75th). */
 export function ground(f: Frame, b: Box): number[] | undefined {
   const x0 = Math.max(0, Math.round(b.x));
   const y0 = Math.max(0, Math.round(b.y));
@@ -42,7 +43,7 @@ export function ground(f: Frame, b: Box): number[] | undefined {
         channels[c].push(f.data[(y * f.width + x) * 3 + c]);
   return channels.map((v) => {
     v.sort((a, z) => a - z);
-    return v[Math.floor(v.length * 0.75)];
+    return v[Math.floor(v.length * 0.9)];
   });
 }
 
