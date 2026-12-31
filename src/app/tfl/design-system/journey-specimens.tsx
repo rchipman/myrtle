@@ -23,6 +23,7 @@ import { BookButton } from "@/components/progress/book-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { BibleAwards } from "@/components/progress/bible-awards";
+import { ReadingPlan } from "@/components/progress/reading-plan";
 import { DeckSets } from "@/components/progress/deck-sets";
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
 import { SECTIONS } from "@/lib/bible/sections";
@@ -38,6 +39,15 @@ import {
   type CoverBook,
 } from "@/components/progress/journey-row";
 import { LevelLine, PortraitPicker } from "@/app/(site)/journey/levels-header";
+import { addDays } from "@/lib/progress/dates";
+import { useToday } from "@/lib/progress/hooks";
+import {
+  EMPTY_PROGRESS,
+  normalize,
+  type ProgressState,
+} from "@/lib/progress/model";
+import type { PathInfo } from "@/lib/progress/path";
+import type { PlanStart } from "@/lib/progress/plan-words";
 import { LEVELS, XP_AT, levelFor } from "@/lib/progress/levels";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { CardBackView } from "@/lib/content/card-back";
@@ -97,6 +107,62 @@ export function JourneyHeaderSpecimen() {
         from level 10; never Jesus or God.
       </p>
     </div>
+  );
+}
+
+/**
+ * ReadingPlan in each of its moments, from made-up progress and the real
+ * content. Inert: a press here must not start a plan in this browser.
+ */
+export function ReadingPlanSpecimen({ paths }: { paths: PathInfo[] }) {
+  const today = useToday();
+  if (!today) return null;
+  const start = addDays(today, -2);
+  // day 3 of the New Testament in two months, this many chapters read
+  const at = (read: number) =>
+    normalize({
+      ...EMPTY_PROGRESS,
+      chapters: Array.from({ length: read }, (_, i) => ({
+        book: "matthew",
+        chapter: i + 1,
+        read: true,
+        at: i + 1,
+        day: addDays(start, Math.min(2, Math.floor(i / 4.5))),
+      })),
+      plans: [
+        {
+          id: "specimen",
+          seq: 1,
+          what: ["testament:nt"],
+          start,
+          end: addDays(start, 59),
+          begun: [1, 1],
+          at: 1,
+          day: start,
+        },
+      ],
+    });
+  const show = (progress: ProgressState, open: PlanStart | null) => (
+    <div inert>
+      <ReadingPlan
+        progress={progress}
+        today={today}
+        paths={paths}
+        open={open}
+      />
+    </div>
+  );
+  return (
+    <States
+      label="Reading plan"
+      states={[
+        { id: "choose", label: "Choose", node: show(EMPTY_PROGRESS, null) },
+        { id: "setup", label: "Set up", node: show(EMPTY_PROGRESS, "nt") },
+        { id: "own", label: "Your own", node: show(EMPTY_PROGRESS, "own") },
+        { id: "today", label: "Today", node: show(at(10), null) },
+        { id: "done", label: "Done today", node: show(at(12), null) },
+      ]}
+    />
   );
 }
 

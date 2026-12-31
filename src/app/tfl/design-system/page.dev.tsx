@@ -101,6 +101,7 @@ import { BOOKS, BOOK_BY_OSIS, bookSlug } from "@/lib/bible/books";
 import { openBook, shelfGroups } from "@/lib/content/shelf";
 import { glossed } from "@/components/myrtle/glossed";
 import { DatedText } from "@/components/myrtle/date-chip";
+import { pathIndex, visiblePaths } from "@/lib/content/paths";
 import type { EraId } from "@/lib/story";
 import {
   AwardSpecimen,
@@ -110,6 +111,7 @@ import {
   DeckSpecimen,
   JourneyHeaderSpecimen,
   PassportSpecimen,
+  ReadingPlanSpecimen,
   ScreenSpecimen,
 } from "./journey-specimens";
 import { journeyStations, visibleDive } from "@/lib/content/site-content";
@@ -460,6 +462,12 @@ const SECTIONS: ReadonlyArray<readonly [string, string, Rating, string]> = [
     "Settings' Account section: sign in, sign out, delete. Shown only while accounts are on.",
   ],
   [
+    "reading-plan",
+    "Reading plan",
+    "keep",
+    "My Journey's plan: choose, set up, today. Shown only while accounts are on.",
+  ],
+  [
     "glossary-pages",
     "Glossary",
     "keep",
@@ -543,6 +551,7 @@ const GROUPS: ReadonlyArray<readonly [string, readonly string[]]> = [
     [
       "journey-page",
       "account",
+      "reading-plan",
       "journey-header",
       "books",
       "book-covers",
@@ -611,6 +620,7 @@ export default function DesignPage() {
   const bookBacks = Object.fromEntries(
     BOOKS.map(bookSlug).map((id) => [id, cardBack(id)]),
   );
+  const planPaths = visiblePaths().flatMap((p) => pathIndex(p.id) ?? []);
   // One book cover of each kind: their framings and small words differ.
   const coverKinds = shelfGroups().flatMap((g) =>
     g.books
@@ -2107,6 +2117,17 @@ export default function DesignPage() {
                   },
                 ]}
               />
+            </Both>
+          </Section>
+
+          <Section
+            id="reading-plan"
+            title="Reading plan"
+            note="ReadingPlan (progress/reading-plan.tsx), the panel above the Cards row on My Journey, only while accounts are on (mock C). In turn: the five plans with their real minutes a day; the one chosen being set up, how long or minutes a day on the left and what that comes to on the right; then today's reading, what is read of it, the next chapter as the one filled button, and how far the whole plan is. Shown here from made-up progress; nothing presses."
+            height={560}
+          >
+            <Both>
+              <ReadingPlanSpecimen paths={planPaths} />
             </Both>
           </Section>
 

@@ -112,6 +112,9 @@ import { JourneySkeleton } from "@/components/myrtle/skeletons";
 import { AccountPanel, BAND_FOOT } from "@/components/account/account-panel";
 import { accountsOn } from "@/lib/account/flag";
 import { useInvite, useSignInHere } from "@/lib/account/invite";
+import { HubMedallion } from "@/components/progress/hub-medallion";
+import { ReadingPlan, usePlanOpen } from "@/components/progress/reading-plan";
+import { runningPlan } from "@/lib/progress/plans";
 import { SESSION_KEY } from "@/lib/account/client";
 import { ACCOUNT_OFFER_KEY, shouldOfferAccount } from "@/lib/account/offer";
 
@@ -352,6 +355,11 @@ function Hub({
   weavings: WeavingView[];
 }) {
   const signInHere = useSignInHere();
+  // Reading plans show only where accounts are open (reading-plans-page).
+  // While one runs or is being set up, its button is the page's filled one.
+  const planOpen = usePlanOpen();
+  const planLeads =
+    signInHere && (planOpen !== null || runningPlan(j.progress) !== null);
   const last = lastViewedOnSite(j.progress);
   const byIdea = new Map(faces.map((f) => [f.idea, f]));
   const newest = [...j.cards]
@@ -443,7 +451,7 @@ function Hub({
             {reviewLink && (
               <ButtonLink
                 href={reviewLink.href}
-                variant={last ? "secondary" : "primary"}
+                variant={last || planLeads ? "secondary" : "primary"}
                 aria-label={`Review: ${reviewLink.detail}`}
                 title={reviewLink.detail}
               >
@@ -455,7 +463,14 @@ function Hub({
                 )}
               </ButtonLink>
             )}
-            {last && <ButtonLink href={last.href}>Continue reading</ButtonLink>}
+            {last && (
+              <ButtonLink
+                href={last.href}
+                variant={planLeads ? "secondary" : "primary"}
+              >
+                Continue reading
+              </ButtonLink>
+            )}
           </div>
         </div>
       )}
@@ -467,6 +482,18 @@ function Hub({
         paths={paths}
         testaments={j.facts.testamentTests}
       />
+
+      {signInHere && (
+        <div className="mt-6">
+          <ReadingPlan
+            progress={j.progress}
+            today={j.today}
+            paths={paths}
+            ideaTitles={data.cardTitles}
+            open={planOpen}
+          />
+        </div>
+      )}
 
       <nav aria-label="Your journey" className="mt-6">
         <ul className={cn(CARD, "divide-y divide-rule p-0")}>
@@ -542,42 +569,6 @@ export type BookCoverArt = {
   nudity?: true;
   swap?: SwapFields;
 };
-
-/**
- * A hub row's sketch medallion (Rob, 2026-12-08: "can get some sketches for
- * the categories there"), a stand-in that follows the AI art setting: with it
- * off, the row's own icon shows instead.
- */
-function HubMedallion({
-  sketch,
-  icon: Icon,
-}: {
-  sketch: string;
-  icon: LucideIcon;
-}) {
-  return (
-    <span
-      aria-hidden
-      className="relative size-11 shrink-0 rounded-full p-[1.5px]"
-      style={{ background: "var(--medallion-canvas)" }}
-    >
-      <Image
-        src={`/art/portraits/placeholder-hub-${sketch}-medallion.webp`}
-        alt=""
-        width={44}
-        height={44}
-        sizes="44px"
-        className="block size-full rounded-full object-cover"
-      />
-      <span
-        data-ai-art-icon
-        className="absolute inset-0 items-center justify-center rounded-full border border-rule-strong bg-surface text-ink-muted"
-      >
-        <Icon className="size-5" strokeWidth={1.5} />
-      </span>
-    </span>
-  );
-}
 
 /** Whether this browser holds an account session (accounts on only). */
 function useSignedIn(): boolean {

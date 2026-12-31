@@ -24,7 +24,7 @@
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { bookTestId } from "@/lib/progress/chapters";
 import { nextLift, type Journey } from "@/components/progress/lifts";
-import { localDay } from "@/lib/progress/dates";
+import { addDays, localDay } from "@/lib/progress/dates";
 import { journeySummary } from "@/lib/progress/milestones";
 import {
   EMPTY_PROGRESS,
@@ -103,6 +103,10 @@ export type Recipe = {
   dives?: Record<string, Amount>;
   /** Of those, how many of the first are answered wrong (a finished weaving without its diamond). */
   diveMisses?: Record<string, number>;
+  /** A reading plan running: what it reads (PlanRecord's names, "testament:nt"),
+   * how many days ago it began, and how many days it has. `chapters` read
+   * within those days count toward it. */
+  plan?: { what: string[]; begun: number; days: number };
   /** Leave what was reached uncelebrated, so the celebrations play. Default: all seen.
    * "weaving" leaves only each finished dive's weaving still to come off its loom. */
   celebrate?: boolean | "weaving";
@@ -339,6 +343,22 @@ export function buildRecipe(
     const at = now - 60_000 - dayBack * DAY_MS - (n - i) * 1000;
     record({ at, day: localDay(at) });
   });
+  if (recipe.plan) {
+    const { what, begun, days: long } = recipe.plan;
+    const day = addDays(localDay(now), -begun);
+    s.plans = [
+      {
+        id: "reviewplan",
+        seq: 1,
+        what,
+        start: day,
+        end: addDays(day, long - 1),
+        begun: [1, now - 60_000],
+        at: now - 60_000,
+        day,
+      },
+    ];
+  }
   if (recipe.mode) s.mode = { mode: recipe.mode, at: now - 60_000 };
   return normalize(s);
 }

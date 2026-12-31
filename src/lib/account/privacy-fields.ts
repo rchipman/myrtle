@@ -25,7 +25,7 @@ export const STORED: Record<string, string> = {
     "when you last used Myrtle signed in, kept after you sign out so the account isn't taken for unused",
   "progress.id": "the same number, tying your progress to your account",
   "progress.doc":
-    "your progress: what you read, heard and marked, your highlights, saved echoes, cards, stamps and awards",
+    "your progress: what you read, heard and marked, your highlights, saved echoes, reading plans, cards, stamps and awards",
   "progress.journal":
     "your notes and reflections, encrypted before they are stored with a key kept apart from them",
   "progress.settings":

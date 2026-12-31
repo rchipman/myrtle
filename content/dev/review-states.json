@@ -375,6 +375,54 @@
     }
   },
   {
+    "name": "plan-choose",
+    "group": "Reader stages",
+    "shows": "One chapter of Genesis read and no reading plan yet: with accounts on, My Journey offers the five plans",
+    "path": "/journey#plan",
+    "recipe": {
+      "chapters": {
+        "genesis": 1
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
+    }
+  },
+  {
+    "name": "plan-setup",
+    "group": "Reader stages",
+    "shows": "Setting up the New Testament in a month: with accounts on, how long, the start day and the minutes a day",
+    "path": "/journey#plan-nt",
+    "recipe": {
+      "chapters": {
+        "genesis": 1
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
+    }
+  },
+  {
+    "name": "plan-today",
+    "group": "Reader stages",
+    "shows": "Day 3 of the New Testament in two months, ten chapters read, some of today's among them: with accounts on, My Journey shows what is left today",
+    "path": "/journey#plan",
+    "recipe": {
+      "days": 3,
+      "chapters": {
+        "matthew": 10
+      },
+      "plan": {
+        "what": ["testament:nt"],
+        "begun": 2,
+        "days": 60
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
+    }
+  },
+  {
     "name": "level-up",
     "group": "Reader stages",
     "shows": "Just reached level 2: My Journey offers its new portraits once, until one is picked or the reader keeps their own",

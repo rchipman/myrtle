@@ -108,6 +108,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 - **An invite to sign in**: `InviteOpenNote` and `InviteClosedNote` (account/invite-note.tsx), a PANEL_INSET note with a ticket in the Account band, only after an invite link was opened on this browser (account-invite-codes, mock A); open, it sits under the band's words and the sign-in buttons stay; used up, ended or unknown, it says so in place of them, with an Invite code field built like the email-link field. Pages: /journey/settings. Specimen: #account.
 - **Tell a new level, once**: `LevelUp` (journey/levels-header.tsx), a `PANEL_RAISED` row under the reader's name with the level and place, its new portraits at 44px and Keep my portrait as a `QUIET_LINK`; the account offer waits until it is answered. Review state level-up. Pages: /journey. Specimen: #journey-header.
 - **Offer once to save progress to an account**: `SaveOffer` in the My Journey hub (journey-view.tsx), a `PANEL_INSET` note under the reader's name with the Settings row's medallion, a quiet Not now and Sign in as an underlined link to Settings' Account band; never a toast, a dialog or in the reader. Shown by `shouldOfferAccount` (src/lib/account/offer.ts); review state account-offer, with accounts on. Pages: /journey. Specimen: #journey-page.
+- **Read to a plan**: `ReadingPlan` (progress/reading-plan.tsx), one `PANEL_RAISED` above the Cards row on My Journey, shown only while accounts are on (reading-plans-page, mock C): choose, set up (`#plan-nt` and its like in the address, so Back works), then today's reading, where the next chapter is the page's one filled action. Its words and lengths are src/lib/progress/plan-words.ts. Review states plan-choose, plan-setup, plan-today. Pages: /journey. Specimen: #reading-plan.
 - **The site's frame**: `SiteHeader`, `StoryRibbon`, `SiteFooter` (shell/); on a focus page `FocusBar` (shell/focus-bar.tsx) with `FocusJourneyBadge`. Pages: everywhere. Specimen: #shell.
 - **Back to the top of a long page**: `BackToTop` (shell/back-to-top.tsx). Pages: every long page. Specimen: #back-to-top.
 
@@ -161,6 +162,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/print-page.tsx`: `PrintButton`, `PrintInParchment`. Prints this page in the light palette, its folds open (/groups, idea pages).
 - `myrtle/page-code.tsx`: `PageCode`. The QR code to a page, on paper only (/groups, idea pages).
 - `myrtle/idea-print.tsx`: `PrintedRunningLine`, `PrintedSources`, `PrintedQuestions`, `PrintedFoot`. What an idea page says only on paper: its name on later sheets, sources in full, questions with a circle by each choice, the answers beside the code.
+- `progress/hub-medallion.tsx`: `HubMedallion`. The small round sketch leading a My Journey row or panel, its icon with the AI art off.
 - `progress/idea-start.tsx`: `IdeaStart`. The idea page's call to begin, or to pick up, with Print beside it.
 - `progress/journal-parts.tsx`: `JournalReflections`, `JournalQuestions`. The journal's reflections and answered questions.
 - `progress/journey-book.tsx`: `JourneyBook`. A book as the reader's own: leather cover that lifts and opens on its chapters.
@@ -169,6 +171,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/look-it-up.tsx`: `LookItUp`. A pane of notes, highlights and the Bible during a review.
 - `progress/marks.tsx`: `CardMark`, `BookEmblem`. A collected card's corner mark; a book's round emblem.
 - `progress/modal-chrome.tsx`: `ModalDim`, `ModalClose`. The one chrome of every My Journey modal.
+- `progress/reading-plan.tsx`: `ReadingPlan`. My Journey's reading plan: choose, set up, today.
 - `progress/weaving-celebration.tsx`: `WeavingCelebration`. The celebration when a deep dive's last sitting is finished: the last band weaves in and the cloth comes off its loom. `deep-dive/use-weaving-moment.ts` says when it, or a band on the loom, plays.
 - `progress/passport-celebration.tsx`: `PassportCelebration`. The celebration when a path is walked.
 - `progress/progress-pop.tsx`: `Poppable`, `Popover`. A thing that opens its progress when pressed.
