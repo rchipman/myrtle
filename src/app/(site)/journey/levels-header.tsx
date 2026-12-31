@@ -185,7 +185,7 @@ export function LevelUp({ xp }: { xp: number }) {
       role="status"
       className={cn(
         PANEL_RAISED,
-        "mt-(--space-7) grid items-center gap-x-(--space-5) gap-y-(--space-2) px-(--space-5) py-(--space-4) sm:grid-cols-[minmax(0,1fr)_auto]",
+        "mt-(--space-7) grid items-center gap-x-(--space-5) gap-y-(--space-2) px-(--space-4) py-(--space-4) sm:grid-cols-[minmax(0,1fr)_auto] sm:px-(--space-5)",
       )}
     >
       <div className="min-w-0">
@@ -197,8 +197,8 @@ export function LevelUp({ xp }: { xp: number }) {
           to choose from.
         </p>
       </div>
-      <div className="flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-2)">
-        <div className="flex gap-(--space-3)">
+      <div className="flex flex-wrap items-center justify-between gap-x-(--space-2) gap-y-(--space-2) sm:gap-x-(--space-5)">
+        <div className="flex gap-(--space-2) sm:gap-(--space-3)">
           {here.portraits.map((p) => (
             <button
               key={p}
