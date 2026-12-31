@@ -74,6 +74,9 @@ describe("the word light in a recording", () => {
     f.look(page([a, b]), { t: 0, lit: b, left: [a] });
     f.look(page([b]), { t: 100, lit: b, left: [a] });
     expect(f.found()).toEqual([]);
+    // nor two of them with a right one between
+    f.look(page([a, b]), { t: 200, lit: b, left: [a] });
+    expect(f.found()).toEqual([]);
   });
 
   it("judges no picture while the light or the page is moving", () => {

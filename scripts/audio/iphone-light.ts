@@ -94,6 +94,7 @@ export function settled(
  * seen only once. */
 export class Faults {
   private open = new Map<string, Fault>();
+  private done: Fault[] = [];
   /** Settled pictures read, and words judged in them. */
   looks = 0;
   judged = 0;
@@ -101,7 +102,8 @@ export class Faults {
   readonly seen = new Set<string>();
   readonly chips = new Set<string>();
 
-  look(f: Frame, s: Sample) {
+  /** Holds the picture filmed at `t` to what the page said then. */
+  look(f: Frame, s: Sample, t = s.t) {
     this.looks++;
     if (s.lit) {
       const lit = s.lit.boxes.map((b) => isLit(f, b));
@@ -110,14 +112,24 @@ export class Faults {
         if (lit.includes(true)) {
           this.seen.add(s.lit.word);
           if (s.lit.chip) this.chips.add(s.lit.word);
-        } else this.add("missing", s.lit, s.t);
+          this.right("missing", s.lit);
+        } else this.add("missing", s.lit, t);
       }
     }
     for (const w of s.left) {
       if (w.id === s.lit?.id) continue;
       this.judged++;
-      if (w.boxes.some((b) => isLit(f, b))) this.add("stale", w, s.t);
+      if (w.boxes.some((b) => isLit(f, b))) this.add("stale", w, t);
+      else this.right("stale", w);
     }
+  }
+
+  /** Painted right again: the next wrong look starts a new fault. */
+  private right(kind: Fault["kind"], w: Word) {
+    const key = `${kind}:${w.id}`;
+    const old = this.open.get(key);
+    if (old) this.done.push(old);
+    this.open.delete(key);
   }
 
   private add(kind: Fault["kind"], w: Word, t: number) {
@@ -138,6 +150,8 @@ export class Faults {
   }
 
   found(): Fault[] {
-    return [...this.open.values()].filter((f) => f.looks > 1);
+    return [...this.done, ...this.open.values()]
+      .filter((f) => f.looks > 1)
+      .sort((a, b) => a.from - b.from);
   }
 }

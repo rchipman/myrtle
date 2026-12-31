@@ -295,6 +295,7 @@ async function* frames(file: string, width: number, height: number) {
       "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
     { stdio: ["ignore", "pipe", "inherit"] },
   );
+  const ended = new Promise((r) => ff.on("close", r));
   let rest: Buffer = Buffer.alloc(0);
   let n = 0;
   for await (const chunk of ff.stdout) {
@@ -304,10 +305,12 @@ async function* frames(file: string, width: number, height: number) {
       rest = rest.subarray(size);
     }
   }
+  if ((await ended) !== 0)
+    throw new Error(`${file} couldn't be read to its end`);
 }
 
 type Mark = { t: number; w: number };
-type Log = { mark: Mark; samples: Sample[] };
+type Log = { base: string; seconds: number; mark: Mark; samples: Sample[] };
 
 /** Plays the stop in the simulator and films it to `video`. */
 async function record(video: string): Promise<Log> {
@@ -355,6 +358,8 @@ async function record(video: string): Promise<Log> {
     await safari.press("Play");
     await wait(SECONDS * 1000);
     return {
+      base: BASE,
+      seconds: SECONDS,
       mark,
       samples: await safari.run<Sample[]>("return window.__light"),
     };
@@ -377,7 +382,9 @@ async function main() {
   const log = join(OUT, "light.json");
   if (!argv.includes("--again"))
     writeFileSync(log, JSON.stringify(await record(video)));
-  const { mark, samples } = JSON.parse(readFileSync(log, "utf8")) as Log;
+  const { base, seconds, mark, samples } = JSON.parse(
+    readFileSync(log, "utf8"),
+  ) as Log;
   if (!samples.some((s) => s.lit))
     throw new Error("no word was lit: the narration didn't play");
 
@@ -407,11 +414,13 @@ async function main() {
       start = at;
       top = rows[0] - FLASH_TOP;
     }
-    const s = settled(samples, mark.t + at - start);
+    const t = mark.t + at - start;
+    const s = settled(samples, t);
     if (!s) continue;
     faults.look(
       { width, height: height - top, data: data.subarray(top * width * 3) },
       s,
+      t,
     );
   }
   if (start === undefined)
@@ -432,14 +441,14 @@ async function main() {
     ]);
   for (const [i, f] of found.slice(0, 12).entries())
     still((f.from + f.to) / 2, `fault-${i + 1}-${f.kind}.png`);
-  const every = Math.max(1, Math.round(SECONDS / 24));
+  const every = Math.max(1, Math.round(seconds / 24));
   still(0, "sheet.jpg", `fps=1/${every},scale=220:-1,tile=8x3`);
 
   const report = {
     stop: STOP,
-    base: BASE,
+    base,
     oldLight: OLD,
-    seconds: SECONDS,
+    seconds,
     pictures: faults.looks,
     judged: faults.judged,
     litSeen: faults.seen.size,
