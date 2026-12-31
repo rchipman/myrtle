@@ -14,7 +14,9 @@
  * report.
  *
  *   node scripts/art/path-slide-visuals.mjs --base http://127.0.0.1:3000 \
- *     [--path whole-story] [--json out.json]
+ *     [--path whole-story] [--stops id,id] [--json out.json]
+ *
+ * Three stops are read at a time; --stops reads only those named.
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -29,6 +31,7 @@ const opt = (k, d) => {
 const base = opt("--base", "http://127.0.0.1:3000").replace(/\/$/, "");
 const pathId = opt("--path", "whole-story");
 const out = opt("--json");
+const only = opt("--stops")?.split(",");
 
 const path = JSON.parse(
   readFileSync(join(ROOT, `content/paths/${pathId}.json`), "utf8"),
@@ -36,12 +39,16 @@ const path = JSON.parse(
 const stops = [
   ...path.sessions.map((s) => ({ id: s.id, side: false })),
   ...(path.sideStops ?? []).map((s) => ({ id: s.id, side: true })),
-];
+].filter((s) => !only || only.includes(s.id));
+const unknown = only?.filter((id) => !stops.some((s) => s.id === id)) ?? [];
+if (unknown.length) {
+  console.error(`No such stop on ${pathId}: ${unknown.join(", ")}`);
+  process.exit(1);
+}
 
 const browser = await chromium.launch();
-const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
-const result = [];
-for (const stop of stops) {
+const result = new Array(stops.length);
+async function readStop(page, stop, at) {
   await page.goto(`${base}/path/${stop.id}`, { waitUntil: "networkidle" });
   await page.waitForSelector("section[data-step]");
   const slides = await page.evaluate(() => {
@@ -68,6 +75,15 @@ for (const stop of stops) {
           `${s.dataset.standin}${s.dataset.standinFor ? ` (${s.dataset.standinFor})` : ""}`,
       );
     const rows = [];
+    // the opening slide's sketch sits above its section, in the deck's frame
+    const lead = [...document.images].filter(
+      (v) =>
+        decodeURIComponent(v.src).includes("/art/paths/sketch/") &&
+        !v.closest("section[data-step], .idea-backdrop") &&
+        v.getClientRects().length,
+    );
+    const opening = () =>
+      rows.length ? [] : lead.map((v) => `img ${v.src.split("&")[0]}`);
     for (const sec of document.querySelectorAll("section[data-step]")) {
       const step = sec.id;
       const title = sec.querySelector("h2")?.textContent?.trim() ?? "";
@@ -78,7 +94,7 @@ for (const stop of stops) {
           title,
           slide: title,
           n: 0,
-          visuals: visuals(sec),
+          visuals: [...opening(), ...visuals(sec)],
           standins: standins(sec),
         });
         continue;
@@ -88,7 +104,7 @@ for (const stop of stops) {
       ];
       cards.forEach((c, n) => {
         // the step's own parts outside the deck (its lead) go with its first card
-        const outside = n === 0 ? visuals(sec, deck) : [];
+        const outside = n === 0 ? [...opening(), ...visuals(sec, deck)] : [];
         rows.push({
           step,
           title,
@@ -102,10 +118,20 @@ for (const stop of stops) {
     }
     return rows;
   });
-  result.push({ stop: stop.id, side: stop.side, slides });
+  result[at] = { stop: stop.id, side: stop.side, slides };
   console.log(
     `${stop.id}: ${slides.length} slides, ${slides.filter((s) => !s.visuals.length).length} without`,
   );
 }
+const queue = stops.map((stop, at) => ({ stop, at }));
+await Promise.all(
+  Array.from({ length: Math.min(3, queue.length) }, async () => {
+    const page = await browser.newPage({
+      viewport: { width: 1280, height: 900 },
+    });
+    for (let next = queue.shift(); next; next = queue.shift())
+      await readStop(page, next.stop, next.at);
+  }),
+);
 await browser.close();
 if (out) writeFileSync(out, JSON.stringify(result, null, 2));
