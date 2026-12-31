@@ -33,7 +33,9 @@ import {
 } from "@/components/myrtle/skeleton";
 import { HubMedallion } from "@/components/progress/hub-medallion";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
+import { useSignInHere } from "@/lib/account/invite";
 import { cn } from "@/lib/cn";
+import { activeReview, REVIEW_CHANGE_EVENT } from "@/lib/dev/review-storage";
 import { addDays, daysBetween, type Day } from "@/lib/progress/dates";
 import { useFetchedJson, useFetchFailed } from "@/lib/progress/hooks";
 import type { PlanRecord, ProgressState } from "@/lib/progress/model";
@@ -80,6 +82,27 @@ const FIELD =
   "min-h-11 max-w-full rounded-pill border border-rule-strong bg-surface-raised px-(--space-4) type-ui-label text-ink focus-visible:outline-2 focus-visible:outline-focus";
 
 /* ---------- which moment ---------- */
+
+/**
+ * Whether reading plans show on this browser: where sign-in does, and in a
+ * plan's review state (/tfl/state?preset=plan-choose), so they can be looked
+ * at on the review copy, which has no accounts. The live site has no
+ * /tfl/state, so no reader meets the second.
+ */
+export function usePlansHere(): boolean {
+  const signInHere = useSignInHere();
+  const reviewed = useSyncExternalStore(
+    (on) => {
+      window.addEventListener(REVIEW_CHANGE_EVENT, on);
+      return () => window.removeEventListener(REVIEW_CHANGE_EVENT, on);
+    },
+    () =>
+      activeReview(localStorage)?.presets.some((p) => p.startsWith("plan-")) ??
+      false,
+    () => false,
+  );
+  return signInHere || reviewed;
+}
 
 /**
  * The plan being set up, from the address (#plan-nt), so the browser's Back

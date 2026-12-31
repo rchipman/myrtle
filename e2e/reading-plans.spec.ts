@@ -21,6 +21,17 @@ test("accounts off: no plans anywhere on My Journey", async ({ page }) => {
   await expect(page.getByText("Read to a plan")).toHaveCount(0);
 });
 
+test("accounts off: a plan's review state still shows it", async ({ page }) => {
+  await page.goto("/tfl/state?preset=plan-today&to=/journey");
+  await page.waitForURL("**/journey");
+  await expect(panel(page).getByRole("link", { name: /^Read / })).toBeVisible();
+  await page.getByRole("button", { name: "Back to my own reading" }).click();
+  await expect(
+    page.getByRole("navigation", { name: "Your journey" }),
+  ).toBeVisible();
+  if (!ON) await expect(panel(page)).toHaveCount(0);
+});
+
 test.describe("accounts on", () => {
   test.skip(!ON, "ACCOUNTS_STANDIN is not set");
 

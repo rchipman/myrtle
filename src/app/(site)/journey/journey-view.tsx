@@ -113,7 +113,11 @@ import { AccountPanel, BAND_FOOT } from "@/components/account/account-panel";
 import { accountsOn } from "@/lib/account/flag";
 import { useInvite, useSignInHere } from "@/lib/account/invite";
 import { HubMedallion } from "@/components/progress/hub-medallion";
-import { ReadingPlan, usePlanOpen } from "@/components/progress/reading-plan";
+import {
+  ReadingPlan,
+  usePlanOpen,
+  usePlansHere,
+} from "@/components/progress/reading-plan";
 import { runningPlan } from "@/lib/progress/plans";
 import { SESSION_KEY } from "@/lib/account/client";
 import { ACCOUNT_OFFER_KEY, shouldOfferAccount } from "@/lib/account/offer";
@@ -357,9 +361,10 @@ function Hub({
   const signInHere = useSignInHere();
   // Reading plans show only where accounts are open (reading-plans-page).
   // While one runs or is being set up, its button is the page's filled one.
+  const plansHere = usePlansHere();
   const planOpen = usePlanOpen();
   const planLeads =
-    signInHere && (planOpen !== null || runningPlan(j.progress) !== null);
+    plansHere && (planOpen !== null || runningPlan(j.progress) !== null);
   const last = lastViewedOnSite(j.progress);
   const byIdea = new Map(faces.map((f) => [f.idea, f]));
   const newest = [...j.cards]
@@ -483,7 +488,7 @@ function Hub({
         testaments={j.facts.testamentTests}
       />
 
-      {signInHere && (
+      {plansHere && (
         <div className="mt-6">
           <ReadingPlan
             progress={j.progress}
