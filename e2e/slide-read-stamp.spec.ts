@@ -223,19 +223,33 @@ test("questions left unanswered earn no stamp, scholar, 1280", async ({
 /**
  * A key idea's card waits for its pages the same way
  * (idea-card-needs-every-card-read, Rob: "same for the card on an idea
- * deck"): paged through at speed, the last page leads to no card, only
- * the count and a way back to the first page not read. Read, Next turns the
- * card over with nothing to tap (idea-deck-end-buttons, Rob: "don't ask just
- * give it them"), whatever the mode, and its questions are offered there.
+ * deck"). Next on the last page is always a plain Next. With pages skipped it
+ * opens a slide that names them (idea-skipped-pages-end-slide, Rob: "it should
+ * be a terminator slide instead of a button that normally moves forward
+ * sending them back"); with every page read it opens the slide with the two
+ * ways on, and the card's celebration plays over that, once
+ * (idea-deck-end-buttons-in-slide).
  */
 const IDEA = "/read/ruth/open/boaz-notices";
+const NEXT_IDEA = /^Next idea/;
 const forward = (page: Page) =>
   page.getByRole("button", {
     name: /^(Start reading|Next)$/,
   });
-
-const levelUp = (page: Page) =>
-  page.getByRole("button", { name: /^Level up your card: / });
+const nav = (page: Page) =>
+  page.getByRole("navigation", { name: "Move through" });
+const fork = (page: Page) => page.locator("[data-deck-fork]");
+const skippedSlide = (page: Page) => page.locator("[data-pages-left]");
+const levelUp = (page: Page) => fork(page).locator('[data-choice="questions"]');
+const onward = (page: Page) => fork(page).locator('[data-choice="onward"]');
+const celebration = (page: Page) =>
+  page.getByRole("dialog", { name: "You earned the card" });
+const atPage = (page: Page) => page.getByText(/^Page \d+ of \d+$/).first();
+const pageNo = async (page: Page) =>
+  /Page (\d+) of (\d+)/
+    .exec((await atPage(page).textContent()) ?? "")!
+    .slice(1)
+    .map(Number);
 const takes = (page: Page): Promise<string[]> =>
   page.evaluate(() =>
     (
@@ -243,58 +257,98 @@ const takes = (page: Page): Promise<string[]> =>
     ).map((t: { idea: string }) => t.idea),
   );
 
-async function pageThrough(page: Page, dwell: number) {
-  for (let guard = 0; guard < 20; guard++) {
-    if (await page.locator("[data-pages-left]").count()) return;
-    const go = forward(page).first();
-    if (!(await go.count())) return;
-    if (dwell) {
-      await page.clock.runFor(500);
-      await page.waitForTimeout(100);
-      await page.clock.runFor(dwell);
-    }
-    await go.click({ force: true });
-    await page.clock.runFor(300);
+/** Stay on the page long enough to read it. */
+async function dwell(page: Page) {
+  await page.clock.runFor(500);
+  await page.waitForTimeout(100);
+  await page.clock.runFor(13_000);
+}
+async function next(page: Page) {
+  await forward(page).first().click({ force: true });
+  await page.clock.runFor(300);
+}
+/** From the opening past the last page; `read` says which pages (from 1) are
+ * stayed on. */
+async function pageThrough(page: Page, read: (n: number) => boolean) {
+  for (let n = 0; n < 20; n++) {
+    if (!(await forward(page).count())) return;
+    if (n > 0 && read(n)) await dwell(page);
+    await next(page);
   }
+}
+/** The celebration comes up over the slide; closed, the slide is live. */
+async function closeCelebration(page: Page) {
+  await page.clock.runFor(500);
+  await expect(celebration(page)).toBeVisible();
+  await page.clock.runFor(2500);
+  await page
+    .getByRole("button", { name: "Put the card in your deck" })
+    .click({ force: true });
+  await page.clock.runFor(1000);
+  await expect(celebration(page)).toHaveCount(0);
+}
+async function open(page: Page, mode: "explorer" | "scholar" | null) {
+  if (mode) await chooseMode(page, mode);
+  await page.goto(IDEA);
+  await forward(page).first().waitFor();
 }
 
 for (const mode of ["explorer", "scholar"] as const) {
-  test(`an idea paged through at speed earns no card, ${mode}, 390`, async ({
+  test(`an idea paged through at speed ends on what was skipped, ${mode}, 390`, async ({
     page,
   }) => {
     await page.clock.install();
     await page.setViewportSize({ width: 390, height: 844 });
-    await chooseMode(page, mode);
-    await page.goto(IDEA);
-    await forward(page).first().waitFor();
-    await pageThrough(page, 0);
-    await expect(page.locator("[data-pages-left]")).toContainText(
-      /^To earn the card, read the pages you skipped: \d+ of \d+ read\.$/,
-    );
-    // it goes back, so its arrow points left and comes before the words
-    const back = page.getByRole("button", { name: /^Back to page \d+$/ });
+    await open(page, mode);
+    await pageThrough(page, () => false);
+    const slide = skippedSlide(page);
+    await expect(slide).toContainText(/You have read 1 of \d+ pages\./);
+    await expect(fork(page)).toHaveCount(0);
+    await expect(celebration(page)).toHaveCount(0);
+    // its heading has the focus, and three rows show until the rest are asked
+    await expect(slide.getByRole("heading", { level: 2 })).toBeFocused();
+    await expect(slide.getByRole("listitem")).toHaveCount(3);
+    await slide.getByRole("button", { name: /^Show \d+ more$/ }).click();
+    expect(await slide.getByRole("listitem").count()).toBeGreaterThan(3);
+    await expect(slide.getByRole("link", { name: NEXT_IDEA })).toBeVisible();
+    // the way back is in the slide, its arrow pointing left; the foot has
+    // only Previous page, and the forward key does nothing
+    const back = slide.getByRole("button", { name: "Go back to page 1" });
     await arrowLeads(back);
-    await expect(back.locator("svg")).toHaveCount(1);
-    // the forward key never jumps back; the back key is still a page back
-    const at = page.getByText(/^Page \d+ of \d+$/).first();
-    const last = (await at.textContent())!;
+    await expect(nav(page).getByRole("button")).toHaveText(["Previous page"]);
     await page.keyboard.press("ArrowRight");
     await page.clock.runFor(300);
-    await expect(at).toHaveText(last);
-    await page.keyboard.press("ArrowLeft");
-    await page.clock.runFor(300);
-    await expect(at).not.toHaveText(last);
-    await expect(at).not.toHaveText(/^Page 1 of/);
-    await page.keyboard.press("ArrowRight");
-    await page.clock.runFor(300);
-    await expect(at).toHaveText(last);
-    // the one filled button is back to the first page not read
+    await expect(slide).toBeVisible();
     await back.click({ force: true });
     await expect(page.getByText(/^Page 1 of \d+$/).first()).toBeAttached();
-    await expect(levelUp(page)).toHaveCount(0);
     expect(await takes(page)).toEqual([]);
   });
 }
+
+test("the skipped pages, once read, lead straight to the card", async ({
+  page,
+}) => {
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await open(page, "explorer");
+  await pageThrough(page, (n) => n !== 2 && n !== 4);
+  const slide = skippedSlide(page);
+  await expect(slide.getByRole("listitem")).toHaveCount(2);
+  await slide.getByRole("button", { name: "Go back to page 2" }).click({
+    force: true,
+  });
+  await page.clock.runFor(300);
+  expect((await pageNo(page))[0]).toBe(2);
+  await dwell(page);
+  // page 3 is read already, so it isn't shown again
+  await next(page);
+  expect((await pageNo(page))[0]).toBe(4);
+  await dwell(page);
+  await next(page);
+  await expect(fork(page)).toBeVisible();
+  await closeCelebration(page);
+  expect(await takes(page)).toEqual(["boaz-notices"]);
+});
 
 for (const mode of ["explorer", "scholar", null] as const) {
   test(`an idea read page by page gives its card, once, ${mode ?? "no mode"}`, async ({
@@ -306,50 +360,123 @@ for (const mode of ["explorer", "scholar", null] as const) {
         ? { width: 390, height: 844 }
         : { width: 1280, height: 900 },
     );
-    if (mode) await chooseMode(page, mode);
-    await page.goto(IDEA);
-    await forward(page).first().waitFor();
-    await pageThrough(page, 13_000);
-    await expect(
-      page.getByText("You earned it by reading every page."),
-    ).toBeVisible();
+    await open(page, mode);
+    await pageThrough(page, () => true);
+
+    // the slide is there first, its two ways on drawn, and answers nothing
+    // until the celebration over it is closed
     await expect(levelUp(page)).toBeVisible();
+    await expect(onward(page)).toBeVisible();
     expect(await takes(page)).toEqual(["boaz-notices"]);
-    await expect(page.getByText(/take the card/i)).toHaveCount(0);
-    // it turns over by itself, and that page is its only celebration
-    await page.clock.runFor(2000);
-    await expect(
-      page.locator(".focus-card").getByLabel("Earned by reading"),
-    ).toHaveCount(1);
-    await expect(page.getByText("Card collected")).toHaveCount(1);
-    // and no toast covers its buttons (a first card brings the saving note)
-    await page.clock.runFor(3000);
-    await expect(page.getByText("Saved in this browser")).toHaveCount(0);
-    // back a page and on again: still the one card
+    const inert = () =>
+      levelUp(page).evaluate((b) => b.closest("[inert]") !== null);
+    expect(await inert()).toBe(true);
     await page.keyboard.press("ArrowLeft");
-    await page.clock.runFor(300);
+    await expect(levelUp(page)).toBeVisible();
+    await page.clock.runFor(500);
+    await expect(celebration(page)).toBeVisible();
+    await page.clock.runFor(2500);
+    const placed = async () => [
+      await levelUp(page).boundingBox(),
+      await onward(page).boundingBox(),
+    ];
+    // the slide's own entrance runs in real time: let it end, then nothing
+    // may move
+    await fork(page).evaluate(async (el) => {
+      const running: Animation[] = [];
+      for (let e: Element | null = el; e; e = e.parentElement)
+        running.push(...e.getAnimations());
+      await Promise.all(running.map((a) => a.finished.catch(() => {})));
+    });
+    const before = await placed();
+    await expect(celebration(page).getByLabel("Earned by reading")).toHaveCount(
+      1,
+    );
+    await page
+      .getByRole("button", { name: "Put the card in your deck" })
+      .click({ force: true });
+    await page.clock.runFor(1000);
+    await expect(celebration(page)).toHaveCount(0);
+    expect(await inert()).toBe(false);
+    expect(await placed()).toEqual(before);
+    await expect(
+      page.getByRole("heading", { name: "Where next?" }),
+    ).toBeFocused();
+
+    // the foot has only the way back, and the forward key does nothing
+    await expect(nav(page).getByRole("button")).toHaveText(["Previous page"]);
     await page.keyboard.press("ArrowRight");
     await page.clock.runFor(300);
+    await expect(fork(page)).toBeVisible();
+    // no toast follows (a first card brings the saving note)
+    await page.clock.runFor(3000);
+    await expect(page.getByText("Saved in this browser")).toHaveCount(0);
+    await expect(page.getByText("Card collected", { exact: true })).toHaveCount(
+      0,
+    );
+
+    // back a page and on again: the two ways on, no second celebration
+    await page.keyboard.press("ArrowLeft");
+    await page.clock.runFor(300);
+    await next(page);
+    await page.clock.runFor(1500);
     await expect(levelUp(page)).toBeVisible();
+    await expect(celebration(page)).toHaveCount(0);
+    expect(await inert()).toBe(false);
     expect(await takes(page)).toEqual(["boaz-notices"]);
+
+    // one filled button, its questions; the next idea a quiet link, named
+    // whole, straight under it
+    const [first, second] = await placed();
+    expect(second!.y).toBeGreaterThan(first!.y + first!.height);
+    await expect(fork(page).locator("img[src*='/art/']")).toHaveCount(0);
+    await expect(onward(page)).toContainText("Next idea");
+    const to = (await onward(page).getAttribute("href"))!;
+    expect(to).toMatch(/^\/read\/ruth\/open\//);
+    await onward(page).click({ force: true });
+    await page.waitForURL((url) => url.pathname === to);
   });
 }
+
+test("a book's last idea leads back to the book", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.addInitScript(() =>
+    localStorage.setItem(
+      "myrtle-progress-2",
+      JSON.stringify({
+        v: 2,
+        takes: [
+          {
+            idea: "line-to-david",
+            at: 1,
+            day: "2026-12-01",
+            seq: 1,
+          },
+        ],
+        seen: { "card:line-to-david": 1 },
+      }),
+    ),
+  );
+  await page.goto("/read/ruth/open/line-to-david#sources");
+  await forward(page).first().click();
+  await expect(onward(page)).toContainText("Back to Ruth");
+  await expect(onward(page)).toHaveAttribute("href", /^\/read\/ruth#idea-/);
+  await expect(celebration(page)).toHaveCount(0);
+});
 
 const quiz = JSON.parse(
   readFileSync("content/books/ruth/quizzes/boaz-notices-quiz.json", "utf8"),
 ) as { questions: { choices: string[]; answer: number }[] };
 
-test("a card left before its page is kept, and its questions raise it later", async ({
+test("a card had before its celebration is given once, and its questions raise it", async ({
   page,
 }) => {
   test.setTimeout(90_000);
   await page.clock.install();
   await page.setViewportSize({ width: 1280, height: 900 });
-  await chooseMode(page, "scholar");
-  await page.goto(IDEA);
-  await forward(page).first().waitFor();
-  await pageThrough(page, 13_000);
-  await expect(levelUp(page)).toBeVisible();
+  await open(page, "scholar");
+  await pageThrough(page, () => true);
+  await closeCelebration(page);
 
   // as saved before cards came for reading: every page read, no card
   await page.evaluate(() => {
@@ -358,6 +485,7 @@ test("a card left before its page is kept, and its questions raise it later", as
     saved.takes = [];
     delete saved.seen["card:boaz-notices"];
     localStorage.setItem(key, JSON.stringify(saved));
+    localStorage.removeItem("myrtle:cards-celebrated");
   });
   await page.reload();
   await forward(page).first().waitFor();
@@ -366,20 +494,12 @@ test("a card left before its page is kept, and its questions raise it later", as
   await page.clock.runFor(3000);
   const toast = page.getByText("Card collected", { exact: true });
   await expect(toast).toHaveCount(0);
-  await page.getByRole("link", { name: "Close the idea" }).click();
-  await page.waitForURL((url) => !url.pathname.includes("/open/"));
-  await page.clock.runFor(3000);
-  await expect(toast.first()).toBeVisible();
 
-  // later, from the card: every question right turns its diamond gold
-  await page.goto(IDEA);
-  await forward(page).first().waitFor();
-  await pageThrough(page, 0);
-  const mark = (name: string) =>
-    page.locator(".focus-card").getByLabel(name, { exact: true });
-  await expect(mark("Earned by reading")).toHaveCount(1);
-  await expect(levelUp(page)).toHaveText(/answer its 3 questions$/);
-  await page.clock.runFor(1000);
+  // on to the end: its celebration, then every question right turns its
+  // diamond gold, with no second celebration
+  await pageThrough(page, () => false);
+  await closeCelebration(page);
+  await expect(levelUp(page)).toContainText("3 questions");
   await levelUp(page).click({ force: true });
   for (const q of quiz.questions) {
     await page.clock.runFor(500);
@@ -392,16 +512,81 @@ test("a card left before its page is kept, and its questions raise it later", as
       .getByRole("button", { name: /^(Next question|See your card)$/ })
       .click({ force: true });
   }
-  await page.clock.runFor(1000);
+  await page.clock.runFor(1500);
   await expect(page.getByText("Card leveled up")).toBeVisible();
-  await expect(mark("Answered")).toHaveCount(1);
+  await expect(celebration(page)).toHaveCount(0);
+  await expect(
+    page.locator(".focus-card").getByLabel("Answered", { exact: true }),
+  ).toHaveCount(1);
+  // one filled way on, the next idea named above it
+  await expect(page.locator(".focus-card")).toContainText(/Next is “.+[.?!]”/);
+  await expect(page.locator('[data-choice="onward"]')).toHaveText(
+    "Read the next idea",
+  );
   expect(await takes(page)).toEqual(["boaz-notices"]);
+});
+
+test("a card celebrated on a Path is not celebrated again in its deck", async ({
+  page,
+}) => {
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.addInitScript(() =>
+    localStorage.setItem("myrtle:cards-celebrated", '["boaz-notices"]'),
+  );
+  await open(page, "explorer");
+  await pageThrough(page, () => true);
+  await expect(levelUp(page)).toBeVisible();
+  await page.clock.runFor(3000);
+  await expect(celebration(page)).toHaveCount(0);
+  await expect(page.getByText("Card collected", { exact: true })).toHaveCount(
+    0,
+  );
+});
+
+test("a reload during the celebration leaves no toast behind", async ({
+  page,
+}) => {
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await open(page, "explorer");
+  await pageThrough(page, () => true);
+  await page.clock.runFor(500);
+  await expect(celebration(page)).toBeVisible();
+  await page.reload();
+  await expect
+    .poll(() =>
+      page.evaluate(() =>
+        Object.keys(
+          JSON.parse(localStorage.getItem("myrtle-progress-2") ?? "{}").seen ??
+            {},
+        ),
+      ),
+    )
+    .toContain("card:boaz-notices");
+});
+
+test("reduced motion shows the celebration at rest", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.clock.install();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await open(page, "explorer");
+  await pageThrough(page, () => true);
+  await page.clock.runFor(100);
+  // whole from the first, its words up, and gone at one tap
+  await expect(
+    celebration(page).getByText("You earned the card"),
+  ).toBeVisible();
+  await page
+    .getByRole("button", { name: "Put the card in your deck" })
+    .click({ force: true });
+  await expect(celebration(page)).toHaveCount(0);
+  await expect(levelUp(page)).toBeVisible();
 });
 
 /**
  * The bar at the top of a key idea's deck fills a page once it is read, not
- * for being passed, as a stop's does; on the part-read last page the two
- * controls at the foot stand on one line.
+ * for being passed, as a stop's does.
  */
 for (const width of [390, 1280]) {
   test(`an idea's skipped pages are gaps in its bar, ${width}`, async ({
@@ -409,15 +594,11 @@ for (const width of [390, 1280]) {
   }) => {
     await page.clock.install();
     await page.setViewportSize({ width, height: 844 });
-    await chooseMode(page, "explorer");
-    await page.goto(IDEA);
-    await forward(page).first().waitFor();
-    await pageThrough(page, 0);
-    const status = page.getByText(/^Page \d+ of \d+$/).first();
-    const [, at, pages] = /Page (\d+) of (\d+)/
-      .exec((await status.textContent()) ?? "")!
-      .map(Number);
-    expect(at).toBe(pages);
+    await open(page, "explorer");
+    await next(page);
+    const [, pages] = await pageNo(page);
+    for (let n = 1; n < pages; n++) await next(page);
+    expect(await pageNo(page)).toEqual([pages, pages]);
     /** Each segment's fill, 0 or 1: the opening, then a page each. */
     const bar = () =>
       page
@@ -433,24 +614,16 @@ for (const width of [390, 1280]) {
     // the opening passed, every page before the last a gap, the last on screen
     expect(skimmed).toEqual([1, ...Array(pages - 1).fill(0), 1]);
 
-    const middle = async (name: RegExp) => {
-      const box = (await page.getByRole("button", { name }).boundingBox())!;
-      return box.y + box.height / 2;
-    };
-    const wayBack = /^Back to page 1$/;
-    expect(
-      Math.abs((await middle(/^Previous page$/)) - (await middle(wayBack))),
-    ).toBeLessThanOrEqual(1);
-
     // read page 1, then on: its bar stays filled, page 2 is on screen
-    await page.getByRole("button", { name: wayBack }).click({ force: true });
-    await page.clock.runFor(500);
-    await page.waitForTimeout(100);
-    await page.clock.runFor(13_000);
-    await forward(page).first().click({ force: true });
-    await page.clock.runFor(300);
+    await next(page);
+    await page
+      .getByRole("button", { name: "Go back to page 1" })
+      .click({ force: true });
+    await dwell(page);
+    await next(page);
+    // the last page was left forward, which reads it
     await expect
       .poll(async () => (await bar()).slice(0, pages + 1).map(Number))
-      .toEqual([1, 1, 1, ...Array(pages - 2).fill(0)]);
+      .toEqual([1, 1, 1, ...Array(pages - 3).fill(0), 1]);
   });
 }

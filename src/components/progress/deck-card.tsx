@@ -3,7 +3,7 @@
 import { ideaHref } from "@/lib/idea-href";
 import { TIP_TONES } from "@/components/myrtle/tip";
 import Link from "@/components/myrtle/link";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { CardBack } from "@/components/myrtle/card-back";
 import { Sprig } from "@/components/myrtle/ornament";
 import type { CardFaceDisplay } from "@/lib/card-faces";
@@ -85,10 +85,6 @@ function edge(strength: number): CSSProperties | undefined {
 }
 
 const MS = 760;
-/** A card just earned lies face down this long, then turns over. */
-const REST_MS = 600;
-/** From a card just earned coming in to its face lying up. */
-export const CARD_TURN_MS = REST_MS + MS;
 const EASE = "cubic-bezier(.3,.6,.2,1)";
 
 /** The back before the deck arrives: plain, the sprig in the middle. */
@@ -104,6 +100,16 @@ function BlankBack({ width }: { width: number }) {
   );
 }
 
+/** A book's back alone, face down, once its deck has arrived. */
+export function DeckBack({ book, width }: { book: string; width: number }) {
+  const back = useDeck(book)?.back;
+  return back ? (
+    <CardBack back={back} width={width} />
+  ) : (
+    <BlankBack width={width} />
+  );
+}
+
 /**
  * A key-idea card, the one card everywhere (Rob, 2026-12-11: "we now have
  * canonical cards for all the books"; sizes by place: 180 small, 240 in a
@@ -112,8 +118,7 @@ function BlankBack({ width }: { width: number }) {
  * Collected, it lies face up (the face: FixedFace, its gilt edge growing with
  * each review) and a tap lifts and turns it to its book's back and again.
  * Not collected, it lies face down (its book's back), linking to the idea; a
- * hover or focus says what it is and how to collect it. Just earned
- * (`turnsUp`), it comes in face down and turns itself over.
+ * hover or focus says what it is and how to collect it.
  * The back and the verse's audio and other translation come per book from
  * /api/cards/[book].
  */
@@ -125,7 +130,6 @@ export function DeckCard({
   practice = false,
   explorer = false,
   captioned = true,
-  turnsUp = false,
   heading = "h3",
   link = true,
   className,
@@ -140,30 +144,14 @@ export function DeckCard({
   explorer?: boolean;
   /** Off where the page around it says how its diamond turns gold. */
   captioned?: boolean;
-  /** Just earned: starts face down and turns up by itself. */
-  turnsUp?: boolean;
   heading?: "h2" | "h3" | "h4";
   /** The title opens the idea's deck; off inside that deck. */
   link?: boolean;
   className?: string;
 }) {
   const deck = useDeck(face.book);
-  const [up, setUp] = useState(
-    () => !turnsUp || matchMedia("(prefers-reduced-motion: reduce)").matches,
-  );
+  const [up, setUp] = useState(true);
   const [turns, setTurns] = useState(0);
-  // turned once, by itself, unless the reader's tap got there first
-  const owed = useRef(!up);
-  useEffect(() => {
-    if (!owed.current) return;
-    const t = window.setTimeout(() => {
-      if (!owed.current) return;
-      owed.current = false;
-      setTurns((n) => n + 1);
-      setUp(true);
-    }, REST_MS);
-    return () => window.clearTimeout(t);
-  }, []);
   const back = deck?.back ? (
     <CardBack back={deck.back} width={width} />
   ) : (
@@ -205,7 +193,6 @@ export function DeckCard({
 
   const s = Math.max(0, Math.min(MAX_STRENGTH, strength));
   const turn = () => {
-    owed.current = false;
     setTurns((t) => t + 1);
     setUp((u) => !u);
   };

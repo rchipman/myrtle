@@ -89,17 +89,16 @@ export function countWord(n: number): string {
 
 /**
  * The seen key of a card's toast. Where the card's own celebration plays (a
- * Path stop's Check) it is marked seen as that begins, so one earned card
- * gets one celebration, not a toast as well.
+ * Path stop's Check, the end of an idea's deck) it is marked seen, so one
+ * earned card gets one celebration, not a toast as well.
  */
 export const cardMomentKey = (idea: string) => `card:${idea}`;
 
 /**
  * The idea whose deck this page is, when the reader holds its card. The deck
- * ends on a page that shows the card and offers its questions, so no toast
- * comes up there (it would cover those buttons on a phone); it waits for the
- * next page. The card's own toast is marked seen once that page shows it, so
- * only a reader who leaves before then gets it.
+ * ends on the card's own celebration, so no toast comes up there; it waits
+ * for the next page. The card's own toast is marked seen once that has played,
+ * so only a reader who leaves before then gets it.
  */
 export function heldDeck(
   pathname: string,

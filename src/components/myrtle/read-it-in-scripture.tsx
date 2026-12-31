@@ -1,8 +1,7 @@
 import { ArrowRight, BookOpen } from "lucide-react";
 import Link from "@/components/myrtle/link";
 import { ButtonLink } from "./button";
-import { DECK_MIDDLE } from "./idea-page-parts";
-import { cn } from "@/lib/cn";
+import { DeckInvitation } from "./idea-page-parts";
 import { passageLink } from "@/lib/bible/verse-link";
 
 /**
@@ -84,18 +83,17 @@ export function ChapterInvitation({
       ? "chapters"
       : "chapter";
   return (
-    <div className={cn(DECK_MIDDLE, "items-center text-center")}>
-      <BookOpen
-        aria-hidden
-        className="size-10 text-ink-muted"
-        strokeWidth={1.25}
-      />
-      <h3 className="mt-(--space-4) type-headline-m text-balance">
-        Now read the whole {whole}
-      </h3>
-      <p className="mt-(--space-3) max-w-[26rem] type-lead text-pretty text-ink-muted">
-        You have the idea and its verses. Read it where it stands, in {name}.
-      </p>
+    <DeckInvitation
+      mark={
+        <BookOpen
+          aria-hidden
+          className="size-10 text-ink-muted"
+          strokeWidth={1.25}
+        />
+      }
+      title={`Now read the whole ${whole}`}
+      line={`You have the idea and its verses. Read it where it stands, in ${name}.`}
+    >
       {/* the whole chapter, so from its top, not at the passage */}
       <ButtonLink href={first.href.split("#")[0]} className="mt-(--space-5)">
         Read {name}
@@ -120,7 +118,7 @@ export function ChapterInvitation({
       <p className="mt-(--space-4) type-ui-caption text-ink-muted">
         A bar in the reader brings you back to this page.
       </p>
-    </div>
+    </DeckInvitation>
   );
 }
 

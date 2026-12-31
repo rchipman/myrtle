@@ -793,7 +793,7 @@ export function mvpGoals(rows: BookRow[]): Goal[] {
       n: 1,
       of: 1,
       detail:
-        "Built 2026-12-12 for Explorers; since 2026-12-30 the card turns over by itself after the last page, with Level up your card into its questions. A Scholar's path still counts only answered cards. Draft",
+        "Built 2026-12-12 for Explorers; since 2026-12-31 the card's celebration plays after the last page, over a slide that offers its questions or the next idea. A Scholar's path still counts only answered cards. Draft",
     },
     {
       id: "worlds",

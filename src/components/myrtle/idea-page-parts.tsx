@@ -1,6 +1,6 @@
 import Image from "@/components/myrtle/media-image";
 import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
-import type { ReactNode } from "react";
+import type { ReactNode, Ref } from "react";
 import type { ArtSlot } from "@/lib/book-art";
 import type { CardImage } from "@/lib/idea-cards";
 import { cn } from "@/lib/cn";
@@ -12,6 +12,46 @@ import { PictureCredit } from "@/components/myrtle/outside-picture";
  * (idea-deck-order, mock B); a longer one grows from there and scrolls. */
 export const DECK_MIDDLE =
   "flex min-h-[calc(100cqh-3rem)] flex-col justify-center";
+
+/**
+ * A deck page that asks one thing (read the chapter, level up the card): a
+ * mark, a title and a line in the middle of the card, then its one filled
+ * button and any quiet links as children.
+ */
+export function DeckInvitation({
+  mark,
+  title,
+  line,
+  level: H = "h3",
+  heading,
+  children,
+}: {
+  /** An icon, or the reader's card. */
+  mark: ReactNode;
+  title: string;
+  line: string;
+  level?: "h2" | "h3";
+  heading?: Ref<HTMLHeadingElement>;
+  children: ReactNode;
+}) {
+  return (
+    <div className={cn(DECK_MIDDLE, "items-center text-center")}>
+      {mark}
+      <H
+        ref={heading}
+        // an end slide's heading takes the focus
+        tabIndex={H === "h2" ? -1 : undefined}
+        className="mt-(--space-4) type-headline-m text-balance outline-none"
+      >
+        {title}
+      </H>
+      <p className="mt-(--space-3) max-w-[26rem] type-lead text-pretty text-ink-muted">
+        {line}
+      </p>
+      {children}
+    </div>
+  );
+}
 
 /**
  * One page of an idea card: the words first, at the top; the picture below

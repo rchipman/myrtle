@@ -14,7 +14,6 @@ export function CollectibleCard({
   practice,
   explorer,
   captioned,
-  turnsUp,
   heading = "h3",
   width = 240,
   link,
@@ -28,8 +27,6 @@ export function CollectibleCard({
   explorer?: boolean;
   /** Off where the page around it says how its diamond turns gold. */
   captioned?: boolean;
-  /** Just earned: starts face down and turns up by itself. */
-  turnsUp?: boolean;
   heading?: "h2" | "h3" | "h4";
   /** 180 small, 240 in a grid, 300 alone. */
   width?: number;
@@ -45,7 +42,6 @@ export function CollectibleCard({
       practice={practice}
       explorer={explorer}
       captioned={captioned}
-      turnsUp={turnsUp}
       heading={heading}
       width={width}
       link={link}

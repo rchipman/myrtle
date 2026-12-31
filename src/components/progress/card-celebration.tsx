@@ -62,11 +62,14 @@ export function CardCelebration({
   face,
   back,
   caption,
+  answered = true,
   onClose,
 }: {
   face: CardFaceDisplay;
   back: CardBackView;
   caption: { title: string; line: string };
+  /** Off for a card earned by reading: its diamond is still open. */
+  answered?: boolean;
   onClose: () => void;
 }) {
   const [reduce] = useState(
@@ -279,7 +282,7 @@ export function CardCelebration({
                 }}
               >
                 <FixedFace face={face} width={CW} scene={false} />
-                <CardMark scholar />
+                <CardMark scholar={answered} />
               </div>
             </div>
           </div>

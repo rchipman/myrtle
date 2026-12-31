@@ -63,7 +63,7 @@ export function Celebrations({ data: given }: { data?: JourneyData }) {
   const name = useReaderName();
   const pathname = usePathname() ?? "";
   const deck = j ? heldDeck(pathname, j.cards) : undefined;
-  // a deck's new level waits only for the card's page to show the card
+  // a deck's new level waits only for the card's own celebration
   const unshown = !!deck && !(cardMomentKey(deck) in j!.progress.seen);
   const moment =
     j && data && !deck

@@ -129,6 +129,8 @@ for (const width of [1280, 390]) {
           takes: [
             { idea: "running-from-god", at: 1, day: "2026-12-01", seq: 1 },
           ],
+          // and shown, so its celebration doesn't play
+          seen: { "card:running-from-god": 1 },
         }),
       ),
     );

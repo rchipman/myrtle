@@ -30,7 +30,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 ### Celebrations and notices
 
-- **A big win**: `Celebrations` (progress/celebration.tsx) plays the one due: `BookCelebration`, `DeckCelebration`, `CardCelebration`, `PassportCelebration`, `StepStampCelebration`, `AwardLift`, each inside `LiftShell`: the thing rises, takes its mark, is set back. Pages: the reader, path steps, /journey. Specimen: #celebrations.
+- **A big win**: `Celebrations` (progress/celebration.tsx) plays the one due: `BookCelebration`, `DeckCelebration`, `CardCelebration`, `PassportCelebration`, `StepStampCelebration`, `AwardLift`, each inside `LiftShell`: the thing rises, takes its mark, is set back. An earned card always gets `CardCelebration`, once: at a Path stop's Check, or at the end of its idea's deck through `useCardMoment` (progress/use-card-moment.tsx). Pages: the reader, path steps, /read/[book]/open/[idea], /journey. Specimen: #celebrations.
 - **A quiet note**: `NoteToast` (progress/celebration.tsx) on `PANEL_FLOATING`, 6 seconds with a timer bar, closed by `CloseButton`; never a dialog. Pages: everywhere. Specimen: #toasts.
 - **An inline note on the page**: `PANEL_INSET` (src/lib/ui.ts) with `CloseButton` when it can be dismissed. Pages: everywhere. Specimen: #panels.
 - **Gold that shines**: `FoilSheen` (progress/foil-sheen.tsx), the last child of anything gilt and earned. Pages: /journey. Specimen: #awards.
@@ -38,7 +38,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 ### Cards
 
 - **A key idea's card**: `DeckCard` (progress/deck-card.tsx), face up once collected, face down (`CardBack`, myrtle/card-back.tsx) until then; never a greyed face. Pages: /journey, /read/[book]/open/[idea], path steps, the reader. Specimen: #cards.
-- **A key idea read a page at a time**: `IdeaCardFlow` (myrtle/idea-card-flow.tsx) inside `FocusCard` (myrtle/focus-card.tsx), each page an `IdeaPage` (myrtle/idea-page-parts.tsx): the idea, its verses in one `QuoteStack plain`, the invitation to read the chapter (`ChapterInvitation`, myrtle/read-it-in-scripture.tsx), its sources; then the card it earns, turning over (`CollectibleCard turnsUp`), and the questions that level it up; the order of the pages is `deckPlaces` (lib/idea-deck.ts). Pages: /read/[book]/open/[idea]. Specimen: #key-ideas.
+- **A key idea read a page at a time**: `IdeaCardFlow` (myrtle/idea-card-flow.tsx) inside `FocusCard` (myrtle/focus-card.tsx), each page an `IdeaPage` (myrtle/idea-page-parts.tsx): the idea, its verses in one `QuoteStack plain`, the invitation to read the chapter (`ChapterInvitation`, myrtle/read-it-in-scripture.tsx), its sources; then the slide it ends on (myrtle/idea-deck-end.tsx): `ForkSlide`, the two ways on, with the card's celebration over it the first time; `SkippedSlide` while pages are unread; `DonePage` after the questions that level the card up. The invitation and the end slides share one layout, `DeckInvitation` (myrtle/idea-page-parts.tsx): a mark, a title and a line in the middle, one filled button, the rest quiet links; the order of the pages is `deckPlaces` (lib/idea-deck.ts). Pages: /read/[book]/open/[idea]. Specimen: #key-ideas.
 - **A card that opens a page**: `CARD_LINK` (src/lib/ui.ts), ending in "Open →" or a named action. Pages: home, /read, /paths. Specimen: #panels.
 - **A box of content**: `PANEL_RAISED`, `PANEL_INSET` or `PANEL_FLOATING` (src/lib/ui.ts), titled by `PANEL_HEADING`. Pages: everywhere. Specimen: #panels.
 - **A book, as the reader's own**: `BookCover` (progress/journey-row.tsx) in its `CoverFrame` with `FitTitle`; fanned three at a time by `CoverFan` (myrtle/cover-fan.tsx). Pages: /journey, home. Specimen: #book-covers.
@@ -49,7 +49,7 @@ Each job line: **the job**, what does it and in which file (under `src/component
 
 - **A path, stop by stop**: `PathBoard` (path/path-board.tsx), each stop a `StepStamp` (path/step-stamp.tsx) in a frame from the award family. Pages: /path, /paths/[path]. Specimen: #path-board.
 - **One step of a path**: `SessionSteps` (path/session-steps.tsx) inside `FocusCard`, its sources in `SourcesSheet`, its parts in order in `StopPartsAside` and `StopPartsSheet` (path/stop-parts.tsx), a reading's slide `ReadingSlide` (myrtle/reading-slide.tsx). Pages: /path/[session]. Specimen: #path-step.
-- **A stop's stamp and what it still needs**: `StampSlide` (path/stamp-slide.tsx), the slide after Reflect: the stamp inside a `ReadRing` of one mark a slide, the unread ones listed under a button back to the first. Pages: /path/[session]. Specimen: #path-step.
+- **A stop's stamp and what it still needs**: `StampSlide` (path/stamp-slide.tsx), the slide after Reflect: the stamp inside a `ReadRing` of one mark a slide, the unread ones (`UnreadList`, both path/read-ring.tsx) listed under a button back to the first. An idea's deck with pages skipped ends the same way, its card face down (`DeckBack`) in the ring. Pages: /path/[session], /read/[book]/open/[idea]. Specimen: #path-step.
 - **Moving to the next stop**: the last slide's `GoOnButton` (path/go-on.tsx) opens the board (`PathJourney`) under the deck, which slides off it once it is drawn as the `Letterbox` bars grow in (path/letterbox.tsx); the board fills the window, travels the marker, and the next deck slides up over it (src/lib/path-travel.ts carries the hand-off, src/lib/held-page.ts keeps the page being left on screen). Pages: /path/[session], /paths/[path]. Specimen: #path-step.
 - **Where a stop goes next**: `WhereNext` (path/where-next.tsx), the last slide of a road stop that has a side stop: a borderless picture where there is one (none otherwise), kicker, title and action for each side stop and the road on. Pages: /path/[session]. Specimen: #path-step.
 - **Words said aloud that the slide doesn't show**: `NarrationCaption` (path/narration-caption.tsx), the Atlas watch mode's foot letterbox (`.atlas-cinema-bar`, `.atlas-cinema-line`, `.atlas-cinema-word`) risen over the foot of a Path stop read aloud, each word lit as it is heard; `StopNarrator` (path/stop-narrator.tsx) is its clock. Pages: /path/[session]. Specimen: #path-step.
@@ -154,7 +154,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `progress/collectible-card.tsx`: `CollectibleCard`. The key-idea card under its older name: DeckCard face up or down.
 - `progress/count-open.tsx`: `CountOpen`. Counts a page's opening for the usage awards. Nothing to see.
 - `progress/deck-button.tsx`: `DonutBadge`, `DeckButton`. The progress object's gilt donut; the little deck that opens its spread.
-- `progress/deck-card.tsx`: `DeckCard`. A key-idea card, the one card everywhere.
+- `progress/deck-card.tsx`: `DeckCard`, `DeckBack`. A key-idea card, the one card everywhere; its deck's back alone, for a card not yet earned.
 - `progress/deck-celebration.tsx`: `DeckCelebration`. The celebration when a deck is complete.
 - `progress/deck-sets.tsx`: `DeckSets`. The Awards page's Decks panel: all 66 decks by level, then each testament's (`deckAwards`, src/lib/progress/deck-awards.ts), with a set of decks for each of its sections, drawn as cards fanned face down, never a stamp. Its rows share the Bible panel's classes (award-row.ts); its rule is `deckSets` (src/lib/progress/deck-sets.ts). `hideUnearned` leaves only what is earned.
 - `progress/deck-shelf.tsx`: `Spread`, `DeckShelf`. A deck opened into a hand; a book's deck lying closed.
@@ -240,9 +240,10 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/growing-sprig.tsx`: `GrowingSprig`. The sprig that grows as a reward.
 - `myrtle/hover-facts.tsx`: `HoverFacts`. The two or three facts a hover card lifts from a sheet.
 - `myrtle/idea-card-flow.tsx`: `IdeaCardFlow`. A key idea read as one card, a page at a time.
+- `myrtle/idea-deck-end.tsx`: `ForkSlide`, `SkippedSlide`, `DonePage`. The slides an idea's deck ends on: the two ways on, the pages still unread, the card after its questions.
 - `myrtle/idea-cards.tsx`: `IdeaFurther`, `IdeaCards`. An idea's cards and its Go further.
 - `myrtle/idea-neighbour.tsx`: `IdeaNeighbour`. The previous or next idea at an idea page's foot.
-- `myrtle/idea-page-parts.tsx`: `IdeaPage`, `PagePicture`. One page of an idea card, words first.
+- `myrtle/idea-page-parts.tsx`: `IdeaPage`, `DeckInvitation`, `PagePicture`. One page of an idea card, words first; a page that asks one thing, centered.
 - `myrtle/idea-sources-page.tsx`: `IdeaSourcesPage`. The card reader's sources page.
 - `myrtle/kofi-button.tsx`: `KofiButton`. The one way to tip.
 - `myrtle/support-note.tsx`: `SupportNote`, `SupportLine` (its line alone, for the specimen). The one quiet "Enjoying Myrtle?" line, under the caption of a finished book's stamp or a walked path (rules in src/lib/support-note.ts).

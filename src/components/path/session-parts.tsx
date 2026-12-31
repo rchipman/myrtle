@@ -42,6 +42,7 @@ import {
   useProgress,
   useToday,
 } from "@/lib/progress/hooks";
+import { celebrated, markCelebrated } from "@/lib/progress/cards-celebrated";
 import { dueQuestionKeys, questionKey } from "@/lib/progress/rules";
 import {
   markSeen,
@@ -336,29 +337,6 @@ export function CheckpointTitle({
 }) {
   const s = stepOf(usePathProgress(), session);
   return s?.collected.includes(idea) ? "The card is yours" : "Earn the card";
-}
-
-const CELEBRATED = "myrtle:cards-celebrated";
-
-/** Whether a card's moment has played already (on this device). */
-function celebrated(idea: string) {
-  try {
-    return (
-      JSON.parse(localStorage.getItem(CELEBRATED) ?? "[]") as string[]
-    ).includes(idea);
-  } catch {
-    return false;
-  }
-}
-
-function markCelebrated(idea: string) {
-  try {
-    const all = JSON.parse(
-      localStorage.getItem(CELEBRATED) ?? "[]",
-    ) as string[];
-    if (!all.includes(idea))
-      localStorage.setItem(CELEBRATED, JSON.stringify([...all, idea]));
-  } catch {}
 }
 
 /* ---------- review ---------- */

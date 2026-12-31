@@ -150,10 +150,11 @@ export default async function Page({
     chapter: !!chapter,
     sources: sources.length > 0,
   });
+  const versesTitle = quotes.length === 1 ? "The verse" : "The verses";
   const after: Record<string, ReactNode> = {
     verses: (
       <IdeaPage middle>
-        <Head>{quotes.length === 1 ? "The verse" : "The verses"}</Head>
+        <Head>{versesTitle}</Head>
         <QuoteStack plain className="mt-(--space-4)" quotes={quotes} />
       </IdeaPage>
     ),
@@ -168,8 +169,14 @@ export default async function Page({
       />
     ),
   };
+  const afterTitles: Record<string, string> = {
+    verses: versesTitle,
+    chapter: "Read the chapter",
+    sources: "Sources",
+  };
   const pages = places.map((p, i) => ({
     ...p,
+    title: titles[i] ?? afterTitles[p.id],
     content: reading[i] ?? after[p.id],
     ...(p.id === "chapter" && { invites: true }),
   }));
@@ -220,7 +227,12 @@ export default async function Page({
         }
         face={face && displayFace(face)}
         leave={leave}
-        next={next && { href: ideaHref(book.id, next.id), title: next.title }}
+        next={
+          next && {
+            href: ideaHref(book.id, next.id),
+            title: curl(next.title),
+          }
+        }
         finish={{
           href: `/read/${book.id}#idea-${idea.id}`,
           title: `Back to ${book.title}`,
