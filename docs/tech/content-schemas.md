@@ -38,6 +38,8 @@ The main shapes:
   optional sketch. A did-you-know's `from` points at the page, never at a hash.
 - `content/paths/`, `journeys/`, `deep-dives/`: the Path engine's sessions, the
   Atlas routes and the long essays.
+  A stop with `cardPictures` shows a picture on each idea card past the first:
+  the slot in `content/art/ideas.json` whose `paragraph` is that card's.
 - `content/journey/stations.json` and `awards.json`: the rules the progress
   store is read against (see `progress-store.md`).
 - `content/art/*.json`: manifests of pictures (portraits, scenes, card tiles,

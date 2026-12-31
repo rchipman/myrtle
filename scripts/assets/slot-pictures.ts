@@ -8,6 +8,7 @@
  *   { chapter: "Gen 13", reuse: "/art/ideas/genesis/x.webp" }
  *   { chapter: "Gen 13", file: "File:X.jpg", sourceUrl, title, credit, alt, focus? }
  *   { idea: "joshua/achans-sin", brief: "...", reuse | file... }
+ *   { idea, brief, paragraph: 1, ... }  under that paragraph on a Path card
  *
  * A white mount is cut off as a picture is fetched; `crop` ([left, top,
  * right, bottom], fractions of what is left) cuts a paper edge or caption.
@@ -46,7 +47,9 @@ type Fetch = {
   crop?: Crop;
   nudity?: true;
 };
-type Pick = ({ chapter: string } | { idea: string; brief: string }) &
+type Pick = (
+  { chapter: string } | { idea: string; brief: string; paragraph?: number }
+) &
   ({ reuse: string } | Fetch);
 
 const [listPath, ...flags] = process.argv.slice(2);
@@ -70,7 +73,7 @@ const chapters = JSON.parse(readFileSync(chaptersFile, "utf8")) as {
   chapters: Record<string, Image>;
 };
 const ideas = JSON.parse(readFileSync(ideasFile, "utf8")) as {
-  ideas: Record<string, { brief: string; image?: Image }[]>;
+  ideas: Record<string, { brief: string; paragraph?: number; image?: Image }[]>;
 };
 
 const bare = picks.filter((p) => "nudity" in p && p.nudity);
@@ -171,6 +174,7 @@ for (const p of picks) {
       // fetch leaves no empty list, which the manifest refuses
       const image = await picture(p, src);
       if (!slot) (ideas.ideas[p.idea] ??= []).push((slot = { brief: p.brief }));
+      if (p.paragraph !== undefined) slot.paragraph = p.paragraph;
       slot.image = image;
       console.log(`${where(p)}: ${image.src}`);
     }

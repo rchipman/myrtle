@@ -98,6 +98,9 @@ export type IdeaCardsProps = {
    * them out rather than show one twice, in any of its files
    * (go-further-no-repeat-pictures; slidePictures works out the same). */
   shownArt?: readonly string[];
+  /** The picture under each paragraph, by its place in `body` (paragraphArt
+   * in lib/idea-art.ts), for a Path stop with `cardPictures`. */
+  under?: ReadonlyArray<BookArtImage | undefined>;
   /** The Path stop's id: a few of its readings show no picture
    * (WRONG_PICTURES in lib/chapter-art.ts). */
   stop?: string;
@@ -185,6 +188,7 @@ export function IdeaCards({
   readings,
   leads,
   shownArt: alreadyShown = [],
+  under = [],
   stop,
   className,
 }: IdeaCardsProps) {
@@ -210,12 +214,18 @@ export function IdeaCards({
     isWorkQuote(q) ? undefined : quoteSegments(q),
   );
   const images = assignCardImages(cards, art);
-  // a reading's card the idea's own art doesn't reach shows its chapter's
-  // outside picture, once a deck (every panel has imagery)
+  // a card the idea's own art doesn't reach shows an outside picture, once a
+  // deck: a paragraph its own, a reading its chapter's (every panel has
+  // imagery)
   const shownArt = new Set<string>(alreadyShown);
-  const chapterPictures = cards.map((c, i) => {
-    if (c.kind !== "verse" || images[i]) return undefined;
-    const img = readingCardArt(c.ref, stop);
+  const outsidePictures = cards.map((c, i) => {
+    if (images[i]) return undefined;
+    const img =
+      c.kind === "verse"
+        ? readingCardArt(c.ref, stop)
+        : c.kind === "body"
+          ? under[c.index]
+          : undefined;
     const keys = img ? pictureKeys(img) : [];
     if (!img || keys.some((k) => shownArt.has(k))) return undefined;
     keys.forEach((k) => shownArt.add(k));
@@ -239,6 +249,7 @@ export function IdeaCards({
       case "body": {
         // A card without its own head goes unheaded rather than repeat the
         // title (path-slide-titles-unique); validate asks for the heads.
+        const outside = outsidePictures[n];
         const head =
           card.index === 0 ? idea.title : idea.heads?.[card.index - 1];
         return (
@@ -274,6 +285,15 @@ export function IdeaCards({
                 )}
               </div>
             </div>
+            {/* words first: the picture never pushes the idea down */}
+            {outside && (
+              <OutsidePicture
+                img={outside}
+                aspect="aspect-[3/2] md:aspect-[5/2]"
+                sizes="(min-width: 42rem) 38rem, 100vw"
+                className="mt-(--space-5)"
+              />
+            )}
             {verses?.[card.index] && !card.bare && (
               <div
                 className="now-verse mt-(--space-5)"
@@ -291,7 +311,7 @@ export function IdeaCards({
       case "verse": {
         // a reading the narrator leads into, its words lit as heard: the
         // paired verse's block, on a card of its own
-        const outside = chapterPictures[n];
+        const outside = outsidePictures[n];
         return (
           <>
             {picture}
@@ -414,15 +434,17 @@ export function IdeaCards({
  * (globals.css `.card-art`), so on Ink it keeps the transparent brushed fade of
  * the hero scenes rather than showing a cream square.
  */
-function CardPicture({
+export function CardPicture({
   image,
-  preload,
+  preload = false,
+  className,
 }: {
   image: CardImage;
-  preload: boolean;
+  preload?: boolean;
+  className?: string;
 }) {
   return (
-    <div className="card-art" data-kind={image.kind}>
+    <div className={cn("card-art", className)} data-kind={image.kind}>
       <Image
         src={image.src}
         alt={image.alt}

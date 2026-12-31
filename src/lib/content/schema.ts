@@ -1222,6 +1222,13 @@ export const Session = z.object({
   recap: z.string().min(20).max(600),
   /** "Read": key-idea ids, in reading order. */
   ideas: z.array(Id).min(1).max(5),
+  /**
+   * The stop's idea cards past the first show their paragraph's picture (the
+   * idea's slots with `paragraph`, content/art/ideas.json), and its
+   * checkpoints the idea's medallion. Set once every one of them has its
+   * picture's narration (path-slide-pictures-genesis).
+   */
+  cardPictures: z.literal(true).optional(),
   /** "See it": the Atlas moment. Stubbed until M3 draws the map. */
   seeIt: z
     .object({
@@ -1902,6 +1909,13 @@ export type BookArtImage = z.infer<typeof BookArtImage>;
 export const BookArtSlot = z.object({
   brief: z.string().trim().min(10),
   image: BookArtImage.optional(),
+  /**
+   * An idea's slot only: the paragraph of its `body` (0-based, past the first,
+   * whose card has the idea's medallion) this picture is drawn under, on a
+   * stop with `cardPictures` (path-slide-pictures-genesis). A Go further never
+   * takes it, so a path that doesn't show it on a card doesn't meet it later.
+   */
+  paragraph: z.number().int().min(1).optional(),
 });
 export type BookArtSlot = z.infer<typeof BookArtSlot>;
 

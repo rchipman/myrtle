@@ -167,10 +167,13 @@ describe.each(DESCRIBED_PATHS)(
             ? `picture ${c.picture.split("/").pop()}`
             : c.src.split("/").pop(),
         );
-        // the idea's medallion is not told (narration-medallion-lines-fix); a
-        // reading's picture is, after its verses
+        // the idea's medallion is not told (narration-medallion-lines-fix):
+        // what follows the words is the second card's own picture
+        // (path-slide-pictures-genesis); a reading's is told after its verses
         const idea = read.findIndex((x) => x?.startsWith("_idea--"));
-        expect(read[idea + 1]).not.toMatch(/^picture /);
+        expect(read[idea + 1]).toBe(
+          "picture haggadah-adam-names-the-animals.webp",
+        );
         const verses = script["read-1"].findIndex(
           (p) => p.kind === "verses" && p.ref === "Gen 1:1-3",
         );

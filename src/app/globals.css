@@ -822,6 +822,14 @@ html .tr-pair[data-pick="KJV"] [data-tr="BSB"] {
   }
 }
 
+/* The idea's medallion over its questions: small, on their left edge, never beside
+ * them. */
+.card-art.check-art {
+  --card-art-size: 5.5rem;
+  float: none;
+  margin: 0 0 var(--space-5);
+}
+
 /* The Read shelf (bookshelf.tsx): 66 spines on one shelf. Written books are
  * ink spines that slide up when hovered and stand out when taken; books not
  * yet written are quiet outlines. The taken book opens below as a spread. */

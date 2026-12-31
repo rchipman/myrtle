@@ -2,7 +2,7 @@ import manifest from "../../content/art/ideas.json";
 import { bookArt, type ArtSlot } from "./book-art";
 import { parseRef } from "./bible/reference";
 import { passageChapterArt } from "./chapter-art";
-import { IdeaArtManifest } from "./content/schema";
+import { IdeaArtManifest, type BookArtImage } from "./content/schema";
 import { SHOW_DRAFTS } from "./drafts";
 
 const parsed = IdeaArtManifest.parse(manifest);
@@ -19,7 +19,23 @@ export function ideaPageArt(book: string, idea: string): ArtSlot[] {
   return (parsed.ideas[`${book}/${idea}`] ?? []).map((s) => ({
     brief: s.brief,
     image: s.image && visible(s.image.status) ? s.image : undefined,
+    ...(s.paragraph !== undefined && { paragraph: s.paragraph }),
   }));
+}
+
+/**
+ * The picture under each of an idea's paragraphs on a Path card, by the
+ * paragraph's place in `body` (path-slide-pictures-genesis). The page, the
+ * narration and the tests all take it from here.
+ */
+export function paragraphArt(
+  book: string,
+  idea: string,
+): Array<BookArtImage | undefined> {
+  const out: Array<BookArtImage | undefined> = [];
+  for (const s of ideaPageArt(book, idea))
+    if (s.paragraph !== undefined) out[s.paragraph] = s.image;
+  return out;
 }
 
 /**

@@ -25,6 +25,7 @@ import { SpotlightFacts } from "@/components/myrtle/spotlight-facts";
 import { spotlightFacts } from "@/lib/content/spotlight-facts";
 import { glossaryKey } from "@/lib/glossary";
 import {
+  CardPicture,
   IdeaCards,
   IdeaFurther,
   verseView,
@@ -68,6 +69,7 @@ import {
   visiblePaths,
 } from "@/lib/content/paths";
 import { ideaBackdrop, stopPictures } from "@/lib/content/slide-pictures";
+import { paragraphArt } from "@/lib/idea-art";
 import { linkLabel, pathStops, stopSound } from "@/lib/content/path-stops";
 import { curl } from "@/lib/curly";
 import { stepLeads, stepReadings } from "@/lib/content/stop-narration";
@@ -327,12 +329,24 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
     const q = quizForIdea(k);
     return q && session.quizzes.includes(q.id) ? ideaCheckItems(k.book, k) : [];
   };
+  const cardArt = (k: (typeof ideas)[number]) =>
+    ideaCardArt(
+      k.book,
+      k.id,
+      taggedEntities(k.tags),
+      k.card?.portrait,
+      k.verses?.[0],
+    );
   const checkpoint = (k: (typeof ideas)[number], i: number): SessionStep[] => {
     const items = checkItems(k);
     if (items.length === 0) return [];
     const prefix = `${session.id}-${k.id}`;
     const { notes, sources } = ideaSources(k, prefix);
     const hasMore = hasFurther(k);
+    const art = cardArt(k);
+    const medallion = session.cardPictures
+      ? (art.tiles[0] ?? art.portrait)
+      : undefined;
     return [
       {
         id: `check-${i + 1}`,
@@ -345,14 +359,21 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
         title: <CheckpointTitle session={session.id} idea={k.id} />,
         crumb: `Idea ${i + 1} of ${ideas.length} · Checkpoint`,
         content: (
-          <IdeaCheckpoint
-            first={i === 0}
-            session={session.id}
-            idea={k.id}
-            items={items}
-            face={faces.find((f) => f.idea === k.id)}
-            ideaHref={`#read-${i + 1}`}
-          />
+          <>
+            {/* the idea's own medallion, small, where its cards have a
+                picture each (path-slide-pictures-genesis) */}
+            {medallion && (
+              <CardPicture image={medallion} className="check-art" />
+            )}
+            <IdeaCheckpoint
+              first={i === 0}
+              session={session.id}
+              idea={k.id}
+              items={items}
+              face={faces.find((f) => f.idea === k.id)}
+              ideaHref={`#read-${i + 1}`}
+            />
+          </>
         ),
       },
       // Go further, its own part after the quiz, open to every reader
@@ -644,13 +665,7 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 portraits={portraits}
                 idPrefix={`${session.id}-${k.id}`}
                 chips={ideaProse(k, `${session.id}-${k.id}`, read(k).notes)}
-                art={ideaCardArt(
-                  k.book,
-                  k.id,
-                  taggedEntities(k.tags),
-                  k.card?.portrait,
-                  k.verses?.[0],
-                )}
+                art={cardArt(k)}
                 sources={[]}
                 nested
                 withFurther={false}
@@ -658,6 +673,9 @@ export default async function Page({ params }: PageProps<"/path/[session]">) {
                 readings={readings(`read-${i + 1}`)}
                 leads={leads(`read-${i + 1}`)}
                 shownArt={pictures.shownBefore(i)}
+                under={
+                  session.cardPictures ? paragraphArt(k.book, k.id) : undefined
+                }
                 stop={session.id}
               />
             </ReadTracker>

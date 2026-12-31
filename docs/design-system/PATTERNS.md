@@ -241,7 +241,7 @@ One line per file: its components, then the job. A component used for a job abov
 - `myrtle/hover-facts.tsx`: `HoverFacts`. The two or three facts a hover card lifts from a sheet.
 - `myrtle/idea-card-flow.tsx`: `IdeaCardFlow`. A key idea read as one card, a page at a time.
 - `myrtle/idea-deck-end.tsx`: `ForkSlide`, `SkippedSlide`, `DonePage`. The slides an idea's deck ends on: the two ways on, the pages still unread, the card after its questions.
-- `myrtle/idea-cards.tsx`: `IdeaFurther`, `IdeaCards`. An idea's cards and its Go further.
+- `myrtle/idea-cards.tsx`: `IdeaFurther`, `IdeaCards`, `CardPicture`. An idea's cards, its Go further and the framed picture a card sets its words round.
 - `myrtle/idea-neighbour.tsx`: `IdeaNeighbour`. The previous or next idea at an idea page's foot.
 - `myrtle/idea-page-parts.tsx`: `IdeaPage`, `DeckInvitation`, `PagePicture`. One page of an idea card, words first; a page that asks one thing, centered.
 - `myrtle/idea-sources-page.tsx`: `IdeaSourcesPage`. The card reader's sources page.

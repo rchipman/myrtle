@@ -15,7 +15,7 @@ import "server-only";
 import { isValidRef, parseRef } from "@/lib/bible/reference";
 import { ideaCardArt } from "@/lib/card-art";
 import { passageChapterArt, readingCardArt } from "@/lib/chapter-art";
-import { ideaPictures } from "@/lib/idea-art";
+import { ideaPictures, paragraphArt } from "@/lib/idea-art";
 import { assignCardImages, readAlongCards } from "@/lib/idea-cards";
 import { pictureKeys } from "@/lib/picture-work";
 import { isWorkQuote, type BookArtImage } from "./schema";
@@ -31,8 +31,8 @@ export type SlidePicture = {
   src: string;
   /** Its nudity swap, shown to a reader who hides artworks with nudity. */
   swap?: string;
-  /** On a reading's card: the reading's ref. On an idea's first card:
-   * "idea". In a Go further (`further-<n>`): the section it follows, More
+  /** On a reading's card: the reading's ref. On an idea's own cards, its
+   * paragraphs: "idea". In a Go further (`further-<n>`): the section it follows, More
    * to know ("deeper") or the passage ("passage"). */
   on?: "idea" | `verse:${string}` | "deeper" | "passage";
   /** The opening's lead: the sketch shows with AI art on, the painting off. */
@@ -95,12 +95,16 @@ export function slidePictures(
         k.verses?.[0],
       ),
     );
+    const under = session.cardPictures ? paragraphArt(k.book, k.id) : [];
     deck.forEach((c, n) => {
       let src = images[n]?.src;
       let swap: string | undefined;
       let keys = src ? [src] : [];
-      if (!src && c.kind === "verse") {
-        const img = readingCardArt(c.ref, session.id);
+      if (!src && (c.kind === "verse" || c.kind === "body")) {
+        const img =
+          c.kind === "verse"
+            ? readingCardArt(c.ref, session.id)
+            : under[c.index];
         if (img && !pictureKeys(img).some((x) => shown.has(x))) {
           src = img.src;
           swap = img.swap?.src;
@@ -110,7 +114,7 @@ export function slidePictures(
       if (!src) return;
       keys.forEach((x) => shown.add(x));
       const on =
-        c.kind === "body" && c.index === 0
+        c.kind === "body"
           ? ("idea" as const)
           : c.kind === "verse"
             ? (`verse:${c.ref}` as const)
@@ -175,8 +179,10 @@ export function stopPictures(
   }
   const further = session.ideaViews.map((k) => {
     const candidates = [
+      // a card's own picture stays on its card, whether or not this path
+      // shows it there (BookArtSlot's `paragraph`)
       ...ideaPictures(k.book, k.id, k.whereToRead).flatMap((a) =>
-        a.image ? [a.image] : [],
+        a.image && a.paragraph === undefined ? [a.image] : [],
       ),
       ...k.whereToRead.flatMap((ref) =>
         (parseRef(ref)?.ranges ?? []).flatMap((r) => {

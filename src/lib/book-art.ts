@@ -14,7 +14,12 @@ const visible = (status: "draft" | "approved") =>
   status === "approved" || SHOW_DRAFTS;
 
 /** What a slot shows: a chosen image, or a placeholder that says what will go there. */
-export type ArtSlot = { brief: string; image?: BookArtImage };
+export type ArtSlot = {
+  brief: string;
+  image?: BookArtImage;
+  /** The idea's paragraph whose Path card shows it (BookArtSlot). */
+  paragraph?: number;
+};
 
 /** A book's picture for one slot; a placeholder brief when nothing is chosen. */
 export function bookArt(

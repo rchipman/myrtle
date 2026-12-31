@@ -1,9 +1,8 @@
 # Genesis slide pictures
 
-The pictures and build for `path-slide-pictures-genesis` (2026-12-31), ready for
-Rob's pick of a mock. The mock settles only how a picture sits on an idea card;
-the choices below hold for all three. `path-slide-pictures-exodus` can follow
-the same build.
+The pictures and build for `path-slide-pictures-genesis`, built 2026-12-31. Rob
+picked mock C: the picture under the words, taller on a phone.
+`path-slide-pictures-exodus` can follow the same build.
 
 ## What is bare
 
@@ -24,7 +23,7 @@ picture still needs its sources in `content/art/slide-art-claims.json`.
 | good-world | 2 | Adam naming the animals, Sister Haggadah, 14th century | `Adam naming the animals.jpg` (1500 px) | Seen. Worn, but no nudity. The Meteora fresco is clearer, only 600 px, with a nude Adam |
 | good-world | 3 | Earthrise, Bill Anders, 24 December 1968 | `NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg` | Seen. The crew read Genesis 1:1-10 on air that day. Small Earth: crop in |
 | garden-and-the-choice | 2 | Domenichino, The Rebuke of Adam and Eve, 1626, National Gallery of Art | `Domenichino, The Rebuke of Adam and Eve, 1626, NGA 111718.jpg` | Seen. Tag nudity; swap is a crop of God and the angels |
-| garden-and-the-choice | 3 | Open: God clothing Adam and Eve, or the way out | | Tissot's is 445 px and part nude: dropped |
+| garden-and-the-choice | 3 | West, The Expulsion of Adam and Eve from Paradise, 1791, National Gallery of Art | in `ideas.json` | The two wear the skins God made |
 | flood-and-covenant | 2 | Jan Brueghel the Elder, The Entry of the Animals into Noah's Ark, 1613, Getty | `Jan Brueghel the Elder - The Entry of the Animals into Noah's Ark - Google Art Project.jpg` | Not looked at yet |
 | flood-and-covenant | 3 | Koch, Landscape with Noah's Thank Offering, 1803, Städel | `Joseph Anton Koch 006.jpg` | Seen. The Städel credits Koch and Gottlieb Schick |
 | babel | 2 | Lucas van Valckenborch, The Tower of Babel, about 1594 | `Lucas van Valckenborch - Tower of Babel.jpg` | Seen. A tall tower: needs a tall frame |
@@ -42,8 +41,7 @@ picture still needs its sources in `content/art/slide-art-claims.json`.
 | meant-for-good | 2 | Bronzino, Joseph Pardons His Brothers, tapestry, 1550-53 | `Bronzino - Giuseppe perdona i fratelli, 1550-1553.jpg` (CC BY-SA 4.0) | Seen. Tall; bare backs, borders with small nudes: crop in |
 | meant-for-good | 3 | Coffin of Nakhtkhnum, Egypt, Met | `Coffin of Nakhtkhnum MET DT528.jpg` (CC0) | Seen |
 
-Go further 1 at `abrahams-call` needs one more: a photo of Harran or Shechem.
-Two are still open, then: that one and the garden's third card.
+Go further 1 at `abrahams-call` takes a photo of Harran's rooftops.
 
 Commons search can answer "too busy" with an empty list. Read the `error` field,
 and list categories or file-name prefixes instead.
