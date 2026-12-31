@@ -109,10 +109,20 @@ export const MINI_ERA = "myrtle:mini-era";
 export const MINI_POP = "myrtle:mini-pop";
 const FOLLOW = "myrtle:map-follow";
 /** Whether the Atlas follows the reading: on unless turned off. */
-export const mapFollowOn = () =>
-  typeof localStorage === "undefined" || localStorage.getItem(FOLLOW) !== "off";
-export const setMapFollow = (on: boolean) =>
-  localStorage.setItem(FOLLOW, on ? "on" : "off");
+export const mapFollowOn = () => {
+  try {
+    return localStorage.getItem(FOLLOW) !== "off";
+  } catch {
+    return true; // no storage here, or it is blocked: reading it throws
+  }
+};
+export const setMapFollow = (on: boolean) => {
+  try {
+    localStorage.setItem(FOLLOW, on ? "on" : "off");
+  } catch {
+    // storage blocked: the choice lasts this page only
+  }
+};
 
 /** On the Atlas, the scene around the reading (Rob, 2026-12-08: "more with
  * the background when the location stays the same"): whether it is on,

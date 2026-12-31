@@ -37,7 +37,13 @@ function subscribe(on: () => void) {
     window.removeEventListener(REVIEW_CHANGE_EVENT, on);
   };
 }
-const read = () => localStorage.getItem(REVIEW_ACTIVE_KEY);
+const read = () => {
+  try {
+    return localStorage.getItem(REVIEW_ACTIVE_KEY);
+  } catch {
+    return null; // storage blocked: reading it throws
+  }
+};
 
 export function ReviewStateBar() {
   const raw = useSyncExternalStore(subscribe, read, () => null);
