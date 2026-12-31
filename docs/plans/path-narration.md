@@ -67,3 +67,14 @@ abbreviations, book names said in full ("First Kings"), references said as
 "chapter 28, verses 16 to 17". Facts only from the step, its ideas, claims
 and the cue summaries. Voice: between a grandmother storyteller and a lively
 teacher (the narrator, Sulafat).
+
+## Before a narration change goes to Rob's phone
+
+Record it in an iPhone first: serve the copy
+(`node ~/Dev/studio/kit/cloud-copy.mjs serve myrtle --port 3010`), then
+`node ~/Dev/studio/kit/heavy.mjs run myrtle simulator -- npm run audio:iphone -- <stop>`.
+Run it for any change to the word light, the narrator, name chips or the slide
+a voice reads from; new clips alone don't need it. It films two minutes in the
+Simulator's Safari and lists words left lit or never lit
+(`scripts/audio/iphone-recording.ts`). Watch the film too: it is the only
+picture of what an iPhone paints.
