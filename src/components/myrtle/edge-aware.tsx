@@ -236,7 +236,8 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
     // popover with no script): placed now, not left in the corner
     for (const id of want) {
       const pop = document.getElementById(id);
-      if (pop?.matches(":popover-open")) open(pop);
+      // Safari before 17 has no :popover-open and throws on it
+      if (pop?.showPopover && pop.matches(":popover-open")) open(pop);
     }
     return () => {
       document.removeEventListener("toggle", onToggle, true);

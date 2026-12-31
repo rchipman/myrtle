@@ -115,4 +115,40 @@ for (const width of [1280, 390]) {
     await page.getByRole("button", { name: "Next step" }).click();
     expect(await settled(page)).toEqual(mine);
   });
+
+  test(`a paused pick stays paused, and a cleared one leaves the pill, ${width}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await track(page);
+    await page.addInitScript(() =>
+      localStorage.setItem("myrtle:sound-paths", "off"),
+    );
+    await page.goto("/path");
+    await page.getByRole("button", { name: "Next step" }).click();
+    await page.getByRole("button", { name: /levels and soundscapes/ }).click();
+    const panel = page.locator("#sound-widget-panel");
+    const grief = panel.getByRole("button", { name: "Grief" });
+    await grief.click();
+    await expect.poll(() => beds(page)).toHaveLength(1);
+
+    // the last of the pick turned off: silent, the pill still in reach
+    await grief.click();
+    expect(await settled(page)).toEqual([]);
+    await page.keyboard.press("Escape");
+    await expect(page.locator("[data-sound-pill]")).toBeVisible();
+
+    // a pick paused, then the switch on: the pause stands until a move
+    await page.getByRole("button", { name: /levels and soundscapes/ }).click();
+    await grief.click();
+    await expect.poll(() => beds(page)).toHaveLength(1);
+    await panel.getByRole("button", { name: "Pause the sound" }).click();
+    expect(await settled(page)).toEqual([]);
+    await paths(page).click();
+    await expect(paths(page)).toHaveAttribute("aria-checked", "true");
+    expect(await settled(page)).toEqual([]);
+    await page.keyboard.press("Escape");
+    await page.getByRole("button", { name: "Next step" }).click();
+    await expect.poll(() => beds(page)).not.toEqual([]);
+  });
 }

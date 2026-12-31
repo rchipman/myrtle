@@ -79,6 +79,15 @@ export function useBoardSound(
   // held by Pause all, or with the Path's sound turned off, they are not
   // playing: leaving hands nothing on
   const on = started && !held && ours;
+  // the switch turned on over a pick the reader paused: their pause stands,
+  // and the next move or Continue starts this page's own. Said while
+  // rendering, before the beds hear `on`
+  const [was, setWas] = useState(ours);
+  if (was !== ours) {
+    setWas(ours);
+    if (ours && !held && sounds.picked && sounds.beds && !sounds.beds.playing)
+      setStarted(false);
+  }
   useEffect(() => {
     playing.current = on;
   }, [on]);
@@ -208,6 +217,8 @@ export function useBoardSound(
   // held, a board not yet begun is still the widget's to play
   const claimed = !deck && !!label && (started || held);
   const hasBeds = !!(sound?.music || sound?.scene);
+  // the reader turned off the last of their pick: nobody has the pill
+  const orphan = !ours && !sounds.beds;
   // under a hold it claims paused (`on`): a board shown again still
   // `started` (its hold effect's setStarted(false) not yet in) never ends
   // the hold
@@ -239,8 +250,20 @@ export function useBoardSound(
     // again, so the pill pauses what is audible
     if (on && hasBeds && !soundCtl.ownsBeds(player.current))
       soundCtl.claimBeds(player.current, true);
+    // or the pick is gone: the pill stays, paused, with Play and the switch
+    else if (!ours && !soundCtl.getSound().beds)
+      soundCtl.claimBeds(player.current, false);
     soundCtl.bedsPlaying(player.current, on && hasBeds);
-  }, [claimed, label, on, ours, hasBeds, sound?.music?.id, sound?.scene?.id]);
+  }, [
+    claimed,
+    label,
+    on,
+    ours,
+    orphan,
+    hasBeds,
+    sound?.music?.id,
+    sound?.scene?.id,
+  ]);
   // Next keeps a board it leaves mounted but hidden, running this cleanup
   // as it hides and the claim above again as it shows: the player is
   // forgotten here, so a board shown again claims the widget afresh
