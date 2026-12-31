@@ -273,7 +273,10 @@ describe("today", () => {
       i + 1,
       start,
     ]);
-    expect(on(0, read(all)).state).toBe("finished");
+    expect(on(0, read(all))).toMatchObject({ state: "finished", whole: true });
+    // a path only a newer build has is still to be read there
+    const newer = plan({ what: ["testament:nt", "path:not-here-yet"] });
+    expect(on(0, read(all), newer).whole).toBe(false);
   });
   it("is nothing when the content holds none of it", () => {
     expect(

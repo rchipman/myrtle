@@ -7,6 +7,7 @@
  */
 import { count, pageTestament } from "@/lib/analytics";
 import {
+  useCallback,
   useEffect,
   useMemo,
   useRef,
@@ -139,14 +140,22 @@ function loadJson(url: string) {
  * need it).
  */
 export function useFetchedJson<T>(url: string | null): T | null {
-  return useSyncExternalStore(
-    (f) => {
+  // Kept between renders: a new one each time would subscribe again, and so
+  // ask again for one that failed on every render.
+  const subscribe = useCallback(
+    (f: () => void) => {
       if (!url) return () => {};
       const e = jsonEntry(url);
       e.waiting.add(f);
       loadJson(url);
-      return () => e.waiting.delete(f);
+      return () => {
+        e.waiting.delete(f);
+      };
     },
+    [url],
+  );
+  return useSyncExternalStore(
+    subscribe,
     () => (url ? (jsonEntry(url).data as T | null) : null),
     () => null,
   );

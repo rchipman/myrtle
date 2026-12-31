@@ -350,6 +350,11 @@ export type PlanToday = {
   later: { day: Day; parts: PlanPart[] } | null;
   doneCount: number;
   all: PlanPart[];
+  /**
+   * Everything the plan names is in this build's content. When not (a path
+   * from a newer build), reading all that is known is not the plan's end.
+   */
+  whole: boolean;
 };
 
 /**
@@ -409,6 +414,7 @@ export function planToday(
     later,
     doneCount: all.length - at.left,
     all,
+    whole: plan.what.every((w) => planParts([w], catalog).length > 0),
   };
 }
 

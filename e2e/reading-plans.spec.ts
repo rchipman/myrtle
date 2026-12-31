@@ -134,14 +134,18 @@ test.describe("accounts on", () => {
   });
 });
 
+/** Scrolls down the chapter a part at a time, as a reader does, until it counts. */
 async function readToEnd(page: Page, chapter: number) {
+  await page.getByText("End of the chapter").waitFor();
+  let y = 0;
   await expect
     .poll(
       async () => {
-        await page.evaluate(() =>
-          window.scrollTo(0, document.body.scrollHeight),
-        );
-        await page.mouse.wheel(0, 10);
+        y += 300;
+        await page.evaluate((to) => window.scrollTo(0, to), y);
+        await page.mouse.move(300, 300 + (y % 200));
+        // let the page see where it is before the minutes pass
+        await page.waitForTimeout(80);
         await page.clock.runFor(20_000);
         return page.evaluate(
           (n) =>
@@ -158,7 +162,7 @@ async function readToEnd(page: Page, chapter: number) {
           chapter,
         );
       },
-      { timeout: 60_000 },
+      { timeout: 60_000, intervals: [50] },
     )
     .toBe(true);
 }

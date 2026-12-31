@@ -131,7 +131,8 @@ export function ReadingPlan({
   const reading = at && at.state !== "finished" ? at : null;
   // Read to its end: kept as finished, so what the content gains later never
   // brings it back, and My Journey's own buttons lead again.
-  const over = at?.state === "finished" ? plan!.id : null;
+  // Not while it names something only a newer build has.
+  const over = at?.state === "finished" && at.whole ? plan!.id : null;
   useEffect(() => {
     if (over) changePlan(over, { closed: "finished" });
   }, [over]);
