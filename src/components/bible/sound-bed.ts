@@ -88,6 +88,21 @@ export function setCarrier(fn: Carrier | null) {
   carrier = fn;
 }
 
+type Picker = (
+  clips?: { music?: BedClip; sound?: BedClip },
+  from?: { label: string; href?: string },
+) => void;
+let picker: Picker | null = null;
+
+/** The corner widget plays the reader's own soundscape, whoever asks for it. */
+export function setPicker(fn: Picker | null) {
+  picker = fn;
+}
+
+/** Play these clips as the reader's pick (none given: the pick they made
+ * before): the corner widget has them from here on, whatever page is next. */
+export const playPick: Picker = (clips, from) => picker?.(clips, from);
+
 /** A page that plays the beds is about to give way to another that may take
  * them up (a Path stop's deck and its board): every layer playing waits for
  * it, as one chapter's bed waits for the next. */

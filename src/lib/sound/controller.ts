@@ -83,6 +83,11 @@ export type SoundState = {
   look?: Look;
   /** Pause all is on: everything waits until something plays again. */
   held?: boolean;
+  /** "Let Paths choose the sound": a Path's board and steps play their own
+   * beds, in place of what the reader picked (on unless turned off). */
+  paths: boolean;
+  /** The reader picked a soundscape of their own this visit. */
+  picked?: boolean;
 };
 
 export const DEFAULT_MIX: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -92,10 +97,13 @@ export const MIX_KEY = "myrtle:read-mix";
 export const BED_KEY = "myrtle:read-bed";
 /** The mute, kept per device. */
 export const MUTE_KEY = "myrtle:sound-muted";
+/** "Let Paths choose the sound", kept per device: "off", or not there. */
+export const PATHS_KEY = "myrtle:sound-paths";
 
 const SERVER: SoundState = {
   mix: DEFAULT_MIX,
   muted: false,
+  paths: true,
   layers: {},
   queue: { items: [], at: 0 },
   controls: 0,
@@ -104,9 +112,10 @@ const SERVER: SoundState = {
 let state: SoundState | null = null;
 const listeners = new Set<() => void>();
 
-function readKept(): Pick<SoundState, "mix" | "muted"> {
+function readKept(): { mix: Mix; muted: boolean; paths: boolean } {
   let mix = DEFAULT_MIX;
   let muted = false;
+  let paths = true;
   try {
     const kept = JSON.parse(
       localStorage.getItem(MIX_KEY) ?? "null",
@@ -116,8 +125,9 @@ function readKept(): Pick<SoundState, "mix" | "muted"> {
     else if (localStorage.getItem(BED_KEY) === "off")
       mix = { ...DEFAULT_MIX, music: 0, sound: 0 };
     muted = localStorage.getItem(MUTE_KEY) === "on";
+    paths = localStorage.getItem(PATHS_KEY) !== "off";
   } catch {}
-  return { mix, muted };
+  return { mix, muted, paths };
 }
 
 /** The controller's state now (the defaults on the server). */
@@ -128,7 +138,10 @@ export function getSound(): SoundState {
     // levels changed in another tab reach this one too
     if (typeof window.addEventListener === "function")
       window.addEventListener("storage", (e) => {
-        if (e.key === null || [MIX_KEY, BED_KEY, MUTE_KEY].includes(e.key))
+        if (
+          e.key === null ||
+          [MIX_KEY, BED_KEY, MUTE_KEY, PATHS_KEY].includes(e.key)
+        )
           update(readKept());
       });
   }
@@ -179,6 +192,33 @@ function keepMute(muted: boolean) {
 /** What a layer plays at now: its level, or 0 while muted. */
 export function level(layer: Layer, s: SoundState = getSound()) {
   return s.muted ? 0 : s.mix[layer];
+}
+
+// ---- whose sound a Path plays under ----
+
+/** Turn "Let Paths choose the sound" on or off. */
+export function setPathsChoose(paths: boolean) {
+  try {
+    if (paths) localStorage.removeItem(PATHS_KEY);
+    else localStorage.setItem(PATHS_KEY, "off");
+  } catch {}
+  update({ paths });
+}
+
+/** The reader picked a soundscape, or turned off all they had picked. */
+export function setPicked(picked: boolean) {
+  update({ picked });
+}
+
+/**
+ * Whose sound plays on a Path (sound-widget-page-switch): the Path's own,
+ * the reader's pick, or nobody's until the reader plays something. Every
+ * Path page asks this before it starts its beds or replaces what plays.
+ */
+export function pathSound(
+  s: SoundState = getSound(),
+): "path" | "pick" | "silent" {
+  return s.paths ? "path" : s.picked ? "pick" : "silent";
 }
 
 // ---- one audio context ----

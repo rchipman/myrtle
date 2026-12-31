@@ -31,12 +31,14 @@ import { PANEL_FLOATING } from "@/lib/ui";
 import * as soundCtl from "@/lib/sound/controller";
 import {
   knownClip,
+  playPick,
   setCarrier,
+  setPicker,
   useSoundBed,
   type Bed,
   type BedClip,
 } from "@/components/bible/sound-bed";
-import { SceneSwitches } from "@/components/bible/sound-mix";
+import { PathsSoundSwitch, SceneSwitches } from "@/components/bible/sound-mix";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { CloseButton } from "@/components/myrtle/close-button";
 import type { SoundCatalog } from "@/lib/content/sound-beds";
@@ -86,6 +88,8 @@ export function SoundWidget() {
     if (by?.href) lastNow.current = { label: by.label, href: by.href };
   }, [s.now, s.beds]);
 
+  // what the reader last picked, to go back to after a Path's own sound
+  const lastPick = useRef<Pick<Carry, "music" | "sound">>({});
   useEffect(() => {
     setCarrier((kind, clip) => {
       const fresh = Date.now() - carriedAt > 1000;
@@ -98,7 +102,18 @@ export function SoundWidget() {
         take: c.take + 1,
       }));
     });
-    return () => setCarrier(null);
+    // the reader's own soundscape, picked here or asked for by a Path board
+    // whose own sound is turned off: it plays from here on
+    setPicker((clips = lastPick.current, from) => {
+      soundCtl.audioContext();
+      lastPick.current = clips;
+      soundCtl.setPicked(!!(clips.music || clips.sound));
+      setCarry((c) => ({ ...clips, from, on: true, take: c.take + 1 }));
+    });
+    return () => {
+      setCarrier(null);
+      setPicker(null);
+    };
   }, []);
 
   // the widget's own beds: silent until it carries something on
@@ -210,15 +225,14 @@ export function SoundWidget() {
     if (clip && s.mix[kind] === 0) soundCtl.setLevel(kind, 0.7);
     // the other layer keeps what plays now (a page's, or the widget's own)
     // (paused, no layer plays: the widget's own selection stands)
-    setCarry((c) => ({
-      ...c,
-      music: knownClip(s.layers.music) ?? c.music,
-      sound: knownClip(s.layers.sound) ?? c.sound,
-      [kind]: clip,
-      from: s.beds?.href ? { label: s.beds.label, href: s.beds.href } : c.from,
-      on: true,
-      take: c.take + 1,
-    }));
+    playPick(
+      {
+        music: knownClip(s.layers.music) ?? carry.music,
+        sound: knownClip(s.layers.sound) ?? carry.sound,
+        [kind]: clip,
+      },
+      s.beds?.href ? { label: s.beds.label, href: s.beds.href } : carry.from,
+    );
   }
 
   const medallion = (
@@ -386,6 +400,8 @@ export function SoundWidget() {
                 </span>
               </p>
             )}
+
+            <PathsSoundSwitch className="mt-3 border-t border-rule" />
 
             <Level
               layer="music"

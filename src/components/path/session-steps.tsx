@@ -489,7 +489,7 @@ export function SessionSteps({
   return (
     <ReviewShown.Provider value={reviewShown}>
       <SlidesLeft.Provider value={left && { ...left, go: pick }}>
-        <BedsHosted.Provider value={beds.started && (beds.music || beds.scene)}>
+        <BedsHosted.Provider value={beds.hosted}>
           <FocusCard
             className="session-focus"
             // on a path the passport is the award, not a book's deck (Rob,
@@ -635,6 +635,7 @@ export function SessionSteps({
                         draft={beds.draft}
                         playing={beds.started}
                         bedsOn={beds.started}
+                        paths
                         className="size-11"
                       />
                     </span>

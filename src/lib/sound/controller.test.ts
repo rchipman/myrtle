@@ -3,10 +3,12 @@ import {
   BED_KEY,
   MIX_KEY,
   MUTE_KEY,
+  PATHS_KEY,
   bedsPlaying,
   claim,
   claimBeds,
   ownsBeds,
+  pathSound,
   releaseBeds,
   resumeWhenNeeded,
   toggleBeds,
@@ -21,6 +23,8 @@ import {
   setLayer,
   setLevel,
   setMuted,
+  setPathsChoose,
+  setPicked,
   setQueue,
   showControls,
   step,
@@ -51,6 +55,42 @@ const player = (over: Partial<Player> = {}): Player => ({
   play: vi.fn(),
   pause: vi.fn(),
   ...over,
+});
+
+describe("whose sound a Path plays (Let Paths choose the sound)", () => {
+  it("is the Path's by default, over the reader's pick", () => {
+    expect(pathSound()).toBe("path");
+    setPicked(true);
+    expect(pathSound()).toBe("path");
+  });
+  it("off, with a pick, is the reader's", () => {
+    setPicked(true);
+    setPathsChoose(false);
+    expect(pathSound()).toBe("pick");
+  });
+  it("off, with nothing picked, is nobody's", () => {
+    setPathsChoose(false);
+    expect(pathSound()).toBe("silent");
+    // a pick turned off again is no pick
+    setPicked(true);
+    setPicked(false);
+    expect(pathSound()).toBe("silent");
+  });
+  it("is kept on the device, and on is the default again", () => {
+    setPathsChoose(false);
+    expect(localStorage.getItem(PATHS_KEY)).toBe("off");
+    resetSound();
+    expect(getSound().paths).toBe(false);
+    setPathsChoose(true);
+    expect(localStorage.getItem(PATHS_KEY)).toBeNull();
+  });
+  it("tells every view at once", () => {
+    const seen: boolean[] = [];
+    subscribe(() => seen.push(getSound().paths));
+    subscribe(() => seen.push(getSound().paths));
+    setPathsChoose(false);
+    expect(seen).toEqual([false, false]);
+  });
 });
 
 describe("the mix", () => {

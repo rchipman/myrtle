@@ -15,6 +15,7 @@ import {
   DEFAULT_MIX as DEFAULT,
   pauseAll,
   playAll,
+  setPathsChoose,
   useOwnControls,
   useSound,
   type Mix,
@@ -31,6 +32,7 @@ import {
 import { saveLook, useSceneLook, type SceneLook } from "@/lib/scene-look";
 import { PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
+import { Switch } from "@/components/myrtle/reading-settings";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
 
 export type { Mix };
@@ -63,9 +65,12 @@ export function SoundMix({
   playing = true,
   carries = false,
   follow = false,
+  paths = false,
 }: {
   /** Offer the Follow along switch (a Path stop read aloud). */
   follow?: boolean;
+  /** Offer "Let Paths choose the sound" (a Path stop). */
+  paths?: boolean;
   /** Say that the music and scene play on in the corner widget once the
    * reader leaves (the chapter reader). */
   carries?: boolean;
@@ -177,6 +182,7 @@ export function SoundMix({
           {heading}
           {draft && <DraftBadge className="ml-2" />}
         </p>
+        {paths && <PathsSoundSwitch className="mt-1" />}
         <ul className="mt-3 grid gap-3">
           {rows.map(([k, label]) => {
             const v = mix[k];
@@ -232,6 +238,22 @@ export function SoundMix({
         <SceneSwitches look={look} follow={follow} />
       </div>
     </>
+  );
+}
+
+/** "Let Paths choose the sound" (sound-widget-page-switch): the settings row,
+ * in a stop's sound menu and in the corner widget's panel, one state. */
+export function PathsSoundSwitch({ className }: { className?: string }) {
+  const on = useSound().paths;
+  return (
+    <div className={cn("text-sm", className)}>
+      <Switch
+        label="Let Paths choose the sound"
+        hint="Each step plays its own music and scene. Off, what you picked keeps playing."
+        checked={on}
+        onChange={setPathsChoose}
+      />
+    </div>
   );
 }
 

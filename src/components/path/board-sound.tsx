@@ -15,10 +15,15 @@
  * Under the deck they sit at half, so reading wins, and lower still while a
  * voice speaks (the stop's narrator, a quote's Listen, any player on the
  * controller); back on the board they rise to full.
+ *
+ * With "Let Paths choose the sound" off (sound-widget-page-switch) none of
+ * this plays: the controller says so (pathSound), and the reader's own pick,
+ * which the corner widget plays, goes on at its level, or nothing does.
  */
 import { useEffect, useRef, useState } from "react";
 import {
   handOffBeds,
+  playPick,
   useSoundBed,
   type Bed,
   type BedClip,
@@ -64,15 +69,19 @@ export function useBoardSound(
   // Pause all holds every bed here: the deck's, which no player leads, wait
   // on it; the board's are its own player, which Pause all pauses itself
   const held = !!sounds.held;
+  // whose sound plays here is the controller's to say, not this page's
+  const ours = soundCtl.pathSound(sounds) === "path";
   const [started, setStarted] = useState(false);
   const playing = useRef(false);
   /** The reader paused the beds in the widget: a move along the road
    * doesn't start them again. */
   const paused = useRef(false);
-  // held by Pause all they are not playing: leaving hands nothing on
+  // held by Pause all, or with the Path's sound turned off, they are not
+  // playing: leaving hands nothing on
+  const on = started && !held && ours;
   useEffect(() => {
-    playing.current = started && !held;
-  }, [started, held]);
+    playing.current = on;
+  }, [on]);
   // a board under a hold (shown again, or new) is paused as the widget
   // pauses it: a move along the road doesn't start it, and a later hold's
   // end doesn't bring its old layers back over a soundscape picked since
@@ -114,7 +123,7 @@ export function useBoardSound(
     kind: "music",
     beds: one(sound?.music),
     verse: 1,
-    playing: started && !held,
+    playing: on,
     level: mix.music,
     duck,
   });
@@ -122,7 +131,7 @@ export function useBoardSound(
     kind: "sound",
     beds: one(sound?.scene),
     verse: 1,
-    playing: started && !held,
+    playing: on,
     level: mix.sound,
     duck,
   });
@@ -142,25 +151,76 @@ export function useBoardSound(
     start();
   }
 
+  // with the Path's sound off, Play is the reader playing something: their
+  // pick, or this step's own from here on, which moving along leaves alone
+  function playMine() {
+    if (sounds.picked) playPick();
+    else if (sound?.music || sound?.scene)
+      playPick(
+        { music: sound.music, sound: sound.scene },
+        { label: label ?? "", href: location.pathname },
+      );
+  }
   // on the board, the widget's play and pause reach these beds once begun
-  const startRef = useRef(start);
+  const playRef = useRef(start);
   useEffect(() => {
-    startRef.current = start;
+    playRef.current = ours ? start : playMine;
   });
   const player = useRef<soundCtl.BedsPlayer>(null);
+
+  // the switch turned while the page shows. Off: the reader's pick comes
+  // back if this page's sound had taken its place (`yields`, held or not).
+  // On: this page's sound takes over from a pick that plays.
+  const yields = useRef(false);
+  const wasOurs = useRef(ours);
+  useEffect(() => {
+    const turnedOn = ours && !wasOurs.current;
+    wasOurs.current = ours;
+    const { beds, picked } = soundCtl.getSound();
+    if (ours) {
+      yields.current = started;
+      if (turnedOn && beds?.playing) {
+        paused.current = false;
+        setStarted(true);
+      }
+      return;
+    }
+    if (!yields.current || held) return;
+    yields.current = false;
+    // over the board's sound, a pick already plays or was paused: leave it
+    const led = !!player.current && soundCtl.ownsBeds(player.current);
+    if (!deck && !led) return;
+    if (picked) playPick();
+    // a sound carried here that this step's took over from stays silent,
+    // and says so
+    else if (deck && beds?.playing) soundCtl.toggleBeds();
+  }, [ours, started, held, deck]);
+  // a page left is kept, hidden: shown again, it starts from the switch as
+  // it then is
+  useEffect(
+    () => () => {
+      yields.current = false;
+      wasOurs.current = true;
+    },
+    [],
+  );
+
   // held, a board not yet begun is still the widget's to play
   const claimed = !deck && !!label && (started || held);
   const hasBeds = !!(sound?.music || sound?.scene);
-  // under a hold it claims paused: a board shown again still `started`
-  // (its hold effect's setStarted(false) not yet in) never ends the hold
-  const on = started && !held;
+  // under a hold it claims paused (`on`): a board shown again still
+  // `started` (its hold effect's setStarted(false) not yet in) never ends
+  // the hold
   useEffect(() => {
     if (!claimed && !player.current) return;
+    // the reader's own pick keeps the pill; a board with nothing playing
+    // still offers it, paused, so the switch and a Play stay in reach
+    if (!ours && !player.current && soundCtl.getSound().beds) return;
     if (!player.current) {
       const p: soundCtl.BedsPlayer = {
         label: label ?? "",
         href: location.pathname,
-        play: () => startRef.current(),
+        play: () => playRef.current(),
         pause: () => {
           paused.current = true;
           setStarted(false);
@@ -180,7 +240,7 @@ export function useBoardSound(
     if (on && hasBeds && !soundCtl.ownsBeds(player.current))
       soundCtl.claimBeds(player.current, true);
     soundCtl.bedsPlaying(player.current, on && hasBeds);
-  }, [claimed, label, on, hasBeds, sound?.music?.id, sound?.scene?.id]);
+  }, [claimed, label, on, ours, hasBeds, sound?.music?.id, sound?.scene?.id]);
   // Next keeps a board it leaves mounted but hidden, running this cleanup
   // as it hides and the claim above again as it shows: the player is
   // forgotten here, so a board shown again claims the widget afresh
@@ -216,16 +276,23 @@ export function useBoardSound(
     mix,
     /** Keep the beds going for the next stop's page. */
     handOff: () => {
+      if (!ours) return;
       music.handOff();
       scene.handOff();
     },
     setLevel,
     start,
-    started,
+    /** Whether sound plays here: the page's own, or with that turned off,
+     * the reader's. */
+    started: ours ? started : !!sounds.beds?.playing,
+    /** A quote's Listen brings no beds of its own: this page's play, or the
+     * reader keeps their own sound. */
+    hosted: !ours || (started && hasBeds),
     /** The note's piece and whether it shows now. */
     note: named && { piece: named, shown: !!tune && mix.music > 0 },
-    music: !!sound?.music,
-    scene: !!sound?.scene,
+    // a level for each layer to be heard here, the reader's pick included
+    music: !!sound?.music || (hasBeds && !!sounds.layers.music),
+    scene: !!sound?.scene || (hasBeds && !!sounds.layers.sound),
     draft: !!sound?.draft,
   };
 }

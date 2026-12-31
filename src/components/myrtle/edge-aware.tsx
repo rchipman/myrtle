@@ -161,6 +161,10 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       const pop = e.target as HTMLElement;
       if (!want.has(pop.id)) return;
       if ((e as ToggleEvent).newState !== "open") return stop(pop);
+      open(pop);
+    };
+    const open = (pop: HTMLElement) => {
+      stop(pop);
       const btn = document.querySelector<HTMLElement>(
         `[popovertarget="${pop.id}"]`,
       );
@@ -228,6 +232,12 @@ export function useEdgeAware(ids: string[], place: Place = {}) {
       });
     };
     document.addEventListener("toggle", onToggle, true);
+    // opened before this ran (a tap on a page still loading opens a native
+    // popover with no script): placed now, not left in the corner
+    for (const id of want) {
+      const pop = document.getElementById(id);
+      if (pop?.matches(":popover-open")) open(pop);
+    }
     return () => {
       document.removeEventListener("toggle", onToggle, true);
       [...live.keys()].forEach(stop);

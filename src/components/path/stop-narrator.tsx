@@ -1199,6 +1199,7 @@ export function StopNarrator({
             draft={beds.draft}
             playing={beds.started}
             follow
+            paths
           />
         )}
       </span>
