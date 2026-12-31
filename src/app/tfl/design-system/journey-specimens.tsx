@@ -27,6 +27,7 @@ import {
   PlanFailed,
   PlanSkeleton,
   ReadingPlan,
+  type PlanOpen,
 } from "@/components/progress/reading-plan";
 import { cn } from "@/lib/cn";
 import { PANEL_RAISED } from "@/lib/ui";
@@ -50,10 +51,10 @@ import { useToday } from "@/lib/progress/hooks";
 import {
   EMPTY_PROGRESS,
   normalize,
+  type PlanRecord,
   type ProgressState,
 } from "@/lib/progress/model";
 import type { PathInfo } from "@/lib/progress/path";
-import type { PlanStart } from "@/lib/progress/plan-words";
 import { LEVELS, XP_AT, levelFor } from "@/lib/progress/levels";
 import type { CardFaceDisplay } from "@/lib/card-faces";
 import type { CardBackView } from "@/lib/content/card-back";
@@ -123,9 +124,10 @@ export function JourneyHeaderSpecimen() {
 export function ReadingPlanSpecimen({ paths }: { paths: PathInfo[] }) {
   const today = useToday();
   if (!today) return null;
-  const start = addDays(today, -2);
+  const began = addDays(today, -2);
+  const away = addDays(today, -6);
   // day 3 of the New Testament in two months, this many chapters read
-  const at = (read: number) =>
+  const at = (read: number, start = began, more: Partial<PlanRecord> = {}) =>
     normalize({
       ...EMPTY_PROGRESS,
       chapters: Array.from({ length: read }, (_, i) => ({
@@ -145,10 +147,11 @@ export function ReadingPlanSpecimen({ paths }: { paths: PathInfo[] }) {
           begun: [1, 1],
           at: 1,
           day: start,
+          ...more,
         },
       ],
     });
-  const show = (progress: ProgressState, open: PlanStart | null) => (
+  const show = (progress: ProgressState, open: PlanOpen | null) => (
     <div inert>
       <ReadingPlan
         progress={progress}
@@ -172,6 +175,13 @@ export function ReadingPlanSpecimen({ paths }: { paths: PathInfo[] }) {
         { id: "own", label: "Your own", node: show(EMPTY_PROGRESS, "own") },
         { id: "today", label: "Today", node: show(at(10), null) },
         { id: "done", label: "Done today", node: show(at(12), null) },
+        { id: "back", label: "Welcome back", node: show(at(12, away), null) },
+        { id: "change", label: "Change plan", node: show(at(10), "change") },
+        {
+          id: "paused",
+          label: "Paused",
+          node: show(at(12, away, { paused: addDays(today, -3) }), null),
+        },
         {
           id: "loading",
           label: "Loading",

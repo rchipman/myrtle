@@ -55,6 +55,10 @@ The lists are:
   (a stamp keeps only its time, which another time zone puts on another day),
   and shares the parts over the days by the minutes in
   `src/lib/content/plan-catalog.ts`.
+  While it is paused, `paused` holds the day it was paused. `resumePlan` clears
+  it, moves the days to come on by the time away and adds that to `rested`,
+  which the day count leaves out. `changeEnd` gives a changed last day.
+  Ending a plan sets `closed`; nothing read is undone.
 - `lastViewed`: the one thing last opened, for the Continue pill.
   A key idea is stored by its one page's address; `lastViewedOnSite` opens its
   deck.

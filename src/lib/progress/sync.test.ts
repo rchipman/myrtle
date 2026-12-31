@@ -41,7 +41,7 @@ import {
   startPlan,
   syncProgress,
 } from "./store";
-import { pastPlans, runningPlan } from "./plans";
+import { pastPlans, runningPlan, resumePlan } from "./plans";
 
 const V1_EXPORT = readFileSync(
   join(__dirname, "fixtures", "v1-export.json"),
@@ -336,6 +336,30 @@ describe("reading plans", () => {
       ]);
     }
     expect(serialize(on(a, getProgress))).toBe(serialize(on(b, getProgress)));
+  });
+
+  it("pause on one device and carry on from the other", () => {
+    const a = device("Europe/London");
+    const b = device("Asia/Tokyo");
+    const id = on(a, () => startPlan(NT, T))!;
+    sync(a, b);
+    on(a, () => changePlan(id, { paused: "2026-12-22" }, T + HOUR));
+    sync(a, b);
+    expect(running(b)).toMatchObject({ id, paused: "2026-12-22" });
+    const change = resumePlan(running(b)!, [], new Map(), "2026-12-26");
+    expect(on(b, () => changePlan(id, change, T + 2 * HOUR))).toBe(true);
+    sync(a, b);
+    for (const d of [a, b]) {
+      expect(running(d)).toMatchObject({
+        from: "2026-12-26",
+        end: "2027-01-22",
+        rested: 4,
+      });
+      expect(running(d)).not.toHaveProperty("paused");
+    }
+    on(a, () => changePlan(id, { closed: "ended" }, T + 3 * HOUR));
+    sync(a, b);
+    expect(running(b)).toBeNull();
   });
 
   it("take a field off, and refuse a change that makes no plan", () => {

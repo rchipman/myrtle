@@ -65,6 +65,8 @@ export type Recipe = {
   mode?: ReaderMode;
   /** Activity spread over this many days up to today (a streak of that length). Default 1. */
   days?: number;
+  /** Days since the last of that activity. Default 0: a minute ago. */
+  idle?: number;
   /** Bible chapters read, from chapter 1, by book slug. "all" earns the book's stamp.
    * "old-testament" or "new-testament" is each of its books. */
   chapters?: Record<string, Amount>;
@@ -106,7 +108,13 @@ export type Recipe = {
   /** A reading plan running: what it reads (PlanRecord's names, "testament:nt"),
    * how many days ago it began, and how many days it has. `chapters` read
    * within those days count toward it. */
-  plan?: { what: string[]; begun: number; days: number };
+  plan?: {
+    what: string[];
+    begun: number;
+    days: number;
+    /** Paused this many days ago. */
+    paused?: number;
+  };
   /** Leave what was reached uncelebrated, so the celebrations play. Default: all seen.
    * "weaving" leaves only each finished dive's weaving still to come off its loom. */
   celebrate?: boolean | "weaving";
@@ -339,12 +347,13 @@ export function buildRecipe(
   const perDay = Math.ceil(events.length / days);
   const n = events.length;
   events.forEach((record, i) => {
-    const dayBack = days - 1 - Math.floor(i / Math.max(1, perDay));
+    const dayBack =
+      (recipe.idle ?? 0) + days - 1 - Math.floor(i / Math.max(1, perDay));
     const at = now - 60_000 - dayBack * DAY_MS - (n - i) * 1000;
     record({ at, day: localDay(at) });
   });
   if (recipe.plan) {
-    const { what, begun, days: long } = recipe.plan;
+    const { what, begun, days: long, paused } = recipe.plan;
     const day = addDays(localDay(now), -begun);
     s.plans = [
       {
@@ -353,6 +362,9 @@ export function buildRecipe(
         what,
         start: day,
         end: addDays(day, long - 1),
+        ...(paused !== undefined && {
+          paused: addDays(localDay(now), -paused),
+        }),
         begun: [1, now - 60_000],
         at: now - 60_000,
         day,

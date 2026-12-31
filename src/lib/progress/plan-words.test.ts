@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { addDays, type Day } from "./dates";
+import { addDays, type Day, daysBetween } from "./dates";
 import {
   EMPTY_PROGRESS,
   normalize,
@@ -21,8 +21,17 @@ import {
   planToday,
   readLabel,
   startWhat,
+  moveLabel,
+  nextName,
+  soFarLabel,
+  spreadLabel,
 } from "./plan-words";
-import { planParts, type PlanCatalog, type PlanPart } from "./plans";
+import {
+  planParts,
+  type PlanCatalog,
+  type PlanPart,
+  resumePlan,
+} from "./plans";
 
 const step = (id: string) => ({
   id,
@@ -215,7 +224,7 @@ describe("today", () => {
   });
   it("never owes the days missed: today follows on from the last read", () => {
     const at = on(
-      3,
+      2,
       read([
         [1, start],
         [2, start],
@@ -226,9 +235,12 @@ describe("today", () => {
     expect(at.days).toBe(6);
   });
   it("keeps the same reading for the day as it is read", () => {
-    const before = on(3, read([]));
     const day = addDays(start, 3);
     const after = on(3, read([[1, day]]));
+    // away until today: asked first, and the same reading once spread out
+    const asked = on(3, read([]));
+    expect(asked.state).toBe("back");
+    const before = on(3, read([]), plan({ ...asked.back!.spread!.change }));
     expect(label(after.parts)).toBe(label(before.parts));
     // caught up whole, it is done: tomorrow's is not brought on today
     const n = before.parts.length;
@@ -251,13 +263,16 @@ describe("today", () => {
     ).toBe("done");
   });
   it("goes on past its last day at its own pace", () => {
-    const at = on(
-      9,
-      read([
-        [1, start],
-        [2, start],
-      ]),
+    const two = read([
+      [1, start],
+      [2, start],
+    ]);
+    const { back } = on(9, two);
+    expect(back!.spread).toBeNull();
+    expect(moveLabel(back!, addDays(start, 9))).toBe(
+      "Finish on 14 January. Still about 10 minutes a day.",
     );
+    const at = on(9, two, plan({ ...back!.move.change }));
     expect(at.state).toBe("read");
     expect(label(at.parts)).toBe("Matthew 3 and 4");
     expect(at.days).toBeGreaterThan(at.day);
@@ -277,6 +292,78 @@ describe("today", () => {
     // a path only a newer build has is still to be read there
     const newer = plan({ what: ["testament:nt", "path:not-here-yet"] });
     expect(on(0, read(all), newer).whole).toBe(false);
+  });
+  it("welcomes back after days away, with two ways on that come true", () => {
+    // a chapter a day for twelve days
+    const long = plan({ end: "2027-01-12" });
+    const four = read([
+      [1, start],
+      [2, addDays(start, 1)],
+    ]);
+    const day = addDays(start, 6);
+    const at = on(6, four, long);
+    expect(at.state).toBe("back");
+    const { spread, move, pace } = at.back!;
+    expect(pace).toBe(5);
+    expect(spreadLabel(spread!, pace, day)).toBe(
+      "Spread what is left to 12 January. About 8 minutes a day, three more than before.",
+    );
+    expect(moveLabel(at.back!, day)).toBe(
+      "Finish on 16 January instead. Still about 5 minutes a day.",
+    );
+    for (const way of [spread!, move]) {
+      const then = on(6, four, { ...long, ...way.change });
+      expect(then.state).toBe("read");
+      expect(then.end).toBe(way.end);
+      expect(label(then.parts.slice(0, 1))).toBe("Matthew 3");
+      expect(perDay(then.left, daysBetween(day, then.end) + 1)).toBe(way.each);
+    }
+    // read on without choosing: spread out, and not asked again
+    const on3 = read([
+      [1, start],
+      [2, addDays(start, 1)],
+      [3, day],
+    ]);
+    expect(on(6, on3, long).back).toBeNull();
+    // one day missed is nothing to ask about
+    expect(on(3, four, long).state).toBe("read");
+  });
+  it("asks nothing while paused, and counts no day of it after", () => {
+    const four = read([
+      [1, start],
+      [2, start],
+    ]);
+    const paused = plan({ paused: addDays(start, 1) });
+    const at = on(40, four, paused);
+    expect(at.state).toBe("paused");
+    expect(at.back).toBeNull();
+    const change = resumePlan(paused, at.all, at.done, addDays(start, 40));
+    const then = on(40, four, { ...paused, ...change });
+    expect(then).toMatchObject({ state: "read", day: 2, days: 6 });
+    expect(label(then.parts)).toBe("Matthew 3 and 4");
+    const all = Array.from({ length: 12 }, (_, i): [number, Day] => [
+      i + 1,
+      start,
+    ]);
+    expect(on(3, read(all), paused).state).toBe("finished");
+  });
+  it("says what is read and what is next", () => {
+    const { all } = on(0, read([]));
+    const say = (n: number) => soFarLabel(all.slice(0, n), all, names);
+    expect(say(0)).toBe("");
+    expect(say(3)).toBe("You have read Matthew 1 to 3.");
+    // too scattered to name: counted
+    expect(
+      soFarLabel(
+        Array.from({ length: 20 }, (_, i) => ({
+          ...all[0],
+          chapter: i * 2 + 1,
+        })) as typeof all,
+        all,
+        names,
+      ),
+    ).toBe("You have read 20 of 12 chapters.");
+    expect(nextName(all[3], names)).toBe("Matthew 4");
   });
   it("is nothing when the content holds none of it", () => {
     expect(

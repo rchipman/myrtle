@@ -553,12 +553,15 @@ export function startPlan(
 
 /**
  * Changes a plan: its dates or minutes, a catch-up (spreadLeft and moveEnd in
- * ./plans.ts say what to change), or `closed` when it is over. False when
+ * ./plans.ts say what to change), a pause (`paused`, today; resumePlan picks
+ * it up again), or `closed` when it is over. False when
  * there is no such plan, or the change makes no sense.
  */
 export function changePlan(
   id: string,
-  change: Partial<PlanChoice & Pick<PlanRecord, "from" | "closed">>,
+  change: Partial<
+    PlanChoice & Pick<PlanRecord, "from" | "closed" | "paused" | "rested">
+  >,
   at: number = Date.now(),
 ): boolean {
   const prev = getProgress().plans.find((p) => p.id === id);

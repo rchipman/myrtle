@@ -23,6 +23,9 @@ import {
   type PlanCatalog,
   type PlanDone,
   type PlanPart,
+  changeEnd,
+  lastDay,
+  resumePlan,
 } from "./plans";
 
 const at = (day: Day) => Date.parse(`${day}T12:00:00`);
@@ -385,6 +388,54 @@ describe("catching up", () => {
   it("offers nothing to move when all is read", () => {
     const all: PlanDone = new Map(parts.map((p) => [p.key, "2027-01-01"]));
     expect(moveEnd(plan(), parts, all, "2027-01-03")).toBeNull();
+  });
+
+  it("changes the last day, from today on, to one the record can hold", () => {
+    const today = "2027-01-03";
+    const change = changeEnd(plan(), today, "2027-01-10")!;
+    expect(change).toMatchObject({ from: today, end: "2027-01-10" });
+    const s = planStatus(plan(change), parts, done, today);
+    expect(s.behind).toEqual([]);
+    expect(s.days).toHaveLength(10);
+    expect(changeEnd(plan(), today, "2027-01-02")).toBeNull();
+    expect(changeEnd(plan(), "2026-12-01", "2026-12-31")).toBeNull();
+    expect(changeEnd(plan(), today, "")).toBeNull();
+    expect(changeEnd(plan(), today, "2027-02-31")).toBeNull();
+    const far = addDays(plan().start, PLAN_MAX_DAYS);
+    expect(changeEnd(plan(), today, far)).toBeNull();
+    const last = plan(changeEnd(plan(), today, lastDay(plan()))!);
+    expect(PlanRecord.safeParse(last).success).toBe(true);
+  });
+
+  it("picks a paused plan up where it was", () => {
+    const at = (paused: string, today: string, p: Partial<PlanRecord> = {}) => {
+      const next = {
+        ...plan({ ...p, paused }),
+        ...resumePlan(plan({ ...p, paused }), parts, done, today),
+      };
+      expect(PlanRecord.safeParse(next).success).toBe(true);
+      expect(next.paused).toBeUndefined();
+      return next;
+    };
+    // four days left before, four after; a second pause adds to the first
+    const once = at("2027-01-03", "2027-01-13");
+    expect(once).toMatchObject({
+      from: "2027-01-13",
+      end: "2027-01-16",
+      rested: 10,
+    });
+    expect(shape(planDays(once, parts, done)).slice(-4)).toEqual([1, 1, 1, 1]);
+    expect(at("2027-01-14", "2027-01-15", once).rested).toBe(11);
+    // the same day, or before it begins: as if never paused
+    expect(at("2027-01-03", "2027-01-03")).toMatchObject({ end: plan().end });
+    expect(at("2026-12-20", "2026-12-28")).toMatchObject({ end: plan().end });
+    // paused after its last day: on from today at its own pace
+    expect(at("2027-01-20", "2027-02-01")).toMatchObject({
+      from: "2027-02-01",
+      end: "2027-02-04",
+    });
+    at("2027-01-03", addDays(plan().start, PLAN_MAX_DAYS - 2));
+    at("2027-01-03", addDays(plan().start, PLAN_MAX_DAYS + 5));
   });
 
   it("never makes a plan its record can't hold", () => {

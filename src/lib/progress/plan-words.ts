@@ -13,10 +13,14 @@ import type { PathInfo } from "./path";
 import {
   moveEnd,
   planDone,
+  daysAway,
+  leftFrom,
+  planPace,
   planParts,
   planStatus,
   spreadLeft,
   type PlanCatalog,
+  type PlanDone,
   type PlanPart,
 } from "./plans";
 
@@ -308,12 +312,43 @@ export function openPart(
 
 const UNIT = { chapter: "chapter", idea: "key idea", stop: "step" } as const;
 
-/** "10 of 260 chapters read". */
-export function countLabel(done: number, parts: readonly PlanPart[]): string {
+/** "10 of 260 chapters". */
+function countOf(done: number, parts: readonly PlanPart[]): string {
   const kind = parts[0]?.kind;
   const mixed = parts.some((p) => p.kind !== kind);
-  const unit = mixed || !kind ? "part" : UNIT[kind];
-  return `${done} of ${many(parts.length, unit)} ${kind === "stop" ? "done" : "read"}`;
+  return `${done} of ${many(parts.length, mixed || !kind ? "part" : UNIT[kind])}`;
+}
+
+/** What is said of a part once it is over: a step is done, the rest are read. */
+const verb = (parts: readonly PlanPart[]) =>
+  parts[0]?.kind === "stop" ? "done" : "read";
+
+/** "10 of 260 chapters read". */
+export const countLabel = (done: number, parts: readonly PlanPart[]): string =>
+  `${countOf(done, parts)} ${verb(parts)}`;
+
+/** Longer than this, what is read is counted, not named. */
+const NAMED_MAX = 60;
+
+/** What a reader has read of a plan: "You have read Matthew 1 to 12." Nothing when none. */
+export function soFarLabel(
+  read: readonly PlanPart[],
+  all: readonly PlanPart[],
+  names: PlanNames,
+): string {
+  if (read.length === 0) return "";
+  const named =
+    read.length === all.length || read.some((p) => p.kind === "idea")
+      ? null
+      : partsLabel(read, names);
+  return `You have ${verb(all)} ${named && named.length <= NAMED_MAX ? named : countOf(read.length, all)}.`;
+}
+
+/** The part to read next, as a sentence's subject: "Matthew 13", "Step 3 of Abraham". */
+export function nextName(part: PlanPart, names: PlanNames): string {
+  if (part.kind === "chapter") return chapterName(part.book, part.chapter);
+  if (part.kind === "idea") return `A key idea in ${bookName(part.book)}`;
+  return `Step ${stepOf(part, names)} of ${pathName(part.path, names)}`;
 }
 
 /** What a plan reads, named inside a sentence: "the New Testament", "Ruth". */
@@ -331,11 +366,94 @@ export function planName(what: readonly string[], names: PlanNames): string {
   return kind === "path" ? pathName(id, names) : "your plan";
 }
 
+// ---------- welcome back ----------
+
+/** One way to catch up: what to give changePlan, and what it comes to. */
+export type CatchUp = {
+  change: { from?: Day; end?: Day; shape?: undefined };
+  end: Day;
+  /** Days from today to its end, today's included. */
+  days: number;
+  /** About how many minutes a day from now on. */
+  each: number;
+};
+
+export type WelcomeBack = {
+  /** The minutes a day until now. */
+  pace: number;
+  /** Keep the end date; null once it is past. */
+  spread: CatchUp | null;
+  /** Keep the pace. */
+  move: CatchUp;
+};
+
+/** Whole days away before the panel says Welcome back; one is spread out quietly. */
+const AWAY_DAYS = 2;
+
+/** The two ways on after days away, or null when there is nothing to choose. */
+function welcomeBack(
+  plan: PlanRecord,
+  all: PlanPart[],
+  done: PlanDone,
+  today: Day,
+): WelcomeBack | null {
+  if (daysAway(plan, done, today) < AWAY_DAYS) return null;
+  const left = leftFrom(all, done, today);
+  const way = (change: CatchUp["change"], end: Day): CatchUp => {
+    const days = daysBetween(today, end) + 1;
+    return { change, end, days, each: perDay(left, days) };
+  };
+  const spread = spreadLeft(plan, today);
+  const move = moveEnd(plan, all, done, today);
+  // Reading again without choosing is spread out quietly.
+  if (left.some((p) => done.has(p.key))) return null;
+  // The same end either way (what was missed is small): nothing to ask.
+  if (!move || (spread && move.end <= plan.end)) return null;
+  return {
+    pace: Math.max(1, Math.round(planPace(plan, all, done))),
+    spread: spread && way(spread, plan.end),
+    move: way(move, move.end),
+  };
+}
+
+const SMALL = ["no", "one", "two", "three", "four", "five", "six"];
+
+/** "Spread what is left to 25 February. About 16 minutes a day, one more than before." */
+export function spreadLabel(way: CatchUp, pace: number, today: Day): string {
+  const minutes = many(way.each, "minute");
+  if (way.days === 1) return `Read what is left today, about ${minutes}.`;
+  const more = way.each - pace;
+  return `Spread what is left to ${dayWords(way.end, today)}. ${
+    more > 0
+      ? `About ${minutes} a day, ${SMALL[more] ?? more} more than before.`
+      : `Still about ${minutes} a day.`
+  }`;
+}
+
+/** "Finish on 1 March instead. Still about 15 minutes a day." */
+export function moveLabel(
+  { spread, move, pace }: WelcomeBack,
+  today: Day,
+): string {
+  const minutes = many(move.each, "minute");
+  if (move.days === 1) return `Finish today, about ${minutes}.`;
+  return `Finish on ${dayWords(move.end, today)}${spread ? " instead" : ""}. ${move.each === pace ? "Still about" : "About"} ${minutes} a day.`;
+}
+
 // ---------- today ----------
 
 export type PlanToday = {
-  /** "before" its first day, a day to "read", a day already "done", a day of "rest", or all "finished". */
-  state: "before" | "read" | "done" | "rest" | "finished";
+  /** "before" its first day, a day to "read", a day already "done", a day of
+   * "rest", "back" after days away, "paused", or all "finished". */
+  state: "before" | "read" | "done" | "rest" | "back" | "paused" | "finished";
+  /** The ways on, when it is "back". */
+  back: WelcomeBack | null;
+  /** Its last day, as things stand today. */
+  end: Day;
+  /** The day each part read was read. */
+  done: PlanDone;
+  /** What wasn't read before today, in the plan's order. */
+  left: PlanPart[];
   /** Today's number in the plan, from 1, and how many days it has. */
   day: number;
   days: number;
@@ -358,9 +476,10 @@ export type PlanToday = {
 };
 
 /**
- * Where a plan stands today. Days missed are never a debt: what is left is
- * shared out again over the days that remain, or, past the end, from today at
- * the plan's own pace, so today's reading always follows on from the last.
+ * Where a plan stands today. Days missed are never a debt: after a day away,
+ * or one half read, what is left is shared out again over the days that remain
+ * or, past the end, from today at the plan's own pace, so today's reading
+ * always follows on from the last. After longer the reader says which (`back`).
  * Null when the content holds nothing the plan names.
  */
 export function planToday(
@@ -374,11 +493,13 @@ export function planToday(
   const done = planDone(plan, all, progress, catalog);
   let now = plan;
   let at = planStatus(now, all, done, today);
+  let back: WelcomeBack | null = null;
   // Asked of what was read before today, so today's reading stays the same
   // while it is read: catching up on it must not bring on tomorrow's.
   const before = new Map([...done].filter(([, day]) => day < today));
   const missed = planStatus(plan, all, before, today).behind.length > 0;
-  if (!at.finished && missed) {
+  if (!at.finished && !plan.paused && missed) {
+    back = welcomeBack(plan, all, done, today);
     const change = spreadLeft(plan, today) ?? moveEnd(plan, all, done, today);
     if (change) {
       now = { ...plan, ...change };
@@ -396,17 +517,27 @@ export function planToday(
   const toGo = left(parts);
   const state: PlanToday["state"] = at.finished
     ? "finished"
-    : today < plan.start
-      ? "before"
-      : parts.length === 0
-        ? "rest"
-        : toGo.length === 0
-          ? "done"
-          : "read";
+    : plan.paused
+      ? "paused"
+      : back
+        ? "back"
+        : today < plan.start
+          ? "before"
+          : parts.length === 0
+            ? "rest"
+            : toGo.length === 0
+              ? "done"
+              : "read";
+  // The days it was paused are not the plan's.
+  const rested = plan.rested ?? 0;
   return {
     state,
-    day: daysBetween(plan.start, today) + 1,
-    days: daysBetween(now.start, now.end) + 1,
+    back,
+    end: now.end,
+    done,
+    left: leftFrom(all, done, today),
+    day: Math.max(1, daysBetween(plan.start, today) + 1 - rested),
+    days: Math.max(1, daysBetween(now.start, now.end) + 1 - rested),
     parts: state === "read" || state === "done" ? parts : (later?.parts ?? []),
     read: parts.filter((p) => done.has(p.key)),
     minutesToGo: Math.max(1, Math.round(minutesIn(toGo))),

@@ -423,6 +423,69 @@
     }
   },
   {
+    "name": "plan-back",
+    "group": "Reader stages",
+    "shows": "The New Testament in two months, picked up again after four days away: with accounts on, My Journey says Welcome back, with two ways on",
+    "path": "/journey#plan",
+    "recipe": {
+      "days": 3,
+      "idle": 5,
+      "chapters": {
+        "matthew": 12
+      },
+      "plan": {
+        "what": ["testament:nt"],
+        "begun": 7,
+        "days": 60
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
+    }
+  },
+  {
+    "name": "plan-change",
+    "group": "Reader stages",
+    "shows": "Day 3 of the New Testament in two months, being changed: a new length or last day, a pause, or its end",
+    "path": "/journey#plan-change",
+    "recipe": {
+      "days": 3,
+      "chapters": {
+        "matthew": 10
+      },
+      "plan": {
+        "what": ["testament:nt"],
+        "begun": 2,
+        "days": 60
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
+    }
+  },
+  {
+    "name": "plan-paused",
+    "group": "Reader stages",
+    "shows": "The New Testament in two months, paused four days ago with twelve chapters read: it asks nothing until Carry on",
+    "path": "/journey#plan",
+    "recipe": {
+      "days": 3,
+      "idle": 5,
+      "chapters": {
+        "matthew": 12
+      },
+      "plan": {
+        "what": ["testament:nt"],
+        "begun": 7,
+        "days": 60,
+        "paused": 4
+      }
+    },
+    "prefs": {
+      "levelSeen": 9
+    }
+  },
+  {
     "name": "level-up",
     "group": "Reader stages",
     "shows": "Just reached level 2: My Journey offers its new portraits once, until one is picked or the reader keeps their own",

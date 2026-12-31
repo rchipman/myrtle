@@ -3,7 +3,8 @@
 /**
  * Reading plans on My Journey (reading-plans-page, Rob's mock C): one panel
  * above the Cards row that is, in turn, the plans to choose from, the one
- * chosen being set up, and today's reading. Shown only where accounts are
+ * chosen being set up, today's reading, and a welcome back after days away;
+ * a plan can be changed, paused and ended there too. Shown only where accounts are
  * open; signed out, a plan stays in this browser like the rest of a reader's
  * progress. The words and lengths are lib/progress/plan-words.ts's, the
  * sharing out lib/progress/plans.ts's.
@@ -48,6 +49,8 @@ import {
   HEAVY_MINUTES,
   lastStart,
   laterLabel,
+  moveLabel,
+  nextName,
   minutesIn,
   openPart,
   partsLabel,
@@ -57,22 +60,28 @@ import {
   planName,
   planToday,
   readLabel,
+  soFarLabel,
+  spreadLabel,
   START_TITLE,
   startWhat,
   type PlanNames,
   type PlanStart,
   type PlanToday,
+  type WelcomeBack,
 } from "@/lib/progress/plan-words";
 import {
+  changeEnd,
   endFor,
+  lastDay,
   planParts,
   plansByStart,
+  resumePlan,
   runningPlan,
   type PlanCatalog,
   type PlanPart,
 } from "@/lib/progress/plans";
 import { changePlan, startPlan } from "@/lib/progress/store";
-import { PANEL_RAISED, QUIET_LINK } from "@/lib/ui";
+import { PANEL_INSET, PANEL_RAISED, QUIET_LINK } from "@/lib/ui";
 import type { EraId } from "@/lib/story";
 
 const SIZES = "/api/journey/plans";
@@ -112,11 +121,16 @@ export function usePlansHere(): boolean {
   return signInHere || reviewed;
 }
 
+/** What the address opens: a plan being set up, or the running one being changed. */
+export type PlanOpen = PlanStart | "change";
+const OPENS: readonly PlanOpen[] = [...PLAN_STARTS, "change"];
+
 /**
- * The plan being set up, from the address (#plan-nt), so the browser's Back
- * goes to the list and a set-up has a link of its own.
+ * The plan being set up (#plan-nt) or changed (#plan-change), from the
+ * address, so the browser's Back goes to the panel as it was and a set-up has
+ * a link of its own.
  */
-export function usePlanOpen(): PlanStart | null {
+export function usePlanOpen(): PlanOpen | null {
   return useSyncExternalStore(
     (on) => {
       window.addEventListener("hashchange", on);
@@ -126,9 +140,23 @@ export function usePlanOpen(): PlanStart | null {
         window.removeEventListener("popstate", on);
       };
     },
-    () => PLAN_STARTS.find((s) => location.hash === `#plan-${s}`) ?? null,
+    () => OPENS.find((s) => location.hash === `#plan-${s}`) ?? null,
     () => null,
   );
+}
+
+/**
+ * Back to the panel itself once a set-up or a change is kept: its address
+ * goes, so a reload or a shared link opens My Journey as it is.
+ */
+function closePlanAddress() {
+  history.replaceState(
+    history.state,
+    "",
+    `${location.pathname}${location.search}`,
+  );
+  // replaceState tells nobody
+  window.dispatchEvent(new HashChangeEvent("hashchange"));
 }
 
 /** The panel: today's reading while a plan runs, else choosing and setting up. */
@@ -138,14 +166,17 @@ export function ReadingPlan({
   paths,
   ideaTitles,
   open,
+  readsOn = false,
 }: {
   progress: ProgressState;
   today: Day;
   /** The paths a reader can walk, as the hub has them. */
   paths: PathInfo[];
   ideaTitles?: Record<string, string>;
-  /** The start being set up (usePlanOpen). */
-  open: PlanStart | null;
+  /** What the address opens (usePlanOpen). */
+  open: PlanOpen | null;
+  /** The page has another way to read on, which leads while a plan is paused. */
+  readsOn?: boolean;
 }) {
   const sizes = useFetchedJson<PlanSizes>(SIZES);
   const [failed, retry] = useFetchFailed(SIZES);
@@ -168,8 +199,18 @@ export function ReadingPlan({
     if (over) changePlan(over, { closed: "finished" });
   }, [over]);
   const last = plansByStart(progress)[0];
-  const moment = reading ? "today" : (open ?? "choose");
-  const loading = !catalog && Boolean(plan || open);
+  // Only a plan that is running can be changed.
+  const setUp = open === "change" ? null : open;
+  const changing =
+    open === "change" && reading !== null && reading.state !== "paused";
+  const moment = !reading
+    ? (setUp ?? "choose")
+    : changing
+      ? "change"
+      : reading.state === "back" || reading.state === "paused"
+        ? reading.state
+        : "today";
+  const loading = !catalog && Boolean(plan || setUp);
   const box = useFocusOnMove(moment, loading, open !== null);
 
   return (
@@ -182,11 +223,29 @@ export function ReadingPlan({
       {loading && failed ? (
         <PlanFailed retry={retry} />
       ) : loading ? (
-        <PlanSkeleton moment={plan ? "today" : "setup"} />
+        <PlanSkeleton moment={plan && open !== "change" ? "today" : "setup"} />
+      ) : reading && changing ? (
+        <Change key={plan!.id} at={reading} plan={plan!} today={today} />
+      ) : reading?.back ? (
+        <Back
+          at={reading}
+          back={reading.back}
+          plan={plan!}
+          today={today}
+          names={names}
+        />
+      ) : reading?.state === "paused" ? (
+        <Paused
+          at={reading}
+          plan={plan!}
+          today={today}
+          names={names}
+          leads={!readsOn}
+        />
       ) : reading ? (
         <TodayPart at={reading} plan={plan!} today={today} names={names} />
-      ) : open && catalog ? (
-        <SetUp key={open} start={open} catalog={catalog} today={today} />
+      ) : setUp && catalog ? (
+        <SetUp key={setUp} start={setUp} catalog={catalog} today={today} />
       ) : (
         <Choose
           catalog={catalog}
@@ -439,14 +498,7 @@ function SetUp({
       end,
       ...(minutes === null ? {} : { minutes }),
     });
-    // The plan shows from here on: its set-up's address goes, so a reload or
-    // a shared link opens My Journey as it is.
-    if (made)
-      history.replaceState(
-        history.state,
-        "",
-        `${location.pathname}${location.search}`,
-      );
+    if (made) closePlanAddress();
   };
 
   return (
@@ -536,18 +588,7 @@ function SetUp({
           {each === null ? (
             <p>Pick a path to see how long it takes.</p>
           ) : (
-            <>
-              <p className="text-sm text-ink-muted">About</p>
-              <p className="font-reading text-7xl leading-none tabular-nums">
-                {each}
-              </p>
-              <p className="mt-1">
-                {each === 1 ? "minute" : "minutes"}
-                {days === 1
-                  ? `, on ${dayWords(end, today)}`
-                  : ` a day, to ${dayWords(end, today)}`}
-              </p>
-            </>
+            <MinutesADay each={each} days={days} end={end} today={today} />
           )}
           {heavy && <p className="mt-3 text-sm text-ink-muted">{heavy}</p>}
         </div>
@@ -563,6 +604,32 @@ function SetUp({
         )}
       </div>
     </div>
+  );
+}
+
+/** The set-up's big number: "About 15 minutes a day, to 25 February". */
+function MinutesADay({
+  each,
+  days,
+  end,
+  today,
+}: {
+  each: number;
+  days: number;
+  end: Day;
+  today: Day;
+}) {
+  return (
+    <>
+      <p className="text-sm text-ink-muted">About</p>
+      <p className="font-reading text-7xl leading-none tabular-nums">{each}</p>
+      <p className="mt-1">
+        {each === 1 ? "minute" : "minutes"}
+        {days === 1
+          ? `, on ${dayWords(end, today)}`
+          : ` a day, to ${dayWords(end, today)}`}
+      </p>
+    </>
   );
 }
 
@@ -790,30 +857,381 @@ function TodayPart({
                     : `About ${minutes(at.minutesToGo)}.`}
           </span>
         </p>
-        {open && (
-          <ButtonLink
-            href={open.href}
-            variant={at.state === "read" ? "primary" : "secondary"}
-            className="mt-5"
-          >
-            {open.label}
-          </ButtonLink>
-        )}
-        <ProgressBar
-          className="mt-9"
-          value={at.doneCount}
-          max={at.all.length}
-          min={1}
-          label="Your plan"
-          valueText={countLabel(at.doneCount, at.all)}
-        />
-        <div className="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1 text-sm text-ink-muted">
-          <p>{countLabel(at.doneCount, at.all)}</p>
+        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+          {open && (
+            <ButtonLink
+              href={open.href}
+              variant={at.state === "read" ? "primary" : "secondary"}
+            >
+              {open.label}
+            </ButtonLink>
+          )}
+          <a href="#plan-change" className={QUIET_LINK}>
+            Change plan
+          </a>
+        </div>
+        <PlanProgress at={at} className="mt-9">
           {at.later && at.state !== "before" && (
             <p>{laterLabel(at.later, today, names)}</p>
           )}
+        </PlanProgress>
+      </div>
+    </div>
+  );
+}
+
+/** How much of the plan is read, and what is said beside it. */
+function PlanProgress({
+  at,
+  className,
+  children,
+}: {
+  at: PlanToday;
+  className?: string;
+  children?: ReactNode;
+}) {
+  const count = countLabel(at.doneCount, at.all);
+  return (
+    <div className={className}>
+      <ProgressBar
+        value={at.doneCount}
+        max={at.all.length}
+        min={1}
+        label="Your plan"
+        valueText={count}
+      />
+      <div className="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1 text-sm text-ink-muted">
+        <p>{count}</p>
+        {children}
+      </div>
+    </div>
+  );
+}
+
+/* ---------- 4. welcome back ---------- */
+
+/** What is read and what is next: "You have read Matthew 1 to 12. Matthew 13 is next." */
+const whereAt = (at: PlanToday, names: PlanNames) =>
+  [
+    soFarLabel(
+      at.all.filter((p) => at.done.has(p.key)),
+      at.all,
+      names,
+    ),
+    at.next && `${nextName(at.next, names)} is next.`,
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+/** Back after days away: two ways on, never a count of what was missed. */
+function Back({
+  at,
+  back,
+  plan,
+  today,
+  names,
+}: {
+  at: PlanToday;
+  back: WelcomeBack;
+  plan: PlanRecord;
+  today: Day;
+  names: PlanNames;
+}) {
+  const { spread, move } = back;
+  const ways = [
+    spread && {
+      title: "Keep the end date",
+      words: spreadLabel(spread, back.pace, today),
+      button: "Spread it out",
+      change: spread.change,
+    },
+    {
+      title: "Keep the same pace",
+      words: moveLabel(back, today),
+      button: "Move the end date",
+      change: move.change,
+    },
+  ].filter((w) => w !== null);
+  return (
+    <>
+      <div className={PAD}>
+        <Title className="type-headline-l @2xl:type-headline-xl">
+          Welcome back
+        </Title>
+        <p className="mt-3 font-ui">{whereAt(at, names)}</p>
+      </div>
+      <div
+        className={cn(
+          "grid divide-y divide-rule border-t border-rule font-ui",
+          ways.length > 1 && "@2xl:grid-cols-2 @2xl:divide-x @2xl:divide-y-0",
+        )}
+      >
+        {ways.map((way, i) => (
+          <div
+            key={way.button}
+            className="flex flex-col items-start px-5 py-6 @2xl:px-10 @2xl:py-8"
+          >
+            <h3 className="font-reading text-xl">{way.title}</h3>
+            <p className="mt-1 mb-5 text-sm text-ink-muted">{way.words}</p>
+            <Button
+              className="mt-auto"
+              variant={i === 0 ? "primary" : "secondary"}
+              onClick={() => changePlan(plan.id, way.change)}
+            >
+              {way.button}
+            </Button>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+/* ---------- 5. change, pause, end ---------- */
+
+/** A new length or last day for what is left; pausing and ending under them. */
+function Change({
+  at,
+  plan,
+  today,
+}: {
+  at: PlanToday;
+  plan: PlanRecord;
+  today: Day;
+}) {
+  const id = useId();
+  const [day, setDay] = useState(at.end);
+  // A length in place of the day, in days from today.
+  const [long, setLong] = useState<number | null>(null);
+  const [problem, setProblem] = useState(false);
+  const [ending, setEnding] = useState(false);
+  const from = today > plan.start ? today : plan.start;
+  const last = long === null ? day : addDays(from, long - 1);
+  const change = changeEnd(plan, today, last);
+  // While the day typed makes no sense, the numbers stay the plan's.
+  const end = change ? change.end : at.end;
+  const days = daysBetween(from, end) + 1;
+  const each = perDay(at.left, days);
+  const lengths = planLengths("own", at.left, []).filter(
+    (l) => addDays(from, l.days - 1) <= lastDay(plan),
+  );
+  const easier = endFor(at.left, from, 15);
+  const save = () => {
+    if (!change) return setProblem(true);
+    // the same last day: nothing to change
+    if (last === at.end || changePlan(plan.id, change)) closePlanAddress();
+  };
+  return (
+    <div className="grid grid-cols-1 @2xl:grid-cols-[minmax(0,1fr)_21rem] @2xl:grid-rows-[auto_1fr]">
+      <div className={cn(PAD, "pb-4 @2xl:pb-0")}>
+        <a href="#plan" className={QUIET_LINK}>
+          Back to today
+        </a>
+        <Title className="mt-1 type-headline-m">Change plan</Title>
+        <div className="mt-6 divide-y divide-rule border-t border-rule font-ui text-sm">
+          <div className="py-3">
+            {long === null ? (
+              <Line id={`${id}-end`} label="Last day">
+                <input
+                  type="date"
+                  aria-labelledby={`${id}-end`}
+                  aria-describedby={problem ? `${id}-problem` : undefined}
+                  aria-invalid={problem || undefined}
+                  min={from}
+                  max={lastDay(plan)}
+                  value={day}
+                  onChange={(e) => {
+                    setDay(e.target.value);
+                    setProblem(false);
+                  }}
+                  className={FIELD}
+                />
+              </Line>
+            ) : (
+              <Line id={`${id}-long`} label="Finish in">
+                <Segmented
+                  size="lg"
+                  labelledBy={`${id}-long`}
+                  options={lengths.map((l) => ({
+                    value: l.days,
+                    label: l.label,
+                  }))}
+                  value={long}
+                  onChange={setLong}
+                />
+              </Line>
+            )}
+            {lengths.length > 0 && (
+              <button
+                type="button"
+                className={QUIET_LINK}
+                onClick={() => {
+                  setLong(
+                    long === null
+                      ? firstLength("own", at.left, lengths).days
+                      : null,
+                  );
+                  setProblem(false);
+                }}
+              >
+                {long === null
+                  ? "Set how long instead"
+                  : "Set the last day instead"}
+              </button>
+            )}
+          </div>
         </div>
       </div>
+      <div
+        className={cn(
+          PAD,
+          "flex flex-col justify-center border-y border-rule bg-surface-sunken font-ui @2xl:row-span-2 @2xl:border-y-0 @2xl:border-l",
+        )}
+      >
+        <div aria-live="polite">
+          <MinutesADay each={each} days={days} end={end} today={today} />
+          {each >= HEAVY_MINUTES && easier > end && easier <= lastDay(plan) && (
+            <p className="mt-3 text-sm text-ink-muted">
+              That is a lot for most days. 15 minutes a day would finish on{" "}
+              {dayWords(easier, today)}.
+            </p>
+          )}
+        </div>
+        {/* One filled button at a time: the ask's own while it asks. */}
+        <Button
+          className="mt-5 w-full"
+          variant={ending ? "secondary" : "primary"}
+          onClick={save}
+        >
+          Save
+        </Button>
+        {problem && (
+          <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
+            Pick a last day from {dayWords(from, today)} to{" "}
+            {dayWords(lastDay(plan), today)}.
+          </p>
+        )}
+      </div>
+      {/* After Save on a phone; under the form where there is room beside it. */}
+      <div className="px-5 py-4 @2xl:px-10 @2xl:pt-0 @2xl:pb-10">
+        <div className="@2xl:border-t @2xl:border-rule @2xl:pt-3">
+          <div className="flex flex-wrap gap-x-6">
+            <button
+              type="button"
+              className={QUIET_LINK}
+              onClick={() => {
+                if (changePlan(plan.id, { paused: today })) closePlanAddress();
+              }}
+            >
+              Pause plan
+            </button>
+            <EndButton hidden={ending} onClick={() => setEnding(true)} />
+          </div>
+          {ending && <EndAsk plan={plan} onKeep={() => setEnding(false)} />}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+const END_ID = "plan-end";
+
+/** End plan: it asks first (EndAsk), and has the focus back when kept. */
+const EndButton = ({
+  hidden,
+  onClick,
+}: {
+  hidden: boolean;
+  onClick: () => void;
+}) => (
+  <button
+    id={END_ID}
+    type="button"
+    hidden={hidden}
+    className={cn(QUIET_LINK, hidden && "hidden")}
+    onClick={onClick}
+  >
+    End plan
+  </button>
+);
+
+/** The ask before a plan ends. What was read is kept either way. */
+function EndAsk({ plan, onKeep }: { plan: PlanRecord; onKeep: () => void }) {
+  const ask = useRef<HTMLDivElement>(null);
+  useEffect(() => ask.current?.focus(), []);
+  return (
+    <div
+      ref={ask}
+      tabIndex={-1}
+      role="group"
+      aria-label="End plan"
+      className={cn(PANEL_INSET, "mt-3 p-4 font-ui outline-none")}
+    >
+      <p className="text-base">
+        End this plan? Everything you have read stays read.
+      </p>
+      <div className="mt-4 flex flex-wrap gap-3">
+        <Button
+          onClick={() => {
+            if (changePlan(plan.id, { closed: "ended" })) closePlanAddress();
+          }}
+        >
+          End plan
+        </Button>
+        <Button
+          variant="secondary"
+          onClick={() => {
+            onKeep();
+            requestAnimationFrame(() =>
+              document.getElementById(END_ID)?.focus(),
+            );
+          }}
+        >
+          Keep it
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+/** A paused plan asks nothing: where it is, and the way to pick it up. */
+function Paused({
+  at,
+  plan,
+  today,
+  names,
+  leads,
+}: {
+  at: PlanToday;
+  plan: PlanRecord;
+  today: Day;
+  names: PlanNames;
+  /** Nothing else on the page is filled, so Carry on is. */
+  leads: boolean;
+}) {
+  const [ending, setEnding] = useState(false);
+  return (
+    <div className={cn(PAD, "font-ui")}>
+      <div className="flex items-center gap-4">
+        <HubMedallion sketch="road" icon={Route} large />
+        <div className="min-w-0">
+          <Title>Your plan is paused</Title>
+          <p className="mt-1 text-sm text-ink-muted">{whereAt(at, names)}</p>
+        </div>
+      </div>
+      <PlanProgress at={at} className="mt-6" />
+      <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <Button
+          variant={leads && !ending ? "primary" : "secondary"}
+          onClick={() =>
+            changePlan(plan.id, resumePlan(plan, at.all, at.done, today))
+          }
+        >
+          Carry on
+        </Button>
+        <EndButton hidden={ending} onClick={() => setEnding(true)} />
+      </div>
+      {ending && <EndAsk plan={plan} onKeep={() => setEnding(false)} />}
     </div>
   );
 }

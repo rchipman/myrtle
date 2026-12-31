@@ -380,6 +380,34 @@ export function planStatus(
 
 // ---------- catching up ----------
 
+/** What planDays spreads from a day on: reading done that day is part of it. */
+export const leftFrom = (
+  parts: readonly PlanPart[],
+  done: PlanDone,
+  from: Day,
+): PlanPart[] => parts.filter((p) => !(done.get(p.key)! < from));
+
+/** The minutes a day a plan has now, since it began or was last spread out. */
+export function planPace(
+  plan: PlanRecord,
+  parts: readonly PlanPart[],
+  done: PlanDone,
+): number {
+  const since = plan.from ?? plan.start;
+  const planned = planDays(plan, parts, done).filter((d) => d.day >= since);
+  return minutesOf(planned.flatMap((d) => d.parts)) / planned.length;
+}
+
+/**
+ * Whole days since the reader last read some of a plan, before today. The
+ * days before it began, or was last spread out or picked up, don't count.
+ */
+export function daysAway(plan: PlanRecord, done: PlanDone, today: Day): number {
+  let last = addDays(plan.from ?? plan.start, -1);
+  for (const day of done.values()) if (day < today && day > last) last = day;
+  return Math.max(0, daysBetween(last, today) - 1);
+}
+
 /**
  * Catch up by spreading what is left over the days that remain, today's
  * included: the change to give changePlan, or null when no day remains.
@@ -403,20 +431,71 @@ export function moveEnd(
   done: PlanDone,
   today: Day,
 ): (Pick<PlanRecord, "from" | "end"> & { shape?: undefined }) | null {
-  const since = plan.from ?? plan.start;
-  const planned = planDays(plan, parts, done)
-    .filter((d) => d.day >= since)
-    .map((d) => d.parts);
-  const pace = minutesOf(planned.flat()) / planned.length;
+  const pace = planPace(plan, parts, done);
   if (parts.every((p) => done.has(p.key)) || !(pace > 0)) return null;
   const from = today > plan.start ? today : plan.start;
-  // What planDays spreads from then on: today's reading is part of today.
-  const left = parts.filter((p) => !(done.get(p.key)! < from));
   // No plan may run past its longest, however late it is picked up again.
-  const last = addDays(plan.start, PLAN_MAX_DAYS - 1);
+  const last = lastDay(plan);
   if (from > last) return null;
-  const end = endFor(left, from, pace);
+  const end = endFor(leftFrom(parts, done, from), from, pace);
   return { from, end: end < last ? end : last, shape: undefined };
+}
+
+/**
+ * A new last day, chosen by the reader: what is left goes evenly over the days
+ * to it. Null when the day is past, before the plan begins, or too far off.
+ */
+export function changeEnd(
+  plan: PlanRecord,
+  today: Day,
+  end: Day,
+):
+  | (Pick<PlanRecord, "from" | "end"> & {
+      minutes?: undefined;
+      shape?: undefined;
+    })
+  | null {
+  const from = today > plan.start ? today : plan.start;
+  // 31 February and the like are no day at all
+  if (!end || addDays(end, 0) !== end) return null;
+  if (end < from || end > lastDay(plan)) return null;
+  return { from, end, minutes: undefined, shape: undefined };
+}
+
+/** The latest day a plan may end. */
+export const lastDay = (plan: Pick<PlanRecord, "start">): Day =>
+  addDays(plan.start, PLAN_MAX_DAYS - 1);
+
+/**
+ * Picks a paused plan up where it was: every day still to come moves on by the
+ * days it was paused, so the minutes a day stay. One paused after its last day
+ * goes on at its own pace. The change to give changePlan.
+ */
+export function resumePlan(
+  plan: PlanRecord,
+  parts: readonly PlanPart[],
+  done: PlanDone,
+  today: Day,
+): Partial<Pick<PlanRecord, "from" | "end" | "rested" | "paused" | "shape">> {
+  const since =
+    plan.paused && plan.paused > plan.start ? plan.paused : plan.start;
+  const away = plan.paused ? daysBetween(since, today) : 0;
+  if (away <= 0 || today > lastDay(plan)) return { paused: undefined };
+  const rested = (plan.rested ?? 0) + away;
+  const end = addDays(plan.end, away);
+  if (end < today)
+    return {
+      ...moveEnd(plan, parts, done, today),
+      rested,
+      paused: undefined,
+    };
+  return {
+    from: today,
+    end: end < lastDay(plan) ? end : lastDay(plan),
+    rested,
+    paused: undefined,
+    shape: undefined,
+  };
 }
 
 // ---------- which plan ----------

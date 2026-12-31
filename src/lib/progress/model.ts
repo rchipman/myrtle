@@ -328,6 +328,10 @@ export const PlanRecord = z
     shape: opt(z.enum(["lent"])),
     /** The day what was left was last spread out again (catching up). */
     from: opt(RealDay),
+    /** The day the reader paused it, while it is paused. */
+    paused: opt(RealDay),
+    /** Days spent paused, which its day count leaves out ("day 3 of 60"). */
+    rested: opt(z.int().check(z.minimum(1), z.maximum(PLAN_MAX_DAYS))),
     /** Over: read to the end, or stopped by the reader. */
     closed: opt(z.enum(["finished", "ended"])),
     /** When it was started, the same in every edit: the plan started last is

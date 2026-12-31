@@ -363,8 +363,11 @@ function Hub({
   // While one runs or is being set up, its button is the page's filled one.
   const plansHere = usePlansHere();
   const planOpen = usePlanOpen();
+  const plan = runningPlan(j.progress);
   const planLeads =
-    plansHere && (planOpen !== null || runningPlan(j.progress) !== null);
+    plansHere &&
+    // a paused plan asks nothing
+    (plan ? !plan.paused : planOpen !== null && planOpen !== "change");
   const last = lastViewedOnSite(j.progress);
   const byIdea = new Map(faces.map((f) => [f.idea, f]));
   const newest = [...j.cards]
@@ -496,6 +499,7 @@ function Hub({
             paths={paths}
             ideaTitles={data.cardTitles}
             open={planOpen}
+            readsOn={Boolean(last || reviewLink)}
           />
         </div>
       )}

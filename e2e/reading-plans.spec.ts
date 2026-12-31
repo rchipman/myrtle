@@ -142,6 +142,114 @@ test.describe("accounts on", () => {
     await expect(panel(page)).toContainText("You have finished Jude.");
   });
 
+  /** Two months of the New Testament, begun on 4 January, looked at on a later day. */
+  const begunThenOn = async (page: Page, day: string) => {
+    await page.clock.install({ time: new Date("2027-01-04T09:00:00") });
+    await page.goto("/journey#plan-nt");
+    await panel(page).getByRole("radio", { name: "2 months" }).click();
+    await panel(page).getByRole("button", { name: "Start plan" }).click();
+    await expect(panel(page)).toContainText("Today, day 1 of 60");
+    await page.clock.setFixedTime(new Date(`${day}T09:00:00`));
+    await page.goto("/journey");
+  };
+  const continueReading = (page: Page) =>
+    page.getByRole("link", { name: "Continue reading" });
+
+  for (const way of ["Spread it out", "Move the end date"])
+    test(`four days on: ${way} gives what it says`, async ({ page }) => {
+      await begunThenOn(page, "2027-01-08");
+      const box = panel(page);
+      await expect(
+        box.getByRole("heading", { name: "Welcome back" }),
+      ).toBeVisible();
+      await expect(box).toContainText("Matthew 1 is next.");
+      await expect(box).not.toContainText(/missed|behind|overdue/i);
+      const said = await box
+        .locator("div")
+        .filter({ has: page.getByRole("button", { name: way }) })
+        .last()
+        .innerText();
+      const [, end] = said.match(/(?:to|on) (\d+ [A-Z][a-z]+)/)!;
+      const [, each] = said.match(/about (\d+) minutes? a day/i)!;
+      await box.getByRole("button", { name: way }).click();
+      const title = box.locator("#plan-title");
+      await expect(title).toHaveText(/^Matthew 1 to \d+$/);
+      await expect(title).toBeFocused();
+      // what it said is what the plan now is, after a reload too
+      await page.reload();
+      await box.getByRole("link", { name: "Change plan" }).click();
+      await expect(box).toContainText(`a day, to ${end}`);
+      await expect(box.getByText(each, { exact: true })).toBeVisible();
+    });
+
+  test("changed to a new last day, by length and by date", async ({ page }) => {
+    await begunThenOn(page, "2027-01-05");
+    const box = panel(page);
+    await box.getByRole("link", { name: "Change plan" }).click();
+    await expect(
+      box.getByRole("heading", { name: "Change plan" }),
+    ).toBeFocused();
+    await box.getByRole("button", { name: "Set how long instead" }).click();
+    await box.getByRole("radio", { name: "3 months" }).click();
+    await expect(box).toContainText("a day, to 4 April");
+    await box.getByRole("button", { name: "Set the last day instead" }).click();
+    await box.getByLabel("Last day").fill("2027-01-01");
+    await box.getByRole("button", { name: "Save" }).click();
+    await expect(box.getByRole("alert")).toContainText("Pick a last day from");
+    await box.getByLabel("Last day").fill("2027-03-31");
+    await box.getByRole("button", { name: "Save" }).click();
+    await expect(box).toContainText("Today, day 2 of 87");
+    expect(new URL(page.url()).hash).toBe("");
+  });
+
+  test("paused it asks nothing, and carries on where it was", async ({
+    page,
+  }) => {
+    await begunThenOn(page, "2027-01-05");
+    const box = panel(page);
+    // somewhere to go back to: outlined while the plan leads
+    await page.goto("/read/ruth/kinsman-redeemer");
+    await expect
+      .poll(() =>
+        page.evaluate(() =>
+          Object.values(localStorage).some((v) => v.includes(`"lastViewed":{`)),
+        ),
+      )
+      .toBe(true);
+    await page.goto("/journey");
+    await expect(continueReading(page)).not.toHaveClass(/(^| )bg-ink( |$)/);
+    await box.getByRole("link", { name: "Change plan" }).click();
+    await box.getByRole("button", { name: "Pause plan" }).click();
+    await expect(
+      box.getByRole("heading", { name: "Your plan is paused" }),
+    ).toBeFocused();
+    await expect(continueReading(page)).toHaveClass(/(^| )bg-ink( |$)/);
+    await page.clock.setFixedTime(new Date("2027-01-20T09:00:00"));
+    await page.reload();
+    await expect(box).toContainText("Matthew 1 is next.");
+    await box.getByRole("button", { name: "Carry on" }).click();
+    await expect(box).toContainText("Today, day 2 of 60");
+  });
+
+  test("ended, after asking, and another is offered", async ({ page }) => {
+    await begunThenOn(page, "2027-01-05");
+    const box = panel(page);
+    await box.getByRole("link", { name: "Change plan" }).click();
+    await box.getByRole("button", { name: "End plan" }).click();
+    await expect(box).toContainText("Everything you have read stays read.");
+    await box.getByRole("button", { name: "Keep it" }).click();
+    await expect(box.getByRole("button", { name: "End plan" })).toBeFocused();
+    await box.getByRole("button", { name: "End plan" }).click();
+    await box
+      .getByRole("group", { name: "End plan" })
+      .getByRole("button", { name: "End plan" })
+      .click();
+    await expect(
+      box.getByRole("heading", { name: "Read to a plan" }),
+    ).toBeFocused();
+    await expect(box).not.toContainText("You have finished");
+  });
+
   test("their own: a book, and paths in the order picked", async ({ page }) => {
     await page.goto("/journey#plan-own");
     const start = panel(page).getByRole("button", { name: "Start plan" });
