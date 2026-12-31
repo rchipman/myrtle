@@ -390,6 +390,21 @@
     }
   },
   {
+    "name": "level-up-three",
+    "group": "Reader stages",
+    "shows": "Just reached a level with three new portraits, the widest the level-up row gets",
+    "path": "/journey",
+    "recipe": {
+      "days": 5,
+      "chapters": {
+        "genesis": 40
+      }
+    },
+    "prefs": {
+      "levelSeen": 1
+    }
+  },
+  {
     "name": "review-ready",
     "group": "Reader stages",
     "shows": "A review ready: two Exodus questions missed earlier in the week, due today, and a milestone waiting on six Genesis cards",

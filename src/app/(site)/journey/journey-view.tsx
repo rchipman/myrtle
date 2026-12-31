@@ -410,7 +410,7 @@ function Hub({
 
       <section
         aria-label="At a glance"
-        className={cn(CARD, "mt-8 px-2 pt-6 pb-6 sm:px-6")}
+        className={cn(CARD, "mt-6 px-2 pt-6 pb-6 sm:px-6")}
       >
         <Collections j={j} faces={faces} backs={cardBacks} paths={paths} />
         {j.cards.length === 0 && (
@@ -634,7 +634,7 @@ function SaveOffer({
       aria-labelledby="save-offer-title"
       className={cn(
         PANEL_INSET,
-        "mt-(--space-7) grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-(--space-4) gap-y-(--space-3) px-(--space-5) py-(--space-4) sm:grid-cols-[auto_minmax(0,1fr)_auto]",
+        "mt-6 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-(--space-4) gap-y-(--space-3) px-(--space-5) py-(--space-4) sm:grid-cols-[auto_minmax(0,1fr)_auto]",
       )}
     >
       <HubMedallion sketch="settings" icon={Settings2} />

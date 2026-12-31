@@ -185,7 +185,7 @@ export function LevelUp({ xp }: { xp: number }) {
       role="status"
       className={cn(
         PANEL_RAISED,
-        "mt-(--space-7) grid items-center gap-x-(--space-5) gap-y-(--space-2) px-(--space-4) py-(--space-4) sm:grid-cols-[minmax(0,1fr)_auto] sm:px-(--space-5)",
+        "mt-6 grid items-center gap-x-(--space-5) gap-y-(--space-2) px-(--space-4) py-(--space-4) sm:grid-cols-[minmax(0,1fr)_auto] sm:px-(--space-5)",
       )}
     >
       <div className="min-w-0">
