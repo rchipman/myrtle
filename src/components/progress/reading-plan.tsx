@@ -96,9 +96,17 @@ export function usePlansHere(): boolean {
       window.addEventListener(REVIEW_CHANGE_EVENT, on);
       return () => window.removeEventListener(REVIEW_CHANGE_EVENT, on);
     },
-    () =>
-      activeReview(localStorage)?.presets.some((p) => p.startsWith("plan-")) ??
-      false,
+    () => {
+      try {
+        return (
+          activeReview(localStorage)?.presets.some((p) =>
+            p.startsWith("plan-"),
+          ) ?? false
+        );
+      } catch {
+        return false; // storage blocked: reading it throws
+      }
+    },
     () => false,
   );
   return signInHere || reviewed;

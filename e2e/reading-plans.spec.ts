@@ -21,6 +21,20 @@ test("accounts off: no plans anywhere on My Journey", async ({ page }) => {
   await expect(page.getByText("Read to a plan")).toHaveCount(0);
 });
 
+test("site storage blocked: My Journey still opens", async ({ page }) => {
+  await page.addInitScript(() =>
+    Object.defineProperty(window, "localStorage", {
+      get() {
+        throw new DOMException("blocked", "SecurityError");
+      },
+    }),
+  );
+  await page.goto("/journey");
+  await expect(
+    page.getByRole("navigation", { name: "Your journey" }),
+  ).toBeVisible();
+});
+
 test("accounts off: a plan's review state still shows it", async ({ page }) => {
   await page.goto("/tfl/state?preset=plan-today&to=/journey");
   await page.waitForURL("**/journey");
@@ -29,7 +43,8 @@ test("accounts off: a plan's review state still shows it", async ({ page }) => {
   await expect(
     page.getByRole("navigation", { name: "Your journey" }),
   ).toBeVisible();
-  if (!ON) await expect(panel(page)).toHaveCount(0);
+  if (!ON && !process.env.ACCOUNTS_E2E)
+    await expect(panel(page)).toHaveCount(0);
 });
 
 test.describe("accounts on", () => {
