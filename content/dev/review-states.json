@@ -375,6 +375,21 @@
     }
   },
   {
+    "name": "level-up",
+    "group": "Reader stages",
+    "shows": "Just reached level 2: My Journey offers its new portraits once, until one is picked or the reader keeps their own",
+    "path": "/journey",
+    "recipe": {
+      "days": 2,
+      "chapters": {
+        "genesis": 5
+      }
+    },
+    "prefs": {
+      "levelSeen": 1
+    }
+  },
+  {
     "name": "review-ready",
     "group": "Reader stages",
     "shows": "A review ready: two Exodus questions missed earlier in the week, due today, and a milestone waiting on six Genesis cards",

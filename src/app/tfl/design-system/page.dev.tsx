@@ -2113,7 +2113,7 @@ export default function DesignPage() {
           <Section
             id="journey-header"
             title="Portrait & levels"
-            note="PortraitPicker and LevelLine, the top of My Journey: the reader's portrait (press it for their name and every portrait their levels open), their level and place, and the XP to the next. Seventeen levels named for the road's places, each gap 15 XP more than the one before; two or three new portraits a level, named people from level 10, never Jesus or God. After a level up, LevelUp offers its new portraits once."
+            note="PortraitPicker and LevelLine, the top of My Journey: the reader's portrait (press it for their name and every portrait their levels open), their level and place, and the XP to the next. Seventeen levels named for the road's places, each gap 15 XP more than the one before; two or three new portraits a level, named people from level 10, never Jesus or God. After a level up, LevelUp offers its new portraits once, in one slim row."
             height={520}
           >
             <Both>

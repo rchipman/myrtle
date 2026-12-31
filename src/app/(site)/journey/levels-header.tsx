@@ -13,7 +13,7 @@ import { setLevelSeen, setPortrait, usePrefs } from "@/lib/prefs";
 import { LEVELS, levelStanding } from "@/lib/progress/levels";
 import { usePortrait } from "@/lib/progress/use-portrait";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
-import { PANEL_RAISED } from "@/lib/ui";
+import { PANEL_RAISED, QUIET_LINK } from "@/lib/ui";
 import { NameSetting } from "@/components/myrtle/name-setting";
 
 /**
@@ -164,11 +164,6 @@ export function LevelLine({ xp }: { xp: number }) {
   );
 }
 
-/**
- * After a level up, once: its place and its new portraits to choose from.
- * Readers who were already past level 1 when levels came are not shown
- * every level they skipped, only the one they are at.
- */
 /** Whether the level-up card is showing (a new level's portraits not yet seen). */
 export function useLevelUpDue(xp: number): boolean {
   const { level } = levelStanding(xp);
@@ -176,6 +171,12 @@ export function useLevelUpDue(xp: number): boolean {
   return seen !== undefined && level > 1 && seen < level;
 }
 
+/**
+ * After a level up, once: one slim row, as tall as the account offer it takes
+ * turns with, its place and its new portraits to choose from. Readers who were
+ * already past level 1 when levels came are not shown every level they
+ * skipped, only the one they are at.
+ */
 export function LevelUp({ xp }: { xp: number }) {
   const { level, here } = levelStanding(xp);
   if (!useLevelUpDue(xp)) return null;
@@ -184,37 +185,43 @@ export function LevelUp({ xp }: { xp: number }) {
       role="status"
       className={cn(
         PANEL_RAISED,
-        "mt-6 flex flex-col items-center gap-4 px-6 py-6 text-center",
+        "mt-(--space-7) grid items-center gap-x-(--space-5) gap-y-(--space-2) px-(--space-5) py-(--space-4) sm:grid-cols-[minmax(0,1fr)_auto]",
       )}
     >
-      <p className="type-kicker text-ink-muted">Level {level}</p>
-      <p className="type-headline-m">{here.place}</p>
-      <p className="font-ui text-sm text-ink-muted">
-        New portraits to choose from
-      </p>
-      <div className="flex flex-wrap justify-center gap-3">
-        {here.portraits.map((p) => (
-          <button
-            key={p}
-            type="button"
-            onClick={() => {
-              setPortrait(p);
-              setLevelSeen(level);
-            }}
-            aria-label="Use this portrait"
-            className="rounded-full transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink motion-reduce:transition-none"
-          >
-            <Portrait id={p} size={72} variant="medallion" alt="" />
-          </button>
-        ))}
+      <div className="min-w-0">
+        <p className="font-reading text-xl leading-tight text-ink">
+          Level {level}: {here.place}
+        </p>
+        <p className="mt-0.5 font-ui text-sm text-ink-muted">
+          You have {here.portraits.length === 2 ? "two" : "three"} new portraits
+          to choose from.
+        </p>
       </div>
-      <button
-        type="button"
-        onClick={() => setLevelSeen(level)}
-        className="font-ui text-sm text-ink-muted underline underline-offset-4"
-      >
-        Keep my portrait
-      </button>
+      <div className="flex flex-wrap items-center justify-between gap-x-(--space-5) gap-y-(--space-2)">
+        <div className="flex gap-(--space-3)">
+          {here.portraits.map((p) => (
+            <button
+              key={p}
+              type="button"
+              onClick={() => {
+                setPortrait(p);
+                setLevelSeen(level);
+              }}
+              aria-label="Use this portrait"
+              className="size-11 shrink-0 cursor-pointer rounded-full transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink motion-reduce:transition-none [&>*]:block"
+            >
+              <Portrait id={p} size={44} variant="medallion" alt="" />
+            </button>
+          ))}
+        </div>
+        <button
+          type="button"
+          onClick={() => setLevelSeen(level)}
+          className={cn(QUIET_LINK, "text-ink-muted")}
+        >
+          Keep my portrait
+        </button>
+      </div>
     </div>
   );
 }

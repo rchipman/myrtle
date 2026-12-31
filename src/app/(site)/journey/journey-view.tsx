@@ -105,7 +105,7 @@ import {
   type ImportOutcome,
 } from "@/lib/progress/store";
 import { setHideUnearned, useHideUnearned, useReaderName } from "@/lib/prefs";
-import { CARD, PANEL_INSET, PANEL_RAISED } from "@/lib/ui";
+import { CARD, PANEL_INSET, PANEL_RAISED, QUIET_LINK } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 import { useSkeletonDone } from "@/components/myrtle/skeleton";
 import { JourneySkeleton } from "@/components/myrtle/skeletons";
@@ -1179,10 +1179,6 @@ type HeldFile = ReturnType<typeof useHeldFile>;
 function ProgressFileCard({ data }: { data: JourneyData }) {
   return <YourData data={data} held={useHeldFile()} />;
 }
-
-/** A quiet link, 44px to tap: the band's progress file, the offer's Sign in. */
-const QUIET_LINK =
-  "link-underline inline-flex min-h-11 cursor-pointer items-center gap-(--space-2) type-ui-label text-ink focus-visible:outline-2 focus-visible:outline-focus";
 
 /** The Account band, with the reader's portrait and the file at its foot. */
 function AccountBand({ j, data }: { j: Journey; data: JourneyData }) {

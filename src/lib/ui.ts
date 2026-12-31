@@ -50,3 +50,10 @@ export const KICKER = "type-kicker text-ink";
 
 /** A heading inside a card or panel. A page's sections use SectionHeading. */
 export const PANEL_HEADING = "type-ui-heading text-ink";
+
+/**
+ * A quiet underlined link, 44px to tap: the Account band's progress file, the
+ * account offer's Sign in and the level-up row's Keep my portrait.
+ */
+export const QUIET_LINK =
+  "link-underline inline-flex min-h-11 cursor-pointer items-center gap-(--space-2) type-ui-label text-ink focus-visible:outline-2 focus-visible:outline-focus";
