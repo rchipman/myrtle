@@ -327,7 +327,7 @@ export function IdeaCardFlow({
     if (step === P) markSeen([pageKey(P)]);
     const won = toEarn ? unread.every((n) => n === P && step === P) : unshown;
     if (won && !celebrated(idea)) moment.play();
-    else if (unshown) markSeen([cardMomentKey(idea)]);
+    else if (won || unshown) markSeen([cardMomentKey(idea)]);
     setCatchingUp(false);
     go(P + 1);
   };

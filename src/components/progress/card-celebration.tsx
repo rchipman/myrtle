@@ -1,7 +1,7 @@
 "use client";
 
 import { liftFrom } from "@/lib/lift-events";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { CardBack } from "@/components/myrtle/card-back";
 import type { CardBackView } from "@/lib/content/card-back";
@@ -96,6 +96,18 @@ export function CardCelebration({
   /** Where the deck slides away to, from the deck's own middle. */
   const [away, setAway] = useState("translateY(60vh)");
 
+  // the dialog takes focus, and gives it back to what had it, if that is
+  // still there
+  const dialog = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const before = document.activeElement;
+    dialog.current?.focus({ preventScroll: true });
+    return () => {
+      if (before instanceof HTMLElement && before.isConnected)
+        before.focus({ preventScroll: true });
+    };
+  }, []);
+
   // the little deck's badge fades while its card is out (lib/lift-events)
   useEffect(() => {
     const deck = deckButton();
@@ -174,10 +186,12 @@ export function CardCelebration({
 
   return createPortal(
     <div
+      ref={dialog}
+      tabIndex={-1}
       role="dialog"
       aria-modal="true"
       aria-label={caption.title}
-      className="fixed inset-0 z-50 grid place-items-center overflow-hidden"
+      className="outline-none fixed inset-0 z-50 grid place-items-center overflow-hidden"
     >
       <style>{KEYFRAMES}</style>
       <ModalDim

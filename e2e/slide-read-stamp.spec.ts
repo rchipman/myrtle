@@ -375,6 +375,7 @@ for (const mode of ["explorer", "scholar", null] as const) {
     await expect(levelUp(page)).toBeVisible();
     await page.clock.runFor(500);
     await expect(celebration(page)).toBeVisible();
+    await expect(celebration(page)).toBeFocused();
     await page.clock.runFor(2500);
     const placed = async () => [
       await levelUp(page).boundingBox(),
@@ -544,6 +545,21 @@ test("a card celebrated on a Path is not celebrated again in its deck", async ({
   );
 });
 
+test("moving straight on past a card celebrated on a Path leaves no toast", async ({
+  page,
+}) => {
+  await page.clock.install();
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.addInitScript(() =>
+    localStorage.setItem("myrtle:cards-celebrated", '["boaz-notices"]'),
+  );
+  await open(page, "explorer");
+  // the last page of 8 is left before it counts as read
+  await pageThrough(page, (n) => n < 8);
+  await expect(levelUp(page)).toBeVisible();
+  await expect.poll(() => seen(page)).toContain("card:boaz-notices");
+});
+
 test("a reload during the celebration leaves no toast behind", async ({
   page,
 }) => {
@@ -554,16 +570,7 @@ test("a reload during the celebration leaves no toast behind", async ({
   await page.clock.runFor(500);
   await expect(celebration(page)).toBeVisible();
   await page.reload();
-  await expect
-    .poll(() =>
-      page.evaluate(() =>
-        Object.keys(
-          JSON.parse(localStorage.getItem("myrtle-progress-2") ?? "{}").seen ??
-            {},
-        ),
-      ),
-    )
-    .toContain("card:boaz-notices");
+  await expect.poll(() => seen(page)).toContain("card:boaz-notices");
 });
 
 test("reduced motion shows the celebration at rest", async ({ page }) => {
