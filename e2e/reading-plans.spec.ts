@@ -55,7 +55,7 @@ test.describe("accounts on", () => {
       await panel(page)
         .getByRole("link", { name: `Read Matthew ${n}`, exact: true })
         .click();
-      await page.waitForURL(`**/bible/mt/${n}`);
+      await page.waitForURL(`**/bible/matt/${n}`);
       await readToEnd(page, n);
       await page.goto("/journey");
       await expect(panel(page)).toContainText(`${n} of 260 chapters read`);
@@ -84,6 +84,37 @@ test.describe("accounts on", () => {
       await page.reload();
       await expect(panel(page)).toContainText("Today, day 1 of");
     });
+
+  test("a plan that can't load says so, and tries again", async ({ page }) => {
+    await page.route("**/api/journey/plans", (r) => r.fulfill({ status: 503 }));
+    await page.goto("/journey#plan-nt");
+    await expect(panel(page)).toContainText("Your reading plan didn’t load");
+    await page.unroute("**/api/journey/plans");
+    await panel(page).getByRole("button", { name: "Try again" }).click();
+    await expect(
+      panel(page).getByRole("button", { name: "Start plan" }),
+    ).toBeVisible();
+  });
+
+  test("read to its end, it is over and another is offered", async ({
+    page,
+  }) => {
+    await page.goto("/journey#plan-own");
+    await panel(page).getByText("Book", { exact: true }).first().click();
+    await panel(page).getByRole("combobox").selectOption("jude");
+    await panel(page).getByRole("button", { name: "Start plan" }).click();
+    await expect(panel(page).getByRole("heading")).toHaveText("Jude");
+    await panel(page).getByRole("link", { name: "Read Jude" }).click();
+    await page.waitForURL("**/bible/jude/1");
+    await page
+      .getByRole("button", { name: /mark .*read/i })
+      .first()
+      .click();
+    await page.goto("/journey");
+    await expect(panel(page)).toContainText("You have finished Jude.");
+    await page.reload();
+    await expect(panel(page)).toContainText("You have finished Jude.");
+  });
 
   test("their own: a book, and paths in the order picked", async ({ page }) => {
     await page.goto("/journey#plan-own");

@@ -23,7 +23,13 @@ import { BookButton } from "@/components/progress/book-button";
 import { DeckShelf } from "@/components/progress/deck-shelf";
 import { AwardBadge, TIER_NAMES } from "@/components/progress/award-badge";
 import { BibleAwards } from "@/components/progress/bible-awards";
-import { ReadingPlan } from "@/components/progress/reading-plan";
+import {
+  PlanFailed,
+  PlanSkeleton,
+  ReadingPlan,
+} from "@/components/progress/reading-plan";
+import { cn } from "@/lib/cn";
+import { PANEL_RAISED } from "@/lib/ui";
 import { DeckSets } from "@/components/progress/deck-sets";
 import { BOOKS, bookSlug, type Testament } from "@/lib/bible/books";
 import { SECTIONS } from "@/lib/bible/sections";
@@ -152,6 +158,11 @@ export function ReadingPlanSpecimen({ paths }: { paths: PathInfo[] }) {
       />
     </div>
   );
+  const panel = (node: ReactNode) => (
+    <div inert className={cn(PANEL_RAISED, "@container overflow-hidden")}>
+      {node}
+    </div>
+  );
   return (
     <States
       label="Reading plan"
@@ -161,6 +172,21 @@ export function ReadingPlanSpecimen({ paths }: { paths: PathInfo[] }) {
         { id: "own", label: "Your own", node: show(EMPTY_PROGRESS, "own") },
         { id: "today", label: "Today", node: show(at(10), null) },
         { id: "done", label: "Done today", node: show(at(12), null) },
+        {
+          id: "loading",
+          label: "Loading",
+          node: panel(<PlanSkeleton moment="today" />),
+        },
+        {
+          id: "loading-setup",
+          label: "Loading a set-up",
+          node: panel(<PlanSkeleton moment="setup" />),
+        },
+        {
+          id: "failed",
+          label: "Can’t load",
+          node: panel(<PlanFailed retry={() => {}} />),
+        },
       ]}
     />
   );

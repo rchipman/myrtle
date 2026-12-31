@@ -75,6 +75,15 @@ describe("a day's reading in words", () => {
     ];
     expect(label(some)).toBe("Malachi 4 to Matthew 2");
   });
+  it("leaves no gap unsaid across books", () => {
+    const [m, one, two] = [
+      ...parts("book:malachi").slice(3),
+      ...parts("book:matthew").slice(0, 2),
+    ];
+    expect(label([m, two])).toBe("Malachi 4 and Matthew 2");
+    expect(readLabel([m, two], 3, names)).not.toContain(" to ");
+    expect(label([m, one])).toBe("Malachi 4 to Matthew 1");
+  });
   it("names ideas and steps", () => {
     const ideas = parts("ideas");
     expect(label(ideas.slice(0, 1))).toBe("A messenger");
@@ -218,8 +227,28 @@ describe("today", () => {
   });
   it("keeps the same reading for the day as it is read", () => {
     const before = on(3, read([]));
-    const after = on(3, read([[1, addDays(start, 3)]]));
+    const day = addDays(start, 3);
+    const after = on(3, read([[1, day]]));
     expect(label(after.parts)).toBe(label(before.parts));
+    // caught up whole, it is done: tomorrow's is not brought on today
+    const n = before.parts.length;
+    const all = on(
+      3,
+      read(Array.from({ length: n }, (_, i): [number, Day] => [i + 1, day])),
+    );
+    expect(all.state).toBe("done");
+    expect(label(all.parts)).toBe(label(before.parts));
+    const two = (state: ProgressState) => on(1, state);
+    expect(label(two(read([])).parts)).toBe("Matthew 1 and 2");
+    const next = addDays(start, 1);
+    expect(
+      two(
+        read([
+          [1, next],
+          [2, next],
+        ]),
+      ).state,
+    ).toBe("done");
   });
   it("goes on past its last day at its own pace", () => {
     const at = on(

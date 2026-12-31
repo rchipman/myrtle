@@ -94,14 +94,43 @@ function loadJourneyData() {
 /** Static JSON fetched once per tab and shared (the My Journey extras). */
 const fetchedJson = new Map<
   string,
-  { data: unknown; load: Promise<void> | null; waiting: Set<() => void> }
+  {
+    data: unknown;
+    load: Promise<void> | null;
+    failed: boolean;
+    waiting: Set<() => void>;
+  }
 >();
 
 function jsonEntry(url: string) {
   let e = fetchedJson.get(url);
   if (!e)
-    fetchedJson.set(url, (e = { data: null, load: null, waiting: new Set() }));
+    fetchedJson.set(
+      url,
+      (e = { data: null, load: null, failed: false, waiting: new Set() }),
+    );
   return e;
+}
+
+/** Asks for it unless it is here or on its way; one that failed is asked for again. */
+function loadJson(url: string) {
+  const e = jsonEntry(url);
+  const tell = () => e.waiting.forEach((w) => w());
+  e.load ??= fetch(url)
+    .then((r) => {
+      if (!r.ok) throw new Error(`${url}: ${r.status}`);
+      return r.json();
+    })
+    .then((d) => {
+      e.data = d;
+      e.failed = false;
+      tell();
+    })
+    .catch(() => {
+      e.load = null;
+      e.failed = true;
+      tell();
+    });
 }
 
 /**
@@ -115,20 +144,26 @@ export function useFetchedJson<T>(url: string | null): T | null {
       if (!url) return () => {};
       const e = jsonEntry(url);
       e.waiting.add(f);
-      e.load ??= fetch(url)
-        .then((r) => (r.ok ? r.json() : null))
-        .then((d) => {
-          e.data = d;
-          e.waiting.forEach((w) => w());
-        })
-        .catch(() => {
-          e.load = null;
-        });
+      loadJson(url);
       return () => e.waiting.delete(f);
     },
     () => (url ? (jsonEntry(url).data as T | null) : null),
     () => null,
   );
+}
+
+/** Whether useFetchedJson's last try at a url failed, and a way to try again. */
+export function useFetchFailed(url: string): [boolean, () => void] {
+  const failed = useSyncExternalStore(
+    (f) => {
+      const e = jsonEntry(url);
+      e.waiting.add(f);
+      return () => e.waiting.delete(f);
+    },
+    () => jsonEntry(url).failed,
+    () => false,
+  );
+  return [failed, () => loadJson(url)];
 }
 
 export function useJourneyData(given?: JourneyData): JourneyData | null {

@@ -370,7 +370,7 @@ function Hub({
     (b) => b.chaptersTotal > 0 && b.chaptersRead === b.chaptersTotal,
   ).length;
   const due = j.due.filter((c) => questionKey(c.quiz, c.q) in review).length;
-  const cardsWaiting = j.waiting || j.pending.length > 0;
+  const cardsWaiting = j.canReview && (j.waiting || j.pending.length > 0);
   const reviewLink =
     cardsWaiting || due > 0
       ? {

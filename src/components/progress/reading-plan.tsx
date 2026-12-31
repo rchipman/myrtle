@@ -25,16 +25,17 @@ import Image from "@/components/myrtle/media-image";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
 import { Segmented } from "@/components/myrtle/segmented";
 import {
-  SkHeading,
+  SkBlock,
   SkLine,
   SkPicture,
+  SkPill,
   Skeleton,
 } from "@/components/myrtle/skeleton";
 import { HubMedallion } from "@/components/progress/hub-medallion";
 import { BOOKS, bookSlug } from "@/lib/bible/books";
 import { cn } from "@/lib/cn";
 import { addDays, daysBetween, type Day } from "@/lib/progress/dates";
-import { useFetchedJson } from "@/lib/progress/hooks";
+import { useFetchedJson, useFetchFailed } from "@/lib/progress/hooks";
 import type { PlanRecord, ProgressState } from "@/lib/progress/model";
 import type { PathInfo } from "@/lib/progress/path";
 import {
@@ -63,14 +64,16 @@ import {
 import {
   endFor,
   planParts,
+  plansByStart,
   runningPlan,
   type PlanCatalog,
   type PlanPart,
 } from "@/lib/progress/plans";
-import { startPlan } from "@/lib/progress/store";
+import { changePlan, startPlan } from "@/lib/progress/store";
 import { PANEL_RAISED, QUIET_LINK } from "@/lib/ui";
 import type { EraId } from "@/lib/story";
 
+const SIZES = "/api/journey/plans";
 const PAD = "px-5 py-7 @2xl:p-10";
 /** A field shaped like the pills beside it, 44px to tap. */
 const FIELD =
@@ -113,7 +116,8 @@ export function ReadingPlan({
   /** The start being set up (usePlanOpen). */
   open: PlanStart | null;
 }) {
-  const sizes = useFetchedJson<PlanSizes>("/api/journey/plans");
+  const sizes = useFetchedJson<PlanSizes>(SIZES);
+  const [failed, retry] = useFetchFailed(SIZES);
   const catalog = useMemo<PlanCatalog | null>(
     () => sizes && { ...sizes, paths },
     [sizes, paths],
@@ -125,6 +129,13 @@ export function ReadingPlan({
     [plan, progress, today, catalog],
   );
   const reading = at && at.state !== "finished" ? at : null;
+  // Read to its end: kept as finished, so what the content gains later never
+  // brings it back, and My Journey's own buttons lead again.
+  const over = at?.state === "finished" ? plan!.id : null;
+  useEffect(() => {
+    if (over) changePlan(over, { closed: "finished" });
+  }, [over]);
+  const last = plansByStart(progress)[0];
   const moment = reading ? "today" : (open ?? "choose");
   const loading = !catalog && Boolean(plan || open);
   const box = useFocusOnMove(moment, loading, open !== null);
@@ -136,8 +147,10 @@ export function ReadingPlan({
       aria-labelledby="plan-title"
       className={cn(PANEL_RAISED, "@container scroll-mt-6 overflow-hidden")}
     >
-      {loading ? (
-        <PlanSkeleton />
+      {loading && failed ? (
+        <PlanFailed retry={retry} />
+      ) : loading ? (
+        <PlanSkeleton moment={plan ? "today" : "setup"} />
       ) : reading ? (
         <TodayPart at={reading} plan={plan!} today={today} names={names} />
       ) : open && catalog ? (
@@ -146,7 +159,11 @@ export function ReadingPlan({
         <Choose
           catalog={catalog}
           paths={paths}
-          finished={plan && at ? planName(plan.what, names) : null}
+          finished={
+            over || last?.closed === "finished"
+              ? planName(last.what, names)
+              : null
+          }
         />
       )}
     </section>
@@ -186,15 +203,66 @@ function Title({
   );
 }
 
-function PlanSkeleton() {
+/** The panel's own shape while the minutes load: today's, or a set-up's. */
+export function PlanSkeleton({ moment }: { moment: "today" | "setup" }) {
+  if (moment === "today")
+    return (
+      <Skeleton
+        label="your reading plan"
+        className="flex flex-col @2xl:min-h-96 @2xl:flex-row-reverse"
+      >
+        <SkBlock className="min-h-44 shrink-0 rounded-none @2xl:w-96" />
+        <div className={cn(PAD, "min-w-0 flex-1")}>
+          <SkLine w="1/3" />
+          <SkLine size="title" w="3/4" className="mt-2" />
+          <SkLine w="2/3" className="mt-3" />
+          <SkPill w="w-40" className="mt-5" />
+          <SkLine w="full" className="mt-9" />
+          <SkLine w="1/2" className="mt-3" />
+          <SkLine w="1/2" className="@2xl:hidden" />
+        </div>
+      </Skeleton>
+    );
   return (
-    <Skeleton label="your reading plan" className={PAD}>
-      <SkLine size="caption" w="1/4" />
-      <SkHeading size="heading" w="1/2" />
-      <div className="mt-4 min-h-44">
+    <Skeleton
+      label="your reading plan"
+      className="grid grid-cols-1 @2xl:grid-cols-[minmax(0,1fr)_21rem]"
+    >
+      <div className={PAD}>
+        <SkLine w="1/4" className="min-h-11" />
+        <SkLine size="title" w="2/3" className="mt-1" />
+        <SkLine w="1/4" className="mt-8 @2xl:hidden" />
+        <SkPill w="w-full" className="mt-1 @2xl:mt-10" />
+        <SkLine w="1/2" className="min-h-11" />
+        <SkPill w="w-full" className="mt-6" />
+      </div>
+      <div
+        className={cn(
+          PAD,
+          "flex flex-col justify-center border-t border-rule bg-surface-sunken @2xl:border-t-0 @2xl:border-l",
+        )}
+      >
+        <SkLine w="1/4" />
+        <SkBlock className="h-18 w-1/3 rounded-md" />
+        <SkLine w="3/4" className="mt-1" />
+        <SkLine w="full" className="mt-3" />
         <SkLine w="1/3" />
+        <SkPill w="w-full" className="mt-5" />
       </div>
     </Skeleton>
+  );
+}
+
+/** The minutes couldn't be read, so there is no plan to show yet. */
+export function PlanFailed({ retry }: { retry: () => void }) {
+  return (
+    <div className={cn(PAD, "font-ui")}>
+      <Title>Your reading plan didn’t load</Title>
+      <p className="mt-2">Check your connection, then try again.</p>
+      <Button className="mt-5" onClick={retry}>
+        Try again
+      </Button>
+    </div>
   );
 }
 

@@ -48,7 +48,8 @@ The lists are:
   from `myrtle-device`), summed when counted and capped at a day; and the
   first opening of each glossary entry and Atlas place.
 - `plans`: a reading plan: what to read, its first and last day, and when it
-  was begun. No page starts one yet. What is done is never stored: `plans.ts`
+  was begun. My Journey starts one (reading-plan.tsx),
+  and marks it finished when all of it is read. What is done is never stored: `plans.ts`
   works it out from the reads, chapters and Path records since the first day,
   taking a stop's day from its last read or answer in the hour before the stamp
   (a stamp keeps only its time, which another time zone puts on another day),

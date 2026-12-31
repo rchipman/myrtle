@@ -199,9 +199,24 @@ const stepOf = (p: Of<"stop">, names: PlanNames) =>
     .find((x) => x.id === p.path)
     ?.sessions.findIndex((s) => s.id === p.stop) ?? 0) + 1;
 
+/** Whether `b` is the very next chapter of the Bible after `a`. */
+function followsOn(a: Of<"chapter">, b: Of<"chapter">): boolean {
+  if (a.book === b.book) return b.chapter === a.chapter + 1;
+  const book = BOOK.get(a.book);
+  return (
+    !!book &&
+    a.chapter === book.chapters &&
+    b.chapter === 1 &&
+    BOOKS[BOOKS.indexOf(book) + 1] === BOOK.get(b.book)
+  );
+}
+
 function chaptersLabel(parts: Of<"chapter">[]): string {
   const books = groups(parts, (p) => p.book);
   if (books.length > 1) {
+    // named end to end only when nothing between is left out
+    if (!parts.every((p, i) => i === 0 || followsOn(parts[i - 1], p)))
+      return listed(books.map(chaptersLabel));
     const last = parts[parts.length - 1];
     return `${chapterName(parts[0].book, parts[0].chapter)} to ${chapterName(last.book, last.chapter)}`;
   }
@@ -354,7 +369,11 @@ export function planToday(
   const done = planDone(plan, all, progress, catalog);
   let now = plan;
   let at = planStatus(now, all, done, today);
-  if (!at.finished && at.behind.length > 0) {
+  // Asked of what was read before today, so today's reading stays the same
+  // while it is read: catching up on it must not bring on tomorrow's.
+  const before = new Map([...done].filter(([, day]) => day < today));
+  const missed = planStatus(plan, all, before, today).behind.length > 0;
+  if (!at.finished && missed) {
     const change = spreadLeft(plan, today) ?? moveEnd(plan, all, done, today);
     if (change) {
       now = { ...plan, ...change };
