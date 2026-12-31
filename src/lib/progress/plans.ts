@@ -468,8 +468,9 @@ export const lastDay = (plan: Pick<PlanRecord, "start">): Day =>
 
 /**
  * Picks a paused plan up where it was: every day still to come moves on by the
- * days it was paused, so the minutes a day stay. One paused after its last day
- * goes on at its own pace. The change to give changePlan.
+ * days it was paused, so the minutes a day stay. The day it was paused is one of
+ * them unless its reading was done. One paused after its last day goes on at its
+ * own pace. The change to give changePlan.
  */
 export function resumePlan(
   plan: PlanRecord,
@@ -479,7 +480,10 @@ export function resumePlan(
 ): Partial<Pick<PlanRecord, "from" | "end" | "rested" | "paused" | "shape">> {
   const since =
     plan.paused && plan.paused > plan.start ? plan.paused : plan.start;
-  const away = plan.paused ? daysBetween(since, today) : 0;
+  const read = planDays(plan, parts, done)
+    .find((d) => d.day === since)
+    ?.parts.every((p) => done.has(p.key) && done.get(p.key)! <= since);
+  const away = plan.paused ? daysBetween(since, today) - (read ? 1 : 0) : 0;
   if (away <= 0 || today > lastDay(plan)) return { paused: undefined };
   const rested = (plan.rested ?? 0) + away;
   const end = addDays(plan.end, away);

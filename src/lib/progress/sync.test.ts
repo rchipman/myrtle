@@ -346,7 +346,14 @@ describe("reading plans", () => {
     on(a, () => changePlan(id, { paused: "2026-12-22" }, T + HOUR));
     sync(a, b);
     expect(running(b)).toMatchObject({ id, paused: "2026-12-22" });
-    const change = resumePlan(running(b)!, [], new Map(), "2026-12-26");
+    const parts = Array.from({ length: 28 }, (_, i) => ({
+      key: `chapter:matthew:${i + 1}`,
+      kind: "chapter" as const,
+      book: "matthew",
+      chapter: i + 1,
+      minutes: 4,
+    }));
+    const change = resumePlan(running(b)!, parts, new Map(), "2026-12-26");
     expect(on(b, () => changePlan(id, change, T + 2 * HOUR))).toBe(true);
     sync(a, b);
     for (const d of [a, b]) {

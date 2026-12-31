@@ -1156,7 +1156,16 @@ const EndButton = ({
 );
 
 /** The ask before a plan ends. What was read is kept either way. */
-function EndAsk({ plan, onKeep }: { plan: PlanRecord; onKeep: () => void }) {
+function EndAsk({
+  plan,
+  leads = true,
+  onKeep,
+}: {
+  plan: PlanRecord;
+  /** Nothing else on the page is filled, so End plan is. */
+  leads?: boolean;
+  onKeep: () => void;
+}) {
   const ask = useRef<HTMLDivElement>(null);
   useEffect(() => ask.current?.focus(), []);
   return (
@@ -1172,6 +1181,7 @@ function EndAsk({ plan, onKeep }: { plan: PlanRecord; onKeep: () => void }) {
       </p>
       <div className="mt-4 flex flex-wrap gap-3">
         <Button
+          variant={leads ? "primary" : "secondary"}
           onClick={() => {
             if (changePlan(plan.id, { closed: "ended" })) closePlanAddress();
           }}
@@ -1231,7 +1241,9 @@ function Paused({
         </Button>
         <EndButton hidden={ending} onClick={() => setEnding(true)} />
       </div>
-      {ending && <EndAsk plan={plan} onKeep={() => setEnding(false)} />}
+      {ending && (
+        <EndAsk plan={plan} leads={leads} onKeep={() => setEnding(false)} />
+      )}
     </div>
   );
 }

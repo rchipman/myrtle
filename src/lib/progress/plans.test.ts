@@ -429,6 +429,15 @@ describe("catching up", () => {
     // the same day, or before it begins: as if never paused
     expect(at("2027-01-03", "2027-01-03")).toMatchObject({ end: plan().end });
     expect(at("2026-12-20", "2026-12-28")).toMatchObject({ end: plan().end });
+    // paused once that day's reading was done: the day still counts
+    const evening = "2027-01-01";
+    expect(at(evening, "2027-01-02")).toMatchObject({ end: plan().end });
+    expect(at(evening, "2027-01-02").rested).toBeUndefined();
+    expect(at(evening, "2027-01-05")).toMatchObject({
+      from: "2027-01-05",
+      end: addDays(plan().end, 3),
+      rested: 3,
+    });
     // paused after its last day: on from today at its own pace
     expect(at("2027-01-20", "2027-02-01")).toMatchObject({
       from: "2027-02-01",
