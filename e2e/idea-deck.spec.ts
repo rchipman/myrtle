@@ -90,7 +90,9 @@ for (const width of [390, 1280]) {
 
 /** The room over and under a page's words and picture, and how far it scrolls. */
 const room = (page: Page) =>
-  page.locator(".idea-page").evaluate((el) => {
+  page.locator(".idea-page").evaluate(async (el) => {
+    // it slides in: measured once it has stopped
+    await Promise.all(el.getAnimations().map((a) => a.finished));
     const scroller = el.parentElement!.closest(".overflow-y-auto")!;
     const box = scroller.getBoundingClientRect();
     const [words, picture] = [".idea-opening-words", "figure"].map((s) =>
@@ -114,6 +116,8 @@ for (const width of [390, 1280]) {
     await page.setViewportSize({ width, height: 900 });
     await chooseMode(page, "explorer");
     await page.goto(`${DECK}#page-1`);
+    // an h3 is a page's own title; the opening, shown first, has an h1
+    await expect(page.locator(".idea-page h3")).toBeVisible();
     await expect(page.locator(".idea-page figure")).toBeVisible();
     const short = await room(page);
     expect(short.scrolls).toBe(0);
@@ -125,6 +129,7 @@ for (const width of [390, 1280]) {
     // the same kind of page in a card too short for it
     await page.setViewportSize({ width, height: 420 });
     await page.goto("/read/1-kings/open/kings-after-the-split#page-4");
+    await expect(page.locator(".idea-page h3")).toBeVisible();
     await expect(page.locator(".idea-page figure")).toBeVisible();
     const long = await room(page);
     expect(long.scrolls).toBeGreaterThan(20);
