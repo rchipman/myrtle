@@ -660,7 +660,7 @@ His evidence is how people live. First he points to the Jews, who keep the Sabba
 
 The same book says, in one line, that King Abgar "became a believer" and ordered that any man who castrated himself for the goddess Tharatha should lose a hand. A note to the Chronicle says another writer, Africanus, called the king a Christian too, and that the scribes who wrote of the flood were still pagans. The Chronicle itself names the king many times and never says so.
 
-Bardaisan had critics in the church. Eusebius, who wrote its history a century later, calls him "a powerful defender of the faith". He also says Bardaisan had once followed Valentinus (chapter 5), and though he gave that up, "he did not entirely wash off the filth of the old heresy."
+Bardaisan had critics in the church. Eusebius, who wrote its history a century later, calls him "a powerful defender of the faith". He also says Bardaisan had once followed Valentinus, a teacher the bishops rejected, and though he gave that up, "he did not entirely wash off the filth of the old heresy."
 
 > **A fish, an anchor, a gravestone.** _Art, buildings and objects._ Christians were already choosing pictures. About 200, the teacher Clement of Alexandria told them what to have cut on the ring they sealed letters with: "And let our seals be either a dove, or a fish, or a ship scudding before the wind, or a musical lyre", "or a ship's anchor". No faces of gods. Abercius, from what is now Turkey, had his gravestone cut while he lived. The Catholic Encyclopedia calls him a bishop; in the lines quoted here the stone speaks only in hints. He had crossed the Euphrates, it says, and "everywhere I had brethren". Faith fed him everywhere with "a fish of exceeding great size". In the 1890s three scholars read the stone as a pagan priest's; the Catholic Encyclopedia says other scholars proved them wrong.
 
@@ -688,7 +688,7 @@ There are problems. No angel is shown and no guards. The women carry torches, an
 
 So since 1933 others have seen a parable of Jesus: "ten virgins who took their lamps and went out to meet the bridegroom." Peppard argues for that wedding procession. A museum label in New York puts the parable first, with a question mark, then offers a third idea: the women "illuminate the journey of real-life initiates as they approached the baptismal font." One scholar who leans toward the wedding adds that the answer "may be unanswerable."
 
-> **The oldest church?** _Art, buildings and objects._ Peppard's book calls the house "the world's oldest extant Christian church" and "the only extant church building from before the age of Constantine". Extant means still there to be seen. Edessa's building was older and is gone. In 2024 the archaeologist David Pettegrew argued that the house was built earlier, in the late second or early third century, and was never "wholly, instantly, and permanently converted to a church". It was "a Christian house that retained a domestic aspect even as it was adapted for religious activity".
+> **The oldest church?** _Art, buildings and objects._ Peppard's book calls the house "the world's oldest extant Christian church" and "the only extant church building from before the age of Constantine". Extant means still there to be seen. Edessa's building, on record earlier, is gone. In 2024 the archaeologist David Pettegrew argued that the house was built earlier, in the late second or early third century, and was never "wholly, instantly, and permanently converted to a church". It was "a Christian house that retained a domestic aspect even as it was adapted for religious activity".
 
 ### The synagogue down the street
 
@@ -698,7 +698,7 @@ Its prayer room was enlarged to about 14 metres by 8, with benches along the wal
 
 E. R. Goodenough, whose own reading of the paintings was much criticised, wrote that the find "had quite as radical implications for our knowledge of Judaism as the Dead Sea Scrolls".
 
-> **One Gospel out of four.** _Found in our time._ Away from the house, the diggers found a scrap of parchment with a few lines of Greek. Its words are taken from more than one Gospel and woven into a single account. Michael Peppard calls it "the only extant Greek fragment of a Gospel harmony". He says most scholars take it for a piece of the Diatessaron, the one Gospel that Tatian made out of four in the second century (chapter 5). In 1999 three scholars, Parker, Taylor and Goodacre, questioned whether it is Tatian's, and in 2003 another, Jan Joosten, answered them. Either way, someone had brought to Dura a text that told the Gospels as one story.
+> **One Gospel out of four.** _Found in our time._ Away from the house, the diggers found a scrap of parchment with a few lines of Greek. Its words are taken from more than one Gospel and woven into a single account. Michael Peppard calls it "the only extant Greek fragment of a Gospel harmony". He says most scholars take it for a piece of the Diatessaron, the one Gospel that Tatian made out of four in the second century. In 1999 three scholars, Parker, Taylor and Goodacre, questioned whether it is Tatian's, and in 2003 another, Jan Joosten, answered them. Either way, someone had brought to Dura a text that told the Gospels as one story.
 
 ### Sand in the roofs
 
