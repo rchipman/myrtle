@@ -1,4 +1,64 @@
-# Beyond: candidates for medallions, deep dives, events and scenes
+# Beyond: a museum of what happened next
+
+## The crux
+
+The big questions of belief come up again and again. Each room shows who asked
+them in its time, how they answered, and what that did to the church. In Rob's
+words (2026-12-31): "this is what humans did with that thing". "This is where
+we are and how we got here". It is told as history, with no verdict.
+
+"That thing" is the Bible. The way in to Beyond carries the line as he said it,
+set so a new reader knows what the thing is.
+
+## The rules for every room
+
+- **True and sourced means it goes in.** Nothing is left out because it is
+  uncomfortable, for the church or anyone else, and the good is told as fully as
+  the bad. What the sources don't settle is said to be unsettled.
+- **Cruelty is told plainly**, with who, when and how many where known. No gore
+  and no pictures of suffering. A short warning comes first, as a hard Bible
+  chapter has.
+- **Facts, how sure we are, and sources.** Where people disagree, each side is
+  shown, and no side is named the winner.
+- **Tied back** to Scripture, the key ideas and the Paths: a verse the people in
+  the room lived by, with the proof that they did.
+- **A room is an era, and a museum.** There are things to see, hear, tap and
+  move, never one long page of text.
+- **Each exhibit says its point in a minute**, by itself and in any order. Under
+  that it opens layer by layer, as deep as the sources go. A reader can stop
+  anywhere and find their place again.
+- **Numbers are charted whatever they say**, with how we got them, how rough they
+  are, and a way to tell us they are wrong. A historian's guess is a range with
+  their name on it.
+- **Written for** late high school to early college.
+- **Pictures and recordings** are openly licensed and historical first. Nothing
+  is generated or bought without Rob. A work in copyright is told about, never
+  copied.
+
+Running through every room: daily life and what belief cost people, and when
+Christians did the persecuting; art, buildings, objects and music; what people
+watched and read for pleasure; and a modern take on the time, plainly marked as
+made up.
+
+## The rooms
+
+| Room | Years | Status |
+| --- | --- | --- |
+| Ancient Israel | to 586 BC | a deck today |
+| The Second Temple | 538 BC to AD 70 | a deck today |
+| Greek and the New Testament | c. 280 BC to AD 200 | a deck today |
+| **What happens after Acts?** | about 60 to 313 | the first room; its story is being written |
+| The Roman world | beside the eras | later |
+| The Middle Ages | 313 to about 1450 | later |
+| Print and the Reformation | from about 1450 | later |
+| The modern world | to now | later |
+| Other faiths, and science | last | later, each checked by someone who knows it |
+
+Each era gets a true story first, and its room is built from it
+(docs/plans/beyond-after-acts-story.md is the first). The first room is looked at
+by Rob before anything else is built on its layout.
+
+## Candidates for medallions, deep dives, events and scenes
 
 Beyond holds the key ideas that aren't about one book of the Bible, filed by
 era (content/beyond/). The first path to use it is How We Got the Bible.

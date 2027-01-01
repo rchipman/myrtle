@@ -9,6 +9,12 @@ The status of this doc is an outline for Rob, not locked.
 
 **Where it lives: Beyond.** Rob, 2026-12-09: "Could be part of the beyond content". So it sits beside How We Got the Bible and the books outside the 66, and it is shaped in the Beyond planning session (after the non-Beyond MVP). The URLs below become /beyond/debates and /beyond/debates/[id].
 
+**Rooms show the views themselves (2026-12-31).** Beyond is now planned as museum
+rooms, one per era (docs/plans/beyond.md). Where people of an era disagreed, or
+scholars of it still do, the room shows each side where the question comes up, by
+the same rules as below. Whether these ten debates keep pages of their own is
+still open.
+
 ## What it is
 
 - **An overview page, /debates.** It is the front door for every debate, grouped by kind (below). Each debate gets a row with its question, its passages and a one-line "what's at stake".
