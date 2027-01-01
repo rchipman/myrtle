@@ -528,6 +528,10 @@ Paul's rented house as a room to look around in (`src/lib/beyond/rented-house.ts
 
 **1.63** (Scripture says; Historical consensus) The end of the day: Paul quotes Isaiah 6:9-10, and says salvation has been sent to the Gentiles. Earlier he says he wears his chain "because of the hope of Israel". Tacitus, who "was well into writing" the Annals "by AD 116", some fifty years on, has the Roman word for it (1.27). Sources: `bsb` (Acts 28:20, 28:25-28; Isaiah 6:9-10); `wikipedia-annals`.
 
+**1.64** (Historical consensus) Noise. Seneca: "I have lodgings right over a bathing establishment." He hears men working out, a masseur, singing in the bath, and "the cake-seller with his varied cries, the sausageman, the confectioner". The letter does not name the town, so the page does not say it was Rome. Source: `seneca-letter-56`.
+
+**1.65** (Historical consensus; who carried water is our inference) Water. Frontinus, who ran Rome's water under Nerva, counts the public's share as including "five hundred and ninety-one water-basins". Private supply was listed apart and was a grant, so most people probably carried theirs from a basin. He wrote about AD 97 to 98, some forty years after Paul came. Source: `frontinus-aqueducts-2`.
+
 ## Where each paragraph comes from
 
 Chapter one of `beyond-after-acts-story.md`, in order: how each paragraph opens, and the
@@ -1997,6 +2001,13 @@ fetched beside it).
 - `seneca-letter-5`: Seneca, Moral Letters to Lucilius 5, tr. R. M. Gummere
   (Loeb, 1917). <https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5>.
   Primary. PD.
+- `seneca-letter-56`: Seneca, Moral Letters to Lucilius 56, tr. R. M. Gummere
+  (Loeb, 1917). <https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_56>.
+  Primary. PD.
+- `frontinus-aqueducts-2`: Frontinus, The Aqueducts of Rome, book 2, tr. C. E.
+  Bennett (Loeb, 1925).
+  <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Frontinus/De_Aquis/Bennett/2*.html>.
+  Primary. PD in the US.
 - `josephus-antiquities-whiston`: Josephus, Antiquities of the Jews, tr. W.
   Whiston (1737). Project Gutenberg,
   <https://www.gutenberg.org/files/2848/2848-h/2848-h.htm>. Primary. PD.

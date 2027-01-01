@@ -92,6 +92,22 @@ const SOURCES = {
     accessed,
     type: "primary",
   },
+  senecaNoise: {
+    id: "seneca-ep-56",
+    title: "Moral Letters to Lucilius, letter 56",
+    author: "Seneca, translated by R. M. Gummere",
+    url: "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_56",
+    accessed,
+    type: "primary",
+  },
+  water: {
+    id: "frontinus-aq-2",
+    title: "The Aqueducts of Rome, book 2",
+    author: "Frontinus, translated by C. E. Bennett",
+    url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Frontinus/De_Aquis/Bennett/2*.html",
+    accessed,
+    type: "primary",
+  },
   senecaDates: {
     id: "sep-seneca",
     title: "Seneca",
@@ -261,6 +277,13 @@ export const EXHIBITS: Exhibit[] = [
         ],
       },
       {
+        title: "What did a day there sound like?",
+        text: [
+          "Seneca, a writer who lived in Rome while Paul was there, once rented rooms over a public bath. He doesn’t say in which town. He could hear men grunting as they lifted weights, the slap of a masseur’s hand, somebody singing in the water, and in between “the cake-seller with his varied cries, the sausageman, the confectioner”.",
+          "Water was part of the day too. Few homes were likely to have their own, so most people probably carried it in from a basin in the street. About forty years after Paul, the man in charge of Rome’s water counted 591 of them.",
+        ],
+      },
+      {
         title: "Was Rufus’s mother at the cross?",
         text: [
           "Maybe her family was. Mark’s Gospel says the man made to carry the cross of Jesus was Simon of Cyrene, a city in North Africa, “the father of Alexander and Rufus” (Mark 15:21). Mark names the sons as if his readers knew them.",
@@ -280,9 +303,11 @@ export const EXHIBITS: Exhibit[] = [
       SOURCES.lightfoot,
       SOURCES.tacitus,
       SOURCES.juvenal,
+      SOURCES.senecaNoise,
+      SOURCES.water,
       SOURCES.ostia,
     ],
-    notes: "1.02, 1.06, 1.08, 1.10 to 1.14, 1.57 to 1.61",
+    notes: "1.02, 1.06, 1.08, 1.10 to 1.14, 1.57 to 1.61, 1.64, 1.65",
   },
   {
     id: "question",
