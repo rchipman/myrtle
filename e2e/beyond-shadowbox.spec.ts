@@ -60,6 +60,40 @@ test("a press that wobbles a little is still a tap", async ({ page }) => {
   await expect(opened(page)).toContainText("A soldier on the other end");
 });
 
+test("a press let go outside the room doesn't leave it dragging", async ({
+  page,
+}) => {
+  await stage(page).scrollIntoViewIfNeeded();
+  const box = (await stage(page).boundingBox())!;
+  const x = box.x + box.width / 2;
+  await page.mouse.move(x, box.y + 3);
+  await page.mouse.down();
+  await page.mouse.move(x, box.y - 20);
+  await page.mouse.up();
+  await page.mouse.move(x - 150, box.y + 40, { steps: 6 });
+  expect(await at(page)).toBe(0);
+});
+
+test("a name's card shows above the open sheet", async ({ page }) => {
+  await thing(page, "The soldier and the chain").click();
+  const name = opened(page).locator("button[popovertarget]").first();
+  await name.scrollIntoViewIfNeeded();
+  await name.hover();
+  const card = opened(page).locator(".then-now-pop");
+  await expect(card).toBeVisible();
+  // On top of the sheet, not behind it.
+  expect(
+    await card.evaluate((el) => {
+      const r = el.getBoundingClientRect();
+      const top = document.elementFromPoint(
+        r.left + r.width / 2,
+        r.top + r.height / 2,
+      );
+      return el.contains(top);
+    }),
+  ).toBe(true);
+});
+
 test("Tab reaches each thing and turns the room to it", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await stage(page).focus();

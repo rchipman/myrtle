@@ -133,6 +133,8 @@ export function Shadowbox({
     };
     const seen = new ResizeObserver(measure);
     seen.observe(el);
+    // And the layers: reduced motion gives all three one width.
+    for (const l of layers.current) seen.observe(l);
     return () => {
       seen.disconnect();
       cancelAnimationFrame(frame.current);
@@ -158,6 +160,11 @@ export function Shadowbox({
     const p = press.current;
     const spare = room.current.spare[1];
     if (!p || p.id !== e.pointerId || spare <= 0) return;
+    // The button was let go outside the room, which never heard of it.
+    if (e.pointerType === "mouse" && !(e.buttons & 1)) {
+      press.current = null;
+      return;
+    }
     if (!p.dragging) {
       if (Math.abs(e.clientX - p.x) < SLOP) return;
       p.dragging = true;

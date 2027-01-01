@@ -24,7 +24,8 @@ const HIDE_AFTER = 150;
  * pointer: shown while the chip is hovered or keyboard-focused, and kept open
  * while the pointer is on the card itself, so its links and buttons can be
  * pressed. Portaled to <body>, so no parent's overflow, transform or stacking
- * can clip it, and placed in JS: below the chip, above it if there is more
+ * can clip it (to the sheet, for a chip in an open <dialog>: nothing outside a
+ * modal one shows above it), and placed in JS: below the chip, above it if there is more
  * room there, and kept inside the screen at the sides. Pressing the chip opens
  * the full card as a sheet (its popover, `popId`), and this one steps aside.
  */
@@ -37,6 +38,7 @@ export function ChipHoverCard({
   children: ReactNode;
 }) {
   const [isOpen, setOpen] = useState(false);
+  const [host, setHost] = useState<Element | null>(null);
   const open = useRef(false);
   useEffect(() => {
     open.current = isOpen;
@@ -51,6 +53,7 @@ export function ChipHoverCard({
     cancel();
     const sheet = document.getElementById(popId);
     if (sheet?.matches(":popover-open")) return;
+    setHost(chip.current?.closest("dialog[open]") ?? null);
     setOpen(true);
   }, [popId]);
   const close = useCallback(() => {
@@ -172,7 +175,7 @@ export function ChipHoverCard({
     >
       {children}
     </span>,
-    document.body,
+    host ?? document.body,
   );
 }
 
