@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to eleven of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the burning of the books and Galerius's last illness; not settled.
+summary: Draft of all twelve chapters of the Beyond story after Acts, from Paul's arrival in Rome to the letter of Constantine and Licinius in 313; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first eleven of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of all twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -546,7 +546,7 @@ He was no neutral witness. By then, about 211, he followed the Montanists, who c
 
 > **Seed.** _How the faith spread._ Kill us and we multiply, Tertullian told the governors: "the blood of Christians is seed". He reports the other side's cry too. If the river Tiber floods or the Nile fails, "the cry is, Away with the Christians to the lion!" And he boasts: "We are but of yesterday, and we have filled every place among you". A modern historian's rough reckoning is far smaller: just over 200,000 Christians in the year 200, in an empire of about 60 million. He stresses that his figures are guesses.
 
-At about the same time, a father was arrested in Alexandria in Egypt. His son, not quite seventeen, wanted to go and die beside him. His mother stopped him: she "hid all his clothing". The boy's name was Origen.
+At about the same time, a father was arrested in Alexandria in Egypt. His son, not quite seventeen, wanted to go and die beside him. His mother begged him not to. The boy's name was Origen.
 
 ## The scholar and the critic
 
@@ -628,9 +628,9 @@ He closed his eight books: "now it remains for the readers of his discourse and 
 
 _The next paragraph tells of an old man tortured. It is told because he may have died of it._
 
-In 250 the emperor Decius moved against the Christians, and Origen, past sixty, was put in prison. Eusebius lists "torments under the iron collar and in the dungeon", and "many days with his feet stretched four spaces in the stocks", a wooden frame that locked the feet. The judge, he says, tried hard "not to end his life". He outlived Decius and died at Tyre in 253 or 254, "probably", one historian writes, from what had been done to him.
+In 250 the emperor Decius ordered people everywhere to sacrifice to the gods. Origen, past sixty, was put in prison. Eusebius lists "torments under the iron collar and in the dungeon", and "many days with his feet stretched four spaces in the stocks", a wooden frame that locked the feet. The judge, he says, tried hard "not to end his life". He outlived Decius and died at Tyre in 253 or 254, "probably", one historian writes, from what had been done to him.
 
-Origen's world was Greek cities and books. Far to the east, a chronicle of the city of Edessa records a flood about 201. Among the losses it lists "the temple of the church of the Christians".
+Origen's world was Greek cities and books. Far to the east, a chronicle of the city of Edessa records a flood about 201, in the reign of a king named Abgar.
 
 ## Painted walls on the frontier
 
@@ -790,7 +790,7 @@ The bishop of Rome, Xistus, was killed in a cemetery on 6 August "and with him f
 
 Cyprian's friends with houses to offer "repeatedly urged his withdrawal". This time he stayed. He was arrested at his own gardens, tried on the morning of 14 September, and beheaded that day. Some who favoured him climbed trees to keep him in sight. He had ordered that the executioner be paid: "twenty-five gold pieces". By the Catholic Encyclopedia's account he was the first bishop of Carthage to die for the faith.
 
-Valerian was captured in war by the Persian king Shapur, the king who had taken Dura. His son Gallienus wrote to Dionysius and other bishops telling them they could go back to their work, and gave the cemeteries back. Eusebius copied the letter. After it came about forty years in which the churches were mostly left alone.
+Valerian was captured in war by the Persian king Shapur, the king who had taken Dura. His son Gallienus stopped the persecution. Then came about forty years in which the churches were mostly left alone.
 
 ## Forty quiet years
 
@@ -838,7 +838,7 @@ In 284 the army made Diocletian emperor. His parents had been slaves. He shared 
 
 For most of his reign a Christian could rise there. Eusebius says Christians were made governors of provinces and excused "from anxiety in regard to sacrificing". In the palaces, he says, the emperors let "the members of their households, wives and children and servants" speak openly about their faith. He names two trusted palace servants, Dorotheus and Gorgonius.
 
-Lactantius, a teacher of rhetoric at Nicomedia, gives a view from the kitchen of Galerius's mother. She sacrificed almost daily and fed her servants on the meat. The Christians in her household would not eat it. While she feasted, he says, "they continued in fasting and prayer", and she hated them for it. He also says Diocletian's wife Prisca and daughter Valeria were later forced to sacrifice. He does not say whether they were Christians.
+Lactantius, a teacher of rhetoric at Nicomedia, gives a view from the kitchen of Galerius's mother. She sacrificed almost daily and fed her servants on the meat. The Christians in her household would not eat it. While she feasted, he says, "they continued in fasting and prayer", and she hated them for it.
 
 Another Dorotheus was a priest at Antioch. He was a eunuch from birth, and he had studied Hebrew until "he read the Hebrew Scriptures with facility". The emperor put him in charge of "the purple dye-works at Tyre". Eusebius had sat and listened to him preach.
 
@@ -892,7 +892,7 @@ One man pulled the notice down and cut it up, saying with scorn, "These are the 
 
 Then the palace caught fire, twice in fifteen days. Lactantius says Galerius had the fires set so that Christians would be blamed. Eusebius says a fire broke out, "I know not how", and that Christians were falsely suspected. Lactantius says palace staff were tortured to make them confess to a plot.
 
-Eusebius names a servant "called Peter" who was ordered to sacrifice, refused, and died under torture. Dorotheus and Gorgonius, the trusted servants of the quiet years, were killed "with many others of the royal household". Anthimus, the city's bishop, was beheaded. Eusebius says whole families died in the city. Diocletian, Lactantius says, made his own wife Prisca and daughter Valeria sacrifice.
+Eusebius names a servant "called Peter" who was ordered to sacrifice, refused, and died under torture. Dorotheus and Gorgonius, the trusted servants of the quiet years, were killed "with many others of the royal household". Anthimus, the city's bishop, was beheaded. Eusebius says whole families died in the city. Diocletian, Lactantius says, made his own wife Prisca and daughter Valeria sacrifice. He does not say whether they were Christians.
 
 More orders followed. There had been risings in Syria and Melitene, Eusebius says, and the clergy were to be jailed. Then those who sacrificed could go free, and the rest were to be "by every artifice" compelled. In the second year an order reached Palestine "that all the people should sacrifice at once in the different cities".
 
@@ -963,3 +963,85 @@ On 1 May 305 Diocletian stepped down, and Maximian with him. Maximian's son Maxe
 > **How many died?** _Numbers._ Nobody kept a count. Eusebius lists the dead of Palestine over the whole persecution, and Edward Gibbon, adding them up in the eighteenth century, found "no more than ninety-two Christians". He took Palestine as a sixteenth of the east and multiplied, which gave about fifteen hundred there. Adding the west, he reached "somewhat less than two thousand persons" for the entire empire. But Eusebius says that in southern Egypt a hundred might die in a day. And Gibbon counts only people sentenced by a court, which would leave out deaths in prison and the Phrygian town. Neither number can be checked.
 
 After the eighth year, Eusebius says, the pressure eased. Galerius was sick. Lactantius, who thought it a judgment, says no doctor could cure it. From his bed he dictated one more edict about the Christians.
+
+## Two emperors at Milan
+
+_This chapter tells of prisons opening, then of new pressure in the east in which three church leaders named here are put to death, of a famine, and of the winners' killings afterwards, two children and two women among them. None of it is described. It is told because the edict of 311 did not hold, and ordinary Christians were let out, hunted again, and let out again in little more than two years._
+
+### One more edict
+
+The edict went up at Nicomedia on 30 April 311. The aim, it said, had been to bring everyone back to "the ancient laws and public discipline of the Romans", but "great numbers still persist in their opinions". They "neither pay reverence and due adoration to the gods, nor yet worship their own God". So the emperor would "permit them again to be Christians" and meet again, provided they kept good order. In return they were "to pray to their God for our welfare".
+
+Galerius died within days. Lactantius, who copied the edict into his book, was writing for a friend named Donatus who had been inside. "Then the prison-gates having been thrown open, you, my best beloved Donatus, together with the other confessors for the faith, were set at liberty from a jail, which had been your residence for six years."
+
+Farther east the edict was never posted. Maximinus, who ruled there and now seized Galerius's lands in Asia as well, passed it on by word of mouth, and his prefect wrote to the governors that a Christian found at worship was to be left alone. Governors let out the people they had sent to the mines. Eusebius of Caesarea describes the roads: "Great crowds of men pursued their journey along the highways and through the market-places, praising God with hymns and psalms".
+
+Churches filled, and among those who came were people who had given way under pressure. Eusebius says they "strove eagerly for healing, beseeching and imploring the strong to stretch out to them a saving hand".
+
+### Not quite six months
+
+Maximinus, Eusebius writes, "did not permit matters to go on in this way quite six months". First the Christians were kept from meeting in the cemeteries. Then a delegation from Antioch asked "that he would by no means permit any of the Christians to dwell in their country", and other cities sent the same request. Both Christian writers who report this say the emperor arranged the requests himself.
+
+Maximinus told it differently in a later letter. The citizens of Nicomedia had come to him carrying images of their gods. He had told his judges to persuade and not to punish, he said, and he saw that not everyone wanted the Christians gone. He granted the request all the same.
+
+> **The pillar at Tyre.** _An object._ The cities' requests and the emperor's answers were "engraved and set up on brazen pillars in the midst of the cities". Eusebius copied one answer, "taken from the pillar in Tyre", into his history. It says the care of the gods is the reason "the earth does not refuse the seed sown in it". Christians who come back to the gods may rejoice. But "if they still persist in their execrable vanity", it says, "let them, as you have desired, be driven far away from your city and territory". Then it tells the city to name its reward, to "ask whatever great gift ye may desire".
+
+The policy reached into classrooms. A book called the Acts of Pilate, which Eusebius calls forged and "full of every kind of blasphemy against Christ", was sent out with orders "that the schoolmasters should give them to their scholars, instead of their customary lessons, to be studied and learned by heart". What it said is told here only by a man who hated it.
+
+Each city was given priests of the gods, and arrests began again. Prisoners were led to Alexandria. Antony, the hermit of the quiet years, left his cell and followed. He longed to die a martyr, the Life of him says, but would not give himself up. So he looked after the prisoners and urged them on in court, until the judge ordered that no monk appear there or stay in the city. Antony "washed his garment, and stood all next day on a raised place before them". Nobody arrested him.
+
+Others were not passed over. Peter of Alexandria, the bishop who had set the terms for those who gave way, was seized and put to death, Eusebius says, with no reason given. At Emesa the bishop Silvanus, "a very old man, who had filled his office full forty years", was put to death with two others. Lucian, a presbyter of Antioch, was put to death at Nicomedia. Lactantius says Maximinus forbade killing and had people maimed instead.
+
+Then the winter rains failed, and hunger and sickness came together. One measure of wheat, Eusebius says, sold for "twenty-five hundred Attic drachms". Others gave food, he grants, until they feared for themselves. The Christians went on: "Every day some continued caring for and burying the dead", while others gathered the starving and "gave bread to them all". He tells this as his answer to the pillar at Tyre.
+
+### The bridge
+
+In the west two emperors were at war. Constantine marched on Rome, which Maxentius held. Maxentius was no persecutor: he had already given the Christians he ruled their freedom. On 28 October 312 the armies fought at the Milvian bridge, Maxentius was driven into the Tiber and died there, and Constantine entered Rome. On what happened before the fighting, the sources part.
+
+Lactantius wrote within a year or two. He has a dream and nothing else: "Constantine was directed in a dream to cause the heavenly sign to be delineated on the shields of his soldiers". The sign he describes is the letter X with a line through it bent round at the top, "being the cipher of Christ".
+
+Eusebius tells it twice. In his Church History, written about as early, Constantine prays to "the God of heaven, and his Word, and Jesus Christ himself" and marches. There is no dream and nothing in the sky.
+
+The famous version comes only in the Life that Eusebius wrote some twenty-five years after the battle. There, "about noon, when the day was already beginning to decline, he saw with his own eyes the trophy of a cross of light in the heavens, above the sun, and bearing the inscription, Conquer by this." Christ then came in a dream.
+
+The whole army saw it, the Life says. It does not say where, and the war in Italy has not yet begun in its telling. Eusebius says he had it from the emperor himself, who "confirmed his statement by an oath".
+
+The oldest account of the campaign that survives is not Christian. In 313 a speaker praised Constantine to his face at Trier. In the words of Alan Ross, who has studied the speech, he "showed little interest in questions of religion", and the speech "does not mention Christianity, and talks only in vague terms about divinities". The soothsayers had foretold disaster, the speaker said, and one particular god had urged Constantine on.
+
+> **What did Constantine see?** _What historians say._ Historians have not settled it. Raymond Van Dam argued in 2011 that the story in the Life is a memory reshaped over years of telling. As his reviewer Brian Croke sums him up, the conversion "needs to be divorced completely from his victory at the Milvian bridge". Croke himself answers that "too many doubts remain to proclaim it convincing": within a year or two Lactantius and Eusebius were already crediting the victory to the Christian God. David Potter, as another reviewer reports him, finds in the court speeches no official story of a conversion, only a "close connection with a god who brought him victory". Lactantius's dream is still the one account of a sign written at the time.
+
+> **The arch.** _An object._ The senate put up an arch in Rome for the victory, finished in 315 or 316, and it stands there still. Its inscription says Constantine won INSTINCTV DIVINITATIS, which one translation gives as "with divine inspiration". It names no god. The art historian Allen Farber notes "the absence of direct references to Christianity" on it. The words could point to the vision, he writes, or to the sun god, whom Constantine's coins still called his companion in 313 or 314.
+
+### A letter posted at Nicomedia
+
+After the bridge Constantine and Licinius, a fellow emperor, sent Maximinus a decree in favour of the Christians, and he told his governors to go gently. Eusebius says no Christian trusted it enough to meet in public. At the start of winter Constantine went to Milan. Licinius came there to marry Constantine's sister Constantia, and the two agreed what to do about religion. Maximinus heard of the wedding and marched west through the snow.
+
+Maximinus vowed to Jupiter "that if he obtained victory he would extinguish and utterly efface the name of the Christians". So says Lactantius, his enemy, who adds that Licinius's soldiers took off their helmets and repeated a prayer their emperor had been given in a dream: "Supreme God, we beseech You; Holy God, we beseech You". The prayer has no Christ in it. On 30 April 313, two years to the day after Galerius's edict, the smaller army won.
+
+Maximinus fled in a slave's clothes. Before he died at Tarsus he put out an edict of his own: Christians might build "Lord's houses", and their houses and lands "should be restored to their original possessors, the Christians". In the cities his portraits were smeared with black paint.
+
+Licinius had Maximinus's officials put to death, and his son of eight and daughter of seven. Pagan priests at Antioch were tortured and killed. Later Prisca and Valeria, the wife and daughter Diocletian had made to sacrifice, were caught and put to death too. Eusebius and Lactantius call all of it God's judgment.
+
+Licinius entered Nicomedia, and on 13 June 313 he had a letter to the governor published there. It is the text later called the Edict of Milan. "When we, Constantine and Licinius, emperors, had an interview at Milan", it says, they judged "that the Christians and all others should have liberty to follow that mode of religion which to each of them appeared best".
+
+It gives two reasons. One is heaven's favour: "so that that God, who is seated in heaven, might be benign and propitious to us". The other is peace. It suits "the tranquillity of our times that each individual be allowed, according to his own choice, to worship the Divinity".
+
+The rest of the letter is about property. Meeting places were to be handed back "without money demanded or price claimed", whoever held them now, and a buyer who lost by it could apply to a judge for compensation. The order covered what "belonged not to individuals, but to their society in general, that is, to their churches". Lactantius counted the time since the church was overthrown: "ten years and about four months".
+
+> **An edict that is a letter.** _What historians say._ No edict issued at Milan survives. What survives is a letter, in two copies: Lactantius's Latin, posted at Nicomedia, and a Greek version in Eusebius that has "When I, Constantine Augustus, and I, Licinius Augustus, came under favorable auspices to Milan". For that reason historians have long called it the so-called Edict of Milan. Noel Lenski has argued the other way, a reviewer reports, that both men copied a real edict now lost. The words about God are loose in both copies; Eusebius's has "whatever heavenly divinity exists". A Catholic scholar of 1908 thought the looseness was meant, "for it does not exclude a heathen interpretation".
+
+### What favour brought
+
+Constantine, meanwhile, was writing to Africa. One letter told the governor, Anulinus, to give back all that had belonged to the Catholic Church, "whether gardens or buildings or whatever they may be". One told Caecilian, the bishop of Carthage, that the treasury would pay him "three thousand folles" for his clergy's expenses. A third excused clergy from all public duties, on the ground that "when they show greatest reverence to the Deity, the greatest benefits accrue to the state".
+
+Money and exemptions have to be given to someone. The letters said who: the Catholic Church, and the clergy "over which Cæcilianus presides". Caecilian was told to report "men of unsettled mind" to the emperor's officials. In Carthage that was a fighting matter.
+
+The quarrel was older than the favour. The fullest account is by the bishop Optatus, and it is one side's. Two grudges met, he says. A wealthy woman, Lucilla, had been rebuked by Caecilian for kissing a martyr's bone before communion. And some elders had been trusted with the church's gold and silver. When Caecilian was elected a list of it came out, they could not give it back, and they broke with him.
+
+The other party, later called Donatists, made a different charge: the bishop who ordained Caecilian was a Betrayer, one who had handed over Scriptures. A governor's court later cleared him, Caecilian's side reports. They made Majorinus, a man from Lucilla's household, bishop against Caecilian. On 15 April 313 Anulinus reported that he had told Caecilian's clergy of their exemption. "After a few days", a crowd brought him "a sealed packet wrapped in leather". It held charges against Caecilian.
+
+Caecilian's opponents also petitioned the emperor: "we beseech thee that thy piety may command that we be granted judges from Gaul". Constantine sent the case to the bishop of Rome, with three bishops from Gaul beside him. Nineteen bishops sat in a house on the Lateran on 2 October 313 and cleared Caecilian. The losers appealed to the emperor again.
+
+Within a year or so the churches had an emperor's money, an emperor's exemptions, and an emperor choosing the judges between two bishops. Sixty years later Optatus heard the party that lost ask, "What have Christians to do with kings, or Bishops with the palace?" Optatus, on the winning side, replied that they had gone to the palace first.
+
+Eusebius opened the last book of his history with a psalm: "Sing unto the Lord a new song, for he has done marvelous things." He watched church buildings rise to what he calls an immense height, and saw letters from the emperor arrive with gifts of money. At Carthage two bishops claimed one chair. What the churches would do with an emperor's friendship, and what it would do with them, nobody yet knew.

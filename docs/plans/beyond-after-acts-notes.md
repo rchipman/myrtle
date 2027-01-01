@@ -1,15 +1,14 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to eleven in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; all twelve chapters in full; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to eleven
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. All twelve chapters
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapter twelve has backbone notes only.
 
 ## How to read the notes
 
@@ -908,8 +907,8 @@ _The critic_
 _The stocks_
 
 - The next paragraph tells of an old man tortured. ...: 7.08
-- In 250 the emperor Decius moved against the Christians, ...: 7.08, 7.14
-- Origen's world was Greek cities and books. Far to ...: 7.34
+- In 250 the emperor Decius ordered people everywhere to ...: 7.08, 7.14, 9.10
+- Origen's world was Greek cities and books. Far to ...: 7.34, 8.01
 
 ### Chapter 8: Painted walls on the frontier
 
@@ -1129,6 +1128,59 @@ _East and west_
 - On 1 May 305 Diocletian stepped down, and Maximian ...: 11.21, 11.25
 - How many died? Numbers. Nobody kept a count. Eusebius ...: 11.07
 - After the eighth year, Eusebius says, the pressure eased. ...: 11.24, 12.01
+
+### Chapter 12: Two emperors at Milan
+
+- This chapter tells of prisons opening, then of new ...: 12.07, 12.14, 12.15, 12.33
+
+_One more edict_
+
+- The edict went up at Nicomedia on 30 April ...: 12.01
+- Galerius died within days. Lactantius, who copied the edict ...: 12.07
+- Farther east the edict was never posted. Maximinus, who ...: 12.08, 12.09, 12.10
+- Churches filled, and among those who came were people ...: 12.08
+
+_Not quite six months_
+
+- Maximinus, Eusebius writes, did not permit matters to go ...: 12.10
+- Maximinus told it differently in a later letter. The ...: 12.10
+- The pillar at Tyre. An object. The cities' requests ...: 12.11
+- The policy reached into classrooms. A book called the ...: 12.12
+- Each city was given priests of the gods, and ...: 12.10, 12.13
+- Others were not passed over. Peter of Alexandria, the ...: 12.14
+- Then the winter rains failed, and hunger and sickness ...: 12.11, 12.15
+
+_The bridge_
+
+- In the west two emperors were at war. Constantine ...: 12.02, 12.28
+- Lactantius wrote within a year or two. He has ...: 12.02, 12.19
+- Eusebius tells it twice. In his Church History, written ...: 12.16, 12.19
+- The famous version comes only in the Life that ...: 12.03, 12.19
+- The whole army saw it, the Life says. It ...: 12.03
+- The oldest account of the campaign that survives is ...: 12.17
+- What did Constantine see? What historians say. Historians have ...: 12.19
+- The arch. An object. The senate put up an ...: 12.18
+
+_A letter posted at Nicomedia_
+
+- After the bridge Constantine and Licinius, a fellow emperor, ...: 12.20, 12.21, 12.34
+- Maximinus vowed to Jupiter that if he obtained victory ...: 12.01, 12.21
+- Maximinus fled in a slave's clothes. Before he died ...: 12.21, 12.22, 12.32
+- Licinius had Maximinus's officials put to death, and his ...: 12.33
+- Licinius entered Nicomedia, and on 13 June 313 he ...: 12.04
+- It gives two reasons. One is heaven's favour: so ...: 12.04
+- The rest of the letter is about property. Meeting ...: 12.23
+- An edict that is a letter. What historians say. ...: 12.04, 12.05, 12.24
+
+_What favour brought_
+
+- Constantine, meanwhile, was writing to Africa. One letter told ...: 12.25, 12.26, 12.27
+- Money and exemptions have to be given to someone. ...: 12.25, 12.26, 12.27
+- The quarrel was older than the favour. The fullest ...: 12.28
+- The other party, later called Donatists, made a different ...: 12.27, 12.28
+- Caecilian's opponents also petitioned the emperor: we beseech thee ...: 12.29
+- Within a year or so the churches had an ...: 12.29, 12.30
+- Eusebius opened the last book of his history with ...: 12.06, 12.28, 12.31
 
 ## Chapters two to twelve: notes
 
@@ -1742,17 +1794,72 @@ _East and west_
 
 ### Chapter 12
 
-**12.01** (Historical consensus) Galerius's edict, as Lactantius copies it: the Christians "neither pay reverence and due adoration to the gods, nor yet worship their own God", therefore "we, from our wonted clemency in bestowing pardon on all, have judged it fit to extend our indulgence to those men, and to permit them again to be Christians". They are "to pray to their God for our welfare". It "was promulgated at Nicomedia on the day preceding the kalends of May" (30 April; the year 311 was not found stated in a source opened here). Source: `lactantius-deaths` (34-35).
+**12.01** (Historical consensus) Galerius's edict, as Lactantius copies it: the Christians "neither pay reverence and due adoration to the gods, nor yet worship their own God", therefore "we, from our wonted clemency in bestowing pardon on all, have judged it fit to extend our indulgence to those men, and to permit them again to be Christians, and to establish the places of their religious assemblies; yet so as that they offend not against good order". Its stated aim had been "to reduce all things to a conformity with the ancient laws and public discipline of the Romans"; it stops because "great numbers still persist in their opinions". The edict admits that "many of them were subdued through the fear of danger". They are "to pray to their God for our welfare, and for that of the public, and for their own". It "was promulgated at Nicomedia on the day preceding the kalends of May, in the eighth consulship of Galerius, and the second of Maximin Daia" (30 April). The Catholic Encyclopedia gives the year: "in 311, Galerius". Sources: `lactantius-deaths` (34-35); `cathen-constantine`.
 
-**12.02** (Debated) Lactantius on the battle outside Rome: "Constantine was directed in a dream to cause the heavenly sign to be delineated on the shields of his soldiers", and "he marked on their shields the letter Χ, with a perpendicular line drawn through it and turned round thus at the top". The Catholic Encyclopedia dates the battle 28 October 312. Sources: `lactantius-deaths` (44); `cathen-constantine`.
+**12.02** (Debated) Lactantius on the battle outside Rome: "Constantine was directed in a dream to cause the heavenly sign to be delineated on the shields of his soldiers", and "he marked on their shields the letter Χ, with a perpendicular line drawn through it and turned round thus at the top", "being the cipher of Christ". Maxentius's troops were "opposite to the Milvian bridge"; the crowd in Rome's circus had shouted "Constantine cannot be overcome!"; the Sibylline books were read as saying "On the same day the enemy of the Romans should perish". Maxentius "was driven headlong into the Tiber" (he died there; no more is said in the story). Lactantius is a Christian telling how persecutors came to bad ends, and a partisan of Constantine. Lactantius puts Maxentius's anniversary, the day of the battle in his telling, on "the sixth of the kalends of November", which is 27 October; the story follows the Catholic Encyclopedia and Croke, who have the 28th. The Catholic Encyclopedia dates the battle "(28 October, 312)" and says of the army "though the majority of them were pagans". Sources: `lactantius-deaths` (44); `cathen-constantine`.
 
-**12.03** (Debated) Eusebius, years later, gives another account which he says the emperor told him on oath: "about noon, when the day was already beginning to decline, he saw with his own eyes the trophy of a cross of light in the heavens, above the sun, and bearing the inscription, Conquer by this." A dream follows. The two accounts differ on what was seen, when, and by whom. Source: `eusebius-vc-1` (Life of Constantine 1.28-29).
+**12.03** (Debated) Eusebius, in the Life of Constantine written after the emperor's death, gives another account which he says the emperor told him on oath: "about noon, when the day was already beginning to decline, he saw with his own eyes the trophy of a cross of light in the heavens, above the sun, and bearing the inscription, Conquer by this." Eusebius: "the victorious emperor himself long afterwards declared it to the writer of this history" and "confirmed his statement by an oath". A dream follows in which Christ "commanded him to make a likeness of that sign". The standard made afterwards was "A long spear, overlaid with gold" with "the letter P being intersected by X in its centre"; Eusebius says "this representation I myself have had an opportunity of seeing". The army shared it: "his whole army also, which followed him on this expedition, and witnessed the miracle". Eusebius does not say which expedition or where; in the Life's order the vision is told before the campaign in Italy (1.37 on), not on the eve of the battle. The two accounts differ on what was seen, when, and by whom. Source: `eusebius-vc-1` (Life of Constantine 1.28-31).
 
-**12.04** (Historical consensus) The text usually called the Edict of Milan survives as a letter Licinius posted at Nicomedia "on the ides of June": "When we, Constantine and Licinius, emperors, had an interview at Milan", "it was proper that the Christians and all others should have liberty to follow that mode of religion which to each of them appeared best". Source: `lactantius-deaths` (48).
+**12.04** (Historical consensus) The text usually called the Edict of Milan survives as a letter Licinius posted at Nicomedia "on the ides of June, while he and Constantine were consuls for the third time" (13 June 313), "directed to the president of the province". Lactantius himself calls it an edict: "he commanded the following edict for the restoration of the Church". It reads: "When we, Constantine and Licinius, emperors, had an interview at Milan", "it was proper that the Christians and all others should have liberty to follow that mode of religion which to each of them appeared best; so that that God, who is seated in heaven, might be benign and propitious to us". A second reason follows: "it befits the well-ordered state and the tranquillity of our times that each individual be allowed, according to his own choice, to worship the Divinity; and we mean not to derogate anything from the honour due to any religion". Also: "the open and free exercise of their respective religions is granted to all others, as well as to the Christians". Source: `lactantius-deaths` (48).
 
-**12.05** (Historical consensus) Eusebius has the same letter in Greek dress: "When I, Constantine Augustus, and I, Licinius Augustus, came under favorable auspices to Milan". Source: `eusebius-he-10` (10.5.4).
+**12.05** (Historical consensus) Eusebius has the same letter in Greek dress: "When I, Constantine Augustus, and I, Licinius Augustus, came under favorable auspices to Milan"; these words are not its opening (two sentences come first, 10.5.2-3, about an earlier order to which "many and various conditions seemed clearly added"), and only Lactantius says where his copy was posted; its reason for freedom of worship is "that whatever heavenly divinity exists may be propitious to us". Source: `eusebius-he-10` (10.5.4).
 
-**12.06** (Historical consensus) Eusebius opens his tenth book with a psalm: "Sing unto the Lord a new song, for he has done marvelous things." Source: `eusebius-he-10` (10.1.3).
+**12.06** (Historical consensus) Eusebius opens his tenth book with a psalm: "Sing unto the Lord a new song, for he has done marvelous things." (Psalm 98:1; he quotes his own Greek Bible, so the wording is the translator's, not the BSB's.) Source: `eusebius-he-10` (10.1.3).
+
+**12.07** (One Christian writer, to a friend who was there) After the edict: "Then the prison-gates having been thrown open, you, my best beloved Donatus, together with the other confessors for the faith, were set at liberty from a jail, which had been your residence for six years." Galerius died "In a few days after", and it was "known at Nicomedia before the end of the month". Eusebius adds to his copy of the edict: "The author of the edict very shortly after this confession was released from his pains and died." Eusebius says he "translated, as well as possible, from the Roman tongue into the Greek". Sources: `lactantius-deaths` (35); `eusebius-he-8` (8.17).
+
+**12.08** (One partisan witness, an eyewitness in the east) Eusebius on the months after the edict in Maximinus's territory. Maximinus did not publish it but gave "verbal commands"; his prefect Sabinus wrote to the governors: "if any Christian be found engaging in the worship of his own people, you should abstain from molesting and endangering him". The governors "released those of them who had been sent to the mines". "one could see in every city congregations gathered and assemblies thronged". Those who had given way "strove eagerly for healing, beseeching and imploring the strong to stretch out to them a saving hand". The freed "returned to their own homes": "Great crowds of men pursued their journey along the highways and through the market-places, praising God with hymns and psalms". Source: `eusebius-he-9` (9.1).
+
+**12.09** (One partisan witness) The mines: at the copper mines of Palestine, before the edict, the confessors had gone "so far as even to build places of worship"; they were then scattered, and "forty, lacking one, were beheaded in one day" by order of Maximinus. Used only for the fact that Christians were held in the mines and kept worship there. Source: `eusebius-martyrs-palestine` (13).
+
+**12.10** (Two partisan witnesses who agree on the petitions, and on who was behind them) Maximinus, whom Lactantius calls Daia, ruled the east; on the news of Galerius's death he came "from the East, to seize the dominions of Galerius" as far as the straits at Chalcedon. Eusebius: "he did not permit matters to go on in this way quite six months"; first he tried to "restrain us, under a pretext, from meeting in the cemeteries"; then an embassy from Antioch asked (and other cities then sent "a similar memorial") "that he would by no means permit any of the Christians to dwell in their country". Eusebius blames Theotecnus, "curator of the city". Lactantius: Daia "secretly procured addresses from different cities, requesting that no Christian church might be built within their walls", and "for each city he created a high priest". Maximinus's own later letter to Sabinus gives his side: "when I went up last year under good auspices to Nicomedia", citizens "came to me with the images of the gods, earnestly entreating that such a people should by no means be permitted to dwell in their country". The same letter, written after the battle at the bridge (9.9.12-13), gives the rest of his defence: he had ordered the judges not to "treat the provincials with severity" but to win them back "by flattery and exhortations"; he saw the request "was not proffered by all", so that each "had the privilege of doing as he pleased"; he then thought it right "to confirm the request". Whether the cities asked of their own will, or were put up to it as both Christian writers say, is not something their sources could show from inside the palace. Sources: `eusebius-he-9` (9.2, 9.4, 9.9.17); `lactantius-deaths` (36).
+
+**12.11** (Historical consensus for the document; Eusebius copies it from the object) The petitions and the emperor's answers were "engraved and set up on brazen pillars in the midst of the cities". Eusebius copies the answer "taken from the pillar in Tyre". It calls Christians "adherents of that execrable vanity", credits the gods' care that "the earth does not refuse the seed sown in it", says that those who "have returned to a right and sound mind" may "rejoice the more", and orders, with a condition: "But if they still persist in their execrable vanity, let them, as you have desired, be driven far away from your city and territory"; the city may "ask whatever great gift ye may desire". Source: `eusebius-he-9` (9.7).
+
+**12.12** (One partisan witness) The school book: "forged Acts of Pilate and our Saviour full of every kind of blasphemy against Christ" were sent round with orders "that the schoolmasters should give them to their scholars, instead of their customary lessons, to be studied and learned by heart". "The children in the schools had daily in their mouths the names of Jesus and Pilate". The text itself is lost; only Eusebius's description of it was read. (This is not the later Christian book of the same name.) Source: `eusebius-he-9` (9.5.1, 9.7.1).
+
+**12.13** (From a life written by an admirer) Antony in the persecution "under Maximinus": when prisoners were brought to Alexandria he left his cell and "ministered to the confessors in the mines and in the prisons". The judge "commanded that no monk should appear in the judgment hall, nor remain at all in the city". Antony "washed his garment, and stood all next day on a raised place before them". His motive, in the Life: "Let us go too, that if called, we may contend"; "he longed to suffer martyrdom, but not being willing to give himself up, he ministered to the confessors"; he was "very zealous in the judgment hall to stir up to readiness those who were summoned". He was not arrested. Chapter 10 introduces him and the Life. The Life ends the episode "when at last the persecution ceased, and the blessed Bishop Peter had borne his testimony", which ties it to Peter's death (12.14). Source: `athanasius-antony` (Life of Antony 46-47).
+
+**12.14** (One partisan witness; Lactantius differs) Deaths in the renewed pressure. Eusebius: Peter, bishop of Alexandria, "being seized for no cause and quite unexpectedly, was, as if by command of Maximinus, immediately and without explanation, beheaded"; Silvanus, bishop of Emesa, was "a very old man, who had filled his office full forty years" and died with two others at Emesa; Lucian, a presbyter of Antioch, was taken to Nicomedia and "put to death". Lactantius says of the same ruler that "he forbade the slaying of God's servants, but he gave command that they should be mutilated". The two can both be true of different months or places; neither source reconciles them. Peter is the bishop whose terms for those who gave way are told in chapter 11. Sources: `eusebius-he-9` (9.6); `lactantius-deaths` (36); `peter-alexandria-canons`.
+
+**12.15** (One partisan witness) Famine and sickness in the east: the rains "of the winter season" failed. A measure of wheat sold for "twenty-five hundred Attic drachms". Of the Christians Eusebius says "Every day some continued caring for and burying the dead" and that they "gave bread to them all". Before that he grants that others, "who seemed to be better supplied", gave first, "after giving away large quantities, finally became hard and relentless", fearing the same hunger; at 9.8.14 he says the Christians "alone" showed care. He tells it as an answer to the Tyre rescript's boast about harvests, so it is an argument as well as a report. Source: `eusebius-he-9` (9.8).
+
+**12.16** (Historical consensus that this is the earlier Eusebian account) In the Church History, written long before the Life, Eusebius has no vision and no dream: Constantine "invoked in prayer the God of heaven, and his Word, and Jesus Christ himself", and marched. Maxentius had made a "bridge with boats". Afterwards a statue of Constantine in Rome held "the saving sign of the cross in its right hand", with the inscription "By this salutary sign, the true proof of bravery, I have saved and freed your city from the yoke of the tyrant". Source: `eusebius-he-9` (9.9.2-11).
+
+**12.17** (Historical consensus) The pagan side. A Latin speech of praise given before Constantine at Trier in 313 is, in Alan Ross's words, "our first extant account of Constantine's Italian campaign"; its speaker "showed little interest in questions of religion", and the speech "does not mention Christianity, and talks only in vague terms about divinities". The Catholic Encyclopedia reports the speech's claim that the soothsayers "prophesied disaster; so reports a pagan panegyrist", and that "one particular god urged him on". The speech itself was not opened; only these two reports of it. Sources: `ross-2022` (pp. 805-806, n. 2); `cathen-constantine`.
+
+**12.18** (Historical consensus) The arch beside the Colosseum was "erected by the senate in honour of Constantine to commemorate his victory over Maxentius in 312 A.D.", and "The date of its completion is fixed to 315‑316 A.D." Its inscription credits the victory to INSTINCTV DIVINITATIS, which Allen Farber's teaching page translates "with divine inspiration"; he notes "the absence of direct references to Christianity" on the arch, and allows two readings of the words: "While this could be a veiled reference to the vision before the battle, this could be a reference to Constantine's adoption of the cult of" the Unconquered Sun. Farber's page also shows a "Constantinian coin issued by the mint in London, 313-314" with the sun god and the words SOLI INVICTO COMITI (to the unconquered sun, companion). Platner writes of the arch in the present tense: "It stands at the beginning of the road". The arch is two or three years later than this chapter's end. Sources: `platner-arcus-constantini`; `farber-arch-constantine`.
+
+**12.19** (Debated) What historians say about what Constantine saw. Brian Croke, reviewing Raymond Van Dam's 2011 book: Van Dam holds that the story in the Life was shaped by Constantine's memory over years, and that the conversion "needs to be divorced completely from his victory at the Milvian bridge"; Croke answers that "too many doubts remain to proclaim it convincing" and that the battle "clearly provoked a sense of divinely sanctioned destiny". Eric Fournier, reviewing a 2017 volume: Van Dam "reminds us that Lactantius includes the only contemporary account"; David Potter reads the speeches of 310 and 313 as showing no official story of a conversion, only a "close connection with a god who brought him victory". Croke gives the dates used in the story: the Life is "dated to 337"; Eusebius "had noted the battle in his Church History well before meeting" him; and "within a year or so (313/4)" Lactantius at Trier and Eusebius at Caesarea were crediting the victory to the Christian God. The Catholic Encyclopedia (1908) notes of the two Christian accounts: "according to the one in a dream, according to the other in a vision", and that the monogram was "a form that cannot be proved to have been used by Christians before". Van Dam's and Potter's own texts were not opened. Sources: `croke-2012`; `fournier-2018`; `cathen-constantine`.
+
+**12.20** (Historical consensus) Milan. "Constantine having settled all things at Rome, went to Milan about the beginning of winter. Thither also Licinius came to receive his wife Constantia." Constantia was Constantine's sister. The Catholic Encyclopedia dates the meeting "(end of 312, or beginning of 313)". Sources: `lactantius-deaths` (45); `cathen-constantine`.
+
+**12.21** (One partisan witness) Licinius against Maximinus. Maximinus vowed to Jupiter "that if he obtained victory he would extinguish and utterly efface the name of the Christians". Lactantius says an angel taught Licinius a prayer in a dream, which his soldiers said together after they "placed their shields on the ground, took off their helmets": "Supreme God, we beseech You; Holy God, we beseech You; unto You we commend all right". The prayer names no Christ. Lactantius counts "seventy thousand men" against "scarce thirty thousand". The Catholic Encyclopedia dates Licinius's victory "(30 April, 313)". Maximinus "threw aside the purple, and having put on the habit of a slave" fled; "Daia at length fled to Tarsus", where he died. The battle fell two years to the day after Galerius's edict (12.01), by the two dates given. Sources: `lactantius-deaths` (46-47, 49); `cathen-constantine`.
+
+**12.22** (Historical consensus for the document) Before he died Maximinus issued his own edict for the Christians: "It is also granted them to build Lord's houses", and confiscated houses and lands "should be restored to their original possessors, the Christians". Eusebius: it was "published not quite a year after the decrees against the Christians engraved by him on pillars". Source: `eusebius-he-9` (9.10).
+
+**12.23** (Historical consensus) What the letter ordered about property: meeting places were to be given back "without money demanded or price claimed"; those who had bought them could apply "to the judge of the district" for compensation; and it covered what "belonged not to individuals, but to their society in general, that is, to their churches". "Licinius having issued this ordinance, made an harangue, in which he exhorted the Christians to rebuild their religious edifices." Lactantius counts "from the overthrow of the Church until its restoration, there was a space of ten years and about four months". Source: `lactantius-deaths` (48).
+
+**12.24** (Debated) Edict or letter. Fournier: "it has been customary to present any mention of the Milan pronouncement with the disparaging qualifier", namely so-called; in the same volume Noel Lenski "vigorously defends" it as a formal edict issued at Milan, of which Lactantius and Eusebius copied versions. Hal Drake, there, reads its vague words for God as Constantine's deliberate inclusiveness. The Catholic Encyclopedia on that wording: "Without doubt the term deity was deliberately chosen, for it does not exclude a heathen interpretation." Lenski's and Drake's chapters were not opened; this is the reviewer's report of them. Sources: `fournier-2018`; `cathen-constantine`.
+
+**12.25** (Historical consensus; undated in Eusebius) Constantine to Anulinus, proconsul of Africa: (a letter Eusebius heads as "indicating that the grant was made to the Catholic Church alone") restore to "the Catholic Church of the Christians" everything that had been theirs, "whether gardens or buildings or whatever they may be". Source: `eusebius-he-10` (10.5.15-17).
+
+**12.26** (Historical consensus; undated in Eusebius) Constantine to Caecilian, bishop of Carthage: he has told "Ursus, the illustrious finance minister of Africa" to pay him "three thousand folles" for the clergy's expenses, to be shared out "according to the brief sent to you by Hosius". The same letter tells Caecilian to report "some men of unsettled mind" to the officials. What three thousand folles would buy was not found in a source opened here. Source: `eusebius-he-10` (10.6).
+
+**12.27** (Historical consensus) Constantine to Anulinus: those "in the catholic Church, over which Cæcilianus presides", "who are commonly called clergymen, be entirely exempted from all public duties", because "when they show greatest reverence to the Deity, the greatest benefits accrue to the state". Anulinus's reply survives, copied by Augustine: he had told Caecilian's clergy they were "exempted from all other burdens"; "After a few days, however, there arose some persons to whom a crowd of people joined themselves", who handed him "a sealed packet wrapped in leather" with charges against Caecilian "furnished by the party of Majorinus". It is dated "the 17th day before the Calends of May, in the third consulship of our lord Constantine Augustus" (15 April 313). Sources: `eusebius-he-10` (10.7); `augustine-ep-88` (2).
+
+**12.28** (One hostile writer, sixty years on) The quarrel at Carthage as Optatus tells it. He is a Catholic bishop writing against the Donatists when "sixty years and more have passed". A wealthy woman, Lucilla, had been rebuked by the archdeacon Caecilian because "she kissed a bone of some martyr or other". Bishop Mensurius, summoned away, left the church's gold and silver with the seniors and made "an inventory, which he is said to have given to a certain old woman". After "Maxentius sent pardon, and liberty was restored to Christians", Caecilian was chosen bishop "by the vote of the whole people"; the inventory was handed to him, and the seniors who could not make good the treasure "withdrew from communion with Caecilian". Then "altar was raised against altar": Majorinus, "a member of the household of Lucilla", was made a rival bishop. Optatus's verdict on the other side: the schism was "brought to birth by the anger of a disgraced woman, was fed by ambition, and received its strength from avarice". The other side's charge, which Optatus also reports, was that the bishop who ordained Caecilian had been a Betrayer, one who handed over the Scriptures in the persecution. Optatus adds that a proconsul's court, on Constantine's order, later found that bishop, Felix, not guilty: he "left the court, cleared of every stain upon his reputation" (1.27); this too is Caecilian's side reporting. Augustine says the party was later named for Donatus: "the party of Donatus, which at first was called at Carthage the party of Majorinus". Chapter 11 explains Optatus and the Betrayers. Optatus also gives a reply of Constantine to the request for judges (1.23); the translator's note says it belongs after the later council at Arles and was inserted here in error, so it is not used. No account from Majorinus's party was opened. Sources: `optatus-1` (1.16-20, 1.27); `augustine-ep-88` (2).
+
+**12.29** (Historical consensus for the documents) The appeal to the emperor. Majorinus's party petitioned: "we beseech thee that thy piety may command that we be granted judges from Gaul". Constantine wrote to Miltiades, bishop of Rome, that Caecilian was "accused by some of his colleagues in Africa" and was to "sail to Rome" with "ten of the bishops that appear to accuse him, and with ten others". Optatus: the bishops "met in the House of Fausta on the Lateran, on the second of October"; there were "nineteen Bishops"; "Caecilian was pronounced innocent". Optatus's consular year is wrong by the translator's note, which cites Augustine for Constantine's third consulship, the same year as the Nicomedia letter (12.04), so 313. Augustine: the losers "appealed again to the Emperor". Sources: `optatus-1` (1.22-24 and notes 190-191); `eusebius-he-10` (10.5.18-20); `augustine-ep-88` (3).
+
+**12.30** (One hostile writer reporting his opponents) Optatus quotes a question the Donatists of his own day put to the Catholics: 'What have Christians to do with kings, or Bishops with the palace?' He answers that their own founders were the first to petition the emperor. The line belongs to the 360s or after, not to 313. Source: `optatus-1` (1.22).
+
+**12.31** (One partisan witness) Rebuilding. Eusebius saw "temples again rising from their foundations to an immense height", and says "personal letters of the emperor were sent to the bishops, with honors and gifts of money". At the dedications came "people of every age, both male and female". He gives no dates, and some of this is later than 313. Source: `eusebius-he-10` (10.2-3).
+
+**12.32** (One partisan witness) Maximinus's end in the cities: his portraits were daubed "with black paint". Used only as a detail. Source: `eusebius-he-9` (9.11).
+**12.33** (Two partisan witnesses, who approve) What the winners did. Eusebius: "all those who sided with Maximinus were slain", among them high officials he names; at Antioch Licinius "tortured the prophets and priests of the newly erected statue", then put Theotecnus to death "and then his confederates". Lactantius: Licinius "put to death Maximus, the son of Daia, a boy eight years old, and a daughter of Daia, who was seven years old"; their mother was killed before them, and sons of Galerius and Severus too. Valeria was "apprehended, together with her mother Prisca, and suffered capital punishment", "a fall from grandeur which moved the pity of the multitude". These are the daughter and wife of Diocletian whom he began "by forcing" "to be polluted by sacrificing". Lactantius: "by the unerring and just judgment of God". Sources: `eusebius-he-9` (9.11.3-6); `lactantius-deaths` (15, 50-51).
+
+**12.34** (One partisan witness) Between the bridge and the war. Constantine and Licinius "drew up a full and most complete decree in behalf of the Christians" and sent it to Maximinus, who then wrote the milder letter to Sabinus (12.10). Eusebius: he "was not regarded by any one as sincere or trustworthy", and "None of our people, therefore, ventured to hold meetings or even to appear in public". Source: `eusebius-he-9` (9.9.12-24).
 
 ## Numbers worth a chart
 
@@ -2120,6 +2227,17 @@ fetched beside it).
 - `lactantius-institutes-5`: Lactantius, Divine Institutes, book 5, translated by William Fletcher, Ante-Nicene Fathers 7 (Buffalo: Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/07015.htm>. Primary. Public domain.
 - `sefaria-jerusalem_talmud_avodah_zarah-5-4`: Jerusalem Talmud, Avodah Zarah 5:4, "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer" (Berlin: De Gruyter, 1999-2015), Sefaria, <https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Avodah_Zarah.5.4?version=english>. Primary (modern scholarly translation). Licence as Sefaria's record gives it: CC-BY.
 
+### Opened for chapter 12
+
+- `augustine-ep-88`: Augustine, Letter 88 (clergy of Hippo to Januarius, 406), translated by J. G. Cunningham, Nicene and Post-Nicene Fathers, First Series, vol. 1 (Buffalo: Christian Literature Publishing, 1887), New Advent, <https://www.newadvent.org/fathers/1102088.htm>. Primary; it copies the proconsul Anulinus's report of 15 April 313. Public domain.
+- `platner-arcus-constantini`: Samuel Ball Platner, completed by Thomas Ashby, A Topographical Dictionary of Ancient Rome (London: Oxford University Press, 1929), "Arcus Constantini", pp. 36-38, at Bill Thayer's LacusCurtius, <https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP*/Arcus_Constantini.html>. Scholarly (older). The site treats the text as public domain.
+- `farber-arch-constantine`: Allen Farber (State University of New York at Oneonta), "Arch of Constantine", course page, <http://employees.oneonta.edu/farberas/arth/smarthistory/arch_constantine.htm>. Scholarly teaching page; gives the arch's Latin inscription and an English translation. Rights reserved (no licence stated).
+- `ross-2022`: Alan J. Ross, "Empire inside out: celebrating Constantine's victories between Rome and Trier", The Classical Quarterly 72.2 (2022), 805-821, doi:10.1017/S0009838822000775, <https://doi.org/10.1017/S0009838822000775>. Scholarly. Open access, CC BY 4.0.
+- `croke-2012`: Brian Croke, review of Raymond Van Dam, Remembering Constantine at the Milvian Bridge (Cambridge University Press, 2011), CJ Online 2012.05.09, <https://cj.camws.org/files/reviews/2012/2012.05.09%20Croke%20on%20Van%20Dam,%20Constantine%20at%20the%20Milvian%20Bridge.pdf>. Scholarly. Rights reserved.
+- `fournier-2018`: Eric Fournier, review of A. Edward Siecienski (ed.), Constantine: Religious Faith and Imperial Policy (Routledge, 2017), Bryn Mawr Classical Review 2018.04.16, <https://bmcr.brynmawr.edu/2018/2018.04.16/>. Scholarly. Rights reserved.
+
+Looked for and not opened: the Latin panegyric of 313 itself (the Judaism and Rome pages did not answer); the Arycanda inscription (only a museum-caption summary was found, not used); Mitchell's 1988 article on Maximinus; Lenski's, Drake's, Potter's and Van Dam's own texts. One site that refused automated reading was left alone.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -2323,3 +2441,13 @@ fetched beside it).
 - The date of the first day at Nicomedia, 23 or 24 February (11.01), and the year 311 for Galerius's illness, which is reckoned here and not stated in a source read (11.24).
 - The Phrygian town (11.05): unnamed, and told two ways, by Eusebius (a town, soldiers) and by Lactantius (a congregation, one man).
 - Modern sources opened: Rea 1968 and the 1966 edition of the Copres letter (both older than 1980), Guggenheimer's translation, Hopkins 1998. No study of the persecution written since 1980 was read through, which falls short of the two asked for.
+
+### Chapter 12, still open
+
+- What Constantine saw, and when (12.02, 12.03, 12.16, 12.19). Three Christian tellings differ; the pagan speech of 313 has a god but no sign. No source opened here settles it.
+- Whether there was ever an edict issued at Milan (12.24). Only the letters posted in the east survive.
+- Whether the cities' petitions against the Christians were their own idea (12.10).
+- The dates of Constantine's three African letters (12.25 to 12.27). Eusebius does not date them. Only the clergy letter is fixed as earlier than 15 April 313, by Anulinus's reply.
+- The year of Peter of Alexandria's death and of Antony's visit (12.13, 12.14). Eusebius places Peter's death in the renewed pressure after the edict; no source opened gives the day or year.
+- What three thousand folles was worth (12.26).
+- The speech of 313 and the arch's inscription were each read only in a modern writer's report or copy (12.17, 12.18).
