@@ -22,7 +22,7 @@ Paul reached Italy in about AD 60. The exact year is not certain. He landed at t
 
 So Rome had a church before Paul ever saw the city. A few years earlier he had sent it a long letter, the one we call Romans, addressed "To all in Rome who are loved by God and called to be saints" (Romans 1:7). The letter does not say who started the church.
 
-It does name some of the people in it. Near its end Paul adds a list of greetings: 24 people by name and two more without names. Nine of the 26 are women, counting Junia, whose name some translations print as a man's. Paul praises several of them for their work. "Greet Mary, who has worked very hard for you." (Romans 16:6). When he greets a man called Rufus, he adds Rufus's mother, "who has been a mother to me as well" (Romans 16:13).
+It does name some of the people in it. Near its end Paul adds a list of greetings: 24 people by name and two more without names. Some scholars have thought this list was first written for another church; here we follow the letter as it stands. Nine of the 26 are women, counting Junia, whose name some translations print as a man's. Paul praises several of them for their work. "Greet Mary, who has worked very hard for you." (Romans 16:6). When he greets a man called Rufus, he adds Rufus's mother, "who has been a mother to me as well" (Romans 16:13).
 
 The scholar J. B. Lightfoot, in a study first printed in 1868, set Paul's list beside the burial inscriptions of the emperor's own slaves and freed slaves in Rome. Ampliatus, Urbanus, Stachys, Tryphena, Philologus and Julia all turn up there, and Hermes, he found, was among the commonest slave names of all. The same name is not the same person, and matching any one of them he called "highly precarious". Still, he thought it likely that some of the people Paul greets served in the emperor's household.
 
@@ -72,7 +72,7 @@ _The next part tells how Nero had Christians in Rome put to death after the fire
 
 About what Nero did next, Tacitus has no doubt. "Consequently, to get rid of the report, Nero fastened the guilt and inflicted the most exquisite tortures on a class hated for their abominations, called Christians by the populace." This is the passage in which Tacitus explains the name: "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus".
 
-Those who pleaded guilty were arrested first. Tacitus does not say guilty of what. On their information "an immense multitude was convicted, not so much of the crime of firing the city, as of hatred against mankind." They were killed as a public show in Nero's gardens. Some were dressed in animal skins and set upon by dogs. Some were crucified. Some were burned after dark, in Tacitus's words, "to serve as a nightly illumination".
+Those who pleaded guilty were arrested first. Tacitus does not say guilty of what. On their information "an immense multitude was convicted, not so much of the crime of firing the city, as of hatred against mankind." They were killed as a public show in Nero's gardens: some by dogs, some on crosses, some by fire.
 
 Tacitus thought Christians deserved punishment. Even so, he records that the crowd began to pity them, "for it was not, as it seemed, for the public good, but to glut one man's cruelty, that they were being destroyed." All of this happened in the city of Rome. Tacitus mentions no order sent to the rest of the empire.
 
