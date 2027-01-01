@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to three of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Ignatius on the road there; not settled.
+summary: Draft of chapters one to four of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Justin in Rome; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first three of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first four of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -265,3 +265,103 @@ He dated the letter 24 August, without a year. Then the soldiers took him north 
 After that we lose sight of him. Polycarp, collecting copies of the letters for another church, writes of him as already "in the presence of the Lord", yet in the same letter asks for "any sure tidings" of him. No reply survives. About two hundred years on, the church historian Eusebius could give the end only as a report: he "became food for wild beasts".
 
 Trajan's ruling outlasted both men. Christians were not to be hunted, and anyone willing to accuse one in person could still bring that Christian to court. A generation later, in Rome, a husband did just that to the wife who had just divorced him. The man who wrote her story down was a teacher who lodged above a man named Martinus, by a bath-house.
+
+## A teacher at the Timiotinian Bath
+
+### A wife who wanted out
+
+_This chapter tells of people put to death for the name of Christian, and of a war in which children were killed._
+
+In Rome, about the middle of the second century, a married woman became a Christian. We don't know her name. By the one account we have, she and her husband had both lived wildly. Of her it says that with the servants and hired men she had "delighted in drunkenness and every vice". Now she stopped, and she pleaded with him to stop too. He would not.
+
+She wanted a divorce. Her friends talked her round: give him time, he may change. So she stayed, and in the writer's words "she did violence to her own feeling" to do it.
+
+Then the husband went to Alexandria, and word came back that he was "conducting himself worse than ever". She sent him a bill of divorce and left. He went to court and accused her of being a Christian.
+
+She wrote to the emperor and asked for time to put her affairs in order before she answered the charge. She got it. So the husband turned on the man who had taught her the faith, a teacher named Ptolemæus. He had a friend, a centurion, arrest him and put one question: was he a Christian? Ptolemæus said yes. He was chained, punished for a long time in prison, and at last brought before the prefect Urbicus.
+
+Urbicus asked the same single question and ordered him led away to punishment. A man named Lucius spoke up in the court: "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?"
+
+Urbicus answered, "You also seem to me to be such an one." Lucius said he was, and he too was led away, glad, Justin says, to be going "to the Father and King of the heavens". Both men were being sent to die. Then a third came forward and was condemned.
+
+We know this because a Christian teacher in Rome wrote it down for the emperor to read. What became of the woman he does not say.
+
+### The man upstairs
+
+His name was Justin. He lived, he later told a judge, "above one Martinus, at the Timiotinian Bath", and anyone who wished could come up and hear him teach.
+
+He came from Flavia Neapolis in Palestine, and he was not a Jew. As a young man he wanted to know God, and he tried one philosopher after another. A Stoic taught him nothing about God and said there was no need. The next teacher, after a few days, "requested me to settle the fee", and Justin walked out. A famous follower of Pythagoras asked, "Are you acquainted with music, astronomy, and geometry?" With a teacher of Plato's school he felt he was getting somewhere.
+
+Then, walking alone in a field near the sea, he met an old man who asked him hard questions and told him about the Hebrew prophets, who had spoken of Christ long before. The old man went on his way. "I have not seen him since. But straightway a flame was kindled in my soul". That is Justin's own story of it.
+
+Something else had been working on him. He had "heard the Christians slandered, and saw them fearless of death", and he could not make the two fit. He kept the philosopher's cloak and called his new faith by the old name: "Thus, and for this reason, I am a philosopher."
+
+### Sunday
+
+In the early 150s Justin did something bold. He wrote a long defence of the Christians and addressed it, by name, to the emperor Antoninus Pius, his sons, the Senate and the people of Rome, "on behalf of those of all nations who are unjustly hated and wantonly abused, myself being one of them". He put his own name and his father's on it.
+
+His complaint was the one Lucius made to the prefect: Christians were being condemned for a name, with no crime looked into. To the rulers of the world he wrote, "you can kill, but not hurt us."
+
+> **The rumour about the lamp.** _What people said._ Romans who had never been inside a Christian meeting told each other what went on there: the lamp was knocked over, and in the dark came sex between anyone and anyone, and a meal of human flesh. Justin names the charge. Of his own people he says "none of these actions are really ours". Of Christians who followed rival teachers he says only "we know not". He says slaves of Christian houses, children and women among them, were tortured until they agreed it was true. Trypho, a Jewish debater who gave Justin no easy ride, would have none of it. Such tales, he says in Justin's book, are "not worthy of belief; for they are most repugnant to human nature".
+
+Justin also told the emperor what did go on. To leave things out, he says of baptism, might "seem to be unfair". So we can walk into a meeting.
+
+"And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits". The memoirs, he explains, "are called Gospels". Then the one who presides urges them to live by what they have heard. Then everyone stands and prays. Describing the service that follows a baptism, he adds that they greet each other with a kiss.
+
+Bread is brought, and a cup of wine mixed with water. The one presiding gives thanks over them "according to his ability", and the people answer with a Hebrew word, "Amen". Only baptised believers share the bread and wine, and the deacons, the church's helpers, carry a portion to those who could not come. Those with money give what they choose. It goes to "orphans and widows", to the sick, to prisoners, to strangers passing through.
+
+> **The day of the Sun.** _A thing of the time._ Writing to the emperor, Justin used the names Romans used, the day of Saturn and the day of the Sun. Jesus, he says, was crucified "on the day before that of Saturn" and rose on the day after it. Christians met then for two reasons: "because it is the first day on which God, having wrought a change in the darkness and matter, made the world; and Jesus Christ our Saviour on the same day rose from the dead." The weekly day of the people he describes was no longer the Sabbath.
+
+### A refugee from Judaea
+
+Justin's longest book is a conversation. Years before, he says, he was out walking one morning when a stranger called to him: "Hail, O philosopher!" The man gave his name as Trypho. "I am a Hebrew of the circumcision, and having escaped from the war lately carried on there I am spending my days in Greece, and chiefly at Corinth."
+
+The war Trypho had fled was the second Jewish revolt against Rome, fought from about 132 to 135 or 136. The Roman historian Cassius Dio tells how it began. We have his account only in a summary a monk made in the eleventh century.
+
+The emperor Hadrian, Dio says, built a Roman city on the ruins of Jerusalem, "and on the site of the temple of the god he raised a new temple to Jupiter". The Jews "deemed it intolerable that foreign races should be settled in their city and foreign religious rites planted there". Historians still argue over the cause.
+
+Its leader signed his letters Shimeon bar Kosiba. He came to be called Bar Kokhba, son of the star, after a line in the book of Numbers: "A star will come forth from Jacob, and a scepter will arise from Israel." (Numbers 24:17).
+
+The Jerusalem Talmud, a later collection of the rabbis' teaching, remembers Rabbi Aqiba preaching on that verse, looking at the man and saying, "this is King Messias." Another rabbi answered him: "Aqiba! Grass will grow from your jaws", and still the Messiah would not have come. The scene was written down long afterward. One modern historian of the revolt, Menahem Mor, rejects the view that Bar Kosiba led it as a Messiah at all.
+
+> **Letters from a cave.** _Found in our time._ In the twentieth century, letters from Bar Kosiba himself turned up in caves in the Judaean Desert. He wants a man sent "immediately before the Sabbath". He orders "palm branches and citrons" and "myrtles and willows" for his camp, and adds, "See that they are tithed". Palm and willow are among the branches Leviticus 23:40 orders for the autumn festival. One officer is warned that unless he obeys, "I will put fetters upon your feet". One town is told: "In comfort you sit, eat and drink from the property of the House of Israel, and care nothing for your brothers." In the middle of a war he was giving orders about Sabbath, festival and tithe.
+
+Rome sent for a general from Britain, who cut off food and shut the rebels in, one group after another. Dio counts 985 villages destroyed and "Five hundred and eighty thousand men" killed in the fighting, apart from those lost to hunger, sickness and fire. Nobody can check those numbers. "Many Romans, moreover, perished in this war", he adds.
+
+The last stronghold was Betar. Jewish memory put its fall on the Ninth of Av, the day of mourning for the Temple. The rabbis told of five hundred schools there, whose children were killed, and of one survivor who said, "of them only I remained". Afterward Jews were forbidden even to come near Jerusalem. The rabbis turned the leader's name into Bar Koziba, son of the lie.
+
+### Whose Scriptures?
+
+So the man who sat down with Justin on the stone seats had lost his country. His friends laughed out loud at the Christian; Trypho smiled and made his case. He had read the Gospel, and found its commands "so wonderful and so great, that I suspect no one can keep them". His trouble lay elsewhere. Christians claimed the God of Israel, yet they kept no Sabbath, no festivals, no circumcision, "resting your hopes on a man that was crucified". His advice was plain: "first be circumcised".
+
+Justin answered with the prophets, and with a charge that is hard to read now. He told a refugee that the ruin of his country was fair, "for you have slain the Just One". He meant Jesus, and he blamed Trypho's whole people for his death.
+
+He called the Scriptures "your Scriptures, or rather not yours, but ours". He said Jews were "cursing in your synagogues those that believe in Christ". Scholars still argue whether he meant a set synagogue prayer, and whether that prayer was first aimed at Christians. He also claimed that Bar Kokhba had Christians punished unless they denied Christ. For that we have only Justin, who was arguing a case.
+
+Yet doors were still open. Trypho's teachers, he says, had ruled "that we should have no intercourse with any of you", and here he was. He asked whether a Jew who believes in Jesus and goes on keeping the Law of Moses will be saved. "In my opinion, Trypho, such an one will be saved," said Justin, so long as he does not press the Law on Gentile believers. Other Christians, he admitted, would not mix with them or welcome them as guests, "but I do not agree with them."
+
+In Jerusalem, Eusebius reports, the first fifteen bishops were all said to be "of Hebrew descent". After Hadrian's ban the church there was Gentile, under a bishop named Marcus.
+
+Trypho says he has been "particularly pleased with the conference", and as Justin is about to sail he asks him, "do not hesitate to remember us as friends when you are gone." How much of this happened as written we don't know. Justin wrote it up long afterward, and he held the pen.
+
+In Rome, in the same years, a shipmaster named Marcion read those Scriptures another way. He came from Pontus, in the north of what is now Turkey. His opponent Tertullian says he brooded over an old question: where does evil come from? He found his answer in Isaiah: "I form the light and create the darkness; I bring prosperity and create calamity. I, the LORD, do all these things." (Isaiah 45:7). Tertullian gives the line as Marcion read it: "I am He that creates evil".
+
+As his opponents report him, Marcion decided there were two gods. One made this world and chose the Jews, and that god was evil. The other was the Father of Jesus. One modern scholar, Sebastian Moll, argues that Marcion took the Jewish Scriptures at their word: they told the truth about the wrong god. Moll also thinks he was defending the Jews, who had not chosen that god. He had chosen them.
+
+Marcion kept Luke's Gospel and ten letters of Paul, and cut from them what spoke well of the Jewish Scriptures. About 144 he and the church in Rome parted. Justin's church went on reading the prophets aloud on Sundays.
+
+### "Where do you assemble?"
+
+_The next paragraphs tell of a trial that ends with seven people beheaded. They are here because an account of the questions and answers has come down to us._
+
+Justin had seen it coming. "I too, therefore, expect to be plotted against", he wrote, and he named a rival philosopher, Crescens. Eusebius later blamed Crescens for his death. The account of the trial never mentions him.
+
+That account was kept and copied by Christians who honoured the dead. It survives in more than one version, and one scholar notes that it presents its martyrs as philosophers. We can't be sure how closely it follows what was said in court.
+
+About 165 Justin and six others stood before the prefect Rusticus. "Where do you assemble?" he asked. "Where each one chooses and can," said Justin: "for do you fancy that we all meet in the very same place?"
+
+Then the prefect questioned the others one by one. A woman, Charito: "I am a Christian by the grace of God." Euelpistus, "a servant of Cæsar", whose parents were in Cappadocia, said he had been "freed by Christ". Hierax had been driven out of Iconium, and his parents were dead: "Christ is our true father". Pæon had not learned it from Justin at all. "From our parents we received this good confession."
+
+Rusticus asked Justin whether he supposed he would go up to heaven. "I do not suppose it, but I know and am fully persuaded of it." All seven refused to sacrifice to the gods. They were flogged and beheaded. Other believers came quietly for the bodies and buried them.
+
+Marcion's question outlived them all. If one good God made the world, why is there so much evil in it? A story was told of an old bishop from Smyrna, Polycarp, who visited Rome in Marcion's time. Marcion met him once, we aren't told where, and asked, "Do you know me?" The answer was "I do know you, the first-born of Satan." Polycarp went home to Asia. There the question would be put to him, and later to a church in Gaul, and not in words.

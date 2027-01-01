@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to three in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to four in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to three
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to four
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters four to twelve have backbone notes only.
+Chapters five to twelve have backbone notes only.
 
 ## How to read the notes
 
@@ -677,6 +677,69 @@ _God's wheat_
 - After that we lose sight of him. Polycarp, collecting ...: 3.27, 3.20
 - Trajan's ruling outlasted both men. Christians were not to ...: 3.04, 3.17, 4.03, 4.02
 
+### Chapter 4: A teacher at the Timiotinian Bath
+
+_A wife who wanted out_
+
+- This chapter tells of people put to death for ...: 4.03
+- In Rome, about the middle of the second century, ...: 4.03
+- She wanted a divorce. Her friends talked her round: ...: 4.03
+- Then the husband went to Alexandria, and word came ...: 4.03
+- She wrote to the emperor and asked for time ...: 4.03, 4.14
+- Urbicus asked the same single question and ordered him ...: 4.14
+- Urbicus answered, You also seem to me to be ...: 4.14
+- We know this because a Christian teacher in Rome ...: 4.03, 4.14
+
+_The man upstairs_
+
+- His name was Justin. He lived, he later told ...: 4.02
+- He came from Flavia Neapolis in Palestine, and he ...: 4.08, 4.09
+- Then, walking alone in a field near the sea, ...: 4.09
+- Something else had been working on him. He had ...: 4.09, 4.10
+
+_Sunday_
+
+- In the early 150s Justin did something bold. He ...: 4.08
+- His complaint was the one Lucius made to the ...: 4.13, 4.14
+- The rumour about the lamp. What people said. Romans ...: 4.10, 4.12
+- Justin also told the emperor what did go on. ...: 4.01, 4.11
+- And on the day called Sunday, all who live ...: 4.01, 4.11
+- Bread is brought, and a cup of wine mixed ...: 4.01, 4.11
+- The day of the Sun. A thing of the ...: 4.01
+
+_A refugee from Judaea_
+
+- Justin's longest book is a conversation. Years before, he ...: 4.15
+- The war Trypho had fled was the second Jewish ...: 4.07, 4.16
+- The emperor Hadrian, Dio says, built a Roman city ...: 4.18
+- Its leader signed his letters Shimeon bar Kosiba. He ...: 4.16, 4.17
+- The Jerusalem Talmud, a later collection of the rabbis' ...: 4.17
+- Letters from a cave. Found in our time. In ...: 4.16
+- Rome sent for a general from Britain, who cut ...: 4.07, 4.18
+- The last stronghold was Betar. Jewish memory put its ...: 4.16, 4.17, 4.19
+
+_Whose Scriptures?_
+
+- So the man who sat down with Justin on ...: 4.12, 4.15, 4.20
+- Justin answered with the prophets, and with a charge ...: 4.21
+- He called the Scriptures your Scriptures, or rather not ...: 4.06, 4.21
+- Yet doors were still open. Trypho's teachers, he says, ...: 4.22
+- In Jerusalem, Eusebius reports, the first fifteen bishops were ...: 4.19, 4.22
+- Trypho says he has been particularly pleased with the ...: 4.15, 4.23
+- In Rome, in the same years, a shipmaster named ...: 4.04, 4.24
+- As his opponents report him, Marcion decided there were ...: 4.04, 4.24
+- Marcion kept Luke's Gospel and ten letters of Paul, ...: 4.01, 4.04, 4.24
+
+_"Where do you assemble?"_
+
+- The next paragraphs tell of a trial that ends ...: 4.25
+- Justin had seen it coming. I too, therefore, expect ...: 4.26
+- That account was kept and copied by Christians who ...: 4.25
+- About 165 Justin and six others stood before the ...: 4.02, 4.25
+- Then the prefect questioned the others one by one. ...: 4.02, 4.25
+- Rusticus asked Justin whether he supposed he would go ...: 4.25
+- Marcion's question outlived them all. If one good God ...: 4.05, 4.24
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -819,19 +882,57 @@ _God's wheat_
 
 ### Chapter 4
 
-**4.01** (Historical consensus) Justin describes Sunday worship at Rome: "on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs". The collection goes to one who "succours the orphans and widows and those who, through sickness or any other cause, are in want, and those who are in bonds and the strangers sojourning among us". Source: `justin-1apol` (First Apology 67).
+**4.01** (Historical consensus) Justin describes the Sunday meeting for the emperor: "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits". Then the president "verbally instructs, and exhorts to the imitation of these good things"; all rise and pray; bread, wine and water are brought; the president prays "according to his ability, and the people assent, saying Amen"; "to those who are absent a portion is sent by the deacons". Those who are well off "give what each thinks fit", and the president "succours the orphans and widows", the sick, "those who are in bonds and the strangers sojourning among us". Why Sunday: "because it is the first day on which God, having wrought a change in the darkness and matter, made the world; and Jesus Christ our Saviour on the same day rose from the dead." He was crucified "on the day before that of Saturn". Source: `justin-1apol` (First Apology 67).
 
-**4.02** (Historical consensus) At his trial Justin said where he taught: "I live above one Martinus, at the Timiotinian Bath". One of those tried with him was "Euelpistus, a servant of Cæsar". The Catholic Encyclopedia puts the trial "towards A.D. 165". Sources: `justin-martyrdom`; `cathen-justin`.
+**4.02** (Historical consensus) At his trial Justin gave his address: "I live above one Martinus, at the Timiotinian Bath; and during the whole time (and I am now living in Rome for the second time) I am unaware of any other meeting than his. And if any one wished to come to me, I communicated to him the doctrines of truth." One of those tried with him was "Euelpistus, a servant of Cæsar". The Catholic Encyclopedia dates the death "towards A.D. 165" under "the prefect, Rusticus". Neither the bath nor Martinus is otherwise known from anything opened here; the name of the bath differs between manuscripts (not checked, see Not settled). Source: `justin-martyrdom` (Martyrdom of Justin 2 to 3), `cathen-justin` (Life).
 
-**4.03** (Historical consensus) Justin tells of a Roman wife: "A certain woman lived with an intemperate husband; she herself, too, having formerly been intemperate." After she became a Christian and divorced him, he denounced her and her teacher. Source: `justin-2apol` (Second Apology 2).
+**4.03** (Historical consensus) The unnamed woman at Rome, in Justin's words: "A certain woman lived with an intemperate husband; she herself, too, having formerly been intemperate." She had lived so "with the servants and hirelings, when she delighted in drunkenness and every vice". She tried to persuade him; she "wished to be divorced from him"; she "was overpersuaded by her friends, who advised her still to continue with him", and "she did violence to her own feeling and remained with him". When he "had gone into Alexandria, and was reported to be conducting himself worse than ever", she "gave him what you call a bill of divorce, and was separated from him". He "brought an accusation against her, affirming that she was a Christian". She petitioned the emperor "requesting that first she be permitted to arrange her affairs, and afterwards to make her defense", "And this you granted." The drink and the servants are told of her, not of him: of the husband Justin says only that he was "intemperate" and went on "continuing in the same excesses". The "hirelings" are paid workers, so not all of them were slaves. Justin does not say what became of her. This is Justin's telling alone; there is no second account. Source: `justin-2apol` (Second Apology 2).
 
-**4.04** (Historical consensus) Marcion. Justin: "Marcion, a man of Pontus, who is even at this day alive, and teaching his disciples to believe in some other god greater than the Creator." Irenaeus: "he mutilates the Gospel which is according to Luke". The Catholic Encyclopedia dates his sect "in A.D. 144 at Rome". Sources: `justin-1apol` (26); `irenaeus-ah-1-27` (1.27.2); `cathen-marcionites`.
+**4.04** (Historical consensus) Marcion. Justin, in the early 150s (see 4.08): "And there is Marcion, a man of Pontus, who is even at this day alive, and teaching his disciples to believe in some other god greater than the Creator." Irenaeus, about 180: Marcion called the God of the law and the prophets "the author of evils, to take delight in war"; "he mutilates the Gospel which is according to Luke" and "he dismembered the Epistles of Paul". The Catholic Encyclopedia gives the sect as "founded in A.D. 144 at Rome"; Moll has "In 144, Marcion settled in Rome" and adds "it is rather hard to say who actually broke with whom here". All the ancient reports of Marcion come from his opponents; none of his own writing survives in anything opened here. Source: `justin-1apol` (First Apology 26), `irenaeus-ah-1-27` (Against Heresies 1.27.2), `cathen-marcionites` (opening), `moll-marcion` (paragraph on Rome).
 
-**4.05** (Tradition) Irenaeus says Polycarp once met Marcion, who asked "Do you know me?" and was told "I do know you, the first-born of Satan." Source: `irenaeus-ah-3-3` (3.3.4).
+**4.05** (Tradition) Irenaeus, who says he saw Polycarp in his own early youth, reports that Polycarp came "to Rome in the time of Anicetus" and that "Polycarp himself replied to Marcion, who met him on one occasion, and said, Do you know me? I do know you, the first-born of Satan." Irenaeus does not say where the meeting took place. Source: `irenaeus-ah-3-3` (Against Heresies 3.3.4).
 
-**4.06** (Debated; from the Christian side only) Justin on the Jewish revolt of his own day: "Barchochebas, the leader of the revolt of the Jews, gave orders that Christians alone should be led to cruel punishments, unless they would deny Jesus Christ". Source: `justin-1apol` (31). No Jewish source was checked for this.
+**4.06** (Debated) Justin claims: "For in the Jewish war which lately raged, Barchochebas, the leader of the revolt of the Jews, gave orders that Christians alone should be led to cruel punishments, unless they would deny Jesus Christ and utter blasphemy." This is a Christian writer's charge, made in a work that is arguing a case; the letters of the leader read here say nothing about Christians, and they show him threatening his own side (4.16). Dąbrowa reports Mor's conclusion that Christians and other non-Jewish groups "did not have the slightest reason for active engagement on the side of the revolt". Source: `justin-1apol` (First Apology 31), `dabrowa-mor-review` (p. 245).
 
-**4.07** (Historical consensus for the war; the figures are Dio's) Cassius Dio on the end of that war: "Five hundred and eighty thousand men were slain in the various raids and battles", and "nearly the whole of Judaea was made desolate". A passage of the Jerusalem Talmud on the fall of Betar was saved (`sefaria-jerusalem_talmud_taanit-4-5`) but not yet worked through. Source: `dio-69` (69.14).
+**4.07** (Debated) Cassius Dio's figures for the war: "nine hundred and eighty-five of their most famous villages" destroyed; "Five hundred and eighty thousand men were slain in the various raids and battles, and the number of those that perished by famine, disease and fire was past finding out." "Thus nearly the whole of Judaea was made desolate". "Many Romans, moreover, perished in this war." Hadrian, writing to the senate, left out the usual opening "I and the legions are in health." The figures cannot be checked; Dio's account survives only as "the epitome of an excerpt from the 69th book of the historical work of Dio Cassius by Xiphilinus, a Byzantine monk who lived in the 11th century". Source: `dio-69` (69.14), `dabrowa-mor-review` (p. 243).
+
+**4.08** (Historical consensus) The First Apology opens with its address: "To the Emperor Titus Ælius Adrianus Antoninus Pius Augustus Cæsar", his sons, "the sacred Senate, with the whole People of the Romans, I, Justin, the son of Priscus and grandson of Bacchius, natives of Flavia Neapolis in Palestine, present this address and petition on behalf of those of all nations who are unjustly hated and wantonly abused, myself being one of them." Date: Justin himself says Christ "was born one hundred and fifty years ago"; the Catholic Encyclopedia concludes it "was written somewhere between 153 and 155" (a 1910 judgement; no newer dating was opened). Justin was not a Jew: he "speaks of himself as uncircumcised". We do not know whether the emperor ever read it. Source: `justin-1apol` (First Apology 1 and 46), `cathen-justin` (Life; Works).
+
+**4.09** (Historical consensus) Justin's account of his own search. A Stoic taught him nothing of God; a Peripatetic "requested me to settle the fee"; a Pythagorean asked "Are you acquainted with music, astronomy, and geometry?"; then a Platonist. He used to walk in "a certain field not far from the sea", where he met "a certain old man" who spoke of the prophets. "I have not seen him since. But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me". "Thus, and for this reason, I am a philosopher." Trypho greets him as a philosopher because of "this dress". This is Justin's own telling, shaped as literature; it cannot be checked against anything else. Source: `justin-trypho` (Dialogue 1 to 8).
+
+**4.10** (Historical consensus) Justin on what else moved him: "when I was delighting in the doctrines of Plato, and heard the Christians slandered, and saw them fearless of death, and of all other-things which are counted fearful, perceived that it was impossible that they could be living in wickedness and pleasure." He also says that persecutors "dragged to the torture our domestics, either children or weak women, and by dreadful torments forced them to admit those fabulous actions". Source: `justin-2apol` (Second Apology 12).
+
+**4.11** (Historical consensus) More of the meeting, from Justin's account of what follows a baptism: "Having ended the prayers, we salute one another with a kiss. There is then brought to the president of the brethren bread and a cup of wine mixed with water"; "all the people present express their assent by saying Amen"; "those who are called by us deacons" give the bread and wine to those present "and to those who are absent they carry away a portion". He calls the books read "the memoirs composed by them, which are called Gospels". The kiss and the cup "of wine mixed with water" belong to this service after a baptism (chapter 65); the Sunday account (chapter 67, note 4.01) has no kiss and says only that "bread and wine and water are brought". Not everyone present ate: of the food "no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins, and unto regeneration, and who is so living as Christ has enjoined". Justin gives a reason for describing baptism at all: "lest, if we omit this, we seem to be unfair in the explanation we are making". He gives no reason for using the Roman names of the days. Source: `justin-1apol` (First Apology 61, 65 to 67).
+
+**4.12** (Historical consensus) The slander against Christians. Justin names it: "the upsetting of the lamp, and promiscuous intercourse, and eating human flesh". In that passage he is speaking of the followers of Simon, Menander and Marcion, who are also "called Christians", and he does not clear them: whether they do "those fabulous and shameful deeds", he says, "we know not; but we do know that they are neither persecuted nor put to death by you". His denial for his own people is in the Second Apology, where he says slaves were tortured into admitting the "fabulous actions" (4.10) and adds "none of these actions are really ours". In the Dialogue Trypho is made to say of such talk: "those things about which the multitude speak are not worthy of belief; for they are most repugnant to human nature. Moreover, I am aware that your precepts in the so-called Gospel are so wonderful and so great, that I suspect no one can keep them; for I have carefully read them." These are Trypho's words as Justin wrote them. Source: `justin-1apol` (First Apology 26), `justin-2apol` (Second Apology 12), `justin-trypho-2` (Dialogue 10).
+
+**4.13** (Historical consensus) What the Apology asks. Christians are condemned for a name: "By the mere application of a name, nothing is decided, either good or evil, apart from the actions implied in the name". "you, you can kill, but not hurt us." It ends: "do not decree death against those who have done no wrong, as you would against enemies." Source: `justin-1apol` (First Apology 2, 4, 68).
+
+**4.14** (Historical consensus) Ptolemæus and Lucius. The husband turned on "a man, Ptolemæus, whom Urbicus punished, and who had been her teacher in the Christian doctrines", through a centurion who was to "interrogate him on this sole point: whether he were a Christian?" Ptolemæus "was bound by the centurion, and for a long time punished in the prison". Before Urbicus "he was asked this one question only". When he was ordered "to be led away to punishment", Lucius said: "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?" Urbicus: "You also seem to me to be such an one." Lucius agreed and was led away too, giving thanks, Justin says, that he "was going to the Father and King of the heavens". "And still a third having come forward, was condemned to be punished." Justin's own words for the sentences are "punishment" and "punished"; that they were death sentences rests on Lucius's going "to the Father" and on the heading the 1885 translation prints over the chapter, "Urbicus condemns the Christians to death". The Catholic Encyclopedia says the prefect "was in charge from 144 to 160". It also says the Second Apology, which holds this story, is "an appendix, owing to a new fact that came to the writer's knowledge", and "must have been written shortly afterwards", so the First Apology (4.13) was not written with Lucius's words in view. Justin's is the only account. Source: `justin-2apol` (Second Apology 2), `cathen-justin` (Works).
+
+**4.15** (Debated) The Dialogue with Trypho. It opens "in the walks of the Xystus" with the greeting "Hail, O philosopher!" Trypho says: "I am a Hebrew of the circumcision, and having escaped from the war lately carried on there I am spending my days in Greece, and chiefly at Corinth." They sit where "there are stone seats on both sides" and his friends talk of "the war waged in Judæa". Eusebius says Justin held it "in the city of Ephesus with Trypho, a most distinguished man among the Hebrews of that day". The book was written long after the setting: the Catholic Encyclopedia puts it "certainly later than the" Apology and "somewhere before A.D. 161", and judges "This interview is evidently not described exactly as it took place, and yet the account cannot be wholly fictitious." Whether Trypho was a real man is not settled by anything opened here. Source: `justin-trypho` (Dialogue 1, 9), `eusebius-he-4` (4.18.6), `cathen-justin` (Life; Works).
+
+**4.16** (Historical consensus) Letters of the revolt's leader, found in caves in the Judaean Desert in the twentieth century: "In the 1960s, several letters written by Bar Kochba were discovered in caves" (the page names Wadi Murabba'at and Nahal Hever). He signs as "Shimeon bar Kosiba"; one letter calls him "Simeon, son of Kosiba, the ruler over Israel". He orders a man sent "immediately before the Sabbath"; he orders "palm branches and citrons" and "myrtles and willows" for the camp, "See that they are tithed", "because the army is big"; he threatens, if an order is not carried out ("I take heaven to witness against me that unless you" do it), "I will put fetters upon your feet as I did to ben Aphlul"; he scolds the men of En-gedi: "In comfort you sit, eat and drink from the property of the House of Israel, and care nothing for your brothers." Livius: he was "surnamed Simon bar Kochba" which it glosses as "son of the star", and "After the end of the disastrous rebellion, the rabbis called him" a name "which means" in its words "son of the lie". Livius dates the revolt "Between 132 and 135"; Mor's book title has "132–136 CE". The letters show what he ordered; they do not show what was kept. Palm branches and willows are among the plants Leviticus orders for the autumn festival: "the branches of palm trees, and the boughs of leafy trees and of willows of the brook". Source: `livius-barkochba-letters` (introduction; letters 1, 3, 4), `cojs-barkokhba-letters` (letters 136, 139, 142), `dabrowa-mor-review` (title), `bsb` (Leviticus 23:40).
+
+**4.17** (Tradition) What the rabbis remembered, in the Jerusalem Talmud: "Aqiba my teacher used to preach, there appeared a star out of Jacob", and "When Rebbi Aqiba saw Bar Koziba he said, this is King Messias." Another rabbi answered: "Aqiba! Grass will grow from your jaws" and still the son of David would not have come. The verse is Numbers 24:17: "A star will come forth from Jacob, and a scepter will arise from Israel." The Talmud also says "Three and a half years did Hadrian encircle Bettar", that "500 schools were in Bettar, the smallest one for not less than 500 children", that the children were killed (the passage says each was bound in his book and burned), and, in the voice of the one survivor, "of them only I remained". The Mishnah lists among the griefs of the Ninth of Av: "the Temple was destroyed the first and second times, Betar was taken, and the city ploughed over". These are later memories and their numbers are not history; Dąbrowa reports the judgement that the sources on the revolt "in Talmudic and Christian literature are not only unreliable, but in fact do not contain any valuable content", and that Mor rejects "the view that his leadership was a messianic one". Source: `sefaria-jerusalem_talmud_taanit-4-5` (Taanit 4:5 and 4:6, Guggenheimer), `bsb` (Numbers 24:17), `dabrowa-mor-review` (pp. 244 to 245).
+
+**4.18** (Debated) The cause and course of the war in Dio: "At Jerusalem he founded a city in place of the one which had been razed to the ground, naming it Aelia Capitolina, and on the site of the temple of the god he raised a new temple to Jupiter. This brought on a war of no slight importance nor of brief duration". Dio gives the Jewish reason: "for the Jews deemed it intolerable that foreign races should be settled in their city and foreign religious rites planted there". "First of these was Julius Severus, who was dispatched from Britain", who won "by depriving them of food and shutting them up". Historians still argue over the cause: Dąbrowa reports that none of the sources "answers the question about the immediate reason for the outbreak", and that Mor puts "the establishment of Colonia Aelia Capitolina around 130 CE". Source: `dio-69` (69.12 to 13), `dabrowa-mor-review` (pp. 244 to 245).
+
+**4.19** (Historical consensus) After the war. Eusebius, citing a lost second-century writer: "the whole nation was prohibited from this time on by a decree, and by the commands of Adrian, from ever going up to the country about Jerusalem." "Such is the account of Aristo of Pella." Justin says the same to Trypho: "not one of you may go up to Jerusalem". Eusebius says that until then there had been "fifteen bishops in succession there, all of whom are said to have been of Hebrew descent", and that afterwards "the church there was now composed of Gentiles, the first one to assume the government of it after the bishops of the circumcision was Marcus". Eusebius calls the leader "Barcocheba (which signifies a star)". The list of fifteen is Eusebius's report of what "are said"; it is marked so in the story. Source: `eusebius-he-4` (4.5 to 4.6), `justin-trypho-2` (Dialogue 16).
+
+**4.20** (Historical consensus) Trypho's case as Justin gives it. His friends "laughed; but Trypho just smiled". He objects that Christians "observe no festivals or sabbaths, and do not have the rite of circumcision; and further, resting your hopes on a man that was crucified, you yet expect to obtain some good thing from God, while you do not obey His commandments". His advice: "first be circumcised, then observe what ordinances have been enacted with respect to the Sabbath", and "you, having accepted a groundless report, invent a Christ for yourselves". Source: `justin-trypho` (Dialogue 8), `justin-trypho-2` (Dialogue 10).
+
+**4.21** (Debated) Justin's hard words to Trypho. Circumcision was given, he says, "that you alone may suffer that which you now justly suffer; and that your land may be desolate, and your cities burned with fire". He gives the reason: "these things have happened to you in fairness and justice, for you have slain the Just One, and His prophets before Him; and now you reject those who hope in Him". He is speaking to "you", Trypho's people as a whole, and laying the death of Jesus on them; this is Justin's charge, reported as his. The Scriptures are "your Scriptures, or rather not yours, but ours". He charges "cursing in your synagogues those that believe in Christ". Whether that refers to a set synagogue prayer (the birkat ha-minim) is argued: Langer writes that the prayer "was understood by Jerome and Ephiphanius and perhaps even by Justin to curse Christians", and asks "were the original minim Christians?" Source: `justin-trypho-2` (Dialogue 16, 29), `langer-2009` (p. 1).
+
+**4.22** (Historical consensus) Trypho says: "it were good for us if we obeyed our teachers, who laid down a law that we should have no intercourse with any of you". Asked whether a believer in Christ who keeps the law of Moses will be saved, Justin answers: "In my opinion, Trypho, such an one will be saved, if he does not strive in every way to persuade other men", meaning Gentile believers, to do the same. Of Christians who think otherwise: "these do not venture to have any intercourse with or to extend hospitality to such persons; but I do not agree with them." Source: `justin-trypho-3` (Dialogue 38, 47).
+
+**4.23** (Historical consensus) The parting. Trypho: "I confess that I have been particularly pleased with the conference", and "since you are on the eve of departure, and expect daily to set sail, do not hesitate to remember us as friends when you are gone." Nobody in the book changes sides. Source: `justin-trypho-9` (Dialogue 142).
+
+**4.24** (Debated) Marcion and the origin of evil. Tertullian, his opponent, calls him "that shipmaster of Pontus" and says that "while morbidly brooding over the question of the origin of evil" he "found the Creator declaring, I am He that creates evil", and "presumed that there ought to be another god". Tertullian names his book: "Marcion's Antitheses". The verse in the BSB: "I form the light and create the darkness; I bring prosperity and create calamity. I, the LORD, do all these things." Moll (2011) agrees that "The key passage for him was Isa. 45:7", says he kept "the Gospel of Luke and ten Letters of Paul", and argues, as his own reading, that Marcion took the Jewish Scriptures as true reports of a real and evil god: "He based his view of this evil Creator completely on Old Testament testimony." Moll also argues that Marcion "was concerned with a defense of the Jews. After all, it was not the Jews who chose this evil deity as their God, it was he who chose them as his people". On the cuts, Moll says Marcion altered the New Testament "above all by cutting out all passages from the remaining texts which show any positive reference to the Old Testament"; so both Luke and the letters of Paul were cut (Irenaeus says the same, 4.04). Moll puts his birth "ca. 100-110 AD in the region of Pontus (northern part of today’s Turkey)" and his death "about 165 AD". Source: `tertullian-prescription` (30), `tertullian-marcion-1` (1.2, 1.19), `bsb` (Isaiah 45:7), `moll-marcion` (whole article).
+
+**4.25** (Debated) The trial, from the short account called the Martyrdom of Justin. Rusticus: "Where do you assemble?" Justin: "Where each one chooses and can: for do you fancy that we all meet in the very same place?" The others: "the woman Charito" said "I am a Christian by the grace of God."; Euelpistus said he was a Christian "having been freed by Christ" and that his parents were "In Cappadocia"; Hierax said "Christ is our true father" and "when I was driven from Iconium in Phrygia, came here"; Pæon said "From our parents we received this good confession." Rusticus asked whether Justin supposed he would ascend to heaven: "I do not suppose it, but I know and am fully persuaded of it." Ordered to sacrifice, they refused: "Do what you will, for we are Christians, and do not sacrifice to idols." Sentence: "be scourged, and led away to suffer the punishment of decapitation, according to the laws". Afterwards "some of the faithful having secretly removed their bodies, laid them in a suitable place". How far to trust it: the Catholic Encyclopedia (1910) calls it "the authentic account of their martyrdom". Two modern reviews of Candida Moss's 2012 book bear on it. Fruchtman speaks of "the later Acts of Justin and His Companions" and of "the later encomiastic texts of his students" (encomiastic: written in praise). Van Henten says the text "also presents the martyrs as philosophers and implies, therefore, that Christianity was a harmless philosophy", and cites a feature found "at least in recension B", so there is more than one version. The translation itself calls the dead "The holy martyrs". No edition of the text was opened, so how closely it follows a court record is not claimed here. Source: `justin-martyrdom` (1 to 5), `cathen-justin` (Life), `bmcr-moss-2012`, `henten-moss-review`.
+
+**4.26** (Debated) Crescens. Justin wrote: "I too, therefore, expect to be plotted against and fixed to the stake, by some of those I have named, or perhaps by Crescens, that lover of bravado and boasting". Eusebius says Justin died "in consequence of a plot laid against him by Crescens". The Catholic Encyclopedia: "this is credible, but not certain; Eusebius has apparently no other reason for affirming it than the two passages cited above from Justin and Tatian". The account of the trial does not name Crescens. Source: `justin-2apol` (Second Apology 3), `eusebius-he-4` (4.16.1), `cathen-justin` (Life).
 
 ### Chapter 5
 
@@ -1258,6 +1359,15 @@ fetched beside it).
 - `ecw-ignatius`: Early Christian Writings, "Ignatius of Antioch", quoting William R. Schoedel, "Ignatius and the Letters of Ignatius", Anchor Bible Dictionary (Doubleday, 1992) 3:384-385. https://www.earlychristianwritings.com/ignatius.html Scholarly, read in quotation. Rights reserved.
 - `ecw-didache`: Early Christian Writings, "Didache", quoting Jonathan Draper, "The Jesus Tradition in the Didache", Gospel Perspectives 5 (JSOT Press, 1985) 269-287, and Stephen J. Patterson. https://www.earlychristianwritings.com/didache.html Scholarly, read in quotation. Rights reserved.
 
+### Opened for chapter 4
+
+- `justin-trypho-2` to `justin-trypho-9`: Justin Martyr, Dialogue with Trypho, chapters 10 to 142, translated by Marcus Dods and George Reith, Ante-Nicene Fathers 1 (Christian Literature Publishing Co., 1885), as at New Advent, https://www.newadvent.org/fathers/01282.htm to 01289.htm. Primary; translation public domain.
+- `livius-barkochba-letters`: "Four letters of Bar Kochba", Livius.org (Jona Lendering), translations from Yigael Yadin, Bar-Kokhba (1971), https://www.livius.org/sources/content/four-letters-of-bar-kochba/. Primary texts in a modern translation; rights reserved.
+- `cojs-barkokhba-letters`: Bar Kokhba letters, Center for Online Judaic Studies, translations credited there to Yadin, Fitzmyer and Harrington, and Schiffman. Primary texts in modern translation; rights reserved. The URL is the one in the saved page.
+- `moll-marcion`: Sebastian Moll, "A New Portrait of Marcion", The Bible and Interpretation, August 2011, https://bibleinterp.arizona.edu/articles/mol358031. Scholarly (summary of his The Arch-Heretic Marcion, Mohr Siebeck, 2010); rights reserved.
+- `dabrowa-mor-review`: Edward Dąbrowa, review of Menahem Mor, The Second Jewish Revolt: The Bar Kokhba War, 132–136 CE (Brill, 2016), Electrum 23 (2016), 243–246, doi 10.4467/20800909EL.16.016.5835, www.ejournals.eu/electrum. Scholarly; rights reserved (open access journal).
+- Already saved and used here for the first time in this chapter: `bmcr-moss-2012` and `henten-moss-review` (two reviews of Candida Moss, Ancient Christian Martyrdom, 2012; scholarly, detailed under chapter 5), `langer-2009` (Ruth Langer, review of Teppler, Birkat HaMinim, Studies in Christian-Jewish Relations 4, 2009; scholarly), `sefaria-jerusalem_talmud_taanit-4-5` (Heinrich Guggenheimer's translation and notes, De Gruyter; scholarly, CC BY as given by Sefaria).
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -1353,3 +1463,16 @@ fetched beside it).
 - Why Ignatius was condemned, and how he died. His letters stop before Rome.
 - The date of the Didache (3.28).
 - Sherwin-White's commentary (1966), Downing's article (1988) and Radice's notes were read only as quoted in the Dickinson commentary and in García-Madurga. James Corke-Webster, "Trouble in Pontus" (TAPA 147, 2017) sat behind a repository that refused automated reading and was not used.
+
+### Chapter 4, still open
+
+- The bath. The name "Timiotinian" is how the 1885 translation prints it; Snyder, "Above the Bath of Myrtinus" (Harvard Theological Review 100, 2007) argues about the name and place, but only its abstract page could be opened, so nothing rests on it.
+- The three forms (recensions) of the Martyrdom of Justin, and which is oldest: no modern edition opened. Van Henten's review (4.25) shows there is more than one. The story quotes the 1885 translation and says the account survives in more than one version.
+- "a servant of Cæsar": usually taken to mean a slave of the emperor's household; no source opened says so, and the story only quotes the words.
+- Whether Trypho was a real person, and how far the Dialogue reports a real talk: only the 1910 Catholic Encyclopedia judgement was opened. Den Dulk, Between Jews and Heretics (2018), and other open books on this sat behind sites that refuse automated reading.
+- Justin's claim that Bar Kokhba punished Christians (4.06): no modern study of it was opened.
+- The money Marcion gave the Roman church: the 1885 translation of Tertullian prints "two hundred sesterces", Moll says 200,000. The story leaves the sum out.
+- That Marcion's father was a bishop (Catholic Encyclopedia, from Epiphanius): Moll calls it "in all probability fallacious". Left out.
+- Whether "Verissimus the Philosopher" in the Apology's address is the later emperor Marcus Aurelius: taken for granted in reference works, but no source opened states it, so the story does not say it.
+- The date when the Jerusalem Talmud was compiled: not sourced here; the story says only "later".
+- What happened to the woman of the Second Apology, and whether the emperor read either Apology: unknown.
