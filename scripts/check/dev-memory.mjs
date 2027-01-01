@@ -19,6 +19,7 @@ import { chromium } from "@playwright/test";
 
 const label = process.argv[2] ?? "run";
 const out = process.argv[3];
+const MARKER = `Edited ${label}`;
 const PORT = 3020;
 const BASE = `http://127.0.0.1:${PORT}`;
 const QUIET_S = 60;
@@ -82,7 +83,23 @@ function footprint(pid) {
   };
 }
 
+/** A dev server already using this checkout's .next/dev: Next writes its pid in the lock. */
+function devServerHere() {
+  try {
+    const { pid } = JSON.parse(readFileSync(".next/dev/lock", "utf8"));
+    process.kill(pid, 0);
+    return pid;
+  } catch {
+    return null;
+  }
+}
+
 if (serverPid()) throw new Error(`Something already listens on :${PORT}`);
+const other = devServerHere();
+if (other)
+  throw new Error(
+    `This checkout's dev server is running (pid ${other}); stop it first, or measure in a worktree`,
+  );
 rmSync(".next/dev", { recursive: true, force: true });
 const server = spawn(
   "npm",
@@ -92,8 +109,19 @@ const server = spawn(
 let log = "";
 for (const s of [server.stdout, server.stderr]) s.on("data", (d) => (log += d));
 
-const kept = [CONTENT, COMPONENT].map((e) => [e.file, readFileSync(e.file)]);
-const putBack = () => kept.forEach(([f, b]) => writeFileSync(f, b));
+/** Files this run has edited: what they said before, and what it wrote. */
+const edited = new Map();
+/** Undoes this run's edits, never one somebody else made meanwhile. */
+const putBack = () => {
+  for (const [file, { before, wrote }] of edited) {
+    if (readFileSync(file, "utf8") === wrote) writeFileSync(file, before);
+    else
+      console.error(
+        `${file} was changed by someone else during the run: left as it is, so take out "${MARKER}" by hand`,
+      );
+  }
+  edited.clear();
+};
 const stop = () => {
   putBack();
   try {
@@ -113,11 +141,13 @@ try {
     const now = serverPid();
     if (!now) return;
     pid = now; // a restarted server is a new process
-    const f = {
-      s: Math.round((Date.now() - t0) / 1000),
-      pid,
-      ...footprint(pid),
-    };
+    let size;
+    try {
+      size = footprint(pid);
+    } catch {
+      return; // it went between the two calls; the next sample finds the new one
+    }
+    const f = { s: Math.round((Date.now() - t0) / 1000), pid, ...size };
     samples.push(f);
     return f;
   };
@@ -143,15 +173,15 @@ try {
   };
   /** Edits the file, then reloads until the change shows; how long it took. */
   const edit = async (e) => {
-    const marker = `Edited ${label}`;
-    writeFileSync(
-      e.file,
-      readFileSync(e.file, "utf8").replace(e.from, `${marker} ${e.from}`),
-    );
+    const before = readFileSync(e.file, "utf8");
+    const wrote = before.replace(e.from, `${MARKER} ${e.from}`);
+    if (wrote === before) throw new Error(`${e.file}: "${e.from}" is gone`);
+    edited.set(e.file, { before, wrote });
+    writeFileSync(e.file, wrote);
     const at = Date.now();
     for (;;) {
       await open(e.page);
-      if ((await page.content()).includes(marker)) break;
+      if ((await page.content()).includes(MARKER)) break;
       if (Date.now() - at > 60_000) throw new Error(`${e.file}: never showed`);
     }
     return Date.now() - at;
@@ -169,6 +199,7 @@ try {
   await page.goto("about:blank");
   await sleep(QUIET_S * 1000);
   const idle = sample();
+  if (!idle) throw new Error("No reading after the quiet spell");
   const afterQuiet = await open("/read/genesis");
   const busy = samples.slice(0, busyEnd).map((s) => s.total);
   const sorted = [...busy].sort((a, b) => a - b);
