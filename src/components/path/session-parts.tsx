@@ -238,13 +238,13 @@ function ModeOffer() {
       <p className="type-ui-label text-ink-muted">A challenge for you</p>
       <p className="mt-(--space-3) font-reading text-lg leading-relaxed">
         If you&rsquo;d like to earn the gilt stamp in your passport for this
-        stop and every other, take the Scholar&rsquo;s path: a few questions at
+        step and every other, take the Scholar&rsquo;s path: a few questions at
         each idea, to hold on to what you&rsquo;re learning. Answer them right
         and the gilt is yours; you can always come back and try again.
       </p>
       <p className="mt-(--space-3) font-reading text-lg leading-relaxed">
         Or you can simply explore. You&rsquo;ll collect a traveller&rsquo;s
-        stamp at each stop, and we&rsquo;ll track your progress either way.
+        stamp at each step, and we&rsquo;ll track your progress either way.
       </p>
       <div className="mt-(--space-5) flex flex-wrap gap-(--space-3)">
         <Button onClick={() => setMode("scholar")}>

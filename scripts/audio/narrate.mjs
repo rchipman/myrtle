@@ -137,7 +137,7 @@ function ideaDirs() {
 /** What the mode offer says after its path's own first sentence
  * (narration-quiz-invite-voice): Rob's words, as ModeOffer shows them. */
 const MODE_OFFER_TAIL =
-  "Now we have a challenge for you. If you'd like to earn the gilt stamp in your passport for this stop and every other, take the Scholar's path: a few questions at each idea, to hold on to what you're learning. Answer them right and the gilt is yours, and you can always come back and try again. Or you can simply explore. You'll collect a traveller's stamp at each stop, and we'll track your progress either way. Choose below. You can change it any time in Settings, under Questions.";
+  "Now we have a challenge for you. If you'd like to earn the gilt stamp in your passport for this step and every other, take the Scholar's path: a few questions at each idea, to hold on to what you're learning. Answer them right and the gilt is yours, and you can always come back and try again. Or you can simply explore. You'll collect a traveller's stamp at each step, and we'll track your progress either way. Choose below. You can change it any time in Settings, under Questions.";
 
 /** Every line the path speaks, keyed `<stop>/<part>`, `_path/<part>`, `_idea/<id>`. */
 function lines() {

@@ -1060,6 +1060,19 @@
         }
       ]
     },
+    "wisdom-and-a-temple /art/paths/wisdom-and-a-temple-swap.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Doré's illustrated Bible, La Grande Bible de Tours, was published in 1866, with designs cut as wood engravings.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gustave_Doré"
+          ]
+        }
+      ]
+    },
     "wisdom-and-a-temple /art/portraits/sketch-solomon-medallion.webp": {
       "maker": null,
       "note": false,
@@ -1361,6 +1374,35 @@
         }
       ]
     },
+    "exiles-in-babylon /art/paths/exiles-in-babylon-swap.webp": {
+      "maker": "Raphael",
+      "note": false,
+      "claims": [
+        {
+          "text": "Raphael's Vision of Ezekiel is a small oil panel dated about 1517 to 1518.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ezekiel%27s_Vision_(Raphael)",
+            "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+          ]
+        },
+        {
+          "text": "It is kept in the Palatine Gallery of the Palazzo Pitti in Florence.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ezekiel%27s_Vision_(Raphael)",
+            "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+          ]
+        },
+        {
+          "text": "A small figure lit by a ray of light at the lower left is usually identified as Ezekiel.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.uffizi.it/en/artworks/ezekiel-raphael"
+          ]
+        }
+      ]
+    },
     "exiles-in-babylon /art/portraits/placeholder-man-b-medallion.webp": {
       "maker": null,
       "note": false,
@@ -1561,30 +1603,29 @@
       "note": false,
       "claims": []
     },
-    "esther-in-susa /art/ideas/esther/bol-esther-mordecai.webp": {
-      "maker": "Ferdinand Bol",
+    "esther-in-susa /art/ideas/esther/gelder-esther-mordecai.webp": {
+      "maker": "Aert de Gelder",
       "note": true,
       "claims": [
         {
-          "text": "Ferdinand Bol was born in Dordrecht, was an apprentice of Rembrandt and lived in his house in Amsterdam.",
+          "text": "Esther and Mordecai by Aert de Gelder is an oil on canvas of 1685 in the Museum of Fine Arts, Budapest (inventory 1342).",
           "certainty": "consensus",
           "sources": [
-            "https://en.wikipedia.org/wiki/Ferdinand_Bol"
+            "https://commons.wikimedia.org/wiki/File:Aert_de_Gelder_004.jpg",
+            "https://www.wikidata.org/wiki/Q5849319"
           ]
         },
         {
-          "text": "In 1669 Bol married Anna van Erckel, a widow, and afterward retired from painting.",
+          "text": "Aert de Gelder was born and died in Dordrecht, worked in Rembrandt's Amsterdam studio from 1661 to 1663, and was one of Rembrandt's last pupils.",
           "certainty": "consensus",
           "sources": [
-            "https://en.wikipedia.org/wiki/Ferdinand_Bol"
+            "https://en.wikipedia.org/wiki/Aert_de_Gelder"
           ]
         },
         {
-          "text": "The painting is dated 1654 on its Commons record, oil on canvas, in the Hermitage; the Hermitage catalogues it as Nathan and Bathsheba.",
-          "certainty": "debated",
-          "sources": [
-            "https://commons.wikimedia.org/wiki/File:%27Esther_and_Mordecai%27_by_Ferdinand_Bol,_1654,_The_Hermitage.JPG"
-          ]
+          "text": "Mordecai sends Esther word that she may have come to the kingdom for such a time as this.",
+          "certainty": "scripture",
+          "sources": []
         }
       ]
     },
@@ -1746,6 +1787,41 @@
       "claims": []
     },
     "word-became-flesh /art/paths/word-became-flesh.webp": {
+      "maker": "Gerard van Honthorst",
+      "note": true,
+      "claims": [
+        {
+          "text": "Gerard van Honthorst was born in Utrecht in 1592 and was in Rome from about 1616 to 1620.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerard_van_Honthorst"
+          ]
+        },
+        {
+          "text": "Italians called him Gherardo delle Notti, Gerard of the Night, though the nickname spread mainly later.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+            "https://en.wikipedia.org/wiki/Adoration_of_the_Child_(Honthorst)"
+          ]
+        },
+        {
+          "text": "The Adoration of the Child dates from about 1619 to 1621 and is in the Uffizi, Florence.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Adoration_of_the_Child_(Honthorst)"
+          ]
+        },
+        {
+          "text": "John says the light shines in the darkness.",
+          "certainty": "scripture",
+          "sources": [
+            "https://www.biblegateway.com/passage/?search=John+1%3A5&version=NIV"
+          ]
+        }
+      ]
+    },
+    "word-became-flesh /art/paths/word-became-flesh-swap.webp": {
       "maker": "Gerard van Honthorst",
       "note": true,
       "claims": [
@@ -4291,15 +4367,8 @@
     },
     "esther-in-susa /art/ideas/esther/gelder-purim-letter.webp": {
       "maker": "Aert de Gelder",
-      "note": true,
+      "note": false,
       "claims": [
-        {
-          "text": "Aert de Gelder was born and died in Dordrecht, worked in Rembrandt's Amsterdam studio from 1661 to 1663, and was one of Rembrandt's last pupils.",
-          "certainty": "consensus",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Aert_de_Gelder"
-          ]
-        },
         {
           "text": "He was the only Dutch artist to paint in the tradition of Rembrandt's late style into the 18th century, and his works include several Esther subjects.",
           "certainty": "consensus",
@@ -4839,13 +4908,20 @@
     },
     "he-is-risen /art/chapters/matt-1.webp": {
       "maker": "Georges de La Tour",
-      "note": false,
+      "note": true,
       "claims": [
         {
           "text": "The Dream of Saint Joseph by Georges de La Tour dates from about 1640 and is in the Nantes Museum of Arts.",
           "certainty": "consensus",
           "sources": [
             "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_The_Dream_of_St_Joseph_-_WGA12344.jpg"
+          ]
+        },
+        {
+          "text": "La Tour worked in Lunéville in Lorraine and was given the title Painter to the King in 1638; he was forgotten after his death, until the German scholar Hermann Voss rediscovered his work in 1915.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Georges_de_La_Tour"
           ]
         },
         {
@@ -13061,26 +13137,28 @@
         }
       ]
     },
-    "esther-goes-in /art/ideas/esther/bol-esther-mordecai.webp": {
-      "maker": "Ferdinand Bol",
-      "note": true,
+    "esther-goes-in /art/ideas/esther/gelder-esther-mordecai.webp": {
+      "maker": "Aert de Gelder",
+      "note": false,
       "claims": [
         {
-          "text": "Bol was born in Dordrecht, the son of a surgeon, was an apprentice of Rembrandt and lived in his house; in 1669 he married Anna van Erckel, a widow, and retired from painting.",
+          "text": "Esther and Mordecai by Aert de Gelder is an oil on canvas of 1685 in the Museum of Fine Arts, Budapest (inventory 1342).",
           "certainty": "consensus",
           "sources": [
-            "https://en.wikipedia.org/wiki/Ferdinand_Bol"
+            "https://commons.wikimedia.org/wiki/File:Aert_de_Gelder_004.jpg",
+            "https://www.wikidata.org/wiki/Q5849319"
           ]
         },
         {
-          "text": "The painting, dated 1654, in the Hermitage, is filed on Commons as Esther and Mordecai, while its catalogue title is Nathan and Bathsheba, with a question mark.",
+          "text": "De Gelder was a pupil of Rembrandt and painted Hannah Presenting Samuel to Eli.",
           "certainty": "consensus",
           "sources": [
-            "https://commons.wikimedia.org/wiki/File:%27Esther_and_Mordecai%27_by_Ferdinand_Bol,_1654,_The_Hermitage.JPG"
+            "https://en.wikipedia.org/wiki/Aert_de_Gelder",
+            "https://agnes.queensu.ca/explore/collections/object/hannah-presenting-samuel-to-eli/"
           ]
         },
         {
-          "text": "Mordecai urges Esther to go to the king.",
+          "text": "Mordecai urges Esther to go to the king and plead for her people.",
           "certainty": "scripture",
           "sources": []
         }
@@ -14422,13 +14500,20 @@
     },
     "son-of-david-born /art/chapters/matt-1.webp": {
       "maker": "Georges de La Tour",
-      "note": false,
+      "note": true,
       "claims": [
         {
           "text": "The Dream of Saint Joseph by La Tour dates from about 1640.",
           "certainty": "consensus",
           "sources": [
             "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_The_Dream_of_St_Joseph_-_WGA12344.jpg"
+          ]
+        },
+        {
+          "text": "La Tour was the son of a baker, from Vic-sur-Seille in Lorraine, and was given the title Painter to the King in 1638.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Georges_de_La_Tour"
           ]
         },
         {

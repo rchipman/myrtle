@@ -220,7 +220,15 @@ describe.each(DESCRIBED_PATHS)(
               }
               for (const v of views) met[v].add(n.maker);
             }
-        expect(wrong).toEqual([]);
+        // only the Job side stop meets La Tour before Matthew 1's picture, and
+        // a reader may pass it by, so the note is said (la-tour-notes-first-telling)
+        expect(wrong).toEqual(
+          PATH === "whole-story"
+            ? [
+                "he-is-risen /art/chapters/matt-1.webp: Georges de La Tour again",
+              ]
+            : [],
+        );
         // Go further parts whose maker is known: none would pass on nothing
         expect(checked).toBeGreaterThan(PATH === "whole-story" ? 20 : 2);
       },

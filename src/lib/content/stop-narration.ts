@@ -131,9 +131,9 @@ export type NarrationPart =
       /** Only while this view of the opening shows: its sketch with AI
        * art on ("ai"), its painting with it off ("plain"). */
       view?: "ai" | "plain";
-      /** A deep dive's picture with a nudity swap: the original's part
-       * (false), said while artworks with nudity show, or the swap's (true),
-       * said while they are hidden (dive-narration-player). */
+      /** A picture whose nudity swap has a part of its own (a deep dive's,
+       * or a stop's crop): the original's (false), said while artworks with
+       * nudity show, or the swap's (true), said while they are hidden. */
       modest?: boolean;
       /** Kept in view while a caption is said: the page block it leads into
        * (a deep dive's lead-in, its quote; dive-narration-player). */
@@ -393,13 +393,27 @@ export function stopScript({
       const aiOnly =
         !p.view &&
         /\/art\/(portraits|marks|covers|paths\/sketch)\//.test(p.src);
-      return say(artKey(p.src), {
-        picture: p.src,
+      const shown = {
         ...(p.card !== undefined && { card: p.card }),
         ...(aiOnly && { view: "ai" as const }),
-        ...(p.swap && { pictureSwap: p.swap }),
         ...(p.view && { view: p.view }),
-      });
+      };
+      // a swap that shows less than the picture has a part of its own, for a
+      // reader who hides artworks with nudity: each hears what they see
+      const own =
+        p.swap && p.swap in art
+          ? say(artKey(p.swap), { picture: p.swap, modest: true, ...shown })
+          : [];
+      if (own.length) told.add(p.swap!);
+      return [
+        ...say(artKey(p.src), {
+          picture: p.src,
+          ...(p.swap && { pictureSwap: p.swap }),
+          ...(own.length && { modest: false }),
+          ...shown,
+        }),
+        ...own,
+      ];
     });
   const picturesOn = (step: string, on?: SlidePicture["on"] | "other") =>
     pictures.filter(

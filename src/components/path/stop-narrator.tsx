@@ -208,6 +208,8 @@ export function StopNarrator({
             // the opening's picture as shown: its sketch, or its painting
             // with AI art off (slide-art-narration)
             (!p.view || p.view === (aiArt === "off" ? "plain" : "ai")) &&
+            // and its nudity swap's own part, where it has one
+            (p.modest === undefined || p.modest === hideNudity) &&
             // what the reader left out (narration-options)
             kept(p, { pictureTalk, asides: asidesOn }))),
     );

@@ -143,7 +143,10 @@ failures):
   a Go further's pictures too, told after More to know and after the
   passage as the sheet sets them, as an aside).
   The opening's `picture` line gives way where its picture has an `art`
-  part. Per path: `award`,
+  part. A painting tagged for nudity may have a second part in `art`, keyed
+  by its swap's file, for a crop that leaves out what the whole work's part
+  describes: the two then carry `modest`, and a reader hears the one for the
+  picture they see. With no swap part, both hear the one. Per path: `award`,
   `arcAwards`, `asides` (`world`, `spotlight`: wordings taken in turn),
   `check`, `checkExplorer`, `review`, `reflectStop` (where a stop has none)
   and `further` (each idea's invitation into its Go further, by idea id; played on that idea's own further-N step, open to every reader).

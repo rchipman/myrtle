@@ -231,6 +231,9 @@ describe.each(DESCRIBED_PATHS)(
             .flatMap((s) => clips(script[s]))
             .filter((c) => c.picture);
           for (const c of told) {
+            // a swap's own part is the same picture, told to the reader who
+            // hides artworks with nudity: it stands in for the original's
+            if (c.modest) continue;
             const n = notes[`${stop} ${c.picture}`];
             if (!n?.maker) continue;
             const views = c.view ? [c.view] : (["ai", "plain"] as const);
@@ -256,6 +259,38 @@ describe.each(DESCRIBED_PATHS)(
                 "the-door-opens /art/ideas/acts/bruegel-conversion-of-paul.webp: Pieter Bruegel the Elder again (plain)",
               ],
         );
+      },
+    );
+
+    it.runIf(PATH === "whole-story")(
+      "tells an opening's crop in its own words to a reader who hides nudity",
+      () => {
+        for (const stop of [
+          "wisdom-and-a-temple",
+          "exiles-in-babylon",
+          "word-became-flesh",
+        ]) {
+          const { found, script } = all.find((s) => s.stop === stop)!;
+          const { picture } = found.session;
+          const of = (modest: boolean) =>
+            clips(script.where).filter(
+              (c) => c.view === "plain" && c.modest === modest,
+            );
+          expect(
+            of(false).map((c) => c.picture),
+            stop,
+          ).toEqual([picture!.src]);
+          expect(
+            of(true).map((c) => c.picture),
+            stop,
+          ).toEqual([picture!.swap!.src]);
+          expect(of(true)[0].text, stop).not.toBe(of(false)[0].text);
+          // and never a second time on the spotlight
+          expect(
+            clips(script.spotlight).some((c) => c.picture?.includes("-swap")),
+            stop,
+          ).toBe(false);
+        }
       },
     );
 

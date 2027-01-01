@@ -71,7 +71,7 @@ function label(p: Extract<NarrationPart, { kind: "clip" }>) {
     owner === "_idea" || (further && /^(deeper|claim)-\d+$/.test(base))
       ? "Slide text"
       : p.picture
-        ? `Picture (${p.picture}${p.view ? `, AI art ${p.view === "ai" ? "on" : "off"} only` : ""})`
+        ? `Picture (${p.picture}${p.view ? `, AI art ${p.view === "ai" ? "on" : "off"} only` : ""}${p.modest === undefined ? "" : `, nudity ${p.modest ? "hidden" : "shown"}`})`
         : "Narrator's frame";
   const mode =
     p.mode === "explorer"
