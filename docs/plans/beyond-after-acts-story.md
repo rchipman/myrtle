@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to six of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Perpetua at Carthage; not settled.
+summary: Draft of chapters one to seven of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Origen and his critic; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first six of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first seven of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -547,3 +547,87 @@ He was no neutral witness. By then, about 211, he followed the Montanists, who c
 > **Seed.** _How the faith spread._ Kill us and we multiply, Tertullian told the governors: "the blood of Christians is seed". He reports the other side's cry too. If the river Tiber floods or the Nile fails, "the cry is, Away with the Christians to the lion!" And he boasts: "We are but of yesterday, and we have filled every place among you". A modern historian's rough reckoning is far smaller: just over 200,000 Christians in the year 200, in an empire of about 60 million. He stresses that his figures are guesses.
 
 In the years when Perpetua was in prison, a father was arrested in Alexandria in Egypt. His son, not quite seventeen, wanted to go and die beside him. His mother stopped him: she "hid all his clothing". The boy's name was Origen.
+
+## The scholar and the critic
+
+### His mother hid his clothes
+
+_This chapter tells of a father beheaded, of a young man who harmed his own body, and of an old man tortured in prison._
+
+About 202, in "the tenth year of the reign of Severus", in Alexandria in Egypt, a Christian named Leonides was arrested. His eldest son, Origen, wanted to go and die with him. His mother begged him not to. When that failed she "hid all his clothing, and thus compelled him to remain at home". So he wrote to his father instead: "Take heed not to change your mind on our account."
+
+Leonides was beheaded. The family's goods were taken for the emperor's treasury. Origen "was left with his mother and six younger brothers when he was not quite seventeen years old". All this comes from Eusebius, a bishop who wrote about a century later and admired him greatly.
+
+In "his eighteenth year" the bishop, Demetrius, put him in charge of the school where new believers were taught. He sold his books of Greek literature for a payment of "four oboli a day", small coins, and lived on that. He slept on the floor.
+
+_The next paragraph tells of something he did to his own body. It is told because his bishop later used it against him._
+
+Jesus had said, "There are eunuchs who have made themselves eunuchs for the kingdom of heaven's sake" (Matthew 19:12, as Eusebius quotes it). A eunuch is a castrated man. Eusebius says Origen took the words "in too literal and extreme a sense" and "carried out in action the word of the Saviour". He gives a second reason: Origen taught "women as well as men" and wanted no gossip.
+
+Eusebius, his admirer, says it showed "an immature and youthful mind", but also "the highest proof of faith". A later enemy of Origen, Epiphanius, could not confirm the story.
+
+### Seven secretaries
+
+People came to him who were not of the church at all: "a great many heretics, and not a few of the most distinguished philosophers, studied under him diligently". He taught the "less learned" their ordinary school subjects too. One who came was a rich man named Ambrose, a follower of the teacher Valentinus. Origen won him over.
+
+Ambrose then paid for a writing workshop. Origen "dictated to more than seven amanuenses, who relieved each other at appointed times". Amanuenses are secretaries who take dictation. There were as many copyists, "besides girls who were skilled in elegant writing". The young women who made the fair copies have no names in the record.
+
+> **An empress sends for a Bible teacher.** _How the faith spread._ The emperor Alexander's mother, "Mammæa by name", was staying at Antioch in Syria when Origen's name reached her. Eusebius says "she sent for him with a military escort". He stayed a while, showed her "many things which were for the glory of the Lord", and hurried back to his school. Eusebius calls her "a most pious woman". He does not say she became a Christian.
+
+His own bishop, Demetrius, turned against him. The bishops of Caesarea and Jerusalem "ordained him a presbyter", an elder of the church. Demetrius answered by writing about the deed of Origen's youth "to the bishops throughout the world". Eusebius puts it down to envy. But the two had ordained Demetrius's own teacher without telling him. A later report says councils at Alexandria banished Origen and took away his rank. About 232 he settled at Caesarea, on the coast of Palestine.
+
+### A Bible in six columns
+
+Most Christians read the Old Testament in a Greek translation. Origen wanted what lay behind it. He "learned the Hebrew language" and got the Hebrew Scriptures for himself from Jews. He collected every Greek translation he could find. One of them, he noted, "he found it in a jar in Jericho".
+
+Then he had them written out side by side: the Hebrew, the Hebrew spelled in Greek letters, and four Greek translations. Six columns gave the work its name, the Hexapla. Each line held "one or at most two Hebrew words". One scholar reckoned the whole at 6500 pages. Another thought it nearer twice that. No complete copy seems ever to have been made, and the original is lost.
+
+> **A leaf from Cairo.** _Found in our time._ For centuries scholars knew the Hexapla from quotations, notes in old Bibles and a Syriac translation of its main Greek column. No one had seen its columns side by side. Then pages of a later copy were found in Milan in 1896, and in 1900 a scrap of another turned up in a genizah in Cairo, a synagogue storeroom for worn-out writings: part of Psalm 22. It is a palimpsest, a page scraped clean and written over. The leaf is now in Cambridge University Library. Both copies leave out the first column, the Hebrew. In 1910 they were the only connected pieces known.
+
+### Wood, stones and free will
+
+Is anyone free to choose God, or is it settled before we are born? The question came to Origen from the Bible's own hard verses, which he says are enough "to trouble the multitude". God says, "I will harden Pharaoh's heart". Paul asks, "Hath not the potter power over the clay, of the same lump to make one vessel unto honour, and another to dishonour?"
+
+And it came from other teachers. They used these verses, Origen says, to teach that some souls are "ruined natures incapable of salvation" and others are saved and cannot be lost, whatever either does. Others blamed the stars. Against both, he says the church teaches "that every rational soul is possessed of free-will and volition".
+
+His answers are pictures. To blame what is outside us is to call ourselves "pieces of wood and stones". Why was Pharaoh's heart hardened? The same sun, Origen says, melts wax and dries mud, "by the same heat". God acts the same way on everyone. What happens next depends on the heart. And God is like a doctor who lets a sickness run for a while, so that the patient "may recover his health more surely".
+
+The potter was hardest. Why would a potter make one pot for honour and another for dishonour out of the same clay? Origen's answer: all souls are "one lump", and what each is made into follows from "certain causes of more ancient date". Souls, he suggested, had already chosen before this life, though scholars argue over just what he meant. A modern scholar says the soul's freedom was the one idea Origen's thinking could never give up.
+
+His freedom reached further than most Christians would follow. One modern account says he taught that "all souls, including the devil himself, will eventually achieve salvation". But in a letter he denied saying so of the devil. Another scholar suggests he meant that the devil would make peace with God but never share the joy of heaven.
+
+Later Christians were split over him. Two famous bishops, Basil and Gregory of Nazianzus, made a book of selections from him. Around 400 others attacked him, and in 543 an emperor had him condemned. In or around 553 he was condemned again, though scholars have argued over whether the great council of that year did it.
+
+The man who put this book into Latin, Rufinus, says he left out what seemed "contrary to Origen's other opinions, and to our own belief". For most of the book his Latin is all we have. The part on free will also survives in Greek, and is quoted here from the Greek.
+
+### The critic
+
+The second question came from outside. About the 170s, by the usual dating, a philosopher named Celsus wrote a book against the Christians called the True Word. It is lost. Every line we have is a line Origen quoted in 248 or 249, in order to answer it.
+
+One modern scholar takes the strong points Origen lets Celsus make as some evidence that he quotes him fairly, at least in the details. Another reminds us that Origen controls everything we see. Ambrose asked for the reply. Origen, by then "over sixty years old", was not keen: "I know not, my pious Ambrosius, why you wished me to write a reply".
+
+Celsus said some Christians dodge questions. Their line is "Do not examine, but believe!" They want no one educated: "Let no one come to us who has been instructed, or who is wise or prudent". They win "only the silly, and the mean, and the stupid, with women and children".
+
+Origen said these were only "a very few individuals", but he granted part of it. Most people have no time for study, so "we teach those men to believe without reasons". But Paul wrote "not many wise", not none, he said, and "let him who wills come to us instructed, and wise, and prudent".
+
+Celsus invents a Jewish speaker and has him ask who saw Jesus risen. "A half-frantic woman, as you state", and perhaps one other, who dreamed it, or wished it, or most likely lied. If Jesus had real power, "he ought to have appeared to those who had ill-treated him, and to him who had condemned him, and to all men universally".
+
+Origen called this "a charge which is not to be lightly passed over". He answered that the death was public, "before all the Jews", and that the disciples then taught it at the risk of their lives, which they would not have done for a story they had made up.
+
+Celsus asked why God would come down at all. "Was it in order to learn what goes on among men?" "Does he not know all things?" Jews and Christians, each sure that God cares most for them, were like "frogs holding council in a marsh". The world was no more made for man than for "lions, or eagles, or dolphins". Origen answered that God does not move from place to place. In coming he "does not give His place or vacate His own seat".
+
+> **Wool-workers and children.** _How the faith spread._ Celsus gives an outsider's picture of how the faith passed from person to person. He had seen, he says, "workers in wool and leather, and fullers", the people who washed cloth, who kept quiet before their masters. But alone with the children and women they told them not to listen to fathers and teachers, and to come "to the leather shop, or to the fuller's shop" to hear more. He meant it as a sneer. Origen replied that before a good father they would speak "with the greatest boldness". Before a bad one, he admitted, "we keep silence".
+
+Last, the empire. If everyone did as the Christians did, Celsus wrote, the emperor would stand alone and the world would fall to "the wildest and most lawless barbarians". He urged them "to fight for him". And their God was no help: the Jews were left without "a patch of ground or a home", and Christians were hunted.
+
+Origen said Christians would not bear arms. They fight by prayer, "keeping their hands pure", for "those who are fighting in a righteous cause". If all Rome believed, "they will not war at all". Of the Jews' loss he wrote that "the entire blame is to be laid upon their crimes, and especially upon their guilt in the treatment of Jesus". That is a charge against a whole people, and it is in his book.
+
+He closed his eight books: "now it remains for the readers of his discourse and of my reply to judge".
+
+### The stocks
+
+_The next paragraph tells of an old man tortured. It is told because he may have died of it._
+
+In 250 the emperor Decius moved against the Christians, and Origen, past sixty, was put in prison. Eusebius lists "torments under the iron collar and in the dungeon", and "many days with his feet stretched four spaces in the stocks", a wooden frame that locked the feet. The judge, he says, tried hard "not to end his life". He outlived Decius and died at Tyre in 253 or 254, "probably", one historian writes, from what had been done to him.
+
+Origen's world was Greek cities and books. Far to the east, a chronicle of the city of Edessa records a flood about 201. Among the losses it lists "the temple of the church of the Christians".

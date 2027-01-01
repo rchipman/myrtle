@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to six in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to seven in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to six
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to seven
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters seven to twelve have backbone notes only.
+Chapters eight to twelve have backbone notes only.
 
 ## How to read the notes
 
@@ -857,6 +857,61 @@ _The greater show_
 - Seed. How the faith spread. Kill us and we ...: 6.08, 6.25, 6.33
 - In the years when Perpetua was in prison, a ...: 6.32
 
+### Chapter 7: The scholar and the critic
+
+_His mother hid his clothes_
+
+- This chapter tells of a father beheaded, of a ...: 7.01, 7.08, 7.12
+- About 202, in the tenth year of the reign ...: 7.10
+- Leonides was beheaded. The family's goods were taken for ...: 7.01, 7.10
+- In his eighteenth year the bishop, Demetrius, put him ...: 7.11
+- The next paragraph tells of something he did to ...: 7.12
+- Jesus had said, There are eunuchs who have made ...: 7.12
+- Eusebius, his admirer, says it showed an immature and ...: 7.12
+
+_Seven secretaries_
+
+- People came to him who were not of the ...: 7.09, 7.13
+- Ambrose then paid for a writing workshop. Origen dictated ...: 7.13
+- An empress sends for a Bible teacher. How the ...: 7.06
+- His own bishop, Demetrius, turned against him. The bishops ...: 7.12, 7.14
+
+_A Bible in six columns_
+
+- Most Christians read the Old Testament in a Greek ...: 7.02
+- Then he had them written out side by side: ...: 7.02, 7.15
+- A leaf from Cairo. Found in our time. For ...: 7.15, 7.16
+
+_Wood, stones and free will_
+
+- Is anyone free to choose God, or is it ...: 7.18
+- And it came from other teachers. They used these ...: 7.17, 7.18
+- His answers are pictures. To blame what is outside ...: 7.19
+- The potter was hardest. Why would a potter make ...: 7.20, 7.21
+- His freedom reached further than most Christians would follow. ...: 7.24, 7.21
+- Later Christians were split over him. Two famous bishops, ...: 7.21, 7.23
+- The man who put this book into Latin, Rufinus, ...: 7.21, 7.22, 7.23
+
+_The critic_
+
+- The second question came from outside. About the 170s, ...: 7.25
+- One modern scholar takes the strong points Origen lets ...: 7.26, 7.27, 7.28
+- Celsus said some Christians dodge questions. Their line is ...: 7.03, 7.29
+- Origen said these were only a very few individuals, ...: 7.03, 7.29, 7.30
+- Celsus invents a Jewish speaker and has him ask ...: 7.31
+- Origen called this a charge which is not to ...: 7.31
+- Celsus asked why God would come down at all. ...: 7.32
+- Wool-workers and children. How the faith spread. Celsus gives ...: 7.04, 7.35
+- Last, the empire. If everyone did as the Christians ...: 7.05, 7.33, 7.36
+- Origen said Christians would not bear arms. They fight ...: 7.05, 7.36
+- He closed his eight books: now it remains for ...: 7.33
+
+_The stocks_
+
+- The next paragraph tells of an old man tortured. ...: 7.08
+- In 250 the emperor Decius moved against the Christians, ...: 7.08, 7.14
+- Origen's world was Greek cities and books. Far to ...: 7.34
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -1187,21 +1242,75 @@ _The greater show_
 
 **7.01** (Historical consensus) Origen's father, Leonides, "was beheaded while his son was still young". The Catholic Encyclopedia puts Origen's birth in 185 and his death in "253 or 254". Sources: `eusebius-he-6` (6.1); `cathen-origen`.
 
-**7.02** (Historical consensus) "So earnest and assiduous was Origen's research into the divine words that he learned the Hebrew language", and he gathered the Greek translations of "Aquila, Symmachus, and Theodotion" beside the Seventy. Source: `eusebius-he-6` (6.16).
+**7.02** (Historical consensus for the Hexapla itself, see 7.15; the jar in Jericho is Eusebius's report of Origen's own words) "So earnest and assiduous was Origen's research into the divine words that he learned the Hebrew language", and he gathered the Greek translations of "Aquila, Symmachus, and Theodotion" beside the Seventy. He found others too; of one "he found it in a jar in Jericho in the time of Antoninus, the son of Severus". He "placed them opposite each other, with the Hebrew text itself". Source: `eusebius-he-6` (6.16).
 
-**7.03** (Historical consensus) Celsus, as quoted by Origen, mocks the Christians' appeal: "Let no one come to us who has been instructed, or who is wise or prudent", and says they can win over "only the silly, and the mean, and the stupid, with women and children." Source: `origen-celsum-3` (Against Celsus 3.44).
+**7.03** (Historical consensus) Celsus, as quoted by Origen, mocks the Christians' appeal: "Let no one come to us who has been instructed, or who is wise or prudent", and says they can win over "only the silly, and the mean, and the stupid, with women and children." Origen says Celsus took this from "a very few individuals who are considered Christians". Source: `origen-celsum-3` (Against Celsus 3.44).
 
-**7.04** (Historical consensus) Celsus again: "We see, indeed, in private houses workers in wool and leather, and fullers, and persons of the most uninstructed and rustic character, not venturing to utter a word in the presence of their elders and wiser masters; but when they get hold of the children privately, and certain women as ignorant as themselves, they pour forth wonderful statements". Source: `origen-celsum-3` (3.55).
+**7.04** (Historical consensus) Celsus again: "We see, indeed, in private houses workers in wool and leather, and fullers, and persons of the most uninstructed and rustic character, not venturing to utter a word in the presence of their elders and wiser masters; but when they get hold of the children privately, and certain women as ignorant as themselves, they pour forth wonderful statements". They tell the children to come "to the leather shop, or to the fuller's shop". The charge at its heart: the workers tell the children "that they ought not to give heed to their father and to their teachers, but should obey them". Source: `origen-celsum-3` (3.55).
 
-**7.05** (Historical consensus) "Celsus urges us to help the king with all our might", "to fight for him". Origen answers that Christians help by prayer, "and the more any one excels in piety, the more effective help does he render to kings, even more than is given by soldiers". Source: `origen-celsum-8` (8.73).
+**7.05** (Historical consensus) "Celsus urges us to help the king with all our might", "to fight for him". Origen answers that Christians help by prayer, "and the more any one excels in piety, the more effective help does he render to kings, even more than is given by soldiers"; they fight as priests do, "keeping their hands pure". The sentence goes on: "wrestling in prayers to God on behalf of those who are fighting in a righteous cause, and for the king who reigns righteously". Source: `origen-celsum-8` (8.73).
 
-**7.06** (Historical consensus) The emperor's mother, "Mammæa by name", "sent for him with a military escort" to hear him at Antioch. Source: `eusebius-he-6` (6.21.3-4).
+**7.06** (Tradition; Eusebius) The emperor's mother, "Mammæa by name", "sent for him with a military escort" to hear him at Antioch. Eusebius calls her "a most pious woman" and says Origen showed her "many things which were for the glory of the Lord"; he does not say she was a Christian. Her son was the emperor Alexander. Source: `eusebius-he-6` (6.21.3-4).
 
-**7.07** (Debated; a hostile source) Hippolytus tells the life of his rival Callistus, bishop of Rome. Callistus was the slave of a Christian master, Carpophorus, who "committed no inconsiderable amount of money" to him; Callistus "tried (the experiment of) a bank in what is called the Piscina Publica". By this account he made away with the deposits and fled, and "his master lodged him in the Pistrinum", the mill where slaves were punished. Let out, he made a disturbance in a synagogue on the Sabbath, was tried before the city prefect and sent "to a mine in Sardinia". When "Marcia, a concubine of Commodus, who was a God-loving female", asked bishop Victor for the names of the martyrs there, Victor left Callistus off the list, and all were released "with the exception of Callistus". He begged on his knees and was let go with the rest. Every detail comes from a man who hated him. Source: `hippolytus-ref-9` (Refutation 9.7).
+**7.07** (Debated; a hostile source) Hippolytus tells the life of his rival Callistus, bishop of Rome. Callistus was the slave of a Christian master, Carpophorus, who "committed no inconsiderable amount of money" to him; Callistus "tried (the experiment of) a bank in what is called the Piscina Publica". By this account he made away with the deposits and fled, and "his master lodged him in the Pistrinum", the mill where slaves were punished. Every detail comes from a man who hated him. Not used in the chapter. Source: `hippolytus-ref-9` (Refutation 9.7).
 
-**7.08** (Historical consensus) Under Decius Origen was jailed and tortured, "for many days with his feet stretched four spaces in the stocks". Source: `eusebius-he-6` (6.39.5).
+**7.08** (Historical consensus) Under Decius Origen was jailed and tortured: "bonds and bodily tortures and torments under the iron collar and in the dungeon", and "for many days with his feet stretched four spaces in the stocks he bore patiently the threats of fire". Eusebius adds that "his judge strove eagerly with all his might not to end his life", and says his source is Origen's own letters: "a great many of his epistles show with truth and accuracy". Source: `eusebius-he-6` (6.39.5).
 
-**7.09** (Historical consensus) Who came to Origen's school: "a great many heretics, and not a few of the most distinguished philosophers, studied under him diligently", and "he instructed many of the less learned in the common school branches". Source: `eusebius-he-6` (6.18.2-4).
+**7.09** (Tradition; Eusebius) Who came to Origen's school: "a great many heretics, and not a few of the most distinguished philosophers, studied under him diligently", and "he instructed many of the less learned in the common school branches". Source: `eusebius-he-6` (6.18.2-4).
+
+**7.10** (Tradition; Eusebius, about a century later, an admirer) The boy and his father. "It was the tenth year of the reign of Severus", about 202. When Leonides was in prison, Origen's mother "hid all his clothing, and thus compelled him to remain at home". He wrote to his father: "Take heed not to change your mind on our account." After the execution "he was left with his mother and six younger brothers when he was not quite seventeen years old", and the family's property was "confiscated to the royal treasury". Source: `eusebius-he-6` (6.2).
+
+**7.11** (Tradition; Eusebius) "He was in his eighteenth year when he took charge of the catechetical school", the school at Alexandria for those learning the faith; it "had been entrusted to him alone by Demetrius". He sold his books of Greek literature, "being satisfied with receiving from the purchaser four oboli a day", and "he never lay upon a bed, but upon the ground". Source: `eusebius-he-6` (6.3).
+
+**7.12** (Tradition; Eusebius is the source, and he reports it as known fact) Origen took Matthew 19:12 "in too literal and extreme a sense" and "carried out in action the word of the Saviour": he made himself a eunuch. Eusebius says the deed "evidenced an immature and youthful mind", and gives a second reason: he taught "women as well as men" and wanted to leave no room for scandal. The bishop of Alexandria, Demetrius, at first urged him to carry on. Later, "overcome by human weakness", Demetrius "wrote of his deed as most foolish to the bishops throughout the world", after the bishops of Caesarea and Jerusalem "ordained him a presbyter". The motive given to Demetrius (envy) is Eusebius's. The full sentence on the deed: it "evidenced an immature and youthful mind, but at the same time gave the highest proof of faith and continence"; Demetrius at first "admired greatly the daring nature of the act". Edwards adds: "the act is not unparalleled (Markschies 2007: 15–34), but Epiphanius was unable to verify the story (Panarion 64.2)". Sources: `sep-origen`; `eusebius-he-6` (6.8).
+
+**7.13** (Tradition; Eusebius) Ambrose and the scribes. "Ambrose, who held the heresy of Valentinus, was convinced by Origen's presentation of the truth". Later Origen "dictated to more than seven amanuenses, who relieved each other at appointed times. And he employed no fewer copyists, besides girls who were skilled in elegant writing. For all these Ambrose furnished the necessary expense". Source: `eusebius-he-6` (6.18, 6.23).
+
+**7.14** (Historical consensus) Dates of the life, from F. Prat in the Catholic Encyclopedia (1911): at Alexandria until he moved to Caesarea in Palestine in 232; imprisoned under Decius in 250; "he died, probably, from the results of the sufferings endured during the persecution (253 or 254), at the age of sixty-nine"; his last days were at Tyre. The "probably" is Prat's. Demetrius's grievance, from Prat: the ordination "had taken place without his knowledge and, as he thought, in derogation of his rights. If Eusebius (VI, viii) is to be believed, he was envious". By the later report of Photius, "two councils were held at Alexandria, one of which pronounced a decree of banishment against Origen while the other deposed him from the priesthood"; "St. Jerome declares expressly that he was not condemned on a point of doctrine". Prat has him leave Egypt in 231 and settle at Caesarea in 232. Source: `cathen-origen`.
+
+**7.15** (Historical consensus) The Hexapla, from the Catholic Encyclopedia (1910): six columns, the Hebrew, the Hebrew in Greek letters, and the Greek versions of Aquila, Symmachus, the Septuagint and Theodotion. "one or at most two Hebrew words were placed on each line". "Swete estimated 3250 leaves, or 6500 pages". "The work itself has perished"; "No copy of the entire Hexapla, on account of the immense labour and expense involved, seems ever to have been made". The finds of 1896 (Milan) and 1900 are "our only specimens of connected portions of Origen's work". Fragments were found: "the palimpsest fragment of Psalm 22 recovered from a genizah of Cairo (1900)". The other estimate: "but Nestle considers 6000 leaves not far beyond the number". The text was partly known before the finds: the Septuagint column was put into Syriac about 616, and "Several books and large portions of this Syro-Hexaplar text survive, and are the source, in a very great measure, of our knowledge of Origen's work". The Milan pages were found in 1896, before Cairo. Both are later copies, and "they lack the first column". That these are the only connected pieces is the state of knowledge in 1910. Source: `cathen-hexapla`.
+
+**7.16** (Historical consensus) The picture: the Cairo Genizah leaf of a copy of the Hexapla, Cambridge University Library, "Taylor-Schechter Collection 12.182", on Commons as "Public domain". Source: `commons-pictures`.
+
+**7.17** (Historical consensus) On First Principles, preface: "This also is clearly defined in the teaching of the Church, that every rational soul is possessed of free-will and volition", and "we are not forced, however, by any necessity either to act rightly or wrongly". He says this against those who hold that the stars cause what people do. Source: `origen-principiis-pref` (preface 5).
+
+**7.18** (Historical consensus) On First Principles 3.1, who raised the question. Origen lists the Bible texts that "make an impression on very many": God's word about Pharaoh, "I will harden Pharaoh's heart"; and Paul, "it is not of him that wills, nor of him that runs, but of God that shows mercy", and "Hath not the potter power over the clay, of the same lump to make one vessel unto honour, and another to dishonour?" Then: "it is on these passages chiefly that the heretics rely, asserting that salvation is not in our own power, but that souls are of such a nature as must by all means be either lost or saved". These two quotations stand only in the Latin of Rufinus. The Greek of the same chapter, also in the saved file and the version the story quotes, says the verses "are sufficient of themselves to trouble the multitude", and does not say heretics here: "certain of those who hold different opinions misuse these passages, themselves also almost destroying free-will by introducing ruined natures incapable of salvation, and others saved which it is impossible can be lost". Source: `origen-principiis-3` (3.1.7-8, from the Latin of Rufinus).
+
+**7.19** (Historical consensus) His answers in 3.1. To blame outside causes "is to say that we are like pieces of wood, or stones". One cause, two results: "the sun, by one and the same power of its heat, melts wax indeed, but dries up and hardens mud". The rain on good and bad ground could say: "It is I, the rain, that have made the good fruits, and it is I that have caused the thorns and thistles to grow". God, like a physician, sometimes holds back a cure: he "cures them by not curing them". The sun and the cure are quoted above from the Latin; "cures them by not curing them" is in the Latin alone. The Greek, which the story follows: "we are like to pieces of wood and stones"; "wax being melted and mud being dried by the same heat"; physicians "do the reverse of healing", keeping the patient sick for a time "in order that he may recover his health more surely". Source: `origen-principiis-3` (3.1.5, 3.1.10, 3.1.11, 3.1.17).
+
+**7.20** (Historical consensus that he wrote it; the teaching was later condemned) On the potter, 3.1.21: "we assert that the nature of all rational souls is the same, as one lump of clay", and God makes vessels of honour or dishonour "according to the previous grounds of merit". That is, a soul's lot at birth answers to what it chose before. Those words are the Latin. The Greek, which the story follows: "there being (only) one lump of reasonable beings, certain causes of more ancient date led to some being created vessels unto honour, and others vessels unto dishonour"; and he puts it as a question: "what absurdity is there in going back to the subject of the soul, and (in supposing) that a more ancient cause" existed before birth. Edwards (7.21) says of Origen on the soul's beginning that much remains ambiguous. Source: `origen-principiis-3` (3.1.21).
+
+**7.21** (Historical consensus) Mark Edwards (Stanford Encyclopedia of Philosophy): the soul's "freedom to choose its own goods, and its own god, is an indefeasible premiss of Origen’s philosophy"; he cannot "agree with the Gnostics that we are destined at birth to be vessels of honour or of dishonour (First Principles 3.1.7 on Romans 9.21)". On the text: First Principles and other works "survive only in the Latin of Rufinus, who translated him in the fourth century with reverence but not always with fidelity", and "more may have perished after Origen was anathematized in or around the year 553". Also: "Jerome knows of a letter in which he rebuts the accusation that he had prophesied the salvation of the devil". Edwards's own reading of the devil question: "he also opines that the devil himself will at last make peace with God, though he cannot attain beatitude", and of the letter, "Perhaps he means only that Satan is not destined for beatitude; this need not preclude his release from torment". Source: `sep-origen`.
+
+**7.22** (Historical consensus) Rufinus on his own translating, preface to book 3: his rule was "not to translate what appeared contrary to Origen's other opinions, and to our own belief, but to pass by such passages as being interpolated and forged by others". Source: `origen-principiis-3` (preface of Rufinus).
+
+**7.23** (Historical consensus for the events; Debated for 553) What later Christians made of him, from Prat (1911). Gregory of Nazianzus and Basil published a book of selections from him, the Philocalia: "In collaboration with St. Basil, he had published". On First Principles survives "in a Latin translation by Rufinus and in the citations of the". Epiphanius, Jerome and Theophilus of Alexandria attacked his teaching about 400. The emperor Justinian had him condemned at a synod in 543. Of the council of 553 Prat writes: "Were Origen and Origenism anathematized? Many learned writers believe so; an equal number deny that they were condemned; most modern authorities are either undecided or reply with reservations". Prat adds that before the council of 553 opened, "The bishops certainly subscribed to the fifteen anathemas proposed by the emperor". His article of 1911 is the only saved source for the argument; Edwards (7.21) says plainly that he was anathematized in or around 553. Source: `cathen-origen`.
+
+**7.24** (Debated) Edward Moore (Internet Encyclopedia of Philosophy) on what was at stake: Origen's "insistence on the absolute freedom of each and every soul", and "the eventual restoration of all souls". Moore writes: "For him, all souls, including the devil himself, will eventually achieve salvation, even if it takes innumerable ages to do so". Edwards (7.21) reports that Origen himself denied the charge about the devil in a letter. Source: `iep-origen`.
+
+**7.25** (Historical consensus) How we have Celsus. Origen's "Contra Celsum of 248–249 CE is our sole source for Celsus’ text"; scholars note "the common tendency to date Celsus in the 170s"; Celsus "is, after all, always ‘Origen’s Celsus’". Origen's guess that he was an Epicurean is "a conclusion now universally rejected, and which even Origen himself grew to doubt". Source: `celsus-world-excerpt` (Carleton Paget and Gathercole, Introduction, 2021).
+
+**7.26** (Debated) Can Origen's quotations be trusted? The editors report: "Teresa Morgan argues that the presence of strong arguments by Celsus in Origen’s work constitutes some evidence for reliable transmission". The sentence in full adds the limit and a caution: "Judith Lieu reminds us that such a text of Celsus is always one which is under the control of Origen", and Morgan's evidence holds "even if only at the level of detail rather than structure". Source: `celsus-world-excerpt`. Morgan's chapter itself is saved as `ora-celsus`.
+
+**7.27** (Historical consensus) Eusebius on the book: written when Origen was "being, as they say, over sixty years old", "a work of eight books in answer to that entitled True Discourse, which had been written against us by Celsus the Epicurean". Source: `eusebius-he-6` (6.36).
+
+**7.28** (Historical consensus) Origen's preface: "I know not, my pious Ambrosius, why you wished me to write a reply". He points out that Jesus was silent before his accusers. Source: `origen-celsum-1` (preface).
+
+**7.29** (Historical consensus) Celsus on belief without reasons: Christians say "Do not examine, but believe!" and "Your faith will save you!" Origen grants part of it: "we admit that we teach those men to believe without reasons, who are unable to abandon all other employments", since "only a very few individuals devote themselves earnestly to study"; and he says people pick a school of philosophy in the same way. The charge is against some, not all: "he asserts that certain persons who do not wish either to give or receive a reason for their belief, keep repeating". Source: `origen-celsum-1` (1.9-10).
+
+**7.30** (Historical consensus) Origen's answer on the uneducated: "it has not been stated that no wise man according to the flesh, but that not many wise men according to the flesh, are called" (1 Corinthians 1:26), and "let him who wills come to us instructed, and wise, and prudent". Source: `origen-celsum-3` (3.48).
+
+**7.31** (Historical consensus) Celsus on the resurrection, in the mouth of a Jewish speaker he invents: "Who beheld this?" "A half-frantic woman, as you state". Jesus "ought to have appeared to those who had ill-treated him, and to him who had condemned him, and to all men universally", which Origen calls "a charge which is not to be lightly passed over". Origen answers that Jesus "was crucified before all the Jews", so the death was public, and that "a clear and unmistakeable proof of the fact" is that the disciples taught it "with danger to human life", which they would not have done "had they invented the resurrection". Celsus adds that the witness had dreamed it or imagined it "according to his own wishes". Origen notes: "it is a Jew who makes these statements". The speaker's list ends with the explanation he prefers: "or, which is most probable, one who desired to impress others with this portent, and by such a falsehood". Source: `origen-celsum-2` (2.55-63).
+
+**7.32** (Historical consensus) Celsus on God coming down: "What is the meaning of such a descent upon the part of God?" "Was it in order to learn what goes on among men?" "Does he not know all things?" He likens Jews and Christians, each claiming God's special care, to "a flight of bats", "a swarm of ants", "frogs holding council in a marsh", "worms crawling together in the corner of a dunghill". "All things, accordingly, were not made for man, any more than they were made for lions, or eagles, or dolphins". Origen answers that God in coming "does not give His place or vacate His own seat". Source: `origen-celsum-4` (4.3, 4.5, 4.23, 4.99).
+
+**7.33** (Historical consensus) Celsus on the empire: the Jews "are left with not so much as a patch of ground or a home", and Christians are hunted down; if everyone did as the Christians do, the emperor would be left alone and the earth would fall to "the wildest and most lawless barbarians". Origen's last words: "now it remains for the readers of his discourse and of my reply to judge". Source: `origen-celsum-8` (8.68, 8.76).
+
+**7.34** (Historical consensus) Hand-over to chapter 8. The Chronicle of Edessa records a flood about 201: "And they destroyed the temple of the church of the Christians." Source: `chronicle-edessa`.
+
+**7.35** (Historical consensus) Origen's reply about the workers and the children: "we turn away women from a dissolute life", and before a father or teacher who loves what is good "with the greatest boldness will we declare our opinions to the children". He also admits: "But if, in the presence of a father who has a hatred of virtue and goodness, we keep silence", "do not blame us for so doing". Source: `origen-celsum-3` (3.56-58).
+
+**7.36** (Historical consensus) Origen's reply on the empire: if all the Romans became Christians, "they will, when they pray, overcome their enemies; or rather, they will not war at all". In the same place he says of the Jews, who "have not a plot of ground nor a habitation left to them", that "the entire blame is to be laid upon their crimes, and especially upon their guilt in the treatment of Jesus". Source: `origen-celsum-8` (8.69-70).
 
 ### Chapter 8
 
@@ -1596,6 +1705,16 @@ fetched beside it).
 - `livius-scillitan`: "Acts of the Scillitan Martyrs", Livius.org (Jona Lendering's site; page created 2016), Latin text after Hunink 2021 and Bremmer 2020 with a short introduction, https://www.livius.org/sources/content/acts-of-the-scillitan-martyrs/. Scholarly (a reference site, with its reading list); rights reserved.
 - Already saved and used here: `perpetua`, `scillitan`, `cathen-perpetua`, `cathen-tertullian`, `tertullian-spectacles`, `tertullian-corona`, `tertullian-apology`, `tertullian-scapula`, `eusebius-he-6`.
 
+### Opened for chapter 7
+
+- `origen-celsum-2`, `origen-celsum-4`, `origen-celsum-5`, `origen-celsum-6`, `origen-celsum-7`: Origen, Against Celsus, books 2 and 4 to 7, translated by Frederick Crombie, Ante-Nicene Fathers 4 (Christian Literature Publishing, 1885), New Advent, <https://www.newadvent.org/fathers/04162.htm>, 04164.htm to 04167.htm. Primary. Public domain.
+- `origen-principiis-pref`, `origen-principiis-3`: Origen, On First Principles, preface and book 3, translated by Frederick Crombie, Ante-Nicene Fathers 4 (1885), New Advent, <https://www.newadvent.org/fathers/04120.htm> and <https://www.newadvent.org/fathers/04123.htm>. Primary. Public domain.
+- `cathen-hexapla`: John Francis Fenlon, "Hexapla", The Catholic Encyclopedia vol. 7 (Robert Appleton, 1910), <https://www.newadvent.org/cathen/07316a.htm>. Scholarly (old). Public domain.
+- `sep-origen`: Mark J. Edwards, "Origen", Stanford Encyclopedia of Philosophy (first published 2014, revised since), <https://plato.stanford.edu/entries/origen/>. Scholarly. Rights reserved.
+- `iep-origen`: Edward Moore, "Origen of Alexandria", Internet Encyclopedia of Philosophy, <https://iep.utm.edu/origen-of-alexandria/>. Scholarly. Rights reserved.
+- `celsus-world-excerpt`: James Carleton Paget and Simon Gathercole, Introduction to Celsus in his World: Philosophy, Polemic and Religion in the Second Century (Cambridge University Press, 2021), publisher's excerpt, <https://assets.cambridge.org/97811088/32441/excerpt/9781108832441_excerpt.pdf>. Scholarly. Rights reserved.
+- `ora-celsus`: Teresa Morgan, "Origen's Celsus and Imperial Greek Religiosity", chapter 5 of the same book, author's copy in the Oxford University Research Archive, <https://ora.ox.ac.uk/objects/uuid:4383768a-cfa6-46d0-b29b-1f61cc2df30d/files/rcz30pt46q>. Scholarly. Rights reserved.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -1734,3 +1853,14 @@ fetched beside it).
 - Whether Tertullian edited the account: called unproved in 1909; nothing newer opened on it. Left out.
 - Saturus is called the group's teacher in common tellings; the passage was not checked closely enough to quote and the story calls him only a fellow prisoner.
 - The critics of Tertullian on the shows and on the crown are known only from his own pages. No source opened says how many Christians went to the games.
+
+### Chapter 7, still open
+
+- Whether Origen made himself a eunuch. Eusebius tells it as known; Edwards notes that the act was not unparalleled and that Epiphanius could not verify the story. The chapter gives both.
+- Whether the council of 553 condemned Origen by name. Prat (1911) says authorities were divided; Edwards says "in or around the year 553". The chapter says he was condemned in or around 553 and that the council's part has been argued over.
+- Celsus's date (the 170s is "the common tendency") and who he was. His book is lost; every word of his comes through Origen, and Morgan's case for fair quotation is known here mainly through the editors' summary of it.
+- Origen's death: place and year rest on Prat, who cites Eusebius 7.1, which is not among the saved texts.
+- On First Principles survives mostly in the Latin of Rufinus, who says he left out what seemed wrong to him. Book 3 chapter 1, on free will, also survives in Greek; the saved file has Crombie's English of both, and the chapter quotes the one made from the Greek. Notes 7.18 to 7.20 give the Latin wording too and say which is which.
+- Why Demetrius turned on Origen: Eusebius says envy; Prat gives the bishop's grievance over the ordination, and the councils on Photius's later report of a lost book.
+- Callistus (7.07) is left out: the one source is his enemy, and the chapter had no room to weigh it.
+- Left out for want of a saved source: Porphyry's remarks on Origen in detail, the teacher Ammonius, the story that Origen prophesied the devil's salvation.
