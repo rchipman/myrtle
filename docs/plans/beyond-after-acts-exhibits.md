@@ -80,7 +80,7 @@ Each has a one-minute point that stands alone, then layers that open one at a ti
 3. **Different days.** An early church manual moves the fast days. Ignatius argues against keeping the Sabbath. That he has to argue suggests others disagreed. Who they were is not settled, and some may not have been born Jewish.
 4. **Trypho and Justin.** A Jewish refugee and a Christian teacher argue over the same Scriptures, in Justin's telling only, and part as friends. Justin also says the war was a just punishment on Trypho's people for the death of Jesus. That is told plainly, as his charge.
 5. **After Hadrian's war.** Jews are barred from Jerusalem. Eusebius says its church was now made up of Gentiles. Its bishops until then, he had read, were "of Hebrew descent".
-6. **The Mishnah.** About 200, Rabbi Judah the Prince completes the rabbis' collected rulings. Its own words on Passover night and the Day of Atonement show holy days kept with no Temple, and the hope of one again.
+6. **The Mishnah.** About 200, Rabbi Judah the Prince puts the rabbis' collected rulings in order. Its own words on Passover night and the Day of Atonement show holy days kept with no Temple, and the hope of one again.
 7. **Still neighbours.** At Dura-Europos, in the years before the town fell in 256, a painted synagogue and a painted Christian house stand about 200 metres apart.
 
 The third religion comes later. This exhibit is the first part of a thread that later rooms carry on.

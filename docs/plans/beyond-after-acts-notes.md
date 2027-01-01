@@ -2431,7 +2431,7 @@ Looked for and not opened: Nixon and Rodgers's own book on the panegyrics (read 
 - Why Demetrius turned on Origen: Eusebius says envy; Prat gives the bishop's grievance over the ordination, and the councils on Photius's later report of a lost book.
 - Callistus (7.07) is left out: the one source is his enemy, and the chapter had no room to weigh it.
 - Left out for want of a saved source: Porphyry's remarks on Origen in detail, the teacher Ammonius, the story that Origen prophesied the devil's salvation.
-- Whether the Mishnah was first written down or learned by heart (7.37), and how much of it is older than Judah. The chapter says only that he completed it.
+- Whether the Mishnah was first written down or learned by heart (7.37), and how much of it is older than Judah. The chapter says only that he put it in order; the last touches came after his death.
 - How many Jews lived by the rabbis' rulings about 200. No source on it was opened, so the chapter says what the Mishnah teaches and not how many followed it.
 
 ### Chapter 8, still open
