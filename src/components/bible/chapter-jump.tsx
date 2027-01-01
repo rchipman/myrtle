@@ -15,7 +15,7 @@ import { applyTranslation } from "@/lib/translation";
 import { useLayoutEffect, useRef, useState } from "react";
 import { ArrowLeft, ChevronDown } from "lucide-react";
 import { BOOKS, BOOK_BY_OSIS } from "@/lib/bible/books";
-import { bySection } from "@/lib/bible/sections";
+import { byTestament } from "@/lib/bible/sections";
 import { cn } from "@/lib/cn";
 import { ChapterGrid } from "./chapter-grid";
 import { Segmented } from "@/components/myrtle/segmented";
@@ -182,7 +182,7 @@ export function ChapterSheet({
   );
 }
 
-/** Every book, under the nine sections (book-picker-nine-sections). */
+/** Every book, under the nine sections, in the two testaments (book-picker-nine-sections). */
 export function BookList({
   here,
   shown,
@@ -194,34 +194,39 @@ export function BookList({
   shown: string;
   onPick: (osis: string) => void;
 }) {
-  const sections = bySection(BOOKS, (b) => b.osis).map((s) => (
-    <section key={s.id} className="mb-3">
-      <h3 className="mb-1 type-ui-heading text-ink">{s.label}</h3>
-      <ul className="flex flex-wrap gap-1">
-        {s.books.map((b) => (
-          <li key={b.osis}>
-            <button
-              type="button"
-              onClick={() => onPick(b.osis)}
-              aria-current={b.osis === here ? "true" : undefined}
-              data-shown={b.osis === shown || undefined}
-              className={cn(
-                "rounded-sm px-1.5 py-0.5 font-ui text-sm hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus",
-                b.osis === shown
-                  ? "bg-ink text-on-ink hover:bg-ink/85"
-                  : "text-ink",
-              )}
-            >
-              {b.name}
-            </button>
-          </li>
-        ))}
-      </ul>
+  const testaments = byTestament(BOOKS, (b) => b.osis).map((t) => (
+    <section key={t.id} className="not-first:mt-8">
+      <h3 className="mb-2 type-headline-s text-ink">{t.label}</h3>
+      {t.sections.map((s) => (
+        <section key={s.id} className="mb-3">
+          <h4 className="mb-1 type-ui-heading text-ink">{s.label}</h4>
+          <ul className="flex flex-wrap gap-1">
+            {s.books.map((b) => (
+              <li key={b.osis}>
+                <button
+                  type="button"
+                  onClick={() => onPick(b.osis)}
+                  aria-current={b.osis === here ? "true" : undefined}
+                  data-shown={b.osis === shown || undefined}
+                  className={cn(
+                    "rounded-sm px-1.5 py-0.5 font-ui text-sm hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus",
+                    b.osis === shown
+                      ? "bg-ink text-on-ink hover:bg-ink/85"
+                      : "text-ink",
+                  )}
+                >
+                  {b.name}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
     </section>
   ));
   return (
     <>
-      {sections}
+      {testaments}
       {/* the list goes on below: it fades into the sheet's foot, and at its
           end the fade lies on the space under the last book */}
       <div

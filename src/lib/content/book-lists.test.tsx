@@ -32,17 +32,36 @@ describe("lists of books", () => {
     ).toEqual(NINE);
   });
 
-  it("the Chapters sheet's list of books, opened, stands under the nine", () => {
+  it("the Chapters sheet's list of books, opened, stands under the nine, in two testaments", () => {
     const html = renderToStaticMarkup(
       <BookList here="Ruth" shown="Ruth" onPick={() => {}} />,
     );
     const text = (s?: string) => s?.replace(/<[^>]+>/g, "");
+    // the testaments are h3, the sections under each h4
     expect(
       html
-        .split("<section")
+        .split("<h3")
         .slice(1)
+        .map((t) => [
+          text(`<h3${t}`.match(/<h3.*?<\/h3>/)?.[0]),
+          [...t.matchAll(/<h4.*?<\/h4>/g)].map((m) => text(m[0])),
+        ]),
+    ).toEqual(
+      [
+        ["Old Testament", "OT"],
+        ["New Testament", "NT"],
+      ].map(([label, id]) => [
+        label,
+        SECTIONS.filter((s) => s.testament === id).map((s) => s.name),
+      ]),
+    );
+    expect(
+      html
+        .split("<h4")
+        .slice(1)
+        .map((s) => `<h4${s}`)
         .map((s) => [
-          text(s.match(/<h3.*?<\/h3>/)?.[0]),
+          text(s.match(/<h4.*?<\/h4>/)?.[0]),
           [...s.matchAll(/<button.*?<\/button>/g)].map((m) => text(m[0])),
         ]),
     ).toEqual(NINE);
@@ -103,7 +122,9 @@ describe("lists of books", () => {
       "lib/content/rolodex.ts",
       "lib/content/shelf.ts",
     ])
-      expect(readFileSync(join(src, f), "utf8"), f).toContain("bySection(");
+      expect(readFileSync(join(src, f), "utf8"), f).toMatch(
+        /\b(bySection|byTestament)\(/,
+      );
     // and no list of books splits them by testament (but the /bible page, for now)
     const split = readdirSync(src, { recursive: true, encoding: "utf8" })
       .filter((f) => /\.tsx$/.test(f) && !/\.test\.tsx$/.test(f))

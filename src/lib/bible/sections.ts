@@ -82,3 +82,28 @@ export function bySection<T>(
   }));
   return groups.filter((g) => g.books.length > 0);
 }
+
+const TESTAMENTS: readonly [Testament, string][] = [
+  ["OT", "Old Testament"],
+  ["NT", "New Testament"],
+];
+
+/**
+ * The same sections under the two testaments, for a list long enough to want
+ * the larger groups (book-picker-nine-sections; Rob, 2026-12-31: "i would
+ * still break them up by new and old testament as larger groups"). A
+ * testament with none of the list's books is left out.
+ */
+export function byTestament<T>(
+  list: readonly T[],
+  osisOf: (item: T) => string | undefined,
+) {
+  const sections = bySection(list, osisOf);
+  return TESTAMENTS.map(([id, label]) => ({
+    id,
+    label,
+    sections: sections.filter(
+      (s) => SECTIONS.find((x) => x.id === s.id)?.testament === id,
+    ),
+  })).filter((t) => t.sections.length > 0);
+}
