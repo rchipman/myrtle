@@ -38,7 +38,7 @@ describe.each(["confirmation", "magic_link"])("the %s email", (kind) => {
     const pictures = [...html.matchAll(/<img\b[^>]*?\ssrc="([^"]*)"/g)].map(
       (m) => m[1],
     );
-    // the mark and the scene, each for a light and a dark inbox
+    // the lockup and the scene, each for a light and a dark inbox
     expect(pictures).toHaveLength(4);
     expect(html.match(/<img\b/g)).toHaveLength(4);
     for (const src of pictures) {
@@ -53,8 +53,16 @@ describe.each(["confirmation", "magic_link"])("the %s email", (kind) => {
     expect(rest).not.toMatch(/https?:|srcset|<script|<link|url\(|@import/i);
   });
 
-  it("still says Myrtle with pictures off", () => {
-    expect(html.replace(/<[^>]*>/g, " ")).toMatch(/\bMYRTLE\b/);
+  it("still says Myrtle and its tagline with pictures off, light and dark", () => {
+    for (const theme of ["light", "dark"]) {
+      const lockup = html
+        .match(/<img\b[^>]*>/g)
+        ?.find((img) => img.includes(`/art/email/lockup-${theme}-`));
+      expect(lockup).toContain(`class="${theme}"`);
+      expect(lockup).toContain(
+        'alt="Myrtle, Explore God&rsquo;s Word in context"',
+      );
+    }
   });
 
   it("says one hour, as the link's life is set", () => {

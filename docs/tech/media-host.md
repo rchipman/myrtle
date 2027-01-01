@@ -68,7 +68,7 @@ served from Vercel as before.
    no cache holds.
 
 The sign-in emails load four pictures from the host too, by full address:
-`public/art/email`, made by `npm run art:email` (account-email-wording). They
+`public/art/email`, made by `npm run art:email` with the dev server up (account-email-wording). They
 must be uploaded before the templates that name them are pushed to the hosted
 project. An inbox sends no Referer or its own; one that sends its own is
 refused by the guard and shows the email without pictures. Keep old files: an
