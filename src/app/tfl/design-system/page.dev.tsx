@@ -2271,6 +2271,24 @@ export default function DesignPage() {
           </Section>
 
           <Section
+            id="beyond-room"
+            title="A room in Beyond"
+            note="A museum room as a shadowbox: layers that slide past each other as you drag, things to tap, and doors (Shadowbox). Here Paul's rented house: its wall and front edge (BackWall, FrontEdge), its doors (WayOut, ShutDoor) and its three exhibits (ChainArt, DoorArt, QuestionArt). Live."
+            height={120}
+          >
+            <ScreenSpecimen
+              label="A room in Beyond"
+              screens={[
+                {
+                  id: "rented-house",
+                  label: "Paul's rented house",
+                  src: "/beyond/rooms/rented-house",
+                },
+              ]}
+            />
+          </Section>
+
+          <Section
             id="reference-pages"
             title="Sources, sounds & art"
             note="The pages behind the credits: every source (SourcesBrowser), every sound (SoundLibrary) and every generated picture (ScenePreview). Live."

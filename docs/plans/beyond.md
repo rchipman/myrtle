@@ -24,6 +24,12 @@ set so a new reader knows what the thing is.
   the room lived by, with the proof that they did.
 - **A room is an era, and a museum.** There are things to see, hear, tap and
   move, never one long page of text.
+- **A room is a shadowbox you look around in.** The reader drags to look about,
+  taps a thing to learn more, and leaves by a door to another room. A plain list
+  of the same things is one tap away.
+- **Show what was, don't tell facts.** An exhibit opens with a person and their
+  day, and the point comes after. Every person and place is introduced in a few
+  words the first time it is named. What isn't known is said, never made up.
 - **Each exhibit says its point in a minute**, by itself and in any order. Under
   that it opens layer by layer, as deep as the sources go. A reader can stop
   anywhere and find their place again.

@@ -135,13 +135,18 @@ function OpenRoom({ room }: { room: Room }) {
           The book of Acts stops with Paul a prisoner in Rome. Here are twelve
           questions people asked in the 250 years that followed.
         </p>
-        <ButtonLink
-          href={room.href!}
-          aria-label={`Go in: ${room.name}`}
-          className="w-full sm:w-auto"
-        >
-          Go in <ArrowRight aria-hidden className="size-4" />
-        </ButtonLink>
+        <div className="flex w-full flex-col gap-(--space-3) sm:w-auto sm:flex-row">
+          <ButtonLink href="/beyond/rooms/rented-house" variant="secondary">
+            Look around Paul&rsquo;s house
+          </ButtonLink>
+          <ButtonLink
+            href={room.href!}
+            aria-label={`Go in: ${room.name}`}
+            className="w-full sm:w-auto"
+          >
+            Go in <ArrowRight aria-hidden className="size-4" />
+          </ButtonLink>
+        </div>
       </div>
     </div>
   );

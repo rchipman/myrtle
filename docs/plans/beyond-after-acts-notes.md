@@ -498,6 +498,36 @@ the time.
 
 **1.50** (Historical consensus) The picture. The Wikimedia Commons page for the Florence manuscript describes it as "Part of a page of the Codex Laurentianus Mediceus 68 II containing Tacitus, Annales, xv 44.3–8, with the reference to Christians from a 11th century manuscript." It is marked public domain. That this is the oldest surviving copy of this part of Tacitus was not checked. Source: `commons-pictures`.
 
+### For the room
+
+Paul's rented house as a room to look around in (`src/lib/beyond/rented-house.ts`).
+
+**1.51** (Historical consensus) One chain, two people. Seneca, who lived in Rome in Paul's years there, uses it as a figure of speech: "the same chain fastens the prisoner and the soldier who guards him". He wrote the letters in his retirement, AD 62 to 65. Sources: `seneca-letter-5` (Letter 5.7); `sep-seneca`.
+
+**1.52** (Historical consensus) The nearest picture of such a prisoner's day is Herod Agrippa, grandson of Herod the Great, later king, held in Rome in the last months of the emperor Tiberius, who died in AD 37, so about 24 years before Paul. Josephus mentions "the soldier to whom he was bound". A friend at court arranged that his guards "should be of a gentle nature", and that he could bathe every day. Friends brought "such sorts of food as he was fond of"; "they also brought him garments, under pretense of selling them; and when night came on, they laid them under him". He was a prince with friends near the emperor, so this is softer than most, and it is not a description of Paul. Source: `josephus-antiquities-whiston` (Antiquities 18.6.7).
+
+**1.53** (Historical consensus) Lightfoot takes Acts 28:16 to mean Paul "was bound by the hand to the soldier who guarded him, and was" not left alone by day or night, with the soldiers relieving each other. Source: `lightfoot-philippians`.
+
+**1.54** (Debated) The carving. The Praetorians Relief, in the Louvre, is "dated to c. 51–52 AD from the Arch of Claudius"; it was "previously dated to the early 2nd century AD". The "heads of all three foreground figures are modern restorations". Source: `wikipedia-praetorians-relief`.
+
+**1.55** (Historical consensus) The shackle is iron, found in Norfolk, England, and dated only to the Roman years there, AD 43 to 410. It shows what one was like, and has no link to Paul. Source: `commons-room-pictures`.
+
+**1.56** (Scripture says; who paid is not known) Paul thanks the Philippians for gifts brought by Epaphroditus. Acts does not say who paid his rent, and whether that letter was written from Rome is debated (1.15a). Source: `bsb` (Philippians 4:18).
+
+**1.57** (Scripture says) Prisca and Aquila made tents, and so did Paul, who stayed and worked with them in Corinth. Whether tents meant goat-hair cloth or leather is debated. Source: `bsb` (Acts 18:2-3).
+
+**1.58** (Scripture says; Debated) Mark says the Simon who carried the cross was "the father of Alexander and Rufus". Lightfoot finds "at least fair ground for identifying the" Rufus of Romans with this one, and also calls it "a very ordinary name". If it is the same man, the mother of Romans 16:13 was Simon's wife. Sources: `bsb` (Mark 15:21; Romans 16:13); `lightfoot-philippians`.
+
+**1.59** (Historical consensus) Juvenal on the top floor: the last to burn is the one who has "nothing to shelter him from the rain but the tiles". He was an "Early 2nd century Roman poet", so about fifty years after Paul, and a satirist, who exaggerates. Sources: `juvenal-3`; `wikipedia-juvenal`.
+
+**1.60** (Historical consensus) The block in the picture is the House of Diana at Ostia, Rome's port, "usually dated to the Antonine period (c. 150 AD". So it is newer than Paul, and the page says so. It had shops on the street and rooms above. Source: `ostia-diana`.
+
+**1.61** (Scripture says) Believers came from Rome to meet Paul as far as the Forum of Appius, a road station on the Appian Way about 40 miles out. Sources: `bsb` (Acts 28:15); the app's own place page for the distance.
+
+**1.62** (Historical consensus) Ammias's gravestone, from the Jewish catacombs of Monteverde in Rome, 200s or 300s: "Here lies Ammias, a Jew from Laodicea, who lived 85 years. Peace!" It is two centuries later than Paul's guests, and the page says so. Source: `commons-room-pictures`.
+
+**1.63** (Scripture says; Historical consensus) The end of the day: Paul quotes Isaiah 6:9-10, and says salvation has been sent to the Gentiles. Earlier he says he wears his chain "because of the hope of Israel". Tacitus, who "was well into writing" the Annals "by AD 116", some fifty years on, has the Roman word for it (1.27). Sources: `bsb` (Acts 28:20, 28:25-28; Isaiah 6:9-10); `wikipedia-annals`.
+
 ## Where each paragraph comes from
 
 Chapter one of `beyond-after-acts-story.md`, in order: how each paragraph opens, and the
@@ -1962,6 +1992,14 @@ fetched beside it).
 
 ### Primary sources, Roman and Greek
 
+- `juvenal-3`: Juvenal, Satire 3, tr. G. G. Ramsay (Loeb, 1918).
+  <https://www.tertullian.org/fathers/juvenal_satires_03.htm>. Primary. PD.
+- `seneca-letter-5`: Seneca, Moral Letters to Lucilius 5, tr. R. M. Gummere
+  (Loeb, 1917). <https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5>.
+  Primary. PD.
+- `josephus-antiquities-whiston`: Josephus, Antiquities of the Jews, tr. W.
+  Whiston (1737). Project Gutenberg,
+  <https://www.gutenberg.org/files/2848/2848-h/2848-h.htm>. Primary. PD.
 - `tacitus-annals-13`, `tacitus-annals-14`, `tacitus-annals-15`: Tacitus,
   Annals, tr. A. J. Church and W. J. Brodribb (1876). Wikisource,
   <https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15> (and Book_13,
@@ -2076,6 +2114,16 @@ fetched beside it).
 
 ### Scholarship and reference
 
+- `sep-seneca`: "Seneca", Stanford Encyclopedia of Philosophy.
+  <https://plato.stanford.edu/entries/seneca/>. Reference. Rights reserved.
+- `wikipedia-praetorians-relief`, `wikipedia-juvenal`, `wikipedia-annals`:
+  Wikipedia, <https://en.wikipedia.org/wiki/Praetorians_Relief> (and Juvenal,
+  Annals_(Tacitus)). Reference, used for dates. CC BY-SA.
+- `ostia-diana`: "House of Diana", ostia-antica.org,
+  <https://www.ostia-antica.org/regio1/3/3-3.htm>. Reference. Rights reserved.
+- `commons-room-pictures`: the Wikimedia Commons pages of the gravestone, the
+  Ostia block and the shackle. The links are with each picture in
+  `src/lib/beyond/rented-house.ts`.
 - `lightfoot-philippians`: J. B. Lightfoot, Saint Paul's Epistle to the
   Philippians (Macmillan; first edition 1868, eighth edition 1888 used), the essays on St Paul in Rome and on
   Caesar's household. Scan at
