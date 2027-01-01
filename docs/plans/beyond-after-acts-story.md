@@ -528,7 +528,7 @@ The games were for "the birthday of Geta Cæsar". At the gate the guards tried t
 
 Wild animals were set on the men. For the two women there was "a very fierce cow". It threw Perpetua. She got up, saw Felicity on the ground, and gave her a hand to lift her.
 
-At the end those still alive were killed with the sword. They "first kissed one another". The young gladiator sent to Perpetua was shaking. His first blow did not kill her, and she "cried out loudly". Then she "herself placed the wavering right hand of the youthful gladiator to her throat". The editor wonders if she could have died at all "unless she herself had willed it". That is an admirer talking.
+At the end those still alive were killed with the sword. They "first kissed one another". The editor wonders if Perpetua could have died at all "unless she herself had willed it". That is an admirer talking.
 
 ### The greater show
 
@@ -546,7 +546,7 @@ He was no neutral witness. By then, about 211, he followed the Montanists, who c
 
 > **Seed.** _How the faith spread._ Kill us and we multiply, Tertullian told the governors: "the blood of Christians is seed". He reports the other side's cry too. If the river Tiber floods or the Nile fails, "the cry is, Away with the Christians to the lion!" And he boasts: "We are but of yesterday, and we have filled every place among you". A modern historian's rough reckoning is far smaller: just over 200,000 Christians in the year 200, in an empire of about 60 million. He stresses that his figures are guesses.
 
-In the years when Perpetua was in prison, a father was arrested in Alexandria in Egypt. His son, not quite seventeen, wanted to go and die beside him. His mother stopped him: she "hid all his clothing". The boy's name was Origen.
+At about the same time, a father was arrested in Alexandria in Egypt. His son, not quite seventeen, wanted to go and die beside him. His mother stopped him: she "hid all his clothing". The boy's name was Origen.
 
 ## The scholar and the critic
 
@@ -574,7 +574,7 @@ Ambrose then paid for a writing workshop. Origen "dictated to more than seven am
 
 > **An empress sends for a Bible teacher.** _How the faith spread._ The emperor Alexander's mother, "Mammæa by name", was staying at Antioch in Syria when Origen's name reached her. Eusebius says "she sent for him with a military escort". He stayed a while, showed her "many things which were for the glory of the Lord", and hurried back to his school. Eusebius calls her "a most pious woman". He does not say she became a Christian.
 
-His own bishop, Demetrius, turned against him. The bishops of Caesarea and Jerusalem "ordained him a presbyter", an elder of the church. Demetrius answered by writing about the deed of Origen's youth "to the bishops throughout the world". Eusebius puts it down to envy. But the two had ordained Demetrius's own teacher without telling him. A later report says councils at Alexandria banished Origen and took away his rank. About 232 he settled at Caesarea, on the coast of Palestine.
+His own bishop, Demetrius, turned against him. The bishops of Caesarea and Jerusalem "ordained him a presbyter", an elder of the church. Demetrius answered by writing about the deed of Origen's youth "to the bishops throughout the world". Eusebius puts it down to envy. But Origen taught under Demetrius, and the two had ordained him without telling Demetrius. A later report says councils at Alexandria banished Origen and took away his rank. About 232 he settled at Caesarea, on the coast of Palestine.
 
 ### A Bible in six columns
 
@@ -598,7 +598,7 @@ His freedom reached further than most Christians would follow. One modern accoun
 
 Later Christians were split over him. Two famous bishops, Basil and Gregory of Nazianzus, made a book of selections from him. Around 400 others attacked him, and in 543 an emperor had him condemned. In or around 553 he was condemned again, though scholars have argued over whether the great council of that year did it.
 
-The man who put this book into Latin, Rufinus, says he left out what seemed "contrary to Origen's other opinions, and to our own belief". For most of the book his Latin is all we have. The part on free will also survives in Greek, and is quoted here from the Greek.
+Origen set out his case for free will in a book called _On First Principles_. The man who put it into Latin, Rufinus, says he left out what seemed "contrary to Origen's other opinions, and to our own belief". For most of the book his Latin is all we have. The part on free will also survives in Greek, and is quoted here from the Greek.
 
 ### The critic
 
