@@ -287,7 +287,7 @@ export const EXHIBITS: Exhibit[] = [
         title: "Was Rufus’s mother at the cross?",
         text: [
           "Maybe her family was. Mark’s Gospel says the man made to carry the cross of Jesus was Simon of Cyrene, a city in North Africa, “the father of Alexander and Rufus” (Mark 15:21). Mark names the sons as if his readers knew them.",
-          "Lightfoot thought there was “fair ground” for saying it is the same Rufus. That would make this woman Simon’s wife. But Lightfoot also called Rufus “a very ordinary name”, so it may be another man.",
+          "Lightfoot thought there was “fair ground” for saying it is the same Rufus. That would make this woman the wife of the man who carried the cross. But Lightfoot also called Rufus “a very ordinary name”, so it may be another man.",
         ],
       },
       {
