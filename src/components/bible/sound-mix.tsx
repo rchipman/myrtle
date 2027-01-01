@@ -34,6 +34,7 @@ import { PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Switch } from "@/components/myrtle/reading-settings";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
+import { SkLine } from "@/components/myrtle/skeleton";
 import { pickLayer } from "./sound-bed";
 import { useSoundChoices, type Choice } from "./sound-choices";
 
@@ -228,6 +229,7 @@ export function SoundMix({
                     label={label}
                     name={choices.names[k]}
                     choices={choices[k]}
+                    failed={choices.failed}
                     onOpen={() => setOpens((n) => n + 1)}
                   />
                 )}
@@ -274,6 +276,7 @@ function PickSound({
   label,
   name,
   choices,
+  failed,
   onOpen,
 }: {
   id: string;
@@ -282,6 +285,7 @@ function PickSound({
   /** What is chosen, nothing when nothing is. */
   name?: string;
   choices?: Choice[];
+  failed: boolean;
   onOpen: () => void;
 }) {
   const list = useRef<HTMLDivElement>(null);
@@ -328,15 +332,6 @@ function PickSound({
         <span className="min-w-0 truncate">{name ?? "None"}</span>
         <ChevronDown aria-hidden className="size-4 shrink-0 text-ink-muted" />
       </button>
-      {open && (
-        <button
-          type="button"
-          aria-hidden
-          tabIndex={-1}
-          onClick={() => list.current?.hidePopover()}
-          className="fixed inset-0 -z-1 cursor-default"
-        />
-      )}
       <div
         ref={list}
         id={id}
@@ -357,7 +352,7 @@ function PickSound({
         }}
         className={cn(
           PANEL_FLOATING,
-          "fixed inset-auto m-0 max-h-72 w-68 overflow-y-auto overscroll-contain p-2 font-ui text-ink",
+          "peer fixed inset-auto m-0 h-72 w-67.5 border-rule-strong overflow-y-auto overscroll-contain p-2 font-ui text-ink",
         )}
       >
         <fieldset>
@@ -385,7 +380,27 @@ function PickSound({
             </label>
           ))}
         </fieldset>
+        {!choices &&
+          (failed ? (
+            <p className="px-2 py-2 text-xs text-ink-muted">
+              The rest didn&apos;t load. Close this list and open it again.
+            </p>
+          ) : (
+            ["w-2/3", "w-1/2", "w-3/5", "w-2/5"].map((w) => (
+              <div key={w} aria-hidden className="flex h-11 items-center px-2">
+                <SkLine className={w} />
+              </div>
+            ))
+          ))}
       </div>
+      {/* there from the moment the list is, with no render to wait for */}
+      <button
+        type="button"
+        aria-hidden
+        tabIndex={-1}
+        onClick={() => list.current?.hidePopover()}
+        className="fixed inset-0 -z-1 hidden cursor-default peer-[:popover-open]:block"
+      />
     </>
   );
 }

@@ -336,6 +336,7 @@ test("None under Pause all starts nothing, and a list that failed comes on reope
   const list = page.getByRole("dialog", { name: "Choose the music" });
   await music.click();
   await expect(list.getByRole("radio")).toHaveCount(1);
+  await expect(list.getByText("The rest didn't load")).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(list).toBeHidden();
   down = false;

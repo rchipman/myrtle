@@ -32,12 +32,17 @@ export type Choice = {
 export function useSoundChoices(wanted: boolean, again?: unknown) {
   const s = useSound();
   const [cat, setCat] = useState<SoundCatalog>();
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
     if (!wanted) return;
     let here = true;
     loadCatalog().then(
-      (c) => here && setCat(c),
-      () => {},
+      (c) => {
+        if (!here) return;
+        setCat(c);
+        setFailed(false);
+      },
+      () => here && setFailed(true),
     );
     return () => {
       here = false;
@@ -71,6 +76,8 @@ export function useSoundChoices(wanted: boolean, again?: unknown) {
       ? (from?.find((c) => c.on)?.label ?? title ?? "Playing")
       : undefined;
   return {
+    /** The names didn't come: opening a list again asks again. */
+    failed,
     piece,
     music,
     sound,
