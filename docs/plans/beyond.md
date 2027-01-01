@@ -40,6 +40,36 @@ Christians did the persecuting; art, buildings, objects and music; what people
 watched and read for pleasure; and a modern take on the time, plainly marked as
 made up.
 
+## The shape of every era
+
+Each era gets a true story first, and its room is built from it. The story is
+never fiction: no invented scenes, thoughts or speech, and "we don't know" where
+we don't. Readers meet the exhibits; the story is what they are made from, and
+the deeper layer under them. The first is `beyond-after-acts-story.md`, with its
+facts in `beyond-after-acts-notes.md`. Every story has the same parts:
+
+- **The spine**: ordinary believers' daily lives in several places, women, slaves
+  and children included, and what belief cost them.
+- **Through it**: the hard questions people asked, in their own words, the
+  answers they got, and what that did to the church. Critics are heard fairly.
+- **Asides**, two to four a chapter, the best across these kinds: things of the
+  time that carried the Bible; doctrine taking shape; the faith spreading; art,
+  buildings and music; what people watched and read for pleasure; and a later
+  novel, play or film about the time, marked as made up.
+- **The ending**: a turn that opens the next era.
+- **Under all of it**: sources, how sure we are, every side and no verdict,
+  Scripture people lived by with the proof, numbers where they are good, and a
+  short warning before a hard thing.
+
+Each chapter stands alone and reads in 5 to 10 minutes. The first story is at
+least 15,000 words. Later ones run longer as the sources grow, in more chapters,
+never longer ones.
+
+How one is made: the notes come first, each fact with a source that was opened.
+Then chapter one, then the rest in batches. A different model from the writer
+checks every stated fact against its source, and the fixes are made before the
+next batch. Exhibits are ranked last, each tied to its passage.
+
 ## The rooms
 
 | Room | Years | Status |
@@ -54,9 +84,7 @@ made up.
 | The modern world | to now | later |
 | Other faiths, and science | last | later, each checked by someone who knows it |
 
-Each era gets a true story first, and its room is built from it
-(docs/plans/beyond-after-acts-story.md is the first). The first room is looked at
-by Rob before anything else is built on its layout.
+The first room is looked at by Rob before anything else is built on its layout.
 
 ## Candidates for medallions, deep dives, events and scenes
 
