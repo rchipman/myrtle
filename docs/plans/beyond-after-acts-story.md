@@ -148,7 +148,7 @@ The Temple burned on what Josephus calls "the tenth day of the month Lous", the 
 
 Titus, Josephus says, ran from his tent and shouted to his men "to quench the fire", but in the noise they did not hear. Josephus wrote that as a Roman citizen, living on the emperor's pension. A Christian writer about AD 400, Sulpicius Severus, says Titus himself wanted the Temple destroyed. The Talmud calls him "the wicked Titus".
 
-Josephus counts the dead of the siege at "eleven hundred thousand", most of them pilgrims, and the captives of the whole war at "ninety-seven thousand". The Roman historian Tacitus had heard that everyone shut in the city came to "six hundred thousand". Nobody can check either figure. He also says where the captives went. Those under seventeen were sold as slaves. Of the rest, many were sent to the mines of Egypt, and many to die in the arenas of other cities.
+Josephus counts the dead of the siege at "eleven hundred thousand", most of them pilgrims, and the captives of the whole war at "ninety-seven thousand". The Roman historian Tacitus had heard that everyone shut in the city came to "six hundred thousand". Nobody can check either figure. Josephus also says where the captives went. Those under seventeen were sold as slaves. Of the rest, many were sent to the mines of Egypt, and many to die in the arenas of other cities.
 
 Josephus was there at the end. Titus let him ask for what he wanted, and he asked for his family's freedom and for "the holy books". Among the captives he found about a hundred and ninety friends and got them released. Then, on a road outside the city, he recognised three men he knew on crosses. He went to Titus in tears, and the three were taken down. Two died "under the physician's hands, while the third recovered".
 
@@ -176,7 +176,9 @@ Rome now gave the question a price. Every Jew in the empire had paid a yearly su
 
 Where did that leave Jews who believed in Jesus? Still there. Eusebius had read that the Jerusalem church had fifteen leaders in a row, all "of Hebrew descent", down to the time of the emperor Hadrian. He knew of believers who kept both the Sabbath and the Lord's day. He disliked them.
 
-At Yavne, the Talmud says, a line against heretics was added to the daily prayer. Samuel the Small composed it, and a year later, leading the prayers, he forgot his own words. Was it aimed at believers in Jesus? John's Gospel speaks of their being "put out of the synagogue", and some scholars connect that with this prayer. Others point out that the story is missing from earlier rabbinic writings, and that in the text as we have it Gamliel, the school's head, speaks of Sadducees. It is not settled.
+At Yavne, the Talmud says, a line against heretics was added to the daily prayer. Samuel the Small composed it, and a year later, leading the prayers, he forgot his own words. Was it aimed at believers in Jesus? John's Gospel speaks of their being "put out of the synagogue", and some scholars connect that with this prayer.
+
+Others point out that the story is missing from earlier rabbinic writings, and that the Talmud's word for the people cursed, _minim_, or heretics, was used of many groups. The oldest copies of the prayer that survive do name Christians, but they were written many centuries later, toward the year 1000. It is not settled.
 
 Two grandsons of Jude, another brother of Jesus, were brought before Domitian as heirs of King David, Christians told. They "showed their hands", hard from farming "thirty-nine acres", and he let them go, "despising them as of no account". When Domitian killed his own cousin and banished the man's wife, Domitilla, a Roman historian gave the charge as "atheism", laid against those "who drifted into Jewish ways". Eusebius has a Domitilla too, but his is the cousin's niece, sent to a different island, for "testimony borne to Christ".
 
@@ -214,7 +216,7 @@ On a fixed day, they said, "they had been accustomed to meet before daybreak and
 
 Afterwards they would part, and meet again to eat. Pliny took care to record that the food was "of no special character and quite harmless". Even that meal, they said, they had given up when his edict against clubs came out. The suspicion that cost Nicomedia its firemen had cost the Christians their supper.
 
-Pliny doesn't say why they met in the dark. One old editor of the letter thought the reason was work: "many, being servants, could not be free at other times". Pliny's own list of the accused fits that. He writes of "Many persons of all ages, and of both sexes alike", in the towns and out in "the villages and the rural districts".
+Pliny doesn't say why they met in the dark. One old editor of the letter thought the reason was work: "many, being servants, could not be free at other times". Pliny's own words are wider than that. Those in danger, he says, are many "of every age, every rank, and also of both sexes". The superstition, as he calls it, had reached past the towns into "the villages and the rural districts".
 
 He wanted to be sure he had heard everything. Two women of the group were slaves, and Roman courts commonly questioned slaves under torture. The two held a title in their church. Pliny's Latin calls them _ministrae_, women who serve, and translators give it as "deaconesses". Exactly what the post was, nobody can now say, but it was theirs. Pliny had them tortured. He does not record their names, or what became of them.
 
@@ -346,7 +348,7 @@ Trypho says he has been "particularly pleased with the conference", and as Justi
 
 In Rome, in the same years, a shipmaster named Marcion read those Scriptures another way. He came from Pontus, in the north of what is now Turkey. His opponent Tertullian says he brooded over an old question: where does evil come from? He found his answer in Isaiah: "I form the light and create the darkness; I bring prosperity and create calamity. I, the LORD, do all these things." (Isaiah 45:7). Tertullian gives the line as Marcion read it: "I am He that creates evil".
 
-As his opponents report him, Marcion decided there were two gods. One made this world and chose the Jews, and that god was evil. The other was the Father of Jesus. One modern scholar, Sebastian Moll, argues that Marcion took the Jewish Scriptures at their word: they told the truth about the wrong god. Moll also thinks he was defending the Jews, who had not chosen that god. He had chosen them.
+As his opponents report him, Marcion decided there were two gods. One made this world and chose the Jews, and that god was evil or, as Tertullian puts it, "judicial, harsh, mighty in war". The other was the Father of Jesus. One modern scholar, Sebastian Moll, argues that Marcion took the Jewish Scriptures at their word: they told the truth about the wrong god. Moll also thinks he was defending the Jews, who had not chosen that god. He had chosen them.
 
 Marcion used one Gospel and ten letters of Paul. His opponents said the Gospel was Luke's, and that he had cut both to fit his teaching. Moll agrees: out went whatever spoke well of the Jewish Scriptures. About 144 he and the church in Rome parted. Justin's church went on reading the prophets aloud on Sundays.
 
@@ -834,7 +836,7 @@ Eusebius adds that Aurelian was later talked into planning a persecution, and di
 
 ### Christians at court
 
-In 284 the army made Diocletian emperor. His parents had been slaves. He shared his power with a colleague, Maximian, and in the early 290s added two junior emperors called Caesars, Galerius and Constantius. He kept a palace at Nicomedia in Bithynia, in what is now north-west Turkey.
+In 284 the army made Diocletian emperor. He was of humble birth. Most writers made him a clerk's son, the historian Eutropius says, and some a freed slave himself. He shared his power with a colleague, Maximian, and in the early 290s added two junior emperors called Caesars, Galerius and Constantius. He kept a palace at Nicomedia in Bithynia, in what is now north-west Turkey.
 
 For most of his reign a Christian could rise there. Eusebius says Christians were made governors of provinces and excused "from anxiety in regard to sacrificing". In the palaces, he says, the emperors let "the members of their households, wives and children and servants" speak openly about their faith. He names two trusted palace servants, Dorotheus and Gorgonius.
 
@@ -886,7 +888,7 @@ On the feast of Terminus, 23 February 303, "while it was yet hardly light", the 
 
 The church stood on a rise in view of the palace. Diocletian and Galerius watched, Lactantius says, "as if on a watchtower", and argued over burning it. Diocletian feared the fire would spread, so the guards were sent in "with axes and other iron instruments", and they "in a few hours levelled that very lofty edifice with the ground".
 
-The edict went up the next day. As Lactantius gives it, Christians lost "all honours and dignities". They could be tortured whatever their rank. Anyone could take them to court, but they could not bring a case for "wrong, adultery, or theft". They lost the vote. Eusebius adds that churches were to be "leveled to the ground", the Scriptures "destroyed by fire", and Christian household servants who held out were to "be deprived of freedom". Neither version orders anyone killed.
+The edict went up the next day. As Lactantius gives it, Christians lost "all honours and dignities". They could be tortured whatever their rank. Anyone could take them to court, but they could not bring a case for "wrong, adultery, or theft". And, last, they were to have neither freedom nor a voice. Eusebius adds that churches were to be "leveled to the ground", the Scriptures "destroyed by fire", and Christian household servants who held out were to "be deprived of freedom". Neither version orders anyone killed.
 
 One man pulled the notice down and cut it up, saying with scorn, "These are the triumphs of Goths and Sarmatians." Lactantius admired him, yet wrote that he did it "improperly indeed, but with high spirit". Neither he nor Eusebius gives his name. He was put to death.
 
@@ -916,9 +918,9 @@ Added up, that is thirty-three bound books, one from the meeting house and the r
 
 In Africa those who handed books over were called traditores, handers-over. It is the root of the English word traitor, though not the Latin word the two subdeacons used. The churches of Africa split over it. Optatus, a bishop on one side, wrote some sixty years later against the other side, the Donatists. He said that bishops among their founders, meeting at Cirta, "acknowledged that they had been Betrayers".
 
-### A bronze gate and a letter home
+### A church with only some bronze, and a letter home
 
-Egypt kept papers too. On 5 February 304 the reader of what the document calls "the former church of the village of Chysis" swore an oath about its property. His name was Aurelius Ammonius. The church, he swore, "had neither gold nor silver nor money nor clothes (vestments ?) nor beasts nor slaves nor lands", only a bronze gate, already handed in to be shipped to Alexandria. Another man signed for him, "because he does not know letters".
+Egypt kept papers too. On 5 February 304 the reader of what the document calls "the former church of the village of Chysis" swore an oath about its property. His name was Aurelius Ammonius. The church, he swore, "had neither gold nor silver nor money nor clothes (vestments ?) nor beasts nor slaves nor lands", only some bronze goods, already handed in to be shipped to Alexandria. Another man signed for him, "because he does not know letters".
 
 A church reader who could not write his name in Greek is a puzzle. John Rea, who published the papyrus in 1968, thought him illiterate "at least in Greek", which leaves room for Egyptian. Rea could not decide whether the church was that poor or whether declaring nothing "was part of the Christian resistance".
 
@@ -1006,7 +1008,9 @@ The famous version comes only in the Life that Eusebius wrote some twenty-five y
 
 The whole army saw it, the Life says. It does not say where, and the war in Italy has not yet begun in its telling. Eusebius says he had it from the emperor himself, who "confirmed his statement by an oath".
 
-The oldest account of the campaign that survives is not Christian. In 313 a speaker praised Constantine to his face at Trier. In the words of Alan Ross, who has studied the speech, he "showed little interest in questions of religion", and the speech "does not mention Christianity, and talks only in vague terms about divinities". The soothsayers had foretold disaster, the speaker said, and one particular god had urged Constantine on.
+The oldest account of the campaign that survives is not Christian. In 313 a speaker praised Constantine to his face at Trier. In the words of Alan Ross, who has studied the speech, he "showed little interest in questions of religion", and the speech "does not mention Christianity, and talks only in vague terms about divinities".
+
+Constantine had marched, the speaker said, "against the warnings of soothsayers". What god had urged him on? The speaker named none. The emperor, he said, must share some secret with the divine mind, which leaves the rest of us to lesser gods and shows itself to him alone.
 
 > **What did Constantine see?** _What historians say._ Historians have not settled it. Raymond Van Dam argued in 2011 that the story in the Life is a memory reshaped over years of telling. As his reviewer Brian Croke sums him up, the conversion "needs to be divorced completely from his victory at the Milvian bridge". Croke himself answers that "too many doubts remain to proclaim it convincing": within a year or two Lactantius and Eusebius were already crediting the victory to the Christian God. David Potter, as another reviewer reports him, finds in the court speeches no official story of a conversion, only a "close connection with a god who brought him victory". Lactantius's dream is still the one account of a sign written at the time.
 
@@ -1014,7 +1018,7 @@ The oldest account of the campaign that survives is not Christian. In 313 a spea
 
 ### A letter posted at Nicomedia
 
-After the bridge Constantine and Licinius, a fellow emperor, sent Maximinus a decree in favour of the Christians, and he told his governors to go gently. Eusebius says no Christian trusted it enough to meet in public. At the start of winter Constantine went to Milan. Licinius came there to marry Constantine's sister Constantia, and the two agreed what to do about religion. Maximinus heard of the wedding and marched west through the snow.
+Eusebius says that after the bridge Constantine and Licinius, a fellow emperor, sent Maximinus a decree in favour of the Christians, and he told his governors to go gently. Eusebius adds that no Christian trusted it enough to meet in public. At the start of winter Constantine went to Milan. Licinius came there to marry Constantine's sister Constantia, and the two agreed what to do about religion. Maximinus heard of the wedding and marched west through the snow.
 
 Maximinus vowed to Jupiter "that if he obtained victory he would extinguish and utterly efface the name of the Christians". So says Lactantius, his enemy, who adds that Licinius's soldiers took off their helmets and repeated a prayer their emperor had been given in a dream: "Supreme God, we beseech You; Holy God, we beseech You". The prayer has no Christ in it. On 30 April 313, two years to the day after Galerius's edict, the smaller army won.
 

@@ -67,7 +67,7 @@ Each has a one-minute point that stands alone, then layers that open one at a ti
 
 **Ties.** Key ideas `beyond/ancient-israel/the-scroll-the-king-burned`, `beyond/greek-and-the-nt/from-scroll-to-book`, `2-timothy/guard-the-treasure`. Path `how-we-got-the-bible`.
 
-**Picture.** None found of Cirta or its record. For the time: [the Tetrarchs, Venice](https://commons.wikimedia.org/wiki/File:Venice_%E2%80%93_The_Tetrarchs_03.jpg), released to the public domain by Nino Barbieri.
+**Picture.** None found of Cirta or its record. For the time: [the Tetrarchs, Venice](https://commons.wikimedia.org/wiki/File:Venice_%E2%80%93_The_Tetrarchs_03.jpg), Commons; photograph by Nino Barbieri, CC BY 2.5 (credit required); the sculpture itself is public domain.
 
 ## 3. One God, three religions begins
 
@@ -76,7 +76,7 @@ Each has a one-minute point that stands alone, then layers that open one at a ti
 **Under it.** Jewish sources stand beside Christian ones at every step, and each says who wrote it and how long after.
 
 1. **One house of prayer.** James and the thousands "zealous for the law" in Acts. Yohanan at the ruins, as the rabbis told it.
-2. **A tax and a prayer.** Rome taxes everyone who lives as a Jew. The Talmud tells of a line against heretics added to the daily prayer. Did it mean believers in Jesus? Scholars disagree; both cases are given.
+2. **A tax and a prayer.** Rome taxes every Jew, and under Domitian goes after people who live as Jews without saying so. The Talmud tells of a line against heretics added to the daily prayer. Did it mean believers in Jesus? Scholars disagree; both cases are given.
 3. **Different days.** An early church manual moves the fast days. Ignatius argues against keeping the Sabbath. That he has to argue suggests others disagreed. Who they were is not settled, and some may not have been born Jewish.
 4. **Trypho and Justin.** A Jewish refugee and a Christian teacher argue over the same Scriptures, in Justin's telling only, and part as friends. Justin also says the war was a just punishment on Trypho's people for the death of Jesus. That is told plainly, as his charge.
 5. **After Hadrian's war.** Jews are barred from Jerusalem. Eusebius says its church was now made up of Gentiles. Its bishops until then, he had read, were "of Hebrew descent".
@@ -188,7 +188,7 @@ The third religion comes later. This exhibit is the first part of a thread that 
 
 **Warning first.** People are put to death in this, and two women are tortured. It is said once, without detail.
 
-**In a minute.** About 112, a Roman governor named Pliny had people in front of him accused of being Christians. He had those who would not give it up put to death, except Roman citizens, whom he set aside to send to Rome. To test what others told him about their meetings, he had two enslaved women tortured, whom their church called deaconesses. He reported only "a debased superstition". Then he asked the emperor what was being punished: the name, or crimes that went with it? Trajan told him not to hunt Christians, to punish those who were brought in and proved, and to pardon any who denied it and prayed to the gods.
+**In a minute.** About 112, a Roman governor named Pliny had people in front of him accused of being Christians. He had those who would not give it up put to death, except Roman citizens, whom he set aside to send to Rome. To test what others told him about their meetings, he had two enslaved women tortured, who held a post in their church that his Latin calls _ministrae_, women who serve. He reported only "a debased superstition". Then he asked the emperor what was being punished: the name, or crimes that went with it? Trajan told him not to hunt Christians, to punish those who were brought in and proved, and to pardon any who denied it and prayed to the gods.
 
 **Under it.**
 
@@ -212,7 +212,7 @@ The third religion comes later. This exhibit is the first part of a thread that 
 
 **Warning first.** One layer tells of Christians killed at Lyons.
 
-**In a minute.** If one good God made everything, where does evil come from? Christians in these years gave answers that did not agree. Marcion said there must be two gods. Irenaeus said people were made like infants, with growing still to do. Bardaisan said that someone unable to do wrong would be a harp in another's hands. Origen said the same sun melts wax and hardens mud. At Lyons, after the killings, even some who had seemed to feel for the Christians asked the survivors a nearer question: "Where is their God?"
+**In a minute.** If one good God made everything, where does evil come from? Christians in these years gave answers that did not agree. Marcion said there must be two gods. Irenaeus said people were made like infants, with growing still to do. Bardaisan said that someone unable to do wrong would be a harp in another's hands. Origen said the same sun melts wax and hardens mud. At Lyons, after the killings, even some who had seemed to feel for the Christians said something nearer home: "Where is their God?"
 
 **Under it.**
 
@@ -277,7 +277,7 @@ The third religion comes later. This exhibit is the first part of a thread that 
 
 **Warning first.** This counts people who were killed.
 
-**In a minute.** In the last great persecution, from 303 to 311, how many Christians were put to death? Gibbon guessed somewhat under 2,000 in the whole empire. He counted only people executed by a judge's sentence. Eusebius, who was in Egypt, writes of up to a hundred killed in one day there, and of this going on for years. He gives no total. The low figure has an author. Nobody we read puts a number on the high one.
+**In a minute.** In the last great persecution, from 303 to 313 in the east, how many Christians were put to death? Gibbon guessed somewhat under 2,000 in the whole empire. He counted only people executed by a judge's sentence. Eusebius, who was in Egypt, writes of up to a hundred killed in one day there, and of this going on for years. He gives no total. The low figure has an author. Nobody we read puts a number on the high one.
 
 **The range, its author and method.** Gibbon counts 92 in Eusebius's list for Palestine, takes Palestine as a sixteenth of the east, and reaches about 1,500 for the east and "somewhat less than two thousand persons" for the empire. His count would leave out deaths in prison, in the mines and by mobs (our inference). Two labelled bars, and the top of the second left open. No modern estimate has been read.
 
