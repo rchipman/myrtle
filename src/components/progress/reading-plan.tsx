@@ -700,9 +700,12 @@ function CalendarAsk({
       ref={ask}
       tabIndex={-1}
       role="group"
-      aria-label="Add to calendar"
+      aria-labelledby={`${id}-n`}
       className={cn(PANEL_INSET, "p-4 font-ui text-sm outline-none")}
     >
+      <p id={`${id}-n`} className="mb-2 text-base">
+        Add to calendar
+      </p>
       <Line id={`${id}-t`} label="Each day at">
         <input
           type="time"
@@ -1282,7 +1285,8 @@ function Change({
                 reminders first.
               </CalendarAsk>
             )}
-            <Downloaded shown={downloaded} />
+            {/* Not once the day differs: the file has the old one. */}
+            <Downloaded shown={downloaded && !changed} />
           </div>
         </div>
       </div>

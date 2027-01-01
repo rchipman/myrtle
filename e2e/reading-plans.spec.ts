@@ -158,8 +158,13 @@ test.describe("accounts on", () => {
     await expect(box.getByRole("switch")).toHaveCount(0);
     await add.click();
     await expect(ask).toContainText("delete its old reminders first");
-    await expect(download).toBeVisible();
+    const same = page.waitForEvent("download");
+    await download.click();
+    await same;
+    await expect(box.getByRole("status")).toContainText("Open the file");
     await box.getByLabel("Last day").fill("2027-01-20");
+    await expect(box.getByRole("status")).toBeEmpty();
+    await add.click();
     const again = page.waitForEvent("download");
     await ask.getByRole("button", { name: "Save and download" }).click();
     const next = readFileSync(await (await again).path(), "utf8");
@@ -167,12 +172,12 @@ test.describe("accounts on", () => {
     await expect(box).toContainText("Today, day 1 of 17");
 
     // Save alone gives no file
-    expect(downloads).toBe(2);
+    expect(downloads).toBe(3);
     await box.getByRole("link", { name: "Change plan" }).click();
     await box.getByLabel("Last day").fill("2027-01-25");
     await box.getByRole("button", { name: "Save", exact: true }).click();
     await expect(box).toContainText("Today, day 1 of 22");
-    expect(downloads).toBe(2);
+    expect(downloads).toBe(3);
   });
 
   test("a plan that can't load says so, and tries again", async ({ page }) => {
