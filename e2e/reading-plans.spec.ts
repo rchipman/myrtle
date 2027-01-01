@@ -112,43 +112,67 @@ test.describe("accounts on", () => {
       await expect(panel(page)).toContainText("Today, day 1 of");
     });
 
-  test("into the reader's own calendar, only when asked", async ({ page }) => {
+  test("into the reader's own calendar, by its own button", async ({
+    page,
+  }) => {
     await page.clock.install({ time: new Date("2027-01-04T09:00:00") });
+    let downloads = 0;
+    page.on("download", () => downloads++);
     await page.goto("/journey#plan-nt");
     const box = panel(page);
-    const remind = box.getByRole("switch", {
-      name: "Remind me in my calendar",
-    });
-    await expect(remind).toHaveAttribute("aria-checked", "false");
-    await remind.click();
-    await box.getByLabel("Each day at").fill("");
-    await box.getByRole("button", { name: "Start and download" }).click();
-    await expect(box.getByRole("alert")).toContainText("Pick a time");
-    await box.getByLabel("Each day at").fill("06:30");
+    const add = box.getByRole("button", { name: "Add to calendar" });
+    const ask = box.getByRole("group", { name: "Add to calendar" });
+    const time = ask.getByLabel("Each day at");
+    const download = ask.getByRole("button", { name: "Download", exact: true });
+
+    // starting a plan gives no file, and no switch offers one
+    await expect(box.getByRole("button", { name: "Start plan" })).toBeVisible();
+    await expect(box.getByRole("switch")).toHaveCount(0);
+    await expect(add).toHaveCount(0);
+    await box.getByRole("button", { name: "Start plan" }).click();
+    await expect(box).toContainText("Today, day 1 of 30");
+
+    // nor does the button, until a time is picked
+    await add.click();
+    await expect(ask).toBeFocused();
+    await ask.getByRole("button", { name: "Not now" }).click();
+    await expect(add).toBeFocused();
+    await add.click();
+    await time.fill("");
+    await download.click();
+    await expect(ask.getByRole("alert")).toContainText("Pick a time");
+    expect(downloads).toBe(0);
+    await time.fill("06:30");
     const saved = page.waitForEvent("download");
-    await box.getByRole("button", { name: "Start and download" }).click();
+    await download.click();
     const file = await saved;
     expect(file.suggestedFilename()).toBe("myrtle-reading-plan.ics");
     const ics = readFileSync(await file.path(), "utf8");
     expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(30);
     expect(ics).toMatch(/DTSTART;TZID=[^:]+:20270104T063000/);
-    await expect(box).toContainText("Today, day 1 of 30");
+    await expect(box.getByRole("status")).toContainText("Open the file");
+    await expect(add).toBeFocused();
 
-    // changed, it is added again from Change plan; left off, nothing is saved
+    // a new last day is saved with its file
     await box.getByRole("link", { name: "Change plan" }).click();
+    await expect(box.getByRole("switch")).toHaveCount(0);
+    await add.click();
+    await expect(ask).toContainText("delete its old reminders first");
+    await expect(download).toBeVisible();
     await box.getByLabel("Last day").fill("2027-01-20");
-    await remind.click();
     const again = page.waitForEvent("download");
-    await box.getByRole("button", { name: "Save and download" }).click();
+    await ask.getByRole("button", { name: "Save and download" }).click();
     const next = readFileSync(await (await again).path(), "utf8");
     expect(next.match(/BEGIN:VEVENT/g)).toHaveLength(17);
+    await expect(box).toContainText("Today, day 1 of 17");
+
+    // Save alone gives no file
+    expect(downloads).toBe(2);
     await box.getByRole("link", { name: "Change plan" }).click();
-    let downloads = 0;
-    page.on("download", () => downloads++);
     await box.getByLabel("Last day").fill("2027-01-25");
-    await box.getByRole("button", { name: "Save" }).click();
+    await box.getByRole("button", { name: "Save", exact: true }).click();
     await expect(box).toContainText("Today, day 1 of 22");
-    expect(downloads).toBe(0);
+    expect(downloads).toBe(2);
   });
 
   test("a plan that can't load says so, and tries again", async ({ page }) => {

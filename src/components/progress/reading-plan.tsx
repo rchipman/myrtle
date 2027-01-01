@@ -24,7 +24,6 @@ import { Button, ButtonLink } from "@/components/myrtle/button";
 import { bookSketchSrc, eraSketchSrc } from "@/components/myrtle/era-sketch";
 import Image from "@/components/myrtle/media-image";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
-import { SwitchButton } from "@/components/myrtle/reading-settings";
 import { Segmented } from "@/components/myrtle/segmented";
 import {
   SkBlock,
@@ -252,15 +251,16 @@ export function ReadingPlan({
           leads={!readsOn}
         />
       ) : reading ? (
-        <TodayPart at={reading} plan={plan!} today={today} names={names} />
-      ) : setUp && catalog ? (
-        <SetUp
-          key={setUp}
-          start={setUp}
-          catalog={catalog}
+        <TodayPart
+          key={plan!.id}
+          at={reading}
+          plan={plan!}
           today={today}
+          catalog={catalog!}
           names={names}
         />
+      ) : setUp && catalog ? (
+        <SetUp key={setUp} start={setUp} catalog={catalog} today={today} />
       ) : (
         <Choose
           catalog={catalog}
@@ -464,12 +464,10 @@ function SetUp({
   start,
   catalog,
   today,
-  names,
 }: {
   start: PlanStart;
   catalog: PlanCatalog;
   today: Day;
-  names: PlanNames;
 }) {
   const id = useId();
   const [own, setOwn] = useState<string[]>(["testament:nt"]);
@@ -487,8 +485,7 @@ function SetUp({
     firstLength(start, parts, lengths);
   const [minutes, setMinutes] = useState<number | null>(null);
   const [day, setDay] = useState(today);
-  const [problem, setProblem] = useState<"what" | "day" | "time" | null>(null);
-  const [remind, setRemind] = useState<string | null>(null);
+  const [problem, setProblem] = useState<"what" | "day" | null>(null);
 
   const from = goodStart(day, today) ? day : today;
   const end =
@@ -510,16 +507,13 @@ function SetUp({
   const begin = () => {
     if (parts.length === 0) return setProblem("what");
     if (!goodStart(day, today)) return setProblem("day");
-    if (remind === "") return setProblem("time");
     const made = startPlan({
       what,
       start: from,
       end,
       ...(minutes === null ? {} : { minutes }),
     });
-    if (!made) return;
-    if (remind) saveCalendar(made, remind, today, catalog, names);
-    closePlanAddress();
+    if (made) closePlanAddress();
   };
 
   return (
@@ -597,18 +591,6 @@ function SetUp({
               />
             </Line>
           </div>
-          <Remind
-            at={remind}
-            onChange={(next) => {
-              setRemind(next);
-              if (problem === "time") setProblem(null);
-            }}
-            problem={problem === "time" ? `${id}-problem` : undefined}
-          >
-            This downloads a calendar file. Open it to add a reminder for each
-            day, with a link to its reading. If you change the plan later,
-            download it again from Change plan.
-          </Remind>
         </div>
       </div>
       <div
@@ -626,23 +608,19 @@ function SetUp({
           {heavy && <p className="mt-3 text-sm text-ink-muted">{heavy}</p>}
         </div>
         <Button className="mt-5 w-full" onClick={begin}>
-          {remind === null ? "Start plan" : "Start and download"}
+          Start plan
         </Button>
         {problem && (
           <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
             {problem === "what"
               ? "Pick at least one path to read."
-              : problem === "time"
-                ? NO_TIME
-                : `Pick a start day from today to ${dayWords(lastStart(today), today)}.`}
+              : `Pick a start day from today to ${dayWords(lastStart(today), today)}.`}
           </p>
         )}
       </div>
     </div>
   );
 }
-
-const NO_TIME = "Pick a time for the reminder.";
 
 /** The plan as it now is, from today on, saved as a file for the reader's own calendar. */
 function saveCalendar(
@@ -669,54 +647,102 @@ function saveCalendar(
   );
 }
 
-/** The calendar switch, off until tapped, and the time of day once it is on. */
-function Remind({
-  at,
-  onChange,
-  problem,
+/** Add to calendar: it asks what time first (CalendarAsk), and has the focus back after. */
+function CalendarButton({
+  hidden,
+  variant = "secondary",
+  onClick,
+}: {
+  hidden: boolean;
+  variant?: "primary" | "secondary";
+  onClick: () => void;
+}) {
+  const id = useId();
+  const was = useRef(hidden);
+  useEffect(() => {
+    if (was.current && !hidden) document.getElementById(id)?.focus();
+    was.current = hidden;
+  }, [hidden, id]);
+  return (
+    <Button
+      id={id}
+      variant={variant}
+      hidden={hidden}
+      className={cn(hidden && "hidden")}
+      onClick={onClick}
+    >
+      Add to calendar
+    </Button>
+  );
+}
+
+/** The time of day for the reminders, then the file. Nothing is made before Download. */
+function CalendarAsk({
+  button = "Download",
+  onDownload,
+  onClose,
   children,
 }: {
-  /** The time, "07:00"; empty while none is typed, null while off. */
-  at: string | null;
-  onChange: (at: string | null) => void;
-  /** The id of the words that say the time is missing. */
-  problem?: string;
-  /** What happens next, said once it is on. */
+  button?: string;
+  /** Given the time, "07:00". */
+  onDownload: (time: string) => void;
+  onClose: () => void;
+  /** What the file is, in a line. */
   children: ReactNode;
 }) {
   const id = useId();
+  const ask = useRef<HTMLDivElement>(null);
+  const [time, setTime] = useState("07:00");
+  const [problem, setProblem] = useState(false);
+  useEffect(() => ask.current?.focus(), []);
   return (
-    <div className="py-3">
-      <Line id={`${id}-l`} label="Remind me in my calendar">
-        <SwitchButton
-          checked={at !== null}
-          onChange={(on) => onChange(on ? "07:00" : null)}
-          aria-labelledby={`${id}-l`}
+    <div
+      ref={ask}
+      tabIndex={-1}
+      role="group"
+      aria-label="Add to calendar"
+      className={cn(PANEL_INSET, "p-4 font-ui text-sm outline-none")}
+    >
+      <Line id={`${id}-t`} label="Each day at">
+        <input
+          type="time"
+          aria-labelledby={`${id}-t`}
+          aria-describedby={problem ? `${id}-h ${id}-p` : `${id}-h`}
+          aria-invalid={problem || undefined}
+          value={time}
+          onChange={(e) => {
+            setTime(e.target.value);
+            setProblem(false);
+          }}
+          className={FIELD}
         />
       </Line>
-      {at !== null && (
-        <>
-          <div className="mt-4">
-            <Line id={`${id}-t`} label="Each day at">
-              <input
-                type="time"
-                aria-labelledby={`${id}-t`}
-                aria-describedby={problem ? `${id}-h ${problem}` : `${id}-h`}
-                aria-invalid={Boolean(problem) || undefined}
-                value={at}
-                onChange={(e) => onChange(e.target.value)}
-                className={FIELD}
-              />
-            </Line>
-          </div>
-          <p id={`${id}-h`} className="mt-3 text-pretty text-ink-muted">
-            {children}
-          </p>
-        </>
+      <p id={`${id}-h`} className="mt-3 text-pretty text-ink-muted">
+        {children}
+      </p>
+      {problem && (
+        <p id={`${id}-p`} role="alert" className="mt-3">
+          Pick a time for the reminder.
+        </p>
       )}
+      <div className="mt-4 flex flex-wrap gap-3">
+        <Button onClick={() => (time ? onDownload(time) : setProblem(true))}>
+          {button}
+        </Button>
+        <Button variant="secondary" onClick={onClose}>
+          Not now
+        </Button>
+      </div>
     </div>
   );
 }
+
+/** Said once the file is given: the reminders aren't in the calendar yet. */
+const Downloaded = ({ shown }: { shown: boolean }) => (
+  <p role="status" className={cn("text-sm", shown && "mt-3")}>
+    {shown && "Downloaded. Open the file to add the reminders."}
+  </p>
+);
 
 /** The set-up's big number: "About 15 minutes a day, to 25 February". */
 function MinutesADay({
@@ -912,13 +938,17 @@ function TodayPart({
   at,
   plan,
   today,
+  catalog,
   names,
 }: {
   at: PlanToday;
   plan: PlanRecord;
   today: Day;
+  catalog: PlanCatalog;
   names: PlanNames;
 }) {
+  const [adding, setAdding] = useState(false);
+  const [downloaded, setDownloaded] = useState(false);
   const sketch = sketchOf(at.parts[0], names.paths);
   const open = at.next && at.state !== "before" && openPart(at.next, names);
   const minutes = (n: number) => `${n} ${n === 1 ? "minute" : "minutes"}`;
@@ -968,19 +998,44 @@ function TodayPart({
                     : `About ${minutes(at.minutesToGo)}.`}
           </span>
         </p>
-        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2">
           {open && (
             <ButtonLink
               href={open.href}
-              variant={at.state === "read" ? "primary" : "secondary"}
+              // One filled button at a time: the ask's own while it asks.
+              variant={at.state === "read" && !adding ? "primary" : "secondary"}
             >
               {open.label}
             </ButtonLink>
           )}
-          <a href="#plan-change" className={QUIET_LINK}>
+          <CalendarButton
+            hidden={adding}
+            variant={open ? "secondary" : "primary"}
+            onClick={() => {
+              setAdding(true);
+              setDownloaded(false);
+            }}
+          />
+          <a href="#plan-change" className={cn(QUIET_LINK, "ml-3")}>
             Change plan
           </a>
         </div>
+        {adding && (
+          <div className="mt-4">
+            <CalendarAsk
+              onDownload={(time) => {
+                saveCalendar(plan.id, time, today, catalog, names);
+                setAdding(false);
+                setDownloaded(true);
+              }}
+              onClose={() => setAdding(false)}
+            >
+              This downloads a file to open in your calendar, with a reminder
+              for each day’s reading.
+            </CalendarAsk>
+          </div>
+        )}
+        <Downloaded shown={downloaded} />
         <PlanProgress at={at} className="mt-9">
           {at.later && at.state !== "before" && (
             <p>{laterLabel(at.later, today, names)}</p>
@@ -1118,8 +1173,9 @@ function Change({
   const [day, setDay] = useState(at.end);
   // A length in place of the day, in days from today.
   const [long, setLong] = useState<number | null>(null);
-  const [problem, setProblem] = useState<"day" | "time" | null>(null);
-  const [remind, setRemind] = useState<string | null>(null);
+  const [problem, setProblem] = useState(false);
+  const [adding, setAdding] = useState(false);
+  const [downloaded, setDownloaded] = useState(false);
   const [ending, setEnding] = useState(false);
   const from = today > plan.start ? today : plan.start;
   const last = long === null ? day : addDays(from, long - 1);
@@ -1132,13 +1188,20 @@ function Change({
     (l) => addDays(from, l.days - 1) <= lastDay(plan),
   );
   const easier = endFor(at.left, from, 15);
+  // The same last day: nothing to change.
+  const changed = last !== at.end;
   const save = () => {
-    if (!change) return setProblem("day");
-    if (remind === "") return setProblem("time");
-    // the same last day: nothing to change
-    if (last !== at.end && !changePlan(plan.id, change)) return;
-    if (remind) saveCalendar(plan.id, remind, today, catalog, names);
-    closePlanAddress();
+    if (!change) setProblem(true);
+    else if (!changed || changePlan(plan.id, change)) closePlanAddress();
+  };
+  // The file holds the plan as this screen shows it, so a new last day is saved first.
+  const download = (time: string) => {
+    if (!change) return setProblem(true);
+    if (changed && !changePlan(plan.id, change)) return;
+    saveCalendar(plan.id, time, today, catalog, names);
+    if (changed) return closePlanAddress();
+    setAdding(false);
+    setDownloaded(true);
   };
   return (
     <div className="grid grid-cols-1 @2xl:grid-cols-[minmax(0,1fr)_21rem] @2xl:grid-rows-[auto_1fr]">
@@ -1154,16 +1217,14 @@ function Change({
                 <input
                   type="date"
                   aria-labelledby={`${id}-end`}
-                  aria-describedby={
-                    problem === "day" ? `${id}-problem` : undefined
-                  }
-                  aria-invalid={problem === "day" || undefined}
+                  aria-describedby={problem ? `${id}-problem` : undefined}
+                  aria-invalid={problem || undefined}
                   min={from}
                   max={lastDay(plan)}
                   value={day}
                   onChange={(e) => {
                     setDay(e.target.value);
-                    setProblem(null);
+                    setProblem(false);
                   }}
                   className={FIELD}
                 />
@@ -1192,7 +1253,7 @@ function Change({
                       ? firstLength("own", at.left, lengths).days
                       : null,
                   );
-                  setProblem(null);
+                  setProblem(false);
                 }}
               >
                 {long === null
@@ -1201,18 +1262,28 @@ function Change({
               </button>
             )}
           </div>
-          <Remind
-            at={remind}
-            onChange={(next) => {
-              setRemind(next);
-              if (problem === "time") setProblem(null);
-            }}
-            problem={problem === "time" ? `${id}-problem` : undefined}
-          >
-            This downloads a calendar file. Open it to add a reminder for each
-            day left, with a link to its reading. If you added this plan before,
-            delete its old reminders first.
-          </Remind>
+          <div className="py-4">
+            <CalendarButton
+              hidden={adding}
+              onClick={() => {
+                setAdding(true);
+                setEnding(false);
+                setDownloaded(false);
+              }}
+            />
+            {adding && (
+              <CalendarAsk
+                button={changed ? "Save and download" : "Download"}
+                onDownload={download}
+                onClose={() => setAdding(false)}
+              >
+                This downloads a file to open in your calendar, with a reminder
+                for each day left. If you added this plan before, delete its old
+                reminders first.
+              </CalendarAsk>
+            )}
+            <Downloaded shown={downloaded} />
+          </div>
         </div>
       </div>
       <div
@@ -1233,16 +1304,14 @@ function Change({
         {/* One filled button at a time: the ask's own while it asks. */}
         <Button
           className="mt-5 w-full"
-          variant={ending ? "secondary" : "primary"}
+          variant={ending || adding ? "secondary" : "primary"}
           onClick={save}
         >
-          {remind === null ? "Save" : "Save and download"}
+          Save
         </Button>
         {problem && (
           <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
-            {problem === "time"
-              ? NO_TIME
-              : `Pick a last day from ${dayWords(from, today)} to ${dayWords(lastDay(plan), today)}.`}
+            {`Pick a last day from ${dayWords(from, today)} to ${dayWords(lastDay(plan), today)}.`}
           </p>
         )}
       </div>
@@ -1259,7 +1328,13 @@ function Change({
             >
               Pause plan
             </button>
-            <EndButton hidden={ending} onClick={() => setEnding(true)} />
+            <EndButton
+              hidden={ending}
+              onClick={() => {
+                setEnding(true);
+                setAdding(false);
+              }}
+            />
           </div>
           {ending && <EndAsk plan={plan} onKeep={() => setEnding(false)} />}
         </div>
