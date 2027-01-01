@@ -216,7 +216,7 @@ On a fixed day, they said, "they had been accustomed to meet before daybreak and
 
 Afterwards they would part, and meet again to eat. Pliny took care to record that the food was "of no special character and quite harmless". Even that meal, they said, they had given up when his edict against clubs came out. The suspicion that cost Nicomedia its firemen had cost the Christians their supper.
 
-Pliny doesn't say why they met in the dark. One old editor of the letter thought the reason was work: "many, being servants, could not be free at other times". Pliny's own words are wider than that. Those in danger, he says, are many "of every age, every rank, and also of both sexes". The superstition, as he calls it, had reached past the towns into "the villages and the rural districts".
+Pliny doesn't say why they met in the dark. One old editor of the letter thought the reason was work: "many, being servants, could not be free at other times". Pliny's own words are wider than that. Those in danger, he says, are many, of every age and every rank, women as well as men. The superstition, as he calls it, had reached past the towns into "the villages and the rural districts".
 
 He wanted to be sure he had heard everything. Two women of the group were slaves, and Roman courts commonly questioned slaves under torture. The two held a title in their church. Pliny's Latin calls them _ministrae_, women who serve, and translators give it as "deaconesses". Exactly what the post was, nobody can now say, but it was theirs. Pliny had them tortured. He does not record their names, or what became of them.
 

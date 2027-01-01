@@ -644,7 +644,7 @@ _Before daybreak_
 
 - On a fixed day, they said, they had been ...: 3.02
 - Afterwards they would part, and meet again to eat. ...: 3.02, 3.10
-- Pliny doesn't say why they met in the dark. ...: 3.14, 3.03
+- Pliny doesn't say why they met in the dark. ...: 3.14, 3.03, 3.12
 - He wanted to be sure he had heard everything. ...: 3.03, 3.13
 - They gave him no crime to report. I found ...: 3.03
 - One letter in the New Testament, 1 Peter, is ...: 3.05, 3.19
