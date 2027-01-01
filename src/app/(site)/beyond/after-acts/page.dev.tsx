@@ -12,7 +12,6 @@ import { SectionHeading } from "@/components/myrtle/section-heading";
 import { HARBOUR, QUESTIONS, type Question } from "@/lib/beyond/museum";
 import { passageText } from "@/lib/bible/text-core";
 import { quoteExtras } from "@/lib/content/quote-listen";
-import { CONTAINER } from "@/lib/ui";
 import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
@@ -44,7 +43,13 @@ export default function Page() {
   return (
     <div className="pb-16">
       <header>
-        <div className="relative left-1/2 -mt-(--space-6) h-[24rem] w-screen -translate-x-1/2 sm:h-[34rem] lg:-mt-(--space-7)">
+        <Breadcrumb
+          items={[
+            { label: "Beyond", href: "/beyond/rooms" },
+            { label: "What happens after Acts?" },
+          ]}
+        />
+        <div className="relative left-1/2 mt-(--space-3) h-[24rem] w-screen -translate-x-1/2 sm:h-[34rem]">
           <div className="absolute inset-0 [mask-image:linear-gradient(to_bottom,black_0%,black_70%,transparent_100%)]">
             <Image
               src={HARBOUR.src}
@@ -57,16 +62,6 @@ export default function Page() {
             />
           </div>
           <PictureLightbox img={HARBOUR} />
-          <div className={cn(CONTAINER, "relative pt-(--space-3)")}>
-            <div className="inline-block rounded-full bg-surface-raised/80 px-3 py-1 backdrop-blur-sm">
-              <Breadcrumb
-                items={[
-                  { label: "Beyond", href: "/beyond/rooms" },
-                  { label: "What happens after Acts?" },
-                ]}
-              />
-            </div>
-          </div>
         </div>
         <p className="type-ui-caption text-ink-muted">
           <PictureCredit img={HARBOUR} />
@@ -207,7 +202,7 @@ function YearsLine() {
               <li key={q.asks}>
                 <a
                   href={`#q${i + 1}`}
-                  className="group relative flex min-h-11 flex-col justify-center rounded-sm py-1 focus-visible:outline-2 focus-visible:outline-focus md:block md:py-0"
+                  className="group relative flex min-h-11 flex-col justify-center rounded-sm py-1 focus-visible:outline-2 focus-visible:outline-focus lg:block lg:py-0"
                 >
                   <span
                     style={
@@ -217,8 +212,8 @@ function YearsLine() {
                       } as React.CSSProperties
                     }
                     className={cn(
-                      "self-start bg-page pr-1 font-reading text-lg leading-snug md:absolute md:top-1/2 md:mx-3 md:-translate-y-1/2 md:px-1 md:whitespace-nowrap",
-                      before ? "md:right-(--r)" : "md:left-(--l)",
+                      "self-start bg-page pr-1 font-reading text-lg leading-snug lg:absolute lg:top-1/2 lg:mx-3 lg:-translate-y-1/2 lg:px-1 lg:whitespace-nowrap",
+                      before ? "lg:right-(--r)" : "lg:left-(--l)",
                     )}
                   >
                     <span className="group-hover:underline">{q.asks}</span>{" "}
@@ -229,10 +224,12 @@ function YearsLine() {
                   <span
                     aria-hidden
                     style={{
-                      marginLeft: `${left}%`,
+                      // the last bar is two years wide: kept visible, and
+                      // inside the line
+                      marginLeft: `min(${left}%, 100% - 0.5rem)`,
                       width: `${end - left}%`,
                     }}
-                    className="mt-1 block h-2 min-w-2 rounded-full bg-ink-muted group-hover:bg-ink md:absolute md:top-1/2 md:mt-0 md:-translate-y-1/2"
+                    className="mt-1 block h-2 min-w-2 rounded-full bg-ink-muted group-hover:bg-ink lg:absolute lg:top-1/2 lg:mt-0 lg:-translate-y-1/2"
                   />
                 </a>
               </li>

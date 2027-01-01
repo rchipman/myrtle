@@ -27,7 +27,7 @@ export default function Page() {
     <div className="space-y-(--space-7) py-10">
       <header className="grid items-start gap-(--space-5) md:grid-cols-[3fr_2fr] md:gap-(--space-7)">
         <div>
-          <h1 className="font-reading text-4xl font-medium">Beyond</h1>
+          <h1 className="font-reading text-2xl font-medium">Beyond</h1>
           <p className="mt-(--space-4) max-w-xl font-reading text-xl text-ink-muted">
             The last page of the Bible isn&rsquo;t the end of the story. People
             copied it, argued over it, died for it and hurt each other with it.
@@ -51,7 +51,7 @@ export default function Page() {
           Each room is an era. The doorways lead from one to the next.
         </p>
         {/* The walls are the gaps: the plan's own colour shows between rooms. */}
-        <ol className="mt-(--space-4) grid grid-cols-3 gap-1.5 rounded-md bg-ink p-1.5 md:grid-flow-col md:grid-cols-[1fr_2.5fr_1fr] md:grid-rows-3 ink:bg-ink-muted">
+        <ol className="mt-(--space-4) grid grid-cols-3 gap-1 rounded-md bg-ink p-1 md:grid-flow-col md:grid-cols-[1fr_2.5fr_1fr] md:grid-rows-3 ink:bg-rule-strong">
           {ROOMS.map((r, i) => (
             <li
               key={r.id}
@@ -89,12 +89,12 @@ export default function Page() {
 /** A gap in the wall to the next room: sideways on a phone, down on a wide
  *  screen, where each side of the plan is a column. */
 const ALONG =
-  "top-6 -right-1.5 h-10 w-1.5 md:top-auto md:right-auto md:-bottom-1.5 md:left-1/2 md:h-1.5 md:w-12 md:-translate-x-1/2";
+  "top-6 -right-1 h-10 w-1 md:top-auto md:right-auto md:-bottom-1 md:left-1/2 md:h-1 md:w-12 md:-translate-x-1/2";
 const DOORWAYS = [
   ALONG,
   ALONG,
-  "-bottom-1.5 left-1/2 h-1.5 w-10 -translate-x-1/2 md:top-1/3 md:-right-1.5 md:bottom-auto md:left-auto md:h-12 md:w-1.5 md:translate-x-0",
-  "-bottom-1.5 left-[16%] h-1.5 w-10 -translate-x-1/2 md:top-16 md:-right-1.5 md:bottom-auto md:left-auto md:h-12 md:w-1.5 md:translate-x-0",
+  "-bottom-1 left-1/2 h-1 w-10 -translate-x-1/2 md:top-1/3 md:-right-1 md:bottom-auto md:left-auto md:h-12 md:w-1 md:translate-x-0",
+  "-bottom-1 left-[16%] h-1 w-10 -translate-x-1/2 md:top-16 md:-right-1 md:bottom-auto md:left-auto md:h-12 md:w-1 md:translate-x-0",
   ALONG,
   ALONG,
 ];

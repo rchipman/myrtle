@@ -27,7 +27,7 @@ export const ROOMS: Room[] = [
   {
     id: "ancient-israel",
     name: "Ancient Israel",
-    years: "to 586 BC",
+    years: "to 586\u00a0BC",
     picture: {
       src: "/art/paths/a-book-found.webp",
       alt: "The scribe Shaphan holds up a great open book of the Law while King Josiah, crowned and enthroned, listens.",
@@ -44,7 +44,7 @@ export const ROOMS: Room[] = [
   {
     id: "second-temple",
     name: "The Second Temple",
-    years: "538 BC to AD 70",
+    years: "538\u00a0BC to AD\u00a070",
     picture: {
       src: "/art/paths/scrolls-ink-and-letters.webp",
       alt: "Lines of black ink Hebrew letters run across pale parchment, the divine name picked out in an older script.",
@@ -59,7 +59,7 @@ export const ROOMS: Room[] = [
   {
     id: "greek-and-the-nt",
     name: "Greek and the New Testament",
-    years: "about 280 BC to AD 200",
+    years: "about 280\u00a0BC to AD\u00a0200",
     picture: {
       src: "/art/ideas/greek-and-the-nt/papyrus-46.webp",
       alt: "A brown papyrus page, its edges worn away, covered in close lines of Greek letters.",
@@ -74,7 +74,7 @@ export const ROOMS: Room[] = [
   {
     id: "after-acts",
     name: "What happens after Acts?",
-    years: "about AD 60 to 313",
+    years: "about AD\u00a060 to 313",
     href: "/beyond/after-acts",
     picture: {
       src: "/art/ideas/1-corinthians/priscilla-breaking-of-bread.webp",
