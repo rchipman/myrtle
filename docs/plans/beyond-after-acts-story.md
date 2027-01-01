@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapter one of the Beyond story after Acts, Rome from Paul's arrival to the death of Nero; not settled.
+summary: Draft of chapters one to three of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Ignatius on the road there; not settled.
 status: draft
 ---
 
-# Beyond, after Acts: chapter one
+# Beyond, after Acts: the story
 
-This is a draft of chapter one. Its facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first three of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -103,3 +103,165 @@ While Nero was still alive, trouble of another kind had begun far to the east. A
 ### Picture
 
 Part of a page from an eleventh-century manuscript of Tacitus, kept in Florence, with the lines about the Christians.
+
+## The Temple falls
+
+### The brother of Jesus
+
+In Jerusalem the believers in Jesus were led by a member of his own family, his brother James. They were Jews, and they kept the Jewish law. When Paul came to the city he went to see James, and the elders told him: "You see, brother, how many thousands of Jews have believed, and all of them are zealous for the law." Peter and John had gone up "to the temple at the hour of prayer".
+
+Then, about AD 62, a Roman governor died in office while his replacement "was but upon the road". The high priest, Ananus, saw a gap with no Roman in it. The Jewish historian Josephus calls him "a bold man in his temper, and very insolent". Ananus called the council together and put on trial "the brother of Jesus, who was called Christ, whose name was James", with some others. He accused them of breaking the law and "delivered them to be stoned".
+
+Jerusalem did not take it quietly. The citizens who "seemed the most equitable", the ones most careful about the law, "disliked what was done". Some wrote to the king, and others set out to meet the new governor on the road. Within three months Ananus had lost the high priesthood. Josephus never says these men believed in Jesus. He says they cared about the law, and that the trial had broken it.
+
+Christians told the death with more colour. An early Christian writer, Hegesippus, says James prayed in the Temple for the people so often that "his knees became hard like those of a camel", and that he was thrown from the top of it, stoned and clubbed. Only the stoning is in Josephus.
+
+### Woe to Jerusalem
+
+Josephus tells of another Jesus in those same years. This one was a farmer, son of a different Ananus. Four years before the war, when the city "was in very great peace and prosperity", he came up for a feast and began to shout in the streets: "A voice from the east, a voice from the west, a voice from the four winds, a voice against Jerusalem and the holy house, a voice against the bridegrooms and the brides, and a voice against this whole people!"
+
+Leading citizens had him beaten. The Roman governor had him whipped, and at every stroke he gave the same answer: "Woe, woe to Jerusalem!" The governor "took him to be a madman, and dismissed him". He kept up his cry, loudest at the festivals, "for seven years and five months".
+
+The war he seemed to be waiting for began "in the twelfth year of the reign of Nero", AD 66. Josephus fought in it. He commanded the Jewish forces in Galilee, was captured when the town of Jotapata fell, and was kept by the Roman general Vespasian. When Vespasian's son Titus marched on Jerusalem in AD 70, Josephus went with him. His mother and his wife were inside the walls.
+
+> **The flight to Pella.** _How the faith spread._ What did the believers in Jesus do when the war came? Eusebius, writing in the fourth century, says they were "commanded by a revelation" before the war "to leave the city and to dwell in a certain town of Perea called Pella", across the Jordan. Luke's Gospel records Jesus saying, "let those in the city get out". Historians are divided. Some think the story grew up later among Christians at Pella, who claimed descent from the first church. Craig Koester replies that the best explanation is that "it recalls actual events of the first century", though perhaps "not all Christians fled".
+
+### A coffin at the gate
+
+_The next two parts tell of hunger and killing in a besieged city, and of one death that Josephus himself could hardly bear to write down. They are told because the rest of the chapter cannot be understood without them._
+
+The city was crowded. Pilgrims had come up for Passover and were "on a sudden shut up by an army". Inside, rival bands of fighters were at war with each other as well as with Rome. Josephus and the rabbis both remember what they did to the food. Josephus says nearly all the grain was burned, enough "for a siege of many years". The Talmud, the collected teaching of the rabbis, says the zealots burned the storehouses to force a fight, "and there was a general famine".
+
+The rabbis gave that famine a face. Marta bat Baitos "was one of the wealthy women of Jerusalem". She sent her servant for fine flour. It was sold. She sent him for ordinary flour, then coarse, then barley, and each time it had gone before he got there. At last she went out herself, without her shoes, trod in dung, and died of the disgust.
+
+The leading teacher in the city was Rabban Yohanan ben Zakkai, and the head of the zealots, the story says, was his nephew. "Until when will you do this and kill everyone through starvation?" The nephew answered, "What can I do, for if I say something to them they will kill me." So Yohanan played dead, and two students carried him to the gate. One telling puts him in a coffin. In the other the guards want to run a sword through the body and are talked out of it.
+
+Brought before the Roman commander, he was allowed to ask a favour. "Give me Yavne and its Sages," he said. He asked too for the family of the teacher Gamliel, and for doctors to treat a rabbi who had fasted forty years, praying that the city would be spared. Later rabbis, in the Talmud itself, wondered why he had not begged for Jerusalem. Their answer is that he feared to ask too much and get nothing. One older reference work calls these stories legends that "have a historical kernel".
+
+### The ninth of Av
+
+Hunger did the Romans' work. People who crept out to look for food were caught and crucified in front of the walls, "every day five hundred Jews; nay, some days they caught more". Titus let it go on, Josephus says, hoping the sight would make the city give in. Josephus tells one story he would gladly have left out, "horrible to speak of it, and incredible when heard": a woman named Mary, who had fled to the city from across the Jordan, killed her baby son for food.
+
+Jesus son of Ananus was still alive, still crying woe. During the siege he went round on the wall, and this time he added a line: "Woe, woe to myself also!" A stone from a Roman engine struck him and he died.
+
+The Temple burned on what Josephus calls "the tenth day of the month Lous", the same day, he notes, on which Babylon had burned the first Temple long before. Jewish tradition remembers both on the day before, the ninth of Av. A soldier started it "without staying for any orders". Lifted up by another man, he set a burning piece of wood to a golden window.
+
+Titus, Josephus says, ran from his tent and shouted to his men "to quench the fire", but in the noise they did not hear. Josephus wrote that as a Roman citizen, living on the emperor's pension. A Christian writer about AD 400, Sulpicius Severus, says Titus himself wanted the Temple destroyed. The Talmud calls him "the wicked Titus".
+
+Josephus counts the dead of the siege at "eleven hundred thousand", most of them pilgrims, and the captives of the whole war at "ninety-seven thousand". The Roman historian Tacitus had heard that everyone shut in the city came to "six hundred thousand". Nobody can check either figure. He also says where the captives went. Those under seventeen were sold as slaves. Of the rest, many were sent to the mines of Egypt, and many to die in the arenas of other cities.
+
+Josephus was there at the end. Titus let him ask for what he wanted, and he asked for his family's freedom and for "the holy books". Among the captives he found about a hundred and ninety friends and got them released. Then, on a road outside the city, he recognised three men he knew on crosses. He went to Titus in tears, and the three were taken down. Two died "under the physician's hands, while the third recovered".
+
+### Another means of atonement
+
+In Rome the victory became a parade. Carried through the streets were the Temple's golden table and its golden lampstand with seven lamps, and "the last of all the spoils, was carried the Law of the Jews". At the temple of Jupiter the parade stood still until word came that a captured Jewish commander, Simon son of Gioras, had been put to death. Vespasian put the gold in his new temple of Peace.
+
+> **The Arch of Titus.** _Art, buildings and objects._ The parade is still there to see. An arch in Rome was put up "in honour of Titus and in commemoration of the siege of Jerusalem", and finished soon after he died in AD 81. Inside the passage, cut in stone, men carry "the spoils from the temple at Jerusalem, the table of shewbread, the seven-branched candlestick, and the silver trumpets". Rome's monument to its victory kept the picture of what it took. That seven-branched menorah, as it appears on the arch, "is now a symbol of the State of Israel".
+
+At Yavne, the rabbis say, Yohanan heard the news and "rent his clothes", and his students with him, "and they wept and cried out and lamented". Later, as he was leaving Jerusalem with Rabbi Joshua, one of the two who had carried him out, Joshua looked at the ruins. "Woe to us," he said, "for this house that lies in ruins, the place where atonement was made for the sins of Israel!"
+
+The altar where atonement was made was gone. Yohanan answered: "My son, be not grieved, for we have another means of atonement which is as effective, and that is, the practice of lovingkindness, as it is stated, For I desire lovingkindness and not sacrifice". He was quoting the prophet Hosea: "For I desire mercy, not sacrifice". Readers of Matthew's Gospel know the line. Jesus quotes it there twice.
+
+Then came the work of living without a Temple. The ram's horn of the New Year, once blown on the Sabbath only in the Temple, would now be blown wherever there was a Jewish court. The palm branch of the autumn feast would be carried for seven days everywhere, "in commemoration of the Temple". Children who wanted to try the horn were to be helped "until they learn how to sound it properly".
+
+Grief needed rules as well. Some Jews gave up meat and wine, because both had been offered on the altar. Rabbi Joshua asked whether they would give up bread too. They would. Fruit? They would. And water? "They were silent". Then he said: "To not mourn at all is impossible", "But to mourn excessively as you are doing is also impossible". Build your house and plaster it, the rule went, and leave one small patch of wall bare.
+
+The believers in Jesus had lost the same house of prayer. Their Gospels carried his words about it: "Not one stone here will be left on another; every one will be thrown down." Whether those Gospels were written before the fire or after it is debated. By the fourth century Eusebius could write of the ruin as "the judgment of God" on those who had rejected Christ. In the year 70 the people who prayed in Jesus's name in Jerusalem were Jews, and the city that burned was theirs.
+
+### Who is a Jew?
+
+Rome now gave the question a price. Every Jew in the empire had paid a yearly sum to the Temple. Vespasian ordered the same sum paid to Rome instead. Under a later emperor, Domitian, the collectors went after anyone who "lived as Jews" without saying so, or hid that they were Jews. The Roman writer Suetonius remembered from his youth a crowded courtroom, and in it "a man ninety years old" made to show whether he was circumcised.
+
+> **The two-drachma tax.** _Things of the time that bear on the Bible._ In Matthew's Gospel the collectors come to Peter and ask, "Does your Teacher pay the two drachmas?" That was the yearly due paid to the Temple. Jesus says "the sons are exempt", but has Peter pay "so that we may not offend them", with a coin from a fish's mouth. After the war Rome took over the tax. Jews everywhere were "to bring two drachmae every year into the Capitol, as they used to pay the same to the temple at Jerusalem".
+
+Where did that leave Jews who believed in Jesus? Still there. Eusebius had read that the Jerusalem church had fifteen leaders in a row, all "of Hebrew descent", down to the time of the emperor Hadrian. He knew of believers who kept both the Sabbath and the Lord's day. He disliked them.
+
+At Yavne, the Talmud says, a line against heretics was added to the daily prayer. Samuel the Small composed it, and a year later, leading the prayers, he forgot his own words. Was it aimed at believers in Jesus? John's Gospel speaks of their being "put out of the synagogue", and some scholars connect that with this prayer. Others point out that the story is missing from earlier rabbinic writings, and that in the text as we have it Gamliel, the school's head, speaks of Sadducees. It is not settled.
+
+Two grandsons of Jude, another brother of Jesus, were brought before Domitian as heirs of King David, Christians told. They "showed their hands", hard from farming "thirty-nine acres", and he let them go, "despising them as of no account". When Domitian killed his own cousin and banished the man's wife, Domitilla, a Roman historian gave the charge as "atheism", laid against those "who drifted into Jewish ways". Eusebius has a Domitilla too, but his is the cousin's niece, sent to a different island, for "testimony borne to Christ".
+
+In 96 a new emperor, Nerva, ruled that no one could be accused any longer "of adopting the Jewish mode of life". One historian, Marius Heemstra, argues that from then on Rome counted as Jews only those who practised the Jewish religion, which helped synagogues and believers in Jesus draw apart. A reviewer doubts that a Roman ruling could do that by itself.
+
+About fifteen years later a governor on the Black Sea had people brought before him accused of being Christians. He was not sure what to do with them, and he wrote to the emperor to ask.
+
+## Is the name a crime?
+
+### The governor who asked about everything
+
+Pliny reached his new province late. Contrary winds had held up his boat, and he "did not reach Bithynia until considerably later than I had expected". It was 17 September, probably in AD 111. Bithynia and Pontus lay in the north of what is now Turkey, along the Black Sea. The emperor Trajan had sent him to put the cities' money in order, and he started at once on the accounts of a town called Prusa.
+
+We can watch him at work, because his letters to Trajan survive with the emperor's replies. Pliny wrote to Rome about everything. "It is my custom, Sir," one letter begins, "to refer to you in all cases where I do not feel sure".
+
+One letter was about a fire. At Nicomedia houses, a home for the old and a temple of Isis had burned while the townspeople stood and watched. There was, Pliny reported, "not one solitary appliance for mastering an outbreak of fire". He asked leave to form "a guild of firemen, of about 150 men", and promised to keep a close eye on them.
+
+Trajan said no. The cities of Bithynia, he wrote, "are the prey of factions", and any association, whatever it is called and whatever it is for, "will soon degenerate into secret societies." Buy equipment, he said, and let householders use it. Pliny also issued an edict, on the emperor's orders, banning societies of this kind. It was in force when a new kind of case came into his court.
+
+### A trial he had never seen
+
+_What follows tells of people put to death for being Christians, and of two enslaved women tortured. It is here because it happened, and because it is how we know what these believers did when they met._
+
+Some time later, in a town on or near the Black Sea coast, people were brought before Pliny accused of being Christians. Which town, his letter doesn't say. "I have never been present at any legal examination of the Christians", he told Trajan. He did not know what the usual penalties were, or how hard to look.
+
+So he worked out his own method. "I ask them whether they are Christians; if they say yes, then I repeat the question a second and a third time, warning them of the penalties it entails". Those who said yes three times he ordered to be executed. Whatever it was they were admitting to, he reasoned, "their pertinacity and inflexible obstinacy certainly ought to be punished." Roman citizens he set aside to be sent to Rome. He gives no names and no number.
+
+Once he had started, the accusations multiplied. Someone put out a list: "A pamphlet was issued anonymously, containing the names of a number of people." For those who denied it, Pliny set a test. He had a statue of the emperor carried in with images of the gods. The accused had to pray to the gods, offer incense and wine, and curse Christ, "which, it is said, those who are really Christians cannot be induced to do." Those who passed went free.
+
+A third group, named by an informer, first said yes and then took it back. They had been Christians once, they said, and had given it up, some of them years before, "and more than one so long as twenty years back." They passed the test as well. But they also told the governor what they used to do.
+
+### Before daybreak
+
+On a fixed day, they said, "they had been accustomed to meet before daybreak and to recite a hymn among themselves to Christ, as though he were a god". Then they swore an oath "to abstain from theft, robbery, adultery, and from breach of faith, and not to deny trust money placed in their keeping when called upon to deliver it". They had every reason to make it sound harmless.
+
+Afterwards they would part, and meet again to eat. Pliny took care to record that the food was "of no special character and quite harmless". Even that meal, they said, they had given up when his edict against clubs came out. The suspicion that cost Nicomedia its firemen had cost the Christians their supper.
+
+Pliny doesn't say why they met in the dark. One old editor of the letter thought the reason was work: "many, being servants, could not be free at other times". Pliny's own list of the accused fits that. He writes of "Many persons of all ages, and of both sexes alike", in the towns and out in "the villages and the rural districts".
+
+He wanted to be sure he had heard everything. Two women of the group were slaves, and Roman courts commonly questioned slaves under torture. The two held a title in their church. Pliny's Latin calls them _ministrae_, women who serve, and translators give it as "deaconesses". Exactly what the post was, nobody can now say, but it was theirs. Pliny had them tortured. He does not record their names, or what became of them.
+
+They gave him no crime to report. "I found nothing but a debased superstition carried to great lengths", he wrote. Then he put off the hearings and sent his letter to Rome.
+
+One letter in the New Testament, 1 Peter, is addressed to believers in this very region, "throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia". It uses the word they were on trial for: "But if you suffer as a Christian, do not be ashamed, but glorify God that you bear that name." Whether these believers had read it, no source tells us.
+
+### Do not hunt them
+
+Pliny's real question stood near the top of his letter. Should "the name itself, even though otherwise innocent of crime", be punished, "or only the crimes that gather round it"? He had found no crimes, and he had already executed people who would not give it up. He wanted to know whether the young and the weak should be treated like the rest, and whether those who gave it up should go free.
+
+He hoped for mercy to those who turned back, and he argued from the market. The temples had been "almost deserted", he wrote. Now worshippers were returning, and fodder for sacrificial animals "is once more finding a sale". One modern historian, A. N. Sherwin-White, thought Pliny was repeating the accusers' exaggeration. Pliny plainly believed there were a great many Christians in his province.
+
+Trajan's answer was brief. "You have adopted the proper course, my dear Pliny". Christians "are not to be hunted out". If they are accused and the charge is proved, "they are to be punished". Anyone who denies it and prays to the gods is pardoned, whatever his past. Unsigned lists "must not carry any weight whatever", for "they are not in consonance with the spirit of our age". About age and weakness he said nothing.
+
+So the name was a crime, but one the state would not go looking for. The reply was written to one governor. Some eighty-five years later the Christian writer Tertullian went for the weak point: "It forbids them to be sought after as innocent, and it commands them to be punished as guilty."
+
+The next letter in the collection is about a street in the town of Amastris with an open drain running down it, "a sewer of the foulest kind". He wanted permission to cover it over.
+
+> **Sung in turn.** _Music._ Pliny's Latin says the Christians would say a _carmen_ to Christ "secum invicem", which means to one another in turn. One editor thinks _carmen_ here is better taken as a reading with responses than as a song. No words and no tune from Bithynia survive. But singing to one another was already a Christian habit. The letter to the Ephesians says: "Speak to one another with psalms, hymns, and spiritual songs." And a bishop of these same years, who comes next in this chapter, used music as a picture of a church at one: "form yourselves into a chorus".
+
+### Ten leopards
+
+In about the same years a prisoner was crossing Asia Minor under guard. Ignatius was bishop, or overseer, of the church at Antioch in Syria, the city where, Luke says, believers were "first called Christians". He had been condemned, and was being taken to Rome to be killed by wild animals. No record of the charge survives. He says himself that he is "in bonds for the sake of the common Name". Historians put the journey in Trajan's reign or a little after it.
+
+A squad of soldiers had him in chains. He called them "ten leopards" who "only wax worse when they are kindly treated." Yet wherever they halted, Christians came to him. At Smyrna the bishop, Polycarp, was with him, and so were visitors from Ephesus. He sent them away with letters for their churches, and the letters survive. A few scholars have doubted that they are his; most accept them.
+
+They are full of names. He greets "the household of Gavia". He greets "the wife of Epitropus with her whole household and her children's". Twice he greets a woman called Alce, "a name very dear to me". He greets "the virgins who are called widows", and families "with their wives and children". Most of them are known only from these greetings. An Alce of Smyrna appears once more, years later, when her brother sides with those who had Polycarp killed. She may be the same woman.
+
+His advice to Polycarp is practical. "Let not widows be neglected." "Let meetings be held more frequently. Seek out all men by name." And: "Despise not slaves, whether men or women." Then comes a harder line. Slaves should not ask the church to buy their freedom: "Let them not desire to be set free at the public cost, lest they be found slaves of lust." They should serve well, he says, and look for "a better freedom from God".
+
+> **One bishop.** _Doctrine taking shape._ Ignatius pressed one idea hard: each church should gather round a single bishop, helped by elders and deacons. "Wheresoever the bishop shall appear, there let the people be", he wrote. Nobody should baptise or hold the shared meal without him. Of the three ranks he said: "Apart from these there is not even the name of a church." That he argued so strongly suggests it was not yet settled everywhere. His letters cannot tell us how many churches were run this way.
+
+Ignatius also set two words side by side, "Christianity" and "Judaism", as different ways to live. He told one church that "if even unto this day we live after the manner of Judaism, we avow that we have not received grace". Believers, he said, were "no longer observing sabbaths but fashioning their lives after the Lord's day". That is one bishop's view, and his need to argue it suggests others disagreed. Some may have been Jews who believed in Jesus. Some, he hints, were not born Jewish at all.
+
+> **Wednesdays and Fridays.** _Things of the time that bear on the Bible._ An early church handbook, the Didache, or Teaching of the Twelve Apostles, tells Christians which days to fast: "let not your fastings be with the hypocrites, for they fast on the second and the fifth day of the week". Christians are to take the fourth and the sixth. It never says who the "hypocrites" are. Jesus uses the word of showy fasting in Matthew 6:16. The book's date is disputed. One scholar, Jonathan Draper, reported in 1985 a growing agreement on about AD 100, and thought it might be a little earlier.
+
+### God's wheat
+
+From Smyrna Ignatius wrote ahead to the Christians in Rome, and that letter is unlike the others. He feared they would try to save him. "I exhort you, be ye not an unseasonable kindness to me." Then: "Let me be given to the wild beasts, for through them I can attain unto God. I am God's wheat, and I am ground by the teeth of wild beasts that I may be found pure bread".
+
+Parts of the letter are hard to read. He says he will coax the animals if they hang back, and that he writes "in the midst of life, yet lusting after death". He sets himself beside Peter and Paul and comes off worse: "They were Apostles, I am a convict; they were free, but I am a slave to this very hour."
+
+He gives his reason in the terms of Pliny's question. He wants "that I may not only be called a Christian, but also be found one". To the governor the name was the charge. To the prisoner it was something still to be earned.
+
+He dated the letter 24 August, without a year. Then the soldiers took him north to Troas, where they sailed so suddenly that he could not write to all the churches he had meant to. To Polycarp he wrote: "Stand thou firm, as an anvil when it is smitten."
+
+After that we lose sight of him. Polycarp, collecting copies of the letters for another church, writes of him as already "in the presence of the Lord", yet in the same letter asks for "any sure tidings" of him. No reply survives. About two hundred years on, the church historian Eusebius could give the end only as a report: he "became food for wild beasts".
+
+Trajan's ruling outlasted both men. Christians were not to be hunted, and anyone willing to accuse one in person could still bring that Christian to court. A generation later, in Rome, a husband did just that to the wife who had just divorced him. The man who wrote her story down was a teacher who lodged above a man named Martinus, by a bath-house.
