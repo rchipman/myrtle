@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { chooseMode } from "./choose-mode";
 
 /**
  * "Let Paths choose the sound" (sound-widget-page-switch): on, the Path's own
@@ -152,3 +153,168 @@ for (const width of [1280, 390]) {
     await expect.poll(() => beds(page)).not.toEqual([]);
   });
 }
+
+/** Opens a step's sound menu with the switch turned off in it. */
+async function offInMenu(page: Page) {
+  await page.locator('button[popovertarget="stop-sound"]').click();
+  await expect(paths(page)).toHaveAttribute("aria-checked", "true");
+  // the Path's choice: nothing to pick
+  await expect(
+    page.getByRole("button", { name: /Choose another/ }),
+  ).toHaveCount(0);
+  await paths(page).click();
+}
+
+// one step read aloud, one with no reading of its own
+for (const [step, aloud] of [
+  ["in-the-beginning", true],
+  ["out-with-the-sheep", false],
+] as const)
+  for (const width of [1280, 390])
+    test(`off, a step's menu picks the music and the scene, ${step} ${width}`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height: 844 });
+      await track(page);
+      await page.goto(`/path/${step}`);
+      await page.getByRole("button", { name: /^Continue/ }).click();
+      await offInMenu(page);
+      const menu = page.locator("#stop-sound");
+      const music = menu.getByRole("button", { name: /^Music: / });
+      const scene = menu.getByRole("button", { name: /^Sound of the scene: / });
+      await expect(music).toBeVisible();
+      await expect(scene).toBeVisible();
+      if (aloud)
+        await expect(
+          menu.getByRole("button", { name: /^Narration: / }),
+        ).toHaveCount(0);
+
+      // a tap plays it at once, and the list stays for another
+      await music.click();
+      const list = page.getByRole("dialog", { name: "Choose the music" });
+      await expect(list.getByRole("radio").first()).toHaveAccessibleName(
+        "None",
+      );
+      await list.getByText("Grief", { exact: true }).click();
+      await expect.poll(() => beds(page)).toHaveLength(1);
+      await list.getByText("Holy ground", { exact: true }).click();
+      await expect(list).toBeVisible();
+      await expect(
+        list.getByRole("radio", { name: "Holy ground" }),
+      ).toBeChecked();
+      await expect(music).toHaveAccessibleName(/^Music: Holy ground/);
+
+      // Escape closes the list alone; so does a tap outside
+      await page.keyboard.press("Escape");
+      await expect(list).toBeHidden();
+      await expect(menu).toBeVisible();
+      await expect(music).toBeFocused();
+      await music.click();
+      await expect(list).toBeVisible();
+      await page.mouse.click(width - 5, 5);
+      await expect(list).toBeHidden();
+      await expect(menu).toBeVisible();
+
+      // the scene by keyboard alone
+      await scene.focus();
+      await page.keyboard.press("Enter");
+      const scenes = page.getByRole("dialog", {
+        name: "Choose the sound of the scene",
+      });
+      await expect(scenes.getByRole("radio", { name: "None" })).toBeFocused();
+      await page.keyboard.press("ArrowDown");
+      await expect(scenes.getByRole("radio").nth(1)).toBeChecked();
+      await expect(scene).toHaveAccessibleName(/: Waves/);
+      const pick = await settled(page);
+      expect(pick).toHaveLength(2);
+
+      // on, the step's own sound and no lists; off, the picks are back
+      await page.keyboard.press("Escape");
+      await paths(page).click();
+      await expect(music).toHaveCount(0);
+      expect(await settled(page)).not.toEqual(pick);
+      await paths(page).click();
+      expect(await settled(page)).toEqual(pick);
+
+      // None quiets the one layer
+      await scene.click();
+      await scenes.getByText("None", { exact: true }).click();
+      expect(await settled(page)).toHaveLength(1);
+      await scenes.getByText("Waves", { exact: true }).click();
+      await page.keyboard.press("Escape");
+      await page.keyboard.press("Escape");
+      await expect(menu).toBeHidden();
+
+      // on to the board: the corner widget holds the same picks
+      await page.getByRole("link", { name: /^Leave this step/ }).click();
+      await page.waitForURL((u) => !u.pathname.endsWith(step));
+      expect(await settled(page)).toEqual(pick);
+      await page
+        .getByRole("button", { name: /levels and soundscapes/ })
+        .click();
+      const panel = page.locator("#sound-widget-panel");
+      for (const name of ["Holy ground", "Waves"])
+        await expect(
+          panel.getByRole("button", { name, exact: true }),
+        ).toHaveAttribute("aria-pressed", "true");
+    });
+
+test("a pick leaves no gap in the narration", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await track(page);
+  await chooseMode(page, "scholar");
+  await page.addInitScript(() => {
+    localStorage.setItem("myrtle:sound-paths", "off");
+    localStorage.setItem(
+      "myrtle-prefs",
+      JSON.stringify({ narrationOptionsSeen: 1 }),
+    );
+  });
+  await page.goto("/path/in-the-beginning");
+  await page.waitForTimeout(1500);
+  await page.locator('[data-listen] button[aria-label="Play"]').click();
+  /** The narrator's clip now playing, and how far in it is. */
+  const voice = () =>
+    page.evaluate(() => {
+      const a = [
+        ...(window as unknown as { __audios: Set<HTMLMediaElement> }).__audios,
+      ].find((x) => !x.paused && x.src.includes("/audio/paths/"));
+      return a && { src: a.src, at: a.currentTime, now: performance.now() };
+    });
+  await expect.poll(async () => (await voice())?.at ?? 0).toBeGreaterThan(0.2);
+  await page.locator('button[popovertarget="stop-sound"]').click();
+  await page.getByRole("button", { name: /^Music: / }).click();
+  const before = (await voice())!;
+  await page
+    .getByRole("dialog", { name: "Choose the music" })
+    .getByText("Grief", { exact: true })
+    .click();
+  await expect.poll(() => beds(page)).toHaveLength(1);
+  const after = (await voice())!;
+  expect(after.src).toBe(before.src);
+  // as much was said as time went by
+  const gap = (after.now - before.now) / 1000 - (after.at - before.at);
+  expect(gap).toBeLessThan(0.25);
+});
+
+test("a step with no sound of its own still has the menu to pick in", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await track(page);
+  const sound = page.locator('button[popovertarget="stop-sound"]');
+  await page.goto("/path/let-it-be-to-me");
+  await expect(page.getByRole("button", { name: /^Continue/ })).toBeVisible();
+  await expect(sound).toHaveCount(0);
+  await page.evaluate(() => localStorage.setItem("myrtle:sound-paths", "off"));
+  await page.reload();
+  await sound.click();
+  await page.getByRole("button", { name: /^Sound of the scene: / }).click();
+  await page.getByText("Waves", { exact: true }).click();
+  await expect.poll(() => beds(page)).toHaveLength(1);
+  // the switch on again: quiet, and still in reach
+  await page.keyboard.press("Escape");
+  await paths(page).click();
+  expect(await settled(page)).toEqual([]);
+  await expect(paths(page)).toBeVisible();
+});

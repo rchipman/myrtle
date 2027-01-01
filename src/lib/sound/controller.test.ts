@@ -5,6 +5,7 @@ import {
   MUTE_KEY,
   PATHS_KEY,
   bedsPlaying,
+  chosen,
   claim,
   claimBeds,
   ownsBeds,
@@ -22,6 +23,7 @@ import {
   resetSound,
   setLayer,
   setLevel,
+  setMine,
   setMuted,
   setPathsChoose,
   setPicked,
@@ -90,6 +92,28 @@ describe("whose sound a Path plays (Let Paths choose the sound)", () => {
     subscribe(() => seen.push(getSound().paths));
     setPathsChoose(false);
     expect(seen).toEqual([false, false]);
+  });
+});
+
+describe("what is chosen for a layer (sound-widget-page-switch)", () => {
+  it("is what plays, whoever chose it", () => {
+    setMine({ music: "grief" });
+    setLayer("music", "stop.mp3");
+    expect(chosen("music")).toBe("stop.mp3");
+  });
+  it("is the reader's own pick while it is paused, with the switch off", () => {
+    setMine({ music: "grief", sound: "rain" });
+    setPathsChoose(false);
+    setLayer("music", undefined);
+    expect(chosen("music")).toBe("grief");
+    expect(chosen("sound")).toBe("rain");
+    setMine({});
+    expect(chosen("music")).toBeUndefined();
+  });
+  it("is not the held pick while the Path chooses", () => {
+    setMine({ sound: "rain" });
+    setPathsChoose(true);
+    expect(chosen("sound")).toBeUndefined();
   });
 });
 

@@ -615,7 +615,7 @@ export function SessionSteps({
                       label={title}
                     />
                   )}
-                  {!narration && (beds.music || beds.scene) && (
+                  {!narration && beds.menu && (
                     // a stop not read aloud: the levels alone, as on the board
                     // (on the media host: rests with it, media-fail-soft)
                     <span

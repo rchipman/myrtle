@@ -31,17 +31,17 @@ import { PANEL_FLOATING } from "@/lib/ui";
 import * as soundCtl from "@/lib/sound/controller";
 import {
   knownClip,
-  playPick,
+  pickLayer,
   setCarrier,
   setPicker,
   useSoundBed,
   type Bed,
   type BedClip,
 } from "@/components/bible/sound-bed";
+import { useSoundChoices, type Choice } from "@/components/bible/sound-choices";
 import { PathsSoundSwitch, SceneSwitches } from "@/components/bible/sound-mix";
 import { FilterPill } from "@/components/myrtle/filter-pill";
 import { CloseButton } from "@/components/myrtle/close-button";
-import type { SoundCatalog } from "@/lib/content/sound-beds";
 import {
   PILL_START,
   pillAwayIn,
@@ -61,16 +61,6 @@ type Carry = {
 
 const one = (clip?: BedClip): Bed[] => (clip ? [{ from: 1, to: 1, clip }] : []);
 
-/** Fetched once per tab, when the widget first shows. */
-let catalog: Promise<SoundCatalog> | null = null;
-function loadCatalog() {
-  catalog ??= fetch("/api/sounds").then((r) =>
-    r.ok ? (r.json() as Promise<SoundCatalog>) : Promise.reject(r.status),
-  );
-  catalog.catch(() => (catalog = null));
-  return catalog;
-}
-
 /** A page hands both layers on in the same moment: they replace what the
  * widget carried before, rather than mixing with it. */
 let carriedAt = 0;
@@ -79,7 +69,6 @@ export function SoundWidget() {
   const s = soundCtl.useSound();
   const [carry, setCarry] = useState<Carry>({ on: false, take: 0 });
   const [open, setOpen] = useState(false);
-  const [cat, setCat] = useState<SoundCatalog>();
 
   // the last page that spoke, for "Carried on from Genesis 1"
   const lastNow = useRef<Carry["from"]>(undefined);
@@ -90,6 +79,10 @@ export function SoundWidget() {
 
   // what the reader last picked, to go back to after a Path's own sound
   const lastPick = useRef<Pick<Carry, "music" | "sound">>({});
+  const carried = useRef(carry);
+  useEffect(() => {
+    carried.current = carry;
+  });
   useEffect(() => {
     setCarrier((kind, clip) => {
       const fresh = Date.now() - carriedAt > 1000;
@@ -104,11 +97,31 @@ export function SoundWidget() {
     });
     // the reader's own soundscape, picked here or asked for by a Path board
     // whose own sound is turned off: it plays from here on
-    setPicker((clips = lastPick.current, from) => {
+    const play: Parameters<typeof setPicker>[0] = (
+      clips = lastPick.current,
+      from,
+    ) => {
       soundCtl.audioContext();
       lastPick.current = clips;
       soundCtl.setPicked(!!(clips.music || clips.sound));
       setCarry((c) => ({ ...clips, from, on: true, take: c.take + 1 }));
+    };
+    setPicker(play, (kind, clip) => {
+      const { layers, mix, muted, beds } = soundCtl.getSound();
+      // a pick is a wish to hear it: a layer at 0 comes up, a mute lifts
+      if (clip && mix[kind] === 0) soundCtl.setLevel(kind, 0.7);
+      else if (clip && muted) soundCtl.setMuted(false);
+      // the other layer keeps what plays now (a page's, or the widget's own)
+      // (paused, no layer plays: the widget's own selection stands)
+      const c = carried.current;
+      play(
+        {
+          music: knownClip(layers.music) ?? c.music,
+          sound: knownClip(layers.sound) ?? c.sound,
+          [kind]: clip,
+        },
+        beds?.href ? { label: beds.label, href: beds.href } : c.from,
+      );
     });
     return () => {
       setCarrier(null);
@@ -135,6 +148,13 @@ export function SoundWidget() {
     carries: false,
     take: carry.take,
   });
+
+  // what it holds, for a list that marks the pick while it is paused
+  const musicId = carry.music?.id;
+  const soundId = carry.sound?.id;
+  useEffect(() => {
+    soundCtl.setMine({ music: musicId, sound: soundId });
+  }, [musicId, soundId]);
 
   // carrying, the widget is who plays the beds: its pill pauses them
   const has = !!(carry.music || carry.sound);
@@ -194,9 +214,7 @@ export function SoundWidget() {
   useEffect(() => {
     if (gone) soundCtl.dismissBeds();
   }, [gone]);
-  useEffect(() => {
-    if (shown || open) loadCatalog().then(setCat, () => {});
-  }, [shown, open]);
+  const choices = useSoundChoices(shown || open);
 
   // Escape closes the panel
   useEffect(() => {
@@ -209,31 +227,12 @@ export function SoundWidget() {
   const away = s.controls > 0 || gone;
   if (!shown && !open) return null;
 
-  const piece = s.layers.music ? cat?.pieces[s.layers.music] : undefined;
-  const sceneOn = cat?.scenes.find((c) => c.id === s.layers.sound);
+  const { piece } = choices;
+  const sceneOn = choices.sound?.find((c) => c.on);
   const title = piece?.title ?? sceneOn?.label ?? "Sound";
   const under = s.beds?.label;
   const sub = [under, sceneOn?.label].filter(Boolean).join(" · ");
   const playingNow = !!s.beds?.playing;
-  const mood = cat?.moods.find((m) =>
-    (m.clip.list ?? [m.clip]).some((c) => c.id === s.layers.music),
-  );
-
-  /** A tap picks a soundscape: the widget plays it from here on. */
-  function pick(kind: "music" | "sound", clip: BedClip | undefined) {
-    soundCtl.audioContext();
-    if (clip && s.mix[kind] === 0) soundCtl.setLevel(kind, 0.7);
-    // the other layer keeps what plays now (a page's, or the widget's own)
-    // (paused, no layer plays: the widget's own selection stands)
-    playPick(
-      {
-        music: knownClip(s.layers.music) ?? carry.music,
-        sound: knownClip(s.layers.sound) ?? carry.sound,
-        [kind]: clip,
-      },
-      s.beds?.href ? { label: s.beds.label, href: s.beds.href } : carry.from,
-    );
-  }
 
   const medallion = (
     <span className="grid size-11 shrink-0 place-items-center rounded-full border border-rule bg-surface-sunken text-ink-muted">
@@ -407,25 +406,13 @@ export function SoundWidget() {
               layer="music"
               label="Music"
               value={s.mix.music}
-              choices={cat?.moods.map((m) => ({
-                id: m.id,
-                label: m.label,
-                on: mood?.id === m.id,
-                pick: () =>
-                  pick("music", mood?.id === m.id ? undefined : m.clip),
-              }))}
+              choices={choices.music}
             />
             <Level
               layer="sound"
               label="Sound of the scene"
               value={s.mix.sound}
-              choices={cat?.scenes.map((c) => ({
-                id: c.id,
-                label: c.label,
-                on: s.layers.sound === c.id,
-                pick: () =>
-                  pick("sound", s.layers.sound === c.id ? undefined : c.clip),
-              }))}
+              choices={choices.sound}
             />
             <SceneSwitches look={s.look} />
           </div>
@@ -446,9 +433,10 @@ function Level({
   layer: "music" | "sound";
   label: string;
   value: number;
-  choices?: Array<{ id: string; label: string; on: boolean; pick: () => void }>;
+  choices?: Choice[];
 }) {
   // the soundscape playing is scrolled into view in its row
+  const playing = !!soundCtl.useSound().layers[layer];
   const row = useRef<HTMLUListElement>(null);
   const onId = choices?.find((c) => c.on)?.id;
   useEffect(() => {
@@ -489,7 +477,10 @@ function Level({
             <li key={c.id}>
               <FilterPill
                 on={c.on}
-                onClick={c.pick}
+                // the one playing, tapped again, goes quiet
+                onClick={() =>
+                  c.on && playing ? pickLayer(layer, undefined) : c.pick()
+                }
                 className="min-h-10 whitespace-nowrap"
               >
                 {c.label}

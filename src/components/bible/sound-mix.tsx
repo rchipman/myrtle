@@ -7,8 +7,8 @@
  * off and back to where it was. The levels are the app's one sound
  * controller's (lib/sound/controller.ts): this is one view of them.
  */
-import { useRef, type CSSProperties } from "react";
-import { Pause, Play, Waves } from "lucide-react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { Check, ChevronDown, Pause, Play, Waves } from "lucide-react";
 import { count } from "@/lib/analytics";
 import { cn } from "@/lib/cn";
 import {
@@ -34,6 +34,8 @@ import { PANEL_FLOATING } from "@/lib/ui";
 import { DraftBadge } from "@/components/myrtle/draft-badge";
 import { Switch } from "@/components/myrtle/reading-settings";
 import { useEdgeAware } from "@/components/myrtle/edge-aware";
+import { pickLayer } from "./sound-bed";
+import { useSoundChoices, type Choice } from "./sound-choices";
 
 export type { Mix };
 
@@ -113,13 +115,20 @@ export function SoundMix({
     align: end ? "end" : "center",
     clear,
   });
-  const on = playing && ((music && mix.music > 0) || (sound && mix.sound > 0));
   // Pause all: the voice and the beds at once, levels kept (the one
   // controller's state, so the foot bar and the corner widget agree)
   const s = useSound();
+  // a Path's own sound turned off: the music and the scene are the reader's
+  // to pick, whatever this step has of its own
+  const mine = paths && !s.paths;
+  const choices = useSoundChoices(mine);
+  const hasMusic = music || mine;
+  const hasSound = sound || mine;
+  const on =
+    playing && ((hasMusic && mix.music > 0) || (hasSound && mix.sound > 0));
   const going = !s.held && (!!s.now?.playing || !!s.beds?.playing || bedsOn);
   const rows = ROWS.filter(([k]) =>
-    k === "voice" ? voice : k === "music" ? music : sound,
+    k === "voice" ? voice : k === "music" ? hasMusic : hasSound,
   );
 
   return (
@@ -211,6 +220,15 @@ export function SoundMix({
                     {v > 0 ? `${Math.round(v * 100)}%` : "Off"}
                   </span>
                 </div>
+                {mine && k !== "voice" && (
+                  <PickSound
+                    id={`${id}-${k}`}
+                    layer={k}
+                    label={label}
+                    name={choices.names[k]}
+                    choices={choices[k]}
+                  />
+                )}
                 <input
                   type="range"
                   min={0}
@@ -236,6 +254,130 @@ export function SoundMix({
           </p>
         )}
         <SceneSwitches look={look} follow={follow} />
+      </div>
+    </>
+  );
+}
+
+/**
+ * A layer's own pick, in a step's sound menu with the Path's sound off: what
+ * is chosen, and a chevron that opens the corner widget's list over the menu.
+ * A tap plays it at once and the list stays open to try another. It is a
+ * popover inside the menu's, so Escape closes it alone; so does a tap outside,
+ * which the clear button behind it catches before the menu hears it.
+ */
+function PickSound({
+  id,
+  layer,
+  label,
+  name,
+  choices,
+}: {
+  id: string;
+  layer: "music" | "sound";
+  label: string;
+  /** What is chosen, nothing when nothing is. */
+  name?: string;
+  choices?: Choice[];
+}) {
+  const list = useRef<HTMLDivElement>(null);
+  const opener = useRef<HTMLButtonElement>(null);
+  const [open, setOpen] = useState(false);
+  useEdgeAware([id], { side: "below", align: "end" });
+  // open, it starts at the one chosen: in view, and where the keys are
+  useEffect(() => {
+    if (!open) return;
+    const pop = list.current;
+    const now =
+      pop?.querySelector<HTMLInputElement>("input:checked") ??
+      pop?.querySelector("input");
+    if (!pop || !now) return;
+    now.focus({ preventScroll: true });
+    const row = now.parentElement!;
+    pop.scrollTop = row.offsetTop - (pop.clientHeight - row.offsetHeight) / 2;
+  }, [open]);
+  const rows = choices && [
+    {
+      id: "none",
+      label: "None",
+      on: !name,
+      pick: () => pickLayer(layer, undefined),
+    },
+    ...choices,
+  ];
+  return (
+    <>
+      <button
+        ref={opener}
+        type="button"
+        popoverTarget={id}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        aria-label={`${label}: ${name ?? "None"}. Choose another`}
+        className={cn(
+          "-mx-2 flex min-h-11 items-center justify-between gap-3 rounded-xl px-2 text-left text-sm text-ink hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-focus",
+          open && "bg-surface-sunken",
+        )}
+      >
+        <span className="min-w-0 truncate">{name ?? "None"}</span>
+        <ChevronDown aria-hidden className="size-4 shrink-0 text-ink-muted" />
+      </button>
+      {open && (
+        <button
+          type="button"
+          aria-hidden
+          tabIndex={-1}
+          onClick={() => list.current?.hidePopover()}
+          className="fixed inset-0 -z-1 cursor-default"
+        />
+      )}
+      <div
+        ref={list}
+        id={id}
+        popover="auto"
+        role="dialog"
+        aria-label={`Choose the ${label.toLowerCase()}`}
+        onToggle={(e) => {
+          setOpen(e.newState === "open");
+          // the browser gives focus back for the first popover, not for one
+          // inside it (with the menu closed too, the row can't take it)
+          const at = document.activeElement;
+          if (
+            e.newState === "closed" &&
+            (!at || at === document.body || list.current?.contains(at))
+          )
+            opener.current?.focus({ preventScroll: true });
+        }}
+        className={cn(
+          PANEL_FLOATING,
+          "fixed inset-auto m-0 max-h-72 w-68 overflow-y-auto overscroll-contain p-2 font-ui text-ink",
+        )}
+      >
+        <fieldset>
+          <legend className="px-2 pt-2 pb-1 type-ui-heading">{label}</legend>
+          {rows?.map((c) => (
+            <label
+              key={c.id}
+              className={cn(
+                "relative flex min-h-11 cursor-pointer items-center justify-between gap-3 rounded-xl px-2 text-sm hover:bg-ink/5 has-focus-visible:outline-2 has-focus-visible:-outline-offset-2 has-focus-visible:outline-focus",
+                c.on && "font-medium",
+              )}
+            >
+              <input
+                type="radio"
+                name={id}
+                checked={c.on}
+                // the one chosen, tapped again, plays if it was paused; an
+                // arrow key clicks the one it moves to
+                onChange={() => {}}
+                onClick={c.pick}
+                className="sr-only"
+              />
+              {c.label}
+              {c.on && <Check aria-hidden className="size-4 shrink-0" />}
+            </label>
+          ))}
+        </fieldset>
       </div>
     </>
   );

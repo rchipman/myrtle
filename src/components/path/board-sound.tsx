@@ -83,6 +83,10 @@ export function useBoardSound(
   // and the next move or Continue starts this page's own. Said while
   // rendering, before the beds hear `on`
   const [was, setWas] = useState(ours);
+  // a step with no sound of its own still has the menu once the reader has
+  // turned the Path's sound off here: turning it on again keeps the switch
+  const [turnedOff, setTurnedOff] = useState(!ours);
+  if (!ours && !turnedOff) setTurnedOff(true);
   if (was !== ours) {
     setWas(ours);
     if (ours && !held && sounds.picked && sounds.beds && !sounds.beds.playing)
@@ -316,6 +320,8 @@ export function useBoardSound(
     // a level for each layer to be heard here, the reader's pick included
     music: !!sound?.music || (hasBeds && !!sounds.layers.music),
     scene: !!sound?.scene || (hasBeds && !!sounds.layers.sound),
+    /** Whether a step draws the sound menu. */
+    menu: hasBeds || turnedOff,
     draft: !!sound?.draft,
   };
 }

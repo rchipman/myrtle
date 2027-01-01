@@ -1187,7 +1187,7 @@ export function StopNarrator({
             time={`${clock(before + into)} of ${clock(total)}`}
           />
         </span>
-        {(beds.music || beds.scene) && (
+        {beds.menu && (
           <SoundMix
             id="stop-sound"
             heading="Under the step"

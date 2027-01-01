@@ -93,15 +93,23 @@ type Picker = (
   from?: { label: string; href?: string },
 ) => void;
 let picker: Picker | null = null;
+type LayerPicker = (kind: BedKind, clip: BedClip | undefined) => void;
+let layerPicker: LayerPicker | null = null;
 
-/** The corner widget plays the reader's own soundscape, whoever asks for it. */
-export function setPicker(fn: Picker | null) {
+/** The corner widget plays the reader's own soundscape, whoever asks for it:
+ * both layers at once, or one of them, the other left as it is. */
+export function setPicker(fn: Picker | null, one: LayerPicker | null = null) {
   picker = fn;
+  layerPicker = one;
 }
 
 /** Play these clips as the reader's pick (none given: the pick they made
  * before): the corner widget has them from here on, whatever page is next. */
 export const playPick: Picker = (clips, from) => picker?.(clips, from);
+
+/** The reader picks one layer's sound (none given: that layer goes quiet),
+ * in the corner widget's panel or a step's sound menu. */
+export const pickLayer: LayerPicker = (kind, clip) => layerPicker?.(kind, clip);
 
 /** A page that plays the beds is about to give way to another that may take
  * them up (a Path stop's deck and its board): every layer playing waits for

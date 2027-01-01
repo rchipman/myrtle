@@ -88,6 +88,9 @@ export type SoundState = {
   paths: boolean;
   /** The reader picked a soundscape of their own this visit. */
   picked?: boolean;
+  /** The clips the corner widget holds (the reader's pick, or a page's sound
+   * carried on), playing or paused. */
+  mine?: { music?: string; sound?: string };
 };
 
 export const DEFAULT_MIX: Mix = { voice: 1, music: 0.7, sound: 1 };
@@ -208,6 +211,23 @@ export function setPathsChoose(paths: boolean) {
 /** The reader picked a soundscape, or turned off all they had picked. */
 export function setPicked(picked: boolean) {
   update({ picked });
+}
+
+/** The corner widget says which clips it holds, playing or paused. */
+export function setMine(mine: SoundState["mine"]) {
+  update({ mine });
+}
+
+/**
+ * The clip a layer's list marks as the one chosen: what plays, or, with the
+ * Path's own sound off, what the reader's pick holds while it is paused or
+ * its level is down.
+ */
+export function chosen(
+  layer: "music" | "sound",
+  s: SoundState = getSound(),
+): string | undefined {
+  return s.layers[layer] ?? (s.paths ? undefined : s.mine?.[layer]);
 }
 
 /**
