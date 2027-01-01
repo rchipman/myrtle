@@ -122,11 +122,11 @@ test.describe("accounts on", () => {
     await expect(remind).toHaveAttribute("aria-checked", "false");
     await remind.click();
     await box.getByLabel("Each day at").fill("");
-    await box.getByRole("button", { name: "Start plan" }).click();
+    await box.getByRole("button", { name: "Start and download" }).click();
     await expect(box.getByRole("alert")).toContainText("Pick a time");
     await box.getByLabel("Each day at").fill("06:30");
     const saved = page.waitForEvent("download");
-    await box.getByRole("button", { name: "Start plan" }).click();
+    await box.getByRole("button", { name: "Start and download" }).click();
     const file = await saved;
     expect(file.suggestedFilename()).toBe("myrtle-reading-plan.ics");
     const ics = readFileSync(await file.path(), "utf8");
@@ -139,7 +139,7 @@ test.describe("accounts on", () => {
     await box.getByLabel("Last day").fill("2027-01-20");
     await remind.click();
     const again = page.waitForEvent("download");
-    await box.getByRole("button", { name: "Save" }).click();
+    await box.getByRole("button", { name: "Save and download" }).click();
     const next = readFileSync(await (await again).path(), "utf8");
     expect(next.match(/BEGIN:VEVENT/g)).toHaveLength(17);
     await box.getByRole("link", { name: "Change plan" }).click();

@@ -194,9 +194,10 @@ export function SwitchButton({
       {...aria}
       onClick={() => onChange(!checked)}
       className={cn(
-        "inline-flex shrink-0 items-center rounded-pill border border-rule bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-default",
+        "inline-flex shrink-0 items-center rounded-pill border bg-surface-raised p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-default",
         sm ? "h-6 w-10" : "h-8 w-14",
-        checked && "border-ink",
+        // Off as well as on, the outline and knob are 3:1 on every theme.
+        checked ? "border-ink" : "border-ink-muted",
       )}
     >
       <span
@@ -206,7 +207,7 @@ export function SwitchButton({
           sm ? "size-4" : "size-6",
           checked
             ? cn(sm ? "translate-x-4" : "translate-x-6", "bg-ink")
-            : "bg-surface-sunken shadow-[0_0_0_1px_var(--rule-strong)]",
+            : "bg-surface-sunken shadow-[0_0_0_1px_var(--ink-muted)]",
         )}
       />
     </button>

@@ -605,9 +605,9 @@ function SetUp({
             }}
             problem={problem === "time" ? `${id}-problem` : undefined}
           >
-            Start plan saves a calendar file: open it to add a reminder for each
-            day, with a link to its reading. If you change the plan later, add
-            it again from Change plan.
+            This downloads a calendar file. Open it to add a reminder for each
+            day, with a link to its reading. If you change the plan later,
+            download it again from Change plan.
           </Remind>
         </div>
       </div>
@@ -626,7 +626,7 @@ function SetUp({
           {heavy && <p className="mt-3 text-sm text-ink-muted">{heavy}</p>}
         </div>
         <Button className="mt-5 w-full" onClick={begin}>
-          Start plan
+          {remind === null ? "Start plan" : "Start and download"}
         </Button>
         {problem && (
           <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
@@ -696,18 +696,20 @@ function Remind({
       </Line>
       {at !== null && (
         <>
-          <Line id={`${id}-t`} label="Each day at">
-            <input
-              type="time"
-              aria-labelledby={`${id}-t`}
-              aria-describedby={problem ? `${id}-h ${problem}` : `${id}-h`}
-              aria-invalid={Boolean(problem) || undefined}
-              value={at}
-              onChange={(e) => onChange(e.target.value)}
-              className={FIELD}
-            />
-          </Line>
-          <p id={`${id}-h`} className="mt-2 text-pretty text-ink-muted">
+          <div className="mt-4">
+            <Line id={`${id}-t`} label="Each day at">
+              <input
+                type="time"
+                aria-labelledby={`${id}-t`}
+                aria-describedby={problem ? `${id}-h ${problem}` : `${id}-h`}
+                aria-invalid={Boolean(problem) || undefined}
+                value={at}
+                onChange={(e) => onChange(e.target.value)}
+                className={FIELD}
+              />
+            </Line>
+          </div>
+          <p id={`${id}-h`} className="mt-3 text-pretty text-ink-muted">
             {children}
           </p>
         </>
@@ -1207,7 +1209,7 @@ function Change({
             }}
             problem={problem === "time" ? `${id}-problem` : undefined}
           >
-            Save also makes a calendar file: open it to add a reminder for each
+            This downloads a calendar file. Open it to add a reminder for each
             day left, with a link to its reading. If you added this plan before,
             delete its old reminders first.
           </Remind>
@@ -1234,7 +1236,7 @@ function Change({
           variant={ending ? "secondary" : "primary"}
           onClick={save}
         >
-          Save
+          {remind === null ? "Save" : "Save and download"}
         </Button>
         {problem && (
           <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
