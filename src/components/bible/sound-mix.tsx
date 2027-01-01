@@ -121,7 +121,8 @@ export function SoundMix({
   // a Path's own sound turned off: the music and the scene are the reader's
   // to pick, whatever this step has of its own
   const mine = paths && !s.paths;
-  const choices = useSoundChoices(mine);
+  const [opens, setOpens] = useState(0);
+  const choices = useSoundChoices(mine, opens);
   const hasMusic = music || mine;
   const hasSound = sound || mine;
   const on =
@@ -227,6 +228,7 @@ export function SoundMix({
                     label={label}
                     name={choices.names[k]}
                     choices={choices[k]}
+                    onOpen={() => setOpens((n) => n + 1)}
                   />
                 )}
                 <input
@@ -272,6 +274,7 @@ function PickSound({
   label,
   name,
   choices,
+  onOpen,
 }: {
   id: string;
   layer: "music" | "sound";
@@ -279,12 +282,15 @@ function PickSound({
   /** What is chosen, nothing when nothing is. */
   name?: string;
   choices?: Choice[];
+  onOpen: () => void;
 }) {
   const list = useRef<HTMLDivElement>(null);
   const opener = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
   useEdgeAware([id], { side: "below", align: "end" });
-  // open, it starts at the one chosen: in view, and where the keys are
+  const ready = !!choices;
+  // open, it starts at the one chosen: in view, and where the keys are (and
+  // again when the names come in late)
   useEffect(() => {
     if (!open) return;
     const pop = list.current;
@@ -295,15 +301,15 @@ function PickSound({
     now.focus({ preventScroll: true });
     const row = now.parentElement!;
     pop.scrollTop = row.offsetTop - (pop.clientHeight - row.offsetHeight) / 2;
-  }, [open]);
-  const rows = choices && [
+  }, [open, ready]);
+  const rows = [
     {
       id: "none",
       label: "None",
       on: !name,
       pick: () => pickLayer(layer, undefined),
     },
-    ...choices,
+    ...(choices ?? []),
   ];
   return (
     <>
@@ -339,6 +345,7 @@ function PickSound({
         aria-label={`Choose the ${label.toLowerCase()}`}
         onToggle={(e) => {
           setOpen(e.newState === "open");
+          if (e.newState === "open") onOpen();
           // the browser gives focus back for the first popover, not for one
           // inside it (with the menu closed too, the row can't take it)
           const at = document.activeElement;
@@ -355,7 +362,7 @@ function PickSound({
       >
         <fieldset>
           <legend className="px-2 pt-2 pb-1 type-ui-heading">{label}</legend>
-          {rows?.map((c) => (
+          {rows.map((c) => (
             <label
               key={c.id}
               className={cn(

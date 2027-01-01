@@ -114,14 +114,20 @@ export function SoundWidget() {
       // the other layer keeps what plays now (a page's, or the widget's own)
       // (paused, no layer plays: the widget's own selection stands)
       const c = carried.current;
-      play(
-        {
-          music: knownClip(layers.music) ?? c.music,
-          sound: knownClip(layers.sound) ?? c.sound,
-          [kind]: clip,
-        },
-        beds?.href ? { label: beds.label, href: beds.href } : c.from,
-      );
+      const clips = {
+        music: knownClip(layers.music) ?? c.music,
+        sound: knownClip(layers.sound) ?? c.sound,
+        [kind]: clip,
+      };
+      // None, with everything paused, starts nothing: the other layer waits
+      // for Play, and a Pause all stands
+      if (!clip && !layers.music && !layers.sound) {
+        lastPick.current = clips;
+        soundCtl.setPicked(!!(clips.music || clips.sound));
+        setCarry((was) => ({ ...was, music: clips.music, sound: clips.sound }));
+        return;
+      }
+      play(clips, beds?.href ? { label: beds.label, href: beds.href } : c.from);
     });
     return () => {
       setCarrier(null);
@@ -214,7 +220,7 @@ export function SoundWidget() {
   useEffect(() => {
     if (gone) soundCtl.dismissBeds();
   }, [gone]);
-  const choices = useSoundChoices(shown || open);
+  const choices = useSoundChoices(shown || open, open);
 
   // Escape closes the panel
   useEffect(() => {

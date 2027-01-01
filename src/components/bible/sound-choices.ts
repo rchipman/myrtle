@@ -27,8 +27,9 @@ export type Choice = {
   pick: () => void;
 };
 
-/** The names and clips, once `wanted`. */
-export function useSoundChoices(wanted: boolean) {
+/** The names and clips, once `wanted`; a change of `again` (a list opened)
+ * asks once more if they never came. */
+export function useSoundChoices(wanted: boolean, again?: unknown) {
   const s = useSound();
   const [cat, setCat] = useState<SoundCatalog>();
   useEffect(() => {
@@ -41,7 +42,7 @@ export function useSoundChoices(wanted: boolean) {
     return () => {
       here = false;
     };
-  }, [wanted]);
+  }, [wanted, again]);
 
   const list = (
     kind: BedKind,

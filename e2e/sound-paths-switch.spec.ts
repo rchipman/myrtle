@@ -318,3 +318,42 @@ test("a step with no sound of its own still has the menu to pick in", async ({
   expect(await settled(page)).toEqual([]);
   await expect(paths(page)).toBeVisible();
 });
+
+test("None under Pause all starts nothing, and a list that failed comes on reopening", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await track(page);
+  await page.addInitScript(() =>
+    localStorage.setItem("myrtle:sound-paths", "off"),
+  );
+  let down = true;
+  await page.route("**/api/sounds", (r) => (down ? r.abort() : r.continue()));
+  await page.goto("/path/in-the-beginning");
+  await page.locator('button[popovertarget="stop-sound"]').click();
+  const menu = page.locator("#stop-sound");
+  const music = menu.getByRole("button", { name: /^Music: / });
+  const list = page.getByRole("dialog", { name: "Choose the music" });
+  await music.click();
+  await expect(list.getByRole("radio")).toHaveCount(1);
+  await page.keyboard.press("Escape");
+  await expect(list).toBeHidden();
+  down = false;
+  await music.click();
+  await list.getByText("Grief", { exact: true }).click();
+  await page.keyboard.press("Escape");
+  await menu.getByRole("button", { name: /^Sound of the scene: / }).click();
+  await page.getByText("Waves", { exact: true }).click();
+  await page.keyboard.press("Escape");
+  await expect.poll(() => beds(page)).toHaveLength(2);
+
+  await page.getByRole("button", { name: "Pause all" }).click();
+  expect(await settled(page)).toEqual([]);
+  await music.click();
+  await list.getByText("None", { exact: true }).click();
+  await expect(music).toHaveAccessibleName(/^Music: None/);
+  expect(await settled(page)).toEqual([]);
+  await page.keyboard.press("Escape");
+  await menu.getByRole("button", { name: "Play", exact: true }).click();
+  expect(await settled(page)).toHaveLength(1);
+});
