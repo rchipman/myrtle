@@ -996,7 +996,7 @@ Then the winter rains failed, and hunger and sickness came together. One measure
 
 ### The bridge
 
-In the west two emperors were at war. Constantine marched on Rome, which Maxentius held. Maxentius was no persecutor: he had already given the Christians he ruled their freedom. On 28 October 312 the armies fought at the Milvian bridge, Maxentius was driven into the Tiber and died there, and Constantine entered Rome. On what happened before the fighting, the sources part.
+In the west two emperors were at war. Constantine marched on Rome, which Maxentius held. Maxentius was no persecutor: he had already given the Christians he ruled their freedom. On 28 October 312 the armies fought at the Milvian bridge, and Maxentius was driven into the Tiber and died there. The next day Constantine entered Rome. On what happened before the fighting, the sources part.
 
 Lactantius wrote within a year or two. He has a dream and nothing else: "Constantine was directed in a dream to cause the heavenly sign to be delineated on the shields of his soldiers". The sign he describes is the letter X with a line through it bent round at the top, "being the cipher of Christ".
 
@@ -1020,7 +1020,7 @@ Maximinus vowed to Jupiter "that if he obtained victory he would extinguish and 
 
 Maximinus fled in a slave's clothes. Before he died at Tarsus he put out an edict of his own: Christians might build "Lord's houses", and their houses and lands "should be restored to their original possessors, the Christians". In the cities his portraits were smeared with black paint.
 
-Licinius had Maximinus's officials put to death, and his son of eight and daughter of seven. Pagan priests at Antioch were tortured and killed. Later Prisca and Valeria, the wife and daughter Diocletian had made to sacrifice, were caught and put to death too. Eusebius and Lactantius call all of it God's judgment.
+Licinius had Maximinus's officials put to death, and his son of eight and daughter of seven. Pagan priests at Antioch were tortured and killed. Later Prisca and Valeria, the wife and daughter Diocletian had made to sacrifice, were caught and put to death too. Eusebius calls the killings just and leaves the two women out. Lactantius calls the children's deaths God's judgment, and pities the women.
 
 Licinius entered Nicomedia, and on 13 June 313 he had a letter to the governor published there. It is the text later called the Edict of Milan. "When we, Constantine and Licinius, emperors, had an interview at Milan", it says, they judged "that the Christians and all others should have liberty to follow that mode of religion which to each of them appeared best".
 
