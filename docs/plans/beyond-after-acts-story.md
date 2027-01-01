@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to five of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the martyrs of Lyons; not settled.
+summary: Draft of chapters one to six of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Perpetua at Carthage; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first five of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first six of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -465,3 +465,85 @@ These pages never mention Lyons. Irenaeus is mostly explaining why people do wro
 He did write a letter called "That God is not the Author of Evil", to the same Florinus. The part Eusebius copied out is the part about Polycarp.
 
 The question did not stay in Gaul. About 203 it was put again across the sea, at Carthage in North Africa. This time one of the prisoners, a young married woman named Perpetua, wrote down her own days in prison.
+
+## A young mother in Carthage
+
+### The little pitcher
+
+_This chapter tells of Christians put to death at Carthage, some by the sword and some in an arena, two of them young mothers. Much of it comes from pages one of them is said to have written in prison._
+
+About 203, in or near the Roman city of Carthage in North Africa, five people were arrested together. All were catechumens: people still being taught the faith and not yet baptised. Four are little more than names to us, Revocatus, Felicity, Saturninus and Secundulus. The fifth was Vibia Perpetua, "respectably born, liberally educated, a married matron". She was "about twenty-two years of age" and had "a son an infant at the breast". The account gives no reason for the arrests, and her husband never appears in it.
+
+Then the account hands over to her. What follows, it says, she left "described by her own hand".
+
+Her father came to talk her out of it. She pointed at a jug. "Father," she said, "do you see, let us say, this vessel lying here to be a little pitcher, or something else?" He saw a pitcher. "Can it be called by any other name than what it is?" He said no. "Neither can I call myself anything else than what I am, a Christian." Her father, she writes, "threw himself upon me, as if he would tear my eyes out".
+
+In those days the prisoners were baptised. Then they were put in the dungeon. "I was very much afraid, because I had never felt such darkness." It was hot and crowded. Two deacons paid to have the prisoners let out for a few hours into a better part of the prison. There, she says, "I suckled my child, which was now enfeebled with hunger." After many days she got leave to keep him with her, and "the dungeon became to me as it were a palace".
+
+### "Have pity on your babe"
+
+Word went round that the hearing was near, and her father came back. This time he begged. "Have pity my daughter, on my grey hairs," he said. She should think of her mother, her aunt, her son, "who will not be able to live after you". He kissed her hands and threw himself at her feet, and in tears, she writes, he "called me not Daughter, but Lady".
+
+She grieved for him, she says, because he "alone of all my family would not rejoice over my passion", her word for what she was about to suffer. Her answer was no comfort to him. They were not in their own power, she said, "but in that of God". He left in sorrow.
+
+The prisoners were at a meal when they were taken to the town-hall. The governor had died, and an official named Hilarianus was judging in his place. The others were questioned and confessed. When Perpetua's turn came, her father stepped up with the baby and pulled her off the step. "Have pity on your babe."
+
+Hilarianus took the father's side. "Spare the grey hairs of your father, spare the infancy of your boy, offer sacrifice for the well-being of the emperors." She said, "I will not do so." He asked, "Are you a Christian?" She said, "I am a Christian." Her father kept trying to drag her away, and Hilarianus had him beaten with rods. Then all of them were condemned "to the wild beasts, and we went down cheerfully to the dungeon".
+
+She sent the deacon Pomponius to fetch the baby. Her father would not give him up. We are not told what became of the boy.
+
+### Why not just swear?
+
+One sacrifice for the emperors' welfare might have sent her home to her son. A like offer had been made in the same city about 180, to a group of Christians from a town called Scilli. The governor, Saturninus, put it mildly: "We too are religious, and our religion is simple, and we swear by the genius of our lord the Emperor, and pray for his welfare, as ye also ought to do." The genius was a spirit. An oath by it was what he wanted.
+
+A man named Speratus answered: "The empire of this world I know not; but rather I serve that God, whom no man hath seen". A woman, Donata: "Honour to Caesar as Caesar: but fear to God." Another, Secunda: "What I am, that I wish to be."
+
+He asked what they had in their case. "Books and epistles of Paul, a just man." He offered "a delay of thirty days" to think again. They turned it down, and twelve people were sentenced to be "put to the sword". "Thanks be to God," they said. This short text "appears to be based on a court record", one modern editor says. Only at the end does he see a Christian adding to it.
+
+Tertullian, a Christian writer of Carthage, gave the governors the reason in writing. Christians pray for the emperors, he said, and for "the complete stability of the empire". They will even swear by the emperor's safety. But the genii, he said, are demons, and a Christian does not swear by demons or pay them a god's honours. To the governor it was a small act of loyalty. To the prisoners it was worship.
+
+> **Paul in a box.** _Things of the time that bear on the Bible._ A museum would give a room to that case, if it had survived. It held "Books and epistles of Paul", and it belonged to Christians from an African town nobody can now find, about 180. The trial record has been called "The earliest Christian text in the Latin language". The Catholic Encyclopedia calls Tertullian the "first witness to the existence of a Latin Bible", and says Perpetua "certainly had one", though one scholar it names doubted that he did. The record does not say which language the books in the case were written in.
+
+### Whose words are these?
+
+The account of Perpetua is in three hands. An editor opens and closes it. In the middle come her pages and a vision written down by Saturus, a Christian who gave himself up to join the prisoners. Her pages tell her dreams as well as her days: a ladder hung with blades, with a dragon under it, and, the night before the games, a fight in the arena in which "I was stripped, and became a man". They end: "what passed at the exhibition itself let who will write".
+
+Did she write them? A survey in 2010 found "broad agreement" among scholars that she probably did, with some polishing by another hand. The editors of a 2012 book, as a reviewer quotes them, call her pages "basically authentic". But they say we can't be "wholly sure" how far we have her very words.
+
+Others doubt more. Augustine, two centuries later, cited her and added "vel quicumque illud scripsit", or whoever wrote it. A 2022 study, known here through a reply to it, suggests that the text was produced "in the late fourth or fifth century". The reply, from 2024, says the prison officer's rank fits Carthage in Perpetua's own century, but grants that this is "not a smoking gun".
+
+One editor, as a review reports him, dates the finished book to between 206 and 209, partly because Tertullian seems to mention it.
+
+> **Names in stone.** _Art, buildings and objects._ The story left marks outside its own pages. By the fourth century their names stood in the church calendar at Rome, under 7 March, so their day was kept "even outside Africa". At Carthage a large church, the Basilica Majorum, was built over the place where they were believed to lie. The Catholic Encyclopedia of 1909 reports that an excavator, Delattre, "discovered there an ancient inscription bearing the names of the martyrs". A stone like that shows whom Carthage remembered. It cannot show who held the pen.
+
+### Felicity
+
+The editor tells the rest. Secundulus died in prison. Felicity is called the "fellow-servant" of Revocatus, which is usually read to mean both were enslaved. She was eight months pregnant when the games drew near, and she was afraid. The fear was of being left behind, "because pregnant women are not allowed to be publicly punished". Three days before the games they prayed together, and her labour began.
+
+It was a hard birth. A prison servant jeered at her: "You who are in such suffering now, what will you do when you are thrown to the beasts". She answered: "Now it is I that suffer what I suffer; but then there will be another in me, who will suffer for me, because I also am about to suffer for Him." She had "a little girl, which a certain sister brought up as her daughter". Nothing is said of the child's father.
+
+_The next paragraphs tell how the prisoners died in the arena. They are told because the account was written to tell it, and because of what two women did there._
+
+The games were for "the birthday of Geta Cæsar". At the gate the guards tried to dress the men as priests of the god Saturn and the women as servants of the goddess Ceres. Perpetua refused for all of them, and the officer gave way. Passing Hilarianus, the men told him by signs, "You judge us", but "God will judge you." The crowd was furious.
+
+Wild animals were set on the men. For the two women there was "a very fierce cow". It threw Perpetua. She got up, saw Felicity on the ground, and gave her a hand to lift her.
+
+At the end those still alive were killed with the sword. They "first kissed one another". The young gladiator sent to Perpetua was shaking. His first blow did not kill her, and she "cried out loudly". Then she "herself placed the wavering right hand of the youthful gladiator to her throat". The editor wonders if she could have died at all "unless she herself had willed it". That is an admirer talking.
+
+### The greater show
+
+People went to shows like that one for pleasure. Could a Christian go? Tertullian wrote a whole book to say no. At baptism, he argued, "we bear public testimony that we have renounced the devil, his pomp, and his angels", and the games were the devil's pomp. He told of a woman who "went to the theatre, and came back possessed". When the spirit was driven out, he says, it defended itself: "I found her in my domain."
+
+Other Christians disagreed, and we hear them only through him. Some wanted "direct authority from Scripture for giving up the shows", and he had to grant that no verse says "You shall not enter circus or theatre". A "play-lover" argued that God himself looks down on the games and is not made dirty by them.
+
+Tertullian answered from the first psalm. Its gathering of the wicked, he said, meant the Jews who planned Jesus's death, and he asked whether the pagans in the seats were "less enemies of Christ, than the Jews were then".
+
+His book ends with a show he did look forward to: the day of judgment. "What there excites my admiration? What my derision?" He lists the people he expects to watch in the flames: governors "who persecuted the Christian name", philosophers, poets, actors, a chariot driver "all glowing in his chariot of fire". It is a Christian gloating over his enemies in hell, and it is in the book.
+
+When the emperors gave the army a cash gift, the men came up wearing laurel crowns. One Christian soldier came with "his head alone uncovered, the useless crown in his hand", and was jailed. Some called the man "headstrong and rash, and too eager to die". Tertullian says drily that he does not know if they were Christians, then makes clear that they were: they feared for "a peace so good and long", and their clergy were "lions in peace, deer in the fight".
+
+He was no neutral witness. By then, about 211, he followed the Montanists, who claimed new prophecy, and he was close to breaking with the church he had defended. The same critics, he wrote, "have rejected the prophecies of the Holy Spirit".
+
+> **Seed.** _How the faith spread._ Kill us and we multiply, Tertullian told the governors: "the blood of Christians is seed". He reports the other side's cry too. If the river Tiber floods or the Nile fails, "the cry is, Away with the Christians to the lion!" And he boasts: "We are but of yesterday, and we have filled every place among you". A modern historian's rough reckoning is far smaller: just over 200,000 Christians in the year 200, in an empire of about 60 million. He stresses that his figures are guesses.
+
+In the years when Perpetua was in prison, a father was arrested in Alexandria in Egypt. His son, not quite seventeen, wanted to go and die beside him. His mother stopped him: she "hid all his clothing". The boy's name was Origen.

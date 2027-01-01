@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to five in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to six in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to five
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to six
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters six to twelve have backbone notes only.
+Chapters seven to twelve have backbone notes only.
 
 ## How to read the notes
 
@@ -803,6 +803,60 @@ _The hand of the maker_
 - He did write a letter called That God is ...: 5.10, 5.30
 - The question did not stay in Gaul. About 203 ...: 5.31
 
+### Chapter 6: A young mother in Carthage
+
+_The little pitcher_
+
+- This chapter tells of Christians put to death at ...: 6.03, 6.09, 6.23
+- About 203, in or near the Roman city of ...: 6.03
+- Then the account hands over to her. What follows, ...: 6.03
+- Her father came to talk her out of it. ...: 6.04
+- In those days the prisoners were baptised. Then they ...: 6.10
+
+_"Have pity on your babe"_
+
+- Word went round that the hearing was near, and ...: 6.11
+- She grieved for him, she says, because he alone ...: 6.11
+- The prisoners were at a meal when they were ...: 6.12
+- Hilarianus took the father's side. Spare the grey hairs ...: 6.12
+- She sent the deacon Pomponius to fetch the baby. ...: 6.12, 6.13
+
+_Why not just swear?_
+
+- One sacrifice for the emperors' welfare might have sent ...: 6.01, 6.09, 6.24
+- A man named Speratus answered: The empire of this ...: 6.02, 6.09
+- He asked what they had in their case. Books ...: 6.01, 6.09, 6.19
+- Tertullian, a Christian writer of Carthage, gave the governors ...: 6.24, 6.29
+- Paul in a box. Things of the time that ...: 6.01, 6.19, 6.29
+
+_Whose words are these?_
+
+- The account of Perpetua is in three hands. An ...: 6.13, 6.14, 6.21
+- Did she write them? A survey in 2010 found ...: 6.15, 6.16
+- Others doubt more. Augustine, two centuries later, cited her ...: 6.15, 6.17
+- One editor, as a review reports him, dates the ...: 6.18
+- Names in stone. Art, buildings and objects. The story ...: 6.31
+
+_Felicity_
+
+- The editor tells the rest. Secundulus died in prison. ...: 6.05, 6.20, 6.21
+- It was a hard birth. A prison servant jeered ...: 6.05
+- The next paragraphs tell how the prisoners died in ...: 6.23
+- The games were for the birthday of Geta Cæsar. ...: 6.13, 6.22
+- Wild animals were set on the men. For the ...: 6.23
+- At the end those still alive were killed with ...: 6.23
+
+_The greater show_
+
+- People went to shows like that one for pleasure. ...: 6.06, 6.27
+- Other Christians disagreed, and we hear them only through ...: 6.26, 6.27
+- Tertullian answered from the first psalm. Its gathering of ...: 6.26, 6.27
+- His book ends with a show he did look ...: 6.28
+- When the emperors gave the army a cash gift, ...: 6.07
+- He was no neutral witness. By then, about 211, ...: 6.07, 6.29
+- Seed. How the faith spread. Kill us and we ...: 6.08, 6.25, 6.33
+- In the years when Perpetua was in prison, a ...: 6.32
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -1063,21 +1117,71 @@ _The hand of the maker_
 
 ### Chapter 6
 
-**6.01** (Historical consensus) The trial record of twelve Christians from Scilli at Carthage, dated by its consuls, "on the seventeenth day of July". The governor: "What are the things in your chest?" Speratus: "Books and epistles of Paul, a just man." The year 180 was not found in a source opened here. Source: `scillitan`.
+**6.01** (Historical consensus) The trial record of twelve Christians from Scilli at Carthage, dated by its consuls, "on the seventeenth day of July". Six are named at the opening and twelve in the sentence. The governor: "What are the things in your chest?" Speratus: "Books and epistles of Paul, a just man." The Livius page heads the text "executed in 180 CE"; the record itself gives only the consuls. Sources: `scillitan`; `livius-scillitan`.
 
 **6.02** (Historical consensus) Asked to swear by the emperor's genius, Speratus said: "The empire of this world I know not; but rather I serve that God, whom no man hath seen", and added "if I have bought anything I pay the tax". Source: `scillitan`.
 
-**6.03** (Historical consensus) The arrests at Carthage: "Revocatus and his fellow-servant Felicitas, Saturninus and Secundulus", and "Vivia Perpetua, respectably born, liberally educated, a married matron", with "a son an infant at the breast. She herself was about twenty-two years of age." The account says the next part is "described by her own hand". The Catholic Encyclopedia dates their deaths 7 March 203. Sources: `perpetua` (Passion 1.1); `cathen-perpetua`.
+**6.03** (Tradition; this one account's telling, see 6.15 to 6.17) The arrests, in or near Carthage: "Revocatus and his fellow-servant Felicitas, Saturninus and Secundulus", and "Vivia Perpetua, respectably born, liberally educated, a married matron", with "a father and mother and two brothers", one of them "like herself, was a catechumen", and "a son an infant at the breast. She herself was about twenty-two years of age." The account says the next part is "described by her own hand". A catechumen is a person under instruction who has not yet been baptised (the text itself shows this: she is baptised a few days after the arrest, 6.10). The Catholic Encyclopedia dates their deaths 7 March 203. No husband appears anywhere in the account, and it does not say why. The Latin account names no place of arrest; the Greek version names a smaller town: a modern translation, the reviewer Cobb reports, follows "the Greek translation of the text in the inclusion of the town, Thuburbo Minus, in which the catechumens were arrested". The Catholic Encyclopedia says Carthage. Sources: `perpetua` (Passion 1.1); `cathen-perpetua`; `bmcr-cobb-2012`.
 
-**6.04** (Historical consensus) Perpetua to her father: "do you see, let us say, this vessel lying here to be a little pitcher, or something else?" "Can it be called by any other name than what it is?" "Neither can I call myself anything else than what I am, a Christian." Source: `perpetua` (1.2).
+**6.04** (Tradition; this one account's telling, see 6.15 to 6.17) Perpetua to her father: "do you see, let us say, this vessel lying here to be a little pitcher, or something else?" "Can it be called by any other name than what it is?" "Neither can I call myself anything else than what I am, a Christian." Then, she writes, her father "threw himself upon me, as if he would tear my eyes out", and went away. Source: `perpetua` (1.2).
 
-**6.05** (Historical consensus) Felicity was eight months pregnant and gave birth in prison before the games. Source: `perpetua` (5.2 in this edition's numbering).
+**6.05** (Tradition; this one account's telling, see 6.15 to 6.17) Felicity "had already gone eight months with child (for she had been pregnant when she was apprehended)". She feared her death would be put off, "because pregnant women are not allowed to be publicly punished". The others prayed with her "three days before the exhibition", and her labour began. A prison servant said: "You who are in such suffering now, what will you do when you are thrown to the beasts". She replied: "Now it is I that suffer what I suffer; but then there will be another in me, who will suffer for me, because I also am about to suffer for Him." "Thus she brought forth a little girl, which a certain sister brought up as her daughter." This part is the editor's, not Perpetua's. The account does not name the baby's father. This part is the editor's telling. Source: `perpetua` (5.2 in this edition's numbering; Passio 15 in the modern numbering).
 
 **6.06** (Historical consensus) Tertullian on the shows: at baptism "we bear public testimony that we have renounced the devil, his pomp, and his angels", and he counts the games among these. Source: `tertullian-spectacles` (De Spectaculis 4).
 
-**6.07** (Historical consensus) Tertullian tells of a Christian soldier who refused the laurel crown at a payout: "his head alone uncovered, the useless crown in his hand". Other Christian soldiers wore theirs; Tertullian sided with the one. Source: `tertullian-corona` (De Corona 1).
+**6.07** (Historical consensus) Tertullian tells of a Christian soldier who refused the laurel crown at a payout: "his head alone uncovered, the useless crown in his hand". Other Christian soldiers wore theirs; Tertullian says they "had imagined that they could serve two masters". He reports what other Christians said of the soldier: "headstrong and rash, and too eager to die", and "they murmur that a peace so good and long is endangered for them". His retort on their clergy: "their pastors are lions in peace, deer in the fight". Their question to him: "But where are we forbidden to be crowned?" We have these critics only in Tertullian's own report. Tertullian does not say outright that the critics were Christians: the judgments came "whether on the part of Christians I do not know, for those of the heathen are not different"; the lines that follow, on their pastors, show whom he means. He ties the quarrel to the new prophecy: "as they have rejected the prophecies of the Holy Spirit, they are also purposing the refusal of martyrdom". The Catholic Encyclopedia dates the book to 211 (6.29). Source: `tertullian-corona` (De Corona 1).
 
 **6.08** (Historical consensus) Tertullian's boasts to the governors: "We are but of yesterday, and we have filled every place among you", and "the blood of Christians is seed." And the outsiders' remark he reports: "See, they say, how they love one another". Source: `tertullian-apology` (Apology 37, 50, 39).
+
+**6.09** (Historical consensus) The governor's offer at the Scillitan trial: "We too are religious, and our religion is simple, and we swear by the genius of our lord the Emperor, and pray for his welfare, as ye also ought to do." Donata: "Honour to Caesar as Caesar: but fear to God." Secunda: "What I am, that I wish to be." He offered "a delay of thirty days"; they refused. The sentence was that they be "put to the sword". Their answer: "Thanks be to God." Source: `scillitan`.
+
+**6.10** (Tradition; this one account's telling, see 6.15 to 6.17; her own telling) Prison. "In that same interval of a few days we were baptized". Then the dungeon: "I was very much afraid, because I had never felt such darkness." Two deacons, Tertius and Pomponius, "had arranged by means of a gratuity" that the prisoners spend a few hours in a better part of the prison. "I suckled my child, which was now enfeebled with hunger." She got leave to keep the baby with her, and "the dungeon became to me as it were a palace". Source: `perpetua` (1.2).
+
+**6.11** (Tradition; this one account's telling, see 6.15 to 6.17; her own telling) Her father before the hearing: "Have pity my daughter, on my grey hairs"; "have regard to your son, who will not be able to live after you"; "do not bring us all to destruction". He kissed her hands and "called me not Daughter, but Lady". She says he "alone of all my family would not rejoice over my passion", and answers him: "know that we are not placed in our own power, but in that of God". Source: `perpetua` (2.1).
+
+**6.12** (Tradition; this one account's telling, see 6.15 to 6.17; her own telling) The hearing, at the town-hall. Her father came with the baby: "Have pity on your babe." The judge was "Hilarianus the procurator", acting "in the place of the proconsul Minucius Timinianus, who was deceased". He said: "Spare the grey hairs of your father, spare the infancy of your boy, offer sacrifice for the well-being of the emperors." "I will not do so." "Are you a Christian?" "I am a Christian." Her father, still trying to pull her away, "was beaten with rods" on the judge's order. All were condemned "to the wild beasts, and we went down cheerfully to the dungeon". Her father would not give the baby back. She writes that the child no longer wanted the breast, which she took as God's doing. Source: `perpetua` (2.2).
+
+**6.13** (Tradition; this one account's telling, see 6.15 to 6.17; her own telling) The rest of her part: dreams (a ladder set with weapons and a dragon under it; her dead brother Dinocrates, who died at seven; a fight with an Egyptian in the arena, in which "I was stripped, and became a man"). The prisoners were moved to the camp prison to fight at the games for "the birthday of Geta Cæsar". "Pudens, a soldier, an assistant overseer of the prison" let many visitors in. Her father came again and "began to tear out his beard". Her part ends: "what passed at the exhibition itself let who will write". Source: `perpetua` (2.3 to 3.2).
+
+**6.14** (Historical consensus) The account is in three hands: an editor's opening and close, Perpetua's part, and a vision written by Saturus, another prisoner. The Catholic Encyclopedia (1909) calls it "a genuine, contemporary description", says the Latin is the original and that a Greek version was found in 1890, and says "That Tertullian is the author of these Acts is an unproved assertion." The editor's opening argues that new visions are promised for the last days, quoting the prophet Joel as Acts 2 gives him: "your young men shall see visions". Sources: `perpetua` (preface; 4.1); `cathen-perpetua`.
+
+**6.15** (Debated) Did Perpetua write her part? Vincent Hunink (2010) reports "broad agreement" among scholars that she probably did, though her text "may have undergone some stylistic revision by another author". He reports the doubts of Ross Kraemer and Shira Lander (their essay was not opened; this is Hunink's account of it): writing in another person's name was common, a man could write as a woman, Augustine two centuries later added "vel quicumque illud scripsit" (or whoever wrote it) when he cited her, and the text fits the editor's Joel prophecy very neatly. Hunink's own conclusion: "we cannot be absolutely certain that Perpetua wrote" it, but the doubts cannot rest on the Latin style. Source: `hunink-2010`.
+
+**6.16** (Debated) The editors of a 2012 Oxford volume of essays, Jan Bremmer and Marco Formisano, as quoted by the reviewer L. Stephanie Cobb (the book itself was not opened): "though Perpetua’s diary seems basically authentic, the editor did somewhat edit her text. In the end we cannot be wholly sure to what extent we have access to the ipsissima verba of this remarkable young woman". Ipsissima verba is Latin for the very words. Cobb also reports that Walter Ameling, in the same volume, argues Perpetua's schooling was more limited than many assume. Source: `bmcr-cobb-2012`.
+
+**6.17** (Debated) Ben Kolbeck (2024) calls it "the vexed question of whether we really have here direct access to the words of a third-century female martyr". He notes: "Perpetua’s ‘prison diary’ is not a diary—it is not a day-by-day account of her ordeal, but a narrative, written at a single point in time". He reports that Ellen Muehlberger (2022; her article was not opened, this is Kolbeck's account) "suggests that the text was produced in Late Antiquity—in the late fourth or fifth century—and not in the early third". Kolbeck answers that the rank the text gives Pudens, optio carceris, "would seem to place the text not only in Carthage but in third-century Carthage", and that the editor and the diarist were different people. He grants that Muehlberger "is justified in criticizing the reflex defence of authenticity which characterizes much scholarship on Perpetua". Kolbeck limits his own claim: the rank "is not a smoking gun", and "That is not to say that the text is honest". Muehlberger, in his words, "suggests that the text was produced in Late Antiquity". Source: `kolbeck-2024`.
+
+**6.18** (Debated) Thomas Heffernan's 2012 edition, as reported by the reviewer Sarah Klitenic Wear (the book was not opened), "dates the composition of the work between the end of 206 and late 209", partly because Tertullian's On the Soul "contains the earliest allusion to the Passio". Wear reports other grounds too: internal evidence, including the games on Geta's birthday. Source: `bmcr-heffernan`.
+
+**6.19** (Historical consensus for the wording; the weighing is one modern editor's) The Scillitan record weighed: the Livius page (Jona Lendering's site; text after Hunink 2021 and Bremmer 2020) says "The earliest Christian text in the Latin language appears to be based on a court record", that the hearing was behind closed doors so "the record may have been acquired and copied by other Christians", and that "Only at the end is there evidence that a Christian redactor added to the original text." The Christians were "from the unknown North-African town of Scil(l)i" and were tried in Carthage. Source: `livius-scillitan`.
+
+**6.20** (Historical consensus) Felicity's standing. The Latin account calls her the "fellow-servant" of Revocatus; the Catholic Encyclopedia reads this as "the slave Felicitas, and her fellow-slave Revocatus". Sources: `perpetua` (1.1); `cathen-perpetua`.
+
+**6.21** (Tradition; this one account's telling, see 6.15 to 6.17; the editor's telling) "God called Secundulus, while he has yet in the prison" (so the translation): he died there before the games. Saturus, not among those first arrested, is with them by the end; his vision shows a bishop, Optatus, and a presbyter, Aspasius, at odds, "Optatus the Bishop and Aspasius the Presbyter" in the edition's summary. Source: `perpetua` (4; 5.1).
+
+**6.22** (Tradition; this one account's telling, see 6.15 to 6.17; the editor's telling) Before the games. Perpetua to the tribune who was holding them hard: "is it not your glory if we are brought forward fatter on that occasion?" He "shuddered and blushed" and eased their treatment. At the gate the men were to be dressed as "priests of Saturn" and the women as "those who were consecrated to Ceres"; Perpetua refused, and "the tribune yielded". Passing the judge, the men said: "You judge us, say they, but God will judge you." The crowd then demanded they be scourged. The men spoke to Hilarianus "by gesture and nod", and the people, "exasperated, demanded that they should be tormented with scourges". Source: `perpetua` (5.3; 6.1).
+
+**6.23** (Tradition; this one account's telling, see 6.15 to 6.17; the editor's telling) The arena. For the two women "a very fierce cow" was prepared. Perpetua was thrown, got up, and helped Felicity to her feet. At the end all were killed by the sword; they "first kissed one another". Perpetua "herself placed the wavering right hand of the youthful gladiator to her throat". Felicity is described going "from the blood and from the midwife to the gladiator". Before the gladiator's hand: "being pierced between the ribs, cried out loudly". The editor comments: "Possibly such a woman could not have been slain unless she herself had willed it". Source: `perpetua` (6.1, 6.3, 6.4).
+
+**6.24** (Historical consensus) Why a Christian would not swear. Tertullian: "though we decline to swear by the genii of the Cæsars, we swear by their safety, which is worth far more than all your genii." His reason is that the genii are demons: in the translation, "Are you ignorant that these genii are called Dæmones". He says Christians pray for the emperors and for "the complete stability of the empire". Source: `tertullian-apology` (Apology 32).
+
+**6.25** (Historical consensus) The cry Tertullian reports from the crowds: if the Tiber floods or the Nile fails, "the cry is, Away with the Christians to the lion!" Source: `tertullian-apology` (Apology 40).
+
+**6.26** (Historical consensus) Christians who disagreed with Tertullian about the shows, known only through him. "the faith of some, either too simple or too scrupulous, demands direct authority from Scripture for giving up the shows". He grants that Scripture nowhere says in so many words "You shall not enter circus or theatre", and argues from Psalm 1 instead. In doing so he calls the Jews of Jesus's day an assembly of the impious: "Are the heathens less impious, less sinners, less enemies of Christ, than the Jews were then?" Source: `tertullian-spectacles` (De Spectaculis 3).
+
+**6.27** (Historical consensus) Two more from On the Shows. A man who loved the games argued that God looks on from heaven and is not defiled; Tertullian calls him a "play-lover". And his story of a woman who "went to the theatre, and came back possessed"; at the exorcism the spirit said, "I found her in my domain." Tertullian tells this as fact; it is his report. Source: `tertullian-spectacles` (De Spectaculis 20, 26).
+
+**6.28** (Historical consensus) The end of On the Shows: the Last Judgment as the show to wait for. "What there excites my admiration? What my derision?" He lists whom he looks forward to seeing in the fire: governors "who persecuted the Christian name", philosophers, poets, actors, the charioteer "all glowing in his chariot of fire". Source: `tertullian-spectacles` (De Spectaculis 30).
+
+**6.29** (Historical consensus) Tertullian's life, from the Catholic Encyclopedia (1912): born at Carthage, trained as an advocate, a Christian by 197; he joined the Montanists (a movement that claimed new prophecy) after 206 and broke with the church about 211 or 213. "He is the first of Latin theological writers", and "first witness to the existence of a Latin Bible". The article dates the book on the crown to 211, and adds of the Latin Bible: "Zahn has denied that he possessed any Latin translation, but this opinion is commonly rejected, and St. Perpetua certainly had one at Carthage in 203". Source: `cathen-tertullian`.
+
+**6.30** (Historical consensus) The earlier governor. Tertullian, writing to a later governor, names "Vigellius Saturninus, who first here used the sword against us". Source: `tertullian-scapula` (To Scapula 3).
+
+**6.31** (Historical consensus for the find; its reading rests on one 1909 article) "A magnificent basilica was afterwards erected over their tomb, the Basilica Majorum"; the excavator Delattre "discovered there an ancient inscription bearing the names of the martyrs". Their feast was kept "even outside Africa": the names stand under 7 March in the fourth-century Roman calendar. Source: `cathen-perpetua`.
+
+**6.32** (Historical consensus) The hand-over. At Alexandria, in "the tenth year of the reign of Severus", Origen's father Leonides was beheaded; the boy was "not quite seventeen"; his mother "hid all his clothing" to keep him from giving himself up. Source: `eusebius-he-6` (6.2).
+
+**6.33** (Speculative) Keith Hopkins's rough reckoning: "in 200, there were only just over 200,000 Christians, barely 0.35 per cent of the total population", the empire's population being "roughly say 60 million". He warns: "these are not truth statements; they are crude probabilities attached to very rough orders of magnitude". Source: `hopkins-1998` (Absolute Numbers, Proportions and Persecutions).
 
 ### Chapter 7
 
@@ -1483,6 +1587,15 @@ fetched beside it).
 - `haines-marcus-christians`: C. R. Haines, "Note on the Attitude of Marcus towards the Christians", in his translation The Communings with Himself of Marcus Aurelius Antoninus (1916; publisher not given on the page opened), as transcribed at Wikisource, https://en.wikisource.org/wiki/Marcus_Aurelius_(Haines_1916)/Note_on_Christians. Scholarly (a translator's note, over a century old); listed at Wikisource as public domain.
 - Already saved and used here for the first time in this story: `hopkins-1998` (Keith Hopkins, "Christian Number and its Implications", Journal of Early Christian Studies 6, 1998, 185-226, as reprinted in his Sociological Studies in Roman History; scholarly, rights reserved).
 
+### Opened for chapter 6
+
+- `kolbeck-2024`: Ben Kolbeck, "Pudens, optio carceris: Roman soldiers and Christian apology in the Passion of Perpetua and Felicitas", The Classical Quarterly 74.2 (2024), 691-707, Cambridge University Press, https://www.cambridge.org/core/product/5EEC4C97CBA630F767C477CE63D090C1/core-reader (DOI 10.1017/S0009838824000788). Scholarly; open access, CC BY.
+- `hunink-2010`: Vincent Hunink, "Did Perpetua write her prison account?", Listy filologické 133 (2010), 147-155, https://www.ics.cas.cz/upload/__files/LFtext133_Hunink.pdf. Scholarly; rights reserved (open on the journal's site).
+- `bmcr-cobb-2012`: L. Stephanie Cobb, review of Jan N. Bremmer and Marco Formisano (eds.), Perpetua's Passions: Multidisciplinary Approaches to the Passio Perpetuae et Felicitatis (Oxford University Press, 2012), Bryn Mawr Classical Review 2012.12.16, https://bmcr.brynmawr.edu/?p=38498. Scholarly; rights reserved (open access). A review: the book was not opened.
+- `bmcr-heffernan`: Sarah Klitenic Wear, review of Thomas J. Heffernan, The Passion of Perpetua and Felicity (Oxford University Press, 2012), Bryn Mawr Classical Review 2013.01.58, https://bmcr.brynmawr.edu/?p=38224. Scholarly; rights reserved (open access). A review: the book was not opened.
+- `livius-scillitan`: "Acts of the Scillitan Martyrs", Livius.org (Jona Lendering's site; page created 2016), Latin text after Hunink 2021 and Bremmer 2020 with a short introduction, https://www.livius.org/sources/content/acts-of-the-scillitan-martyrs/. Scholarly (a reference site, with its reading list); rights reserved.
+- Already saved and used here: `perpetua`, `scillitan`, `cathen-perpetua`, `cathen-tertullian`, `tertullian-spectacles`, `tertullian-corona`, `tertullian-apology`, `tertullian-scapula`, `eusebius-he-6`.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -1607,3 +1720,17 @@ fetched beside it).
 - Whether the John Polycarp knew was the apostle: left as Irenaeus has it, in his words.
 - Whether Irenaeus wrote the Lyons letter: proposed and doubted; only Fruchtman's one-line report of Moss was opened.
 - How readers since have judged Irenaeus's answer (the modern name "soul-making" for this line of thought, and John Hick's use of it) is remembered, not sourced, and is left out.
+
+### Chapter 6, still open
+
+- The year of the Scillitan trial. The record names the consuls and 17 July. The Livius page says 180; no study arguing the year was opened. The story says "about 180".
+- Where the five were arrested: the Latin names no place, the Greek version names Thuburbo Minus, the Catholic Encyclopedia says Carthage. The story says "in or near".
+- Whether Perpetua wrote her part. The story gives the range: most scholars (by Hunink's report) think she probably did, with some editing; Augustine added "or whoever wrote it" in his own Latin; Kraemer and Lander doubt it (in note 6.15, not in the story); Muehlberger suggests the whole text in the late fourth or fifth century; Kolbeck answers her. Kraemer and Lander, Muehlberger, Heffernan, and Bremmer and Formisano are known here only through Hunink, Kolbeck, Wear and Cobb, and the story says so where it names them.
+- The date 7 March 203 rests here on the 1909 Catholic Encyclopedia. The text itself gives only Geta's birthday. The story says "about 203".
+- The rescript of Septimius Severus forbidding conversion, which the Catholic Encyclopedia gives as the cause of the arrests: its only ancient source was not opened, and a web summary says many historians now doubt it. Left out. The account itself gives no reason for the arrests.
+- Whether Felicity was a slave. "Fellow-servant" (conserva) is the text's word; the Catholic Encyclopedia says slave. Cobb notes that Bremmer's essay on Felicitas exists; it was not opened. The story says the text calls her a fellow-servant and that this is usually read as enslaved.
+- Perpetua's husband, the father of Felicity's child, and what became of either baby: the account does not say.
+- Whether Perpetua and her friends were Montanists: the Catholic Encyclopedia says this "lacks proof". Left out.
+- Whether Tertullian edited the account: called unproved in 1909; nothing newer opened on it. Left out.
+- Saturus is called the group's teacher in common tellings; the passage was not checked closely enough to quote and the story calls him only a fellow prisoner.
+- The critics of Tertullian on the shows and on the crown are known only from his own pages. No source opened says how many Christians went to the games.
