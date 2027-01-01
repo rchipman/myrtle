@@ -9,7 +9,7 @@ import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { SectionHeading } from "@/components/myrtle/section-heading";
-import { HARBOUR, QUESTIONS } from "@/lib/beyond/museum";
+import { HARBOUR, QUESTIONS, type Question } from "@/lib/beyond/museum";
 import { passageText } from "@/lib/bible/text-core";
 import { quoteExtras } from "@/lib/content/quote-listen";
 import { CONTAINER } from "@/lib/ui";
@@ -20,12 +20,15 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-/** A verse in the quote block, so it can be heard. */
-function verse(ref: string) {
+/** A verse in the quote block: heard aloud, with the words of God and Jesus
+ *  in their own colour. */
+function verse({ ref, who }: NonNullable<Question["verse"]>) {
+  const text = passageText("BSB", ref);
   const q = {
     ref,
     translation: "BSB" as const,
-    text: passageText("BSB", ref),
+    text,
+    ...(who && { speech: [{ who, text }] }),
   };
   return { ...q, ...quoteExtras(q) };
 }
@@ -68,7 +71,7 @@ export default function Page() {
         <p className="type-ui-caption text-ink-muted">
           <PictureCredit img={HARBOUR} />
         </p>
-        <h1 className="mt-(--space-4) font-reading text-4xl font-medium text-balance">
+        <h1 className="mt-(--space-6) font-reading text-4xl font-medium text-balance">
           What happens after Acts?
         </h1>
         <p className="mt-(--space-4) max-w-2xl font-reading text-xl text-ink-muted">
@@ -80,13 +83,15 @@ export default function Page() {
       </header>
 
       <section aria-labelledby="line" className="mt-(--space-8)">
-        <SectionHeading id="line" title="Twelve questions, from 60 to 313" />
-        <ol className="mt-(--space-5)">
+        <SectionHeading id="line" title="Twelve questions, from AD 60 to 313" />
+        <YearsLine />
+        <ol className="mt-(--space-8)">
           {QUESTIONS.map((q, i) => (
             <li
               key={q.asks}
+              id={`q${i + 1}`}
               className={cn(
-                "relative grid gap-(--space-4) pl-6 sm:gap-(--space-6) sm:pl-10",
+                "relative grid scroll-mt-24 gap-(--space-4) pl-6 sm:gap-(--space-6) sm:pl-10",
                 q.picture ? "sm:grid-cols-2" : "max-w-3xl",
                 i < QUESTIONS.length - 1 && "pb-(--space-7)",
               )}
@@ -133,7 +138,7 @@ export default function Page() {
                     <p className="mb-(--space-4) font-ui text-sm text-ink-muted">
                       {q.verse.tie}
                     </p>
-                    <QuoteBlock quote={verse(q.verse.ref)} />
+                    <QuoteBlock quote={verse(q.verse)} />
                   </div>
                 )}
               </div>
@@ -141,12 +146,100 @@ export default function Page() {
                 <OutsidePicture
                   img={q.picture}
                   sizes="(min-width: 640px) 45vw, 100vw"
+                  // a few lines of words get a shallower picture beside them
+                  aspect={
+                    q.verse ? undefined : "aspect-[4/3] sm:aspect-[21/10]"
+                  }
                 />
               )}
             </li>
           ))}
         </ol>
       </section>
+    </div>
+  );
+}
+
+const FIRST = 60;
+const LAST = 313;
+const at = (year: number) => ((year - FIRST) / (LAST - FIRST)) * 100;
+
+/**
+ * The twelve questions as bars on one scale of years (mock B), each a link to
+ * its place below. On a wide screen the words sit beside the bar, on
+ * whichever side has room; on a phone they sit above it.
+ */
+function YearsLine() {
+  return (
+    <div className="mt-(--space-2)">
+      <p className="font-ui text-sm text-ink-muted">
+        Each bar covers the years its question is about, drawn to scale. The
+        dates are rough. Choose one to go to it.
+      </p>
+      <div className="relative mt-(--space-5) pt-7">
+        {[60, 100, 150, 200, 250, 313].map((y) => (
+          <span
+            key={y}
+            aria-hidden
+            style={{ left: `${at(y)}%` }}
+            className="absolute inset-y-0 border-l border-rule"
+          >
+            <span
+              className={cn(
+                "absolute top-0 bg-page font-ui text-sm text-ink-muted tabular-nums",
+                y === FIRST
+                  ? "left-0 pr-1"
+                  : y === LAST
+                    ? "right-0 pl-1"
+                    : "-translate-x-1/2 px-1",
+              )}
+            >
+              {y}
+            </span>
+          </span>
+        ))}
+        <ol className="relative">
+          {QUESTIONS.map((q, i) => {
+            const left = at(q.from);
+            const end = at(q.to);
+            const before = left > 45;
+            return (
+              <li key={q.asks}>
+                <a
+                  href={`#q${i + 1}`}
+                  className="group relative flex min-h-11 flex-col justify-center rounded-sm py-1 focus-visible:outline-2 focus-visible:outline-focus md:block md:py-0"
+                >
+                  <span
+                    style={
+                      {
+                        "--l": `${end}%`,
+                        "--r": `${100 - left}%`,
+                      } as React.CSSProperties
+                    }
+                    className={cn(
+                      "self-start bg-page pr-1 font-reading text-lg leading-snug md:absolute md:top-1/2 md:mx-3 md:-translate-y-1/2 md:px-1 md:whitespace-nowrap",
+                      before ? "md:right-(--r)" : "md:left-(--l)",
+                    )}
+                  >
+                    <span className="group-hover:underline">{q.asks}</span>{" "}
+                    <span className="font-ui text-sm whitespace-nowrap text-ink-muted tabular-nums">
+                      {q.from} to {q.to}
+                    </span>
+                  </span>
+                  <span
+                    aria-hidden
+                    style={{
+                      marginLeft: `${left}%`,
+                      width: `${end - left}%`,
+                    }}
+                    className="mt-1 block h-2 min-w-2 rounded-full bg-ink-muted group-hover:bg-ink md:absolute md:top-1/2 md:mt-0 md:-translate-y-1/2"
+                  />
+                </a>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
     </div>
   );
 }

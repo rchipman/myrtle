@@ -74,7 +74,7 @@ export const ROOMS: Room[] = [
   {
     id: "after-acts",
     name: "What happens after Acts?",
-    years: "about 60 to 313",
+    years: "about AD 60 to 313",
     href: "/beyond/after-acts",
     picture: {
       src: "/art/ideas/1-corinthians/priscilla-breaking-of-bread.webp",
@@ -110,13 +110,13 @@ export const ROOMS: Room[] = [
     name: "Print and the Reformation",
     years: "from about 1450",
     picture: {
-      src: "/art/beyond/gutenberg-bible.webp",
-      alt: "An open Gutenberg Bible showing two columns of black printed text",
-      title: "Gutenberg Bible, about 1455, New York Public Library",
-      credit: "Photo: NYC Wanderer (Kevin Eng), CC BY-SA 2.0",
-      sourceUrl: commons(
-        "Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
-      ),
+      src: "/art/ideas/romans/king-james-bible-1772-romans-10.webp",
+      alt: "An open large Bible with a page of two columns of small type, notes in the side margins and the heading ROMANS across the top.",
+      title:
+        "The King James Bible, page with Romans 10:4 to 11:13, Oxford, 1772",
+      credit: "Public domain, via Wikimedia Commons",
+      sourceUrl: commons("King_James_Bible_1772_-_Romans_10_(2).jpg"),
+      focus: [0.5, 0.3],
       status: "draft",
     },
   },
@@ -137,6 +137,18 @@ export const ROOMS: Room[] = [
     },
   },
 ];
+
+/** The thing itself, beside Rob's line at the door. */
+export const THE_THING: Picture = {
+  src: "/art/beyond/gutenberg-bible.webp",
+  alt: "An open Gutenberg Bible showing two columns of black printed text",
+  title: "Gutenberg Bible, about 1455, New York Public Library",
+  credit: "Photo: NYC Wanderer (Kevin Eng), CC BY-SA 2.0",
+  sourceUrl: commons(
+    "Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg",
+  ),
+  status: "draft",
+};
 
 export const HARBOUR: Picture = {
   src: "/art/beyond/after-acts/stabiae-harbour.webp",
@@ -165,7 +177,12 @@ export type Question = {
   notes: string;
   sources: { title: string; url: string }[];
   /** The verse the people in it lived by, and how we know. */
-  verse?: { ref: string; tie: string };
+  verse?: {
+    ref: string;
+    tie: string;
+    /** Set when God speaks the whole verse. */
+    who?: "god";
+  };
   /** A short line before something hard. */
   hard?: string;
   picture?: Picture;
@@ -194,6 +211,7 @@ export const QUESTIONS: Question[] = [
       sourceUrl: commons(
         "Florence,_Biblioteca_Medicea_Laurenziana_Ms_Codex_Laurentianus_Mediceus_68_II_fol._38r_Tacitus,_Annales,_xv_44.3%E2%80%938_Mention_of_Christians.jpg",
       ),
+      focus: [0.5, 0.25],
       status: "draft",
     },
   },
@@ -207,7 +225,11 @@ export const QUESTIONS: Question[] = [
       "Jewish tradition says Rabbi Joshua wept over the ruins, and Rabban Yohanan answered him from Hosea: “I desire lovingkindness and not sacrifice.”",
     certainty: "tradition",
     notes: "2.05",
-    verse: { ref: "Hosea 6:6", tie: "The verse Yohanan answered from" },
+    verse: {
+      ref: "Hosea 6:6",
+      who: "god",
+      tie: "The verse Yohanan answered from",
+    },
     sources: [
       {
         title: "Avot de-Rabbi Natan 4",
@@ -215,14 +237,14 @@ export const QUESTIONS: Question[] = [
       },
     ],
     picture: {
-      src: art("titus-spoils"),
-      alt: "Looking up through a great stone arch: on its inner wall, carved soldiers carry a seven-branched lampstand.",
+      src: art("titus-lampstand"),
+      alt: "A worn stone carving on the inner wall of a great arch: a crowd of men carry a seven-branched lampstand on their shoulders.",
       title: "The Temple’s lampstand carried off, Arch of Titus, Rome",
-      credit: "Photo: SRP1998, CC BY 4.0, via Wikimedia Commons",
+      credit: "Photo: SRP1998, CC BY 4.0, cropped, via Wikimedia Commons",
       sourceUrl: commons(
         "Rome_-_Arch_of_Titus,_Spoils_of_Jerusalem_relief.jpg",
       ),
-      focus: [0.72, 0.5],
+      focus: [0.5, 0.5],
       status: "draft",
     },
   },
@@ -279,17 +301,6 @@ export const QUESTIONS: Question[] = [
         url: "https://www.newadvent.org/fathers/0103127.htm",
       },
     ],
-    picture: {
-      src: "/art/ideas/1-corinthians/priscilla-breaking-of-bread.webp",
-      alt: "A faded red-orange wall painting of several people seated in a curve at a shared meal.",
-      title:
-        "The breaking of bread (Fractio panis), Greek Chapel, Catacomb of Priscilla, Rome",
-      credit: "Public domain, via Wikimedia Commons",
-      sourceUrl: commons(
-        "Catacombe_di_Priscilla,_Rome_-_Fresco_of_a_Christian_Agape_feast_-_Fractio_panis_-_Greek_chapel_-_2nd_-_4th_century.jpg",
-      ),
-      status: "draft",
-    },
   },
   {
     from: 155,
