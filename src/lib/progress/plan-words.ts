@@ -20,6 +20,7 @@ import {
   planStatus,
   spreadLeft,
   type PlanCatalog,
+  type PlanDay,
   type PlanDone,
   type PlanPart,
 } from "./plans";
@@ -465,7 +466,9 @@ export type PlanToday = {
   /** The next part to open, today's or a later day's. */
   next: PlanPart | null;
   /** The next day after today with something still to read. */
-  later: { day: Day; parts: PlanPart[] } | null;
+  later: PlanDay | null;
+  /** Each day from today on with something still to read, and what it is. */
+  ahead: PlanDay[];
   doneCount: number;
   all: PlanPart[];
   /**
@@ -508,11 +511,11 @@ export function planToday(
   }
   const left = (parts: readonly PlanPart[]) =>
     parts.filter((p) => !done.has(p.key));
-  const later =
-    at.days
-      .filter((d) => d.day > today)
-      .map((d) => ({ day: d.day, parts: left(d.parts) }))
-      .find((d) => d.parts.length > 0) ?? null;
+  const ahead = at.days
+    .filter((d) => d.day >= today)
+    .map((d) => ({ day: d.day, parts: left(d.parts) }))
+    .filter((d) => d.parts.length > 0);
+  const later = ahead.find((d) => d.day > today) ?? null;
   const parts = at.today?.parts ?? [];
   const toGo = left(parts);
   const state: PlanToday["state"] = at.finished
@@ -543,6 +546,7 @@ export function planToday(
     minutesToGo: Math.max(1, Math.round(minutesIn(toGo))),
     next: at.next,
     later,
+    ahead,
     doneCount: all.length - at.left,
     all,
     whole: plan.what.every((w) => planParts([w], catalog).length > 0),
@@ -551,7 +555,7 @@ export function planToday(
 
 /** "Tomorrow, Matthew 13 to 15", or by its date; a colon when the reading has its own comma. */
 export function laterLabel(
-  later: { day: Day; parts: PlanPart[] },
+  later: PlanDay,
   today: Day,
   names: PlanNames,
 ): string {

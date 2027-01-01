@@ -24,6 +24,7 @@ import { Button, ButtonLink } from "@/components/myrtle/button";
 import { bookSketchSrc, eraSketchSrc } from "@/components/myrtle/era-sketch";
 import Image from "@/components/myrtle/media-image";
 import { ProgressBar } from "@/components/myrtle/progress-bar";
+import { SwitchButton } from "@/components/myrtle/reading-settings";
 import { Segmented } from "@/components/myrtle/segmented";
 import {
   SkBlock,
@@ -41,6 +42,7 @@ import { addDays, daysBetween, type Day } from "@/lib/progress/dates";
 import { useFetchedJson, useFetchFailed } from "@/lib/progress/hooks";
 import type { PlanRecord, ProgressState } from "@/lib/progress/model";
 import type { PathInfo } from "@/lib/progress/path";
+import { downloadCalendar, planCalendar } from "@/lib/progress/plan-calendar";
 import {
   countLabel,
   dayWords,
@@ -80,7 +82,7 @@ import {
   type PlanCatalog,
   type PlanPart,
 } from "@/lib/progress/plans";
-import { changePlan, startPlan } from "@/lib/progress/store";
+import { changePlan, getProgress, startPlan } from "@/lib/progress/store";
 import { PANEL_INSET, PANEL_RAISED, QUIET_LINK } from "@/lib/ui";
 import type { EraId } from "@/lib/story";
 
@@ -225,7 +227,14 @@ export function ReadingPlan({
       ) : loading ? (
         <PlanSkeleton moment={plan && open !== "change" ? "today" : "setup"} />
       ) : reading && changing ? (
-        <Change key={plan!.id} at={reading} plan={plan!} today={today} />
+        <Change
+          key={plan!.id}
+          at={reading}
+          plan={plan!}
+          today={today}
+          catalog={catalog!}
+          names={names}
+        />
       ) : reading?.back ? (
         <Back
           at={reading}
@@ -245,7 +254,13 @@ export function ReadingPlan({
       ) : reading ? (
         <TodayPart at={reading} plan={plan!} today={today} names={names} />
       ) : setUp && catalog ? (
-        <SetUp key={setUp} start={setUp} catalog={catalog} today={today} />
+        <SetUp
+          key={setUp}
+          start={setUp}
+          catalog={catalog}
+          today={today}
+          names={names}
+        />
       ) : (
         <Choose
           catalog={catalog}
@@ -449,10 +464,12 @@ function SetUp({
   start,
   catalog,
   today,
+  names,
 }: {
   start: PlanStart;
   catalog: PlanCatalog;
   today: Day;
+  names: PlanNames;
 }) {
   const id = useId();
   const [own, setOwn] = useState<string[]>(["testament:nt"]);
@@ -470,7 +487,8 @@ function SetUp({
     firstLength(start, parts, lengths);
   const [minutes, setMinutes] = useState<number | null>(null);
   const [day, setDay] = useState(today);
-  const [problem, setProblem] = useState<"what" | "day" | null>(null);
+  const [problem, setProblem] = useState<"what" | "day" | "time" | null>(null);
+  const [remind, setRemind] = useState<string | null>(null);
 
   const from = goodStart(day, today) ? day : today;
   const end =
@@ -492,13 +510,16 @@ function SetUp({
   const begin = () => {
     if (parts.length === 0) return setProblem("what");
     if (!goodStart(day, today)) return setProblem("day");
+    if (remind === "") return setProblem("time");
     const made = startPlan({
       what,
       start: from,
       end,
       ...(minutes === null ? {} : { minutes }),
     });
-    if (made) closePlanAddress();
+    if (!made) return;
+    if (remind) saveCalendar(made, remind, today, catalog, names);
+    closePlanAddress();
   };
 
   return (
@@ -576,6 +597,18 @@ function SetUp({
               />
             </Line>
           </div>
+          <Remind
+            at={remind}
+            onChange={(next) => {
+              setRemind(next);
+              if (problem === "time") setProblem(null);
+            }}
+            problem={problem === "time" ? `${id}-problem` : undefined}
+          >
+            Start plan saves a calendar file: open it to add a reminder for each
+            day, with a link to its reading. If you change the plan later, add
+            it again from Change plan.
+          </Remind>
         </div>
       </div>
       <div
@@ -599,10 +632,86 @@ function SetUp({
           <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
             {problem === "what"
               ? "Pick at least one path to read."
-              : `Pick a start day from today to ${dayWords(lastStart(today), today)}.`}
+              : problem === "time"
+                ? NO_TIME
+                : `Pick a start day from today to ${dayWords(lastStart(today), today)}.`}
           </p>
         )}
       </div>
+    </div>
+  );
+}
+
+const NO_TIME = "Pick a time for the reminder.";
+
+/** The plan as it now is, from today on, saved as a file for the reader's own calendar. */
+function saveCalendar(
+  id: string,
+  time: string,
+  today: Day,
+  catalog: PlanCatalog,
+  names: PlanNames,
+) {
+  const progress = getProgress();
+  const plan = progress.plans.find((p) => p.id === id);
+  const at = plan && planToday(plan, progress, today, catalog);
+  if (!at) return;
+  downloadCalendar(
+    planCalendar({
+      id,
+      days: at.ahead,
+      names,
+      time,
+      zone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+      site: location.origin,
+      now: Date.now(),
+    }),
+  );
+}
+
+/** The calendar switch, off until tapped, and the time of day once it is on. */
+function Remind({
+  at,
+  onChange,
+  problem,
+  children,
+}: {
+  /** The time, "07:00"; empty while none is typed, null while off. */
+  at: string | null;
+  onChange: (at: string | null) => void;
+  /** The id of the words that say the time is missing. */
+  problem?: string;
+  /** What happens next, said once it is on. */
+  children: ReactNode;
+}) {
+  const id = useId();
+  return (
+    <div className="py-3">
+      <Line id={`${id}-l`} label="Remind me in my calendar">
+        <SwitchButton
+          checked={at !== null}
+          onChange={(on) => onChange(on ? "07:00" : null)}
+          aria-labelledby={`${id}-l`}
+        />
+      </Line>
+      {at !== null && (
+        <>
+          <Line id={`${id}-t`} label="Each day at">
+            <input
+              type="time"
+              aria-labelledby={`${id}-t`}
+              aria-describedby={problem ? `${id}-h ${problem}` : `${id}-h`}
+              aria-invalid={Boolean(problem) || undefined}
+              value={at}
+              onChange={(e) => onChange(e.target.value)}
+              className={FIELD}
+            />
+          </Line>
+          <p id={`${id}-h`} className="mt-2 text-pretty text-ink-muted">
+            {children}
+          </p>
+        </>
+      )}
     </div>
   );
 }
@@ -994,16 +1103,21 @@ function Change({
   at,
   plan,
   today,
+  catalog,
+  names,
 }: {
   at: PlanToday;
   plan: PlanRecord;
   today: Day;
+  catalog: PlanCatalog;
+  names: PlanNames;
 }) {
   const id = useId();
   const [day, setDay] = useState(at.end);
   // A length in place of the day, in days from today.
   const [long, setLong] = useState<number | null>(null);
-  const [problem, setProblem] = useState(false);
+  const [problem, setProblem] = useState<"day" | "time" | null>(null);
+  const [remind, setRemind] = useState<string | null>(null);
   const [ending, setEnding] = useState(false);
   const from = today > plan.start ? today : plan.start;
   const last = long === null ? day : addDays(from, long - 1);
@@ -1017,9 +1131,12 @@ function Change({
   );
   const easier = endFor(at.left, from, 15);
   const save = () => {
-    if (!change) return setProblem(true);
+    if (!change) return setProblem("day");
+    if (remind === "") return setProblem("time");
     // the same last day: nothing to change
-    if (last === at.end || changePlan(plan.id, change)) closePlanAddress();
+    if (last !== at.end && !changePlan(plan.id, change)) return;
+    if (remind) saveCalendar(plan.id, remind, today, catalog, names);
+    closePlanAddress();
   };
   return (
     <div className="grid grid-cols-1 @2xl:grid-cols-[minmax(0,1fr)_21rem] @2xl:grid-rows-[auto_1fr]">
@@ -1035,14 +1152,16 @@ function Change({
                 <input
                   type="date"
                   aria-labelledby={`${id}-end`}
-                  aria-describedby={problem ? `${id}-problem` : undefined}
-                  aria-invalid={problem || undefined}
+                  aria-describedby={
+                    problem === "day" ? `${id}-problem` : undefined
+                  }
+                  aria-invalid={problem === "day" || undefined}
                   min={from}
                   max={lastDay(plan)}
                   value={day}
                   onChange={(e) => {
                     setDay(e.target.value);
-                    setProblem(false);
+                    setProblem(null);
                   }}
                   className={FIELD}
                 />
@@ -1071,7 +1190,7 @@ function Change({
                       ? firstLength("own", at.left, lengths).days
                       : null,
                   );
-                  setProblem(false);
+                  setProblem(null);
                 }}
               >
                 {long === null
@@ -1080,6 +1199,18 @@ function Change({
               </button>
             )}
           </div>
+          <Remind
+            at={remind}
+            onChange={(next) => {
+              setRemind(next);
+              if (problem === "time") setProblem(null);
+            }}
+            problem={problem === "time" ? `${id}-problem` : undefined}
+          >
+            Save also makes a calendar file: open it to add a reminder for each
+            day left, with a link to its reading. If you added this plan before,
+            delete its old reminders first.
+          </Remind>
         </div>
       </div>
       <div
@@ -1107,8 +1238,9 @@ function Change({
         </Button>
         {problem && (
           <p id={`${id}-problem`} role="alert" className="mt-3 text-sm">
-            Pick a last day from {dayWords(from, today)} to{" "}
-            {dayWords(lastDay(plan), today)}.
+            {problem === "time"
+              ? NO_TIME
+              : `Pick a last day from ${dayWords(from, today)} to ${dayWords(lastDay(plan), today)}.`}
           </p>
         )}
       </div>

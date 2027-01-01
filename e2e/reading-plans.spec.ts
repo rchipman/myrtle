@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 
 /**
@@ -110,6 +111,45 @@ test.describe("accounts on", () => {
       await page.reload();
       await expect(panel(page)).toContainText("Today, day 1 of");
     });
+
+  test("into the reader's own calendar, only when asked", async ({ page }) => {
+    await page.clock.install({ time: new Date("2027-01-04T09:00:00") });
+    await page.goto("/journey#plan-nt");
+    const box = panel(page);
+    const remind = box.getByRole("switch", {
+      name: "Remind me in my calendar",
+    });
+    await expect(remind).toHaveAttribute("aria-checked", "false");
+    await remind.click();
+    await box.getByLabel("Each day at").fill("");
+    await box.getByRole("button", { name: "Start plan" }).click();
+    await expect(box.getByRole("alert")).toContainText("Pick a time");
+    await box.getByLabel("Each day at").fill("06:30");
+    const saved = page.waitForEvent("download");
+    await box.getByRole("button", { name: "Start plan" }).click();
+    const file = await saved;
+    expect(file.suggestedFilename()).toBe("myrtle-reading-plan.ics");
+    const ics = readFileSync(await file.path(), "utf8");
+    expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(30);
+    expect(ics).toMatch(/DTSTART;TZID=[^:]+:20270104T063000/);
+    await expect(box).toContainText("Today, day 1 of 30");
+
+    // changed, it is added again from Change plan; left off, nothing is saved
+    await box.getByRole("link", { name: "Change plan" }).click();
+    await box.getByLabel("Last day").fill("2027-01-20");
+    await remind.click();
+    const again = page.waitForEvent("download");
+    await box.getByRole("button", { name: "Save" }).click();
+    const next = readFileSync(await (await again).path(), "utf8");
+    expect(next.match(/BEGIN:VEVENT/g)).toHaveLength(17);
+    await box.getByRole("link", { name: "Change plan" }).click();
+    let downloads = 0;
+    page.on("download", () => downloads++);
+    await box.getByLabel("Last day").fill("2027-01-25");
+    await box.getByRole("button", { name: "Save" }).click();
+    await expect(box).toContainText("Today, day 1 of 22");
+    expect(downloads).toBe(0);
+  });
 
   test("a plan that can't load says so, and tries again", async ({ page }) => {
     await page.route("**/api/journey/plans", (r) => r.fulfill({ status: 503 }));
