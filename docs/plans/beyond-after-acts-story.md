@@ -278,7 +278,7 @@ She wanted a divorce. Her friends talked her round: give him time, he may change
 
 Then the husband went to Alexandria, and word came back that he was "conducting himself worse than ever". She sent him a bill of divorce and left. He went to court and accused her of being a Christian.
 
-She wrote to the emperor and asked for time to put her affairs in order before she answered the charge. She got it. So the husband turned on the man who had taught her the faith, a teacher named Ptolemæus. He had a friend, a centurion, arrest him and put one question: was he a Christian? Ptolemæus said yes. He was chained, punished for a long time in prison, and at last brought before the prefect Urbicus.
+She wrote to the emperor and asked for time to put her affairs in order before she answered the charge. She got it. So the husband turned on the man who had taught her the faith, a teacher named Ptolemæus. He had a friend, a centurion who had put Ptolemæus in prison, and he persuaded him to ask one question: was the man a Christian? Ptolemæus said yes. He was chained, punished for a long time in prison, and at last brought before the prefect Urbicus.
 
 Urbicus asked the same single question and ordered him led away to punishment. A man named Lucius spoke up in the court: "Why have you punished this man, not as an adulterer, nor fornicator, nor murderer, nor thief, nor robber, nor convicted of any crime at all, but who has only confessed that he is called by the name of Christian?"
 
@@ -348,7 +348,7 @@ In Rome, in the same years, a shipmaster named Marcion read those Scriptures ano
 
 As his opponents report him, Marcion decided there were two gods. One made this world and chose the Jews, and that god was evil. The other was the Father of Jesus. One modern scholar, Sebastian Moll, argues that Marcion took the Jewish Scriptures at their word: they told the truth about the wrong god. Moll also thinks he was defending the Jews, who had not chosen that god. He had chosen them.
 
-Marcion kept Luke's Gospel and ten letters of Paul, and cut from them what spoke well of the Jewish Scriptures. About 144 he and the church in Rome parted. Justin's church went on reading the prophets aloud on Sundays.
+Marcion used one Gospel and ten letters of Paul. His opponents said the Gospel was Luke's, and that he had cut both to fit his teaching. Moll agrees: out went whatever spoke well of the Jewish Scriptures. About 144 he and the church in Rome parted. Justin's church went on reading the prophets aloud on Sundays.
 
 ### "Where do you assemble?"
 
@@ -398,7 +398,7 @@ How much of this happened as told? The writer claims to have been there. But a v
 
 The account also says the Jews of Smyrna helped gather the wood, "as is their wont", meaning as they always did, and that they pressed for the body to be kept from the Christians. That is one Christian writer accusing a whole people, and we have found nothing to check it against.
 
-That Polycarp died a martyr we also have from Irenaeus, who had seen him. When this telling was written is argued over. It used to be dated to the middle of the second century, close to the event. Candida Moss argues that it "must date from the third century", and one reviewer found her case "persuasive".
+That Polycarp died a martyr we also have from Irenaeus, who had seen him. When this telling was written is argued over. It used to be dated to the middle of the second century, close to the event. Candida Moss, as her reviewers report her, argues that it was written in the third century, and one reviewer found her case "persuasive".
 
 > **A martyr's birthday.** _Practice taking shape._ The Christians of Smyrna were not given the body; a centurion had it burned. Afterwards they gathered the bones, "more valuable than precious stones", and laid them "in a suitable place". There they planned to meet and keep "the birth-day of his martyrdom", the day of his death counted as a birthday. The reason they give is practical. The day would honour those who had gone before and train "those that shall do so hereafter". They add a careful line, because the police captain's father had asked the magistrate to keep the body back, in case they should "begin to worship this man". Christ "we adore", they write, and the martyrs "we cherish".
 
