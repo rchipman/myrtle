@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to nine in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to ten in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to nine
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to ten
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters ten to twelve have backbone notes only.
+Chapters eleven and twelve have backbone notes only.
 
 ## How to read the notes
 
@@ -1017,6 +1017,61 @@ _Twenty-five gold pieces_
 - Cyprian's friends with houses to offer repeatedly urged his ...: 9.26
 - Valerian was captured in war by the Persian king ...: 9.27
 
+### Chapter 10: Forty quiet years
+
+_A letter a bishop could carry_
+
+- In this chapter one soldier, Marinus, is put to ...: 10.01, 10.08, 10.19
+- In 260 the emperor Valerian, who had ordered bishops ...: 10.01, 9.07, 9.27
+- It is short. Whoever has taken over the Christians' ...: 10.01
+- The letter says nothing about sacrifice. But it was ...: 10.01
+
+_The vine-branch_
+
+- How far a Christian was safe showed at Caesarea, ...: 10.08
+- Another soldier wanted the post. He told the court ...: 10.08
+- Outside, the bishop Theotecnus took him by the hand ...: 10.08
+- A senator called Astyrius was watching, a man in ...: 10.09
+
+_The bishop with a bodyguard_
+
+- The loudest fight of these years was among Christians. ...: 10.02
+- They wrote that Paul had been formerly destitute and ...: 10.02
+- They said he had stopped the psalms sung to ...: 10.02
+- Under the abuse lay a question about Jesus. Did ...: 10.02
+- Malchion, a priest who ran a school of rhetoric ...: 10.02
+- Paul would not give up the church building. He ...: 10.02, 10.23
+- When the emperor Aurelian won the east back, he ...: 10.02, 10.23
+- Eusebius adds that Aurelian was later talked into planning ...: 10.07
+
+_Christians at court_
+
+- In 284 the army made Diocletian emperor. His parents ...: 10.21, 10.12, 10.20
+- For most of his reign a Christian could rise ...: 10.10
+- Lactantius, a teacher of rhetoric at Nicomedia, gives a ...: 10.12, 11.01
+- Another Dorotheus was a priest at Antioch. He was ...: 10.11
+- A centurion pays for a floor. An object. Between ...: 10.13
+- The buildings grew. Eusebius says the old meeting places ...: 10.03, 10.12, 10.22
+- What a copied page cost. How the Bible travelled. ...: 10.14
+
+_Three hundred acres_
+
+- About 270, in a village in Egypt, a couple ...: 10.04, 10.15
+- Less than six months later Antony walked into church ...: 10.04
+- He gave the family land to the villagers. The ...: 10.04, 10.15
+- He was not the first. There was in the ...: 10.04, 10.15
+- Pictures, and a rule against them. Art. At Paneas, ...: 10.16, 10.06
+
+_Words like spears_
+
+- Eusebius does not pretend the quiet made Christians better. ...: 10.05
+- Outsiders were watching. The philosopher Porphyry, who lived in ...: 10.18, 10.17
+- The trouble came to soldiers first. This persecution began ...: 10.19
+- Lactantius tells what he believed set it off. Diocletian ...: 10.19
+- In the winter of 302 Galerius came to Nicomedia. ...: 10.12, 10.20
+- Still Diocletian would not agree. He sent to the ...: 10.20
+- They chose a day: 23 February 303, the feast ...: 10.20, 10.12, 11.01
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -1531,17 +1586,51 @@ _Twenty-five gold pieces_
 
 ### Chapter 10
 
-**10.01** (Historical consensus) After Valerian was captured, his son Gallienus "immediately restrained the persecution against us by public proclamations, and directed the bishops to perform in freedom their customary duties". Eusebius copies the letter. Source: `eusebius-he-7` (7.13).
+**10.01** (Historical consensus) After Valerian was captured, his son Gallienus "immediately restrained the persecution against us by public proclamations, and directed the bishops to perform in freedom their customary duties". Eusebius copies the letter, which he says he gives "in a translation from the Latin". It is addressed "to Dionysius, Pinnas, Demetrius, and the other bishops". It orders those holding the buildings to "depart from the places of religious worship", and says the bishops may use their copy of it "that no one may molest you". A second order, to other bishops, let them "take possession again of the so-called cemeteries". The letter says nothing about sacrifice and repeals no law, but it points back to an earlier order that Eusebius does not copy: "this which you are now enabled lawfully to do, has already for a long time been conceded by me". Eusebius gives it no date. Keith Hopkins dates Valerian's persecution 257 to 260, and the capture that ended it (9.27) is put in 260. Gibbon reckons the peace at "above forty years" and says of the old laws that they sank into disuse "without being formally repealed". Sources: `eusebius-he-7` (7.13); `gibbon-16`; `hopkins-1998`.
 
-**10.02** (Historical consensus) When the deposed bishop Paul of Samosata "refused to surrender the church building, the Emperor Aurelian was petitioned", and ruled that it should go "to those to whom the bishops of Italy and of the city of Rome should adjudge it". The bishops who deposed him charged him with acting like a state official, "preferring to be called ducenarius rather than bishop"; that is his opponents' account. Source: `eusebius-he-7` (7.30.8, 7.30.19).
+**10.02** (Historical consensus for the council and the ruling; the charges are his opponents' account) Paul of Samosata, bishop of Antioch, was removed by a council of bishops. Eusebius places the last council in the reign of Aurelian and quotes the bishops' own circular letter, addressed to the bishops of Rome and Alexandria and sent "to all the provinces". Its charges: that Paul, "although formerly destitute and poor", now "possesses abundant wealth"; that he acted like a state official, "preferring to be called ducenarius rather than bishop"; that he walked the market-places "attended by a bodyguard"; that he set up for himself "a tribunal and lofty throne"; that he rebuked those who did not applaud "and shake their handkerchiefs as in the theaters"; that he "stops the psalms to our Lord Jesus Christ, as being the modern productions of modern men" and "trains women to sing psalms to himself in the midst of the church on the great day of the passover". On doctrine the letter says "he is unwilling to acknowledge that the Son of God has come down from heaven" and quotes him as saying "Jesus Christ is from below". When he "refused to surrender the church building, the Emperor Aurelian was petitioned", and ruled that it should go "to those to whom the bishops of Italy and of the city of Rome should adjudge it". Eusebius: he was driven out "by the worldly power". Eusebius does not say who petitioned Aurelian. He copies parts of the letter, not the whole. Nothing written by Paul himself is among the texts saved for this story. Source: `eusebius-he-7` (7.29.1, 7.30.2, 7.30.7-11, 7.30.19).
 
 **10.03** (Historical consensus) Eusebius on the years before 303: "not being satisfied with the ancient buildings they erected from the foundation large churches in all the cities". Source: `eusebius-he-8` (8.1.5).
 
-**10.04** (Historical consensus, from a life written by an admirer) Antony, a young Egyptian landowner, "entered the church, and it happened the Gospel was being read, and he heard the Lord saying to the rich man", 'If you would be perfect, go and sell that you have and give to the poor; and come follow Me and you shall have treasure in heaven.' He "gave the possessions of his forefathers to the villagers — they were three hundred acres". He was not the first to live this way: "there were not yet so many monasteries in Egypt, and no monk at all knew of the distant desert", but there was "in the next village an old man who had lived the life of a hermit from his youth up". Source: `athanasius-antony` (Life of Antony 2-3).
+**10.04** (Historical consensus, from a life written by an admirer) Antony, a young Egyptian landowner, "entered the church, and it happened the Gospel was being read, and he heard the Lord saying to the rich man" the words of Matthew 19:21, which the Life gives as "If you would be perfect, go and sell that you have and give to the poor; and come follow Me and you shall have treasure in heaven." He gave his family's land to the villagers: "they were three hundred acres". He was not the first to live this way: "there were not yet so many monasteries in Egypt, and no monk at all knew of the distant desert", but there was "in the next village an old man who had lived the life of a hermit from his youth up". The Life is headed as the work of Athanasius, bishop of Alexandria. Source: `athanasius-antony` (Life of Antony 2-3).
 
-**10.05** (Historical consensus) Eusebius admits the long peace bred quarrels among church leaders, and says he will not describe them. Source: `eusebius-he-8` (8.1.7-8, 8.2.2).
+**10.05** (Historical consensus) Eusebius admits the long peace bred quarrels among church leaders, and says he will not describe them: "we fell into laxity and sloth, and envied and reviled each other", with "rulers assailing rulers with words like spears, and people forming parties against people". He has decided "to relate nothing concerning them except the things in which we can vindicate the Divine judgment". Source: `eusebius-he-8` (8.1.7-8, 8.2.2).
 
-**10.06** (Historical consensus; meaning debated) A council of Spanish bishops at Elvira ruled (canon 36): "placuit picturas in ecclesia esse non debere ne quod colitur et adoratur in parietibus depingatur", that is, there should be no pictures in a church, so that what is worshipped and adored is not painted on walls. The Catholic Encyclopedia lists rival explanations of why. The council's date is itself disputed; the proposals the article lists run from 300 to 324 ("Hardouin suggests 313, Mansi 309, and Hefele 305 or 306"). Source: `cathen-elvira`.
+**10.06** (Historical consensus; meaning debated) A council of Spanish bishops at Elvira ruled (canon 36): "placuit picturas in ecclesia esse non debere ne quod colitur et adoratur in parietibus depingatur", that is, there should be no pictures in a church, so that what is worshipped and adored is not painted on walls. The Catholic Encyclopedia lists rival explanations of why. The council "was attended by nineteen bishops". Its date is itself disputed; the proposals the article lists run from 300 to 324 ("Hardouin suggests 313, Mansi 309, and Hefele 305 or 306"). Source: `cathen-elvira`.
+
+**10.07** (Two writers, who differ on how far it got) Eusebius says Aurelian later "was moved by certain advisers to institute a persecution against us", and died when he was "in the very act of signing the decrees". Lactantius says he was killed "just as he began to give a loose to his rage", when his "bloody edicts had not yet reached the more distant provinces". Gibbon speaks only of "hostile intentions which are attributed to the emperor Aurelian". Eusebius then lists the emperors to Diocletian: Aurelian "a reign of six years", Probus, Carus and his sons. Sources: `eusebius-he-7` (7.30.20-22); `lactantius-deaths` (6); `gibbon-16`.
+
+**10.08** (Historical consensus; Eusebius is the only source) Marinus, a soldier at Caesarea in Palestine, "honored for his military deeds, and illustrious by virtue of family and wealth, was beheaded for his testimony to Christ". Eusebius dates it "when the peace of the churches had been everywhere restored". "The vine-branch is a certain mark of honor among the Romans, and those who obtain it become, they say, centurions." When Marinus was due for the post a rival told the court it was not legal, "as he was a Christian and did not sacrifice to the emperors". The judge, Achaeus, "gave him three hours for reflection". The bishop Theotecnus led him into the church, showed him the sword at his own side, "placed before him the Scripture of the divine Gospels, and told him to choose which of the two he wished". Marinus "took the divine Scripture", returned to the court and "finished his course by death". Eusebius calls Theotecnus "our contemporary". Source: `eusebius-he-7` (7.14, 7.15).
+
+**10.09** (Historical consensus; Eusebius is the only source) Astyrius, "a Roman of senatorial rank, and in favor with the emperors", was present, "took his body away on his shoulder", dressed it in "a splendid and costly garment" and buried it. Eusebius records no penalty for him or for the bishop. Source: `eusebius-he-7` (7.16).
+
+**10.10** (One admiring writer) Eusebius on Christians in government and the palace before 303: the rulers "committed to them the government of provinces" and "released them from anxiety in regard to sacrificing"; in the palaces they allowed "the members of their households, wives and children and servants, to speak openly before them for the Divine word and life". He names Dorotheus and Gorgonius among the palace servants. Source: `eusebius-he-8` (8.1.2-4).
+
+**10.11** (Historical consensus; Eusebius knew him) Dorotheus, a presbyter (elder, priest) of Antioch, "devoted himself to the Hebrew language, so that he read the Hebrew Scriptures with facility". "Besides this he was a eunuch, having been so from his very birth", and the emperor "honored him by placing him over the purple dye-works at Tyre". Eusebius: "We have heard him expound the Scriptures wisely in the Church." Eusebius does not name the emperor. This is a different man from the palace servant Dorotheus of 10.10. Source: `eusebius-he-7` (7.32.2-4).
+
+**10.12** (One hostile writer) Lactantius on Christians near the emperors. Galerius's mother "made sacrifices almost every day, and she feasted her servants on the meat offered to idols: but the Christians of her family would not partake of those entertainments; and while she feasted with the Gentiles, they continued in fasting and prayer". For this, he says, she "instigated her son, no less superstitious than herself, to destroy them". In 303 Diocletian "began by forcing his daughter Valeria and his wife Prisca to be polluted by sacrificing"; Lactantius does not say that either woman was a Christian. The church at Nicomedia stood "within view of the palace", and "there were many and large buildings that surrounded the church". Jerome says Lactantius taught rhetoric at Nicomedia (11.01). Source: `lactantius-deaths` (11, 12, 15).
+
+**10.13** (Debated: date and use) The Megiddo mosaic. Found in the grounds of Megiddo Prison in northern Israel; Israel Antiquities Authority archaeologists dug the site "between 2003 and 2005". "Measuring about 16 by 32 feet", it covered "the floor of a Christian worship hall", a wing of a building "used by Roman soldiers, namely the Sixth Ironclad Legion". Three of its inscriptions in the Museum of the Bible's English: "Gaianus, also called Porphyrius, centurion, our brother, has made the mosaic at his own expense as an act of generosity."; "The god-loving Akeptous has offered the table to God Jesus Christ as a memorial."; "Remember Primilla and Cyriaca and Dorothea, and lastly, Chreste." A fourth names the craftsman: "Brutius has carried out the work." That makes seven names, five of them women's. The museum page says "it is not certain that Gaianus was a Christian" and that "Nothing else is known of the women mentioned here". Date: the Biblical Archaeology Society page gives about 230, which is before this chapter's years; Laurie Brink in 2005 wrote of "a structure that may have served as a Christian church in the third or fourth century" and said the dating then rested on "epigraphical features, letterforms, and wording", and that the remains under the mosaic "will provide a more reliable date". Hers is an early range, not a rival date. The excavators' own report (Tepper and Di Segni, 2006) was not opened. Sources: `motb-megiddo`; `bas-megiddo`; `brink-2005`.
+
+**10.14** (Historical consensus for the edict; the comment is one hostile writer's) Diocletian's Edict on Maximum Prices, in Antony Kropff's English (2016): "Issued between November 20 and December 10 of the year 301 AD", it "gives maximum prices for more than 1.200 products". Among the wages: a farm labourer with maintenance, 25 denarii a day; a stonemason with maintenance, 50 a day; a parchment maker, 40 for a quaternion (a gathering of four sheets) a foot in size; a scribe, 25 for 100 lines of the best writing and 20 for 100 lines of second quality; a notary, 10 for 100 lines; an elementary teacher, 50 a month for each pupil. Lactantius on the edict: Diocletian "attempted by an ordinance to limit their prices. Then much blood was shed for the veriest trifles; men were afraid to expose anything to sale", until the ordinance "was from mere necessity abrogated". Kropff calls this account "hostile" and asks "can we trust Lactantius on the outcome of the edict?" The list gives top prices, not what was paid. Sources: `kropff-2016` (VII.1, VII.38-41, VII.66); `lactantius-deaths` (7).
+
+**10.15** (From a life written by an admirer; dates from a 1907 encyclopedia) More on Antony. His parents were Christians, and as a boy "he could not endure to learn letters". When they died "he was left alone with one little sister: his age was about eighteen or twenty". After selling what was left he kept back a little for his sister, then gave that away too, and committed his sister "to known and faithful virgins". He "worked, however, with his hands", having heard the line of 2 Thessalonians 3:10, and "part he spent on bread and part he gave to the needy". He listened so closely to the readings that "afterwards his memory served him for books". Later he shut himself in a deserted fort "for nearly twenty years". The Catholic Encyclopedia puts his birth "about the middle of the third century", which sets the day in church at about 270. Sources: `athanasius-antony` (Life of Antony 1-3, 14); `cathen-anthony`.
+
+**10.16** (Eusebius as eyewitness of the statue; what it showed is hearsay, as he says) At Paneas (Caesarea Philippi) Eusebius saw a bronze group: "a brazen image of a woman kneeling, with her hands stretched out", and facing it a man "clothed decently in a double cloak, and extending his hand toward the woman". It stood at the house of "the woman with an issue of blood", who, "they say", "came from this place". "They say that this statue is an image of Jesus. It has remained to our day, so that we ourselves also saw it". He adds that "the likenesses of his apostles Paul and Peter, and of Christ himself, are preserved in paintings", and puts it down to "a habit of the Gentiles". Source: `eusebius-he-7` (7.18).
+
+**10.17** (Historical consensus that Mani's movement reached the empire in these years; the wording is abuse) Eusebius on Mani: he calls him "the madman" and says he brought his teaching "from Persia to our part of the world", and that "the impious name of the Manicheans is still prevalent among many". Nothing by Mani or his followers was read. Source: `eusebius-he-7` (7.31).
+
+**10.18** (Historical consensus; the critic is heard only through a Christian who quotes him) Porphyry, the philosopher, "lived in Sicily in our own times and wrote books against us". Eusebius quotes him on Christian teachers who explain away hard passages of the Jewish Scriptures: "they boast that the plain words of Moses are enigmas, and regard them as oracles full of hidden mysteries". His example is Origen, "a man whom I met when I was young". Porphyry's books against the Christians were not read; only this extract. Source: `eusebius-he-6` (6.19.2-5).
+
+**10.19** (Two writers, both Christian, agree the army came first) Eusebius: "This persecution began with the brethren in the army." A commander he does not name ("whoever he was") sorted the troops and gave them "the choice either by obeying to receive the honor which belonged to them, or on the other hand to be deprived of it if they disobeyed the command". Of the soldiers "a great many" left the service, and "one and another of them occasionally received in exchange, for their pious constancy, not only the loss of position, but death". Lactantius gives a cause: while Diocletian sacrificed to read the future, "some attendants of his, who were Christians, stood by, and they put the immortal sign on their foreheads"; the soothsayers found no signs; their chief, Tages, said "There are profane persons here, who obstruct the rites"; Diocletian ordered "all who resided within the palace, to sacrifice, and, in case of their refusal, to be scourged", and wrote to the commanders that soldiers who refused be "dismissed the service". Lactantius adds that "at that season he did nothing more". Neither writer gives a year. Sources: `eusebius-he-8` (8.1.8, 8.4.2-4); `lactantius-deaths` (10).
+
+**10.20** (One hostile writer) Lactantius on the winter before the edict. Diocletian "went to winter in Bithynia; and presently Galerius Cæsar came there". "during the whole winter, Diocletian and Galerius held councils together, at which no one else assisted". Diocletian argued "that the Christians were wont with eagerness to meet death; and that it would be enough for him to exclude persons of that religion from the court and the army". "a few civil magistrates, and a few military commanders, were admitted to give their counsel"; some spoke "through personal ill-will towards the Christians", and others thought differently but fell in with Galerius. Diocletian still held out. He then sent "to inquire of Apollo at Miletus", and after the answer agreed, but wished the business "to be carried through without bloodshed", "whereas Galerius would have had all persons burnt alive who refused to sacrifice". The day chosen was "the festival of the god Terminus", picked "to terminate, as it were, the Christian religion". The Catholic Encyclopedia dates the council to 302. Lactantius was not in the room; he says himself that no one else was at the winter's talks. Sources: `lactantius-deaths` (10-12); `cathen-dioc`.
+
+**10.21** (Historical consensus; dates from a 1909 encyclopedia) Diocletian was "born of parents who had been slaves" in Dalmatia and became emperor in 284. He made Maximian his colleague (286) and gave "the inferior title of Cæsar to two generals, Galerius and Constantius"; the encyclopedia dates that to 292. Source: `cathen-dioc`.
+
+**10.22** (Speculative, and said to be so by its author) Keith Hopkins takes as a working figure "that in 300, 10 per cent of the population of the Roman empire, i.e. roughly 6 million people, were Christian". He borrows it from an older estimate and uses it as a benchmark to test, not as a finding. His figure for the year 200 is in 6.33. Source: `hopkins-1998`.
+
+**10.23** (One later writer's reading) Gibbon says the bishops, "without consulting the rights of the clergy or people, appointed a successor by their own authority", and calls it a "manifest irregularity". Paul of Samosata "had insinuated himself into the favour of Zenobia", the queen who then held the east, and so "maintained above four years the possession of the episcopal house and office", until "The victory of Aurelian changed the face of the East". He describes Aurelian judging the case "As a Pagan and as a soldier". Source: `gibbon-16`.
 
 ### Chapter 11
 
@@ -1921,6 +2010,15 @@ fetched beside it).
 - `huebner-2021`: Sabine R. Huebner, "The 'Plague of Cyprian': A revised view of the origin and spread of a 3rd-c. CE pandemic", Journal of Roman Archaeology 34 (2021), 151-174, Cambridge University Press, open access. Scholarly. Creative Commons BY 4.0.
 - `cyprian-ep-02`, `cyprian-ep-05`, `cyprian-ep-07`, `cyprian-ep-10`, `cyprian-ep-11`, `cyprian-ep-14`, `cyprian-ep-16`, `cyprian-ep-20`, `cyprian-ep-21`, `cyprian-ep-22`, `cyprian-ep-30`, `cyprian-ep-33`, `cyprian-ep-34`, `cyprian-ep-51`: Cyprian of Carthage, Letters, translated by Robert Ernest Wallis, Ante-Nicene Fathers 5 (Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/050602.htm> and the pages numbered likewise. Primary. Public domain. The numbers are this edition's; modern editions number the letters differently (this 14 is 20 there, this 51 is 55). Letter 30, <https://www.newadvent.org/fathers/050630.htm>, is the Roman clergy's letter to Cyprian that Cyprian says Novatian wrote (9.21). Letters 5, 7, 10, 11, 22, 33 and 34 were saved and not used.
 
+### Opened for chapter 10
+
+- `motb-megiddo`: Museum of the Bible, "The Inscriptions", from its pages for the exhibition of the Megiddo mosaic, <https://www.museumofthebible.org/the-inscriptions>. Scholarly (museum page, English of the inscriptions). No author or date shown on the saved page. Rights reserved.
+- `bas-megiddo`: Biblical Archaeology Society, "The Megiddo Mosaic", <https://www.biblicalarchaeology.org/exhibits-events/the-megiddo-mosaic/>. Scholarly (society news page). Rights reserved.
+- `brink-2005`: Laurie Brink, "Discoveries at Megiddo Prison", Sightings, Martin Marty Center, University of Chicago Divinity School, 15 December 2005, <https://divinity.uchicago.edu/sightings/articles/discoveries-megiddo-prison-laurie-brink>. Scholarly. Rights reserved.
+- `kropff-2016`: Antony Kropff, "An English translation of the Edict on Maximum Prices, also known as the Price Edict of Diocletian", version 2.1, published at Academia.edu 27 April 2016; read in the copy at <https://mail.classics.domains.skidmore.edu/lit-campus-only/primary/translations/Diocletian%20Price%20Edict%20Kropoff%202016.pdf>. Primary (translation). No licence is stated on the pages; treated as rights reserved.
+- `cathen-anthony`: E. C. Butler, "St. Anthony", The Catholic Encyclopedia, vol. 1 (New York: Robert Appleton, 1907), New Advent, <https://www.newadvent.org/cathen/01553d.htm>. Scholarly (old). Public domain.
+- Already saved and first used in this chapter: `gibbon-16` for Paul of Samosata; `eusebius-he-6` for Porphyry.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -2094,3 +2192,17 @@ fetched beside it).
 - What Valerian's adviser Macrianus did: Dionysius alone says it, with charges of child sacrifice the chapter leaves out as a hostile claim with no second witness.
 - Whether the women Celerinus calls sisters were his sisters by blood or fellow Christians.
 - The quarrel between Cyprian and Stephen of Rome over rebaptism (255 to 256) is left out for room.
+
+### Chapter 10, still open
+
+- The date of the Megiddo mosaic and whether the hall was a church in the later sense (10.13). If about 230 is right it is older than these years, and the chapter says so. The excavators' report was not opened.
+- When Gallienus wrote (10.01). Eusebius gives no date; the year of Valerian's capture is the only anchor used.
+- The date of the council that removed Paul of Samosata. Eusebius puts the last council under Aurelian; Gibbon's margin has 260 for Paul and says he held on above four years. The story says only "around 270". No modern study of Paul was opened, and nothing of his own survives in what was read, so his teaching is given only as his judges reported it.
+- Whether Prisca and Valeria were Christians (10.12). Lactantius does not say.
+- Whether Aurelian planned a persecution (10.07): Eusebius and Lactantius both say so, each with a moral attached, and differ on whether the orders went out.
+- The year of the purge of the army and of the failed sacrifice (10.19). Neither writer dates them.
+- What was said between Diocletian and Galerius (10.20). Lactantius reports a meeting he says nobody else attended, and he is hostile to both men.
+- The date of the council of Elvira and the reason for its canon on pictures (10.06).
+- Hopkins's six million (10.22) is a benchmark he declines to vouch for.
+- The date the Caesars were appointed: the encyclopedia says 292; 293 is the year usually given now, but no modern source for it was opened. The story says "in the early 290s".
+- Only three writers carry most of this chapter, and two of them (Eusebius, Lactantius) are partisans. Modern sources opened for it: Brink 2005, the Museum of the Bible and Biblical Archaeology Society pages, Kropff 2016, Hopkins 1998.

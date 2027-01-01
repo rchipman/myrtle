@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to nine of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the emperor Valerian and the death of Cyprian; not settled.
+summary: Draft of chapters one to ten of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the emperor Diocletian on the eve of his edicts; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first nine of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first ten of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -791,3 +791,87 @@ The bishop of Rome, Xistus, was killed in a cemetery on 6 August "and with him f
 Cyprian's friends with houses to offer "repeatedly urged his withdrawal". This time he stayed. He was arrested at his own gardens, tried on the morning of 14 September, and beheaded that day. Some who favoured him climbed trees to keep him in sight. He had ordered that the executioner be paid: "twenty-five gold pieces". By the Catholic Encyclopedia's account he was the first bishop of Carthage to die for the faith.
 
 Valerian was captured in war by the Persian king Shapur, the king who had taken Dura. His son Gallienus wrote to Dionysius and other bishops telling them they could go back to their work, and gave the cemeteries back. Eusebius copied the letter. After it came about forty years in which the churches were mostly left alone.
+
+## Forty quiet years
+
+### A letter a bishop could carry
+
+_In this chapter one soldier, Marinus, is put to death for being a Christian, and other soldiers lose their posts and a few their lives. It is told because it shows how much, and how little, an emperor's letter protected._
+
+In 260 the emperor Valerian, who had ordered bishops killed, was taken prisoner by the Persians. His son Gallienus now ruled. Later he wrote a letter. Eusebius copied it into his history of the church, turned from Latin into Greek. It is addressed "to Dionysius, Pinnas, Demetrius, and the other bishops".
+
+It is short. Whoever has taken over the Christians' buildings is to "depart from the places of religious worship". A bishop may keep his copy and show it, "that no one may molest you". A second order, to other bishops, gave back the burial grounds, "the so-called cemeteries".
+
+The letter says nothing about sacrifice. But it was not the first word. Eusebius says Gallienus had already stopped the persecution "by public proclamations", and the emperor himself says he had granted all this "for a long time". Those proclamations are not copied out, so nobody can read here what they promised. The quiet they began lasted about forty years.
+
+### The vine-branch
+
+How far a Christian was safe showed at Caesarea, on the coast of Palestine. A soldier there named Marinus, rich and well born, was next in line to be made a centurion. The badge of that rank was a stick cut from a vine. Eusebius sets the story "when the peace of the churches had been everywhere restored".
+
+Another soldier wanted the post. He told the court that Marinus could not lawfully hold it, "as he was a Christian and did not sacrifice to the emperors". The judge, Achaeus, asked Marinus what he was. Marinus said he was a Christian. The judge "gave him three hours for reflection".
+
+Outside, the bishop Theotecnus took him by the hand and led him into the church. He lifted the soldier's cloak to show the sword at his side. Then he set a book of the Gospels in front of him "and told him to choose which of the two he wished". Marinus put out his right hand and took the book. When the three hours were up he went back, gave the same answer, and was beheaded.
+
+A senator called Astyrius was watching, a man "in favor with the emperors". He lifted the body onto his own shoulder, wrapped it in "a splendid and costly garment" and buried it. Eusebius records no penalty for the senator, or for the bishop who had walked a soldier into a church in the middle of his trial.
+
+### The bishop with a bodyguard
+
+The loudest fight of these years was among Christians. Around 270 a council of bishops met at Antioch in Syria and removed the city's bishop, Paul of Samosata. What Eusebius preserves is the winners' letter, sent "to all the provinces". In the parts he copies, only one line is given as Paul's own.
+
+They wrote that Paul had been "formerly destitute and poor" and had grown rich in office. He liked the title of a well-paid state official, "ducenarius rather than bishop". He walked the market "attended by a bodyguard". In church he had built himself "a tribunal and lofty throne", and he scolded people who did not clap "and shake their handkerchiefs as in the theaters".
+
+They said he had stopped the psalms sung to Christ, calling them "the modern productions of modern men", and at Easter had a choir of women sing in his own praise.
+
+Under the abuse lay a question about Jesus. Did he begin as a man, or did he come down from God? The one line they quote from Paul is "Jesus Christ is from below". They held that the Son of God "has come down from heaven", and they said Paul would not say so.
+
+Malchion, a priest who ran a school of rhetoric in the city, argued it through with him while shorthand writers took down both sides. Eusebius says that record still existed in his day. It was not found for this story.
+
+Paul would not give up the church building. He had some ground to stand on. Edward Gibbon, writing in the 1700s, pointed out that the council had named a new bishop without asking the city's clergy or people. He thought Paul held on "above four years" with the favour of Zenobia, the queen who then controlled the east.
+
+When the emperor Aurelian won the east back, he was asked to settle it. Aurelian worshipped the old gods. He ruled that the building belonged "to those to whom the bishops of Italy and of the city of Rome should adjudge it". Paul was put out, in Eusebius's words, "by the worldly power".
+
+Eusebius adds that Aurelian was later talked into planning a persecution, and died in the act of signing it. Lactantius tells it too, but says the orders had already gone out and had not reached the distant provinces.
+
+### Christians at court
+
+In 284 the army made Diocletian emperor. His parents had been slaves. He shared his power with a colleague, Maximian, and in the early 290s added two junior emperors called Caesars, Galerius and Constantius. He kept a palace at Nicomedia in Bithynia, in what is now north-west Turkey.
+
+For most of his reign a Christian could rise there. Eusebius says Christians were made governors of provinces and excused "from anxiety in regard to sacrificing". In the palaces, he says, the emperors let "the members of their households, wives and children and servants" speak openly about their faith. He names two trusted palace servants, Dorotheus and Gorgonius.
+
+Lactantius, a teacher of rhetoric at Nicomedia, gives a view from the kitchen of Galerius's mother. She sacrificed almost daily and fed her servants on the meat. The Christians in her household would not eat it. While she feasted, he says, "they continued in fasting and prayer", and she hated them for it. He also says Diocletian's wife Prisca and daughter Valeria were later forced to sacrifice. He does not say whether they were Christians.
+
+Another Dorotheus was a priest at Antioch. He was a eunuch from birth, and he had studied Hebrew until "he read the Hebrew Scriptures with facility". The emperor put him in charge of "the purple dye-works at Tyre". Eusebius had sat and listened to him preach.
+
+> **A centurion pays for a floor.** _An object._ Between 2003 and 2005, archaeologists digging inside Megiddo Prison in northern Israel uncovered a mosaic floor, about 16 by 32 feet, in a building used by soldiers of the Sixth Legion. One panel reads: "Gaianus, also called Porphyrius, centurion, our brother, has made the mosaic at his own expense as an act of generosity." Another: "The god-loving Akeptous has offered the table to God Jesus Christ as a memorial." A third says: "Remember Primilla and Cyriaca and Dorothea, and lastly, Chreste." Of seven people named on the floor, five are women. The floor belonged to a Christian worship hall. The date now given is about 230, before the quiet years. Soon after the find the scholar Laurie Brink could say only third or fourth century, and expected what lay under the floor to settle it. The Museum of the Bible adds that "it is not certain that Gaianus was a Christian".
+
+The buildings grew. Eusebius says the old meeting places were no longer enough, so Christians put up "large churches in all the cities". At Nicomedia the church stood on a rise "within view of the palace", with large buildings all round it. The historian Keith Hopkins works from a guess that one in ten people in the empire was Christian by 300, "roughly 6 million people", and says plainly that he does not vouch for it.
+
+> **What a copied page cost.** _How the Bible travelled._ Late in 301 Diocletian fixed top prices for more than 1,200 goods and jobs. In Antony Kropff's English version of the list, a scribe may charge 25 denarii for a hundred lines of his best writing and 20 for second quality. A parchment maker gets 40 for one gathering of four sheets. A farm hand earns 25 a day with his food, a stonemason 50. So a hundred lines of the best copying could cost a labourer's pay for a day. Lactantius, who hated Diocletian, says the price law failed: "much blood was shed for the veriest trifles", sellers hid their goods, and it was dropped.
+
+### Three hundred acres
+
+About 270, in a village in Egypt, a couple died and left their son a farm and "one little sister". They were Christians and well off. The son, Antony, was "about eighteen or twenty". As a boy "he could not endure to learn letters". His story comes from a Life written by Athanasius, bishop of Alexandria, who admired him.
+
+Less than six months later Antony walked into church while the Gospel was being read aloud. He heard Jesus's words to a rich man, which the Life gives like this: "If you would be perfect, go and sell that you have and give to the poor; and come follow Me and you shall have treasure in heaven." (Matthew 19:21). He took the line as meant for him.
+
+He gave the family land to the villagers. The Life counts it: "three hundred acres". He sold everything that could be moved and gave the money away, keeping a little for his sister. Then he gave that away too, and placed her with "known and faithful virgins", a household of unmarried Christian women that was already there to take her.
+
+He was not the first. There was "in the next village an old man who had lived the life of a hermit from his youth up", and Antony copied him. He lived at the edge of his village and worked with his hands, for bread and for the needy. He had never learned his letters, so he listened. In time, the Life says, "his memory served him for books". Later he shut himself in an empty fort for nearly twenty years, and others came out to live near him.
+
+> **Pictures, and a rule against them.** _Art._ At Paneas, near the springs of the Jordan, Eusebius saw a bronze statue of a man in a cloak holding out his hand to a kneeling woman. Local people said she was the woman in the Gospels whose bleeding Jesus healed, and that she came from there. "They say that this statue is an image of Jesus", he wrote, and he knew of painted portraits of Peter, Paul "and of Christ himself". He put them down to an old habit of the Gentiles. In Spain, nineteen bishops meeting at Elvira ruled the other way. There were to be no pictures in a church. What people worship, they said, should not be painted on walls. The date of that council is argued over, anywhere from 300 to 324, and so is the reason for the rule.
+
+### Words like spears
+
+Eusebius does not pretend the quiet made Christians better. He writes that "we fell into laxity and sloth", with "rulers assailing rulers with words like spears, and people forming parties against people". Then he says he will leave the details out.
+
+Outsiders were watching. The philosopher Porphyry, who "lived in Sicily in our own times and wrote books against us", said Christian teachers dodged the hard parts of the Jewish Scriptures: "they boast that the plain words of Moses are enigmas". He blamed Origen, whom he had met when he was young. In this story those books are heard only where Christians quote them. From Persia came the followers of a new teacher, Mani. Eusebius calls him a madman, and admits his followers were still many.
+
+The trouble came to soldiers first. "This persecution began with the brethren in the army", Eusebius says. A commander he does not name sorted the troops and gave each man a choice: obey and keep his rank, or lose it. He says "a great many" left the army. A few were put to death.
+
+Lactantius tells what he believed set it off. Diocletian was having animals killed so that priests could read the future in their livers. Some Christian attendants standing by "put the immortal sign on their foreheads", the sign of the cross. The priests found nothing to read. Their chief, Tages, said: "There are profane persons here, who obstruct the rites". Diocletian ordered everyone in the palace to sacrifice or be whipped, and soldiers who refused to be dismissed. There, Lactantius says, he stopped, "at that season".
+
+In the winter of 302 Galerius came to Nicomedia. Lactantius, who loathed him, says the two emperors talked alone for months. By his account Galerius's mother had pressed him to it, and Diocletian held out: it would be enough "to exclude persons of that religion from the court and the army". A few magistrates and commanders were called in. Some hated the Christians, and the rest went along with Galerius.
+
+Still Diocletian would not agree. He sent to the oracle of Apollo at Miletus, and the answer went against the Christians. Then he gave way. Galerius wanted death for anyone who refused to sacrifice; Diocletian asked that it be done "without bloodshed".
+
+They chose a day: 23 February 303, the feast of Terminus, the god of boundaries. Lactantius thought the name was the point, "to terminate, as it were, the Christian religion". The church on the rise could be seen from the palace.
