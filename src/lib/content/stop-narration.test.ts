@@ -599,7 +599,8 @@ describe("a narrated stop breathes (path-narration-pauses)", () => {
     }
     expect(paths).toBe(18);
     expect(readings).toBeGreaterThan(100);
-  });
+    // Reads every path: past 30 s in the push check on a busy Mac.
+  }, 120_000);
 
   it("stops after the Reflect question where the reflect stop is voiced, and waits for Play", () => {
     const { reflect, stamp } = stopScript({

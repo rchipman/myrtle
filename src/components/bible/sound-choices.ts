@@ -40,12 +40,13 @@ export function useSoundChoices(wanted: boolean, again?: unknown) {
       (c) => {
         if (!here) return;
         setCat(c);
-        setFailed(false);
       },
       () => here && setFailed(true),
     );
     return () => {
       here = false;
+      // the next try starts as loading, not as failed
+      setFailed(false);
     };
   }, [wanted, again]);
 

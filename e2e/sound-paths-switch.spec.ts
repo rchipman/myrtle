@@ -328,7 +328,13 @@ test("None under Pause all starts nothing, and a list that failed comes on reope
     localStorage.setItem("myrtle:sound-paths", "off"),
   );
   let down = true;
-  await page.route("**/api/sounds", (r) => (down ? r.abort() : r.continue()));
+  let answer = () => {};
+  const slow = new Promise<void>((done) => (answer = done));
+  await page.route("**/api/sounds", async (r) => {
+    if (down) return r.abort();
+    await slow;
+    await r.continue();
+  });
   await page.goto("/path/in-the-beginning");
   await page.locator('button[popovertarget="stop-sound"]').click();
   const menu = page.locator("#stop-sound");
@@ -341,6 +347,11 @@ test("None under Pause all starts nothing, and a list that failed comes on reope
   await expect(list).toBeHidden();
   down = false;
   await music.click();
+  // a slow second try reads as loading, not as failed
+  await expect(list).toBeVisible();
+  await expect(list.getByText("The rest didn't load")).toBeHidden();
+  await expect(list.getByRole("radio")).toHaveCount(1);
+  answer();
   await list.getByText("Grief", { exact: true }).click();
   await page.keyboard.press("Escape");
   await menu.getByRole("button", { name: /^Sound of the scene: / }).click();
