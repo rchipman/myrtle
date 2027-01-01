@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to eight of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the house church at Dura; not settled.
+summary: Draft of chapters one to nine of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the emperor Valerian and the death of Cyprian; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first eight of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first nine of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -707,3 +707,87 @@ In 256 a Persian army under King Shapur besieged Dura. To thicken the town wall 
 The sand kept the paint. The synagogue's pictures had been "completed only some five years before the city fell". In January 1932 Hopkins, Henry Pearson and "their Armenian foreman, Abdul Messiah", brushed the earth off the room with the basin and read the name of Siseos. When the season's finds were divided, Syria kept most of them. The Yale team "negotiated to keep all the frescoes from the Christian building", and the painted plaster went to America. The synagogue's walls went to the museum in Damascus.
 
 If White's dates are right, the church at Dura was used for about fifteen years. During those years, in the summer of 250, villagers in Egypt were handing in signed slips of papyrus. Each said its owner had sacrificed to the gods "in accordance with the edict" of a new emperor, Decius.
+
+## A certificate for everyone
+
+### A scar on his right eyebrow
+
+_This chapter tells of people killed by crowds and by judges, three bishops among them, of a boy tortured and prisoners starved, and of a sickness that went from house to house._
+
+On 26 June 250, in an Egyptian village called Alexander's Island, a man of seventy-two handed in a sheet of papyrus. It was addressed to the officials in charge of sacrifices. It came "From Aurelius Diogenes, the son of Satabus", and it gave one mark to know him by: "scar on his right eyebrow".
+
+Then his statement: "I have always sacrificed regularly to the gods, and now, in your presence, in accordance with the edict, I have done sacrifice, and poured the drink offering, and tasted of the sacrifices, and I request you to certify the same." Below it is the reply, "I certify that I saw him sacrificing". The signature is rubbed out.
+
+Five days earlier, in the village of Theadelphia, a woman had done the same with her daughter. Their sheet is "from Aurelia Bellias, daughter of Peteres, and her daughter Capinis." Two men signed it: "We, Aurelius Serenus and Aurelius Hermas, saw you sacrificing." The same two had signed on 17 June for a man named Aurelius Sakis and his children, Aion and Heras.
+
+More than forty of these sheets have come out of Egypt's dry ground. Nearly all are dated June 250. None names a god, and none names a religion. They were written to obey an order by the emperor Decius, who had taken power in 249, and they are the actual sheets, not later copies. The order's own text is lost.
+
+So was it aimed at Christians? Church writers were sure it was. Eusebius says it was out of "hatred of Philip", the emperor before him, that Decius "commenced a persecution of the churches".
+
+A scholar of papyri, Jennifer Cromwell, says the order was for everybody in the empire, as "proof of loyalty to Decius", and that it was also the first law to persecute Christians, since anyone who refused was punished. Did everybody need a certificate, or only people accused of being Christians? She leaves that open: "We don't have enough information to answer this particular question." Nothing says whether Diogenes or Bellias had ever been near a church.
+
+### When the names were called
+
+For a Christian the order meant doing a thing the church forbade. The fullest account comes from Dionysius, bishop of Alexandria, in letters Eusebius copied. Trouble there, he says, "did not begin with the royal decree, but preceded it an entire year". A mob had looted Christian homes, and four people he names died at its hands or under its threats: Metras, Quinta, Apollonia and Serapion.
+
+Then the order came. "All truly were affrighted." People were summoned by name. Dionysius does not spare his own side: "many of the more eminent in their fear came forward immediately"; officials went because their jobs required it; friends talked others into it. Some "were pale and trembled", and the watching crowd jeered. Some walked up "declaring boldly that they had never been Christians". Some held out in prison for days, then gave in before trial.
+
+Others refused, and he names them as well. Julian had gout so badly that two men had to carry him in. "One of these immediately denied"; Julian and the other carrier, Cronion, were put to death. A soldier named Besas told the crowd to stop insulting them, and "was beheaded". Among four women killed was "Dionysia, the mother of many children".
+
+Dioscorus was "a boy about fifteen years old". The judge tried kind words, then torture, then let him go, "saying that on account of his youth he would give him time for repentance".
+
+Many ran. Chaeremon, an old bishop, "fled with his wife to the Arabian mountain and did not return". Others were caught by raiders and sold; some "were ransomed with difficulty and at a large price". Dionysius ran too, and another bishop, Germanus, later attacked him for it. His defence: a soldier was sent to find him, "and I remained at home four days awaiting his arrival." Only then did he leave, and he says it was because "God commanded me to depart".
+
+> **The wedding guests.** _A thing of the time._ Dionysius tells the rest against himself. Soldiers caught him "about sunset" and held him in a village house. A friend, Timothy, had escaped, and told a man he met on the road. That man was on his way to a wedding feast, and he told the guests. They ran to the house shouting, and the guards fled. Dionysius, in bed in his linen shirt, thought "that they were robbers" and offered them his clothes. When he understood, he begged them to leave him. They carried him out by the hands and feet and set him "on an ass without a saddle". Whether the guests were Christians he does not say.
+
+### The bishop who left
+
+At Carthage in North Africa the bishop was Cyprian, a convert chosen bishop "while still a neophyte", new in the faith. He describes what his people did, in a sermon called On the Lapsed, meaning the fallen: "They ran to the market-place of their own accord". So many came that the officials sent some away "when evening was coming on". Parents carried small children up with them. He blamed the long peace before it, which had made Christians greedy, he said: "Not a few bishops" had gone hunting for profit.
+
+There was a third way. A Christian could pay an official for a certificate without sacrificing at all. Cyprian gives such a man's defence: he told the magistrate "that I am a Christian, that I am not allowed to sacrifice", "and that I pay a price for this purpose". No source gives the price. At first Cyprian called this serving two masters. Later he judged such a person "deceived, not so much by guilt as by error".
+
+Cyprian himself was not in Carthage. The crowd, his deacon Pontius says, had called for him to be thrown "for the lions". His own account: "the people with violent clamour repeatedly demanded me", and he "withdrew for a while" so that his presence would not make things worse. His property was seized. From hiding he ran the church by letter.
+
+Not everyone accepted that. At Rome the bishop, Fabian, had been killed, and the Roman clergy wrote to the clergy of Carthage. They had heard that Cyprian "has for a certain reason withdrawn", and the letter says he "acted quite rightly, because he is a person of eminence". Then it quotes Jesus on the hired hand who "sees the wolf coming, and leaves the sheep, and flees" (John 10:12, in their wording). It adds: "We are unwilling, therefore, beloved brethren, that you should be found hirelings".
+
+Cyprian sent Rome copies of thirteen of his letters to show he had kept working.
+
+### Notes from the prison
+
+Those jailed for refusing were called confessors, and the fallen began coming to them for help. A written word from someone about to die for the faith, people believed, could win a sinner back. At Rome a Christian named Celerinus wrote to a prisoner in Carthage, Lucian, for two women, Numeria and Candida. One had sacrificed. The other "gave gifts for herself that she might not sacrifice". Since then, he says, the two had cared for sixty-five refugees.
+
+Lucian wrote back from a cell where prisoners were being starved. A dying fellow prisoner, Paulus, had told him: "If any one, after my being called away, shall ask for peace from you, grant it in my name." One of Lucian's notes to Cyprian survives whole. In the name of "All the confessors" it grants peace to everyone who had fallen, so long as Cyprian found their conduct since then "satisfactory". Cyprian still complained that "thousands of certificates were daily given", with no one checking who received them.
+
+When the danger eased in 251, the bishops of Africa met. No one who had fallen would be shut out for good, and no one would be let straight back in. Each case would be heard. Those who bought papers were treated more gently than those who sacrificed. The dying were taken back. Cyprian admitted he had shifted: "I submitted to the necessity of the times".
+
+Dionysius ruled the same way for the dying at Alexandria. Another Serapion there, an old man, had sacrificed and been turned away ever since. On his last night he sent his grandson for a presbyter. The presbyter was ill, and "gave the boy a small portion of the eucharist" to carry back.
+
+At Rome a presbyter named Novatian would not have it. For him the fallen could not be restored by the church at all. So Rome had two bishops: Cornelius, and Novatian, who had himself made bishop against him. His followers called themselves the pure. Sixty bishops met and ruled that the fallen should be treated "with the medicines of repentance".
+
+Yet earlier, while Rome had no bishop, Novatian himself had written the Roman clergy's letter on the question. It said the dying who repented should be given "cautious and careful help", and the rest should wait. What he taught after the split we have here from his opponents.
+
+> **How big was the church at Rome?** _How the faith spread._ In a letter against Novatian, Cornelius lists who the Roman church paid or fed about 251: "forty-six presbyters, seven deacons, seven sub-deacons, forty-two acolyths, fifty-two exorcists, readers, and janitors, and over fifteen hundred widows and persons in distress". Presbyters were elders; acolytes were assistants; janitors kept the doors. In 1776 the historian Edward Gibbon reasoned from it to the whole flock: "we may venture to estimate the Christians of Rome at about fifty thousand". That is a guess built on one list, and he says so himself with the word venture.
+
+### The sickness
+
+A disease then spread through the empire. At Carthage, Pontius says, it "invaded every house in succession". People, he says, put their own friends out of doors. Cyprian preached on it, and he did not hide that Christians were dying like everyone else: "It disturbs some that this mortality is common to us with others".
+
+He called his people together and told them to nurse those outside the church as well as their own. Pontius records that it was done "to all men, not to those only who are of the household of faith." Those with no money gave their labour.
+
+At Alexandria Dionysius wrote that Christians "visited the sick fearlessly", and that "many who cared for the sick and gave strength to others died themselves". Of his pagan neighbours he says, "They deserted those who began to be sick". That is one bishop's word about the other side.
+
+> **Cyprian's name on a sickness.** _A thing of the time._ Because Cyprian's sermon lists the signs of the illness, modern writers call it the Plague of Cyprian. When it came is argued over. Kyle Harper argued in 2015, as the historian Sabine Huebner reports him, that it reached Egypt in the winter of 248 to 249, before Decius's order, and helped bring the order about. In 2021 Huebner reread the same evidence and argued that "the disease reached the Roman Empire only after the death of Decius and cannot be connected with the latter's edict". She brings it in across the Danube with invading armies. The sermon is usually dated to 253.
+
+### Twenty-five gold pieces
+
+Decius died in battle in 251. Six years later the emperor Valerian, who by Dionysius's account had begun as a friend to Christians, turned on their leaders.
+
+Dionysius told the prefect of Egypt that Christians prayed for the emperors, that their rule "may remain unshaken". The prefect asked why, then, he could not worship his god "together with those who are gods by nature." The court record has his answer: "We worship no other." In his own telling he also said, "We must obey God rather than men." (Acts 5:29, as he quotes it). He was sent to a village near the desert. Christians were forbidden to meet or "to enter into the so called cemeteries".
+
+Cyprian was sent away too, on 30 August 257, to a town called Curubis. In 258 came a harsher order. Cyprian sent men to Rome to learn its terms. Clergy were to be punished at once. Senators and knights would lose their rank and property, and if they still held out, their lives. Ladies of rank would lose their property and be banished. Christians in the emperor's own household would be sent in chains to his estates.
+
+The bishop of Rome, Xistus, was killed in a cemetery on 6 August "and with him four deacons."
+
+Cyprian's friends with houses to offer "repeatedly urged his withdrawal". This time he stayed. He was arrested at his own gardens, tried on the morning of 14 September, and beheaded that day. Some who favoured him climbed trees to keep him in sight. He had ordered that the executioner be paid: "twenty-five gold pieces". By the Catholic Encyclopedia's account he was the first bishop of Carthage to die for the faith.
+
+Valerian was captured in war by the Persian king Shapur, the king who had taken Dura. His son Gallienus wrote to Dionysius and other bishops telling them they could go back to their work, and gave the cemeteries back. Eusebius copied the letter. After it came about forty years in which the churches were mostly left alone.

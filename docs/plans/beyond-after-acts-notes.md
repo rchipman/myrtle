@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to eight in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to nine in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to eight
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to nine
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters nine to twelve have backbone notes only.
+Chapters ten to twelve have backbone notes only.
 
 ## How to read the notes
 
@@ -962,6 +962,61 @@ _Sand in the roofs_
 - The sand kept the paint. The synagogue's pictures had ...: 8.14, 8.24
 - If White's dates are right, the church at Dura ...: 8.05, 8.26
 
+### Chapter 9: A certificate for everyone
+
+_A scar on his right eyebrow_
+
+- This chapter tells of people killed by crowds and ...: 9.11, 9.13, 9.19, 9.22, 9.25, 9.26, 9.28
+- On 26 June 250, in an Egyptian village called ...: 9.01
+- Then his statement: I have always sacrificed regularly to ...: 9.01
+- Five days earlier, in the village of Theadelphia, a ...: 9.08, 9.09
+- More than forty of these sheets have come out ...: 9.09, 9.10
+- So was it aimed at Christians? Church writers were ...: 9.10
+- A scholar of papyri, Jennifer Cromwell, says the order ...: 9.10
+
+_When the names were called_
+
+- For a Christian the order meant doing a thing ...: 9.02, 9.11
+- Then the order came. All truly were affrighted. People ...: 9.02, 9.12
+- Others refused, and he names them as well. Julian ...: 9.13
+- Dioscorus was a boy about fifteen years old. The ...: 9.13
+- Many ran. Chaeremon, an old bishop, fled with his ...: 9.14, 9.15
+- The wedding guests. A thing of the time. Dionysius ...: 9.15
+
+_The bishop who left_
+
+- At Carthage in North Africa the bishop was Cyprian, ...: 9.03, 9.16
+- There was a third way. A Christian could pay ...: 9.03, 9.18
+- Cyprian himself was not in Carthage. The crowd, his ...: 9.16
+- Not everyone accepted that. At Rome the bishop, Fabian, ...: 9.17
+- Cyprian sent Rome copies of thirteen of his letters ...: 9.16, 9.17
+
+_Notes from the prison_
+
+- Those jailed for refusing were called confessors, and the ...: 9.18, 9.19
+- Lucian wrote back from a cell where prisoners were ...: 9.19
+- When the danger eased in 251, the bishops of ...: 9.20
+- Dionysius ruled the same way for the dying at ...: 9.28
+- At Rome a presbyter named Novatian would not have ...: 9.04
+- Yet earlier, while Rome had no bishop, Novatian himself ...: 9.21
+- How big was the church at Rome? How the ...: 9.05
+
+_The sickness_
+
+- A disease then spread through the empire. At Carthage, ...: 9.22
+- He called his people together and told them to ...: 9.22
+- At Alexandria Dionysius wrote that Christians visited the sick ...: 9.06
+- Cyprian's name on a sickness. A thing of the ...: 9.23
+
+_Twenty-five gold pieces_
+
+- Decius died in battle in 251. Six years later ...: 9.24, 9.27
+- Dionysius told the prefect of Egypt that Christians prayed ...: 9.24
+- Cyprian was sent away too, on 30 August 257, ...: 9.07, 9.26
+- The bishop of Rome, Xistus, was killed in a ...: 9.25
+- Cyprian's friends with houses to offer repeatedly urged his ...: 9.26
+- Valerian was captured in war by the Persian king ...: 9.27
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -1418,19 +1473,61 @@ _Sand in the roofs_
 
 ### Chapter 9
 
-**9.01** (Historical consensus) A certificate of sacrifice on papyrus: "To the Commissioners of Sacrifice of the Village of Alexander's Island: From Aurelius Diogenes, the son of Satabus", "aged 72 years: ---scar on his right eyebrow. I have always sacrificed regularly to the gods, and now, in your presence, in accordance with the edict, I have done sacrifice, and poured the drink offering, and tasted of the sacrifices, and I request you to certify the same." It is dated in the first year of Decius, given by the editor as 26 June 250. Source: `libellus-fordham`.
+**9.01** (Historical consensus) A certificate of sacrifice (in Latin a libellus) on papyrus: "To the Commissioners of Sacrifice of the Village of Alexander's Island: From Aurelius Diogenes, the son of Satabus", "aged 72 years: ---scar on his right eyebrow. I have always sacrificed regularly to the gods, and now, in your presence, in accordance with the edict, I have done sacrifice, and poured the drink offering, and tasted of the sacrifices, and I request you to certify the same." Below it: "Handed in by me, Aurelius Diogenes." Then the reply: "I certify that I saw him sacrificing [signature obliterated]." The page says nothing of a change of handwriting; what it records is that the certifier's name is gone. It is dated in the first year of Decius, given by the editor as 26 June 250. The 1912 editor's heading says it was found at Oxyrhynchus; that was not checked and is left out. Source: `libellus-fordham`.
 
-**9.02** (Historical consensus) Dionysius of Alexandria on what happened when the order arrived ("For the decree arrived"): people came forward as their names were called; "Some of them were pale and trembled as if they were not about to sacrifice, but to be themselves sacrifices". He also says trouble in Alexandria "did not begin with the royal decree, but preceded it an entire year", with a mob. Source: `eusebius-he-6` (6.41.1, 6.41.11).
+**9.02** (Historical consensus) Dionysius, bishop of Alexandria, on what happened when the order arrived ("For the decree arrived"): "All truly were affrighted." People came forward "as their names were called"; "Some of them were pale and trembled as if they were not about to sacrifice, but to be themselves sacrifices and offerings to the idols; so that they were jeered at by the multitude who stood around". He also says trouble in Alexandria "did not begin with the royal decree, but preceded it an entire year". Source: `eusebius-he-6` (6.41.1, 6.41.10-11).
 
-**9.03** (Historical consensus) Cyprian on his own flock at Carthage: "They ran to the market-place of their own accord". On those who bought papers without sacrificing, he says they "have defiled their conscience with certificates", and quotes "You cannot serve two masters". Source: `cyprian-lapsed` (On the Lapsed 8, 27).
+**9.03** (Historical consensus) Cyprian, bishop of Carthage, on his own flock: "They ran to the market-place of their own accord", and "How many were put off by the magistrates at that time, when evening was coming on". Parents brought small children. On those who got papers without sacrificing, he says they "have defiled their conscience with certificates", and quotes "You cannot serve two masters". He also says those who left home and property instead took "the second step to glory": "to be withdrawn by a cautious retirement". He is as hard on his own side before the order as after it: "a long peace had corrupted the discipline that had been divinely delivered to us"; "Each one was desirous of increasing his estate"; and "Not a few bishops" became "agents in secular business" and "hunted the markets for gainful merchandise, while brethren were starving in the Church". Source: `cyprian-lapsed` (On the Lapsed 3, 5, 6, 8, 9, 27).
 
-**9.04** (Historical consensus) At Rome Novatian set himself up as a rival bishop against Cornelius over the taking back of the lapsed. A large synod at Rome ruled against him and decided "they should heal such of the brethren as had fallen into misfortune, and should minister to them with the medicines of repentance". Source: `eusebius-he-6` (6.43.1-2).
+**9.04** (Historical consensus) At Rome a presbyter set himself up as a rival bishop against Cornelius over the taking back of those who had fallen. Eusebius calls him Novatus; Cyprian and later writers call him Novatian. His followers "call themselves Cathari", the pure. A synod at Rome "of bishops in number sixty" ruled against him and decided "they should heal such of the brethren as had fallen into misfortune, and should minister to them with the medicines of repentance". Source: `eusebius-he-6` (6.43.1-2).
 
-**9.05** (Historical consensus) Cornelius's letter, about 251, counts the Roman church's staff: "forty-six presbyters, seven deacons, seven sub-deacons, forty-two acolyths, fifty-two exorcists, readers, and janitors, and over fifteen hundred widows and persons in distress". Source: `eusebius-he-6` (6.43.11).
+**9.05** (Historical consensus) Cornelius's letter, about 251, counts the Roman church's staff: "forty-six presbyters, seven deacons, seven sub-deacons, forty-two acolyths, fifty-two exorcists, readers, and janitors, and over fifteen hundred widows and persons in distress". From this Edward Gibbon (1776) guessed at the whole: "we may venture to estimate the Christians of Rome at about fifty thousand". It is one historian's estimate, not a count. Sources: `eusebius-he-6` (6.43.11); `gibbon-15`.
 
-**9.06** (Historical consensus) In the plague that followed, Dionysius says of Christians: "They held fast to each other and visited the sick fearlessly, and ministered to them continually", and many died of it. Cyprian describes the disease in a sermon. Sources: `eusebius-he-7` (7.22.7); `cyprian-mortality` (On the Mortality 14).
+**9.06** (Historical consensus) In the plague, Dionysius says of Christians at Alexandria: "They held fast to each other and visited the sick fearlessly, and ministered to them continually", and "many who cared for the sick and gave strength to others died themselves". He says it struck both sides: "it did not keep aloof even from us, but the heathen it assailed more severely." Of the pagans he says: "They deserted those who began to be sick, and fled from their dearest friends." That is a bishop's report of his neighbours; no pagan account of the same city was read. Cyprian describes the disease in a sermon (9.22). Sources: `eusebius-he-7` (7.22.6-10); `cyprian-mortality` (On the Mortality 14).
 
-**9.07** (Historical consensus) Valerian's order, as Cyprian heard it from Rome: "that bishops and presbyters and deacons should immediately be punished; but that senators, and men of importance, and Roman knights, should lose their dignity, and moreover be deprived of their property; and if, when their means were taken away, they should persist in being Christians, then they should also lose their heads; but that matrons should be deprived of their property, and sent into banishment". The Catholic Encyclopedia dates this and Cyprian's own death to 258. Sources: `cyprian-ep-81` (Letter 81 in this numbering); `cathen-cyprian`.
+**9.07** (Historical consensus) Valerian's second order, as Cyprian heard it from the men he sent to Rome: "that bishops and presbyters and deacons should immediately be punished; but that senators, and men of importance, and Roman knights, should lose their dignity, and moreover be deprived of their property; and if, when their means were taken away, they should persist in being Christians, then they should also lose their heads; but that matrons should be deprived of their property, and sent into banishment". It goes on: "people of Caesar's household, whoever of them had either confessed before, or should now confess, should have their property confiscated, and should be sent in chains by assignment to Caesar's estates." The Catholic Encyclopedia dates this and Cyprian's own death to 258. Sources: `cyprian-ep-81` (Letter 81 in this numbering); `cathen-cyprian`.
+
+**9.08** (Historical consensus) A second certificate, in the University of Michigan's collection (P.Mich. inv. 263), dated 21 June 250: "To those superintending the sacrifices of the village of Theadelphia, from Aurelia Bellias, daughter of Peteres, and her daughter Capinis." It is witnessed: "We, Aurelius Serenus and Aurelius Hermas, saw you sacrificing." "Signed by me, Hermas." The date is written "Pauni 27", an Egyptian month. Source: `csun-libellus`.
+
+**9.09** (Historical consensus) A third, four days earlier, from the same village and the same two witnesses: "On 17 June 250 CE, Aurelius Sakis had a certificate drawn up that proved he and his children Aion and Heras had participated in the sacrifice". Its words: "We have always sacrificed to the gods and now, too, in your presence, in accordance with the decree we have sacrificed and we have poured a libation and we have eaten of the sacrificial offering". Cromwell: "Over forty such certificates written in the same year survive from Egypt and provide the only contemporary evidence of the edict"; "nearly all of the known libelli date to June 250, approximately six months after Decius issued his decree"; and no god is named in them. Her phrase about the only evidence of the time needs a limit: Cyprian's letters (9.16 to 9.19) were written in the same months. What is unique to the papyri is that they are the original sheets, made by people obeying the order. Source: `papyrus-stories-decius`.
+
+**9.10** (Debated) Whether the order was aimed at Christians. Its text is lost: "The text of his edicts has not survived but their general tenor can be judged from the manner in which they were executed." The certificates name no religion. Cromwell has a view on the order itself: it was "that everybody in the Roman Empire was to perform a sacrifice to the Roman gods and the well-being of the emperor"; "the sacrifices were proof of loyalty to Decius, but they also were the first example of legislation that persecuted against Christians, as whoever refused to sacrifice would be punished." What she leaves open is who had to prove it with a certificate: the question "of who had to demonstrate that they were sacrificing: everybody, or just those accused of being a Christian? We don't have enough information to answer this particular question." The 1912 editor of the Diogenes papyrus assumed "persons suspected of Christianity were evidently obliged to clear themselves". The Catholic Encyclopedia (1908) held that "The object of the emperor was not the extermination of the Christians, but the complete extinction of Christianity itself." Eusebius gives a personal motive: "On account of his hatred of Philip, he commenced a persecution of the churches". Sources: `cathen-decius`; `papyrus-stories-decius`; `libellus-fordham`; `eusebius-he-6` (6.39.1).
+
+**9.11** (Historical consensus) The year before the order, a mob at Alexandria. Dionysius names four people who died: "an old man named Metras", "a faithful woman, named Quinta", "that most admirable virgin, Apollonia, an old woman", and Serapion, taken "in his own house". Three were killed by the crowd. Apollonia was not: they "threatened to burn her alive if she would not join with them in their impious cries. And she, supplicating a little, was released, when she leaped eagerly into the fire and was consumed." Christian homes were looted "so that the city appeared as if taken by an enemy". He does not name the man who stirred it up: "whoever he was". It stopped when the crowd fell to fighting among themselves. Source: `eusebius-he-6` (6.41.1-9).
+
+**9.12** (Historical consensus) Dionysius on those who gave way at Alexandria: "many of the more eminent in their fear came forward immediately; others who were in the public service were drawn on by their official duties; others were urged on by their acquaintances." Some went up "declaring boldly that they had never been Christians". Some held out in prison for days and "yet abjured the faith before they were brought to trial". Source: `eusebius-he-6` (6.41.11-13).
+
+**9.13** (Historical consensus) Dionysius on those who refused. Julian, "a man who suffered so much with the gout that he was unable to stand or walk", was carried in by two men; "One of these immediately denied"; the other, Cronion, and Julian were put to death. A soldier, Besas, who rebuked the crowd, "was beheaded". Four women are named, among them "Dionysia, the mother of many children". Dioscorus, "a boy about fifteen years old", was tortured and then let go by the judge, "saying that on account of his youth he would give him time for repentance". Four soldiers and an old man, watching a trial, "rushed up to the tribunal saying that they were Christians". Source: `eusebius-he-6` (6.41.15-22).
+
+**9.14** (Historical consensus) Dionysius on those who ran: "the multitude that wandered in the deserts and mountains, and perished by hunger, and thirst, and cold, and sickness, and robbers, and wild beasts". Chaeremon, the very old bishop of a town called Nilus, "fled with his wife to the Arabian mountain and did not return". Others were taken as slaves by raiders; some "were ransomed with difficulty and at a large price". Source: `eusebius-he-6` (6.42.2-4).
+
+**9.15** (Historical consensus) Dionysius's own flight, told because another bishop, Germanus, attacked him for it. "Sabinus sent a frumentarius to search for me, and I remained at home four days awaiting his arrival." (Sabinus was the governor; a frumentarius was a soldier used as a police agent.) His reason for leaving is that God told him to: "And after the fourth day God commanded me to depart". He was caught "about sunset" and taken to Taposiris. A wedding party from the countryside heard of it from a man named Timothy and chased off the guard. Dionysius thought "that they were robbers"; they put him "on an ass without a saddle" and carried him away. Eusebius says Germanus "was endeavoring to slander him"; Germanus's own words do not survive in these texts. Sources: `eusebius-he-6` (6.40); `eusebius-he-7` (7.11.1).
+
+**9.16** (Historical consensus) Cyprian's hiding, in his own words to the clergy of Rome: when "the people with violent clamour repeatedly demanded me, I, taking into consideration not so much my own safety as the public peace of the brethren, withdrew for a while". Pontius says he had been made bishop "while still a neophyte", that is, newly baptised. He sent Rome copies of "thirteen letters" written from hiding to show he had gone on working. His deacon Pontius, writing after his death, says the crowd's cry was for the arena: "with repeated calls he was frequently demanded for the lions", and that his property was seized ("the glory of proscription"). Sources: `cyprian-ep-14` (Letter 14 in this numbering); `pontius-life-cyprian` (7).
+
+**9.17** (Historical consensus) Cyprian's critics. The clergy of Rome, whose own bishop Fabian had just been killed, wrote to the clergy of Carthage: "the blessed father Cyprian has for a certain reason withdrawn", and the sentence goes on, in quotation marks in the translation, "in doing which he acted quite rightly, because he is a person of eminence". Whether that is the Romans' own approval or Carthage's words repeated is not clear. They then quote Jesus on the hired hand: "But the hireling, whose own the sheep are not, sees the wolf coming, and leaves the sheep, and flees", and add: "We are unwilling, therefore, beloved brethren, that you should be found hirelings". The Catholic Encyclopedia reads the letter as "implying blame to Cyprian for the desertion of his flock". Cyprian answered that his actions had been reported at Rome "in a somewhat garbled and untruthful manner". The same Roman letter admits that at Rome too "some have been driven to fall by very terror". Sources: `cyprian-ep-02`; `cyprian-ep-14`; `cathen-cyprian`; `eusebius-he-6` (6.39.1, Fabian).
+
+**9.18** (Historical consensus) Buying a paper. Cyprian gives the defence of a man who paid for a certificate without sacrificing: "I either went or charged some other person going to the magistrate, to say that I am a Christian, that I am not allowed to sacrifice, that I cannot come to the devil's altars, and that I pay a price for this purpose, that I may not do what is not lawful for me to do." By 251 or 252 Cyprian judged such a person "deceived, not so much by guilt as by error". At Rome a Christian named Celerinus wrote of two women he calls sisters, Numeria and Candida: one "has sacrificed"; the other "gave gifts for herself that she might not sacrifice". No price is given anywhere in these texts. Sources: `cyprian-ep-51` (14); `cyprian-ep-20`.
+
+**9.19** (Historical consensus) Notes from the prison. Those jailed for refusing were called confessors, and people who had fallen asked them for written notes of pardon. Celerinus asked for one for Numeria and Candida, who had since looked after refugees from Carthage: "they have ministered to sixty-five". He trusts that Christ "will have mercy upon them, when you, His martyrs, beseech Him." Lucian, in prison at Carthage, replied that a dying prisoner, Paulus, had told him: "If any one, after my being called away, shall ask for peace from you, grant it in my name." Lucian says the prisoners "were shut up in two cells" to be killed "by hunger and thirst", and lists those already dead. One such note to Cyprian survives whole: "All the confessors to father Cyprian, greeting." It grants peace with a condition that leaves the judging to Cyprian: "to all, concerning whom the account of what they have done since the commission of their sin has been, in your estimation, satisfactory, we have granted peace". It ends "Lucianus wrote this". Lucian's letter to Celerinus says Numeria and Candida are to have peace "according to the precept of Paulus". Cyprian complained that "without any discrimination or examination of the individuals themselves, thousands of certificates were daily given". Sources: `cyprian-ep-20`; `cyprian-ep-21`; `cyprian-ep-16`; `cyprian-ep-14`.
+
+**9.20** (Historical consensus) What the bishops of Africa decided when they could meet. The Catholic Encyclopedia dates it: "In the beginning of 251 the persecution waned", "and a council was convened at Carthage." Cyprian's account: a middle way, "that neither should hope of communion and peace be wholly denied to the lapsed", "nor yet, on the other hand, should the censure of the Gospel be relaxed". Each case was to be looked at; those who had only bought papers were treated more gently than those who sacrificed; the dying were received. Cyprian admits he had been stricter earlier: "I submitted to the necessity of the times". Dionysius put the same question to the bishop of Antioch: "What should we do?" Sources: `cyprian-ep-51` (6, 7, 13, 14); `cathen-cyprian`; `eusebius-he-6` (6.42.6).
+
+**9.21** (Historical consensus) Novatian in his own words and in his opponents'. Before the split, while Rome had no bishop, he wrote the Roman clergy's letter to Cyprian on the fallen. Cyprian says so ("Novatian then writing, and reciting with his own voice what he had written") and quotes a sentence that stands in Letter 30; the Catholic Encyclopedia speaks of "two letters written by the famous Novatian in the name of his colleagues". Letter 30 says Rome has "had no bishop appointed as yet"; that "nothing new was to be done before the appointment of a bishop"; that the cases of those who can wait "should be kept in suspense"; and that to the dying who have repented "such cautious and careful help should be ministered, God Himself knowing what He will do with such". Of the fallen it says: "Let them indeed knock at the doors, but assuredly let them not break them down". Cyprian sums up the addition as "that peace ought to be granted to the lapsed who were sick and at the point of departure". The letter does not name Novatian; the attribution rests on Cyprian. Jerome lists Novatian's books, among them "a great volume On the Trinity"; they were not read. What he taught after the split is known here only from opponents: Cornelius mocks him as "this dogmatist, this defender of the doctrine of the Church", and Eusebius puts his position as: for the fallen "there was no longer for them a hope of salvation". Sources: `cyprian-ep-30` (5, 6, 8); `cyprian-ep-51` (5); `cathen-cyprian`; `jerome-illustrious` (70); `eusebius-he-6` (6.43.1, 6.43.8).
+
+**9.22** (Historical consensus) The plague at Carthage. Pontius: it "invaded every house in succession of the trembling populace"; people were "shunning the contagion, impiously exposing their own friends". Cyprian gathered his people and told them to help those outside the church too; Pontius: "what is good was done in the liberality of overflowing works to all men, not to those only who are of the household of faith." Those with no money gave labour. Cyprian's sermon names the signs of the illness, among them "a continual vomiting" and that "the eyes are on fire with the injected blood", and admits Christians were shaken: "It disturbs some that this mortality is common to us with others". Sources: `pontius-life-cyprian` (9-10); `cyprian-mortality` (8, 14).
+
+**9.23** (Debated) When and where the plague began. Sabine Huebner (2021) answers Kyle Harper's 2015 study, which, as she sums it up, had the disease enter "from Ethiopia via Egypt in winter 248/9 CE", "prompting the edict issued by Decius in late 249 CE". She argues that "the disease reached the Roman Empire only after the death of Decius and cannot be connected with the latter's edict", and that it "entered the Roman Empire via Gothic invasions on the Danube rather than traveling up the Nile from inner Africa." She notes that "modern scholarship has therefore named the pestilence after him", meaning Cyprian, and that his sermon is usually dated "in 253 CE in the middle of the outbreak in Carthage". Harper's article was not read. Source: `huebner-2021`.
+
+**9.24** (Historical consensus) Valerian and Dionysius. Dionysius says Valerian began as a friend: "his entire house was filled with pious persons and was a church of God", and blames an adviser, Macrianus, for the change. In 257 Dionysius was brought before the prefect Aemilianus. The record of the hearing is quoted. Dionysius first professes loyalty: Christians worship the one God, "and we pray to him continually for their empire that it may remain unshaken." Aemilianus: "But who forbids you to worship him, if he is a god, together with those who are gods by nature." Dionysius: "We worship no other." In his own summary, given before the record, he says he had answered in the apostles' words, as he quotes them: "We must obey God rather than men." (Acts 5:29). The prefect sent him to "a place called Cephro" and forbade Christians "either to hold assemblies, or to enter into the so called cemeteries". Source: `eusebius-he-7` (7.10.3-4, 7.11.6-10).
+
+**9.25** (Historical consensus) The bishop of Rome under the second order: "Xistus was martyred in the cemetery on the eighth day of the Ides of August, and with him four deacons." The eighth day before the Ides is 6 August; the Catholic Encyclopedia gives the year as 258 and says he "had been put to death in the catacombs on the 6th of that month". Sources: `cyprian-ep-81`; `cathen-cyprian`.
+
+**9.26** (Historical consensus) Cyprian's end. "On 30 August, 257, Cyprian was brought before the Proconsul Paternus"; asked "Can you, then, go into exile at Curubis?" he answered "I go." A year later the new proconsul, Galerius Maximus, had him brought back. Friends "repeatedly urged his withdrawal"; this time he stayed. He was arrested "at his gardens", which Pontius says he had once sold for the poor and been given back. He was tried on "the morning of the 14th" (the feast is kept on 14 September) and beheaded the same day. He had the executioner paid: "to whom he ordered twenty-five gold pieces to be given". The crowd shouted "Let us be beheaded with him!" They were his supporters, not sightseers: "persons who favoured him had climbed up into the branches of the trees", which Pontius likens to Zacchaeus. The Catholic Encyclopedia: "He was the first Bishop of Carthage to obtain the crown of martyrdom." That sentence is the encyclopedia's; it was not found in the saved text of Pontius. Sources: `cathen-cyprian` (which follows the court record, the Acta proconsularia, not saved here); `pontius-life-cyprian` (14, 15, 18).
+
+**9.27** (Historical consensus) How it ended. Decius died in battle in 251: he "was suddenly surrounded by the barbarians, and slain, together with great part of his army". Valerian was captured: "having been made prisoner by the Persians", by their king Sapores (Shapur), the same king who took Dura (8.13). Eusebius: "Valerian was reduced to slavery by the barbarians", and his son Gallienus "directed the bishops to perform in freedom their customary duties"; another order let them "take possession again of the so-called cemeteries". Chapter 10 takes up the forty years after this, about 260 to 303, as the plan has them. Lactantius, who tells the deaths of both emperors, was a Christian writing to show that persecutors end badly. Sources: `lactantius-deaths` (4-5); `eusebius-he-7` (7.13).
+
+**9.28** (Historical consensus) Others who died under Decius, from Eusebius: at Rome "Fabianus suffered martyrdom"; Alexander, bishop of Jerusalem, "fell asleep in prison"; Babylas of Antioch died in prison too. Origen was tortured and lived (chapter 7). At Alexandria an old man named Serapion, who had sacrificed and been refused ever since, sent his grandson at night for a presbyter; the presbyter was ill and "gave the boy a small portion of the eucharist". Dionysius had ordered that the dying "should receive remission"; he gave the rule before Serapion's last night ("as I had commanded"), but nothing dates either against the African council of 251. This Serapion is not the Serapion killed by the mob (9.11). Sources: `eusebius-he-6` (6.39.1-5, 6.44.2-5).
 
 ### Chapter 10
 
@@ -1817,6 +1914,13 @@ fetched beside it).
 - `brody-hoffman-2011`: Lisa R. Brody and Gail L. Hoffman (editors), Dura-Europos: Crossroads of Antiquity (McMullen Museum of Art, Boston College, 2011), Internet Archive, <https://archive.org/details/duraeuroposcross00brod>. Scholarly. Licence not confirmed. The saved text is machine-read and rough.
 - `dura-report-1934`: The Excavations at Dura-Europos: Preliminary Report of Fifth Season of Work, October 1931 to March 1932 (Yale University Press, 1934), Internet Archive, <https://archive.org/details/in.ernet.dli.2015.283179>. Primary (the diggers' report). Rights not checked. Saved as `dura-report-1934.djvu.txt`; machine-read and too rough to quote, so no note rests on it.
 
+### Opened for chapter 9
+
+- `papyrus-stories-decius`: Jennifer Cromwell, "Imperial Decrees, Animal Sacrifices, and Christian Persecution", Papyrus Stories (30 October 2019), <https://papyrus-stories.com/2019/10/30/imperial-decrees-animal-sacrifices-and-christian-persecution/>. Scholarly (a papyrologist's public essay, with translations by A. D. Lee and by Blumell and Wayment). Rights reserved.
+- `csun-libellus`: John Paul Adams, course page giving P.Mich. inv. 263 (P.Mich. III 158) in English, California State University, Northridge. Primary (translation). <http://www.csun.edu/~hcfll004/libellus.html>. Rights reserved.
+- `huebner-2021`: Sabine R. Huebner, "The 'Plague of Cyprian': A revised view of the origin and spread of a 3rd-c. CE pandemic", Journal of Roman Archaeology 34 (2021), 151-174, Cambridge University Press, open access. Scholarly. Creative Commons BY 4.0.
+- `cyprian-ep-02`, `cyprian-ep-05`, `cyprian-ep-07`, `cyprian-ep-10`, `cyprian-ep-11`, `cyprian-ep-14`, `cyprian-ep-16`, `cyprian-ep-20`, `cyprian-ep-21`, `cyprian-ep-22`, `cyprian-ep-30`, `cyprian-ep-33`, `cyprian-ep-34`, `cyprian-ep-51`: Cyprian of Carthage, Letters, translated by Robert Ernest Wallis, Ante-Nicene Fathers 5 (Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/050602.htm> and the pages numbered likewise. Primary. Public domain. The numbers are this edition's; modern editions number the letters differently (this 14 is 20 there, this 51 is 55). Letter 30, <https://www.newadvent.org/fathers/050630.htm>, is the Roman clergy's letter to Cyprian that Cyprian says Novatian wrote (9.21). Letters 5, 7, 10, 11, 22, 33 and 34 were saved and not used.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -1978,3 +2082,15 @@ fetched beside it).
 - The three readings of the name of Samuel's father on the synagogue tiles (Idi, Yedaya, Sapharah) come from three reference works and were not reconciled; they may be two different tiles and two spellings.
 - Not read: Kraeling's final reports (1956, 1967); anything from Yale University Art Gallery or the Metropolitan Museum, whose pages refuse automated reading and were left alone; Smarthistory, which also refused.
 - The Bible in Syriac, which the plan suggests for an aside, is left out: no source on it was saved.
+
+### Chapter 9, still open
+
+- Whether Decius's order was aimed at Christians (9.10). The two modern studies most cited on it, by James Rives (Journal of Roman Studies, 1999) and Paul Schubert (2016), could not be opened; nor could John Knipfing's 1923 edition of the certificates. The chapter rests on Cromwell's summary and the texts themselves and says the question is open.
+- Whether any surviving certificate belonged to a Christian. Nothing read here says so of any of them.
+- The date and origin of the plague (9.23): Huebner against Harper; only Huebner was read.
+- Cyprian's death: year 258 and "the 14th" from the Catholic Encyclopedia; the month from the feast day. The court record itself was not saved.
+- The price of a certificate: not in any source read.
+- Novatian speaks for himself here in one letter, written for the Roman clergy before the split (Letter 30, 9.21). After the split he is heard only through Cornelius, Cyprian and Eusebius; his own books, which Jerome lists, were not read. Cornelius's letter is abuse as much as report, and the chapter uses it only for the count of clergy.
+- What Valerian's adviser Macrianus did: Dionysius alone says it, with charges of child sacrifice the chapter leaves out as a hostile claim with no second witness.
+- Whether the women Celerinus calls sisters were his sisters by blood or fellow Christians.
+- The quarrel between Cyprian and Stephen of Rome over rebaptism (255 to 256) is left out for room.
