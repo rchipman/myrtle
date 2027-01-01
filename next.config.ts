@@ -158,6 +158,14 @@ const config = (phase: string): NextConfig => ({
     ];
   },
   partialPrefetching: true,
+  // Dev only: Next's check of each page's static shell runs inside the dev
+  // server, not in a worker thread that loads Myrtle a second time. Same
+  // check; it took the server from 4.7 to 1.9 GB at rest and from 5.6 to
+  // 2.8 GB in use, and a page opens about 0.2 s slower (dev-server-smaller,
+  // measured with scripts/check/dev-memory.mjs).
+  ...(phase === PHASE_DEVELOPMENT_SERVER && {
+    experimental: { devValidationWorker: false },
+  }),
   images: {
     // Resized again since the move to Vercel Pro (2026-12-10). On the free
     // plan it was off (unoptimized: true): 5,000 resizes a month, then broken
