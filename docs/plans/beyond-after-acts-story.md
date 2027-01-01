@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to four of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Justin in Rome; not settled.
+summary: Draft of chapters one to five of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the martyrs of Lyons; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first four of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first five of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -365,3 +365,103 @@ Then the prefect questioned the others one by one. A woman, Charito: "I am a Chr
 Rusticus asked Justin whether he supposed he would go up to heaven. "I do not suppose it, but I know and am fully persuaded of it." All seven refused to sacrifice to the gods. They were flogged and beheaded. Other believers came quietly for the bodies and buried them.
 
 Marcion's question outlived them all. If one good God made the world, why is there so much evil in it? A story was told of an old bishop from Smyrna, Polycarp, who visited Rome in Marcion's time. Marcion met him once, we aren't told where, and asked, "Do you know me?" The answer was "I do know you, the first-born of Satan." Polycarp went home to Asia. There the question would be put to him, and later to a church in Gaul, and not in words.
+
+## The old man and the slave
+
+### The police at supper time
+
+_This chapter tells of torture and of people killed in public. The first part follows one old man to his death._
+
+On a Friday, about supper time, mounted police rode out of the city of Smyrna, in the Roman province of Asia, to arrest a very old man. They had found his hiding place by torturing a slave boy. The account that tells this says they went armed "as against a robber". They found him in bed, upstairs in a farm cottage. He could have got away, it says, and would not.
+
+His name was Polycarp, and he led the Christians of Smyrna as their bishop. Not long before, Christians had been put to the wild beasts in the city stadium, and the crowd had raised a cry: "Away with the atheists; let search be made for Polycarp." Atheists, because they would not worship the city's gods. Polycarp, the crowd later shouted, taught people "not to sacrifice nor worship". His friends had talked him into leaving town.
+
+Now he came downstairs and ordered that "a table should be spread" for the men sent to take him, with food and drink "as much as they desired". He asked for an hour to pray. He prayed aloud for two. Many of the men, the account says, were sorry they had come "against such a venerable old man".
+
+Someone who heard him teach has left us a memory. As a boy in Asia, Irenaeus listened to Polycarp. Years later he wrote to a man named Florinus, whom he had seen with Polycarp in those days, to tell him that his teaching was false.
+
+"I am able to describe the very place in which the blessed Polycarp sat as he discoursed, and his goings out and his comings in". Polycarp used to tell of his talks "with John and with the others who had seen the Lord". Irenaeus took notes, he says, "not on paper, but in my heart".
+
+If Polycarp had heard such teaching, he wrote, he would have stopped his ears and cried, as his habit was, "O good God, unto what times have you spared me that I should endure these things?"
+
+### Eighty-six years
+
+They brought him into Smyrna on a donkey. The police captain took him up into his carriage and tried friendly advice: "Why what harm is there in saying, Caesar is Lord, and offering incense". Polycarp said he would not do it. So they turned him out of the carriage in such a hurry that "he bruised his shin". He went on to the stadium.
+
+There the proconsul, the Roman governor of the province, tried in his turn. "Have respect to thine age," he said. Swear by the emperor's guardian spirit, and say, "Away with the atheists." Polycarp looked at the crowd, waved his hand at them, and said it: "Away with the atheists." Then the governor told him to curse Christ and go free. He answered: "Fourscore and six years have I been His servant, and He hath done me no wrong. How then can I blaspheme my King who saved me?"
+
+That is eighty-six years, counted from his birth or from his baptism; the account doesn't say. Polycarp offered to explain his faith if the governor would "assign a day and give me a hearing". The governor replied, "Prevail upon the people." The crowd shouted for him to be burned alive, and the fire was lit. The account says the flames did not consume him, and an executioner was ordered to kill him with a dagger.
+
+The account counts twelve dead at Smyrna. It also names one who gave way. Quintus had come forward on his own and pushed others to do the same. Then he saw the animals and "turned coward", and the governor coaxed him into taking the oath. The writer makes a rule of it: "we praise not those who deliver themselves up".
+
+How much of this happened as told? The writer claims to have been there. But a voice speaks from heaven, and again and again this death is made to match the death of Jesus. Even the police captain "chanced to have the very name" of Herod. We can't be sure of the year either: the 150s or the 160s.
+
+The account also says the Jews of Smyrna helped gather the wood, "as is their wont", meaning as they always did, and that they pressed for the body to be kept from the Christians. That is one Christian writer accusing a whole people, and we have found nothing to check it against.
+
+That Polycarp died a martyr we also have from Irenaeus, who had seen him. When this telling was written is argued over. It used to be dated to the middle of the second century, close to the event. Candida Moss argues that it "must date from the third century", and one reviewer found her case "persuasive".
+
+> **A martyr's birthday.** _Practice taking shape._ The Christians of Smyrna were not given the body; a centurion had it burned. Afterwards they gathered the bones, "more valuable than precious stones", and laid them "in a suitable place". There they planned to meet and keep "the birth-day of his martyrdom", the day of his death counted as a birthday. The reason they give is practical. The day would honour those who had gone before and train "those that shall do so hereafter". They add a careful line, because the police captain's father had asked the magistrate to keep the body back, in case they should "begin to worship this man". Christ "we adore", they write, and the martyrs "we cherish".
+
+### What the neighbours made of it
+
+Lucian, a Greek writer and no Christian, told the story of Peregrinus, a man he thought a fraud, who had once joined the Christians and gone to prison as one of them. Lucian's speaker thinks the Christians were fools, yet he lets us see them. From daybreak "aged widows and orphan children could be seen waiting near the prison". Their "sacred books" were read aloud. Other cities sent helpers, paid for from a common purse.
+
+His verdict is cold. "The poor wretches have convinced themselves, first and foremost, that they are going to be immortal and live for all time, in consequence of which they despise death and even willingly give themselves into custody; most of them". They worship "that crucified sophist", his sneer for Jesus, and treat each other as brothers. So any trickster, he says, can get rich off such "simple folk". The Christians dropped Peregrinus later. Lucian thinks he was seen eating food they were forbidden.
+
+> **The vulture.** _Entertainment of the time._ Peregrinus went back to philosophy, and just after the Olympic games of AD 165 he burned himself to death in front of a crowd. Lucian was there and was not moved. Afterwards, for fun, he told some of the crowd that "a vulture, flying up out of the midst of the flames, went off to Heaven". Back at the festival he found a grey-haired man telling the tale to listeners and "swearing that he himself had seen it". Lucian had only just made the bird up. A wonder could fasten on a famous death that fast. Lucian's translator compares a dove that appears in copies of the account of Polycarp's death. Older editors thought the dove probably came in by a copying mistake.
+
+The emperor Marcus Aurelius left a book of private thoughts. In it he says a person should be ready to die, but after thinking it through, "not from mere obstinacy, as with the Christians". One translator, C. R. Haines, argued in 1916 that the words about Christians are not the emperor's. They have, he wrote, "every appearance of being a gloss foisted into the text": a reader's note in the margin that was later copied in as if it belonged.
+
+A modern historian, Keith Hopkins, sums up how Christians looked from the top. "Christians did not matter," he writes, "except as occasional individual or local nuisances, or as scapegoats, sacrificed to placate unruly crowds."
+
+### Lyons
+
+_What follows tells of torture and deaths in an arena, one a boy of fifteen. It is told because their own church wrote it down._
+
+About the year 177, under Marcus Aurelius, the Christians of Lyons and Vienne, two cities on the Rhône in Gaul, found doors closing on them. Their letter says they were shut out of "houses and baths and markets". City officers questioned them in the forum before a crowd and locked up those who owned to the name until the governor arrived.
+
+The governor had them examined in public. "About ten" gave way. Then slaves from Christian households, who were not Christians themselves, were arrested. They watched the torture, the soldiers pressed them, and they said what was wanted: that Christians ate children and committed incest. After that, the letter says, even people who had held back "on account of friendship" turned on them.
+
+The anger fell hardest on four: Sanctus, a deacon from Vienne; Maturus, a recent convert; Attalus; and Blandina, a slave. Her owner, a Christian under arrest with her, feared that Blandina's body was too weak to hold out. She was tortured "from morning till evening". She kept saying: "I am a Christian, and there is nothing vile done by us." In the end the men working on her admitted they "could do nothing more to her".
+
+Sanctus would not give his name or his city, or say whether he was slave or free. To every question he answered in Latin, "I am a Christian." A woman the letter calls Biblias had denied her faith. She was tortured again to make her accuse the rest, and she turned round. How, she asked, "could those eat children who do not think it lawful to taste the blood even of irrational animals?"
+
+Pothinus, the bishop, was past ninety. Asked who the Christians' God was, he said, "If you are worthy, you shall know." He was beaten, and died in prison two days later.
+
+Denying had not set anyone free. Those who denied sat in the same prison, held "as murderers". Attalus proved to be a Roman citizen, so he was sent back to prison with the rest. The governor had written to the emperor about them and was waiting for an answer.
+
+The reply was that Christians should be put to death, "but that any who might deny should be set free". At a festival that drew crowds "from all nations" the governor tried them all again. Many who had denied now confessed. Some did not. Citizens were beheaded. The rest went to the beasts, Attalus too, "to please the people".
+
+On the last day Blandina was brought in with Ponticus, "a boy about fifteen years old". The two had been made to watch the others die, day after day, and had been pressed to swear by the gods. Ponticus died first. Blandina died last of all. The crowd itself, the letter says, owned that no woman among them had ever borne so much.
+
+### "Where is their God?"
+
+The bodies were kept from burial for six days, then burned, and the ash was swept into the Rhône. The reason was said aloud: "Now let us see if they will rise again, and if their God is able to help them". Even those who had seemed to feel for them kept up the reproach: "Where is their God, and what has their religion, which they have chosen rather than life, profited them?" The Christians wrote the question down, beside their own grief that "we could not bury the bodies".
+
+Their letter has answers of its own. It blames the devil: "the adversary fell upon us". It says Christ was there in the sufferers, so that the others looked at Blandina and saw "him who was crucified for them". And in its opening lines it reaches for Paul, who had written to the Christians of Rome: "I consider that our present sufferings are not comparable to the glory that will be revealed in us" (Romans 8:18).
+
+It is gentle with those who broke. The prisoners who lived through the arena refused the title of witness, which they kept for the dead. They called themselves "lowly and humble confessors". Toward the ones who had denied, "They defended all, but accused none."
+
+We have this letter only in the pieces a later historian, Eusebius, copied into his own book. He left out its list of the dead, so we don't know how many there were. His own total, "myriads" across the world, is by his own account a guess from this one case.
+
+Scholars can't tell how far Eusebius changed what he copied. Candida Moss points out that nothing outside the letter tells of this persecution, and she finds the details of the arrests hard to believe. For Lyons we are trusting one document.
+
+### The hand of the maker
+
+One elder of the Lyons church came through it. The prisoners had sent Irenaeus, the boy who once listened to Polycarp, to Rome with a letter. He became bishop in place of Pothinus, and he wrote a long book against rival Christian teachers. In it he faces their complaint. God "should not", they said, have made angels who could rebel, "nor men who immediately proved ungrateful". Why make creatures able to do such harm?
+
+He starts from freedom: "there is no coercion with God". If people were simply built good, he says, it would be no credit to them. And because they can choose, those who refuse the good are justly punished. We would not prize sight, he says, without knowing "what a loss it were to be devoid of sight".
+
+Then comes his own picture. A mother could hand her baby solid food, but the baby cannot take it yet. In the same way "it was possible for God Himself to have made man perfect from the first", but man was "as yet an infant". Paul had told the church at Corinth, "I gave you milk, not solid food, for you were not yet ready for solid food" (1 Corinthians 3:2), and Irenaeus cites him.
+
+On this view the human race is a child still growing. Irenaeus held that people were made to grow, over time, into God's likeness and undying life: "at first merely men, then at length gods". We are ungrateful, he says, when we blame God "because we have not been made gods from the beginning".
+
+> **Four Gospels, no more.** _Doctrine taking shape._ In the same book Irenaeus says how many Gospels there are: "It is not possible that the Gospels can be either more or fewer in number than they are." His reasons sound strange now. The world has "four zones" and "four principal winds", the church is spread through all of it, and so "it is fitting that she should have four pillars". He wrote this while Eleutherus was bishop of Rome, the same man to whom the prisoners of Lyons had sent him. By then, for Irenaeus, the four were a closed set.
+
+So his advice is to wait. "For you did not make God, but God you. If, then, you are God's workmanship, await the hand of your Maker". Stay soft, he says, like "moist clay", "lest, by becoming hardened, you lose the impressions of His fingers".
+
+These pages never mention Lyons. Irenaeus is mostly explaining why people do wrong. He does say that we value health more for having known disease, and life for having known death. He does not say why a slave and a boy of fifteen should have wrong done to them, and we don't know whether he had them in mind.
+
+He did write a letter called "That God is not the Author of Evil", to the same Florinus. The part Eusebius copied out is the part about Polycarp.
+
+The question did not stay in Gaul. About 203 it was put again across the sea, at Carthage in North Africa. This time one of the prisoners, a young married woman named Perpetua, wrote down her own days in prison.
