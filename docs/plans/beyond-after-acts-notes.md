@@ -1088,7 +1088,7 @@ _Nicomedia, before sunrise_
 
 _Cirta, the nineteenth of May_
 
-- That spring the order reached Cirta in North Africa. ...: 11.08
+- In May 303 the first order reached Cirta in ...: 11.08
 - What they had was listed. Two golden chalices, also ...: 11.08, 11.09
 - A subdeacon named Silvanus then fetched a silver box ...: 11.09
 - Another subdeacon, Catullinus, brought out one very large codex, ...: 11.10
