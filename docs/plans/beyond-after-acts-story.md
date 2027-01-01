@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to ten of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the emperor Diocletian on the eve of his edicts; not settled.
+summary: Draft of chapters one to eleven of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the burning of the books and Galerius's last illness; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first ten of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first eleven of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -875,3 +875,91 @@ In the winter of 302 Galerius came to Nicomedia. Lactantius, who loathed him, sa
 Still Diocletian would not agree. He sent to the oracle of Apollo at Miletus, and the answer went against the Christians. Then he gave way. Galerius wanted death for anyone who refused to sacrifice; Diocletian asked that it be done "without bloodshed".
 
 They chose a day: 23 February 303, the feast of Terminus, the god of boundaries. Lactantius thought the name was the point, "to terminate, as it were, the Christian religion". The church on the rise could be seen from the palace.
+
+## The burning of the books
+
+_This chapter tells of churches pulled down, Scriptures burned, and people jailed, tortured and put to death for refusing to sacrifice. In one report a whole town dies. None of it is described closely. It is told because the order of 303 was aimed at the books themselves, and because what people did with their books, some hiding them and some handing them over, split the churches afterwards._
+
+### Nicomedia, before sunrise
+
+On the feast of Terminus, 23 February 303, "while it was yet hardly light", the prefect came to the church in Nicomedia with army officers and men from the treasury. Lactantius tells it, and he was teaching rhetoric in the city that winter. They forced the gates and looked for an image of the Christians' God. There was none. "The books of the Holy Scriptures were found, and they were committed to the flames".
+
+The church stood on a rise in view of the palace. Diocletian and Galerius watched, Lactantius says, "as if on a watchtower", and argued over burning it. Diocletian feared the fire would spread, so the guards were sent in "with axes and other iron instruments", and they "in a few hours levelled that very lofty edifice with the ground".
+
+The edict went up the next day. As Lactantius gives it, Christians lost "all honours and dignities". They could be tortured whatever their rank. Anyone could take them to court, but they could not bring a case for "wrong, adultery, or theft". They lost the vote. Eusebius adds that churches were to be "leveled to the ground", the Scriptures "destroyed by fire", and Christian household servants who held out were to "be deprived of freedom". Neither version orders anyone killed.
+
+One man pulled the notice down and cut it up, saying with scorn, "These are the triumphs of Goths and Sarmatians." Lactantius admired him, yet wrote that he did it "improperly indeed, but with high spirit". Neither he nor Eusebius gives his name. He was put to death.
+
+Then the palace caught fire, twice in fifteen days. Lactantius says Galerius had the fires set so that Christians would be blamed. Eusebius says a fire broke out, "I know not how", and that Christians were falsely suspected. Lactantius says palace staff were tortured to make them confess to a plot.
+
+Eusebius names a servant "called Peter" who was ordered to sacrifice, refused, and died under torture. Dorotheus and Gorgonius, the trusted servants of the quiet years, were killed "with many others of the royal household". Anthimus, the city's bishop, was beheaded. Eusebius says whole families died in the city. Diocletian, Lactantius says, made his own wife Prisca and daughter Valeria sacrifice.
+
+More orders followed. There had been risings in Syria and Melitene, Eusebius says, and the clergy were to be jailed. Then those who sacrificed could go free, and the rest were to be "by every artifice" compelled. In the second year an order reached Palestine "that all the people should sacrifice at once in the different cities".
+
+### Cirta, the nineteenth of May
+
+That spring the order reached Cirta in North Africa. Munatius Felix, a priest of the emperors' cult who was also guardian of the colony, went with his clerks to "the house in which the Christians were accustomed to assemble". A record was kept, and it survives. Felix said to Paul the bishop: "Bring out the Scriptures of the Law". Paul answered: "The lectors have the Scriptures. But we surrender what we have here." Lectors were the readers, who kept the books at home.
+
+What they had was listed. "Two golden chalices, also six silver chalices, six silver pots". Then "seven silver lamps, two torches". Then clothes: "eighty-two women's garments, thirty-eight veils", sixteen men's garments, and "forty-seven pair of women's shoes". The record does not say whom the clothes were for. The book cupboards were empty.
+
+A subdeacon named Silvanus then fetched a silver box and lampstand, found, he said, behind a jug. Victor of Aufidus, who was making the list, told him: "Had you not found these things, you were a dead man."
+
+Another subdeacon, Catullinus, brought out "one very large codex", a bound book. Felix wanted the rest, and the readers' names. Catullinus and his fellow subdeacon Marcuclius said they did not know where the readers lived. They had given up a book. They would not give up people. "We are not Traitors", they said, "behold we are here. Order us to be killed." Felix said: "Let them be taken into custody." The record says nothing more about them.
+
+So the search went from house to house. Two town clerks, Edusius and Junius, pointed the way. It was the bishop who had told Felix that they knew the readers.
+
+Eugenius gave up four books. Felix the marble-worker gave five, Victorinus eight, Projectus "five large and two small codices". Victor the Grammarian, a schoolteacher, handed over two and some loose gatherings, and said: "If I had more, I would have given them." In court seventeen years later he insisted that he had not been at home. The minutes were read out against him.
+
+At the house of Coddeo it was his wife who brought out six. "I have no more," she said. An official named Bos was sent in to look, and found nothing.
+
+Added up, that is thirty-three bound books, one from the meeting house and the rest from six homes. The minutes survive because they were read out at that later trial, a case against Silvanus, who had by then become a bishop.
+
+In Africa those who handed books over were called traditores, handers-over. It is the root of the English word traitor, though not the Latin word the two subdeacons used. The churches of Africa split over it. Optatus, a bishop on one side, wrote some sixty years later against the other side, the Donatists. He said that bishops among their founders, meeting at Cirta, "acknowledged that they had been Betrayers".
+
+### A bronze gate and a letter home
+
+Egypt kept papers too. On 5 February 304 the reader of what the document calls "the former church of the village of Chysis" swore an oath about its property. His name was Aurelius Ammonius. The church, he swore, "had neither gold nor silver nor money nor clothes (vestments ?) nor beasts nor slaves nor lands", only a bronze gate, already handed in to be shipped to Alexandria. Another man signed for him, "because he does not know letters".
+
+A church reader who could not write his name in Greek is a puzzle. John Rea, who published the papyrus in 1968, thought him illiterate "at least in Greek", which leaves room for Egyptian. Rea could not decide whether the church was that poor or whether declaring nothing "was part of the Christian resistance".
+
+A second papyrus, found at Oxyrhynchus, is a letter home from a man named Copres. He was writing to Sarapias, whom he calls his sister and who was probably his wife. The way he shortens God's name and signs off shows that he was a Christian. He had gone to another town over a court case about land.
+
+"It became known to us that those who present themselves in court are being made to sacrifice. I made a power-of-attorney in favour of my brother." He had signed the case over to someone who could sacrifice in his place.
+
+Altars stood in the courtrooms, Lactantius explains, "that every litigant might offer incense before his cause could be heard". Peter Parsons, who edited the letter, took the brother to be a friend who was not a Christian, and noted that Copres writes of it "calmly, as of a minor nuisance".
+
+> **The Bible by heart.** _Daily life._ Burning books could not reach what people had memorised. Eusebius describes two such men in Palestine. Vales, a deacon from Jerusalem, "did not need to look at the books if he undertook to repeat any passage of Scripture". John, an Egyptian prisoner who was blind, "had written whole books of the Divine Scriptures", as Eusebius puts it, "in fleshy tables of the heart". Eusebius first heard him in a meeting and took him for a man reading aloud: "While I only heard his voice, I thought that, according to the custom in the meetings, he was reading." Both men were put to death in these years.
+
+### Those who gave way
+
+Eusebius announces that he will leave the failures out: "we shall not mention those who were shaken by the persecution". Yet he admits that "a multitude of others, benumbed in spirit by fear, were easily weakened at the first onset". He tells of a man dragged to the altar who "was dismissed as if he had sacrificed, though he had not". A deacon named Romanus, he says, saw at Antioch "many men, with women and children, going up in crowds to the idols and sacrificing".
+
+Peter, bishop of Alexandria, wrote out terms for them at the fourth Easter of the persecution. Those who had sacrificed had already spent three years shut out and grieving. If they had given way under torture, Peter asked forty days more. If prison alone had broken them, a year. If they had given in from fear, before anyone touched them, they had to wait longer and show that they had changed.
+
+People who had dodged, by handing in a paper or by sending a pagan to sacrifice for them, as Copres seems to have done, got "six months' penance". Some owners had sent their Christian slaves to sacrifice in their place. The slaves, who had been threatened, were given one year. The owners were given three. Those who had simply paid to be left alone were not blamed at all.
+
+### Two books against them
+
+The Christians' critics were writing too. Lactantius describes two in Nicomedia at that time, and he was hostile to both. One was a philosopher who wrote three books, to call people back "to the worship of the gods" so that they "may avoid tortures of the body".
+
+The other was a judge. He wrote "not against the Christians" but to them, which Lactantius took for a pose. He argued that Scripture was "altogether contradictory to itself", and that a wonder-worker named Apollonius had done "equal or even greater deeds" than Christ. He called Peter and Paul "unskilled and unlearned".
+
+The judge knew the Scriptures so well, Lactantius admits, that he might once have been a Christian. He does not name him here. Elsewhere he names Hierocles, governor of Bithynia, as the man who advised the persecution, and he says the same of the judge. They are probably one man. Hierocles called his book The Friend of Truth, and Eusebius copied out a few of its sentences.
+
+> **Did the Jews have to sacrifice?** _What the rabbis said._ One Jewish text says they did not. The Jerusalem Talmud, discussing why Samaritan wine was forbidden, records this among several explanations: "when King Diocletian came here he decided and said, all peoples have to offer libations except the Jews. The Samaritans offered libations and their wine was forbidden." A libation was wine poured out to a god. The text ties this to a visit by Diocletian and does not say when, so it may not be about these orders at all. It was written down later, and no Roman source read for this chapter confirms it.
+
+### East and west
+
+It fell hardest in the east. Eusebius, in Caesarea, watched "the houses of prayer thrown down to the very foundations, and the Divine and Sacred Scriptures committed to the flames in the midst of the market-places". The first to die in Palestine, he says, was Procopius, on 7 June 303. Told to pour wine to the four emperors, he answered with a line of Homer: "The rule of many is not good; let there be one ruler and one king". He was beheaded.
+
+In Egypt, Eusebius writes, he saw crowds put to death in a day. He names Phileas, a bishop, and Philoromus, an official at Alexandria. Their families begged them to give way, and so did the judge. Both were beheaded. Across the east, he says, others were maimed and sent to the copper mines.
+
+In Phrygia, Eusebius says, soldiers surrounded a small Christian town and burned it with the people inside. Lactantius tells of one man there who burned a whole congregation with its meeting place. It may be the same event. Neither names the town.
+
+The west got off more lightly, but not at once. Maximian enforced the orders in Italy, and Cirta shows what happened in Africa. Eusebius says it lasted "less than two years" there. Of Constantius, the junior emperor who held Gaul, Lactantius says he let church buildings be pulled down, "mere walls", and hurt no one. Eusebius says he "neither threw down the church buildings", nor did anything else against Christians.
+
+On 1 May 305 Diocletian stepped down, and Maximian with him. Maximian's son Maxentius came to rule at Rome, and "commanded his subjects to cease persecuting the Christians". Eusebius, who hated him, says it was put on to please the people. In the east it went on. Galerius was now the senior man there, and his new junior, Maximinus, sent the orders out again.
+
+> **How many died?** _Numbers._ Nobody kept a count. Eusebius lists the dead of Palestine over the whole persecution, and Edward Gibbon, adding them up in the eighteenth century, found "no more than ninety-two Christians". He took Palestine as a sixteenth of the east and multiplied, and so reached "somewhat less than two thousand persons" for the entire empire. But Eusebius says that in southern Egypt a hundred might die in a day. And Gibbon counts only people sentenced by a court, which would leave out deaths in prison and the Phrygian town. Neither number can be checked.
+
+After the eighth year, Eusebius says, the pressure eased. Galerius was sick. Lactantius, who thought it a judgment, says no doctor could cure it. From his bed he dictated one more edict about the Christians.

@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to ten in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to eleven in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to ten
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to eleven
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters eleven and twelve have backbone notes only.
+Chapter twelve has backbone notes only.
 
 ## How to read the notes
 
@@ -1072,6 +1072,64 @@ _Words like spears_
 - Still Diocletian would not agree. He sent to the ...: 10.20
 - They chose a day: 23 February 303, the feast ...: 10.20, 10.12, 11.01
 
+### Chapter 11: The burning of the books
+
+- This chapter tells of churches pulled down, Scriptures burned, ...: 11.02, 11.05, 11.06
+
+_Nicomedia, before sunrise_
+
+- On the feast of Terminus, 23 February 303, while ...: 11.01, 10.20
+- The church stood on a rise in view of ...: 11.01, 10.12
+- The edict went up the next day. As Lactantius ...: 11.02, 11.03
+- One man pulled the notice down and cut it ...: 11.03
+- Then the palace caught fire, twice in fifteen days. ...: 11.20
+- Eusebius names a servant called Peter who was ordered ...: 11.20, 10.10, 10.12
+- More orders followed. There had been risings in Syria ...: 11.02
+
+_Cirta, the nineteenth of May_
+
+- That spring the order reached Cirta in North Africa. ...: 11.08
+- What they had was listed. Two golden chalices, also ...: 11.08, 11.09
+- A subdeacon named Silvanus then fetched a silver box ...: 11.09
+- Another subdeacon, Catullinus, brought out one very large codex, ...: 11.10
+- So the search went from house to house. Two ...: 11.08, 11.10
+- Eugenius gave up four books. Felix the marble-worker gave ...: 11.10, 11.11
+- At the house of Coddeo it was his wife ...: 11.10
+- Added up, that is thirty-three bound books, one from ...: 11.10, 11.08, 11.11
+- In Africa those who handed books over were called ...: 11.06, 11.11
+
+_A bronze gate and a letter home_
+
+- Egypt kept papers too. On 5 February 304 the ...: 11.12
+- A church reader who could not write his name ...: 11.12
+- A second papyrus, found at Oxyrhynchus, is a letter ...: 11.13
+- It became known to us that those who present ...: 11.13
+- Altars stood in the courtrooms, Lactantius explains, that every ...: 11.13
+- The Bible by heart. Daily life. Burning books could ...: 11.19
+
+_Those who gave way_
+
+- Eusebius announces that he will leave the failures out: ...: 11.14
+- Peter, bishop of Alexandria, wrote out terms for them ...: 11.15
+- People who had dodged, by handing in a paper ...: 11.15, 11.13
+
+_Two books against them_
+
+- The Christians' critics were writing too. Lactantius describes two ...: 11.16
+- The other was a judge. He wrote not against ...: 11.16
+- The judge knew the Scriptures so well, Lactantius admits, ...: 11.16
+- Did the Jews have to sacrifice? What the rabbis ...: 11.17
+
+_East and west_
+
+- It fell hardest in the east. Eusebius, in Caesarea, ...: 11.04, 11.18
+- In Egypt, Eusebius writes, he saw crowds put to ...: 11.22
+- In Phrygia, Eusebius says, soldiers surrounded a small Christian ...: 11.05
+- The west got off more lightly, but not at ...: 11.21, 10.21
+- On 1 May 305 Diocletian stepped down, and Maximian ...: 11.21, 11.25
+- How many died? Numbers. Nobody kept a count. Eusebius ...: 11.07
+- After the eighth year, Eusebius says, the pressure eased. ...: 11.24, 12.01
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -1634,19 +1692,53 @@ _Words like spears_
 
 ### Chapter 11
 
-**11.01** (Historical consensus) Lactantius, whom Jerome says was "summoned to Nicomedia" under Diocletian and "taught rhetoric there": on the feast of Terminus "the prefect, together with chief commanders, tribunes, and officers of the treasury, came to the church in Nicomedia, and the gates having been forced open, they searched everywhere for an image of the Divinity. The books of the Holy Scriptures were found, and they were committed to the flames". "That church, situated on rising ground, was within view of the palace". The Catholic Encyclopedia gives the date as 24 February 303 and Lactantius's own wording points to 23 February; the difference was not resolved. Sources: `lactantius-deaths` (On the Deaths of the Persecutors 12); `jerome-illustrious` (80); `cathen-dioc`.
+**11.01** (Historical consensus) Lactantius, whom Jerome says was "summoned to Nicomedia" under Diocletian and "taught rhetoric there": on the feast of Terminus, "while it was yet hardly light", "the prefect, together with chief commanders, tribunes, and officers of the treasury, came to the church in Nicomedia, and the gates having been forced open, they searched everywhere for an image of the Divinity. The books of the Holy Scriptures were found, and they were committed to the flames". "That church, situated on rising ground, was within view of the palace; and Diocletian and Galerius stood, as if on a watchtower, disputing long whether it ought to be set on fire." Diocletian feared the fire would spread, so "the Pretorian Guards came in battle array, with axes and other iron instruments", and "in a few hours levelled that very lofty edifice with the ground". Lactantius says in another book that he was in the city: "When I was teaching rhetorical learning in Bithynia, having been called there, and it had happened that at the same time the temple of God was overthrown". The Catholic Encyclopedia gives the date as 24 February 303 and Lactantius's own wording ("the sevens of the kalends of March") points to 23 February; the difference was not resolved. Sources: `lactantius-deaths` (On the Deaths of the Persecutors 12); `lactantius-institutes-5` (Divine Institutes 5.2); `jerome-illustrious` (80); `cathen-dioc`.
 
-**11.02** (Historical consensus) The first edict, by Eusebius: "commanding that the churches be leveled to the ground and the Scriptures be destroyed by fire, and ordering that those who held places of honor be degraded". Later edicts ordered clergy jailed and then forced to sacrifice. Source: `eusebius-he-8` (8.2.4-5).
+**11.02** (Historical consensus) The first edict, by Eusebius: "commanding that the churches be leveled to the ground and the Scriptures be destroyed by fire, and ordering that those who held places of honor be degraded, and that the household servants, if they persisted in the profession of Christianity, be deprived of freedom". He dates it to the nineteenth year of Diocletian, "in the month Dystrus, called March by the Romans"; in Palestine the letters were published "in the month Xanthicus, which is called April by the Romans", "while Flavianus was governor". Later edicts ordered that the clergy "be first thrown into prison, and afterwards by every artifice be compelled to sacrifice". He ties the jailing to people "in the country called Melitene, and others throughout Syria", who "attempted to usurp the government"; then came an order that prisoners "if they would sacrifice should be permitted to depart in freedom". In the second year, under the governor Urbanus, came an order "that all the people should sacrifice at once in the different cities, and offer libations to the idols". The first edict as Eusebius and Lactantius give it orders no one killed. Sources: `eusebius-he-8` (8.2.4-5, 8.6.8-10); `eusebius-martyrs-palestine` (preface, 3.1).
 
-**11.03** (Historical consensus) Lactantius lists what the edict took away, including the right to sue, and adds: "A certain person tore down this edict". Source: `lactantius-deaths` (13).
+**11.03** (Historical consensus) Lactantius lists what the edict took away: it was published "Next day", "depriving the Christians of all honours and dignities; ordaining also that, without any distinction of rank or degree, they should be subjected to tortures, and that every suit at law should be received against them; while, on the other hand, they were debarred from being plaintiffs in questions of wrong, adultery, or theft; and, finally, that they should neither be capable of freedom, nor have right of suffrage". He adds: "A certain person tore down this edict, and cut it in pieces, improperly indeed, but with high spirit, saying in scorn, These are the triumphs of Goths and Sarmatians." The man was put to death. Eusebius tells the same story and says he was "not obscure but very highly honored with distinguished temporal dignities"; neither names him. Sources: `lactantius-deaths` (13); `eusebius-he-8` (8.5).
 
-**11.04** (Historical consensus) Eusebius saw it: "we saw with our own eyes the houses of prayer thrown down to the very foundations, and the Divine and Sacred Scriptures committed to the flames in the midst of the market-places". Source: `eusebius-he-8` (8.2.1).
+**11.04** (Historical consensus) Eusebius saw it: "we saw with our own eyes the houses of prayer thrown down to the very foundations, and the Divine and Sacred Scriptures committed to the flames in the midst of the market-places, and the shepherds of the churches basely hidden here and there". Source: `eusebius-he-8` (8.2.1).
 
-**11.05** (Historical consensus) "A small town of Phrygia, inhabited solely by Christians, was completely surrounded by soldiers while the men were in it. Throwing fire into it, they consumed them with the women and children". Source: `eusebius-he-8` (8.11.1).
+**11.05** (Two Christian writers, whose accounts differ; the town is not named) "A small town of Phrygia, inhabited solely by Christians, was completely surrounded by soldiers while the men were in it. Throwing fire into it, they consumed them with the women and children". Eusebius says the whole town, officials included, "confessed themselves Christians". He goes on to Adauctus, "of a noble Italian family", who died "while still holding the office of finance minister". Lactantius writes of "an individual in Phrygia, who burnt a whole assembly of people, together with their place of meeting", which may be the same event. Gibbon finds the story full of "variety and improbability". Sources: `eusebius-he-8` (8.11.1-2); `lactantius-institutes-5` (5.11); `gibbon-16`.
 
-**11.06** (Debated; a hostile source writing long after) In North Africa those who handed over the books were called betrayers (traditores). Optatus, a Catholic bishop writing against the Donatists when, by his own count, "sixty years and more have passed" since the persecution, reports a meeting of bishops at Cirta where several "acknowledged that they had been Betrayers". He then tells how the split began: some of these bishops "proceeded to Carthage, and there, although Caecilian was already the Bishop, made the Schism by consecrating Majorinus". This is one side's account of the other. The court record of the search at Cirta, with its list of books and goods, was not found online. Source: `optatus-1` (Against the Donatists 1.13-15).
+**11.06** (Debated; a hostile source writing long after) In North Africa those who handed over the books were called betrayers (traditores). Optatus, a Catholic bishop writing against the Donatists when, by his own count, "sixty years and more have passed" since the persecution, reports a meeting of bishops at Cirta where several "acknowledged that they had been Betrayers". He then tells how the split began: some of these bishops "proceeded to Carthage, and there, although Caecilian was already the Bishop, made the Schism by consecrating Majorinus". This is one side's account of the other. The court record of the search at Cirta, with its list of books and goods, is in 11.08 to 11.11. Source: `optatus-1` (Against the Donatists 1.13-15).
 
-**11.07** (Debated) How many died. Gibbon, from Eusebius's list for Palestine ("no more than ninety-two Christians"), guesses about fifteen hundred for the east. His total counts only those "on whom a capital punishment was inflicted by a judicial sentence", and for the whole empire comes to "somewhat less than two thousand persons". It leaves out anyone who died in prison, in the mines or at the hands of a mob. See Numbers. Source: `gibbon-16`.
+**11.07** (Debated) How many died. Gibbon, from Eusebius's list for Palestine ("no more than ninety-two Christians"), guesses about fifteen hundred for the east. His total counts only those "on whom a capital punishment was inflicted by a judicial sentence", and for the whole empire comes to "somewhat less than two thousand persons". He gets there by taking Palestine as "the sixteenth part of the Eastern empire". Counted that way, deaths in prison, in the mines or at the hands of a mob, and the Phrygian town (11.05), would fall outside it: that is this note's inference, not Gibbon's. Eusebius, who was in Egypt, gives no total there but says that in the Thebaid "not less than thirty, then about sixty, and yet again a hundred men with young children and women, were slain in one day", and that this went on "for a long series of years". No modern count was opened. See Numbers. Sources: `gibbon-16`; `eusebius-he-8` (8.9.3).
+
+**11.08** (Historical consensus: an official record, kept because one church party used it against the other) The search at Cirta. The minutes were read into the record of a trial before the governor Zenophilus "on the thirteenth of December" in a year the translator gives as 320, a case brought to show that Silvanus, by then bishop of Cirta, had been a betrayer. They are dated "In the consulate of Diocletian the Eighth, and Maximinian the Seventh, on the nineteenth of May" (303), "from the Acts of" "Munatius Felix the perpetual flamen, the guardian of the colony at Cirta". A flamen was a priest of the emperors' cult. "When they came to the house in which the Christians were accustomed to assemble", Felix said to Paul the bishop: "Bring out the Scriptures of the Law". Paul: "The lectors have the Scriptures. But we surrender what we have here." Asked to point out the lectors (readers): "You all know them." Then: "The public officers know them----that is Edusius and Junius, the notaries". The bishop "remained seated" while the inventory was taken; the clergy present are listed as three priests, two deacons, four subdeacons (Marcuclius, Catullinus, Silvanus and Carosus) and six named grave-diggers "and the rest". Source: `optatus-app2` (Gesta apud Zenophilum).
+
+**11.09** (Historical consensus) The inventory at Cirta: "Two golden chalices, also six silver chalices, six silver pots", "seven silver lamps, two torches", "seven short brass candlesticks with their lamps, also eleven brass candlesticks with their chains, eighty-two women's garments, thirty-eight veils", "sixteen men's garments, thirteen pair of men's shoes, forty-seven pair of women's shoes, eighteen pattens for the country". The record does not say what the clothes were for. The book cupboards "had been found to be empty". Silvanus then "brought forth a silver casket" "and a silver candlestick, for he said that he had found them behind a jug". Victor of Aufidus, who "made this brief inventory against them", told him: "Had you not found these things, you were a dead man." In the dining-room were four casks and six jugs. Source: `optatus-app2`.
+
+**11.10** (Historical consensus) The books at Cirta. "Catullinus brought forth one very large codex." Asked for the readers' names, "Catullinus and Marcuclius said" that they did not know where they lived; asked for names: "We are not Traitors", "behold we are here. Order us to be killed." The translator notes that the Latin is Proditores, "as contrasted with Traditores": "they might 'betray' (tradere) books, but they were no traitors to give up (prodere) their fellow-men". Felix: "Let them be taken into custody." The record says no more of them. Then from house to house, the town clerks Edusius and Junius pointing the way: Eugenius "brought forth four codices"; "Felix, the worker in marbles, he brought forth five codices"; Victorinus "brought forth eight codices"; Projectus "brought forth five large and two small codices"; "Victor the Grammarian brought forth two codices, and four quinions" (loose gatherings), and when pressed said "If I had more, I would have given them."; "Euticius said" the words "I have none."; at the house of Coddeo "his wife brought forth six codices" and said "I have no more.", and "Bos the public official" was sent in to search and found nothing. By addition that is thirty-three codices and four quinions, one from the meeting house and the rest from seven homes (six yielded books). Source: `optatus-app2`.
+
+**11.11** (One side's account) Silvanus afterwards. The 1917 translator's introduction, which takes the Catholic side, says Silvanus the subdeacon became "the Donatist Bishop of Cirta, the consecrator of Majorinus", and that when he was chosen the people shouted "Traditor est" (he is a betrayer). Victor the Grammarian, the schoolteacher who gave up his books in 303, was the first witness at the trial of 320. He said there: "They came to my house in my absence. The magistrates went in and carried off my codices." The deacon Nundinarius answered that at the inquiry he had said he gave them up: "Why deny things that can be proved?" Source: `optatus-app2` (introduction and opening). Optatus wrote against the Donatists (11.06).
+
+**11.12** (Historical consensus for the document; its meaning debated) A declaration on papyrus from Oxyrhynchus in Egypt, in three copies, dated "5 February a.d. 304" by its editor John Rea (1968). "Aurelius Ammonius, son of Copreus, lector of the former church of the village of Chysis" swears that the church "had neither gold nor silver nor money nor clothes (vestments ?) nor beasts nor slaves nor lands nor property either from grants or bequests, excepting only the bronze gate which was found and delivered to the logistes to be carried down to the most glorious Alexandria". He swears "by the genius of our lords the emperors". It ends: "I, Aurelius Serenus, wrote on his behalf because he does not know letters." Rea calls him a lector "who was illiterate at least in Greek" and writes: "It is doubtful whether we should believe that this village church was extremely poor or suspect that the nil return was part of the Christian resistance". He adds that the removal of the gate "may indicate that the church was dismantled". Later studies of this papyrus (Wipszycka 1983; Choat and Yuen-Collingridge 2009) were not opened. Source: `poxy-33` (P.Oxy. XXXIII 2673).
+
+**11.13** (Historical consensus for the letter; date inferred by its editors) A private letter on papyrus from Oxyrhynchus, assigned to the early fourth century: "Copres to his sister Sarapias, very many greetings." "It became known to us that those who present themselves in court are being made to sacrifice. I made a power-of-attorney in favour of my brother." The case was "about the land". It was written "from a town where he is engaged on legal business". The entry is by Peter Parsons, who says "Copres was a Christian", judging by a sacred abbreviation and a coded Amen, that Sarapias "is probably his wife", and that he "evaded it with the help of a (pagan) friend" and "speaks of it calmly, as of a minor nuisance". It calls this "the first document from Egypt which certainly refers to the persecutions". Lactantius describes the rule: "altars were placed in the courts of justice, hard by the tribunal, that every litigant might offer incense before his cause could be heard". Sources: `poxy-31` (P.Oxy. XXXI 2601); `lactantius-deaths` (15).
+
+**11.14** (Historical consensus: Eusebius against his own stated plan) Those who gave way. Eusebius: "we shall not mention those who were shaken by the persecution". Yet he writes that "a multitude of others, benumbed in spirit by fear, were easily weakened at the first onset"; that one man, dragged to the altar, "was dismissed as if he had sacrificed, though he had not"; and that Romanus, a deacon of Caesarea, saw at Antioch "many men, with women and children, going up in crowds to the idols and sacrificing". Sources: `eusebius-he-8` (8.2.3, 8.3.1-2); `eusebius-martyrs-palestine` (2.1).
+
+**11.15** (Historical consensus) Peter, bishop of Alexandria, set terms for taking back those who had fallen, writing when "the fourth passover of the persecution has arrived" (Easter 306, counting from 303). Those who gave way under torture, and who were "for the third year, bewailing their fault", get "other forty days"; those broken by prison alone, "a year in addition to the foregoing time"; those "betrayed by fear and cowardice" are given the parable of the fig tree left one more year. Those who got round the order by "giving a writing, or sending heathen to do sacrifice instead of themselves" are given "six months' penance". Of "those who have sent Christian slaves to offer sacrifice for them", the slaves, "being threatened by them", "shall during the year show forth the works of penitence", while "the freemen shall be tried by penance for three years". "Against those who have given money that they might be entirely undisturbed by evil, an accusation cannot be brought." Eusebius lists Peter himself among the bishops put to death. Sources: `peter-alexandria-canons` (canons 1, 2, 3, 5, 6, 7, 12); `eusebius-he-8` (8.13.7).
+
+**11.16** (One hostile writer; the critics' books were not read) Lactantius on two men at Nicomedia who wrote against the Christians as the church came down. One, a philosopher, "vomited forth three books against the Christian religion and name", saying it was a philosopher's duty to recall people "to the worship of the gods", so that they "may avoid tortures of the body". The other "was then of the number of the judges, and who was especially the adviser of enacting persecution"; he "composed two books, not against the Christians", "but to the Christians", which Lactantius calls a pose ("lest he might appear to assail them in a hostile manner"), and "endeavoured so to prove the falsehood of sacred Scripture, as though it were altogether contradictory to itself". "He chiefly, however, assailed Paul and Peter, and the other disciples, as disseminators of deceit", men he called "unskilled and unlearned". He "wished to show that Apollonius performed equal or even greater deeds" than Christ. Lactantius admits this man knew the Scriptures so well "that he sometimes appears to have been one of the same sect". He does not name him here; in his other book he calls Hierocles, governor of Bithynia, "the author and adviser of the persecution". The translator of Macarius says Hierocles "wrote two books", often called Philalethes (or "Friend of truth"), addressed "not against the Christians but to them", that Eusebius wrote an answer, and that Eusebius gives a few of its sentences word for word. Sources: `lactantius-institutes-5` (5.2-3); `macarius-apocriticus` (translator's introduction); `lactantius-deaths` (16).
+
+**11.17** (Tradition: one of several explanations the rabbis record, written down later) The Jerusalem Talmud, explaining why Samaritan wine was forbidden, in Heinrich Guggenheimer's English: "But some say, when King Diocletian came here he decided and said, all peoples have to offer libations except the Jews. The Samaritans offered libations and their wine was forbidden." It stands beside other explanations, each opening "But some say". It ties the ruling to a visit and gives no date; it does not mention the orders of 303 and 304. The passage goes on to Rabbi Abbahu of Caesarea. Source: `sefaria-jerusalem_talmud_avodah_zarah-5-4`.
+
+**11.18** (One admiring writer, an eyewitness at Caesarea) "The first of the martyrs of Palestine was Procopius". Ordered "to offer libations to the four emperors", he quoted a line of Homer, "The rule of many is not good; let there be one ruler and one king", and was beheaded. Eusebius gives the day: "the seventh before the ides of June" (7 June), "at Cæsarea in Palestine". Of Pamphilus, his teacher, "my dearest friend", and those who died with him: "They were twelve in all". Pamphilus had been in prison "for two entire years". Source: `eusebius-martyrs-palestine` (1.1-2, 7.4, 11.1, 11.5).
+
+**11.19** (One admiring writer, an eyewitness) Scripture held in memory. Vales, a deacon from Aelia (Jerusalem), one of the twelve: "He had so laid up the memory of them in his heart that he did not need to look at the books if he undertook to repeat any passage of Scripture." John, an Egyptian among the prisoners at the mines, who "had formerly been deprived of his sight": "he had written whole books of the Divine Scriptures", "in fleshy tables of the heart", "so that whenever he wished he could repeat, as if from a treasury of words, any portion of the Scripture". Eusebius: "While I only heard his voice, I thought that, according to the custom in the meetings, he was reading." Both men were put to death, Vales with Pamphilus, John when "forty, lacking one, were beheaded in one day". Source: `eusebius-martyrs-palestine` (11.4, 13.6-10).
+
+**11.20** (Two writers disagree) The palace fires. Lactantius says Galerius "employed private emissaries to set the palace on fire" and laid it on the Christians, and "after an interval of fifteen days, he attempted a second fire". Eusebius says a fire broke out "in the palace at Nicomedia, I know not how, which through a false suspicion was laid to our people". Lactantius says Diocletian then ordered "that all his own domestics should be tortured to force a confession of the plot". Eusebius tells of Peter, a palace servant, before he comes to the fire: he was "commanded to sacrifice", refused, and died under torture. Eusebius also says that "Entire families of the pious" were put to death at Nicomedia, that "Dorotheus and Gorgonius, with many others of the royal household" were put to death, and that "Anthimus, who then presided over the church in Nicomedia, was beheaded". Lactantius says Diocletian forced "his daughter Valeria and his wife Prisca to be polluted by sacrificing". Sources: `lactantius-deaths` (14-15); `eusebius-he-8` (8.6).
+
+**11.21** (Two writers disagree on the buildings) The west. Lactantius: Maximian "enforced the edicts throughout his dominions of Italy", while Constantius "permitted the demolition of churches", which Lactantius calls "mere walls", and harmed no one; the whole earth suffered, he says, "except in the territories of Gaul". Eusebius says of Constantius: "He neither threw down the church buildings, nor did he devise anything else against us." Of Maxentius at Rome: he "at first feigned our faith, in complaisance and flattery toward the Roman people", and so "he commanded his subjects to cease persecuting the Christians". He says Italy, Gaul, Spain, Mauritania and Africa "suffered the war of persecution during less than two years". Gibbon says that in Italy, Africa and perhaps Spain the laws were "suspended or abolished" "at the end of two or three years". Diocletian's reign ended in 305. Sources: `lactantius-deaths` (15); `eusebius-he-8` (8.13.13, 8.14.1); `eusebius-martyrs-palestine` (13.12); `gibbon-16`; `cathen-dioc`.
+
+**11.22** (Eusebius as eyewitness in Egypt) "We, also being on the spot ourselves, have observed large crowds in one day" put to death. He names Philoromus, a high official at Alexandria, and "Phileas, bishop of the church of Thmuis"; their families and "even the judge himself entreated them" to give way, and "both of them were beheaded". Elsewhere, in a general passage that names no province, he says some were maimed and "condemned to the provincial copper mines". Source: `eusebius-he-8` (8.9.4-8, 8.12.10).
+
+**11.24** (Historical consensus; the cause given is one hostile writer's) The end. Eusebius: the persecution "ceased altogether" in the tenth year, "having begun to decrease after the eighth year". Lactantius: "when Galerius was in the eighteenth year of his reign, God struck him with an incurable plague", and no doctor could cure it. His edict followed (12.01). Counting eight years from 303 gives 311. Sources: `eusebius-he-8` (8.16.1); `lactantius-deaths` (33).
+
+**11.25** (Historical consensus) The emperors change. Diocletian abdicated on "1 May, 305", which "brought relief to many provinces. In the East, however, where Galerius and Maximian held sway, the persecution continued to rage" (the encyclopedia's "Maximian" here is the eastern Caesar, Maximinus). Lactantius has Maximian lay down his power with Diocletian. Maxentius was his son, "who obtained the government at Rome". Eusebius: "Maximinus Cæsar having come at that time into the government", and "in the third year of the persecution, edicts of the tyrant were issued for the first time". Sources: `cathen-dioc`; `lactantius-deaths` (18-19, 26); `eusebius-he-8` (8.14.1); `eusebius-martyrs-palestine` (4.1, 4.8).
 
 ### Chapter 12
 
@@ -2019,6 +2111,15 @@ fetched beside it).
 - `cathen-anthony`: E. C. Butler, "St. Anthony", The Catholic Encyclopedia, vol. 1 (New York: Robert Appleton, 1907), New Advent, <https://www.newadvent.org/cathen/01553d.htm>. Scholarly (old). Public domain.
 - Already saved and first used in this chapter: `gibbon-16` for Paul of Samosata; `eusebius-he-6` for Porphyry.
 
+### Opened for chapter 11
+
+- `optatus-app2`: Optatus of Milevis, Against the Donatists, translated by O. R. Vassall-Phillips (London: Longmans, Green, 1917), Appendix 2, "Gesta apud Zenophilum" (the trial before Zenophilus), pp. 346-381, <https://www.tertullian.org/fathers/optatus_10_appendix2.htm>. Primary (translation, with the translator's introduction). The page says: "All material on this page is in the public domain".
+- `poxy-33`: The Oxyrhynchus Papyri, Part XXXIII, edited by Peter Parsons, John Rea and Eric Turner (London: Egypt Exploration Society, 1968), no. 2673, "Declaration of Church Property", edited by J. R. Rea. Read at the Internet Archive: <https://archive.org/download/p.-oxy.-16/Oxyrhynchus%20Papyri/P.%20Oxy.%2033_djvu.txt> and <https://archive.org/download/p.-oxy.-16/Oxyrhynchus%20Papyri/P.%20Oxy.%2033_text.pdf>. Primary with scholarly introduction. © Egypt Exploration Society 1968; rights reserved. The text is machine-read from a scan and has errors.
+- `poxy-31`: The Oxyrhynchus Papyri, Part XXXI, edited by J. W. B. Barns, Peter Parsons, John Rea and Eric G. Turner (London: Egypt Exploration Society, 1966), no. 2601, "Letter from Copres". Read at the Internet Archive: <https://archive.org/download/p.-oxy.-16/Oxyrhynchus%20Papyri/P.%20Oxy.%2031_djvu.txt>. Primary with scholarly introduction. The title page says "All rights reserved". Machine-read text with errors. The preface gives nos. 2601-2 to Mr. Parsons.
+- `peter-alexandria-canons`: Peter of Alexandria, Canonical Epistle (the canons from his sermon on penitence), with the commentaries of Balsamon and Zonaras, translated by James B. H. Hawkins, Ante-Nicene Fathers 6 (Buffalo: Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/0620.htm>. Primary. Public domain.
+- `lactantius-institutes-5`: Lactantius, Divine Institutes, book 5, translated by William Fletcher, Ante-Nicene Fathers 7 (Buffalo: Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/07015.htm>. Primary. Public domain.
+- `sefaria-jerusalem_talmud_avodah_zarah-5-4`: Jerusalem Talmud, Avodah Zarah 5:4, "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer" (Berlin: De Gruyter, 1999-2015), Sefaria, <https://www.sefaria.org/api/v3/texts/Jerusalem_Talmud_Avodah_Zarah.5.4?version=english>. Primary (modern scholarly translation). Licence as Sefaria's record gives it: CC-BY.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -2206,3 +2307,19 @@ fetched beside it).
 - Hopkins's six million (10.22) is a benchmark he declines to vouch for.
 - The date the Caesars were appointed: the encyclopedia says 292; 293 is the year usually given now, but no modern source for it was opened. The story says "in the early 290s".
 - Only three writers carry most of this chapter, and two of them (Eusebius, Lactantius) are partisans. Modern sources opened for it: Brink 2005, the Museum of the Bible and Biblical Archaeology Society pages, Kropff 2016, Hopkins 1998.
+
+### Chapter 11, still open
+
+- How many died (11.07). Only Gibbon's count from Eusebius was read, and Gibbon counts court sentences alone. A modern figure (3,000 to 3,500, credited to W. H. C. Frend) turned up only at second hand and is not used.
+- How many gave way. No source counts them. Eusebius says he will not tell it, then calls them a multitude.
+- Whether the church at Chysis was as poor as its reader swore, and whether a reader who could not sign in Greek could read in Egyptian (11.12). Rea leaves both open; two later studies were not opened.
+- Who appeared in court for Copres (11.13). He says his brother; the edition takes that to be a friend who was not a Christian. The letter has no date.
+- What became of Catullinus and Marcuclius after their arrest at Cirta (11.10), and what the store of clothing was for (11.09).
+- The Cirta minutes survive because Catholics used them against the Donatist bishop Silvanus. The 303 minutes are a town official's record and are usually trusted; the frame around them is partisan, and so is the translator (11.11). No Donatist account was read.
+- The identity of Lactantius's second critic with Hierocles (11.16) rests on matching two of his phrases. The philosopher is not named at all. Neither man's book was read. Eusebius's answer to Hierocles, which quotes a few sentences of it, was not opened.
+- Who set the palace fires (11.20).
+- Whether Constantius pulled down churches (11.21).
+- The Talmud's line on Diocletian and the Jews (11.17) is one explanation among several in a text compiled later; no Roman source read here states the exemption.
+- The date of the first day at Nicomedia, 23 or 24 February (11.01), and the year 311 for Galerius's illness, which is reckoned here and not stated in a source read (11.24).
+- The Phrygian town (11.05): unnamed, and told two ways, by Eusebius (a town, soldiers) and by Lactantius (a congregation, one man).
+- Modern sources opened: Rea 1968 and the 1966 edition of the Copres letter (both older than 1980), Guggenheimer's translation, Hopkins 1998. No study of the persecution written since 1980 was read through, which falls short of the two asked for.
