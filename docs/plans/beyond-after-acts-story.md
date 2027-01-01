@@ -466,7 +466,9 @@ These pages never mention Lyons. Irenaeus is mostly explaining why people do wro
 
 He did write a letter called "That God is not the Author of Evil", to the same Florinus. The part Eusebius copied out is the part about Polycarp.
 
-The question did not stay in Gaul. About 203 it was put again across the sea, at Carthage in North Africa. This time one of the prisoners, a young married woman named Perpetua, wrote down her own days in prison.
+> **Another teacher, in his own words.** _Doctrine taking shape._ Irenaeus aimed his book above all at "the disciples of Ptolemæus". A letter by this Ptolemy survives, to a woman he calls "my dear sister Flora". Some say God the Father gave the Law of Moses, he tells her, and some say the Devil. "Both are completely in error". Parts came from Moses and the elders, and the rest from the maker of the world, who stands between the two and is "just". Only the Father is perfectly good. Ptolemy claimed an "apostolic tradition". In 1945 many writings, some from this school, were found at Nag Hammadi in Egypt. One begins, "The gospel of truth is joy", and may be the Gospel of Truth that Irenaeus attacked. Such writers are usually called Gnostics. In 1996 Michael Allen Williams argued that they differ too much for one name. Edward Moore answers that writers of their own day, mostly their opponents, should count for more.
+
+The question of suffering did not stay in Gaul. About 203 it was put again across the sea, at Carthage in North Africa. This time one of the prisoners, a young married woman named Perpetua, wrote down her own days in prison.
 
 ## A young mother in Carthage
 
@@ -577,6 +579,8 @@ Ambrose then paid for a writing workshop. Origen "dictated to more than seven am
 > **An empress sends for a Bible teacher.** _How the faith spread._ The emperor Alexander's mother, "Mammæa by name", was staying at Antioch in Syria when Origen's name reached her. Eusebius says "she sent for him with a military escort". He stayed a while, showed her "many things which were for the glory of the Lord", and hurried back to his school. Eusebius calls her "a most pious woman". He does not say she became a Christian.
 
 His own bishop, Demetrius, turned against him. The bishops of Caesarea and Jerusalem "ordained him a presbyter", an elder of the church. Demetrius answered by writing about the deed of Origen's youth "to the bishops throughout the world". Eusebius puts it down to envy. But Origen taught under Demetrius, and the two had ordained him without telling Demetrius. A later report says councils at Alexandria banished Origen and took away his rank. About 232 he settled at Caesarea, on the coast of Palestine.
+
+> **A rabbi gathers the arguments.** _Practice taking shape._ In the same land, about 200, Rabbi Judah the Prince, head of the Jews of Palestine, completed the Mishnah. It gathers the rulings of generations of rabbis, often with both sides of a dispute, on fields, festivals, marriage, damages, sacrifices and purity. The Temple had been gone for over a century, yet its rites have a large place. Its return, says the historian Lawrence Schiffman, was "still a living hope". Holy days were kept without it. On Passover night a child asks, "Why is this night different from all other nights?" Even the poorest get four cups of wine. "In each and every generation a person must view himself as though he personally left Egypt". The Day of Atonement does not clear someone who has wronged another "until he appeases the other person". And study of the Torah, God's teaching, is equal to honouring parents, doing right and making peace.
 
 ### A Bible in six columns
 
@@ -766,9 +770,11 @@ Dionysius ruled the same way for the dying at Alexandria. Another Serapion there
 
 At Rome a presbyter named Novatian would not have it. For him the fallen could not be restored by the church at all. So Rome had two bishops: Cornelius, and Novatian, who had himself made bishop against him. His followers called themselves the pure. Sixty bishops met and ruled that the fallen should be treated "with the medicines of repentance".
 
-Yet earlier, while Rome had no bishop, Novatian himself had written the Roman clergy's letter on the question. It said the dying who repented should be given "cautious and careful help", and the rest should wait. What he taught after the split we have here from his opponents.
-
 > **How big was the church at Rome?** _How the faith spread._ In a letter against Novatian, Cornelius lists who the Roman church paid or fed about 251: "forty-six presbyters, seven deacons, seven sub-deacons, forty-two acolyths, fifty-two exorcists, readers, and janitors, and over fifteen hundred widows and persons in distress". Presbyters were elders; acolytes were assistants; janitors kept the doors. In 1776 the historian Edward Gibbon reasoned from it to the whole flock: "we may venture to estimate the Christians of Rome at about fifty thousand". That is a guess built on one list, and he says so himself with the word venture.
+
+Novatian had once sounded milder. While Rome had no bishop, he himself had written the Roman clergy's letter on the question. It said the dying who repented should be given "cautious and careful help", and the rest should wait. What he taught after the split we have here from his opponents.
+
+> **Who could overrule a bishop?** _Practice taking shape._ If people baptized by Novatian's followers or other breakaway groups came over, must they be baptized? Yes, said Cyprian: the only baptism is the church's. Stephen, bishop of Rome from 254, said to lay hands on them and no more, as had been "handed down". Baptism in Christ's name, he argued, already gave "the grace of Christ". (Only his opponents quote him here.) In 256 Cyprian told a council at Carthage that none of them was "a bishop of bishops" who could force the rest. Firmilian of Cappadocia was angry that Stephen, who claimed "the succession from Peter", accepted such baptisms. Stephen refused communion with those who rebaptized; Dionysius pleaded with him. Some sixty years earlier, Victor of Rome had tried to cut off the churches of Asia over the date of Easter. Irenaeus agreed on the date but urged peace. On baptism Africa soon followed Rome; some in the East did not for centuries.
 
 ### The sickness
 

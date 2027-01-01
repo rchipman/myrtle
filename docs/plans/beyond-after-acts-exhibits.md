@@ -14,7 +14,7 @@ Each has a one-minute point that stands alone, then layers that open one at a ti
 | --- | --- | --- |
 | 1 | Prove you sacrificed | 9 |
 | 2 | Bring out the books | 11 |
-| 3 | One God, three religions begins | 2, 3, 4, 8 |
+| 3 | One God, three religions begins | 2, 3, 4, 7, 8 |
 | 4 | The little pitcher | 6 |
 | 5 | What did Constantine see? | 12 |
 | 6 | Who are these women? | 8 |
@@ -80,13 +80,14 @@ Each has a one-minute point that stands alone, then layers that open one at a ti
 3. **Different days.** An early church manual moves the fast days. Ignatius argues against keeping the Sabbath. That he has to argue suggests others disagreed. Who they were is not settled, and some may not have been born Jewish.
 4. **Trypho and Justin.** A Jewish refugee and a Christian teacher argue over the same Scriptures, in Justin's telling only, and part as friends. Justin also says the war was a just punishment on Trypho's people for the death of Jesus. That is told plainly, as his charge.
 5. **After Hadrian's war.** Jews are barred from Jerusalem. Eusebius says its church was now made up of Gentiles. Its bishops until then, he had read, were "of Hebrew descent".
-6. **Still neighbours.** At Dura-Europos, in the years before the town fell in 256, a painted synagogue and a painted Christian house stand about 200 metres apart.
+6. **The Mishnah.** About 200, Rabbi Judah the Prince completes the rabbis' collected rulings. Its own words on Passover night and the Day of Atonement show holy days kept with no Temple, and the hope of one again.
+7. **Still neighbours.** At Dura-Europos, in the years before the town fell in 256, a painted synagogue and a painted Christian house stand about 200 metres apart.
 
 The third religion comes later. This exhibit is the first part of a thread that later rooms carry on.
 
 **Sees, hears, does.** Sees two lines that start as one and move apart along a timeline, blurred where the sources are unsure. Taps a point to hear a Jewish voice and a Christian voice from that time, or to be told that only one survives. Can switch the same event between its tellers.
 
-**From.** Chapter 2: "The brother of Jesus", "A coffin at the gate", "Another means of atonement", "Who is a Jew?". Chapter 3: "Ten leopards" and its aside on Wednesdays and Fridays. Chapter 4: "A refugee from Judaea", "Whose Scriptures?". Chapter 8: "The synagogue down the street". Notes 2.04 to 2.07, 2.11, 2.24, 2.25, 2.28 to 2.33, 3.08, 3.26, 3.28, 4.15 to 4.23, 8.05, 8.22 to 8.24.
+**From.** Chapter 2: "The brother of Jesus", "A coffin at the gate", "Another means of atonement", "Who is a Jew?". Chapter 3: "Ten leopards" and its aside on Wednesdays and Fridays. Chapter 4: "A refugee from Judaea", "Whose Scriptures?". Chapter 7: the aside "A rabbi gathers the arguments" in "Seven secretaries". Chapter 8: "The synagogue down the street". Notes 2.04 to 2.07, 2.11, 2.24, 2.25, 2.28 to 2.33, 3.08, 3.26, 3.28, 4.15 to 4.23, 7.37 to 7.39, 8.05, 8.22 to 8.24.
 
 **Verse.** Hosea 6:6, "For I desire mercy, not sacrifice". Yohanan quotes it in the rabbis' telling (2.05); Jesus quotes it in Matthew 9:13 and 12:7 (2.24). The sources do not link the two.
 
@@ -216,14 +217,14 @@ The third religion comes later. This exhibit is the first part of a thread that 
 
 **Under it.**
 
-1. Each answer in its author's words, with the best objection to it. Marcion is known only from his opponents, and that is said.
+1. Each answer in its author's words, with the best objection to it. Marcion is known only from his opponents, and that is said. Ptolemy, of the school Irenaeus wrote against, speaks for himself: the world's maker is "just", and only the Father is perfectly good. How evil began, his letter puts off for another day.
 2. What the believers of Lyons themselves said about why it happened.
 3. The Bible passages that troubled them: Pharaoh's hardened heart, the potter and the clay, Isaiah 45:7.
 4. What the answers did to the church: Marcion's followers a separate body, and Origen condemned long after his death. Whether the council of 553 did that is argued.
 
 **Sees, hears, does.** Starts from the question, asked by Avida, one of the company in Bardaisan's dialogue: why didn't God make us unable to do wrong? Picks up a harp, a lump of wax and one of mud, or a child's cup, and hears whose answer it is. Can leave without choosing. Avida had said, "I cannot believe unless I be convinced."
 
-**From.** Chapter 4: "Whose Scriptures?". Chapter 5: "Where is their God?", "The hand of the maker". Chapter 7: "Wood, stones and free will". Chapter 8: "A harp that another plays". Notes 4.04, 4.24, 5.21 to 5.23, 5.26 to 5.29, 7.17 to 7.24, 8.10, 8.11.
+**From.** Chapter 4: "Whose Scriptures?". Chapter 5: "Where is their God?", "The hand of the maker" and its aside "Another teacher, in his own words". Chapter 7: "Wood, stones and free will". Chapter 8: "A harp that another plays". Notes 4.04, 4.24, 5.21 to 5.23, 5.26 to 5.29, 5.32 to 5.34, 7.17 to 7.24, 8.10, 8.11.
 
 **Verse.** Romans 8:18, "our present sufferings are not comparable to the glory that will be revealed in us". The letter from Lyons quotes it of its own dead and imprisoned (5.22, 5.23).
 
@@ -261,11 +262,11 @@ The third religion comes later. This exhibit is the first part of a thread that 
 
 **The range, its author and method.** The staff comes to 154 besides the bishop. That and the 1,500 are Cornelius's own figures. How many Christians Rome had is a guess: Gibbon, in 1776, said about 50,000 in a city of at least a million, by comparing Antioch and supposing how many believers it takes to support that many poor. No other estimate was read, so the chart shows one guess, with his name on it, and no upper or lower limit.
 
-**Under it.** What each job was called; why Cornelius was counting, in the middle of a fight over who was bishop; how Gibbon got from 1,500 to 50,000.
+**Under it.** What each job was called; why Cornelius was counting, in the middle of a fight over who was bishop; how Gibbon got from 1,500 to 50,000. And how far Rome's word reached: Stephen and Cyprian on baptism, with Victor and Easter before them, each side quoted, and no verdict.
 
 **Sees, hears, does.** Sees 154 figures, then the 1,500 fill in behind them. Then sets how many believers it would take to support one person in need, and sees the total change.
 
-**From.** Chapter 9, the aside "How big was the church at Rome?" in "Notes from the prison". Notes 9.05, 9.21, and "Numbers worth a chart", 2.
+**From.** Chapter 9, the aside "How big was the church at Rome?" and "Who could overrule a bishop?" in "Notes from the prison". Notes 9.05, 9.21, 9.29 to 9.31, and "Numbers worth a chart", 2.
 
 **Verse.** None: Cornelius's list as we have it quotes none.
 

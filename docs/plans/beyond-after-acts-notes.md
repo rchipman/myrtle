@@ -801,7 +801,8 @@ _The hand of the maker_
 - So his advice is to wait. For you did ...: 5.29
 - These pages never mention Lyons. Irenaeus is mostly explaining ...: 5.26, 5.29
 - He did write a letter called That God is ...: 5.10, 5.30
-- The question did not stay in Gaul. About 203 ...: 5.31
+- Another teacher, in his own words. Doctrine taking shape. ...: 5.32, 5.33, 5.34
+- The question of suffering did not stay in Gaul. ...: 5.31
 
 ### Chapter 6: A young mother in Carthage
 
@@ -875,6 +876,7 @@ _Seven secretaries_
 - Ambrose then paid for a writing workshop. Origen dictated ...: 7.13
 - An empress sends for a Bible teacher. How the ...: 7.06
 - His own bishop, Demetrius, turned against him. The bishops ...: 7.12, 7.14
+- A rabbi gathers the arguments. Practice taking shape. In ...: 7.37, 7.38, 7.39
 
 _A Bible in six columns_
 
@@ -999,8 +1001,9 @@ _Notes from the prison_
 - When the danger eased in 251, the bishops of ...: 9.20
 - Dionysius ruled the same way for the dying at ...: 9.28
 - At Rome a presbyter named Novatian would not have ...: 9.04
-- Yet earlier, while Rome had no bishop, Novatian himself ...: 9.21
 - How big was the church at Rome? How the ...: 9.05
+- Novatian had once sounded milder. While Rome had no ...: 9.21
+- Who could overrule a bishop? Practice taking shape. If ...: 9.29, 9.30, 9.31
 
 _The sickness_
 
@@ -1443,6 +1446,12 @@ _What favour brought_
 
 **5.31** (Historical consensus) What came next in North Africa: Perpetua and Felicitas "suffered at Carthage, 7 March 203", and the account of it contains "the narrative and the visions of Perpetua" herself. It calls her "a young married lady of noble birth". Source: `cathen-perpetua`.
 
+**5.32** (Historical consensus) Whom Irenaeus wrote against. He had read "some of the Commentaries, as they call them, of the disciples of Valentinus", and met some of them. "I refer especially to the disciples of Ptolemæus, whose school may be described as a bud from that of Valentinus." His complaint: "their language resembles ours, while their sentiments are very different". Ptolemy is dated about 140, and Edward Moore says "We know next to nothing about his life". Sources: `irenaeus-ah-1-pref` (1 preface 2); `iep-gnosticism`.
+
+**5.33** (Historical consensus) Ptolemy's Letter to Flora, "preserved verbatim by St. Epiphanius", a later Christian opponent. It speaks to "my dear sister Flora". On who gave the Law: "Some say that it is legislation given by God the Father", others "the Devil who causes destruction"; "Both are completely in error". The Law has three authors: "The first part must be attributed to God alone", "the second to Moses", "and the third to the elders of the people". The god of that first part is not the perfect Father. He is "the demiurge and maker of this universe", rightly called "intermediate", "neither good nor evil or unjust, but can properly be called just". Of the Father: "there is only a single good God". Against those who give the world to the Devil, he says creation is the work of "the one who is just and hates evil". He hopes Flora will be "judged worthy of the apostolic tradition which we too have received by succession", and says his side can "prove all our points by the teaching of the Savior". How evil came from one good beginning he puts off: "do not let this trouble you for the present". Sources: `ptolemy-flora`; `iep-gnosticism` (for how the letter survives).
+
+**5.34** (Debated) Nag Hammadi, and the word Gnostic. Edward Moore tells of "the discovery in 1945, in Egypt, of a large collection of Coptic Gnostic codices, now known as the Nag Hammadi Collection", which "contains works of the Valentinian School". One of them opens, "The gospel of truth is joy to those who have received from the Father of truth the gift of knowing him". Irenaeus says Valentinus's followers "entitle their comparatively recent writing the Gospel of Truth, though it agrees in nothing with the Gospels of the Apostles". Harold Attridge and George MacRae call it "quite possible that it is identical with the work known to Irenaeus"; not certain. On the name: study of the collection "has led certain scholars to question the existence of any unified movement" of that name. Moore sums up Michael Allen Williams's book of 1996, subtitled An Argument For Dismantling A Dubious Category: "the extreme diversity underlying the texts" "casts doubt on the existence of anything like a Gnostic religion". Moore's own answer is that the church writers and philosophers "who were living and working side by side, and almost always in conflict with, members of the Gnostic sects, should be given priority over any modern attempts to revise our understanding". Williams's book was not read; his case is known here only through Moore. Sources: `iep-gnosticism`; `gospel-truth`; `ecw-gospel-truth`; `irenaeus-ah-3` (3.11.9).
+
 ### Chapter 6
 
 **6.01** (Historical consensus) The trial record of twelve Christians from Scilli at Carthage, dated by its consuls, "on the seventeenth day of July". Six are named at the opening and twelve in the sentence. The governor: "What are the things in your chest?" Speratus: "Books and epistles of Paul, a just man." The Livius page heads the text "executed in 180 CE"; the record itself gives only the consuls. Sources: `scillitan`; `livius-scillitan`.
@@ -1585,6 +1594,12 @@ _What favour brought_
 
 **7.36** (Historical consensus) Origen's reply on the empire: if all the Romans became Christians, "they will, when they pray, overcome their enemies; or rather, they will not war at all". In the same place he says of the Jews, who "have not a plot of ground nor a habitation left to them", that "the entire blame is to be laid upon their crimes, and especially upon their guilt in the treatment of Jesus". Source: `origen-celsum-8` (8.69-70).
 
+**7.37** (Historical consensus) The Mishnah and its maker. Lawrence Schiffman: "The redaction of the Mishnah by Rabbi Judah the Prince (ca. 200 C.E.) represented the end of a process, although the extent of his contribution should not be minimized." It gives "variant rulings on many subjects" with "information on majority and minority status of rulings". Much of its plan may be older: "Later tradition and many modern scholars ascribe the basic subject classification" to Rabbi Akiva. Judah was "born about 135; died about 220", head of the Jews of Palestine (the patriarch), and worked at Bet She'arim and then Sepphoris, in Galilee. Schechter and Bacher note that the work "was completed, however, only after Judah's death", as sayings of his son are in it. Schiffman holds that Judah "promulgated his Mishnah in oral form"; others have thought he wrote it down. Sources: `cojs-mishnah-redaction`; `jewishenc-judah-i`; `jewishenc-mishnah`.
+
+**7.38** (Historical consensus) What is in it. "The material was organized into six orders": "Agricultural Laws" (which opens with "prayers and benedictions"), "Holy Occasions, Festivals", "Women, Marriage Law", "Damages and Civil Law", "Sacrifices" and "Purification Rituals". Schiffman says it is "firmly anchored in a Temple-centered reality", though it was not made in the days of the Temple: "it was edited in an atmosphere in which the restoration of a Temple-centered reality was still a living hope". The Temple was burned in 70 (chapter 2). Source: `cojs-mishnah-redaction`.
+
+**7.39** (Historical consensus) Holy days and study, in the Mishnah's words. Passover: charity must not give a poor person "less than four cups of wine". The child's question: "Why is this night different from all other nights?" One question belonged to the days "When the Temple was standing". "In each and every generation a person must view himself as though he personally left Egypt". Rabbi Akiva's blessing looks to future feasts, "happy over the building of Your city". The Day of Atonement: "for transgressions between a person and another, Yom Kippur does not atone until he appeases the other person"; Akiva adds, "It is your Father in Heaven" who purifies Israel. Deeds whose reward is in this world and the next: "Honoring one's father and mother; The performance of righteous deeds; And the making of peace between a person and his friend; And the study of the torah is equal to them all." The Davidson English mixes the Mishnah's words with a modern explanation, so only its plainest lines are quoted. Sources: `sefaria-mishnah_pesachim-10` (10:1, 10:4 to 10:6); `sefaria-mishnah_yoma-8` (8:9); `sefaria-mishnah_peah-1` (1:1).
+
 ### Chapter 8
 
 **8.01** (Historical consensus) The Chronicle of Edessa, a Syriac list of the city's events put together in the sixth century from older records (its last entries, as the translator reckons them, fall about 540), has a flood "In the year 513, in the reign of Severus, and in the reign of Abgar the king", in "the month Tishrin the latter (i. e., November)". Among the losses: "And they destroyed the temple of the church of the Christians." It is the earliest mention of a church building in the sources saved for this story. Source: `chronicle-edessa` (entry 8).
@@ -1696,6 +1711,12 @@ _What favour brought_
 **9.27** (Historical consensus) How it ended. Decius died in battle in 251: he "was suddenly surrounded by the barbarians, and slain, together with great part of his army". Valerian was captured: "having been made prisoner by the Persians", by their king Sapores (Shapur), the same king who took Dura (8.13). Eusebius: "Valerian was reduced to slavery by the barbarians", and his son Gallienus "directed the bishops to perform in freedom their customary duties"; another order let them "take possession again of the so-called cemeteries". Chapter 10 takes up the forty years after this, about 260 to 303, as the plan has them. Lactantius, who tells the deaths of both emperors, was a Christian writing to show that persecutors end badly. Sources: `lactantius-deaths` (4-5); `eusebius-he-7` (7.13).
 
 **9.28** (Historical consensus) Others who died under Decius, from Eusebius: at Rome "Fabianus suffered martyrdom"; Alexander, bishop of Jerusalem, "fell asleep in prison"; Babylas of Antioch died in prison too. Origen was tortured and lived (chapter 7). At Alexandria an old man named Serapion, who had sacrificed and been refused ever since, sent his grandson at night for a presbyter; the presbyter was ill and "gave the boy a small portion of the eucharist". Dionysius had ordered that the dying "should receive remission"; he gave the rule before Serapion's last night ("as I had commanded"), but nothing dates either against the African council of 251. This Serapion is not the Serapion killed by the mob (9.11). Sources: `eusebius-he-6` (6.39.1-5, 6.44.2-5).
+
+**9.29** (Historical consensus) The quarrel over baptism, 255 to 256. Cyprian held that the baptism of breakaway groups was none, Novatian's included; a council of 255 and two in 256 agreed with him. At the council of September 256 he ruled out forcing anyone, "judging no man, nor rejecting any one from the right of communion, if he should think differently from us. For neither does any of us set himself up as a bishop of bishops, nor by tyrannical terror does any compel his colleague to the necessity of obedience". To Stephen he had written that "each prelate has in the administration of the Church the exercise of his will free". His case: "there is only one baptism, which is with us, and is within". He also called Stephen's view "error" and the work of "human tradition". Whether that council met before or after Stephen's answer came is argued. Africa "came into line soon after St. Cyprian"; in the East "For centuries the practice persisted, at least in the case of some of the heresies". Stephen became bishop on "12 May, 254". Sources: `cyprian-council-256`; `cyprian-ep-71`; `cyprian-ep-73`; `cathen-cyprian`.
+
+**9.30** (Historical consensus) Stephen's side. His letters are not among the sources saved; his words come through Cyprian and Firmilian, who were against him, and Eusebius reports his view. Cyprian quotes him: "If any one, therefore, come to you from any heresy whatever, let nothing be innovated (or done) which has not been handed down, to wit, that hands be imposed on him for repentance". Firmilian quotes him: "the name of Christ is of great advantage to faith and the sanctification of baptism; so that whosoever is anywhere so-ever baptized in the name of Christ, immediately obtains the grace of Christ". Eusebius thinks Stephen's was the old way: "the ancient custom prevailed in regard to such, that they should receive only the laying on of hands with prayers." Firmilian, bishop of Caesarea in Cappadocia, answers that his own church had always baptized them, and is "justly indignant" that Stephen "so boasts of the place of his episcopate, and contends that he holds the succession from Peter". He says Stephen would not see the African bishops sent to him, and told Stephen, "it is yourself that you have cut off". Dionysius of Alexandria reports Stephen's letter about Firmilian and others, "saying that he would not commune with them for this same cause; namely, that they re-baptized heretics", and adds, "I wrote entreating him concerning all these things". Sources: `cyprian-ep-73` (1); `cyprian-ep-74` (17, 18, 19, 24, 25); `eusebius-he-7` (7.2 to 7.5).
+
+**9.31** (Historical consensus) Victor and Easter, about 190 or soon after (he became bishop "In the tenth year of the reign of Commodus", about 189). The churches of Asia kept the fast's end on the fourteenth day of the moon; most others on a Sunday. Polycrates of Ephesus wrote to Victor that Philip, John and Polycarp "observed the fourteenth day of the passover according to the Gospel". "Thereupon Victor, who presided over the church at Rome, immediately attempted to cut off from the common unity the parishes of all Asia". "But this did not please all the bishops. And they besought him to consider the things of peace". Irenaeus kept Sunday himself, yet "fittingly admonishes Victor that he should not cut off whole churches of God which observed the tradition of an ancient custom". He recalled that Polycarp and Anicetus of Rome had differed on it and "parted from each other in peace". Source: `eusebius-he-5` (5.23 to 5.24).
 
 ### Chapter 10
 
@@ -2173,6 +2194,11 @@ fetched beside it).
 - `bmcr-moss-2012`: Diane Fruchtman, review of Candida R. Moss, Ancient Christian Martyrdom: Diverse Practices, Theologies, and Traditions (Yale University Press, 2012), Bryn Mawr Classical Review 2012.12.24, https://bmcr.brynmawr.edu/2012/2012.12.24/. Scholarly; rights reserved (open access).
 - `henten-moss-review`: Jan Willem van Henten, review of the same book, Review of Biblical Literature 16 (2014), 487 and following, author's accepted manuscript at the University of Amsterdam, https://pure.uva.nl/ws/files/1521140/147330_8587_9411.pdf. Scholarly; rights reserved.
 - `haines-marcus-christians`: C. R. Haines, "Note on the Attitude of Marcus towards the Christians", in his translation The Communings with Himself of Marcus Aurelius Antoninus (1916; publisher not given on the page opened), as transcribed at Wikisource, https://en.wikisource.org/wiki/Marcus_Aurelius_(Haines_1916)/Note_on_Christians. Scholarly (a translator's note, over a century old); listed at Wikisource as public domain.
+- `irenaeus-ah-1-pref`: Irenaeus, Against Heresies, book 1, preface, translated by Alexander Roberts and William Rambaut, Ante-Nicene Fathers 1 (Christian Literature Publishing Co., 1885), New Advent, https://www.newadvent.org/fathers/0103100.htm. Primary; translation public domain.
+- `ptolemy-flora`: Ptolemy, Letter to Flora, in English, at Early Christian Writings, http://www.earlychristianwritings.com/text/flora.html. Primary; the page names no translator, so treat the translation as rights reserved.
+- `gospel-truth`: The Gospel of Truth, translated by Robert M. Grant, at Early Christian Writings, http://www.earlychristianwritings.com/text/gospeltruth.html. Primary; translation rights reserved.
+- `ecw-gospel-truth`: Peter Kirby, "Gospel of Truth", Early Christian Writings, http://www.earlychristianwritings.com/gospeltruth.html, quoting Harold W. Attridge and George W. MacRae in The Nag Hammadi Library in English, p. 38. Scholarly (a guide page quoting scholars); rights reserved.
+- `iep-gnosticism`: Edward Moore, "Gnosticism", Internet Encyclopedia of Philosophy, https://iep.utm.edu/gnostic/. Scholarly; rights reserved.
 - Already saved and used here for the first time in this story: `hopkins-1998` (Keith Hopkins, "Christian Number and its Implications", Journal of Early Christian Studies 6, 1998, 185-226, as reprinted in his Sociological Studies in Roman History; scholarly, rights reserved).
 
 ### Opened for chapter 6
@@ -2193,6 +2219,11 @@ fetched beside it).
 - `iep-origen`: Edward Moore, "Origen of Alexandria", Internet Encyclopedia of Philosophy, <https://iep.utm.edu/origen-of-alexandria/>. Scholarly. Rights reserved.
 - `celsus-world-excerpt`: James Carleton Paget and Simon Gathercole, Introduction to Celsus in his World: Philosophy, Polemic and Religion in the Second Century (Cambridge University Press, 2021), publisher's excerpt, <https://assets.cambridge.org/97811088/32441/excerpt/9781108832441_excerpt.pdf>. Scholarly. Rights reserved.
 - `ora-celsus`: Teresa Morgan, "Origen's Celsus and Imperial Greek Religiosity", chapter 5 of the same book, author's copy in the Oxford University Research Archive, <https://ora.ox.ac.uk/objects/uuid:4383768a-cfa6-46d0-b29b-1f61cc2df30d/files/rcz30pt46q>. Scholarly. Rights reserved.
+- `cojs-mishnah-redaction`: Lawrence H. Schiffman, "The Redaction of the Mishnah", from his From Text to Tradition (Ktav, 1991), Center for Online Judaic Studies, <https://cojs.org/the_redaction_of_the_mishnah/>. Scholarly. Rights reserved.
+- `jewishenc-mishnah`: Jacob Zallel Lauterbach and others, "Mishnah", The Jewish Encyclopedia vol. 8 (Funk and Wagnalls, 1901 to 1906), <https://www.jewishencyclopedia.com/articles/10879-mishnah>. Scholarly (old). Public domain.
+- `jewishenc-judah-i`: Solomon Schechter and Wilhelm Bacher, "Judah I.", The Jewish Encyclopedia (Funk and Wagnalls, 1901 to 1906), <https://www.jewishencyclopedia.com/articles/8963-judah-i>. Scholarly (old). Public domain.
+- `sefaria-mishnah_pesachim-10`, `sefaria-mishnah_yoma-8`: Mishnah Pesachim 10 and Yoma 8, William Davidson Edition, Sefaria, <https://www.sefaria.org/Mishnah_Pesachim.10> and <https://www.sefaria.org/Mishnah_Yoma.8>. Primary. Creative Commons BY-NC: not for commercial use, so clear it or change the translation before any page quotes it.
+- `sefaria-mishnah_peah-1`: Mishnah Peah 1, Mishnah Yomit, translated by Joshua Kulp, Sefaria, <https://www.sefaria.org/Mishnah_Peah.1>. Primary. Creative Commons BY.
 
 ### Opened for chapter 8
 
@@ -2211,6 +2242,8 @@ fetched beside it).
 - `csun-libellus`: John Paul Adams, course page giving P.Mich. inv. 263 (P.Mich. III 158) in English, California State University, Northridge. Primary (translation). <http://www.csun.edu/~hcfll004/libellus.html>. Rights reserved.
 - `huebner-2021`: Sabine R. Huebner, "The 'Plague of Cyprian': A revised view of the origin and spread of a 3rd-c. CE pandemic", Journal of Roman Archaeology 34 (2021), 151-174, Cambridge University Press, open access. Scholarly. Creative Commons BY 4.0.
 - `cyprian-ep-02`, `cyprian-ep-05`, `cyprian-ep-07`, `cyprian-ep-10`, `cyprian-ep-11`, `cyprian-ep-14`, `cyprian-ep-16`, `cyprian-ep-20`, `cyprian-ep-21`, `cyprian-ep-22`, `cyprian-ep-30`, `cyprian-ep-33`, `cyprian-ep-34`, `cyprian-ep-51`: Cyprian of Carthage, Letters, translated by Robert Ernest Wallis, Ante-Nicene Fathers 5 (Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/050602.htm> and the pages numbered likewise. Primary. Public domain. The numbers are this edition's; modern editions number the letters differently (this 14 is 20 there, this 51 is 55). Letter 30, <https://www.newadvent.org/fathers/050630.htm>, is the Roman clergy's letter to Cyprian that Cyprian says Novatian wrote (9.21). Letters 5, 7, 10, 11, 22, 33 and 34 were saved and not used.
+- `cyprian-ep-71`, `cyprian-ep-73`, `cyprian-ep-74`: three more of the Letters in the same translation: Cyprian and his council to Stephen, Cyprian to Pompeius, and Firmilian to Cyprian, New Advent, <https://www.newadvent.org/fathers/050671.htm>, 050673.htm and 050674.htm. Primary. Public domain. Modern editions number them 72, 74 and 75.
+- `cyprian-council-256`: The Seventh Council of Carthage under Cyprian, translated by Robert Ernest Wallis, Ante-Nicene Fathers 5 (Christian Literature Publishing, 1886), New Advent, <https://www.newadvent.org/fathers/0508.htm>. Primary. Public domain.
 
 ### Opened for chapter 10
 
@@ -2371,6 +2404,8 @@ Looked for and not opened: Nixon and Rodgers's own book on the panegyrics (read 
 - Whether the John Polycarp knew was the apostle: left as Irenaeus has it, in his words.
 - Whether Irenaeus wrote the Lyons letter: proposed and doubted; only Fruchtman's one-line report of Moss was opened.
 - How readers since have judged Irenaeus's answer (the modern name "soul-making" for this line of thought, and John Hick's use of it) is remembered, not sourced, and is left out.
+- Ptolemy the letter-writer and the Ptolemy whose followers Irenaeus met are taken as one man, as Moore takes them. No study that doubts it was opened.
+- Who made and who hid the Nag Hammadi books, and how they were found: not told, as no source on it was opened. Michael Williams's own book was not opened either (5.34).
 
 ### Chapter 6, still open
 
@@ -2396,6 +2431,8 @@ Looked for and not opened: Nixon and Rodgers's own book on the panegyrics (read 
 - Why Demetrius turned on Origen: Eusebius says envy; Prat gives the bishop's grievance over the ordination, and the councils on Photius's later report of a lost book.
 - Callistus (7.07) is left out: the one source is his enemy, and the chapter had no room to weigh it.
 - Left out for want of a saved source: Porphyry's remarks on Origen in detail, the teacher Ammonius, the story that Origen prophesied the devil's salvation.
+- Whether the Mishnah was first written down or learned by heart (7.37), and how much of it is older than Judah. The chapter says only that he completed it.
+- How many Jews lived by the rabbis' rulings about 200. No source on it was opened, so the chapter says what the Mishnah teaches and not how many followed it.
 
 ### Chapter 8, still open
 
@@ -2419,7 +2456,8 @@ Looked for and not opened: Nixon and Rodgers's own book on the panegyrics (read 
 - Novatian speaks for himself here in one letter, written for the Roman clergy before the split (Letter 30, 9.21). After the split he is heard only through Cornelius, Cyprian and Eusebius; his own books, which Jerome lists, were not read. Cornelius's letter is abuse as much as report, and the chapter uses it only for the count of clergy.
 - What Valerian's adviser Macrianus did: Dionysius alone says it, with charges of child sacrifice the chapter leaves out as a hostile claim with no second witness.
 - Whether the women Celerinus calls sisters were his sisters by blood or fellow Christians.
-- The quarrel between Cyprian and Stephen of Rome over rebaptism (255 to 256) is left out for room.
+- Whether Stephen ordered the other churches or advised them, and whether he cut them off or only threatened to. Firmilian and Dionysius read differently on it, and his own letters are not here (9.30). The chapter says he would not share communion, which is Dionysius's report.
+- What the quarrel shows about the authority of Rome's bishop. Catholic, Orthodox and Protestant readers have answered differently; no study was opened, so the chapter gives what each side wrote and stops there.
 
 ### Chapter 10, still open
 
