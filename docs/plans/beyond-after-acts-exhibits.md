@@ -188,7 +188,7 @@ The third religion comes later. This exhibit is the first part of a thread that 
 
 **Warning first.** People are put to death in this, and two women are tortured. It is said once, without detail.
 
-**In a minute.** About 112, a Roman governor named Pliny had people in front of him accused of being Christians. He had those who would not give it up put to death. To test what others told him about their meetings, he had two enslaved women tortured, whom their church called deaconesses. He reported only "a debased superstition". Then he asked the emperor what was being punished: the name, or crimes that went with it? Trajan told him not to hunt Christians, to punish those who were brought in and proved, and to pardon any who denied it and prayed to the gods.
+**In a minute.** About 112, a Roman governor named Pliny had people in front of him accused of being Christians. He had those who would not give it up put to death, except Roman citizens, whom he set aside to send to Rome. To test what others told him about their meetings, he had two enslaved women tortured, whom their church called deaconesses. He reported only "a debased superstition". Then he asked the emperor what was being punished: the name, or crimes that went with it? Trajan told him not to hunt Christians, to punish those who were brought in and proved, and to pardon any who denied it and prayed to the gods.
 
 **Under it.**
 
