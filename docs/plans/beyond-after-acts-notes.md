@@ -855,7 +855,7 @@ _The greater show_
 - When the emperors gave the army a cash gift, ...: 6.07
 - He was no neutral witness. By then, about 211, ...: 6.07, 6.29
 - Seed. How the faith spread. Kill us and we ...: 6.08, 6.25, 6.33
-- In the years when Perpetua was in prison, a ...: 6.32
+- At about the same time, a father was ...: 6.32
 
 ### Chapter 7: The scholar and the critic
 
@@ -890,7 +890,7 @@ _Wood, stones and free will_
 - The potter was hardest. Why would a potter make ...: 7.20, 7.21
 - His freedom reached further than most Christians would follow. ...: 7.24, 7.21
 - Later Christians were split over him. Two famous bishops, ...: 7.21, 7.23
-- The man who put this book into Latin, Rufinus, ...: 7.21, 7.22, 7.23
+- Origen set out his case for free will ...: 7.21, 7.22, 7.23
 
 _The critic_
 
