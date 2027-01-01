@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ArrowRight } from "lucide-react";
 import Image from "@/components/myrtle/media-image";
 import { PictureCredit } from "@/components/myrtle/outside-picture";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import Link from "@/components/myrtle/link";
 import { ROOMS, type Room } from "@/lib/beyond/museum";
 
@@ -83,6 +84,7 @@ function Door({ room }: { room: Room }) {
           style={{ objectPosition: `${x * 100}% ${y * 100}%` }}
           className="object-cover"
         />
+        {!room.href && <PictureLightbox img={p} />}
       </span>
       <span className="mt-(--space-3) flex items-center gap-2 font-reading text-lg leading-snug font-medium">
         {room.name}

@@ -5,6 +5,7 @@ import {
   OutsidePicture,
   PictureCredit,
 } from "@/components/myrtle/outside-picture";
+import { PictureLightbox } from "@/components/myrtle/picture-lightbox";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { Breadcrumb } from "@/components/shell/breadcrumb";
 import { SectionHeading } from "@/components/myrtle/section-heading";
@@ -52,6 +53,7 @@ export default function Page() {
               className="object-cover"
             />
           </div>
+          <PictureLightbox img={HARBOUR} />
           <div className={cn(CONTAINER, "relative pt-(--space-3)")}>
             <div className="inline-block rounded-full bg-surface-raised/80 px-3 py-1 backdrop-blur-sm">
               <Breadcrumb
@@ -84,7 +86,8 @@ export default function Page() {
             <li
               key={q.asks}
               className={cn(
-                "relative grid gap-(--space-4) pl-6 sm:grid-cols-2 sm:gap-(--space-6) sm:pl-10",
+                "relative grid gap-(--space-4) pl-6 sm:gap-(--space-6) sm:pl-10",
+                q.picture ? "sm:grid-cols-2" : "max-w-3xl",
                 i < QUESTIONS.length - 1 && "pb-(--space-7)",
               )}
             >

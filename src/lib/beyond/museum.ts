@@ -274,6 +274,10 @@ export const QUESTIONS: Question[] = [
         title: "Justin, First Apology 26 and 67",
         url: "https://www.newadvent.org/fathers/0126.htm",
       },
+      {
+        title: "Irenaeus, Against Heresies 1.27",
+        url: "https://www.newadvent.org/fathers/0103127.htm",
+      },
     ],
     picture: {
       src: "/art/ideas/1-corinthians/priscilla-breaking-of-bread.webp",
@@ -362,6 +366,10 @@ export const QUESTIONS: Question[] = [
       {
         title: "Origen, Against Celsus 3.44",
         url: "https://www.newadvent.org/fathers/04163.htm",
+      },
+      {
+        title: "Eusebius, Church History 6.16",
+        url: "https://www.newadvent.org/fathers/250106.htm",
       },
     ],
     picture: {
@@ -493,6 +501,10 @@ export const QUESTIONS: Question[] = [
       {
         title: "Lactantius, On the Deaths of the Persecutors 34 and 48",
         url: "https://www.newadvent.org/fathers/0705.htm",
+      },
+      {
+        title: "Eusebius, Church History 10.1",
+        url: "https://www.newadvent.org/fathers/250110.htm",
       },
     ],
     picture: {
