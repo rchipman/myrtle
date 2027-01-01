@@ -87,3 +87,49 @@ for (const width of [390, 1280]) {
     await page.waitForURL(/\/read\/genesis\/binding-of-isaac/);
   });
 }
+
+/** The room over and under a page's words and picture, and how far it scrolls. */
+const room = (page: Page) =>
+  page.locator(".idea-page").evaluate((el) => {
+    const scroller = el.parentElement!.closest(".overflow-y-auto")!;
+    const box = scroller.getBoundingClientRect();
+    const [words, picture] = [".idea-opening-words", "figure"].map((s) =>
+      el.querySelector(s)!.getBoundingClientRect(),
+    );
+    return {
+      above: Math.min(words.top, picture.top) - box.top,
+      below: box.bottom - Math.max(words.bottom, picture.bottom),
+      scrolls: scroller.scrollHeight - scroller.clientHeight,
+      at: scroller.scrollTop,
+      level: Math.abs(words.top - picture.top),
+    };
+  });
+
+// idea-picture-page-centered; Rob: "this page inst vertically centered, but
+// the others without images are"
+for (const width of [390, 1280]) {
+  test(`a page with a picture sits in the middle, a long one at the top, ${width}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await chooseMode(page, "explorer");
+    await page.goto(`${DECK}#page-1`);
+    await expect(page.locator(".idea-page figure")).toBeVisible();
+    const short = await room(page);
+    expect(short.scrolls).toBe(0);
+    expect(short.above).toBeGreaterThan(50);
+    // the card's own foot padding is up to 32px deeper than its head's
+    expect(Math.abs(short.below - short.above)).toBeLessThanOrEqual(33);
+    if (width === 1280) expect(short.level).toBeLessThan(8);
+
+    // the same kind of page in a card too short for it
+    await page.setViewportSize({ width, height: 420 });
+    await page.goto("/read/1-kings/open/kings-after-the-split#page-4");
+    await expect(page.locator(".idea-page figure")).toBeVisible();
+    const long = await room(page);
+    expect(long.scrolls).toBeGreaterThan(20);
+    expect(long.at).toBe(0);
+    expect(long.above).toBeGreaterThanOrEqual(0);
+    expect(long.above).toBeLessThan(24);
+  });
+}

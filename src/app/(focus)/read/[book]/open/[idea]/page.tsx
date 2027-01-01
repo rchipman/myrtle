@@ -253,7 +253,7 @@ const Head = ({ children }: { children: ReactNode }) => (
   <h3 className="mb-(--space-3) type-headline-m text-balance">{children}</h3>
 );
 
-/** A page of the idea: beside its picture, or in the middle without one. */
+/** A page of the idea: in the middle of the card, beside its picture if it has one. */
 const Reading = ({
   picture,
   children,
@@ -261,7 +261,7 @@ const Reading = ({
   picture: ReactNode;
   children: ReactNode;
 }) => (
-  <IdeaPage picture={picture} middle={!picture}>
+  <IdeaPage picture={picture} middle>
     {children}
   </IdeaPage>
 );

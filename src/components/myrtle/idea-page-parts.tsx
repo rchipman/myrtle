@@ -54,7 +54,7 @@ export function DeckInvitation({
 }
 
 /**
- * One page of an idea card: the words first, at the top; the picture below
+ * One page of an idea card: the words first; the picture below
  * them on a phone and beside them on a wider screen, where it stays in view
  * while a long page scrolls.
  */
@@ -68,7 +68,8 @@ export function IdeaPage({
   /** The picture below the words at every width (the opening page, where
    * there is no paragraph to sit beside). */
   stacked?: boolean;
-  /** Words alone, in the middle of the card (DECK_MIDDLE). */
+  /** In the middle of the card's height (DECK_MIDDLE): words alone, or the
+   * words and their picture as one block, their tops level. */
   middle?: boolean;
   children: ReactNode;
 }) {
@@ -80,14 +81,15 @@ export function IdeaPage({
         middle && DECK_MIDDLE,
         picture &&
           !stacked &&
-          "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:items-start md:gap-8",
+          // content-center: DECK_MIDDLE's justify-center, for a grid
+          "md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] md:content-center md:items-start md:gap-8",
       )}
     >
       <div
         className={cn(
           "idea-opening-words min-w-0",
           // one column at the reader's own measure, in the middle of the card
-          middle && "mx-auto w-full max-w-(--read-measure)",
+          middle && !picture && "mx-auto w-full max-w-(--read-measure)",
         )}
       >
         {children}
