@@ -1,12 +1,12 @@
 ---
 kind: notes
-summary: Draft of chapters one to seven of twelve in the Beyond story after Acts, from Paul's arrival in Rome to Origen and his critic; not settled.
+summary: Draft of chapters one to eight of twelve in the Beyond story after Acts, from Paul's arrival in Rome to the house church at Dura; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: the story
 
-This is a draft of the first seven of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
+This is a draft of the first eight of twelve chapters. The facts are numbered in `beyond-after-acts-notes.md`, and the list there under "Where each paragraph comes from" ties every paragraph to its notes.
 
 ## A rented house in Rome
 
@@ -631,3 +631,79 @@ _The next paragraph tells of an old man tortured. It is told because he may have
 In 250 the emperor Decius moved against the Christians, and Origen, past sixty, was put in prison. Eusebius lists "torments under the iron collar and in the dungeon", and "many days with his feet stretched four spaces in the stocks", a wooden frame that locked the feet. The judge, he says, tried hard "not to end his life". He outlived Decius and died at Tyre in 253 or 254, "probably", one historian writes, from what had been done to him.
 
 Origen's world was Greek cities and books. Far to the east, a chronicle of the city of Edessa records a flood about 201. Among the losses it lists "the temple of the church of the Christians".
+
+## Painted walls on the frontier
+
+### The night the river rose
+
+_This chapter opens with a flood that drowned more than two thousand people in one night. It ends with a town taken in a siege._
+
+Edessa was a city with its own king, and its people spoke Syriac. The city kept an archive. Two of its scribes wrote down what happened one November, "in the reign of Severus, and in the reign of Abgar the king".
+
+Rain fell hard in the night, and the river Daisan rose against the city wall. "Abgar the king stood on the great tower which was called that of the Persians, and saw the water by the light of torches". He ordered the eight flood-gates of the western wall taken away to let the water through. It was too late. The wall broke and the river came into the city.
+
+It took the king's palace and the houses near the river. Then the scribes, Mar Yahab Bar Shemesh and Kajuma Bar Magartat, add one more loss: "And they destroyed the temple of the church of the Christians." More than two thousand people died, the record says, many of them "as they slept in the night".
+
+The king gave orders afterwards, and the scribes kept those too. The craftsmen had to move their huts back from the river. Five watchmen were to sleep on the wall above the river all winter and listen for the water. To help the city recover, "tribute was not demanded from them for five years".
+
+The scribes were listing damage, not arguing for anyone's faith, and that is a reason to trust the line. It is also the earliest mention of a church building in the sources behind this story. We have it in a city chronicle put together in the sixth century from older records. Its year, 513 on the old Greek calendar, is 201 or 202 on ours. A later writer named Dionysius put the flood in 216.
+
+### A harp that another plays
+
+Edessa's chronicle also records a birth, on 11 July 154: Bardaisan, who became a Christian teacher with many pupils. One of them, Philip, wrote down a conversation in a book called the Book of the Laws of Countries. It begins with Bardaisan walking in on an argument. A man named Avida is asking why God did not make people unable to do wrong.
+
+Avida has already tried his Christian friends. They told him, he says, "Only believe, and you will then be able to know everything." His reply: "I cannot believe unless I be convinced."
+
+Bardaisan takes the question seriously. A person who could not sin, he answers, would be a tool in someone else's hand, no different "from a harp, on which another plays; or from a ship, which another guides". He admits he once trusted the stars to explain people's lives: "as I myself also once was". Now he gives the stars some power over what happens to us, and none over what we choose.
+
+His evidence is how people live. First he points to the Jews, who keep the Sabbath in every country, whatever the stars say: "there is not found among them any one whom Fate compels" to break it. Then he points to the Christians. "Wherever we are, we are all called after the one name of Christ". They meet "On one day, the first of the week". Christians in Media, he says, do not leave their dead unburied as the custom there was.
+
+The same book says, in one line, that King Abgar "became a believer" and ordered that any man who castrated himself for the goddess Tharatha should lose a hand. A note to the Chronicle says another writer, Africanus, called the king a Christian too, and that the scribes who wrote of the flood were still pagans. The Chronicle itself names the king many times and never says so.
+
+Bardaisan had critics in the church. Eusebius, who wrote its history a century later, calls him "a powerful defender of the faith". He also says Bardaisan had once followed Valentinus (chapter 5), and though he gave that up, "he did not entirely wash off the filth of the old heresy."
+
+> **A fish, an anchor, a gravestone.** _Art, buildings and objects._ Christians were already choosing pictures. About 200, the teacher Clement of Alexandria told them what to have cut on the ring they sealed letters with: "And let our seals be either a dove, or a fish, or a ship scudding before the wind, or a musical lyre", "or a ship's anchor". No faces of gods. Abercius, from what is now Turkey, had his gravestone cut while he lived. The Catholic Encyclopedia calls him a bishop; in the lines quoted here the stone speaks only in hints. He had crossed the Euphrates, it says, and "everywhere I had brethren". Faith fed him everywhere with "a fish of exceeding great size". In the 1890s three scholars read the stone as a pagan priest's; the Catholic Encyclopedia says other scholars proved them wrong.
+
+### A house near the wall
+
+Dura-Europos stood on the Euphrates, in Syria. Rome held it with a garrison, "likely never numbering more than three thousand soldiers". To judge by the size of their synagogue beside the town's temples, its Jews were a small minority. Its Christians met in a house.
+
+It was an ordinary house on the street that ran inside the town wall. One scholar, L. Michael White, dates it from writing scratched in wet plaster: built in 232 or 233, altered for the church in 240 or 241. A wall between two rooms was knocked out to make one hall with a low platform at the east end. "Approximately seventy-five people might have fit inside for a full assembly." No paintings were found in that hall, but the wall everyone faced is lost.
+
+People left their names. One wrote, "Christ, remember me, the humble Siseos." Another: "Jesus Christ (be) with you. Remember Proclus." Someone wrote "One God in heaven". Two names in the house, Proclus and Paulus, are Latin. At Dura only men of the garrison had them. So one view is that these Christians were probably gentiles, "at least partly recruited from men who served as soldiers in the Roman army." Others have looked for a link with the synagogue down the street.
+
+Elsewhere in the town a clay jar turned up marked "Isseos the neophyte". A neophyte is someone newly baptised.
+
+### The room with the basin
+
+One small room was rebuilt for baptism. At one end "a large basin was dug and installed under a pillared canopy". An adult could stand or kneel in it, but not go right under. This room, unlike the hall, was painted all over.
+
+The list of scenes is short enough to give whole: "The paintings depict David and Goliath, Adam and Eve, a procession of women, a series of Jesus' miracles, a shepherd watering a flock, and a woman fetching water from a well." Proclus's words stand above David and Goliath. Jesus heals a paralysed man. In one panel he and Peter walk on the sea, "the earliest extant depiction of the Walking on the Water".
+
+The largest painting is the women. They wear white veils. Each carries a torch in one hand and a bowl in the other, and they walk toward a big white shape with a pointed roof, a star at each side. What survives is about as wide as a desk.
+
+Who are they? The man who dug them out, Clark Hopkins, first wrote in his diary that they were "two men", then called the scene the "fresco of the Three Kings". On 14 March 1932 a visiting official, Henri Seyrig, said they were the women coming to Jesus's tomb on Easter morning. Mark names three who "bought spices so they could go and anoint the body of Jesus." Most who have written since agree with Seyrig.
+
+There are problems. No angel is shown and no guards. The women carry torches, and Michael Peppard, who wrote a book on the house, knows of no other picture of the women at the tomb "that show them carrying torches". The scholar who published the building, Carl Kraeling, admitted the scene stands "so thoroughly alone, that there is no basis for comparison".
+
+So since 1933 others have seen a parable of Jesus: "ten virgins who took their lamps and went out to meet the bridegroom." Peppard argues for that wedding procession. A museum label in New York puts the parable first, with a question mark, then offers a third idea: the women "illuminate the journey of real-life initiates as they approached the baptismal font." One scholar who leans toward the wedding adds that the answer "may be unanswerable."
+
+> **The oldest church?** _Art, buildings and objects._ Peppard's book calls the house "the world's oldest extant Christian church" and "the only extant church building from before the age of Constantine". Extant means still there to be seen. Edessa's building was older and is gone. In 2024 the archaeologist David Pettegrew argued that the house was built earlier, in the late second or early third century, and was never "wholly, instantly, and permanently converted to a church". It was "a Christian house that retained a domestic aspect even as it was adapted for religious activity".
+
+### The synagogue down the street
+
+The house and the town's synagogue were "found about 200 meters from each other" on the same street. The synagogue too had been a private house. It was rebuilt about 244 or 245 over a smaller one, and a ceiling tile names the man responsible: "Samuel (son) of Yedaya, elder of the Jews, founded (the building)." A second tile asks that a Samuel "be remembered".
+
+Its prayer room was enlarged to about 14 metres by 8, with benches along the walls, and every wall was painted. About 29 panels survive: "Moses at the burning bush", Esther and Mordecai, and "a great pageant of Ezekiel" preaching to the dry bones. The Encyclopaedia Judaica remarks that this community "did not hesitate to decorate the walls of a synagogue with the human form".
+
+E. R. Goodenough, whose own reading of the paintings was much criticised, wrote that the find "had quite as radical implications for our knowledge of Judaism as the Dead Sea Scrolls".
+
+> **One Gospel out of four.** _Found in our time._ Away from the house, the diggers found a scrap of parchment with a few lines of Greek. Its words are taken from more than one Gospel and woven into a single account. Michael Peppard calls it "the only extant Greek fragment of a Gospel harmony". He says most scholars take it for a piece of the Diatessaron, the one Gospel that Tatian made out of four in the second century (chapter 5). In 1999 three scholars, Parker, Taylor and Goodacre, questioned whether it is Tatian's, and in 2003 another, Jan Joosten, answered them. Either way, someone had brought to Dura a text that told the Gospels as one story.
+
+### Sand in the roofs
+
+In 256 a Persian army under King Shapur besieged Dura. To thicken the town wall the defenders "tore off the roofs of the buildings just behind the wall and filled them with sand from the desert". The Christian house and the synagogue both stood there. Under the wall the two armies dug tunnels, and Roman soldiers died in one when the attackers lit a fire in it. The town fell.
+
+The sand kept the paint. The synagogue's pictures had been "completed only some five years before the city fell". In January 1932 Hopkins, Henry Pearson and "their Armenian foreman, Abdul Messiah", brushed the earth off the room with the basin and read the name of Siseos. When the season's finds were divided, Syria kept most of them. The Yale team "negotiated to keep all the frescoes from the Christian building", and the painted plaster went to America. The synagogue's walls went to the museum in Damascus.
+
+If White's dates are right, the church at Dura was used for about fifteen years. During those years, in the summer of 250, villagers in Egypt were handing in signed slips of papyrus. Each said its owner had sacrificed to the gods "in accordance with the edict" of a new emperor, Decius.

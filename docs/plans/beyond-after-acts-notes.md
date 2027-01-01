@@ -1,15 +1,15 @@
 ---
 kind: notes
-summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to seven in full, backbone notes for the rest; not settled.
+summary: Research notes for the Beyond story from the end of Acts to AD 313; chapters one to eight in full, backbone notes for the rest; not settled.
 status: draft
 ---
 
 # Beyond, after Acts: research notes
 
 These notes feed a story in chapters that picks up where Acts stops (Paul in
-Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to seven
+Rome, about AD 60) and ends with the letter of Constantine and Licinius in 313. Chapters one to eight
 are researched in full and drafted in `docs/plans/beyond-after-acts-story.md`.
-Chapters eight to twelve have backbone notes only.
+Chapters nine to twelve have backbone notes only.
 
 ## How to read the notes
 
@@ -244,15 +244,14 @@ the time.
   may Christians make pictures? Clement allows a few signs on rings (8.04); a
   Spanish council later forbids paintings in church (10.06); the house at Dura
   has them.
-- **Scripture they lived by:** the painted scenes at Dura would be the proof:
-  by report, and not yet sourced, the Good Shepherd, Adam and Eve, Christ
-  walking on water, and a procession of women (often read as the women at the
-  tomb; some read the wise and foolish virgins). No page from the museum that
-  holds them could be opened; see the open list.
+- **Scripture they lived by:** the painted scenes at Dura are the proof:
+  the shepherd and his flock, Adam and Eve, Jesus and Peter walking on the sea,
+  and a procession of women (often read as the women at the tomb; some read the
+  wise and foolish virgins) (8.16 to 8.20).
 - **Asides:** An early church building, lost in a flood (8.01);
   The fish, the shepherd and the anchor (art); The gravestone of Abercius (the
-  faith spreading, 8.03); The Bible in Syriac (how the Bible travelled; not yet
-  researched).
+  faith spreading, 8.03); One Gospel out of four (how the Bible travelled,
+  8.25). The Bible in Syriac was left out for want of a source.
 - **Picture:** baptistery wall painting from Dura-Europos, Good Shepherd and
   Adam and Eve, Yale University Art Gallery. Commons, marked public domain,
   credited to Yale (object page 34493):
@@ -912,6 +911,57 @@ _The stocks_
 - In 250 the emperor Decius moved against the Christians, ...: 7.08, 7.14
 - Origen's world was Greek cities and books. Far to ...: 7.34
 
+### Chapter 8: Painted walls on the frontier
+
+_The night the river rose_
+
+- This chapter opens with a flood that drowned more ...: 8.06, 8.24
+- Edessa was a city with its own king, and ...: 8.01, 8.06
+- Rain fell hard in the night, and the river ...: 8.06
+- It took the king's palace and the houses near ...: 8.01, 8.06
+- The king gave orders afterwards, and the scribes kept ...: 8.07
+- The scribes were listing damage, not arguing for anyone's ...: 8.01, 8.08
+
+_A harp that another plays_
+
+- Edessa's chronicle also records a birth, on 11 July ...: 8.09, 8.10
+- Avida has already tried his Christian friends. They told ...: 8.10
+- Bardaisan takes the question seriously. A person who could ...: 8.11
+- His evidence is how people live. First he points ...: 8.02
+- The same book says, in one line, that King ...: 8.12
+- Bardaisan had critics in the church. Eusebius, who wrote ...: 8.09
+- A fish, an anchor, a gravestone. Art, buildings and ...: 8.03, 8.04
+
+_A house near the wall_
+
+- Dura-Europos stood on the Euphrates, in Syria. Rome held ...: 8.13
+- It was an ordinary house on the street that ...: 8.05, 8.15
+- People left their names. One wrote, Christ, remember me, ...: 8.14, 8.17, 8.18
+- Elsewhere in the town a clay jar turned up ...: 8.17
+
+_The room with the basin_
+
+- One small room was rebuilt for baptism. At one ...: 8.15
+- The list of scenes is short enough to give ...: 8.16, 8.17
+- The largest painting is the women. They wear white ...: 8.19, 8.20
+- Who are they? The man who dug them out, ...: 8.14, 8.19
+- There are problems. No angel is shown and no ...: 8.19
+- So since 1933 others have seen a parable of ...: 8.20
+- The oldest church? Art, buildings and objects. Peppard's book ...: 8.01, 8.05, 8.21
+
+_The synagogue down the street_
+
+- The house and the town's synagogue were found about ...: 8.22
+- Its prayer room was enlarged to about 14 metres ...: 8.23
+- E. R. Goodenough, whose own reading of the paintings ...: 8.23
+- One Gospel out of four. Found in our time. ...: 8.25
+
+_Sand in the roofs_
+
+- In 256 a Persian army under King Shapur besieged ...: 8.13, 8.24
+- The sand kept the paint. The synagogue's pictures had ...: 8.14, 8.24
+- If White's dates are right, the church at Dura ...: 8.05, 8.26
+
 ## Chapters two to twelve: notes
 
 ### Chapter 2
@@ -1314,15 +1364,57 @@ _The stocks_
 
 ### Chapter 8
 
-**8.01** (Historical consensus) The Chronicle of Edessa records a flood in the year 513 of the Greek era, under King Abgar: "And they destroyed the temple of the church of the Christians." It is the earliest mention of a church building in these sources. The editor's notes equate Greek year 837 with AD 526, which puts 513 at about 201. Source: `chronicle-edessa`.
+**8.01** (Historical consensus) The Chronicle of Edessa, a Syriac list of the city's events put together in the sixth century from older records (its last entries, as the translator reckons them, fall about 540), has a flood "In the year 513, in the reign of Severus, and in the reign of Abgar the king", in "the month Tishrin the latter (i. e., November)". Among the losses: "And they destroyed the temple of the church of the Christians." It is the earliest mention of a church building in the sources saved for this story. Source: `chronicle-edessa` (entry 8).
 
-**8.02** (Historical consensus) From the dialogue of Bardaisan of Edessa: "Wherever we are, we are all called after the one name of Christ — Christians. On one day, the first of the week, we assemble ourselves together". He lists customs of many countries that Christians there do not follow. Source: `bardaisan-laws` (Book of the Laws of Countries).
+**8.02** (Historical consensus) From the dialogue of Bardaisan of Edessa, written down by his pupil Philip: "Wherever we are, we are all called after the one name of Christ", and "On one day, the first of the week, we assemble ourselves together, and on the days of the readings we abstain from taking sustenance." He lists customs of many countries that Christians there do not follow: "nor do those who are in Media abandon their dead". Before he comes to the Christians he makes the same argument from the Jews, who keep their law in every country: "One day in seven, also, they and their children cease from all work", and "there is not found among them any one whom Fate compels" to break the Sabbath. Only then: "the new race of us Christians". Source: `bardaisan-laws` (Book of the Laws of Countries, near the end).
 
-**8.03** (Historical consensus) The epitaph of Abercius, whom the Catholic Encyclopedia calls "Abercius, Bishop of Hieropolis, in Phrygia", who travelled to Rome and to Syria: "everywhere I had brethren", and faith "everywhere provided as my food a fish of exceeding great size, and perfect, which a holy virgin drew with her hands from a fountain". Source: `cathen-abercius` (translation in the article).
+**8.03** (Historical consensus) The epitaph of Abercius, whom the Catholic Encyclopedia calls "Abercius, Bishop of Hieropolis, in Phrygia", who travelled to Rome and to Syria in the second century: "And I saw the land of Syria and all [its] cities Nisibis [I saw] when I passed over Euphrates. But everywhere I had brethren." Faith "everywhere provided as my food a fish of exceeding great size, and perfect, which a holy virgin drew with her hands from a fountain". He wrote it in "my seventy-second year". The article records that three scholars of the 1890s read the stone as that of a pagan priest and says those theories "have been refuted". Source: `cathen-abercius` (translation in the article).
 
-**8.04** (Historical consensus) Clement of Alexandria on signet rings: "And let our seals be either a dove, or a fish, or a ship scudding before the wind, or a musical lyre", "or a ship's anchor"; "For we are not to delineate the faces of idols". Source: `clement-paed-3` (Instructor 3.11).
+**8.04** (Historical consensus) Clement of Alexandria, about 200, on what a Christian may have cut on a signet ring: "And let our seals be either a dove, or a fish, or a ship scudding before the wind, or a musical lyre", "or a ship's anchor"; "and if there be one fishing, he will remember the apostle, and the children drawn out of the water. For we are not to delineate the faces of idols". Source: `clement-paed-3` (Instructor 3.11).
 
-**8.05** (Not settled) The house church at Dura-Europos: a private house altered for worship between about 233 and 256, with a painted baptistery, buried when the town fell in 256 and dug up in the 1930s. The paintings are reported to include a procession of women, of which Wikipedia says "this most likely depicts the three Marys visiting Christ's tomb", with the parable of the ten virgins as the other reading. All of this rests on Wikipedia and on Commons file descriptions that credit Yale University Art Gallery; Yale's own pages refused automated reading. Nothing here may go into a chapter until a real source is read. Pointer only: `dura-wiki`. Read since (2026-12-31), for the picture's label only: NYU's Institute for the Study of the Ancient World, Edge of Empires, shown with Yale's paintings, dates the procession about 232 and names it "The 'Wise Virgins'?" <https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/procession>.
+**8.05** (Debated) The Christian building at Dura-Europos was a private house altered for worship. Peppard reports L. Michael White's dating: from an inscription "in an undercoat of wet plaster" and the building itself, White argues the house was built in 232/33, "renovated for use as a church in 240/41, and thus in use as a church for only about fifteen years before its burial". NYU's Institute for the Study of the Ancient World labels the painting of the women "From the Christian Building, Dura-Europos, ca. 232 CE". Pettegrew (2024) proposes "an earlier chronology for its construction in the late second or early third century CE". Sources: `peppard-2016` (chapter 1); `isaw-procession`; `pettegrew-2024` (abstract). This note replaces the backbone note, which rested on Wikipedia.
+
+**8.06** (Historical consensus) The flood at Edessa in the Chronicle's own words: after rain in the night the river Daisan rose outside the walls; "Abgar the king stood on the great tower which was called that of the Persians, and saw the water by the light of torches"; he ordered the eight flood-gates of the western wall taken away, but the wall broke. "And there were killed by that occurrence more than two thousand men, upon many of whom as they slept in the night the waters came suddenly". The record was written by "Mar Yahab Bar Shemesh, and Kajuma Bar Magartat, the scribes of Edessa". Source: `chronicle-edessa` (entry 8).
+
+**8.07** (Historical consensus) After the flood the king ordered "that all the craftsmen of the city should remove their cottages (or huts) from near the river"; five watchmen "should lodge on the wall above the place where the waters entered the city all the time of winter"; and "tribute was not demanded from them for five years". Source: `chronicle-edessa` (entry 8).
+
+**8.08** (Debated) The date of the flood. The Chronicle's year 513 counts from the Greek (Seleucid) era. The translator's notes give it as "513 (A.D. 202)"; a month of November in that year falls in 201 by the usual count; the same notes add "Dionysius places this flood in A.D. 216." The translator's comment on the church: "This remarkable phrase shews not only that the disciples had a house of worship then, but that it was called a temple." The Chronicle names no bishop of Edessa before Conon, "who laid the foundation of the Church of Edessa" in 313. Source: `chronicle-edessa` (notes 8 and 106).
+
+**8.09** (Historical consensus) Bardaisan (Bardesanes in Greek): the Chronicle gives his birth: "The year 465, in the month Tammuz, on the eleventh day (i.e., July 11th, 154 A.D.), Bardesanes was born." The Chronicle does not say where. Eusebius calls him "a most able man and a most skillful disputant in the Syriac tongue" and "a powerful defender of the faith" with "very many" pupils, says he wrote dialogues against the followers of Marcion, and that his pupils put them into Greek. Eusebius also gives the charge against him: "He indeed was at first a follower of Valentinus", a teacher the bishops rejected (chapter 5), and though he left that teaching, "he did not entirely wash off the filth of the old heresy." Sources: `chronicle-edessa` (entry 6); `eusebius-he-4` (4.30).
+
+**8.10** (Historical consensus) How the dialogue opens. The company is already talking when Bardaisan comes in and asks what was being said; he is told: "Avida here, said we to him, was saying to us". Avida, one of the company, has asked why God did not make people unable to do wrong. He says his Christian friends tell him, "Only believe, and you will then be able to know everything." Avida's answer: "I cannot believe unless I be convinced." The pupils present are named: "O Philip and Baryama". Source: `bardaisan-laws` (opening pages).
+
+**8.11** (Historical consensus) Bardaisan's answer: a person made unable to sin "would have been the instrument of him that moved him", no different "from a harp, on which another plays; or from a ship, which another guides". He says he was once fond of astrology himself: "as I myself also once was". His summing up: "we men are found to be governed by Nature all alike, and by Fate variously, and by our freedom each as he chooses." Source: `bardaisan-laws`.
+
+**8.12** (Debated) The dialogue says a king of Edessa became a Christian: "In Syria and in Edessa men used to part with their manhood in honour of Tharatha; but, when King Abgar became a believer he commanded that every one that did so should have his hand cut off". Tharatha is the goddess Atargatis. A second statement is in the translator's notes to the Chronicle of Edessa, reporting the scholar Assemani: "the Archivists were still heathen, although the king was a Christian, as Eusebius notes from Africanus (in Chron)". Africanus is known here only through that note; his own words were not read. The Chronicle itself, which names the king many times, does not call him a believer. Sources: `bardaisan-laws`; `chronicle-edessa` (entry 8 and note 106).
+
+**8.13** (Historical consensus) Dura-Europos, "ancient city on the Euphrates River in Syria", held by a Roman garrison in the third century, "likely never numbering more than three thousand soldiers" in Peppard's words. The Encyclopaedia Judaica reasons from buildings, not a count: "The relative sizes of the pagan temples and the synagogue seem to indicate that Dura-Europos' Jewish population was a small minority in the city." The Persians under King Shapur I took it: "In the year 256, when the final and successful siege happened". Sources: `ej-dura`; `peppard-2016` (chapter 1).
+
+**8.14** (Historical consensus) The finding, January 1932. Clark Hopkins and Henry Pearson of Yale, "with their Armenian foreman, Abdul Messiah", cleared a painted room; among the first words found on the walls was "Christ, remember me, the humble Siseos." Hopkins's diary for 20 January took the painted women for "two men, one with a wand like a small palm tree in the right hand and a bowl in the left"; on 2 February he called it the "fresco of the Three Kings". At the division of that season's finds, "Syria kept most of the season's finds, but the Yale team negotiated to keep all the frescoes from the Christian building." Source: `peppard-2016` (Introduction).
+
+**8.15** (Historical consensus) The house. A wall between two rooms was taken out to make one hall with a raised platform at its east end: "Approximately seventy-five people might have fit inside for a full assembly." Peppard found "no formal paintings, if there ever were any" in that hall, and adds that its "eastern wall, which was likely the focal point of attention, was not preserved during burial". In another room "a large basin was dug and installed under a pillared canopy"; Peppard says "the font was big enough for a person to stand or kneel in, but not big enough for full adult immersion". Source: `peppard-2016` (chapters 1 and 4).
+
+**8.16** (Historical consensus) What was painted in the room with the basin: "The paintings depict David and Goliath, Adam and Eve, a procession of women, a series of Jesus' miracles, a shepherd watering a flock, and a woman fetching water from a well." One panel is "the earliest extant depiction of the Walking on the Water", in Peppard's words, with Peter beside Jesus; another is "the healing of a paralytic". Source: `peppard-2016` (chapters 1 and 3).
+
+**8.17** (Historical consensus) Words on the walls and on a jar. Above David and Goliath: "Jesus Christ (be) with you. Remember Proclus." Also found in the building: "One God in heaven", a phrase Peppard says "was found very frequently in Syria". A clay jar found elsewhere in the town is marked "Isseos the neophyte", that is, the newly baptised; Peppard: "the jar was not found in the Christian building". Source: `peppard-2016` (chapters 1, 2 and Conclusion).
+
+**8.18** (Debated) Who the Christians of Dura were. One view, Carl Kraeling's, carried on by Lucinda Dirven: they "were probably people of a gentile background, who were at least partly recruited from men who served as soldiers in the Roman army." Two of the four names in the building's graffiti, Paulus and Proclus, were "borne at Dura only by members of the garrison". Peppard lists other proposals too, among them a link with the synagogue down the street. Source: `peppard-2016` (chapter 1).
+
+**8.19** (Debated) The procession of women, first reading. The women, veiled in white and carrying torches and bowls, walk toward "a large white, gabled structure", "almost 1.5 meters wide", with a star at each side. On 14 March 1932 Henri Seyrig, head of antiquities for Syria and Lebanon, proposed that they are the women coming to the tomb of Jesus; Kraeling's final report followed him and Peppard calls it the view of "The majority of viewers". Against it Peppard notes no angel and no guards are shown, and says: "I am not aware of any artistic comparanda of the myrrophores that show them carrying torches." Kraeling himself wrote that the scene stands "so thoroughly alone, that there is no basis for comparison". Mark's account: "When the Sabbath was over, Mary Magdalene, Mary the mother of James, and Salome bought spices so they could go and anoint the body of Jesus." Sources: `peppard-2016` (Introduction and chapter 4); `bsb` (Mark 16:1).
+
+**8.20** (Debated) The procession, second and third readings. Since 1933 others have seen the wise and foolish virgins of Jesus's parable: "At that time the kingdom of heaven will be like ten virgins who took their lamps and went out to meet the bridegroom." "Five of them were foolish, and five were wise." Peppard argues for a wedding procession of this kind. Robin Jensen leans that way but says "the solution to the problem of identification may be unanswerable." The NYU label puts the parable first, in its title with a question mark and as its first reading ("In one interpretation, these women represent the Wise Virgins in Matthew 25:1–13"), and then adds: "Alternatively, they may represent action rather than text and serve to illuminate the journey of real-life initiates as they approached the baptismal font." It gives the size: "H. 95.0 cm, W. 140.0 cm". Sources: `peppard-2016` (chapter 4); `isaw-procession`; `bsb` (Matthew 25:1-2).
+
+**8.21** (Debated) The claim that this is the first church building. Peppard: "the world's oldest extant Christian church", and "the only extant church building from before the age of Constantine". Extant means still standing to be seen: the claim is about what survives, and Edessa's lost building (8.01) is mentioned earlier. Pettegrew (2024) argues that the house "was not the domus ecclesiae that Kraeling envisioned", that is, not a house turned wholly and for good into a church, "but a Christian house that retained a domestic aspect even as it was adapted for religious activity". Kraeling's idea, in Pettegrew's words, was of a house "wholly, instantly, and permanently converted to a church". Only the abstract of Pettegrew's article was read. Sources: `peppard-2016` (Introduction); `pettegrew-2024` (abstract).
+
+**8.22** (Historical consensus) The synagogue, on the same street: the two buildings were "found about 200 meters from each other". The Encyclopaedia Judaica: it "was built in c. 244–45 c.e. by remodeling a private house", over "another smaller and more modest one"; its prayer room was enlarged to "45 × 25 ft." (13.65 by 7.68 metres), with benches "along all the walls"; a Greek inscription names the builder as Samuel b. Idi "elder of the Jews". The Posen Library gives that tile as "Samuel (son) of Yedaya, elder of the Jews, founded (the building)." A second tile, on NYU's reading: "Samuel son of Sapharah [Barsaphara], may he be remembered, he built these things thus." Sources: `peppard-2016` (chapter 1); `ej-dura`; `posen-dura-tile`; `isaw-synagogue-tile`.
+
+**8.23** (Historical consensus) The synagogue's paintings: "approximately 29 panels are preserved", among them "Moses at the burning bush", Esther and Mordecai, and "a great pageant of Ezekiel" in the valley of bones. The Encyclopaedia Judaica: "it is significant that in the third century a Jewish community in the Diaspora did not hesitate to decorate the walls of a synagogue with the human form". E. R. Goodenough, quoted by Peppard: "The synagogue had quite as radical implications for our knowledge of Judaism as the Dead Sea Scrolls". The Encyclopaedia Judaica says Goodenough's own "attempts to read Jewish mysticism into many of the details of the paintings" have "met with much criticism by scholars". Sources: `ej-dura`; `peppard-2016` (chapter 1).
+
+**8.24** (Historical consensus) The end of the town. To strengthen the wall the defenders "tore off the roofs of the buildings just behind the wall and filled them with sand from the desert", which is why the synagogue's paintings, "completed only some five years before the city fell", survived. Underground, the Persians lit a fire with "bitumen and sulphur crystals" where their tunnel met a Roman one; the fumes killed the Roman soldiers in it. The synagogue's paintings were uncovered in 1932; of them the Encyclopaedia Judaica says: "The Dura-Europos paintings were later transferred to the Damascus Museum." Sources: `ej-dura`; `peppard-2016` (chapter 1).
+
+**8.25** (Debated) A piece of parchment found elsewhere in Dura carries a few lines of a Greek text that weaves the Gospels into one story: "the only extant Greek fragment of a Gospel harmony". Both sources here are Michael Peppard: his chapter in Brody and Hoffman's catalogue and his book. Whether it is a piece of the Diatessaron, the single Gospel made from four by Tatian (chapter 5), has been questioned; his chapter calls it a fragment "of it or another Gospel harmonization". He reports that the identification "has been questioned by Parker, Taylor, and Goodacre" (1999), that their arguments "have been rebutted by Joosten" (2003), "such that most scholars still accept the identification." In the book's text he calls it "the unmistakably Christian parchment of the Diatessaron". None of the four was read. Sources: `brody-hoffman-2011` (Peppard's chapter, note 4); `peppard-2016` (chapter 1 and its notes).
+
+**8.26** (Historical consensus) What came next, for the chapter's last lines: in Egypt in the summer of 250 villagers handed in signed statements of sacrifice, one of them dated "in the first year of the Emperor, Caesar Gaius Messius Quintus Trajanus Decius", and worded "in accordance with the edict". Chapter 9 tells it. Source: `libellus-fordham`.
 
 ### Chapter 9
 
@@ -1643,9 +1735,8 @@ fetched beside it).
 - `quo-vadis-gutenberg`: Henryk Sienkiewicz, Quo Vadis, tr. Jeremiah Curtin
   (1896). Project Gutenberg eBook 2853,
   <https://www.gutenberg.org/cache/epub/2853/pg2853.txt>. A novel. PD.
-- `dura-wiki`: Wikipedia, "Dura-Europos church". Pointer only. Note 8.05
-  rests on it and is marked not settled for that reason; nothing in a chapter
-  may rest on it.
+- `dura-wiki`: Wikipedia, "Dura-Europos church". Pointer only; no
+  note rests on it.
 
 - `commons-pictures`: licence, author and description fields for each picture,
   read through the Wikimedia Commons API on the day of writing. Each page link
@@ -1715,6 +1806,17 @@ fetched beside it).
 - `celsus-world-excerpt`: James Carleton Paget and Simon Gathercole, Introduction to Celsus in his World: Philosophy, Polemic and Religion in the Second Century (Cambridge University Press, 2021), publisher's excerpt, <https://assets.cambridge.org/97811088/32441/excerpt/9781108832441_excerpt.pdf>. Scholarly. Rights reserved.
 - `ora-celsus`: Teresa Morgan, "Origen's Celsus and Imperial Greek Religiosity", chapter 5 of the same book, author's copy in the Oxford University Research Archive, <https://ora.ox.ac.uk/objects/uuid:4383768a-cfa6-46d0-b29b-1f61cc2df30d/files/rcz30pt46q>. Scholarly. Rights reserved.
 
+### Opened for chapter 8
+
+- `peppard-2016`: Michael Peppard, The World's Oldest Church: Bible, Art, and Ritual at Dura-Europos, Syria (Yale University Press, 2016), open-access edition, Internet Archive, <https://archive.org/details/michaelpeppardtheworldsoldestchurchbibleartandritualatduraeuropossyria_201909>. Scholarly. All rights reserved (title page).
+- `pettegrew-2024`: David K. Pettegrew, "The Christian Building at Dura-Europos: Rethinking the Archaeology of the World's Oldest House Church", American Journal of Archaeology 128.3 (2024), 341-379, abstract page only, <https://www.ajaonline.org/article/4806>. Scholarly. Rights reserved.
+- `isaw-procession`: Institute for the Study of the Ancient World, New York University, Edge of Empires: Pagans, Jews, and Christians at Roman Dura-Europos (exhibition, 2011), "Wall Painting of a Procession of Women", <https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/procession>. Scholarly (museum label). Rights reserved.
+- `isaw-synagogue-tile`: the same exhibition, ceiling tile with a Greek inscription in a wreath, <https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/greek-inscription-wreath>. Scholarly (museum label). Rights reserved.
+- `ej-dura`: "Dura-Europos", Encyclopaedia Judaica, 2nd edition (Macmillan Reference, 2007), at Encyclopedia.com, <https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/dura-europos>. Scholarly, Jewish. Rights reserved.
+- `posen-dura-tile`: "Dura Europos Synagogue Ceiling Tile", The Posen Library of Jewish Culture and Civilization, <https://www.posenlibrary.com/node/11251>. Scholarly, Jewish. Rights reserved.
+- `brody-hoffman-2011`: Lisa R. Brody and Gail L. Hoffman (editors), Dura-Europos: Crossroads of Antiquity (McMullen Museum of Art, Boston College, 2011), Internet Archive, <https://archive.org/details/duraeuroposcross00brod>. Scholarly. Licence not confirmed. The saved text is machine-read and rough.
+- `dura-report-1934`: The Excavations at Dura-Europos: Preliminary Report of Fifth Season of Work, October 1931 to March 1932 (Yale University Press, 1934), Internet Archive, <https://archive.org/details/in.ernet.dli.2015.283179>. Primary (the diggers' report). Rights not checked. Saved as `dura-report-1934.djvu.txt`; machine-read and too rough to quote, so no note rests on it.
+
 ## Looked for and not settled
 
 - **Shaw's articles** were read as abstracts only; Jones's reply was read in
@@ -1752,8 +1854,8 @@ fetched beside it).
   Florence manuscript is eleventh-century. The well-known point that it first
   read Chrestianos was not checked.
 - **Dura-Europos.** Yale University Art Gallery's object pages and the Met's
-  essay refused automated reading. Everything in 8.05 needs a real source, and
-  so does each painting's subject.
+  essay refused automated reading and were left alone. Chapter eight rests on
+  Peppard's book and the other sources opened for it instead.
 - **The Megiddo mosaic.** The Israel Antiquities Authority page returned
   nothing readable. Date, wording and the photograph's rights are unverified.
 - **The Cirta search record** (Gesta apud Zenophilum), with its officials
@@ -1769,7 +1871,7 @@ fetched beside it).
   but not worked through, and the letters from the Judean desert were not
   looked for.
 - **Years not found stated in a source opened:** the fall of Jerusalem (70),
-  the Scillitan trial (180), Galerius's edict (311), the fall of Dura (256),
+  the Scillitan trial (180), Galerius's edict (311),
   Antony's dates, the Didache's date. They are left out of the notes or marked.
 - **Rodney Stark, The Rise of Christianity (1996)** and **Harnack, Mission and
   Expansion** were read only through Hopkins.
@@ -1864,3 +1966,15 @@ fetched beside it).
 - Why Demetrius turned on Origen: Eusebius says envy; Prat gives the bishop's grievance over the ordination, and the councils on Photius's later report of a lost book.
 - Callistus (7.07) is left out: the one source is his enemy, and the chapter had no room to weigh it.
 - Left out for want of a saved source: Porphyry's remarks on Origen in detail, the teacher Ammonius, the story that Origen prophesied the devil's salvation.
+
+### Chapter 8, still open
+
+- When the house became a church. White: built 232/33, altered 240/41. NYU's label: about 232. Pettegrew (2024): built in the late second or early third century, and a house that kept its domestic use while adapted for worship. Only Pettegrew's abstract was read; his evidence is not known here.
+- Who the painted women are: the women at the tomb (Seyrig, Kraeling, most since), the virgins of Matthew 25 (from 1933; Peppard), or the people being baptised themselves (NYU's label). The chapter gives all three.
+- Whether the woman at the well is the Samaritan woman of John 4 or, as Peppard argues, Mary at the Annunciation. Left out of the story for room.
+- Whether a king of Edessa became a Christian about 200. The dialogue of Bardaisan says so in one line, and a translator's note passes on a second claim from Africanus (8.12). No modern study of the question was read; the chapter says whose line it is.
+- The flood's year: 201, 202 or 216 (8.08).
+- Whether the Dura parchment is Tatian's Diatessaron (8.25).
+- The three readings of the name of Samuel's father on the synagogue tiles (Idi, Yedaya, Sapharah) come from three reference works and were not reconciled; they may be two different tiles and two spellings.
+- Not read: Kraeling's final reports (1956, 1967); anything from Yale University Art Gallery or the Metropolitan Museum, whose pages refuse automated reading and were left alone; Smarthistory, which also refused.
+- The Bible in Syriac, which the plan suggests for an aside, is left out: no source on it was saved.
