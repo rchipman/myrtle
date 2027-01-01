@@ -140,6 +140,8 @@ describe("a plan as a calendar file", () => {
       ],
       { names },
     );
+    // METHOD makes it an invitation, which needs an organizer
+    expect(ics).not.toContain("METHOD");
     expect(ics.replaceAll("\r\n", "")).not.toMatch(/[\r\n]/);
     for (const line of ics.split("\r\n"))
       expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75);

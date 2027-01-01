@@ -42,7 +42,6 @@ export function planCalendar({
     "VERSION:2.0",
     "PRODID:-//Myrtle//Reading plan//EN",
     "CALSCALE:GREGORIAN",
-    "METHOD:PUBLISH",
     ...(days.length > 0
       ? zoneLines(zone, days[0].day, days[days.length - 1].day)
       : []),
