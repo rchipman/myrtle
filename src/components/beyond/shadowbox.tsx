@@ -153,9 +153,11 @@ export function Shadowbox({
     const sheets = dialogs.current;
     return () => {
       for (const d of sheets.values()) {
+        d.close();
+        // A browser without popovers throws on the selector.
+        if (!("popover" in HTMLElement.prototype)) continue;
         for (const pop of d.querySelectorAll<HTMLElement>(":popover-open"))
           pop.hidePopover();
-        d.close();
       }
     };
   }, []);
