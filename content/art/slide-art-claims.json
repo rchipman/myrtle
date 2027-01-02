@@ -1511,28 +1511,19 @@
     },
     "coming-home /art/ideas/nehemiah/luyken-ezra-reads.webp": {
       "maker": "Jan Luyken",
-      "note": true,
+      "note": false,
       "claims": [
-        {
-          "text": "Jan Luyken lived from 1649 to 1712 and was born and died in Amsterdam.",
-          "certainty": "consensus",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Jan_Luyken"
-          ]
-        },
-        {
-          "text": "Luyken joined the Mennonite church at 26 and made 104 etchings for the 1685 edition of the Martyrs Mirror.",
-          "certainty": "consensus",
-          "sources": [
-            "https://en.wikipedia.org/wiki/Jan_Luyken"
-          ]
-        },
         {
           "text": "The print, after Luyken's own design, was published by Pieter Mortier in Amsterdam in 1700 for David Martin's history of the Old and New Testaments, illustrated with more than 400 prints; it is in the Rijksmuseum.",
           "certainty": "consensus",
           "sources": [
             "https://commons.wikimedia.org/wiki/File:Ezra_leest_publiekelijk_de_wetten_van_Mozes_voor,_RP-P-OB-44.912.jpg"
           ]
+        },
+        {
+          "text": "The Babylonians burned Solomon's temple, and the returned exiles built another (2 Kings 25:9; Ezra 6:15).",
+          "certainty": "scripture",
+          "sources": []
         }
       ]
     },
@@ -3942,14 +3933,13 @@
     },
     "jonah-runs /art/ideas/jonah/storm-tossed-ship-print.webp": {
       "maker": "Jan Luyken",
-      "note": true,
+      "note": false,
       "claims": [
         {
-          "text": "Jan Luyken was an Amsterdam poet and etcher who studied painting under Martinus Saeghmolen, and illustrated the 1685 Martyrs Mirror with 104 etchings.",
+          "text": "Jan Luyken was an Amsterdam poet and etcher.",
           "certainty": "consensus",
           "sources": [
-            "https://en.wikipedia.org/wiki/Jan_Luyken",
-            "https://nl.wikipedia.org/wiki/Jan_Luyken"
+            "https://en.wikipedia.org/wiki/Jan_Luyken"
           ]
         },
         {
@@ -6707,6 +6697,646 @@
           "sources": [
             "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
           ]
+        }
+      ]
+    },
+    "when-the-judges-ruled /art/ideas/judges/baal-brandishing-a-thunderbolt-ao-11598-img-3436-ffe9b4.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "Louvre AO 11598 is a figurine of gold and bronze, 18 cm tall, found at Minet el-Beida in 1929, a god wearing the white crown borrowed from the Egyptian pharaohs.",
+          "certainty": "consensus",
+          "sources": [
+            "https://collections.louvre.fr/en/ark:/53355/cl010136311"
+          ]
+        },
+        {
+          "text": "Minet el-Beida was the harbor town of Ugarit, on the Syrian coast.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Minet_el-Beida"
+          ]
+        },
+        {
+          "text": "The figure is identified as Baal brandishing a thunderbolt and dated between 1400 and 1200 BC; the Louvre's own record says only 'a god'.",
+          "certainty": "likely",
+          "sources": [
+            "https://www.wikidata.org/wiki/Q61476574"
+          ]
+        },
+        {
+          "text": "When a judge died, the people turned back to other gods (Judges 2:19).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "when-the-judges-ruled /art/ideas/judges/facial-chronicle-b-02-p-485-othniel-b53273.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The Illustrated Chronicle was commissioned by Ivan the Terrible, made in the 1560s and 1570s by anonymous illuminators, has more than 16 thousand miniatures, begins with the creation of the world, and was never completed.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Illustrated_Chronicle_of_Ivan_the_Terrible"
+          ]
+        },
+        {
+          "text": "The miniature is from volume 2, page 485; its red caption reads 'Judge Othniel in Israel'.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Facial_Chronicle_-_b.02,_p.485_-_Othniel.jpg"
+          ]
+        },
+        {
+          "text": "Ivan the Terrible was the first tsar of all Russia.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ivan_the_Terrible"
+          ]
+        },
+        {
+          "text": "The people cried out and God raised up Othniel (Judges 3:9).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "when-the-judges-ruled /art/ideas/judges/ferdinand-bol-offerta-di-gideone-1640-2b24c7.webp": {
+      "maker": "Ferdinand Bol",
+      "note": true,
+      "claims": [
+        {
+          "text": "Bol was born in Dordrecht, a surgeon's son, became an apprentice of Rembrandt, living in his house, and started his own studio in 1641.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ferdinand_Bol"
+          ]
+        },
+        {
+          "text": "The painting is signed and dated 1640 and shows Gideon startled as the angel sets the offering alight with his staff; it is in the collection of Museum Catharijneconvent in Utrecht.",
+          "certainty": "consensus",
+          "sources": [
+            "https://adlib.catharijneconvent.nl/Details/collect/41266"
+          ]
+        },
+        {
+          "text": "The angel touches the offering with his staff and fire flares from the rock (Judges 6:21).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "when-the-judges-ruled /art/ideas/judges/baals-altaar-door-gideon-vernield-rp-p-ob-103-438-d52d1d.webp": {
+      "maker": "Gerard Hoet",
+      "note": true,
+      "claims": [
+        {
+          "text": "The print is by Pieter Sluyter after a drawing by Gerard Hoet, made in Amsterdam between 1705 and 1728; the townsmen find the altar of Baal destroyed while the bull Gideon offered still burns.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Ba%C3%A4ls_altaar_door_Gideon_vernield,_RP-P-OB-103.438.jpg",
+            "https://www.rijksmuseum.nl/en/collection/object/Baals-altaar-door-Gideon-vernield--c76bc0459dc736cfa16b860127bf9d99"
+          ]
+        },
+        {
+          "text": "Hoet was born in Zaltbommel in 1648, learned from his father and brother, glass painters, and in 1697 with Hendrik Schoock asked Utrecht's council to found a drawing academy, which was approved.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Gerard_Hoet"
+          ]
+        },
+        {
+          "text": "Joash says that if Baal is a god, let him contend for himself (Judges 6:31).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-king-like-the-nations /art/books/2-samuel/author.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The stained-glass window of the prophet Samuel as an old man is displayed in the St Mungo Museum of Religious Life and Art in Glasgow.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:The_Prophet_Samuel_as_an_Old_Man_(7068789723).jpg"
+          ]
+        },
+        {
+          "text": "God tells Samuel it is not him they have rejected (1 Samuel 8:7).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-king-like-the-nations /art/ideas/1-samuel/bakers-and-brewers-from-meketre-s-model-bakery-and-brewery-m-d2da5b.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The model bakery and brewery from the tomb of Meketre at Thebes dates to about 1981 to 1975 BC, was excavated by the museum in 1920, and is in the Metropolitan Museum of Art, 20.3.12.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.metmuseum.org/art/collection/search/544258",
+            "https://collectionapi.metmuseum.org/public/collection/v1/objects/544258"
+          ]
+        },
+        {
+          "text": "In the bakery two men mix the dough in tubs, others shape loaves, and a man with a poker tends the ovens.",
+          "certainty": "consensus",
+          "sources": [
+            "https://archive.org/details/mma_model_bakery_and_brewery_from_the_tomb_of_meketre_544258"
+          ]
+        },
+        {
+          "text": "Meketre was chancellor and high steward in Egypt.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Meketre"
+          ]
+        },
+        {
+          "text": "A king will take your daughters to be perfumers, cooks and bakers (1 Samuel 8:13).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-king-like-the-nations /art/ideas/1-samuel/francesco-solimena-david-refusing-king-saul-s-armor-b005b6.webp": {
+      "maker": "Francesco Solimena",
+      "note": true,
+      "claims": [
+        {
+          "text": "Solimena was born in 1657 at Canale di Serino in the province of Avellino, trained first with his father, moved to Naples in 1674, had many pupils and amassed a fortune.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Francesco_Solimena"
+          ]
+        },
+        {
+          "text": "The large painting of David refusing Saul's armor is one of a series of twelve canvases on David and Solomon, commissioned for the royal chapel of the Alcázar in Madrid and now divided among the royal palaces. The commission first went to Luca Giordano, and the attribution of the group has been contested; Sotheby's gives it to Solimena.",
+          "certainty": "likely",
+          "sources": [
+            "https://www.sothebys.com/en/auctions/ecatalogue/2006/old-master-paintings-n08204/lot.155.html"
+          ]
+        },
+        {
+          "text": "Commons says it was photographed in the Royal Palace of Madrid in 2026; Sotheby's placed it at Aranjuez in 2006.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Francesco_Solimena-David_refusing_King_Saul%E2%80%99s_armor.jpg"
+          ]
+        },
+        {
+          "text": "David takes off the armor and chooses five smooth stones (1 Samuel 17:39-40).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-king-like-the-nations /art/ideas/1-samuel/maciejowski-bible-morgan-library-museum-ms-m-638-fol-28v-a13497.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The Morgan Picture Bible, Ms M.638, was painted in the mid 13th century; 43 of its folios are in the Morgan Library in New York.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Morgan_Bible"
+          ]
+        },
+        {
+          "text": "It was probably made in Paris for Louis IX.",
+          "certainty": "likely",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Morgan_Bible"
+          ]
+        },
+        {
+          "text": "Cardinal Bernard Maciejowski had it given to Shah Abbas in 1608, who ordered Persian inscriptions added.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Morgan_Bible"
+          ]
+        },
+        {
+          "text": "Folio 28v shows David striking Goliath with a stone from his sling and cutting off his head with the giant's own sword while the dismayed Philistines look on.",
+          "certainty": "consensus",
+          "sources": [
+            "https://warfarewest.x10host.com/13/Morgan-Maciejowski-Bible-28v.htm"
+          ]
+        },
+        {
+          "text": "The Philistines saw that their hero was dead, and ran (1 Samuel 17:51).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "king-after-gods-heart /art/ideas/2-samuel/de-boom-van-jesse-sk-a-3901-66b7b4.webp": {
+      "maker": "Circle of Geertgen tot Sint Jans",
+      "note": true,
+      "claims": [
+        {
+          "text": "The Tree of Jesse, Rijksmuseum SK-A-3901, was painted in Haarlem about 1500 in the circle of Geertgen tot Sint Jans; Jesse sleeps, and the twelve kings of Judah, David with his harp among them, lead up to the Virgin and Child.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.rijksmuseum.nl/en/collection/SK-A-3901"
+          ]
+        },
+        {
+          "text": "Geertgen lived in Haarlem, attached to the house of the Knights of Saint John, from whom he took his name.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Geertgen_tot_Sint_Jans"
+          ]
+        },
+        {
+          "text": "David is usually dated to about 1000 BC, a thousand years before Jesus.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/David"
+          ]
+        }
+      ]
+    },
+    "king-after-gods-heart /art/ideas/2-samuel/masolino-predica-di-san-pietro-cappella-brancacci-8a0a85.webp": {
+      "maker": "Masolino",
+      "note": true,
+      "claims": [
+        {
+          "text": "Masolino, a nickname for Tommaso di Cristoforo Fini, painted frescoes with the younger Masaccio in the Brancacci Chapel in Florence in the 1420s.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Masolino_da_Panicale",
+            "https://en.wikipedia.org/wiki/Brancacci_Chapel"
+          ]
+        },
+        {
+          "text": "The fresco shows Peter's sermon in Jerusalem at Pentecost and is now given entirely to Masolino.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.wga.hu/html/m/masolino/brancacc/preachin.html"
+          ]
+        },
+        {
+          "text": "In the crowd a veiled nun listens in the foreground, while a girl behind her and a bearded old man look sleepy.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Brancacci_Chapel"
+          ]
+        },
+        {
+          "text": "Peter says David foresaw and spoke of the resurrection of the Christ (Acts 2:31).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "king-after-gods-heart /art/ideas/2-samuel/eugene-siberdt-the-prophet-nathan-rebukes-king-david-be8f49.webp": {
+      "maker": "Eugène Siberdt",
+      "note": true,
+      "claims": [
+        {
+          "text": "Siberdt, 1851 to 1931, was born in Antwerp, was a professor at the Antwerp Academy from 1883, and is mainly known for a conflict with Vincent van Gogh, who left after only three months.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Siberdt"
+          ]
+        },
+        {
+          "text": "The Prophet Nathan Rebukes King David is an oil painting on canvas, signed by Siberdt.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Siberdt_-_The_Prophet_Nathan_rebukes_King_David.jpg"
+          ]
+        },
+        {
+          "text": "Nathan says to David, You are that man (2 Samuel 12:7).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "king-after-gods-heart /art/ideas/2-samuel/paris-psaulter-gr139-fol136v-34cf43.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The Paris Psalter, BnF grec 139, is a Byzantine manuscript of the 10th century, probably made in Constantinople.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Paris_Psalter"
+          ]
+        },
+        {
+          "text": "Folio 136v shows Nathan rebuking David concerning Bathsheba and the penitence of David, with a figure of Repentance, metanoia.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Paris_Psalter"
+          ]
+        },
+        {
+          "text": "David says, I have sinned against the LORD (2 Samuel 12:13).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "wisdom-and-a-temple /art/ideas/1-kings/flinck-govert-salomon-bidt-om-wijsheid-paleis-op-de-dam-amst-be6d3a.webp": {
+      "maker": "Govert Flinck",
+      "note": false,
+      "claims": [
+        {
+          "text": "Joost van den Vondel wrote a poem on Flinck's painting of Solomon's prayer, in the council chamber of Amsterdam's town hall, in 1658.",
+          "certainty": "consensus",
+          "sources": [
+            "https://dbnl.org/tekst/vond001dewe08_01/vond001dewe08_01_0221.php"
+          ]
+        },
+        {
+          "text": "Amsterdam's town hall is now the Royal Palace.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam"
+          ]
+        },
+        {
+          "text": "Flinck's Isaac Blessing Jacob is from about 1638.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Isaac_Blessing_Jacob_(Govert_Flinck)"
+          ]
+        },
+        {
+          "text": "Solomon asks for an understanding heart (1 Kings 3:9).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "wisdom-and-a-temple /art/ideas/1-kings/iruneko-biblia-augsburg-pid-6993141-121r-6364d1.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The page is from the Pamplona Bible in Augsburg, a copy made about 1200.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Iru%C3%B1eko_Biblia_-_Augsburg_-_Pid_6993141_121r.jpg",
+            "https://www.unav.edu/web/catedra-patrimonio/actividades/ciclos-y-conferencias/2012/la-biblia-del-rey-sancho-el-fuerte-de-1197"
+          ]
+        },
+        {
+          "text": "Its Latin is 1 Kings 8:5: King Solomon and all Israel went before the ark and sacrificed sheep and oxen beyond number.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Iru%C3%B1eko_Biblia_-_Augsburg_-_Pid_6993141_121r.jpg"
+          ]
+        },
+        {
+          "text": "Solomon wakes, returns to Jerusalem and stands before the ark (1 Kings 3:15).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "wisdom-and-a-temple /art/ideas/1-kings/bouw-van-de-tempel-van-salomo-en-de-constructie-van-het-goud-1ccab8.webp": {
+      "maker": "Jan Luyken",
+      "note": true,
+      "claims": [
+        {
+          "text": "Jan Luyken, 1649 to 1712, was a poet and printmaker, born and died in Amsterdam, father of Caspar Luyken.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Jan_Luyken"
+          ]
+        },
+        {
+          "text": "The etching of the building of Solomon's temple, 1700, was published by Pieter Mortier in Amsterdam for David Martin's history of the Old and New Testaments; workers haul blocks of stone to the site.",
+          "certainty": "consensus",
+          "sources": [
+            "https://data.rijksmuseum.nl/200225248"
+          ]
+        },
+        {
+          "text": "The stone was finished at the quarry, so no hammer or iron tool was heard (1 Kings 6:7).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "wisdom-and-a-temple /art/chapters/2chr-4.webp": {
+      "maker": "James Tissot",
+      "note": false,
+      "claims": [
+        {
+          "text": "The laver is a pen and ink sketch of 1901 by Tissot, one of 200 worked up by other artists after his death and published in 1904.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_330_The_laver_for_Brunoff_302_La_mer_d'airain.jpg"
+          ]
+        },
+        {
+          "text": "Tissot died on 8 August 1902.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/James_Tissot"
+          ]
+        },
+        {
+          "text": "The Sea stood on twelve oxen, three facing each way; the Babylonians later broke it up (1 Kings 7:25; 2 Kings 25:13).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-kingdom-splits /art/ideas/1-kings/hans-holbein-d-j-rehabeams-ubermut-1530-7aea92.webp": {
+      "maker": "Hans Holbein the Younger",
+      "note": false,
+      "claims": [
+        {
+          "text": "The drawing, of 1530, is a study for Holbein's wall painting of Rehoboam in the council chamber of the Basel Town Hall; the murals decayed from damp and only fragments survive, among them Rehoboam's head and raised hand with the little finger.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.gutenberg.org/files/64208/64208-h/64208-h.htm"
+          ]
+        },
+        {
+          "text": "The gesture refers to Rehoboam's words about his little finger.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.artbible.info/art/large/1036.html"
+          ]
+        },
+        {
+          "text": "My little finger is thicker than my father's waist (1 Kings 12:10).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-kingdom-splits /art/ideas/1-kings/schnorr-von-carolsfeld-bibel-in-bildern-1860-113-1c1339.webp": {
+      "maker": "Julius Schnorr von Carolsfeld",
+      "note": true,
+      "claims": [
+        {
+          "text": "The woodcut shows the division of the kingdom: Rehoboam at the right as king of Judah, and at the left Jeroboam proclaimed king of the north as the golden calf is worshiped.",
+          "certainty": "consensus",
+          "sources": [
+            "https://dia.pitts.emory.edu/image_details.cfm?ID=11843",
+            "https://commons.wikimedia.org/wiki/File:Schnorr_von_Carolsfeld_Bibel_in_Bildern_1860_113.png"
+          ]
+        },
+        {
+          "text": "Julius Schnorr von Carolsfeld was born in Leipzig in 1794 and joined the Nazarene painters in Rome in 1818.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Julius_Schnorr_von_Carolsfeld",
+            "https://www.deutsche-biographie.de/sfz74746.html"
+          ]
+        },
+        {
+          "text": "Die Bibel in Bildern was published in Leipzig in 30 parts from 1852 to 1860.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Julius_Schnorr_von_Carolsfeld"
+          ]
+        },
+        {
+          "text": "Israel makes Jeroboam king, and he sets up two golden calves (1 Kings 12:20, 28).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-kingdom-splits /art/ideas/1-kings/dura-europos-archival-photograph-yuag-negative-number-y124-o-e76f7e.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The Dura-Europos synagogue paintings date to about AD 245.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dura-Europos_synagogue"
+          ]
+        },
+        {
+          "text": "The photograph of 1935 is of Gute's copy of panel SC3, the prophets of Baal on Mount Carmel.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Dura-Europos_archival_photograph,_YUAG_negative_number_y124_-object-id-13275.jpg"
+          ]
+        },
+        {
+          "text": "Herbert Gute, a graduate student at Yale, was sent to copy the synagogue paintings.",
+          "certainty": "consensus",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Herbert_Gute"
+          ]
+        },
+        {
+          "text": "The panel shows the prophets of Baal around their fireless altar, with Hiel in an opening and a snake coming toward him.",
+          "certainty": "consensus",
+          "sources": [
+            "https://talivisualmidrash.org.il/en/creations/dura-europos-synagogue-the-failure-of-the-sacrifice-to-baal/"
+          ]
+        },
+        {
+          "text": "In Jewish legend Hiel hid under the altar to light a fire, and God sent a serpent to kill him.",
+          "certainty": "consensus",
+          "sources": [
+            "https://www.gutenberg.org/cache/epub/2882/pg2882.txt"
+          ]
+        },
+        {
+          "text": "No one answered Baal's prophets (1 Kings 18:29).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-kingdom-splits /art/ideas/1-kings/dura-europos-fresco-worshipping-gold-calf-e6485d.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The painting, panel SC4 of the Dura-Europos synagogue, shows the miracle performed by Elijah with the burning altar that had been soaked with water.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Dura_Europos_fresco_worshipping_gold_calf.jpg"
+          ]
+        },
+        {
+          "text": "The fire of the LORD falls and burns up the soaked offering (1 Kings 18:33-38).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "when-the-judges-ruled /art/paths/deborah-judges.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The print of Deborah speaking with Barak, Rijksmuseum RP-P-2015-17-76-1, comes from an illustrated Bible and is dated 1645.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Debora_en_Barak_Debora_spreekt_met_Barak_(titel_op_object),_RP-P-2015-17-76-1(R).jpg"
+          ]
+        },
+        {
+          "text": "Deborah sat under a palm tree, where the people came to her for judgment, and she sent for Barak (Judges 4:4-6).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "wisdom-and-a-temple /art/sheets/canaan/altar.webp": {
+      "maker": null,
+      "note": false,
+      "claims": [
+        {
+          "text": "The photograph of the round altar at Megiddo was taken by Avishai Teicher in 2008.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:Rounded_altar_in_megiddo_temple.jpg"
+          ]
+        },
+        {
+          "text": "A solid circular stone structure at Megiddo has been interpreted as an altar or a high place from the Canaanite period, and dates from the Early Bronze Age.",
+          "certainty": "likely",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tel_Megiddo"
+          ]
+        },
+        {
+          "text": "Solomon loved the LORD, except that he sacrificed on the high places, and he went to Gibeon to sacrifice (1 Kings 3:3-4).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "king-after-gods-heart /art/chapters/ps-72.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Solomon Receives the Queen of Sheba is a wood engraving after Gustave Doré from his illustrated Bible of 1866.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:086.Solomon_Receives_the_Queen_of_Sheba.jpg",
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        },
+        {
+          "text": "The Queen of Sheba came to Solomon with spices, gold and precious stones (1 Kings 10:1-2); Solomon built the temple after his father David (1 Kings 8:20).",
+          "certainty": "scripture",
+          "sources": []
         }
       ]
     }
@@ -13178,6 +13808,25 @@
           ]
         }
       ]
+    },
+    "davids-son-on-davids-throne /art/chapters/ps-72.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Solomon Receives the Queen of Sheba is a wood engraving after Gustave Doré from his illustrated Bible of 1866.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:086.Solomon_Receives_the_Queen_of_Sheba.jpg",
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        },
+        {
+          "text": "The Queen of Sheba came to Solomon with spices, gold and precious stones (1 Kings 10:1-2); Solomon built the temple after his father David (1 Kings 8:20).",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
     }
   },
   "women-of-the-bible": {
@@ -15551,6 +16200,25 @@
         },
         {
           "text": "The returned exiles paid for cedar to be brought by sea from Lebanon to Joppa, told before the foundation was laid (Ezra 3:7-13)",
+          "certainty": "scripture",
+          "sources": []
+        }
+      ]
+    },
+    "a-house-forever /art/chapters/ps-72.webp": {
+      "maker": "Gustave Doré",
+      "note": false,
+      "claims": [
+        {
+          "text": "Solomon Receives the Queen of Sheba is a wood engraving after Gustave Doré from his illustrated Bible of 1866.",
+          "certainty": "consensus",
+          "sources": [
+            "https://commons.wikimedia.org/wiki/File:086.Solomon_Receives_the_Queen_of_Sheba.jpg",
+            "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9"
+          ]
+        },
+        {
+          "text": "The Queen of Sheba came to Solomon with spices, gold and precious stones (1 Kings 10:1-2); Solomon built the temple after his father David (1 Kings 8:20).",
           "certainty": "scripture",
           "sources": []
         }
