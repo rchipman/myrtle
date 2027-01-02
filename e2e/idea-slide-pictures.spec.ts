@@ -211,3 +211,40 @@ for (const width of [390, 1280]) {
     expect((await now(page)).card).toBe(1);
   });
 }
+
+// the setting changed while the first piece is being said: the cut goes, or
+// comes, with it
+for (const on of [true, false])
+  test(`pictures described turned ${on ? "on" : "off"} while the idea is read`, async ({
+    page,
+  }) => {
+    await open(page, 1280, 4, { pictureTalk: !on });
+    await expect
+      .poll(async () => (await now(page)).s, { timeout: 30_000 })
+      .toBeGreaterThan(8);
+    await page.evaluate((pictureTalk) => {
+      localStorage.setItem("myrtle-prefs", JSON.stringify({ pictureTalk }));
+      window.dispatchEvent(
+        new StorageEvent("storage", { key: "myrtle-prefs" }),
+      );
+    }, on);
+    await expect
+      .poll(
+        async () => (await runs(page)).some((r) => r.src.includes("lead-in")),
+        { timeout: 90_000 },
+      )
+      .toBe(true);
+    const all = await runs(page);
+    // the idea's words once each, to the end, with no stretch missed
+    const idea = all.filter((r) => r.src === IDEA);
+    expect(idea[0].from).toBeLessThan(0.5);
+    expect(idea.at(-1)!.to).toBeGreaterThan(47.5);
+    for (const [i, r] of idea.slice(1).entries())
+      expect(Math.abs(r.from - idea[i].to)).toBeLessThan(1);
+    const told = all.map((r) => r.src).filter((s) => PICTURES.includes(s));
+    expect(told).toEqual(on ? PICTURES : []);
+    if (on)
+      expect(all.findIndex((r) => r.src === PICTURES[0])).toBeLessThan(
+        all.findLastIndex((r) => r.src === IDEA),
+      );
+  });

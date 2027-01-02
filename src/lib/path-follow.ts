@@ -80,6 +80,14 @@ export function joinPieces(parts: NarrationPart[]): NarrationPart[] {
   return out;
 }
 
+/** Whether two parts play the same stretch of the same file (or the same rest). */
+export const sameStretch = (a: NarrationPart, b: NarrationPart) =>
+  a.kind === "pause" || b.kind === "pause"
+    ? a === b
+    : a.src === b.src &&
+      partFrom(a) === partFrom(b) &&
+      partLength(a) === partLength(b);
+
 /**
  * Where the voice stands in a step's parts once the reader changes what the
  * narration includes: the part and the ms into it, in `now`, that say what

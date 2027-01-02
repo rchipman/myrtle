@@ -12,6 +12,7 @@ import {
   partLength,
   plain,
   samePlace,
+  sameStretch,
   SHOWN_WORD,
   wordAt,
 } from "./path-follow";
@@ -507,6 +508,14 @@ describe("an idea's clip in pieces", () => {
     expect(p).toEqual({ ...whole, cards: [0, 1] });
     expect(partLength(p)).toBe(10_000);
     expect(joinPieces(told)).toEqual(told);
+  });
+
+  it("is another stretch once joined, though it starts at the same place", () => {
+    const [joined] = joinPieces([one, two]);
+    expect(sameStretch(one, joined)).toBe(false);
+    expect(sameStretch(joined, one)).toBe(false);
+    expect(sameStretch(one, { ...one })).toBe(true);
+    expect(sameStretch(breath, breath)).toBe(true);
   });
 
   it("keeps the voice's place when the pictures are left out, and back", () => {

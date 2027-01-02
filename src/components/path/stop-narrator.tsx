@@ -55,6 +55,7 @@ import {
   partFrom,
   partLength,
   samePlace,
+  sameStretch,
   versePieces,
   type Lit,
 } from "@/lib/path-follow";
@@ -314,8 +315,9 @@ export function StopNarrator({
     const to = samePlace(was, part, ms, parts);
     const a = was[part];
     const b = parts[to.part];
-    // the same part in the same place: it plays on untouched
-    if (to.part === part && a && b && partFrom(a) === partFrom(b)) return;
+    // the same part from the same place to the same end: it plays on
+    // untouched (a piece joined to the next one ends later than it did)
+    if (to.part === part && a && b && sameStretch(a, b)) return;
     intoFor.current = `${index}|${to.part}|${take + 1}`;
     intoRef.current = to.into;
     setInto(to.into);
