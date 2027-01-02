@@ -255,7 +255,7 @@ describe.each(DESCRIBED_PATHS)(
           PATH !== "whole-story"
             ? []
             : [
-                "coming-home /art/ideas/ezra/dore-cyrus-vessels.webp: Gustave Doré again (plain)",
+                "at-sinai /art/chapters/ps-106.webp: Gustave Doré again (plain)",
                 "the-door-opens /art/ideas/acts/bruegel-conversion-of-paul.webp: Pieter Bruegel the Elder again (plain)",
               ],
         );
