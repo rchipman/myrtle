@@ -1323,7 +1323,9 @@ html[data-ai-art="off"]
     [src*="/art/marks/"],
     [src*="art%2Fmarks%2F"],
     [src*="/art/covers/"],
-    [src*="art%2Fcovers%2F"]
+    [src*="art%2Fcovers%2F"],
+    [src*="/art/beyond/rooms/"],
+    [src*="art%2Fbeyond%2Frooms%2F"]
   ) {
   visibility: hidden;
 }
@@ -1335,7 +1337,9 @@ html[data-ai-art="off"]
         [src*="/art/marks/"],
         [src*="art%2Fmarks%2F"],
         [src*="/art/covers/"],
-        [src*="art%2Fcovers%2F"]
+        [src*="art%2Fcovers%2F"],
+        [src*="/art/beyond/rooms/"],
+        [src*="art%2Fbeyond%2Frooms%2F"]
       )
   ) {
   background:
