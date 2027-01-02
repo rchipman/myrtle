@@ -39,7 +39,8 @@ set so a new reader knows what the thing is.
 - **Written for** late high school to early college.
 - **Pictures and recordings** are openly licensed and historical first. Nothing
   is generated or bought without Rob. A work in copyright is told about, never
-  copied.
+  copied. Rob asked for the rented house's room to be drawn (2027-01-02): nine
+  sketches, with the photos inside each thing.
 
 Running through every room: daily life and what belief cost people, and when
 Christians did the persecuting; art, buildings, objects and music; what people

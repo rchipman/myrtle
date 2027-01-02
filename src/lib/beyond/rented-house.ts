@@ -67,13 +67,6 @@ export const PICTURES = {
   },
 } satisfies Record<string, BookArtImage>;
 
-/** The same objects cut out of their photos, to hang in the room. */
-export const CUTOUTS = {
-  relief: art("praetorian-relief-cut"),
-  shackle: art("roman-shackle-cut"),
-  stone: art("ammias-stone-cut"),
-};
-
 const SOURCES = {
   lightfoot: {
     id: "lightfoot-philippians",

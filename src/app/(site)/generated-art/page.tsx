@@ -29,6 +29,8 @@ import {
   MODELS,
   nameOfPortrait,
   portraitUses,
+  ROOM_MODEL,
+  ROOM_SKETCHES,
   SKETCH_MODEL,
   type ArtUse,
   type ArtUses,
@@ -559,6 +561,24 @@ export default async function Page() {
             items={sketches.dives}
             thumb="aspect-video object-center"
             size={[1376, 768]}
+            cols="grid-cols-2 sm:grid-cols-3"
+          />
+        </Group>
+      ),
+    },
+    {
+      model: ROOM_MODEL,
+      images: ROOM_SKETCHES.length,
+      node: (
+        <Group
+          id="room-sketches"
+          title="Room sketches"
+          note="The pieces of a room you can look around in, each drawn on its own so they slide past each other. With AI art off, the room shows as a list instead."
+        >
+          <Pictures
+            items={ROOM_SKETCHES}
+            thumb="aspect-square object-contain"
+            size={[1000, 1000]}
             cols="grid-cols-2 sm:grid-cols-3"
           />
         </Group>

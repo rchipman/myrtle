@@ -646,6 +646,29 @@ export function coverSketches(): {
   return { eras, doors, stops, dives, books: bookArt, spines };
 }
 
+/** The rooms of Beyond, each drawn in layers (beyond-room-sample): its pieces. */
+const ROOM_PIECES: Record<string, string> = {
+  wall: "The back wall",
+  "way-out": "The way out",
+  chain: "The soldier and the chain",
+  door: "The door, and who came",
+  question: "The guests with a question",
+  "shut-door": "The next room’s door",
+  jars: "Storage jars",
+  lamp: "A hanging lamp",
+  "tent-cloth": "Tent cloth, half sewn",
+};
+export const ROOM_MODEL: ImageModel = "flash";
+export const ROOM_SKETCHES: SketchArt[] = Object.entries(ROOM_PIECES).map(
+  ([id, name]) => ({
+    id: `room-rented-house-${id}`,
+    name,
+    src: `/art/beyond/rooms/rented-house/${id}.webp`,
+    // no link while the room is a dev page (page.dev.tsx)
+    uses: [{ label: "Paul’s rented house, a room not open yet" }],
+  }),
+);
+
 type DiveSketchSlot = { sketch?: { src: string; alt: string } };
 
 /** Where God's mark shows (components/myrtle/god-mark.tsx). */

@@ -15,6 +15,7 @@ import { Button } from "@/components/myrtle/button";
 import { CloseButton } from "@/components/myrtle/close-button";
 import Link from "@/components/myrtle/link";
 import { cn } from "@/lib/cn";
+import { useAiArt } from "@/lib/prefs";
 import { SHEET, SHEET_SIDE } from "@/lib/ui";
 
 /** Something in the room: an exhibit that opens, a way out, or a shut door. */
@@ -52,7 +53,8 @@ const reduced = () =>
  * Arrow keys look around; Tab goes to each thing in order and the room turns
  * to show it. The things are one list, so a screen reader hears a plain list
  * of the room, and "See it as a list" shows that list to anyone. Reduced
- * motion: all layers are one width, so nothing slides past anything.
+ * motion: all layers are one width, so nothing slides past anything. The
+ * room is all AI sketches, so with AI art off the list is all there is.
  */
 export function Shadowbox({
   name,
@@ -65,7 +67,9 @@ export function Shadowbox({
   back: ReactNode;
   front: ReactNode;
 }) {
-  const [asList, setAsList] = useState(false);
+  const [listed, setListed] = useState(false);
+  const noArt = useAiArt() === "off";
+  const asList = listed || noArt;
   const [ends, setEnds] = useState({ left: true, right: false });
   const ids = useId();
   const stage = useRef<HTMLDivElement>(null);
@@ -290,14 +294,14 @@ export function Shadowbox({
           <div
             data-layer
             aria-hidden
-            className="pointer-events-none absolute inset-y-0 left-0 w-[max(206cqh,134cqw)] will-change-transform motion-reduce:w-[max(232cqh,150cqw)]"
+            className="pointer-events-none absolute inset-y-0 left-0 w-[max(222cqh,134cqw)] will-change-transform motion-reduce:w-[max(256cqh,150cqw)]"
           >
             {back}
           </div>
           <ul
             data-layer
             aria-label="In this room"
-            className="absolute inset-y-0 left-0 w-[max(232cqh,150cqw)] will-change-transform"
+            className="absolute inset-y-0 left-0 w-[max(256cqh,150cqw)] will-change-transform"
           >
             {things.map((t) => {
               const style: CSSProperties = {
@@ -368,7 +372,7 @@ export function Shadowbox({
           <div
             data-layer
             aria-hidden
-            className="pointer-events-none absolute inset-y-0 left-0 w-[max(270cqh,172cqw)] will-change-transform motion-reduce:w-[max(232cqh,150cqw)]"
+            className="pointer-events-none absolute inset-y-0 left-0 w-[max(290cqh,172cqw)] will-change-transform motion-reduce:w-[max(256cqh,150cqw)]"
           >
             {front}
           </div>
@@ -379,37 +383,39 @@ export function Shadowbox({
           />
         </div>
       )}
-      <div className="mt-(--space-3) flex min-h-11 flex-wrap items-center justify-between gap-(--space-3)">
-        {asList ? (
-          <span />
-        ) : (
-          <div className="flex items-center gap-(--space-2)">
-            <Look label="Look left" off={ends.left} onClick={() => turn(-1)}>
-              <ArrowLeft aria-hidden className="size-5" />
-            </Look>
-            <Look label="Look right" off={ends.right} onClick={() => turn(1)}>
-              <ArrowRight aria-hidden className="size-5" />
-            </Look>
-            <p className="type-ui-caption text-ink-muted">
-              Drag to look around.
-              <br className="sm:hidden" /> Tap a thing to open it.
-            </p>
-          </div>
-        )}
-        <Button
-          variant="quiet"
-          size="sm"
-          className="min-h-11"
-          onClick={() => setAsList((v) => !v)}
-        >
+      {!noArt && (
+        <div className="mt-(--space-3) flex min-h-11 flex-wrap items-center justify-between gap-(--space-3)">
           {asList ? (
-            <Box aria-hidden className="size-4" />
+            <span />
           ) : (
-            <List aria-hidden className="size-4" />
+            <div className="flex items-center gap-(--space-2)">
+              <Look label="Look left" off={ends.left} onClick={() => turn(-1)}>
+                <ArrowLeft aria-hidden className="size-5" />
+              </Look>
+              <Look label="Look right" off={ends.right} onClick={() => turn(1)}>
+                <ArrowRight aria-hidden className="size-5" />
+              </Look>
+              <p className="type-ui-caption text-ink-muted">
+                Drag to look around.
+                <br className="sm:hidden" /> Tap a thing to open it.
+              </p>
+            </div>
           )}
-          {asList ? "Back to the room" : "See it as a list"}
-        </Button>
-      </div>
+          <Button
+            variant="quiet"
+            size="sm"
+            className="min-h-11"
+            onClick={() => setListed((v) => !v)}
+          >
+            {asList ? (
+              <Box aria-hidden className="size-4" />
+            ) : (
+              <List aria-hidden className="size-4" />
+            )}
+            {asList ? "Back to the room" : "See it as a list"}
+          </Button>
+        </div>
+      )}
       {things.map(
         (t) =>
           t.sheet && (

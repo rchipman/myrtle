@@ -12,13 +12,10 @@ import {
 import { Shadowbox, type RoomThing } from "@/components/beyond/shadowbox";
 import { Disclosure } from "@/components/myrtle/disclosure";
 import { glossed } from "@/components/myrtle/glossed";
-import {
-  OutsidePicture,
-  PictureCredit,
-} from "@/components/myrtle/outside-picture";
+import { OutsidePicture } from "@/components/myrtle/outside-picture";
 import { QuoteBlock } from "@/components/myrtle/quote-block";
 import { SourcesList } from "@/components/myrtle/sources-list";
-import { EXHIBITS, PICTURES, type Exhibit } from "@/lib/beyond/rented-house";
+import { EXHIBITS, type Exhibit } from "@/lib/beyond/rented-house";
 import { passageText } from "@/lib/bible/text-core";
 import { quoteExtras } from "@/lib/content/quote-listen";
 
@@ -36,9 +33,9 @@ const INTRO = [
 
 /** Art, place and width of each exhibit in the room, left to right. */
 const PLACED = {
-  chain: { at: 0.254, wide: 56, art: <ChainArt /> },
-  door: { at: 0.491, wide: 62, art: <DoorArt /> },
-  question: { at: 0.724, wide: 58, art: <QuestionArt /> },
+  chain: { at: 0.266, wide: 52, art: <ChainArt /> },
+  door: { at: 0.492, wide: 58, art: <DoorArt /> },
+  question: { at: 0.728, wide: 57, art: <QuestionArt /> },
 } as Record<string, Pick<RoomThing, "at" | "wide" | "art">>;
 
 /**
@@ -51,8 +48,8 @@ export default function Page() {
     {
       id: "out",
       label: "Back to the floor plan",
-      at: 0.069,
-      wide: 30,
+      at: 0.08,
+      wide: 38,
       art: <WayOut />,
       href: "/beyond/rooms",
     },
@@ -67,8 +64,8 @@ export default function Page() {
     {
       id: "next",
       label: "Next room: the fire of AD\u00a064. Not open yet",
-      at: 0.914,
-      wide: 34,
+      at: 0.92,
+      wide: 38,
       art: <ShutDoor />,
     },
   ];
@@ -93,24 +90,13 @@ export default function Page() {
         back={<BackWall />}
         front={<FrontEdge />}
       />
-      <div className="grid grid-cols-1 gap-x-(--space-7) gap-y-(--space-4) border-t border-rule pt-(--space-4) md:grid-cols-2">
-        <p className="type-read">
-          This room is a sketch. Nobody knows what Paul&rsquo;s house looked
-          like, so its walls and furniture are only drawn. The carving, the
-          shackle, the gravestone and the road are real, from other places.
+      <div className="border-t border-rule pt-(--space-4)">
+        <p className="max-w-prose type-read">
+          These are sketches, made with an AI image model from our own briefs.
+          Nobody knows what Paul&rsquo;s house looked like, or the people who
+          came, so the faces are left unfinished. Photos of real things from
+          Rome and its world are inside each one you open.
         </p>
-        <ul className="space-y-1 type-ui-caption text-ink-muted">
-          {[
-            PICTURES.relief,
-            PICTURES.shackle,
-            PICTURES.road,
-            PICTURES.stone,
-          ].map((p) => (
-            <li key={p.src}>
-              <PictureCredit img={p} />
-            </li>
-          ))}
-        </ul>
       </div>
     </div>
   );

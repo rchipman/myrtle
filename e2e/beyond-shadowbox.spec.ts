@@ -145,3 +145,15 @@ test("the list opens the same things, and the way out works", async ({
     .click();
   await expect(page).toHaveURL(/\/beyond\/rooms$/);
 });
+
+test("with AI art off the room is its list, and a thing still opens", async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    localStorage.setItem("myrtle-prefs", JSON.stringify({ aiArt: "off" })),
+  );
+  await page.reload();
+  await expect(stage(page)).toHaveCount(0);
+  await page.getByRole("button", { name: /The door, and who came/ }).click();
+  await expect(opened(page)).toContainText("The people at the door");
+});
