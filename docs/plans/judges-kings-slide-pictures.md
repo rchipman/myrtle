@@ -17,7 +17,7 @@ Count again with
 | give-us-a-king | 2 | Samuel window, St Mungo Museum, Glasgow | Maker not sourced, so not named |
 | give-us-a-king | 3 | Model bakery from the tomb of Meketre, Met | |
 | david-and-goliath | 2 | Solimena, David refusing Saul's armor | |
-| david-and-goliath | 3 | Morgan Picture Bible, fol. 28v | |
+| david-and-goliath | 3 | Morgan Picture Bible, fol. 28v | Cropped to the sling scene: the beheading beside it breaks the no-gore rule |
 | davids-son | 2 | Circle of Geertgen, The Tree of Jesse | |
 | davids-son | 3 | Masolino, Peter preaching, Brancacci Chapel | |
 | you-are-that-man | 2 | Siberdt, Nathan rebukes David | |

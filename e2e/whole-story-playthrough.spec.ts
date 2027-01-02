@@ -10,7 +10,7 @@ const manifest = json<Record<string, { src: string; text?: string }>>(
 type Stop = {
   id: string;
   sketch?: { src?: string };
-  picture?: { src?: string };
+  picture?: { src?: string; swap?: { src?: string } };
 };
 const path = json<{ sessions: Stop[]; sideStops?: Stop[] }>(
   `content/paths/${PATH}.json`,
@@ -371,18 +371,22 @@ async function playStop(page: Page, stop: string, preset?: string) {
       (ref) => `${stop}/lead-in-${slug(ref)}`,
     ),
   );
-  // the opening's painting is told only with AI art off, where it shows in
-  // place of the sketch (slide-art-narration)
   const s = [...path.sessions, ...(path.sideStops ?? [])].find(
     (x) => x.id === stop,
   );
-  const painting =
+  // the opening's painting is told only with AI art off, where it shows in
+  // place of the sketch; its nudity swap only with nudity hidden as well
+  const artKey = (src: string) =>
+    `${stop}/art-${slug(src.replace(/^\/art\//, "").replace(/\.\w+$/, ""))}`;
+  const paintings =
     s?.sketch?.src && s.picture?.src
-      ? `${stop}/art-${slug(s.picture.src.replace(/^\/art\//, "").replace(/\.\w+$/, ""))}`
-      : undefined;
+      ? [s.picture.src, s.picture.swap?.src].flatMap((x) =>
+          x ? [artKey(x)] : [],
+        )
+      : [];
   const missing = unheard.filter(
     (k) =>
-      k !== painting &&
+      !paintings.includes(k) &&
       !k.endsWith("/quizintro") &&
       !(PATH !== "whole-story" && k.endsWith("/modeoffer")) &&
       !(k.includes("/lead-in-") && !leads.has(k)) &&
