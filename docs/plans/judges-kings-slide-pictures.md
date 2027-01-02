@@ -33,8 +33,8 @@ Count again with
 
 Three Go further slides had no picture either. Their slots have no `paragraph`
 flag, so they show wherever the idea's Go further does, and each path that shows
-one tells it. They are Tissot's Deborah beneath the palm
-tree (the-cycle-of-the-judges), the round altar at Megiddo (an-understanding-heart)
+one tells it. They are Deborah after Goltzius, 1588
+(the-cycle-of-the-judges), the round altar at Megiddo (an-understanding-heart)
 and Doré's Solomon Receives the Queen of Sheba (davids-son, which also plays on
 `line-of-david` and `jesus-in-the-old-testament`).
 
@@ -42,8 +42,8 @@ For the next set of stops:
 
 - The counter calls "1Sam 8:5" a slide that isn't a verse, because it looks for
   a space after the book number. Those are verse slides.
-- `npm run check:path-pictures` refuses a picture that is already another Path
-  stop's own. Run it before voicing: the 1645 Deborah print was swapped for this.
+- Run `npm run check:path-pictures` and `validate` before voicing. A picture on
+  another Path stop, or on another idea's page, is refused: two Deborahs were.
 - A maker met only in Go further is not met: many readers skip it. So Hoet and
   Schnorr are introduced here on the road, and Jan Luyken at the temple, which
   took his bio off Ezra at `coming-home`.
