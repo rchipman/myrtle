@@ -9,7 +9,7 @@
  * progress. The words and lengths are lib/progress/plan-words.ts's, the
  * sharing out lib/progress/plans.ts's.
  */
-import { Check, ChevronRight, Route } from "lucide-react";
+import { CalendarPlus, Check, ChevronRight, Route } from "lucide-react";
 import {
   useEffect,
   useId,
@@ -647,14 +647,15 @@ function saveCalendar(
   );
 }
 
-/** Add to calendar: it asks what time first (CalendarAsk), and has the focus back after. */
-function CalendarButton({
+/**
+ * Add to calendar, a quiet link so Read stands out alone: it asks what time
+ * first (CalendarAsk), and has the focus back after.
+ */
+function CalendarLink({
   hidden,
-  variant = "secondary",
   onClick,
 }: {
   hidden: boolean;
-  variant?: "primary" | "secondary";
   onClick: () => void;
 }) {
   const id = useId();
@@ -664,15 +665,20 @@ function CalendarButton({
     was.current = hidden;
   }, [hidden, id]);
   return (
-    <Button
+    <button
+      type="button"
       id={id}
-      variant={variant}
       hidden={hidden}
-      className={cn(hidden && "hidden")}
+      className={cn(QUIET_LINK, hidden && "hidden")}
       onClick={onClick}
     >
+      <CalendarPlus
+        aria-hidden
+        className="size-4 shrink-0"
+        strokeWidth={1.75}
+      />
       Add to calendar
-    </Button>
+    </button>
   );
 }
 
@@ -1001,7 +1007,7 @@ function TodayPart({
                     : `About ${minutes(at.minutesToGo)}.`}
           </span>
         </p>
-        <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2">
+        <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
           {open && (
             <ButtonLink
               href={open.href}
@@ -1011,15 +1017,14 @@ function TodayPart({
               {open.label}
             </ButtonLink>
           )}
-          <CalendarButton
+          <CalendarLink
             hidden={adding}
-            variant={open ? "secondary" : "primary"}
             onClick={() => {
               setAdding(true);
               setDownloaded(false);
             }}
           />
-          <a href="#plan-change" className={cn(QUIET_LINK, "ml-3")}>
+          <a href="#plan-change" className={QUIET_LINK}>
             Change plan
           </a>
         </div>
@@ -1266,7 +1271,7 @@ function Change({
             )}
           </div>
           <div className="py-4">
-            <CalendarButton
+            <CalendarLink
               hidden={adding}
               onClick={() => {
                 setAdding(true);

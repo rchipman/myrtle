@@ -112,9 +112,7 @@ test.describe("accounts on", () => {
       await expect(panel(page)).toContainText("Today, day 1 of");
     });
 
-  test("into the reader's own calendar, by its own button", async ({
-    page,
-  }) => {
+  test("into the reader's own calendar, by its own link", async ({ page }) => {
     await page.clock.install({ time: new Date("2027-01-04T09:00:00") });
     let downloads = 0;
     page.on("download", () => downloads++);
@@ -132,7 +130,13 @@ test.describe("accounts on", () => {
     await box.getByRole("button", { name: "Start plan" }).click();
     await expect(box).toContainText("Today, day 1 of 30");
 
-    // nor does the button, until a time is picked
+    // it is a plain link, so Read stays the one button
+    await expect(add).toHaveCSS("border-top-width", "0px");
+    await expect(add).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+    expect((await add.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    await expect(add.locator("svg")).toBeVisible();
+
+    // nor does the link, until a time is picked
     await add.click();
     await expect(ask).toBeFocused();
     await ask.getByRole("button", { name: "Not now" }).click();
