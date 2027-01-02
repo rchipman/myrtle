@@ -36,15 +36,98 @@ export function wordAt(words: readonly Timed[], t: number) {
   return lo;
 }
 
-/** What is lit `into` ms into a part (for a verse window, ms past its start). */
+/** Where in its file a part starts, in ms: a verse window, or a piece of an
+ * idea's clip (picture-told-after-its-own-slide). */
+export const partFrom = (p: NarrationPart) =>
+  p.kind === "pause" ? 0 : (p.start ?? 0);
+
+/** How long a part plays, in ms. */
+export const partLength = (p: NarrationPart) =>
+  p.kind === "verses"
+    ? p.end - p.start
+    : p.kind === "clip"
+      ? (p.end ?? p.ms) - partFrom(p)
+      : p.ms;
+
+type Clip = Extract<NarrationPart, { kind: "clip" }>;
+
+/** The piece of a clip that goes straight on from `a`: the same file, from
+ * the cut where `a` ends. */
+const goesOn = (a: NarrationPart | undefined, b: NarrationPart): a is Clip =>
+  a?.kind === "clip" &&
+  b.kind === "clip" &&
+  a.src === b.src &&
+  a.end !== undefined &&
+  a.end === b.start;
+
+/**
+ * Pieces of an idea's clip with no picture told between them any more (the
+ * reader left the pictures out, or hides this one) are one part again, so
+ * the words run straight on through the cut.
+ */
+export function joinPieces(parts: NarrationPart[]): NarrationPart[] {
+  const out: NarrationPart[] = [];
+  for (const p of parts) {
+    const a = out.at(-1);
+    if (p.kind === "clip" && goesOn(a, p))
+      out[out.length - 1] = {
+        ...a,
+        end: p.end,
+        ...(a.cards && p.cards && { cards: [a.cards[0], p.cards[1]] }),
+      };
+    else out.push(p);
+  }
+  return out;
+}
+
+/**
+ * Where the voice stands in a step's parts once the reader changes what the
+ * narration includes: the part and the ms into it, in `now`, that say what
+ * part `at` of `was` was saying `into` ms in. A part now left out gives way
+ * to the next one kept; none kept after it, the step is done.
+ */
+export function samePlace(
+  was: NarrationPart[],
+  at: number,
+  into: number,
+  now: NarrationPart[],
+): { part: number; into: number } {
+  for (let k = at; k < was.length; k++) {
+    const p = was[k];
+    if (p.kind === "pause") {
+      // a stop for the reader, or a moment to think: still there
+      const i = p.breath ? -1 : now.indexOf(p);
+      if (i >= 0) return { part: i, into: k === at ? into : 0 };
+      continue;
+    }
+    const ms = partFrom(p) + (k === at ? into : 0);
+    const i = now.findIndex(
+      (q) =>
+        q.kind === p.kind &&
+        q.src === p.src &&
+        ms >= partFrom(q) &&
+        // at a cut, the piece about to start, not the one just read
+        ms < partFrom(q) + partLength(q),
+    );
+    if (i >= 0) return { part: i, into: ms - partFrom(now[i]) };
+  }
+  return { part: now.length, into: 0 };
+}
+
+/** What is lit `into` ms into a part (past its start, for a verse window or
+ * a piece of a clip). */
 export function litAt(
   part: NarrationPart | undefined,
   into: number,
 ): Lit | null {
   if (!part || part.kind === "pause" || !part.at) return null;
   if (part.kind === "clip") {
-    const word = part.words ? wordAt(part.words, into) : -1;
-    return word >= 0 ? { at: part.at, word } : { at: part.at };
+    const from = partFrom(part);
+    const word = part.words ? wordAt(part.words, from + into) : -1;
+    // before a piece's own first word, the word before it is another slide's
+    return word >= 0 && part.words![word][2] >= from
+      ? { at: part.at, word }
+      : { at: part.at };
   }
   if (!part.times?.length) return { at: part.at };
   // the last verse begun by now (before the first, the first), on the quote

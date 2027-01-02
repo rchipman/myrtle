@@ -17,6 +17,7 @@ type Idea = FoundSession["session"]["ideaViews"][number];
 /** An idea as the script places its readings. */
 export const scriptIdea = (k: Idea): ScriptIdea => ({
   id: k.id,
+  body: k.body,
   verses: k.verses,
   whereToRead: k.whereToRead,
   quotes: k.quotes.flatMap((q) =>

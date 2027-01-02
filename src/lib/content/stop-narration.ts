@@ -9,7 +9,10 @@
  *   from the stop before), the arc's opening, the picture, the opening
  *   paragraph itself, the bridge in, the world around the story (led into
  *   by a line saying what it is).
- * - Read: the idea itself, then each verse it leads into, lead-in first.
+ * - Read: the idea itself, each slide's picture told after that slide's words
+ *   (picture-told-after-its-own-slide: the idea's one clip is played in
+ *   pieces, cut in the silence between two slides), then each verse it leads
+ *   into, lead-in first.
  * - Checkpoint: the Explorer hears the recap and plays on; the Scholar hears
  *   the quiz's opening and the player waits for the answers. A checkpoint
  *   without the stop's own opening for the reader's mode (every Explorer's,
@@ -55,6 +58,8 @@ import { join } from "node:path";
 import { expandRef, parseRef, type Range } from "@/lib/bible/reference";
 import { bookIndex } from "@/lib/bible/books";
 import { unrespellClip } from "@/lib/pronounce";
+import { alignTimed, blockStarts, SHOWN_WORD } from "@/lib/path-follow";
+import { stripCites } from "./footnotes";
 import { quoteListen } from "./quote-listen";
 import { chapterAudio } from "./chapter-audio";
 import type { SlidePicture } from "./slide-pictures";
@@ -89,7 +94,15 @@ export type NarrationPart =
   | {
       kind: "clip";
       src: string;
+      /** The whole file's length, whatever piece of it this part plays. */
       ms: number;
+      /** A piece of the file, in ms (an idea cut between two of its slides,
+       * picture-told-after-its-own-slide): from its top with no `start`, to
+       * its end with no `end`. `text` and `words` stay the whole clip's. */
+      start?: number;
+      end?: number;
+      /** The deck cards, first and last, that piece reads. */
+      cards?: [number, number];
       text: string;
       /** The block it reads, if the page shows one. */
       at?: Said;
@@ -221,6 +234,56 @@ export function breathe(parts: NarrationPart[]): NarrationPart[] {
     out.push(p);
   }
   return out;
+}
+
+/** The words a page shows for a paragraph that its clip reads: cites, links,
+ * emphasis and a bracketed reference out (narrate.mjs's spoken() leaves those
+ * unsaid: "(1 Cor 10:7)"), each word as the player splits them (SHOWN_WORD: a
+ * hyphen joins "Amel-Marduk" into one). */
+export const shownWords = (paragraph: string): string[] =>
+  stripCites(paragraph)
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
+    .replace(/\*+/g, "")
+    .match(SHOWN_WORD) ?? [];
+
+/** The least silence between two slides' words that a clip is cut in. */
+const CUT_GAP_MS = 120;
+
+/**
+ * Where an idea's clip may be cut before each of its slides, in ms: the
+ * middle of the silence between the last word of one paragraph and the first
+ * of the next, by the clip's word timings. Undefined for the first slide, and
+ * where the timings give no clean break.
+ */
+export function slideCuts(
+  text: string,
+  words: readonly Timed[],
+  body: readonly string[],
+): Array<number | undefined> {
+  const shown = body.flatMap((p, block) =>
+    shownWords(p).map((word) => ({ word, block })),
+  );
+  const map = alignTimed(
+    text,
+    words,
+    shown.map((w) => w.word),
+  );
+  const starts = blockStarts(
+    text,
+    words,
+    map.map((k) => shown[k]?.block),
+    body.length,
+  );
+  return starts.map((start, b) => {
+    if (b === 0 || start === undefined) return undefined;
+    const at = words.findIndex((w) => w[2] === start);
+    if (at < 1) return undefined;
+    const before = words[at - 1][3];
+    return start - before >= CUT_GAP_MS
+      ? Math.round((before + start) / 2)
+      : undefined;
+  });
 }
 
 type Narration = {
@@ -534,11 +597,53 @@ export function stopScript({
     // a side stop's way back to the road
     ...(side && { next: say("handoff") }),
   };
+  // an idea's slides, each picture told once its own slide is read
+  // (picture-told-after-its-own-slide): the idea's clip in pieces, cut before
+  // the slide after each picture. Timings with no clean break at one of them
+  // leave the clip whole, its pictures after it.
+  const readIdea = (k: ScriptIdea, step: string): NarrationPart[] => {
+    const [whole] = clip(`_idea/${k.id}`, { at: "idea" });
+    const shows = picturesOn(step, "idea").flatMap((p) => {
+      const parts = tell([p]);
+      return parts.length ? [{ card: p.card, parts }] : [];
+    });
+    const after = shows.flatMap((s) => s.parts);
+    if (whole?.kind !== "clip") return after;
+    const end = (k.body?.length ?? 0) - 1;
+    const between = shows.filter((s) => s.card !== undefined && s.card < end);
+    const cuts =
+      between.length && whole.words
+        ? slideCuts(whole.text, whole.words, k.body!)
+        : [];
+    if (!between.length || between.some((s) => !cuts[s.card! + 1]))
+      return [whole, ...after];
+    const out: NarrationPart[] = [];
+    let start: number | undefined;
+    let card = 0;
+    for (const s of between) {
+      const cut = cuts[s.card! + 1]!;
+      out.push(
+        {
+          ...whole,
+          ...(start !== undefined && { start }),
+          end: cut,
+          cards: [card, s.card!],
+        },
+        ...s.parts,
+      );
+      start = cut;
+      card = s.card! + 1;
+    }
+    return [
+      ...out,
+      { ...whole, start, cards: [card, end] },
+      ...shows.filter((s) => !between.includes(s)).flatMap((s) => s.parts),
+    ];
+  };
   ideas.forEach((k, i) => {
     const step = `read-${i + 1}`;
     script[step] = [
-      ...clip(`_idea/${k.id}`, { at: "idea" }),
-      ...tell(picturesOn(step, "idea")),
+      ...readIdea(k, step),
       ...leadInto(step),
       // a picture on a card no reading reads (a quote card)
       ...tell(picturesOn(step, "other")),
@@ -671,6 +776,8 @@ export function passageReadings(ref: string): NarrationPart[] {
 /** A stop's idea, as the script places readings by it. */
 export type ScriptIdea = {
   id: string;
+  /** Its paragraphs, a slide each, as the page shows them. */
+  body?: string[];
   verses?: string[];
   whereToRead?: string[];
   /** The scripture its quote cards show. */

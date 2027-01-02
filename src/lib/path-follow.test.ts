@@ -5,10 +5,13 @@ import {
   alignTimed,
   alignWords,
   blockStarts,
+  joinPieces,
   joinText,
   litAt,
   litKey,
+  partLength,
   plain,
+  samePlace,
   SHOWN_WORD,
   wordAt,
 } from "./path-follow";
@@ -454,5 +457,72 @@ describe("a name that opens or ends on an accented letter", () => {
     );
     const shown = text.match(SHOWN_WORD) ?? [];
     expect(alignTimed(text, timed, shown)).toEqual([0, 1, 2, 3, 4, 5, 6]);
+  });
+});
+
+// picture-told-after-its-own-slide: an idea's clip in two pieces, its first
+// slide's picture told between them
+describe("an idea's clip in pieces", () => {
+  const whole: NarrationPart = {
+    kind: "clip",
+    src: "/audio/idea.mp3",
+    ms: 10_000,
+    text: "One two. Three four.",
+    at: "idea",
+    words: [
+      [0, 3, 0, 1000],
+      [4, 7, 1000, 4000],
+      [9, 14, 5000, 7000],
+      [15, 19, 7000, 9800],
+    ],
+  };
+  const one: NarrationPart = { ...whole, end: 4500, cards: [0, 0] };
+  const two: NarrationPart = { ...whole, start: 4500, cards: [1, 1] };
+  const pic: NarrationPart = {
+    kind: "clip",
+    src: "/audio/pic.mp3",
+    ms: 3000,
+    text: "A picture.",
+    picture: "/art/x.webp",
+    card: 0,
+  };
+  const breath: NarrationPart = { kind: "pause", ms: 600, breath: true };
+  const told = [one, breath, pic, breath, two];
+
+  it("plays each piece for its own length, the whole clip between them", () => {
+    expect(partLength(one) + partLength(two)).toBe(partLength(whole));
+  });
+
+  it("lights a later piece's words by the file's own time", () => {
+    expect(litAt(one, 1200)).toEqual({ at: "idea", word: 1 });
+    // the silence at its head is not the slide before's last word
+    expect(litAt(two, 100)).toEqual({ at: "idea" });
+    expect(litAt(two, 600)).toEqual({ at: "idea", word: 2 });
+    expect(litAt(two, 3000)).toEqual({ at: "idea", word: 3 });
+  });
+
+  it("is one part again with no picture told between", () => {
+    const [p, ...rest] = joinPieces([one, two]);
+    expect(rest).toEqual([]);
+    expect(p).toEqual({ ...whole, cards: [0, 1] });
+    expect(partLength(p)).toBe(10_000);
+    expect(joinPieces(told)).toEqual(told);
+  });
+
+  it("keeps the voice's place when the pictures are left out, and back", () => {
+    const joined = joinPieces([one, two]);
+    // in the first slide, and in the second
+    expect(samePlace(told, 0, 2000, joined)).toEqual({ part: 0, into: 2000 });
+    expect(samePlace(told, 4, 500, joined)).toEqual({ part: 0, into: 5000 });
+    // while the picture is told: on to the slide after it
+    expect(samePlace(told, 2, 900, joined)).toEqual({ part: 0, into: 4500 });
+    expect(samePlace(joined, 0, 5000, told)).toEqual({ part: 4, into: 500 });
+    // at the very cut: the slide about to be read
+    expect(samePlace(told, 4, 0, told)).toEqual({ part: 4, into: 0 });
+    // nothing kept after it: the step is done
+    expect(samePlace([one, breath, pic], 2, 0, [one])).toEqual({
+      part: 1,
+      into: 0,
+    });
   });
 });

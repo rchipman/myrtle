@@ -45,7 +45,7 @@ function verseStart(file: string, verse: number) {
 }
 
 type Event = {
-  ev: "playing";
+  ev: "playing" | "pause";
   t: number;
   src: string;
   /** currentTime when it fired. */
@@ -144,6 +144,14 @@ for (const scenario of SCENARIOS)
                 });
                 this.playbackRate = rate;
               });
+              this.addEventListener("pause", () => {
+                log.push({
+                  ev: "pause",
+                  t: performance.now(),
+                  src: short(this.src),
+                  at: this.currentTime,
+                });
+              });
             }
             return play.call(this);
           };
@@ -181,13 +189,25 @@ for (const scenario of SCENARIOS)
         const readings = [...scenario.readings];
         const starts: Array<{ src: string; at: number; want: number }> = [];
         let last = "";
+        // an idea's clip stops at a slide's end for that slide's picture and
+        // goes on from there (picture-told-after-its-own-slide)
+        const left = new Map<string, number>();
         // Go further's own passage is read before Idea 2 (go-further-narrated);
         // the verses timed are the idea's
         let inIdea = idea1;
         for (const e of log) {
-          if (e.ev !== "playing" || e.src === last) continue;
+          if (e.ev === "pause") {
+            if (e.src === last) left.set(e.src, e.at);
+            continue;
+          }
+          if (e.src === last) continue;
           last = e.src;
           if (e.src === "_idea--garden-and-the-choice.mp3") inIdea = true;
+          const from = left.get(e.src);
+          if (e.src.startsWith("_idea--") && from !== undefined) {
+            expect(Math.abs(e.at - from)).toBeLessThan(0.3);
+            continue;
+          }
           if (!e.src.startsWith("BSB_")) {
             starts.push({ src: e.src, at: e.at, want: 0 });
             continue;

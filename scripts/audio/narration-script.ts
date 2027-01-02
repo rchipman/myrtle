@@ -53,6 +53,14 @@ const rank = (id: string) => {
   return 1000 + (later < 0 ? LATER.length : later);
 };
 
+/** A part's own words: a piece of an idea's clip says its slides' alone
+ * (picture-told-after-its-own-slide). */
+function said1(p: Extract<NarrationPart, { kind: "clip" }>) {
+  const from = p.words?.find((w) => w[2] >= (p.start ?? 0))?.[0];
+  const next = p.end && p.words?.find((w) => w[2] >= p.end!)?.[0];
+  return p.text.slice(p.start ? from : 0, next || undefined).trim();
+}
+
 /** What a clip is, from its file name: `<stop>--welcome`, `_idea--babel`. */
 function label(p: Extract<NarrationPart, { kind: "clip" }>) {
   const file = p.src
@@ -134,7 +142,7 @@ road.forEach((session, i) => {
       if (!said.length) continue;
       out.push("", `## ${stepName(step)}`);
       for (const p of said) {
-        if (p.kind === "clip") out.push("", label(p), "", p.text);
+        if (p.kind === "clip") out.push("", label(p), "", said1(p));
         else if (p.kind === "verses") out.push("", `[Verses: ${p.ref}]`);
       }
     }

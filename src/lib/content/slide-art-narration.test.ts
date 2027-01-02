@@ -140,6 +140,43 @@ describe.each(DESCRIBED_PATHS)(
       expect(gaps).toEqual([]);
     });
 
+    it("tells each picture after its own slide, before the next one's words", () => {
+      // picture-told-after-its-own-slide: slide 1, its picture, slide 2, its
+      // picture, for every idea; none falls back to its pictures all at the end
+      const wrong: string[] = [];
+      for (const { stop, found, script } of all)
+        found.session.ideaViews.forEach((k, i) => {
+          const said = clips(script[`read-${i + 1}`]);
+          const idea = said.filter((c) => c.at === "idea");
+          if (!idea.length) return;
+          const where = `${stop} ${k.id}`;
+          // the slides read so far, as each picture on one of them is told
+          let read = -1;
+          let from = 0;
+          for (const c of said) {
+            if (c.at === "idea") {
+              const [first, last] = c.cards ?? [0, k.body.length - 1];
+              if (first !== read + 1 || (c.start ?? 0) !== from)
+                wrong.push(`${where}: a slide skipped or read twice`);
+              read = last;
+              from = c.end ?? c.ms;
+              // cut between words, never in one
+              if (c.words?.some((w) => w[2] < from && w[3] > from))
+                wrong.push(`${where}: cut inside a word at ${from}`);
+            } else if (
+              c.picture &&
+              c.card !== undefined &&
+              c.card < k.body.length &&
+              c.card !== read
+            )
+              wrong.push(`${where}: ${c.picture} told after slide ${read}`);
+          }
+          if (read !== k.body.length - 1 || from !== idea[0].ms)
+            wrong.push(`${where}: not read to its end`);
+        });
+      expect(wrong).toEqual([]);
+    });
+
     it("never describes a medallion, faceless or stand-in", () => {
       const played: string[] = [];
       const kept: string[] = [];

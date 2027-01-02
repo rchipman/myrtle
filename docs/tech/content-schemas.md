@@ -150,7 +150,10 @@ failures):
   `arcAwards`, `asides` (`world`, `spotlight`: wordings taken in turn),
   `check`, `checkExplorer`, `review`, `reflectStop` (where a stop has none)
   and `further` (each idea's invitation into its Go further, by idea id; played on that idea's own further-N step, open to every reader).
-  `src/lib/content/stop-narration.ts` says where each is heard. A last road
+  `src/lib/content/stop-narration.ts` says where each is heard. An idea's clip
+  is one file played in pieces: a later slide's picture waits for its slide, so
+  the part has a `start` and `end` in the file, cut in the silence before a
+  slide's first word by the clip's word timings (`slideCuts`). A last road
   stop's `handoff` is not voiced (the award is said there), nor the path's
   `reflectStop` when every stop has its own. `scripts/audio/narration-keys.ts`
   (run under `--conditions=react-server`; validate and `narrate.mjs lines` call

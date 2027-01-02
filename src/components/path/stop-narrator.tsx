@@ -48,7 +48,16 @@ import {
   useHideNudity,
   usePictureTalk,
 } from "@/lib/prefs";
-import { litAt, litKey, versePieces, type Lit } from "@/lib/path-follow";
+import {
+  joinPieces,
+  litAt,
+  litKey,
+  partFrom,
+  partLength,
+  samePlace,
+  versePieces,
+  type Lit,
+} from "@/lib/path-follow";
 import {
   keepInView,
   lightWord,
@@ -101,9 +110,6 @@ export function unbreathed(parts: NarrationPart[]) {
         parts[i + 1].kind !== "pause"),
   );
 }
-
-const length = (p: NarrationPart) =>
-  p.kind === "verses" ? p.end - p.start : p.ms;
 
 const clock = (ms: number) => {
   const s = Math.max(0, Math.round(ms / 1000));
@@ -191,7 +197,14 @@ export function StopNarrator({
   // a reader who has not yet seen the choices is asked, once (narration-options)
   const ask = useOptionsAsk();
 
-  const partsOf = (i: number) => {
+  const includes = {
+    aiArt,
+    hideNudity,
+    pictureTalk,
+    asidesOn,
+  };
+  const partsOf = (i: number, opts = includes) => {
+    const { aiArt, hideNudity, pictureTalk, asidesOn } = opts;
     const all = (script[stepIds[i]] ?? []).filter(
       (p) =>
         // the options line and its stop, only for a reader still to be asked
@@ -213,7 +226,7 @@ export function StopNarrator({
             // what the reader left out (narration-options)
             kept(p, { pictureTalk, asides: asidesOn }))),
     );
-    return unbreathed(all);
+    return joinPieces(unbreathed(all));
   };
   const parts = partsOf(index);
   // the narrator and the readers as loud as each other: on this one element
@@ -263,12 +276,12 @@ export function StopNarrator({
 
   // the stop's whole length and how far through it, for the ring
   const lengths = stepIds.map((_, i) =>
-    partsOf(i).reduce((t, p) => t + length(p), 0),
+    partsOf(i).reduce((t, p) => t + partLength(p), 0),
   );
   const total = lengths.reduce((a, b) => a + b, 0);
   const before =
     lengths.slice(0, index).reduce((a, b) => a + b, 0) +
-    parts.slice(0, part).reduce((t, p) => t + length(p), 0);
+    parts.slice(0, part).reduce((t, p) => t + partLength(p), 0);
   const done = total ? Math.min(1, (before + into) / total) : 0;
 
   // paused, the part holds the voice's own place, not the last timeupdate's,
@@ -283,13 +296,34 @@ export function StopNarrator({
     const voiceEl = voiceIfMade();
     if (voiceEl && p && p.kind !== "pause") {
       intoFor.current = key;
-      intoRef.current = Math.max(
-        0,
-        voiceEl.currentTime * 1000 - (p.kind === "verses" ? p.start : 0),
-      );
+      intoRef.current = Math.max(0, voiceEl.currentTime * 1000 - partFrom(p));
     }
     setPlaying(false);
   }
+
+  // what the narration includes changed while the stop is open: the voice
+  // stays on the words it was saying, wherever the parts now put them (an
+  // idea's pieces are one part with its pictures left out)
+  const had = useRef(includes);
+  const includesKey = JSON.stringify(includes);
+  useLayoutEffect(() => {
+    const was = partsOf(index, had.current);
+    had.current = includes;
+    if (!part && !intoRef.current) return;
+    const ms = intoFor.current === partKey ? intoRef.current : 0;
+    const to = samePlace(was, part, ms, parts);
+    const a = was[part];
+    const b = parts[to.part];
+    // the same part in the same place: it plays on untouched
+    if (to.part === part && a && b && partFrom(a) === partFrom(b)) return;
+    intoFor.current = `${index}|${to.part}|${take + 1}`;
+    intoRef.current = to.into;
+    setInto(to.into);
+    setPart(to.part);
+    setTake((n) => n + 1);
+    // once for each change of what is included
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [includesKey]);
 
   // the controller: now playing, and the road as its queue
   const player = useRef<soundCtl.Player>(null);
@@ -572,8 +606,8 @@ export function StopNarrator({
     }
     const el = voice();
     const src = new URL(mediaUrl(p.src), location.href).href;
-    const at = ((p.kind === "verses" ? p.start : 0) + from) / 1000;
-    const stopAt = p.kind === "verses" ? p.end / 1000 : Infinity;
+    const at = (partFrom(p) + from) / 1000;
+    const stopAt = p.end === undefined ? Infinity : p.end / 1000;
     if (el.src !== src) el.src = src;
     el.volume = levelOf(p);
     // a part change never ends in a pause the reader didn't ask for
@@ -659,15 +693,24 @@ export function StopNarrator({
         warmed.current = a;
       }
     }
+    // a piece of a clip stops in the short silence before the next slide's
+    // words: timeupdate comes too seldom (4 a second) to land there
+    let cut = 0;
     const tick = () => {
       // a late tick after the part ended must not set the next part's start
       if (ended) return;
-      const t = el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0);
+      const t = el.currentTime * 1000 - partFrom(p);
       mark(Math.max(0, t));
       setInto(intoRef.current);
       if (el.currentTime >= stopAt) {
         el.pause();
         onEnd();
+      } else if (p.kind === "clip" && stopAt - el.currentTime < 0.6) {
+        window.clearTimeout(cut);
+        cut = window.setTimeout(
+          tick,
+          ((stopAt - el.currentTime) * 1000) / el.playbackRate,
+        );
       }
     };
     // a narrator clip that will not load is passed over, not waited on; a
@@ -678,6 +721,7 @@ export function StopNarrator({
     el.addEventListener("error", skip);
     return () => {
       gone = true;
+      window.clearTimeout(cut);
       offMeta();
       offReady();
       el.removeEventListener("timeupdate", tick);
@@ -708,7 +752,7 @@ export function StopNarrator({
   // its caption and the deck stay as they were at its last word
   const held = part > 0 && parts[part]?.kind === "pause";
   const saidAt = held ? part - 1 : part;
-  const saidInto = held ? length(parts[saidAt]) : into;
+  const saidInto = held ? partLength(parts[saidAt]) : into;
   const lit = following && heard ? litAt(parts[saidAt], saidInto) : null;
   // the part too: clips read one after another from the same block (the
   // welcome, the arc's opening, the picture) each map their own words
@@ -740,10 +784,14 @@ export function StopNarrator({
             : here.shares && p?.kind === "clip"
               ? Math.min(
                   cards - 1,
-                  (
-                    here.shares.find((s) => saidInto / p.ms < s.upTo) ??
-                    here.shares.at(-1)!
-                  ).card,
+                  onPiece(
+                    p,
+                    (
+                      here.shares.find(
+                        (s) => (partFrom(p) + saidInto) / p.ms < s.upTo,
+                      ) ?? here.shares.at(-1)!
+                    ).card,
+                  ),
                 )
               : here.card >= 0
                 ? Math.min(cards - 1, here.card)
@@ -966,7 +1014,7 @@ export function StopNarrator({
       // paused, the player's own place in the part (a Back or On while
       // paused hasn't moved the voice yet), as the caption reads it
       const ms = playing
-        ? el.currentTime * 1000 - (p.kind === "verses" ? p.start : 0)
+        ? el.currentTime * 1000 - partFrom(p)
         : intoRef.current;
       const now = litAt(p, ms);
       // only the word of what is marked (the voice may not have moved on yet)
@@ -1255,16 +1303,29 @@ function partAtCard(
     const cards = blocks.map(cardOf);
     const i = cards.indexOf(card);
     if (i < 0) continue;
+    // an idea in pieces: the one that reads this card, from its top where the
+    // card is its first (picture-told-after-its-own-slide)
+    if (p.kind === "clip" && p.cards) {
+      if (onPiece(p, card) !== card) continue;
+      if (card === p.cards[0]) return { part: k, ms: 0 };
+    }
     if (i === 0 || p.kind !== "clip") return { part: k, ms: 0 };
     const start = wordRanges(p, { at: p.at }, blocks).blockStart?.[i];
-    if (start !== undefined) return { part: k, ms: start };
+    if (start !== undefined)
+      return { part: k, ms: Math.max(0, start - partFrom(p)) };
     const sizes = blocks.map((b) => b.textContent?.length ?? 0);
     const total = sizes.reduce((a, b) => a + b, 0);
     const before = sizes.slice(0, i).reduce((a, b) => a + b, 0);
-    return { part: k, ms: total ? (before / total) * p.ms : 0 };
+    const ms = total ? (before / total) * p.ms : 0;
+    return { part: k, ms: Math.max(0, ms - partFrom(p)) };
   }
   return null;
 }
+
+/** A deck card held to the ones a piece of a clip reads: in the silence at a
+ * cut, the deck is on the piece's own slide. */
+const onPiece = (p: Extract<NarrationPart, { kind: "clip" }>, card: number) =>
+  p.cards ? Math.min(p.cards[1], Math.max(p.cards[0], card)) : card;
 
 /** Which card of its deck an element is on, or -1 outside a deck. */
 function cardOf(el: HTMLElement) {

@@ -28,10 +28,13 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { pathScripts } from "../../src/lib/content/path-scripts";
-import { leadInGaps, type Timed } from "../../src/lib/content/stop-narration";
-import { stripCites } from "../../src/lib/content/footnotes";
+import {
+  leadInGaps,
+  shownWords,
+  type Timed,
+} from "../../src/lib/content/stop-narration";
 import { findSession } from "../../src/lib/content/paths";
-import { alignWords, SHOWN_WORD } from "../../src/lib/path-follow";
+import { alignWords } from "../../src/lib/path-follow";
 import { evidenceOrder } from "../../src/lib/content/footnotes";
 
 /** Under this share of the body's words matched, a clip's word light fails. */
@@ -63,21 +66,6 @@ export function narratedPaths(root = process.cwd()) {
         .sort()
     : [];
 }
-
-/** The words a page shows for a paragraph that its clip reads: cites, links,
- * emphasis and a bracketed reference out (spoken() leaves those unsaid: "(1
- * Cor 10:7)"), each word as the player splits them (SHOWN_WORD: a hyphen
- * joins "Amel-Marduk" into one). */
-const shownWords = (paragraphs: string[]) =>
-  paragraphs
-    .map((p) =>
-      stripCites(p)
-        .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-        .replace(/\s*\([^)]*\d+:\d+[^)]*\)/g, "")
-        .replace(/\*+/g, ""),
-    )
-    .join(" ")
-    .match(SHOWN_WORD) ?? [];
 
 /** The share of `shown` words a clip's `said` words light, in order. */
 export function matchedShare(said: string[], shown: string[]) {
@@ -135,7 +123,7 @@ export function pathReport(path: string, root = process.cwd()): PathReport {
       const said = (timed[key] ?? []).map(([from, to]) =>
         clip.text.slice(from, to),
       );
-      const matched = matchedShare(said, shownWords(k.body));
+      const matched = matchedShare(said, k.body.flatMap(shownWords));
       if (matched < MIN_MATCHED)
         wordLight.push({ key, matched: Math.round(matched * 100) / 100 });
       // its Go further read aloud (go-further-narrated): each More to know
@@ -157,7 +145,7 @@ export function pathReport(path: string, root = process.cwd()): PathReport {
         const heard = (timed[fk] ?? []).map(([from, to]) =>
           fc.text.slice(from, to),
         );
-        const share = matchedShare(heard, shownWords([...text]));
+        const share = matchedShare(heard, text.flatMap(shownWords));
         if (share < MIN_MATCHED)
           wordLight.push({ key: fk, matched: Math.round(share * 100) / 100 });
       }
