@@ -4,6 +4,7 @@ import {
   useCallback,
   useEffect,
   useId,
+  useLayoutEffect,
   useRef,
   useState,
   type CSSProperties,
@@ -145,6 +146,20 @@ export function Shadowbox({
     };
   }, [show, asList]);
 
+  // A name inside a sheet links to another page, and Next keeps this one alive
+  // but hidden: a sheet left open would block the next page, and come back with
+  // the reader.
+  useLayoutEffect(() => {
+    const sheets = dialogs.current;
+    return () => {
+      for (const d of sheets.values()) {
+        for (const pop of d.querySelectorAll<HTMLElement>(":popover-open"))
+          pop.hidePopover();
+        d.close();
+      }
+    };
+  }, []);
+
   const down = (e: PointerEvent) => {
     dragged.current = false;
     if (!e.isPrimary || e.button !== 0) return;
@@ -202,6 +217,12 @@ export function Shadowbox({
         frame.current = requestAnimationFrame(coast);
     };
     frame.current = requestAnimationFrame(coast);
+  };
+
+  // A press that leaves before it is a drag is over: the room never hears the
+  // button come up, and a later press outside would look like the same one.
+  const leave = () => {
+    if (!press.current?.dragging) press.current = null;
   };
 
   const turn = (by: -1 | 1) => {
@@ -280,6 +301,7 @@ export function Shadowbox({
           onPointerMove={move}
           onPointerUp={up}
           onPointerCancel={up}
+          onPointerLeave={leave}
           onDragStart={(e) => e.preventDefault()}
           onClickCapture={(e) => {
             // A key press clicks with detail 0, and is never the end of a drag.

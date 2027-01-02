@@ -129,7 +129,12 @@ export function ChipHoverCard({
   // Escape closes it; scrolling and resizing move it with the chip.
   useEffect(() => {
     if (!isOpen) return;
-    const key = (e: KeyboardEvent) => e.key === "Escape" && close();
+    const key = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      // In a sheet the first Escape closes the card, the next the sheet.
+      if (host) e.preventDefault();
+      close();
+    };
     const move = () => setAt(place(chip.current, card.current));
     document.addEventListener("keydown", key);
     window.addEventListener("scroll", move, { capture: true, passive: true });
@@ -139,7 +144,7 @@ export function ChipHoverCard({
       window.removeEventListener("scroll", move, { capture: true });
       window.removeEventListener("resize", move);
     };
-  }, [isOpen, close]);
+  }, [isOpen, close, host]);
 
   // Measure before paint, so it never shows in the wrong place. The card's own
   // listeners are native: React's enter and leave events are worked out over

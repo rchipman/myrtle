@@ -74,6 +74,55 @@ test("a press let go outside the room doesn't leave it dragging", async ({
   expect(await at(page)).toBe(0);
 });
 
+test("a press that left the room is over, even if the next one starts outside", async ({
+  page,
+}) => {
+  await stage(page).scrollIntoViewIfNeeded();
+  const box = (await stage(page).boundingBox())!;
+  const x = box.x + box.width / 2;
+  await page.mouse.move(x, box.y + 10);
+  await page.mouse.down();
+  await page.mouse.move(x, box.y - 20);
+  await page.mouse.up();
+  // A new press above the room, dragged through it, never touched it.
+  await page.mouse.down();
+  await page.mouse.move(x - 5, box.y + 40, { steps: 3 });
+  await page.mouse.move(x - 200, box.y + 60, { steps: 6 });
+  expect(await at(page)).toBe(0);
+  await page.mouse.up();
+});
+
+test("Escape closes a name's card first, then the sheet", async ({ page }) => {
+  await thing(page, "The soldier and the chain").click();
+  const card = opened(page).locator(".then-now-pop");
+  const name = opened(page).locator("button[popovertarget]").first();
+  await expect(async () => {
+    await page.keyboard.press("Tab");
+    await expect(name).toBeFocused({ timeout: 100 });
+  }).toPass();
+  await expect(card).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(card).toHaveCount(0);
+  await expect(opened(page)).toHaveCount(1);
+  await page.keyboard.press("Escape");
+  await expect(opened(page)).toHaveCount(0);
+});
+
+test("a link in a sheet leaves no sheet over the next page, or on the way back", async ({
+  page,
+}) => {
+  await thing(page, "The soldier and the chain").click();
+  await opened(page).locator("button[popovertarget]").first().click();
+  await page.locator(':popover-open a[href^="/"]').first().click();
+  await expect(page).toHaveURL(/\/glossary\//);
+  await expect(page.locator("dialog:modal")).toHaveCount(0);
+  await page.goBack();
+  await expect(page).toHaveURL(new RegExp(`${ROOM}$`));
+  await expect(stage(page)).toBeVisible();
+  await expect(opened(page)).toHaveCount(0);
+  await expect(page.locator(":popover-open")).toHaveCount(0);
+});
+
 test("a name's card shows above the open sheet", async ({ page }) => {
   await thing(page, "The soldier and the chain").click();
   const name = opened(page).locator("button[popovertarget]").first();

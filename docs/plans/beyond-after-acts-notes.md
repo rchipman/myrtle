@@ -508,11 +508,11 @@ Paul's rented house as a room to look around in (`src/lib/beyond/rented-house.ts
 
 **1.53** (Historical consensus) Lightfoot takes Acts 28:16 to mean Paul "was bound by the hand to the soldier who guarded him, and was" not left alone by day or night, with the soldiers relieving each other. Source: `lightfoot-philippians`.
 
-**1.54** (Debated) The carving. The Praetorians Relief, in the Louvre, is "dated to c. 51–52 AD from the Arch of Claudius"; it was "previously dated to the early 2nd century AD". The "heads of all three foreground figures are modern restorations". Source: `wikipedia-praetorians-relief`.
+**1.54** (Debated) The carving. The Praetorians Relief, in the Louvre, is "dated to c. 51–52 AD from the Arch of Claudius"; it was "previously dated to the early 2nd century AD". The "heads of all three foreground figures are modern restorations". The page calls the men praetorians without arguing it, so the room hedges both who they are and the date. Source: `wikipedia-praetorians-relief`.
 
 **1.55** (Historical consensus) The shackle is iron, found in Norfolk, England, and dated only to the Roman years there, AD 43 to 410. It shows what one was like, and has no link to Paul. Source: `commons-room-pictures`.
 
-**1.56** (Scripture says; who paid is not known) Paul thanks the Philippians for gifts brought by Epaphroditus. Acts does not say who paid his rent, and whether that letter was written from Rome is debated (1.15a). Source: `bsb` (Philippians 4:18).
+**1.56** (Scripture says; who paid is not known) Paul thanks the Philippians for gifts brought by Epaphroditus. The BSB has Paul "in his own rented house"; the ESV and others read the same words as "at his own expense". Neither says where the money came from, and whether that letter was written from Rome is debated (1.15a). Sources: `bsb` (Philippians 4:18; Acts 28:30); `biblehub-acts-28-30`.
 
 **1.57** (Scripture says) Prisca and Aquila made tents, and so did Paul, who stayed and worked with them in Corinth. Whether tents meant goat-hair cloth or leather is debated. Source: `bsb` (Acts 18:2-3).
 
@@ -524,7 +524,7 @@ Paul's rented house as a room to look around in (`src/lib/beyond/rented-house.ts
 
 **1.61** (Scripture says) Believers came from Rome to meet Paul as far as the Forum of Appius, a road station on the Appian Way about 40 miles out. Sources: `bsb` (Acts 28:15); the app's own place page for the distance.
 
-**1.62** (Historical consensus) Ammias's gravestone, from the Jewish catacombs of Monteverde in Rome, 200s or 300s: "Here lies Ammias, a Jew from Laodicea, who lived 85 years. Peace!" It is two centuries later than Paul's guests, and the page says so. Source: `commons-room-pictures`.
+**1.62** (Historical consensus) Ammias's gravestone, from the Jewish catacombs of Monteverde in Rome, 200s or 300s: "Here lies Ammias, a Jew from Laodicea, who lived 85 years. Peace!" The Commons page says the stone has "inscriptions in Greek and in a semitic language"; the picture shows four lines of Greek, then a short line that begins in another script. It is two centuries later than Paul's guests, and the page says so. Source: `commons-room-pictures`.
 
 **1.63** (Scripture says; Historical consensus) The end of the day: Paul quotes Isaiah 6:9-10, and says salvation has been sent to the Gentiles. Earlier he says he wears his chain "because of the hope of Israel". Tacitus, who "was well into writing" the Annals "by AD 116", some fifty years on, has the Roman word for it (1.27). Sources: `bsb` (Acts 28:20, 28:25-28; Isaiah 6:9-10); `wikipedia-annals`.
 
@@ -2170,6 +2170,9 @@ fetched beside it).
 - `biblehub-romans-16-7`: Bible Hub's parallel page for Romans 16:7, used only
   to show how other translations print the name.
   <https://biblehub.com/romans/16-7.htm>. Reference.
+- `biblehub-acts-28-30`: Bible Hub's parallel page for Acts 28:30, used only
+  to show how other translations read the line about the house.
+  <https://biblehub.com/acts/28-30.htm>. Reference.
 - `hopkins-1998`: Keith Hopkins, *Christian Number and Its Implications*,
   Journal of Early Christian Studies 6 (1998) 185-226, read in the reprint in
   his Sociological Studies in Roman History (Cambridge, 2017), from an

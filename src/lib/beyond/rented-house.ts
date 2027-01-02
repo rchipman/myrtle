@@ -16,7 +16,7 @@ export const PICTURES = {
     src: art("praetorian-relief"),
     alt: "A marble carving of Roman soldiers standing close together in crested helmets, with oval shields. Behind them an eagle stands on a pole.",
     title:
-      "Soldiers of the emperor’s guard, Rome, about AD\u00a051 to 52. The heads of the three in front are modern repairs. Louvre",
+      "Soldiers, probably of the emperor’s guard, Rome, usually dated to about AD\u00a051 to 52. The heads of the three in front are modern repairs. Louvre",
     credit: "Photo: Jamie Heath, CC BY-SA 2.0",
     sourceUrl: commons(
       "Relief_of_Soldiers_of_the_Praetorian_Guard_01_(51220287737).jpg",
@@ -55,7 +55,7 @@ export const PICTURES = {
   },
   stone: {
     src: art("ammias-stone"),
-    alt: "A broken slab of pale marble cut with five lines of Greek letters. A seven-branched lampstand is scratched at the lower right.",
+    alt: "A broken slab of pale marble cut with four lines of Greek letters. A short fifth line begins with a few letters in another script. A seven-branched lampstand is scratched at the lower right.",
     title:
       "The gravestone of Ammias, from a Jewish cemetery in Rome, 200s or 300s. Capitoline Museums",
     credit: "Photo: Yair Haklai, CC BY-SA 4.0",
@@ -122,6 +122,22 @@ const SOURCES = {
     title: "Praetorians Relief",
     author: "Wikipedia",
     url: "https://en.wikipedia.org/wiki/Praetorians_Relief",
+    accessed,
+    type: "reference",
+  },
+  shackle: {
+    id: "commons-shackle",
+    title: "Roman shackle (FindID 517294)",
+    author: "Norfolk County Council, on Wikimedia Commons",
+    url: PICTURES.shackle.sourceUrl,
+    accessed,
+    type: "reference",
+  },
+  ammias: {
+    id: "commons-ammias",
+    title: "Epitaph of Ammias",
+    author: "Yair Haklai, on Wikimedia Commons",
+    url: PICTURES.stone.sourceUrl,
     accessed,
     type: "reference",
   },
@@ -216,7 +232,7 @@ export const EXHIBITS: Exhibit[] = [
       {
         title: "Who was the soldier?",
         text: [
-          "Acts says only “a soldier”. The men in the carving are from the emperor’s own guard, and it was made in Rome about eight years before Paul came.",
+          "Acts says only “a soldier”. The men in the carving are probably from the emperor’s own guard. It was made in Rome, and is now usually dated to about eight years before Paul came. It used to be dated to the early 100s.",
           "In his letter to the Christians of Philippi, a city in northern Greece, Paul says his chains are known “throughout the whole palace guard” (Philippians 1:13). If he wrote it from this house, his guards were men like these. J. B. Lightfoot, an English scholar of the 1800s, thought so, and pictured them taking turns on the chain. Others think Paul wrote it from another prison, in another city.",
         ],
       },
@@ -230,7 +246,7 @@ export const EXHIBITS: Exhibit[] = [
       {
         title: "Who paid the rent?",
         text: [
-          "Acts doesn’t say. Friends may have helped. The same letter thanks the Christians of Philippi for gifts they sent by a man called Epaphroditus (Philippians 4:18), though we can’t be certain the gifts came to this house.",
+          "Acts doesn’t say. Many Bibles say Paul lived in his own rented house. Others read the same words as “at his own expense” (Acts 28:30). Neither says where the money came from. Friends may have helped. The same letter thanks the Christians of Philippi for gifts they sent by a man called Epaphroditus (Philippians 4:18), though we can’t be certain the gifts came to this house.",
         ],
       },
     ],
@@ -240,6 +256,7 @@ export const EXHIBITS: Exhibit[] = [
       SOURCES.agrippa,
       SOURCES.lightfoot,
       SOURCES.relief,
+      SOURCES.shackle,
     ],
     notes: "1.01, 1.03, 1.15a, 1.51 to 1.56",
   },
@@ -250,7 +267,7 @@ export const EXHIBITS: Exhibit[] = [
     title: "The people at the door",
     picture: PICTURES.road,
     day: [
-      "Prisca and Aquila sew for a living. They are husband and wife, and they make tents: long days of cutting and stitching heavy cloth, or perhaps leather. Aquila is a Jew from Pontus, on the Black Sea coast of what is now Turkey. Years ago the emperor Claudius ordered the Jews out of Rome, and the couple had to go. They settled in Corinth, a city in Greece, and Paul moved in and worked beside them, because tentmaking was his trade too.",
+      "Prisca and Aquila sew for a living. They are husband and wife, and they make tents, out of heavy cloth or perhaps leather. Aquila is a Jew from Pontus, on the Black Sea coast of what is now Turkey. Years ago the emperor Claudius ordered the Jews out of Rome, and the couple had to go. They settled in Corinth, a city in Greece, and Paul moved in and worked beside them, because tentmaking was his trade too.",
       "Later Paul’s letter to the Christians of Rome greets them there, and greets “the church that meets at their house”. That is what a church was: people in somebody’s home.",
       "The same letter greets Mary, a Christian in Rome, “who has worked very hard for you”. Those few words are all we have of her life. It greets a man named Rufus, and his mother. We don’t know her name. We know that at some time, somewhere, she had looked after Paul as if he were her son.",
       "When Paul landed in Italy, Christians from Rome went out along the Appian Way, the great road to the south, to meet him. Some of them went about 40 miles.",
@@ -280,13 +297,13 @@ export const EXHIBITS: Exhibit[] = [
         title: "Was Rufus’s mother at the cross?",
         text: [
           "Maybe her family was. Mark’s Gospel says the man made to carry the cross of Jesus was Simon of Cyrene, a city in North Africa, “the father of Alexander and Rufus” (Mark 15:21). Mark names the sons as if his readers knew them.",
-          "Lightfoot thought there was “fair ground” for saying it is the same Rufus. That would make this woman the wife of the man who carried the cross. But Lightfoot also called Rufus “a very ordinary name”, so it may be another man.",
+          "J. B. Lightfoot, an English scholar of the 1800s, thought there was “fair ground” for saying it is the same Rufus. That would make this woman the wife of the man who carried the cross. But Lightfoot also called Rufus “a very ordinary name”, so it may be another man.",
         ],
       },
       {
         title: "Were they free people or slaves?",
         text: [
-          "Probably some of each. Paul’s greetings name 24 people. Lightfoot found many of the same names on the graves of the emperor’s slaves and freed slaves in Rome. The same name isn’t the same person, as he said himself.",
+          "Probably some of each. Paul’s greetings name 24 people. J. B. Lightfoot, an English scholar of the 1800s, found many of the same names on the graves of the emperor’s slaves and freed slaves in Rome. The same name isn’t the same person, as he said himself.",
           "Some scholars have thought the list was first sent to a different church. We follow the letter as it stands, which is to Rome.",
         ],
       },
@@ -305,20 +322,20 @@ export const EXHIBITS: Exhibit[] = [
   {
     id: "question",
     label: "The guests with a question",
-    hint: "The leaders of Rome’s Jews ask, “What is this sect?”",
+    hint: "The leaders of Rome’s Jews want to hear about this sect",
     title: "What is this sect?",
     picture: PICTURES.stone,
     day: [
       "Three days after Paul arrives, the leaders of Rome’s Jews come to see him. He can’t go to them, so he has asked them here. Acts doesn’t give their names.",
-      "Most of their people probably lived across the Tiber, the river that runs through Rome. That is where Philo, a Jewish writer from Alexandria in Egypt, places them two generations before. Many had been dragged to Rome as prisoners of war and later freed. They had their own synagogues, met every Sabbath, and sent money home to the Temple in Jerusalem.",
-      "They are polite, and careful. Claudius had ordered Jews out of this city within living memory. No, they say, nobody in Judea has written to us about you. But we have heard of this sect, and people everywhere speak against it. We would like to hear it from you.",
+      "Most of their people probably lived across the Tiber, the river that runs through Rome. That is where Philo, a Jewish writer from Alexandria in Egypt, places them two generations before. Many had been dragged to Rome as prisoners of war and later freed. They had their own synagogues, met every Sabbath, and sent money home to the Temple in Jerusalem. Within living memory the emperor Claudius had ordered Jews out of the city.",
+      "Nobody in Judea, the land around Jerusalem, has written to us about you, they say, and nobody from there has told us anything bad. But people everywhere speak against this sect. We would like to hear about it from you.",
       "They come back on another day, and more come with them. Paul talks from morning to evening about Jesus, out of the Law of Moses and the Prophets. When they leave, some are convinced. Others aren’t.",
     ],
     verse: "Acts 28:22",
     point:
       "Everyone in this argument is Jewish: Paul, his guests, and the Scriptures they argue from. Whether his “sect” belonged inside that family was the question, and that evening nobody settled it.",
     unknown:
-      "We have only Luke’s side of this day, in Acts. Nothing the guests wrote about it has survived.",
+      "We have only one side of this day, told by Luke, the writer of Acts. Nothing the guests wrote about it has survived.",
     deeper: [
       {
         title: "A name from that community",
@@ -337,11 +354,11 @@ export const EXHIBITS: Exhibit[] = [
       {
         title: "What did Romans call it?",
         text: [
-          "Tacitus, writing some fifty years later, called the faith “a most mischievous superstition”. To the leaders in this room it was a sect, a group within their own people. Paul told them he wore his chain “because of the hope of Israel” (Acts 28:20).",
+          "Tacitus, a Roman historian writing some fifty years later, called the faith “a most mischievous superstition”. To the leaders in this room it was a sect, a group within their own people. Paul told them he wore his chain “because of the hope of Israel” (Acts 28:20).",
         ],
       },
     ],
-    sources: [SOURCES.philo, SOURCES.claudius, SOURCES.tacitus],
+    sources: [SOURCES.philo, SOURCES.claudius, SOURCES.tacitus, SOURCES.ammias],
     notes: "1.07, 1.08, 1.16, 1.17, 1.27, 1.62, 1.63",
   },
 ];
