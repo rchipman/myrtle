@@ -275,8 +275,6 @@ export function Shadowbox({
           tabIndex={0}
           aria-label={`${name}. The left and right arrow keys look around.`}
           data-shadowbox
-          // gone before first paint, until the list takes its place
-          data-ai-art-hide
           onKeyDown={keys}
           onPointerDown={down}
           onPointerMove={move}

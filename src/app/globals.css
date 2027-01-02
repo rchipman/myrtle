@@ -1402,6 +1402,11 @@ html[data-ai-art="off"] [data-deck-standin="off"] {
 html[data-ai-art="off"] [data-ai-art-hide] {
   display: none !important;
 }
+/* A room's stage goes before first paint; its list takes its place. Not
+   data-ai-art-hide, which would also drop the room when one sketch fails. */
+html[data-ai-art="off"] [data-shadowbox] {
+  display: none;
+}
 /* AI art that has an openly licensed twin: one shows at a time. */
 html:not([data-ai-art="off"]) [data-ai-art-alt] {
   display: none !important;
