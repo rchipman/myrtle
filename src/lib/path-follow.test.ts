@@ -443,3 +443,16 @@ describe("when each answer is read (question-choices-lit-as-read)", () => {
     ]);
   });
 });
+
+// The aligner times only A to Z, so "Doré" comes as "Dor" and "Étienne" as
+// "tienne" (path-slide-pictures-exodus).
+describe("a name that opens or ends on an accented letter", () => {
+  it("lights whole, beside the words around it", () => {
+    const text = "By Gustave Doré, then Étienne and Derviš.";
+    const timed = [..."By|Gustave|Dor|then|tienne|and|Dervi".split("|")].map(
+      (w) => [text.indexOf(w), text.indexOf(w) + w.length, 0, 0],
+    );
+    const shown = text.match(SHOWN_WORD) ?? [];
+    expect(alignTimed(text, timed, shown)).toEqual([0, 1, 2, 3, 4, 5, 6]);
+  });
+});

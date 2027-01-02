@@ -134,7 +134,8 @@ export function joinText(nodes: readonly { data: string; block: unknown }[]) {
  * and "zar", and could part "Luke's" or "son-in-law" the same way. Pieces
  * with nothing but letters, apostrophes or hyphens between them are put back
  * into the word they were cut from before matching, and each piece lights
- * that whole word (word-light-possessives-hyphens).
+ * that whole word (word-light-possessives-hyphens). An accented letter the
+ * aligner left off either end, as "Doré" timed as "Dor", is put back too.
  */
 export function alignTimed(
   text: string,
@@ -146,15 +147,17 @@ export function alignTimed(
   let start = 0;
   timed.forEach(([from, to], i) => {
     const gap = i > 0 ? text.slice(timed[i - 1][1], from) : " ";
+    const end = to + (/^[\p{L}\p{M}]+/u.exec(text.slice(to))?.[0].length ?? 0);
     if (
       i > 0 &&
       timed[i - 1][1] <= from &&
       /^[\p{L}\p{M}'’\-\u2011]*$/u.test(gap)
     )
-      whole[whole.length - 1] = text.slice(start, to);
+      whole[whole.length - 1] = text.slice(start, end);
     else {
-      start = from;
-      whole.push(text.slice(from, to));
+      const before = i > 0 ? gap : text.slice(0, from);
+      start = from - (/[\p{L}\p{M}]+$/u.exec(before)?.[0].length ?? 0);
+      whole.push(text.slice(start, end));
     }
     of.push(whole.length - 1);
   });
