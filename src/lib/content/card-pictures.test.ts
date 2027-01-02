@@ -31,7 +31,7 @@ const cardPictures = (k: { book: string; id: string }) =>
 describe("a card's own picture", () => {
   const on = stops.filter((s) => s.session.cardPictures);
 
-  it("is on the Whole Story's stops from Genesis to Jesus calling the first disciples", () => {
+  it("is on the Whole Story's stops from Genesis to the coming of the Spirit", () => {
     expect(on.map((s) => s.name)).toEqual(
       expect.arrayContaining(
         [
@@ -55,6 +55,11 @@ describe("a card's own picture", () => {
           "coming-home",
           "word-became-flesh",
           "follow-me",
+          "upside-down-kingdom",
+          "who-do-you-say",
+          "the-cross",
+          "he-is-risen",
+          "the-spirit-comes",
         ].map((id) => `whole-story/${id}`),
       ),
     );

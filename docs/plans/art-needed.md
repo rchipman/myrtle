@@ -1525,7 +1525,6 @@ The next slots are filled last: their decks feed narrated paths, and any picture
 | 2-samuel/you-are-that-man | A poor man holding his one small lamb in his arms. |
 | 2-samuel/you-are-that-man | David on his throne as Nathan speaks God's word to him. |
 | matthew/but-i-tell-you | A small lamp on a stand lighting a room, with a hilltop town glowing in the evening beyond the window. |
-| matthew/but-i-tell-you | A man offering water to a neighbor who once wronged him, rain falling on two fields alike. |
 | matthew/but-i-tell-you | Two houses in a storm, one standing firm on rock and the other collapsing into a flooded stream bed. |
 | matthew/treasure-hidden-in-a-field | A farmer striding across a field, flinging seed that falls on a path, among rocks, among thorns and on dark soil. |
 | matthew/treasure-hidden-in-a-field | A woman kneading leaven into a great bowl of flour, a tall mustard plant full of birds outside her door. |
