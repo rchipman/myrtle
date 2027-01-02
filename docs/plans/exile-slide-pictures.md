@@ -44,3 +44,5 @@ For the next set of stops:
   already on the same idea, by flagging its `paragraph`.
 - Georges de La Tour is now introduced at `word-became-flesh`, so Matthew at
   `he-is-risen` meets him again.
+
+After the code review: the infant in the Portinari picture is unclothed, so it is tagged and has a cropped swap (Mary and the shepherds) for readers who hide nudity.
